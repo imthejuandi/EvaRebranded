@@ -1,6 +1,5 @@
 'use client';
 
-import {uploadAllowance} from '@/lib/site-content/upload-allowance';
 import {useEffect, useRef, useState} from 'react';
 import {useSiteLanguage} from '@/components/site/SiteLanguage';
 import {alexStoryCopy, alexStoryReadings} from '@/lib/site-content/alex-story-copy';
@@ -15,8 +14,8 @@ const historyPoints = readings.map((value, index) => ({x:16 + index * 448 / 3, y
 const historyPath = historyPoints.map((point,index) => `${index ? 'L' : 'M'}${point.x} ${point.y}`).join(' ');
 
 /** An external preference station beside an evidence-owned fictional report. */
-export function GuidedResultStory({calm=false, uploadHref}: {calm?:boolean; uploadHref:string}) {
-  const {locale,t}=useSiteLanguage(), c=alexStoryCopy[locale], labels=resultExplanationCopy[locale];
+export function GuidedResultStory({calm=false}: {calm?:boolean}) {
+  const {locale}=useSiteLanguage(), c=alexStoryCopy[locale], labels=resultExplanationCopy[locale];
   const [level,setLevel]=useState<ExplanationLevel>('simple');
   const [entered,setEntered]=useState(false),[motionReady,setMotionReady]=useState(false),[announcement,setAnnouncement]=useState('');
   const root=useRef<HTMLDivElement>(null);
@@ -58,6 +57,5 @@ export function GuidedResultStory({calm=false, uploadHref}: {calm?:boolean; uplo
       </div>
       <p className="guided-disclosure">{c.disclosure}</p>
     </div>
-    <a className="text-link guided-start" href={uploadHref}><span>{t('Interpreta tus análisis previos')}<br/><small>{uploadAllowance[locale].freeShort}</small></span><Arrow/></a>
   </div>;
 }

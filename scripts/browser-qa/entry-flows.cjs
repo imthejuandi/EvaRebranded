@@ -77,9 +77,14 @@ async function home(page,locale){
  assert.equal(await page.locator('.hero-start-terms').count(),0,'No separate hero terms line');
  approvedKitCopy('compact hero kit action',kitDescription,{requireCancellation:false});
  approvedKitCopy('method kit',await text(page.locator('[data-method-kit]')));
- for(const selector of ['.report-free-allowance','.guided-start','[data-method-upload]']){
+ for(const selector of ['.report-free-allowance','[data-method-upload]']){
   assert.match(await text(page.locator(selector)),/5 free report uploads per account|5 informes gratis por cuenta/i,selector+' free uploads');
  }
+ const earlyFree=page.locator('#opening-options .guided-start');
+ expectQuery(await earlyFree.getAttribute('href'),locale,'free');
+ const allowance=await earlyFree.getAttribute('aria-describedby');
+ assert.match(await text(page.locator('#'+allowance)),locale==='en'?/up to five blood test reports in total/i:/hasta cinco informes de analíticas en total/i);
+ expectQuery(await page.locator('#opening-options a[href*="quarterly"]').getAttribute('href'),locale,'quarterly');
  assert.match(await text(page.locator('[data-offer-free]')),freeTotal);
  const details = page.locator('#free-report-details');
  assert.match(await text(details), reportFormat[locale]);

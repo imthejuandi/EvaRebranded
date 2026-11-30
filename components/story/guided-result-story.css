@@ -1,7 +1,7 @@
 /* The brand's two real Hanken weights frame the existing analog report glass. */
 .biomarker-lab{padding-top:var(--proof-space-group);padding-bottom:var(--proof-space-group)}
 .biomarker-lab .bio-layout{margin-top:0}
-.guided-result-story{scroll-margin-top:24px;display:grid;grid-template-columns:minmax(250px,.7fr) minmax(0,1.35fr);grid-template-rows:auto 1fr;grid-template-areas:"intro result" "action result";column-gap:clamp(32px,4vw,56px);row-gap:var(--proof-space-group);align-items:start;min-height:0;padding:0}
+.guided-result-story{scroll-margin-top:24px;display:grid;grid-template-columns:minmax(250px,.7fr) minmax(0,1.35fr);grid-template-areas:"intro result";column-gap:clamp(32px,4vw,56px);row-gap:var(--proof-space-group);align-items:start;min-height:0;padding:0}
 .guided-story-intro{grid-area:intro;min-width:0}
 .guided-feature-heading h2{font-size:var(--proof-title-size);font-weight:var(--proof-heading-weight);line-height:var(--proof-title-leading);letter-spacing:-.025em;margin:0;text-wrap:balance}
 .guided-feature-heading h2 em{font-family:Georgia,serif;font-style:italic;font-weight:400;line-height:inherit}
@@ -10,9 +10,6 @@
 .guided-preference .explanation-setting{margin:var(--proof-space-tight) 0 0}
 .guided-preference .explanation-setting-trigger{min-height:44px;padding:10px 16px}
 .guided-preference .explanation-setting-current{font-size:14px;font-weight:600;letter-spacing:normal}
-.guided-start{grid-area:action;align-self:start;justify-self:start;display:flex;align-items:center;justify-content:space-between;gap:var(--proof-space-related);min-height:44px;max-width:340px;width:100%;padding:8px 0;margin:0;font-size:var(--proof-body-size);font-weight:400;line-height:1.4}
-.guided-start small{font-size:var(--proof-meta-size);line-height:1.4}
-.guided-start>svg{flex:none}
 .guided-story-result{grid-area:result;min-width:0}
 .guided-instrument{--bio-glass-radius:44px;border-radius:var(--bio-glass-radius);padding:24px 28px 16px}
 .guided-instrument:before{background:linear-gradient(180deg,#171b1826,#171b1880),radial-gradient(ellipse at 26% 107%,#ecd0a2 0,#d39170 15%,transparent 55%),radial-gradient(ellipse at 92% 75%,#ada4d1 0,#89749f 26%,transparent 64%),radial-gradient(ellipse at 47% 15%,#242e32 0,#3b364b 43%,#9d8896 85%)}
@@ -73,18 +70,16 @@
  .guided-value .dot-number{height:64px;max-width:128px}
 }
 @media(max-width:1050px) and (min-width:701px){
- .guided-result-story{grid-template-columns:1fr;grid-template-rows:auto auto auto;grid-template-areas:"intro" "result" "action";gap:var(--proof-space-group)}
+ .guided-result-story{grid-template-columns:1fr;grid-template-areas:"intro" "result";gap:var(--proof-space-group)}
  .guided-story-intro{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(220px,.8fr);gap:var(--proof-space-group);align-items:end}
  .guided-preference{margin:0;max-width:none}
- .guided-start{max-width:340px}
 }
 @media(max-width:700px){
- .guided-result-story{grid-template-columns:1fr;grid-template-rows:auto auto auto;grid-template-areas:"intro" "result" "action";gap:var(--proof-space-related)}
+ .guided-result-story{grid-template-columns:1fr;grid-template-areas:"intro" "result";gap:var(--proof-space-related)}
  .guided-feature-heading{padding:0 8px}
  .guided-preference{display:grid;grid-template-columns:minmax(0,1fr) minmax(165px,1.65fr);align-items:center;gap:var(--proof-space-related);max-width:none;margin:var(--proof-space-related) 8px 0}
  .guided-preference .explanation-setting{width:100%;margin:0}
  .guided-preference .explanation-setting-trigger{padding-inline:12px;gap:8px}
- .guided-start{width:calc(100% - 16px);margin-inline:8px}
  .guided-instrument{--bio-glass-radius:36px;padding:24px 24px 16px}
  .guided-value .dot-number{height:60px;max-width:120px}
  .guided-evidence{gap:var(--proof-space-related)}
@@ -103,3 +98,15 @@
 @media(prefers-reduced-motion:reduce){.guided-result-story *, .guided-result-story *:before,.sample-dashboard *{animation:none!important;transition:none!important}.guided-result-story .guided-story-intro,.guided-result-story .guided-story-result{opacity:1!important;transform:none!important}.guided-light{display:none}}
 .guided-result-story[data-calm=true] *,.guided-result-story[data-calm=true] *:before,.bio-calm .sample-dashboard *{animation:none!important;transition:none!important}
 .guided-result-story[data-calm=true] .guided-story-intro,.guided-result-story[data-calm=true] .guided-story-result{opacity:1;transform:none}
+
+.opening-example.biomarker-lab{padding-block:clamp(36px,6vw,80px)}
+.opening-options{
+ display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,88px);
+ margin-top:clamp(36px,5vw,64px);padding-top:var(--proof-space-group);border-top:1px solid #171b1840;
+}
+.opening-options h3{margin:0 0 12px;font-size:clamp(22px,2.3vw,32px);font-weight:600;letter-spacing:-.025em;line-height:1.12}
+.opening-options p{max-width:50ch;margin:0 0 8px;font-size:var(--proof-body-size);line-height:var(--proof-body-leading)}
+.opening-options .text-link{display:inline-flex;align-items:center;gap:16px;min-height:44px;margin:0;padding-block:6px;font:inherit}
+@media(max-width:700px){
+ .opening-options{grid-template-columns:1fr;gap:24px;margin-inline:8px}
+}
