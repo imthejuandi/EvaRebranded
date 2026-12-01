@@ -3,7 +3,6 @@ export const reportUnderstanding = {
     discover: 'Descubre por qué',
     explore: 'Explora',
     exploreLabel: 'Explora cómo EVA te ayuda a entender tu salud',
-    heroLead: 'Entiende las analíticas que ya tienes o empieza con un kit de recogida en casa.',
     heading: ['¿Qué significa estar «sano»', 'de verdad?'],
     lead: 'Entre los adultos que valoraron su salud como buena o muy buena:',
     statistics: [
@@ -30,7 +29,6 @@ export const reportUnderstanding = {
     discover: 'Discover why',
     explore: 'Explore',
     exploreLabel: 'Explore how EVA helps you understand your health',
-    heroLead: 'Understand the blood tests you already have, or start with an at-home kit.',
     heading: ['What does “healthy”', 'really mean?'],
     lead: 'Among adults who rated their health as good or very good:',
     statistics: [
