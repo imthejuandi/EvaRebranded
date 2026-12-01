@@ -7,22 +7,26 @@ import { HalftoneNumber } from './HalftoneNumber';
 import { Arrow } from './Arrow';
 import { SignalTimeline, type SignalTimelineHandle } from './SignalTimeline';
 import { useSignalArrival } from './useSignalArrival';
-import { BODY_PLAYBACK_DURATION, BODY_PLAYBACK_FPS, bodyPlayback, bodyPlaybackStops } from '@/lib/body-signal-playback';
-import {signalStoryCopy, type SignalStoryContent} from '@/lib/site-content/signal-story-copy';
+import { BODY_PLAYBACK_FPS } from '@/lib/body-signal-playback';
+import { PANEL_CHOICE_DURATION, panelChoicePlayback, panelChoiceStops } from '@/lib/panel-choice-playback';
+import {panelChoiceCopy, type PanelChoiceContent} from '@/lib/site-content/signal-story-copy';
 
 /** The same four complete chapters remain available without the moving canvas. */
-function SignalTranscript({copy}: {copy:SignalStoryContent}) {
+function SignalTranscript({copy}: {copy:PanelChoiceContent}) {
     return <ol className="signal-narrative" data-signal-transcript>
       {copy.chapters.map((chapter,index)=><li key={chapter.id} data-signal-transcript-chapter={chapter.id}>
         <span className="signal-narrative-index" aria-hidden="true">0{index + 1}</span>
-        <div><h3>{chapter.title}</h3><p>{chapter.body}</p></div>
+        <div><h3>{chapter.title}</h3>
+          {chapter.id === 'choice' && <ul className="signal-transcript-paths">{copy.paths.map(path => <li key={path}>{path}</li>)}</ul>}
+          <p>{chapter.body}</p>
+        </div>
       </li>)}
     </ol>;
 }
 export function SignalPassage({ calm = false }: {
     calm?: boolean;
 }) {
-    const __site = useSiteLanguage(), copy = signalStoryCopy[__site.locale];
+    const __site = useSiteLanguage(), copy = panelChoiceCopy[__site.locale];
     const section = useRef<HTMLElement>(null), stage = useRef<HTMLDivElement>(null), player = useRef<PlayerRef>(null);
     const playhead = useRef(0);
     const timeline = useRef<SignalTimelineHandle>(null);
@@ -82,13 +86,13 @@ export function SignalPassage({ calm = false }: {
         }) => {
             playhead.current = event.detail.frame;
             timeline.current?.setFrame(playhead.current);
-            const next = bodyPlayback(event.detail.frame).chapter;
+            const next = panelChoicePlayback(event.detail.frame).chapter;
             setChapter(previous => previous === next ? previous : next);
         };
         const ended = () => {
             // Render the terminal composition explicitly: ended can skip the last frame,
             // and seeking to it emits another ended event in the player.
-            playhead.current = BODY_PLAYBACK_DURATION - 1;
+            playhead.current = PANEL_CHOICE_DURATION - 1;
             timeline.current?.setFrame(playhead.current);
             setChapter(3);
             setComplete(true);
@@ -108,7 +112,7 @@ export function SignalPassage({ calm = false }: {
             instance.pause();
     }, [active, complete, Film, size]);
     const jump = (index: number) => {
-        playhead.current = bodyPlaybackStops[index];
+        playhead.current = panelChoiceStops[index];
         timeline.current?.setFrame(playhead.current);
         player.current?.seekTo(playhead.current);
         setChapter(index);
@@ -126,10 +130,10 @@ export function SignalPassage({ calm = false }: {
         </section>;
     return <section id="una-senal" className={'signal-passage body-signal-passage signal-autoplay signal-story ' + (!size || !Film ? 'signal-loading' : '')} ref={section} aria-labelledby="signal-title" data-signal-story="animated" data-signal-in-view={inView} data-signal-playback={complete ? (active ? 'ambient' : 'ambient-paused') : paused ? 'paused' : active ? 'playing' : 'waiting'}>
   <div className="signal-stage" ref={stage}>
-   <div aria-hidden="true" className="film">{__site.t(size && Film ? <Player ref={player} component={Film} inputProps={filmProps} compositionWidth={size.width} compositionHeight={size.height} durationInFrames={BODY_PLAYBACK_DURATION} fps={BODY_PLAYBACK_FPS} controls={false} initiallyMuted numberOfSharedAudioTags={0} autoPlay={false} loop={false} moveToBeginningWhenEnded={false} clickToPlay={false} spaceKeyToPlayOrPause={false} doubleClickToFullscreen={false} allowFullscreen={false} style={{ width: '100%', height: '100%', pointerEvents: 'none' }}/> : <div className="signal-placeholder"><p>{copy.eyebrow}</p><h2>{copy.outcomeHeading[0]}<br/><em>{copy.outcomeHeading[1]}</em></h2><p>{copy.chapters[0].title}<br/>{copy.chapters[0].body}</p></div>)}</div>
+   <div aria-hidden="true" className="film">{__site.t(size && Film ? <Player ref={player} component={Film} inputProps={filmProps} compositionWidth={size.width} compositionHeight={size.height} durationInFrames={PANEL_CHOICE_DURATION} fps={BODY_PLAYBACK_FPS} controls={false} initiallyMuted numberOfSharedAudioTags={0} autoPlay={false} loop={false} moveToBeginningWhenEnded={false} clickToPlay={false} spaceKeyToPlayOrPause={false} doubleClickToFullscreen={false} allowFullscreen={false} style={{ width: '100%', height: '100%', pointerEvents: 'none' }}/> : <div className="signal-placeholder"><p>{copy.eyebrow}</p><h2>{copy.outcomeHeading[0]}<br/><em>{copy.outcomeHeading[1]}</em></h2><p>{copy.chapters[0].title}<br/>{copy.chapters[0].body}</p></div>)}</div>
    {__site.t(size && Film && <div className="signal-playback-actions"><button type="button" aria-pressed={paused} onClick={() => setPaused(value => !value)}>{__site.t(complete ? (paused ? 'Reanudar puntos' : 'Pausar puntos') : (paused ? 'Reanudar animación' : 'Pausar animación'))}</button>{__site.t(complete && continueLink)}</div>)}
    <SignalTimeline ref={timeline} chapter={chapter} initialFrame={playhead.current} onSelect={jump}/>
   </div>
-  <div className="sr-only"><h2 id="signal-title">{copy.accessibleHeading}</h2><SignalTranscript copy={copy}/></div>
+  <div className="signal-accessible-summary sr-only"><h2 id="signal-title">{copy.accessibleHeading}</h2><SignalTranscript copy={copy}/></div>
  </section>;
 }

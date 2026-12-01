@@ -4,11 +4,9 @@ import {useSiteLanguage} from '@/components/site/SiteLanguage';
 import {biologicalAgeCopy} from '@/lib/site-content/biological-age-copy';
 import {businessLinks} from '@/lib/landing-content';
 import {Arrow} from './Arrow';
-import {DotNumber} from './DotNumber';
 import './biological-age-section.css';
 
-/** Keeps the original age illustration while distinguishing the two derived measures. */
-export function BiologicalAgeSection({calm=false}: {calm?:boolean}) {
+export function BiologicalAgeSection() {
   const {locale,href}=useSiteLanguage(), c=biologicalAgeCopy[locale];
 
   return <section className="age-passage age-story" id="tu-evolucion" aria-labelledby="age-title" data-age-story>
@@ -31,16 +29,26 @@ export function BiologicalAgeSection({calm=false}: {calm?:boolean}) {
         </a>
       </div>
     </div>
-    <div className="age-example" role="group" aria-label={c.exampleLabel} aria-describedby="age-illustration" data-age-example>
-      <div className="age-readings">
-        <div><p>{c.chronologicalLabel}</p><DotNumber value="34" calm={calm}/><span>{c.years}</span></div>
-        <div className="age-connector" aria-hidden="true"><Arrow/></div>
-        <div><p>{c.estimatedLabel}</p><DotNumber value="29" calm={calm}/><span>{c.years}</span></div>
+    <figure className="age-dashboard-example" aria-labelledby="age-prototype-label" data-age-example>
+      <div className="age-dashboard-art">
+        <p className="age-dashboard-label" id="age-prototype-label">{c.exampleLabel}</p>
+        <div className="age-dashboard-dial">
+          <img src="/art/tasso-scroll/eva-dashboard.jpg" alt="" width="1296" height="780" loading="lazy" decoding="async"/>
+        </div>
       </div>
-      <div className="age-foot">
-        <p className="age-example-difference" data-age-difference><span>−5 <small>{c.years}</small></span>{c.differenceCaption}</p>
-        <p className="illustration-note" id="age-illustration">{c.note}</p>
-      </div>
-    </div>
+      <figcaption className="age-dashboard-caption">
+        <dl className="age-dashboard-key">
+          <div>
+            <dt>{c.definitions[0].label}</dt>
+            <dd>{c.ageValue}<small>{c.ageDifference}</small></dd>
+          </div>
+          <div>
+            <dt>{c.definitions[1].label}</dt>
+            <dd>82/100</dd>
+          </div>
+        </dl>
+        <p className="age-dashboard-note">{c.note}</p>
+      </figcaption>
+    </figure>
   </section>;
 }

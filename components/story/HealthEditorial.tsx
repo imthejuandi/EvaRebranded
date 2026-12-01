@@ -10,7 +10,7 @@ export function HealthEditorial({ calm = false }: {
 }) {
     return <>
  <HealthStorySection calm={calm}/>
- <BiologicalAgeSection calm={calm}/>
+ <BiologicalAgeSection/>
  <MethodJourney calm={calm}/>
  <StoryScenePassage kind="life" calm={calm}/>
  <LifestylePassage calm={calm}/>

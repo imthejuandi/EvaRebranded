@@ -1,8 +1,8 @@
 'use client';
 import {useSiteLanguage} from '@/components/site/SiteLanguage';
 import { forwardRef, useImperativeHandle, useRef } from 'react';
-import {signalStoryCopy} from '@/lib/site-content/signal-story-copy';
-import { bodyPlaybackProgress } from '@/lib/body-signal-playback';
+import {panelChoiceCopy} from '@/lib/site-content/signal-story-copy';
+import { panelChoiceProgress } from '@/lib/panel-choice-playback';
 export type SignalTimelineHandle = {
     setFrame: (frame: number) => void;
 };
@@ -12,11 +12,11 @@ type Props = {
     onSelect: (chapter: number) => void;
 };
 export const SignalTimeline = forwardRef<SignalTimelineHandle, Props>(function SignalTimeline({ chapter, initialFrame = 0, onSelect }, ref) {
-    const {locale} = useSiteLanguage(), copy = signalStoryCopy[locale];
+    const {locale} = useSiteLanguage(), copy = panelChoiceCopy[locale];
     const fills = useRef<(HTMLSpanElement | null)[]>([]);
     useImperativeHandle(ref, () => ({
         setFrame(frame) {
-            bodyPlaybackProgress(frame).forEach((progress, index) => {
+            panelChoiceProgress(frame).forEach((progress, index) => {
                 const fill = fills.current[index];
                 const transform = `scaleX(${progress})`;
                 if (fill && fill.style.transform !== transform)
@@ -24,7 +24,7 @@ export const SignalTimeline = forwardRef<SignalTimelineHandle, Props>(function S
             });
         },
     }), []);
-    const progress = bodyPlaybackProgress(initialFrame);
+    const progress = panelChoiceProgress(initialFrame);
     return <nav className="signal-controls signal-timeline" aria-label={copy.timelineLabel}>
   {copy.chapters.map((item, index) => <button type="button" key={item.id} aria-label={`${item.timeline}: ${item.title}`} aria-current={chapter === index ? 'step' : undefined} data-signal-chapter={item.id} onClick={() => onSelect(index)}>
    <span className="signal-timeline-track" aria-hidden="true"><span className="signal-timeline-fill" ref={element => { fills.current[index] = element; }} style={{ transform: `scaleX(${progress[index]})` }}/></span>
