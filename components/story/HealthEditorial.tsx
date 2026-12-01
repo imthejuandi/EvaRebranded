@@ -1,5 +1,4 @@
 'use client';
-import {HomeUnderstanding} from '@/components/site/RestoredContent';
 import {HealthStorySection} from './HealthStorySection';
 import {BiologicalAgeSection} from './BiologicalAgeSection';
 import { LifestylePassage } from './LifestylePassage';
@@ -11,7 +10,6 @@ export function HealthEditorial({ calm = false }: {
 }) {
     return <>
  <HealthStorySection calm={calm}/>
- <HomeUnderstanding calm={calm}/>
  <BiologicalAgeSection calm={calm}/>
  <MethodJourney calm={calm}/>
  <StoryScenePassage kind="life" calm={calm}/>

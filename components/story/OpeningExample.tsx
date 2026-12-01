@@ -5,6 +5,7 @@ import {businessLinks} from '@/lib/landing-content';
 import {flowHref} from '@/lib/preview/policy';
 import {starterSubscription} from '@/lib/site-content/starter-subscription';
 import {uploadAllowance} from '@/lib/site-content/upload-allowance';
+import {HomeUnderstanding} from '@/components/site/RestoredContent';
 import {Arrow} from './Arrow';
 import {GuidedResultStory} from './GuidedResultStory';
 
@@ -30,23 +31,30 @@ export function OpeningExample({calm}: {calm: boolean}) {
   const copy = openingOptions[locale], kit = starterSubscription[locale];
   const free = flowHref(businessLinks.signup, {plan: 'free', returnTo: businessLinks.upload, reportId: null, invalidPlan: false});
 
-  return <section className="biomarker-lab opening-example" aria-labelledby="markers-title">
-    <div className="bio-layout">
-      <GuidedResultStory calm={calm}/>
-      <div id="opening-options" className="opening-options">
-        <div>
-          <h3>{copy.start}</h3>
-          <p id="opening-free-allowance">{copy.free}</p>
-          <p>{copy.interpretation}</p>
-          <a className="text-link guided-start" href={href(free)} aria-describedby="opening-free-allowance">{t('Interpreta tus análisis previos')}<Arrow/></a>
-        </div>
-        <div>
-          <h3>{copy.add}</h3>
-          <p>{copy.collection}</p>
-          <p>{kit.pricePerQuarter}. {kit.cancelAnytime} {uploadAllowance[locale].subscribed}</p>
-          <a className="text-link" href={href(businessLinks.signup + '?plan=quarterly')}>{kit.kitAction}<Arrow/></a>
+  return <>
+    <section className="biomarker-lab opening-example" aria-labelledby="markers-title">
+      <div className="bio-layout">
+        <GuidedResultStory calm={calm}/>
+      </div>
+    </section>
+    <HomeUnderstanding calm={calm}/>
+    <div className="biomarker-lab opening-bridge">
+      <div className="bio-layout">
+        <div id="opening-options" className="opening-options">
+          <div>
+            <h3>{copy.start}</h3>
+            <p id="opening-free-allowance">{copy.free}</p>
+            <p>{copy.interpretation}</p>
+            <a className="text-link guided-start" href={href(free)} aria-describedby="opening-free-allowance">{t('Interpreta tus análisis previos')}<Arrow/></a>
+          </div>
+          <div>
+            <h3>{copy.add}</h3>
+            <p>{copy.collection}</p>
+            <p>{kit.pricePerQuarter}. {kit.cancelAnytime} {uploadAllowance[locale].subscribed}</p>
+            <a className="text-link" href={href(businessLinks.signup + '?plan=quarterly')}>{kit.kitAction}<Arrow/></a>
+          </div>
         </div>
       </div>
     </div>
-  </section>;
+  </>;
 }
