@@ -4,6 +4,7 @@ export const reportUnderstanding = {
     explore: 'Explora',
     exploreLabel: 'Explora cómo EVA te ayuda a entender tu salud',
     heading: ['¿Qué significa estar «sano»', 'de verdad?'],
+    takeaway: 'Sentirte bien no siempre te cuenta toda la historia.',
     lead: 'Entre los adultos que valoraron su salud como buena o muy buena:',
     statistics: [
       {
@@ -30,6 +31,7 @@ export const reportUnderstanding = {
     explore: 'Explore',
     exploreLabel: 'Explore how EVA helps you understand your health',
     heading: ['What does “healthy”', 'really mean?'],
+    takeaway: 'Feeling well doesn’t always tell the whole story.',
     lead: 'Among adults who rated their health as good or very good:',
     statistics: [
       {

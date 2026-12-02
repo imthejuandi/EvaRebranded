@@ -18,13 +18,13 @@ function DotImpression({percent}: {percent: number}) {
   </svg>;
 }
 
-export function ReportUnderstanding({calm}: {calm: boolean}) {
+export function ReportUnderstanding({calm, cinematic = false}: {calm: boolean; cinematic?: boolean}) {
   const {locale, href} = useSiteLanguage();
   const copy = reportUnderstanding[locale];
   const uploadHref = flowHref(businessLinks.signup, {plan: 'free', returnTo: businessLinks.upload, reportId: null, invalidPlan: false});
 
-  return <section id={reportChapterId} className="report-understanding" data-problem-chapter data-calm={calm}
-    aria-labelledby="report-understanding-title" tabIndex={-1}>
+  return <section id={cinematic ? undefined : reportChapterId} className="report-understanding" data-problem-chapter data-calm={calm} data-cinematic-evidence={cinematic}
+    aria-labelledby={cinematic ? undefined : "report-understanding-title"} tabIndex={-1}>
     <div className="report-poster">
       <h2 id="report-understanding-title">{copy.heading[0]} <em>{copy.heading[1]}</em></h2>
       <div className="report-evidence">

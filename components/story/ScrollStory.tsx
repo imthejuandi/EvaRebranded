@@ -25,6 +25,7 @@ import {TassoFilmTranscript} from './TassoFilmTranscript';
 import { createStoryScrollDriver } from '@/lib/story-scroll-driver';
 import {HERO_ENTRANCE_RATE, RUNNER_EXIT_FRAME, runnerExitFrameAtProgress} from '@/lib/story-scroll-timing';
 import {StoryScenePassage} from './StoryScenePassage';
+import {RunnerScrollArc} from './RunnerScrollArc';
 import {RangeProofSection} from './RangeProofSection';
 const heroEntranceStyle = {'--hero-entrance-rate': HERO_ENTRANCE_RATE} as CSSProperties;
 const ResultsContent = memo(BiomarkerGallery), EditorialContent = memo(HealthEditorial), OfferContent = memo(BusinessOffer), SignalContent = memo(SignalPassage);
@@ -53,6 +54,8 @@ export function ScrollStory({tassoVariant = 'clean'}: {tassoVariant?: 'clean' | 
     } | null>(null);
     const [frame, setFrame] = useState(0);
     const [openingVisible, setOpeningVisible] = useState(true);
+    const [hasArc, setHasArc] = useState(false);
+    const [arcCovered, setArcCovered] = useState(false);
     const [calm, setCalm] = useState(false);
     const initialCalmHash = useRef('');
     const [runnerPaused, setRunnerPaused] = useState(false);
@@ -62,7 +65,7 @@ export function ScrollStory({tassoVariant = 'clean'}: {tassoVariant?: 'clean' | 
     const reveal = useCallback(() => setEntry(current => current === 'skip' ? 'skip' : 'reveal'), []);
     const skipEntry = useCallback(() => { if (entrance.current)
         entrance.current.dataset.heroEntrance = 'skip'; setEntry('skip'); }, []);
-    const filmProps = useMemo(() => ({ language: __site.locale, scrollDriver, tassoVariant, externalTasso: true, sceneMode: 'opening' as const, scrollWindow: [0, RUNNER_EXIT_FRAME] as const, scrollGeometry: size ? {top: size.top, span: size.height} : undefined, ambientRunner: !runnerPaused, onRunnerBlocked: () => { setRunnerPaused(true); skipEntry(); }, onSignalsReady: reveal, signalsImmediate: entry === 'skip', arrivalEnabled: entry !== 'skip', onArrivalUnavailable: skipEntry }), [__site.locale, scrollDriver, tassoVariant, size, runnerPaused, reveal, skipEntry, entry === 'skip']);
+    const filmProps = useMemo(() => ({ language: __site.locale, scrollDriver, tassoVariant, externalTasso: true, sceneMode: 'opening' as const, scrollWindow: [0, RUNNER_EXIT_FRAME] as const, scrollGeometry: size ? {top: size.top, span: size.height} : undefined, ambientRunner: !runnerPaused && !arcCovered, onRunnerBlocked: () => { setRunnerPaused(true); skipEntry(); }, onSignalsReady: reveal, signalsImmediate: entry === 'skip', arrivalEnabled: entry !== 'skip', onArrivalUnavailable: skipEntry }), [__site.locale, scrollDriver, tassoVariant, size, runnerPaused, arcCovered, reveal, skipEntry, entry === 'skip']);
     useEffect(() => {
         const restored = () => { if (window.scrollY > 24 || location.hash)
             skipEntry(); };
@@ -90,6 +93,15 @@ export function ScrollStory({tassoVariant = 'clean'}: {tassoVariant?: 'clean' | 
         return () => mq.removeEventListener('change', change);
     }, []);
     useEffect(() => {
+        const media = matchMedia('(min-height: 520px) and (prefers-reduced-motion: no-preference) and (forced-colors: none)');
+        // Preserve native fragment restoration on a direct link to this section.
+        const direct = window.location.hash === `#${reportChapterId}`;
+        const change = () => setHasArc(media.matches && !direct);
+        change();
+        media.addEventListener('change', change);
+        return () => media.removeEventListener('change', change);
+    }, []);
+    useEffect(() => {
         if (!calm || !initialCalmHash.current) return;
         // Hydration replaces the film with shorter static sections after the browser's fragment jump.
         const frame = requestAnimationFrame(() => {
@@ -115,13 +127,29 @@ export function ScrollStory({tassoVariant = 'clean'}: {tassoVariant?: 'clean' | 
     useEffect(() => {
         if (calm || !size || !section.current || !stage.current)
             return;
-        let raf = 0, last = -1, lastChrome = '';
+        let raf = 0, last = -1, lastChrome = '', previouslyCovered: boolean | undefined;
         const update = () => {
             raf = 0;
             if (document.visibilityState !== 'visible' || !section.current || !stage.current)
                 return;
             const p = Math.max(0, Math.min(1, (window.scrollY - size.top) / size.height));
-            const f = runnerExitFrameAtProgress(p);
+            const f = hasArc ? 0 : runnerExitFrameAtProgress(p);
+            const covered = hasArc && p > .22;
+            if (covered !== previouslyCovered) {
+                previouslyCovered = covered;
+                setArcCovered(covered);
+            }
+            if (hasArc) {
+                const hidden = p > .18;
+                const retract = (start: number, end: number) => (1 - Math.max(0, Math.min(1, (p - start) / (end - start)))).toFixed(3);
+                stage.current.style.setProperty('--runner-arc-knee', retract(.012, .07));
+                stage.current.style.setProperty('--runner-arc-stomach', retract(.035, .105));
+                stage.current.style.setProperty('--runner-arc-head', retract(.069, .142));
+                stage.current.querySelectorAll<HTMLElement>('.hero-kit-slot, .chapter-nav, .stage-note').forEach(el => {
+                    el.inert = hidden;
+                    el.style.visibility = hidden ? 'hidden' : '';
+                });
+            }
             if (f !== last) {
                 scrollDriver.setFrame(f);
                 const slot = heroCta.current;
@@ -151,7 +179,7 @@ export function ScrollStory({tassoVariant = 'clean'}: {tassoVariant?: 'clean' | 
         document.addEventListener('visibilitychange', schedule);
         schedule();
         return () => { window.removeEventListener('scroll', schedule); document.removeEventListener('visibilitychange', schedule); cancelAnimationFrame(raf); };
-    }, [size, calm, scrollDriver]);
+    }, [size, calm, scrollDriver, hasArc]);
     useEffect(() => {
         const root = stage.current;
         if (calm || !root) return;
@@ -180,8 +208,8 @@ export function ScrollStory({tassoVariant = 'clean'}: {tassoVariant?: 'clean' | 
         }) => { if (!Number.isInteger(input.chapter) || input.chapter < 1 || input.chapter > 4)
             throw new Error('Chapter must be an integer from 1 to 4.'); navigateChapter(input.chapter - 1); await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve))); return {chapter: input.chapter, ...readStoryPosition()}; } }); return () => lifecycle.abort(); }, [calm]);
     return <main ref={entrance} className="hero-entrance" style={heroEntranceStyle} data-story-chapter={openingVisible ? chapter + 1 : 0}  data-hero-entrance={calm ? 'skip' : entry} onFocusCapture={skipEntry}><noscript><style>{__site.t('main.hero-entrance[data-hero-entrance] [data-hero-reveal]{opacity:1!important;transform:none!important;animation:none!important;pointer-events:auto!important}main.hero-entrance[data-hero-entrance] [data-hero-reveal] *{pointer-events:auto!important}main.hero-entrance[data-hero-entrance] .hero-runner-static{opacity:1!important}')}</style></noscript><a className="skip" href={`#${reportChapterId}`}>{problemCopy.discover}</a><header data-hero-reveal="navigation" className={'masthead ' + (headerLight && !calm ? 'ink' : '')}><EvaWordmark /><div className="header-actions"><LanguageSwitch/><a className="join" href={`#${reportChapterId}`} aria-label={problemCopy.exploreLabel}>{problemCopy.explore}</a><BusinessNavigation /></div></header>
- {__site.t(!calm ? <section className="scroll-journey opening-runner" ref={section} aria-label={__site.t("La experiencia EVA")}><div className="stage" ref={stage}><h1 className="sr-only">{__site.t("Conoce tu salud.")}</h1><div aria-hidden="true" className="film">{__site.t(size ? <Player ref={player} component={EvaFilm} inputProps={filmProps} compositionWidth={size.width} compositionHeight={size.height} durationInFrames={DURATION} fps={30} autoPlay={false} loop={false} controls={false} clickToPlay={false} doubleClickToFullscreen={false} spaceKeyToPlayOrPause={false} allowFullscreen={false} moveToBeginningWhenEnded={false} initiallyMuted browserMediaControlsBehavior={{ mode: 'prevent-media-session' }} style={{ width: '100%', height: '100%', pointerEvents: 'none' }}/> : <div className="poster"><img className="hero-runner-static" src={glowRunner.poster} alt={__site.t("")} fetchPriority="high" decoding="async"/><div data-hero-reveal="headline" className="poster-title hero-static-title"><HeroIntro width={640} height={256} style={{ position: 'absolute', left: 'var(--gutter)', top: 'var(--hero-intro-top)', width: 'calc(var(--hero-intro-size)*4.6)', height: 'var(--hero-intro-height)', fontSize: 'var(--hero-intro-size)' }}/><AnalogType text={__site.t("salud.")} width={640} height={256} style={{ position: 'absolute', right: 'var(--gutter)', top: 'var(--hero-salud-top)', width: 'var(--hero-salud-width)', height: 'auto', aspectRatio: '5 / 2' }}/></div></div>)}</div><div className="hero-kit-slot" ref={heroCta}><div data-hero-reveal="action"><HeroKitCta/></div></div><nav data-hero-reveal="controls" aria-label={__site.t("Cap\u00EDtulos de la experiencia")} className={'chapter-nav ' + (navLight ? 'ink' : '')}>{__site.t(['Vivir', 'Conocer', 'Entender', 'Seguir'].map((n, i) => <button key={n} onClick={() => navigateChapter(i)} aria-current={chapter === i ? 'step' : undefined}><small>{__site.t("0")}{__site.t(i + 1)}</small><span>{__site.t(n)}</span><i style={{ scale: `${chapter === i ? 1 : .12} 1` }}/></button>))}</nav><div data-hero-reveal="controls" className={'stage-note ' + (noteLight ? 'ink' : '')}>{__site.t(frame < 200 && <button className="runner-pause" aria-pressed={runnerPaused} onClick={() => setRunnerPaused(!runnerPaused)}>{__site.t(runnerPaused ? 'Reanudar imagen' : 'Pausar imagen')}</button>)}</div></div><div className="sr-only"><p>{__site.t("Los indicadores del corredor presentan LDL, fructosamina y hs-CRP: colesterol «malo», glucosa e inflamación. Son ejemplos de los marcadores incluidos en el kit.")}</p><p>{__site.t("Recogida de muestra en casa y análisis en laboratorio. 13 biomarcadores para entender tus resultados y orientar tu siguiente paso.")}</p></div></section> : <section className="calm-hero"><img className="hero-runner-static" src={glowRunner.poster} alt={__site.t("Figura corriendo, reinterpretada en luz \u00E1mbar y azul")}/><h1 className="hero-static-title" aria-label={__site.t("Conoce tu salud.")}><HeroIntro width={640} height={256} style={{ position: 'absolute', left: 'var(--gutter)', top: 'var(--hero-intro-top)', width: 'calc(var(--hero-intro-size)*4.6)', height: 'var(--hero-intro-height)', fontSize: 'var(--hero-intro-size)' }}/><AnalogType text={__site.t("salud.")} width={640} height={256} style={{ position: 'absolute', right: 'var(--gutter)', top: 'var(--hero-salud-top)', width: 'var(--hero-salud-width)', height: 'auto', aspectRatio: '5 / 2' }}/></h1><HeroKitCta/></section>)}
- <ReportUnderstanding calm={calm}/>
+ {__site.t(!calm ? <section className="scroll-journey opening-runner" data-runner-arc={hasArc} ref={section} aria-label={__site.t("La experiencia EVA")}><div className="stage" ref={stage}><h1 className="sr-only">{__site.t("Conoce tu salud.")}</h1><div aria-hidden="true" className="film">{__site.t(size ? <Player ref={player} component={EvaFilm} inputProps={filmProps} compositionWidth={size.width} compositionHeight={size.height} durationInFrames={DURATION} fps={30} autoPlay={false} loop={false} controls={false} clickToPlay={false} doubleClickToFullscreen={false} spaceKeyToPlayOrPause={false} allowFullscreen={false} moveToBeginningWhenEnded={false} initiallyMuted browserMediaControlsBehavior={{ mode: 'prevent-media-session' }} style={{ width: '100%', height: '100%', pointerEvents: 'none' }}/> : <div className="poster"><img className="hero-runner-static" src={glowRunner.poster} alt={__site.t("")} fetchPriority="high" decoding="async"/><div data-hero-reveal="headline" className="poster-title hero-static-title"><HeroIntro width={640} height={256} style={{ position: 'absolute', left: 'var(--gutter)', top: 'var(--hero-intro-top)', width: 'calc(var(--hero-intro-size)*4.6)', height: 'var(--hero-intro-height)', fontSize: 'var(--hero-intro-size)' }}/><AnalogType text={__site.t("salud.")} width={640} height={256} style={{ position: 'absolute', right: 'var(--gutter)', top: 'var(--hero-salud-top)', width: 'var(--hero-salud-width)', height: 'auto', aspectRatio: '5 / 2' }}/></div></div>)}</div><div className="hero-kit-slot" ref={heroCta}><div data-hero-reveal="action"><HeroKitCta/></div></div><nav data-hero-reveal="controls" aria-label={__site.t("Cap\u00EDtulos de la experiencia")} className={'chapter-nav ' + (navLight ? 'ink' : '')}>{__site.t(['Vivir', 'Conocer', 'Entender', 'Seguir'].map((n, i) => <button key={n} onClick={() => navigateChapter(i)} aria-current={chapter === i ? 'step' : undefined}><small>{__site.t("0")}{__site.t(i + 1)}</small><span>{__site.t(n)}</span><i style={{ scale: `${chapter === i ? 1 : .12} 1` }}/></button>))}</nav><div data-hero-reveal="controls" className={'stage-note ' + (noteLight ? 'ink' : '')}>{__site.t(frame < 200 && <button className="runner-pause" aria-pressed={runnerPaused} onClick={() => setRunnerPaused(!runnerPaused)}>{__site.t(runnerPaused ? 'Reanudar imagen' : 'Pausar imagen')}</button>)}</div>{hasArc && <RunnerScrollArc/>}</div>{hasArc && <div id={reportChapterId} className="runner-arc-anchor" tabIndex={-1}/>}<div className="sr-only"><p>{__site.t("Los indicadores del corredor presentan LDL, fructosamina y hs-CRP: colesterol «malo», glucosa e inflamación. Son ejemplos de los marcadores incluidos en el kit.")}</p><p>{__site.t("Recogida de muestra en casa y análisis en laboratorio. 13 biomarcadores para entender tus resultados y orientar tu siguiente paso.")}</p></div></section> : <section className="calm-hero"><img className="hero-runner-static" src={glowRunner.poster} alt={__site.t("Figura corriendo, reinterpretada en luz \u00E1mbar y azul")}/><h1 className="hero-static-title" aria-label={__site.t("Conoce tu salud.")}><HeroIntro width={640} height={256} style={{ position: 'absolute', left: 'var(--gutter)', top: 'var(--hero-intro-top)', width: 'calc(var(--hero-intro-size)*4.6)', height: 'var(--hero-intro-height)', fontSize: 'var(--hero-intro-size)' }}/><AnalogType text={__site.t("salud.")} width={640} height={256} style={{ position: 'absolute', right: 'var(--gutter)', top: 'var(--hero-salud-top)', width: 'var(--hero-salud-width)', height: 'auto', aspectRatio: '5 / 2' }}/></h1><HeroKitCta/></section>)}
+ <ReportUnderstanding calm={calm} cinematic={hasArc}/>
  <RangeProofSection calm={calm}/>
  <OpeningExample calm={calm}/>
  <div id="recogida-en-casa" className="collection-after-problem">
