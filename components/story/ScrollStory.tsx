@@ -134,17 +134,13 @@ export function ScrollStory({tassoVariant = 'clean'}: {tassoVariant?: 'clean' | 
                 return;
             const p = Math.max(0, Math.min(1, (window.scrollY - size.top) / size.height));
             const f = hasArc ? 0 : runnerExitFrameAtProgress(p);
-            const covered = hasArc && p > .22;
+            const covered = hasArc && stage.current.querySelector<HTMLElement>('.runner-arc')?.dataset.arcCut === 'live';
             if (covered !== previouslyCovered) {
                 previouslyCovered = covered;
                 setArcCovered(covered);
             }
             if (hasArc) {
                 const hidden = p > .18;
-                const retract = (start: number, end: number) => (1 - Math.max(0, Math.min(1, (p - start) / (end - start)))).toFixed(3);
-                stage.current.style.setProperty('--runner-arc-knee', retract(.012, .07));
-                stage.current.style.setProperty('--runner-arc-stomach', retract(.035, .105));
-                stage.current.style.setProperty('--runner-arc-head', retract(.069, .142));
                 stage.current.querySelectorAll<HTMLElement>('.hero-kit-slot, .chapter-nav, .stage-note').forEach(el => {
                     el.inert = hidden;
                     el.style.visibility = hidden ? 'hidden' : '';
@@ -176,9 +172,11 @@ export function ScrollStory({tassoVariant = 'clean'}: {tassoVariant?: 'clean' | 
         const schedule = () => { if (!raf)
             raf = requestAnimationFrame(update); };
         window.addEventListener('scroll', schedule, { passive: true });
+        stage.current.addEventListener('eva-arc-cut', schedule);
+        const mountedStage = stage.current;
         document.addEventListener('visibilitychange', schedule);
         schedule();
-        return () => { window.removeEventListener('scroll', schedule); document.removeEventListener('visibilitychange', schedule); cancelAnimationFrame(raf); };
+        return () => { window.removeEventListener('scroll', schedule); mountedStage.removeEventListener('eva-arc-cut', schedule); document.removeEventListener('visibilitychange', schedule); cancelAnimationFrame(raf); };
     }, [size, calm, scrollDriver, hasArc]);
     useEffect(() => {
         const root = stage.current;

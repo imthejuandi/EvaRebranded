@@ -39,6 +39,7 @@ export function TrackedRunner({width,height,viewportWidth,viewportHeight,top,sal
  };
  // Save the renderer for both the decoded-video callback and the Studio clock.
  const draw=useRef<(time:number,revealSeconds:number)=>void>(()=>{});
+ const exitProgress=useRef<number|null>(null);
  useEffect(()=>{
   const root=container.current;if(!root)return;
   const entries=runnerSignals.map(key=>({key,
@@ -51,6 +52,7 @@ export function TrackedRunner({width,height,viewportWidth,viewportHeight,top,sal
   draw.current=(time,revealSeconds)=>{
    if(arrivalConfig.current.enabled&&!timed)revealSeconds=Math.max(0,revealSeconds-RUNNER_ARRIVAL_LABEL_OFFSET);
    if(signalsImmediate)revealSeconds=5;
+   if(exitProgress.current!==null) revealSeconds=(signalsSettledAt+.08)*(1-exitProgress.current);
    const sourceHead=runnerPoint(time,'head',width,height);
    const driftX=(sourceHead[0]-width*.53)*.16;
    const driftY=(sourceHead[1]-height*.2)*.12;
@@ -75,6 +77,16 @@ export function TrackedRunner({width,height,viewportWidth,viewportHeight,top,sal
   };
   if(lastTime.current!==null||signalsImmediate)draw.current(lastTime.current??0,elapsed.current);
  },[width,height,viewportWidth,viewportHeight,top,saludTop,language,mobile,fontSize,signalsImmediate,timed]);
+ useEffect(()=>{
+  const root=container.current;
+  if(!root||timed)return;
+  const reverse=(event: Event)=>{
+   exitProgress.current=(event as CustomEvent<number|null>).detail;
+   draw.current(lastTime.current??0,elapsed.current);
+  };
+  root.addEventListener('eva-runner-reverse',reverse);
+  return()=>root.removeEventListener('eva-runner-reverse',reverse);
+ },[timed]);
  useEffect(()=>{
   if(timed){draw.current(frame/fps,frame/fps);return}
   const video=container.current?.querySelector('video');if(!video)return;

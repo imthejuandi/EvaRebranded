@@ -3,7 +3,7 @@
   --arc-show:0;--arc-title:0;--arc-data:0;--arc-a:1;--arc-b:0;--arc-still:0;--arc-final:0;
   --arc-row-1:0;--arc-row-2:0;--arc-mobile-height:.76;
   position:absolute;inset:0;z-index:10;opacity:var(--arc-show);pointer-events:none;
-  background:#0b1111;color:#f3eee5;overflow:hidden;
+  background:#0b1010;color:#f3eee5;overflow:hidden;
 }
 .runner-arc-visual,.runner-arc-approach,.runner-arc-backlight,.runner-arc-visual img,.runner-arc-visual video{position:absolute;inset:0;width:100%;height:100%}
 .runner-arc-visual img,.runner-arc-visual video{display:block;object-fit:cover;object-position:left center}
@@ -46,7 +46,7 @@
   .runner-arc-visual{height:calc(var(--arc-mobile-height) * 100%);mask-image:linear-gradient(#000 0 76%,transparent 100%)}
   .runner-arc-visual img,.runner-arc-visual video{object-fit:cover;object-position:center 40%}
   .runner-arc-copy{inset:0 clamp(20px,6vw,42px);align-items:end;padding-bottom:max(8svh,env(safe-area-inset-bottom))}
-  .runner-arc-question{font-size:clamp(38px,11vw,65px);margin-bottom:clamp(45px,14svh,160px)!important;max-width:12ch}
+  .runner-arc-question{font-size:clamp(38px,11vw,65px);margin-bottom:clamp(45px,14svh,160px)!important;max-width:100%;width:100%;text-align:center;justify-self:center}
   .runner-arc-evidence{background:none}
   .runner-arc-evidence h2{font-size:clamp(25px,7.25vw,42px);margin:.32em 0 .48em}
   .runner-arc-lead{font-size:clamp(14px,3.9vw,20px)}
@@ -68,7 +68,8 @@
 .runner-arc-visual video{z-index:1}
 .runner-arc-visual .runner-arc-settle,.runner-arc-visual .runner-arc-backlight-end{z-index:2}
 .runner-arc-evidence{background:none}
-.opening-runner[data-runner-arc="true"] [data-runner-signal="knee"]{filter:opacity(var(--runner-arc-knee,1))}
-.opening-runner[data-runner-arc="true"] [data-runner-signal="stomach"]{filter:opacity(var(--runner-arc-stomach,1))}
-.opening-runner[data-runner-arc="true"] [data-runner-signal="head"]{filter:opacity(var(--runner-arc-head,1))}
 @media(max-width:720px) and (min-height:740px){.runner-arc-question{margin-bottom:clamp(66px,17svh,174px)!important}}
+/* The runner cut is exclusive: there is never a second silhouette overlay. */
+.runner-arc-approach{transform:translate(var(--arc-shift-x,0px),var(--arc-shift-y,0px)) scale(var(--arc-scale,1));transform-origin:left top}
+.runner-arc-approach>img,.runner-arc-approach>video{mask-image:linear-gradient(to right,transparent,#000 12%,#000 88%,transparent),linear-gradient(to bottom,transparent,#000 9%,#000 88%,transparent);mask-composite:intersect}
+.runner-arc-approach>.runner-arc-settle{mask-image:none}

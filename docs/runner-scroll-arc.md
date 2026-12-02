@@ -8,3 +8,5 @@ Scope: the opening runner and two evidence beats on /es and /en. No new generati
 - The hero actions, chapter navigation, report CTA and downstream sections remain in place. The individual sources stay actionable when their findings are in view.
 
 Local visual review used decoded media at 1280×720 and 390×844. A separate evaluator judged the rendered composition and typography, and recommended tightening the phone question-to-portrait gap by about 24 px without changing the crop. Emulated viewports test layout, not physical handset frame rates.
+
+Desktop continuation: marker graphics now replay their own entrance clock backwards over the actual hero loop before the first cut. The normal-speed handoff waits for a matching moment in the original running cycle; the cut is exclusive, not a runner dissolve. Native desktop media is silent 1920×1080. After owner selection of option A, mobile keeps the portrait above the copy, centers only the question, and leaves the stats left-aligned. It uses silent 720×798 clips from the same approved footage and separate mobile framing; the portrait does not resize between the question and evidence beats.
