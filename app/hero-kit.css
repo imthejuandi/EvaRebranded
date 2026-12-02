@@ -43,14 +43,34 @@
 }
 @media(max-width:700px){
  .stage,.poster,.calm-hero{--hero-intro-size:clamp(39.6px,14.4vw,75.6px);--hero-intro-top:calc(max(96px,13.5svh) - 12px);--hero-salud-width:60vw;--hero-salud-top:calc(100svh - 191px - 24vw);--hero-runner-height:clamp(48svh,calc((50svh - max(96px,13.5svh) - clamp(44px,16vw,84px)*1.08 - 16px)/.38),72svh);--hero-runner-top:calc((100svh - var(--hero-runner-height))*.5);--hero-runner-width:min(90vw,calc(var(--hero-runner-height)*.805555556));--hero-floor-shift:66px;--hero-action-top:calc(100svh - 183px + var(--hero-floor-shift))}
- .hero-kit-slot,.calm-hero .hero-start{left:var(--gutter);right:var(--gutter);top:var(--hero-action-top);bottom:auto}
+ /* The controls occupy the last two rows, including when text is enlarged. */
+ .opening-runner .stage{
+  display:grid;
+  grid-template-rows:minmax(0,1fr) auto auto;
+  row-gap:.5rem;
+  padding-bottom:max(.5rem,env(safe-area-inset-bottom,0px));
+ }
+ .opening-runner .hero-kit-slot,.opening-runner .chapter-nav{
+  position:relative;
+  inset:auto;
+  margin-inline:var(--gutter);
+  width:auto;
+ }
+ .opening-runner .hero-kit-slot{grid-row:2}
+ .opening-runner .chapter-nav{grid-row:3}
+ .opening-runner .chapter-nav button{top:0}
+ .calm-hero .hero-start{
+  inset:auto var(--gutter) max(1.5rem,calc(env(safe-area-inset-bottom,0px) + .5rem));
+  width:auto;
+ }
  .hero-start{display:grid;grid-template-columns:minmax(0,1fr) minmax(11.25rem,1.4fr);align-items:stretch;gap:.5rem;width:100%}
  .hero-kit-cta,.hero-kit-secondary{width:100%;padding-inline:.5rem}
  .opening-runner .stage-note{top:calc(var(--hero-action-top) - 56px);bottom:auto;left:var(--gutter);right:auto}
  .hero-static-support{display:none}
 }
 @media(max-width:350px){
- .hero-kit-slot,.calm-hero .hero-start{left:1rem;right:1rem}
+ .opening-runner .hero-kit-slot{margin-inline:1rem}
+ .calm-hero .hero-start{inset-inline:1rem}
  .hero-start{grid-template-columns:minmax(0,1fr) 10.875rem;max-width:calc(100vw - 2rem)}
  .hero-kit-cta,.hero-kit-secondary{padding-inline:.3125rem}
 }
