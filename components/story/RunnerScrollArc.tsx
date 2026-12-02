@@ -26,6 +26,7 @@ export function RunnerScrollArc() {
   const b = useRef<HTMLVideoElement>(null);
   const report = useRef<HTMLDivElement>(null);
   const [format, setFormat] = useState<'desktop' | 'mobile' | null>(null);
+  const [loadedMedia, setLoadedMedia] = useState<{format: string; approach?: string; light?: string} | null>(null);
   useEffect(() => {
     const breakpoint = matchMedia('(max-width: 720px)');
     const update = () => setFormat(breakpoint.matches ? 'mobile' : 'desktop');
@@ -33,6 +34,33 @@ export function RunnerScrollArc() {
     breakpoint.addEventListener('change', update);
     return () => breakpoint.removeEventListener('change', update);
   }, []);
+  useEffect(() => {
+    if (!format) return;
+    const controller = new AbortController();
+    const objectUrls: string[] = [];
+    // Some static deployments respond to byte ranges with the whole response.
+    // Load each short silent asset once and give the decoder a genuinely seekable local URL.
+    const media = async (clip: 'approach' | 'light') => {
+      try {
+        const result = await fetch(`${base}/${clip}-${format}.mp4`, {signal: controller.signal});
+        if (!result.ok) throw new Error('Runner track unavailable');
+        const bytes = await result.blob();
+        if (controller.signal.aborted) return;
+        const url = URL.createObjectURL(bytes);
+        objectUrls.push(url);
+        setLoadedMedia(previous => ({...(previous?.format === format ? previous : {format}), [clip]: url}));
+      } catch {
+        // Posters remain available on a blocked connection. Never hold the user in the pin.
+      }
+    };
+    void media('approach').then(() => {
+      if (!controller.signal.aborted) void media('light');
+    });
+    return () => {
+      controller.abort();
+      objectUrls.forEach(url => URL.revokeObjectURL(url));
+    };
+  }, [format]);
   useEffect(() => {
     if (!format || !layer.current || !a.current || !b.current || !report.current) return;
     const el = layer.current, approach = a.current, light = b.current, evidence = report.current;
@@ -64,7 +92,7 @@ export function RunnerScrollArc() {
     };
     const syncCut = (p: number) => {
       if (p <= .24) {setCut(false);return;}
-      if (cut) return;
+      if (cut || (approach.readyState < 2 && p < .82)) return;
       // Optional pause/reduced media fallbacks are allowed to reach the article.
       const native=stage.querySelector<HTMLVideoElement>('[data-tracked-runner] video');
       if (p>=.68) {
@@ -187,12 +215,12 @@ export function RunnerScrollArc() {
     <div className="runner-arc-visual" aria-hidden="true">
       <div className="runner-arc-approach">
         <img alt="" src={file('entry')}/>
-        <video ref={a} src={file('approach', 'mp4')} preload="auto" muted playsInline disablePictureInPicture disableRemotePlayback/>
+        <video ref={a} src={loadedMedia?.format === format ? loadedMedia?.approach : undefined} preload="auto" muted playsInline disablePictureInPicture disableRemotePlayback/>
         <img className="runner-arc-settle" alt="" src={file('portrait')}/>
       </div>
       <div className="runner-arc-backlight">
         <img alt="" src={file('portrait')}/>
-        <video ref={b} src={file('light', 'mp4')} preload="auto" muted playsInline disablePictureInPicture disableRemotePlayback/>
+        <video ref={b} src={loadedMedia?.format === format ? loadedMedia?.light : undefined} preload="auto" muted playsInline disablePictureInPicture disableRemotePlayback/>
         <img className="runner-arc-backlight-end" alt="" src={file('backlight')}/>
       </div>
     </div>
