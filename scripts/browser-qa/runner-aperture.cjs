@@ -140,7 +140,7 @@ async function check(browser, mobile, blocked) {
   const cdp = await page.context().newCDPSession(page), errors = [], requests = new Set();
   page.on('pageerror', e => errors.push(e.message));
   try {
-    if (blocked) await page.route(/\/light(?:-reverse)?-60-(?:mobile|desktop)\.mp4(?:\?|$)/, r => {
+    if (blocked) await page.route(/\/light(?:-reverse)?-60(?:-rounded)?-(?:mobile|desktop)\.mp4(?:\?|$)/, r => {
       requests.add(new URL(r.request().url()).pathname);
       return r.fulfill({status: 404, body: ''});
     });
