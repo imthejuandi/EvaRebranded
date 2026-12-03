@@ -1,23 +1,34 @@
 {
   "latest_unified_landing": {
     "date": "2026-12-03",
-    "native_review_version": 86,
-    "sites_deployment": "appgdep_6b116320090c8191ae469a1b9889c865",
+    "native_review_version": 89,
+    "sites_deployment": "appgdep_6b116f11c9508191b472e486c187d86d",
     "sites_url": "https://eva-content-review.jdlagop.chatgpt.site",
     "vercel_project": "eva-rebranded",
     "vercel_url": "https://eva-rebranded.vercel.app",
-    "vercel_deployment": "dpl_9EirXghyS5VeBwoh7QxiG6eUp7xz",
+    "vercel_deployment": "dpl_8iYiFiZQvoEBYKkLc5HL2uE4Ld3j",
     "vercel_status": "READY",
     "section_boundary": "Current runner opening and report introduction, followed by the private Alex review v9 from #otra-lectura through the end of the footer.",
     "lower_page_origin": "fada0496dd1a206e3d862ca5d6364558661a1da7",
     "github_review": "https://github.com/imthejuandi/EvaRebranded/pull/3",
-    "github_ui_commit": "7291c1dd597d2691ada63cc577bc7397250f8f7f",
-    "sites_ui_commit": "2134f6a50bb2ba2ec81495b85cf6e39dfd4620ad",
+    "github_ui_commit": "a0ccd1679a9c205d66d7ffac4a2ef5ea4064256d",
+    "sites_ui_commit": "0670f0d2c53aa2ebec859aeb1f135547b3d95f89",
     "scope": "The unified landing includes the runner opening and report introduction, followed by Alex review v9 from #otra-lectura through the footer. The second opening text once again uses its original animated backlight shot.",
     "verification": "Matched server markup and linked resources in both languages. Verified the 0.9/1.0/2.9/3.0 mg/L boundaries, accessible range controls, Alex settings, manual trend views, Tasso, kit, results and footer. Browser tests used emulated mobile and desktop Chromium.",
     "launch": "The Vercel redesign project is separate from eva-health. The live customer domain and its real account, upload and purchase flows require a deliberate production integration and cutover.",
-    "runner_opening": "Native browser return-to-top resets immediately to the live hero and clears queued camera, reverse and biomarker work. Captured upward scroll gestures retain reverse playback. Camera and backlight tracks run at 1.2 speed, including genuine-frame fallbacks. Entry registration uses the native image cover scale and measured center, with actual incoming media dimensions. The matched backlight film remains restored for the second text.",
-    "runner_verification": "TypeScript, production build and 12 player tests passed. Six browser top-jump cases covered question, approach, backlight, active reverse, lower-page instant and smooth returns, with no reverse starts or subsequent scroll pullback. Fresh downward replay and intentional upward-touch reversal passed. Actual entry source anchors aligned within 0.04 CSS pixels in tested phone/desktop layouts. Native and blocked backlight paths passed both directions at 1.2. Published Vercel phone top-jump, smooth lower-page return and desktop backlight checks passed. Browser emulation does not establish physical iPhone status-bar behavior."
+    "runner_opening": "The blurred-runner preroll, release and camera approach share a continuous source clock and registered stride. Prepared frame cells advance while the hidden HD decoder warms, then yield only to a matching presented HD frame. Same-origin Worker decoding keeps pixel preparation off the main animation thread; bounded caches retain the displayed sheet and prefetch the next sheet after a successful draw. Native browser return-to-top still resets immediately, captured upward gestures still reverse, and camera/backlight remain at 1.2 speed. The original backlight shot, mobile crop, shared silhouette, lower-page content and copy remain intact.",
+    "runner_verification": "Audited every source frame in the 275-frame camera shot and all gated preroll/release frames. Independently reviewed 162 adjacent captured mobile/desktop frame pairs. Twenty runner regression tests, TypeScript and production builds passed. Delayed-sheet testing with native footage unavailable completed without backward source frames or repeated boundary fetches. Six native top-jump cases and four native/blocked mobile/desktop backlight runs passed. Final solo live Vercel and Sites checks reached the question, loaded the decoder Worker successfully and made zero main-thread createImageBitmap calls. Vercel used matching HD takeover; Sites exercised the genuine-frame fallback. The Sites analyzer labels the final hidden-video handoff as frame zero, while the completed portrait is held on the opaque canvas. This is not a visible frame-zero replay. Software Chromium retained variable renderer/GC cadence, including isolated 83 ms Vercel canvas pose dwell and a longer Sites startup hold. These checks do not establish perfectly even 60 fps or physical iPhone/macOS performance.",
+    "runner_frame_audit": {
+      "source_camera_frames": 275,
+      "independently_reviewed_adjacent_capture_pairs": 162,
+      "runner_tests": 20,
+      "source_rate_fps": 60,
+      "playback_rate": 1.2,
+      "local_delayed_boundary_trace": "/tmp/eva87-boundary-final-warm/trace.json",
+      "published_vercel_trace": "/tmp/eva87-final-vercel-warm/trace.json",
+      "published_sites_trace": "/tmp/eva87-final-sites-warm/trace.json",
+      "evidence_scope": "Trace paths belong to the current Cloud workspace. Future sessions should rerun the tracked test scripts when temporary traces are unavailable. Later documentation commits are not new UI deployments."
+    }
   },
   "latest_runner_aperture_publication": {
     "date": "2026-12-03",
