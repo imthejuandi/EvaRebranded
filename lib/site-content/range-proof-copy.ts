@@ -1,43 +1,46 @@
+import {alexExampleOptimalUpper} from './alex-story-copy';
+
 /** A separate teaching example; Alex’s result and history remain unchanged. */
 export const rangeProofExample = {
   value: 2.9,
   axisMin: 0,
   axisMax: 5,
-  lowerRiskUpper: 1,
+  evaOptimalUpper: alexExampleOptimalUpper,
   unit: 'mg/L',
   labUpper: 3,
 } as const;
 
-/** Published lab reference and the AHA relative-risk category. */
+/** Published lab reference and EVA’s preventive target in this fictional example. */
 export const rangeProofCopy = {
   en: {
     kicker: 'A DIFFERENT QUESTION',
     heading: ['There’s more', 'to “normal.”'],
-    lead: 'A lab reference and an hs-CRP risk category answer different questions.',
+    lead: 'The same number can be within a lab’s reference range and above EVA’s preventive target.',
     markerLabel: 'Inflammation signal',
     exampleLabel: 'Fictional example',
-    unchangedLabel: 'One result. Two ranges.',
+    rangeIntro: {before: 'The lab range tells you whether your result is within what’s typical. ', emphasis: 'But typical doesn’t mean optimal.', after: ' EVA’s range shows how that same result compares with our preventive target.'},
+    controlLabel: 'Sample hs-CRP result',
+    controlHint: 'Drag the marker to try another result.',
     lab: {
       label: 'Lab’s reference range',
-      threshold: '<3 mg/L',
-      interpretation: 'Within reference.',
+      within: 'Within the lab range.',
+      above: 'Above the lab range.',
       detail: 'This example uses The Valley Hospital’s published hs-CRP reference below 3 mg/L. Laboratory limits may differ.',
     },
-    lowerRisk: {
-      label: 'Lower relative heart risk',
-      threshold: '<1 mg/L',
-      interpretation: 'Outside this category.',
-      detail: 'The AHA describes relative cardiovascular-risk categories based on hs-CRP: lower below 1 mg/L, average from 1 to 3 mg/L, and higher above 3 mg/L. These categories do not determine your overall risk or set a treatment target.',
+    eva: {
+      label: 'EVA optimal range',
+      within: 'Within EVA’s optimal range.',
+      above: 'Above EVA’s optimal range.',
+      detail: 'EVA uses this target to guide preventive follow-up in the example. It does not diagnose a condition or measure your overall cardiovascular risk.',
     },
-    categoryNote: 'hs-CRP category, not your overall risk.',
     qualifier: 'Lab limits vary. Not a diagnosis.',
     detailsLabel: 'Sources and context',
     context: 'Illness, infection or injury can raise hs-CRP. A single measurement does not establish whether an elevation persists.',
     sourceLabel: 'THE EVIDENCE',
     sources: [
+      {label: 'Reading lab ranges: MedlinePlus', href: 'https://medlineplus.gov/lab-tests/how-to-understand-your-lab-results/'},
       {label: 'Lab reference: Valley Hospital', href: 'https://valleyhealth.testcatalog.org/show/CRPHS-1'},
-      {label: 'hs-CRP categories: AHA', href: 'https://professional.heart.org/en/-/media/PHD-Files/Education/hsCRP-Toolkit-for-Professionals.pdf?sc_lang=en'},
-      {label: 'Prospective evidence: ERFC', href: 'https://pubmed.ncbi.nlm.nih.gov/20031199/'},
+      {label: 'Research on CRP and cardiovascular risk: ERFC', href: 'https://pubmed.ncbi.nlm.nih.gov/20031199/'},
     ],
     primary: 'Interpret your labs',
     primarySubtitle: 'Upload for free',
@@ -46,31 +49,32 @@ export const rangeProofCopy = {
   es: {
     kicker: 'UNA MIRADA A LA PREVENCIÓN',
     heading: ['«Normal»', 'no lo cuenta todo.'],
-    lead: 'Una referencia de laboratorio y una categoría de riesgo según la hs-CRP responden a preguntas distintas.',
+    lead: 'El mismo valor puede estar dentro de la referencia del laboratorio y por encima del objetivo preventivo de EVA.',
     markerLabel: 'Señal de inflamación',
     exampleLabel: 'Ejemplo ficticio',
-    unchangedLabel: 'Un resultado. Dos rangos.',
+    rangeIntro: {before: 'El rango del laboratorio te dice si tu resultado entra dentro de lo habitual. ', emphasis: 'Pero habitual no significa óptimo.', after: ' El rango de EVA te muestra cómo se compara ese mismo resultado con nuestro objetivo preventivo.'},
+    controlLabel: 'Resultado de ejemplo de hs-CRP',
+    controlHint: 'Mueve el marcador para probar otro resultado.',
     lab: {
       label: 'Rango de referencia del laboratorio',
-      threshold: '<3 mg/L',
-      interpretation: 'Dentro de la referencia.',
+      within: 'Dentro del rango del laboratorio.',
+      above: 'Por encima del rango del laboratorio.',
       detail: 'Este ejemplo usa la referencia publicada de hs-CRP de The Valley Hospital, inferior a 3 mg/L. Los límites pueden variar entre laboratorios.',
     },
-    lowerRisk: {
-      label: 'Menor riesgo cardiovascular relativo',
-      threshold: '<1 mg/L',
-      interpretation: 'Fuera de esta categoría.',
-      detail: 'La AHA describe categorías de riesgo cardiovascular relativo según la hs-CRP: menor por debajo de 1 mg/L, medio de 1 a 3 mg/L y mayor por encima de 3 mg/L. Estas categorías no determinan tu riesgo global ni fijan un objetivo de tratamiento.',
+    eva: {
+      label: 'Rango óptimo de EVA',
+      within: 'Dentro del rango óptimo de EVA.',
+      above: 'Por encima del rango óptimo de EVA.',
+      detail: 'EVA usa este objetivo para orientar el seguimiento preventivo en el ejemplo. No diagnostica una enfermedad ni mide tu riesgo cardiovascular global.',
     },
-    categoryNote: 'Categoría según hs-CRP; no indica tu riesgo global.',
     qualifier: 'Los límites varían entre laboratorios. No es un diagnóstico.',
     detailsLabel: 'Fuentes y contexto',
     context: 'Una enfermedad, una infección o una lesión pueden elevar la hs-CRP. Una medición aislada no permite saber si la elevación persiste.',
     sourceLabel: 'LA EVIDENCIA',
     sources: [
+      {label: 'Cómo leer rangos de laboratorio: MedlinePlus', href: 'https://medlineplus.gov/spanish/pruebas-de-laboratorio/como-entender-sus-resultados-de-pruebas-de-laboratorio/'},
       {label: 'Referencia del laboratorio: Valley Hospital', href: 'https://valleyhealth.testcatalog.org/show/CRPHS-1'},
-      {label: 'Categorías de hs-CRP: AHA', href: 'https://professional.heart.org/en/-/media/PHD-Files/Education/hsCRP-Toolkit-for-Professionals.pdf?sc_lang=en'},
-      {label: 'Evidencia prospectiva: ERFC', href: 'https://pubmed.ncbi.nlm.nih.gov/20031199/'},
+      {label: 'Investigación sobre PCR y riesgo cardiovascular: ERFC', href: 'https://pubmed.ncbi.nlm.nih.gov/20031199/'},
     ],
     primary: 'Interpreta tus analíticas',
     primarySubtitle: 'Súbelas gratis',
