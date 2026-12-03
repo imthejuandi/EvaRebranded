@@ -4,6 +4,7 @@ import {useEffect, useRef, useState} from 'react';
 import {useSiteLanguage} from '@/components/site/SiteLanguage';
 import {reportUnderstanding} from '@/lib/site-content/report-understanding';
 import {drawEntryAperture} from './runner-entry-aperture';
+import {runnerForegroundOpacity,runnerQuestionReading,runnerQuestionReturn,RUNNER_QUESTION_REVEAL_MS} from './runner-reading-clock';
 import {createRunnerFocusFrames} from './runner-focus-frames';
 import {createRunnerBacklight} from './runner-backlight';
 import {signalTravelMs} from './runner-signal-clock';
@@ -94,16 +95,17 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
     let leadSeconds = 0, leadStart = 0, leadReturnStart = 0, leadReturnFrom = 0;
 
     const masthead=inputSurface.querySelector<HTMLElement>(':scope > .masthead');
-    let raf = 0, last = -1, lastAccessible = false, lastQuestion = false;
+    let raf = 0, last = -1, lastReading = -1, lastAccessible = false, lastQuestion = false;
     let missedA = false, missedB = false, cut = false, nativeCb = 0, cutAt = .26;
     let prevExit = -1, triggerAt = 0;
     let desired: 0|1|2 = 0, stageInView = true, leftEarly = false;
     let returningToRun=false, rearmAfter=0, signalReturnAt=0;
     let internalTopScroll = false;
-    let questionAt = 0, evidenceAt = 0, wheelAt = -Infinity, wheelStart = 0, wheelAccum = 0;
+    let questionAt = 0, readingAt = 0, evidenceAt = 0, wheelAt = -Infinity, wheelStart = 0, wheelAccum = 0;
     let touch: {x:number;y:number;started:number;used:boolean;captured:boolean} | null = null;
     let lastInput = 0, visualScroll = 0;
     let nativeState: RunnerTriggerState = {phase:'hero',progress:0};
+    let presentedReading=runnerQuestionReading(-1), reverseReading=presentedReading;
     let framePlayer: ReturnType<typeof createRunnerVideoScrubber> | undefined;
     let trigger: ReturnType<typeof createRunnerTriggerPlayer> | undefined;
     // In these phases the original narrow running source matches the incoming stride.
@@ -151,9 +153,8 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
       el.style.setProperty('--arc-still','1');
       mobileFocus.hide();
     };
-    const paintFocus=(seconds:number,apertureSeconds=seconds)=>{
-      const opacity=1-step(seconds,0,.75);
-      el.style.setProperty('--run-aperture',String(1-step(apertureSeconds,0,.292)));
+    const paintForeground=(signalExit:number)=>{
+      const opacity=runnerForegroundOpacity(signalExit);
       if(opacity===focusOpacity)return;
       stage.style.setProperty('--run-foreground',String(opacity));
       if((opacity===0)!==(focusOpacity===0)){
@@ -168,12 +169,10 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
       if (leadTrail.current) leadTrail.current.style.opacity = String(.62 * strength);
     };
     const paintLead = (seconds:number, cameraSeconds=0) => {
-      if (!mobileFocus) {paintFocus(cameraSeconds);return;}
+      el.style.setProperty('--run-aperture',String(1-step(cameraSeconds,0,.292)));
+      if (!mobileFocus) return;
       const strength = (1 - Math.exp(-2.6 * (seconds + cameraSeconds / RUNNER_APPROACH_PLAYBACK_RATE))) * (1 - step(cameraSeconds,0,.58));
       optics(strength);
-      // Waiting for a natural stride never fades the title early. Type and
-      // actions leave only when the actual clear-shot source starts advancing.
-      paintFocus(cameraSeconds,cameraSeconds);
     };
     const returnLead = (now:number) => {
       if (!mobileFocus || !leadSeconds) return false;
@@ -236,6 +235,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
       schedule();
     };
     const signalAt = (amount:number) => {
+      if(mode==='trigger')paintForeground(amount);
       if (amount===prevExit || (amount!==1 && Math.abs(amount-prevExit)<.0001)) return;
       const target = stage.querySelector('[data-tracked-runner]');
       if (!target) return;
@@ -265,8 +265,9 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
       const native=stage.querySelector<HTMLVideoElement>('[data-tracked-runner] video');
       if (nativeCb) native?.cancelVideoFrameCallback?.(nativeCb);
       nativeCb=0;
+      presentedReading=reverseReading=runnerQuestionReading(-1);
       returningToRun=false;
-      rearmAfter=signalReturnAt=triggerAt=questionAt=evidenceAt=0;
+      rearmAfter=signalReturnAt=triggerAt=questionAt=readingAt=evidenceAt=0;
       leadSeconds=leadStart=leadReturnStart=leadReturnFrom=0;
       returnStart=returnAmount=waitingSince=closingShutterAt=0;
       desired=0;
@@ -290,7 +291,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
       set('--arc-show',0);
       el.dataset.arcBeat='hero';
       el.dataset.arcProgress='0';
-      last=-1;
+      last=lastReading=-1;
       if (native?.paused) void native.play().catch(()=>{});
     };
     const onScroll = () => {
@@ -599,7 +600,12 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
       const first = arc?.approach??clamp((p - cutAt) / Math.max(.2,.89 - cutAt));
       const second = arc?.light??clamp((p - 1.04) / .77);
       const direction=nativeState.direction??'forward';
-      if (Math.abs(p - last) > .00005 || (el.dataset.paintedCut==='true')!==showCut || (mode==='trigger'&&el.dataset.arcDirection!==direction)) {
+      const reading = mode==='trigger' && nativeState.phase==='approach' && direction==='reverse'
+        ? runnerQuestionReturn(p,reverseReading)
+        : runnerQuestionReading(nativeState.phase==='question' ? performance.now()-readingAt
+          : nativeState.phase==='backlight'||nativeState.phase==='evidence' ? RUNNER_QUESTION_REVEAL_MS : -1);
+      if(mode==='trigger' && nativeState.phase==='question' && reading.progress<1)schedule();
+      if (Math.abs(p - last) > .00005 || (el.dataset.paintedCut==='true')!==showCut || (mode==='trigger'&&(el.dataset.arcDirection!==direction||reading.progress!==lastReading))) {
         // Selecting a decoder and revealing its camera surface is one paint.
         if(mode==='trigger'){
           el.dataset.arcDirection=direction;
@@ -612,9 +618,10 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
         // Hold the camera at the question. Only stacked mobile copy needs
         // the lower portrait edge to recede as the evidence appears.
         const mobileBase = Math.min(layout.h <= 660 ? .47 : 1, .76 - .26 * step(p, .20, .87));
-        const firstWords = step(p, .715, .823);
-        const readingFade = step(p, .715, .762);
-        const planeHeight = mobileQuestion ? 1 + (layout.pictureRatio - 1) * firstWords : mobileBase;
+        const readingFade = mode==='trigger' ? reading.first : step(p,.715,.762);
+        // The camera is registered to its final portrait projection from the
+        // start. Caption arrival can shade the picture, never resize it.
+        const planeHeight = mobileQuestion ? layout.pictureRatio : mobileBase;
         geometry(p, planeHeight);
         if (mode === 'trigger' && format === 'desktop') {
           // In the held portrait, the nose is about 0.73 frame heights from the left edge.
@@ -643,9 +650,9 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
           // The clip and still share this matte so the freeze cannot remove a shadow in one frame.
           set('--arc-edge-clear',step(p,.57,.82));
           set('--arc-title',1-step(p,1.10,1.30));
-          set('--arc-title-first',step(p,.715,.823));
-          set('--arc-title-second',step(p,.741,.855));
-          set('--arc-title-em',step(p,.772,.881));
+          set('--arc-title-first',reading.first);
+          set('--arc-title-second',reading.second);
+          set('--arc-title-em',reading.emphasis);
         } else set('--arc-title', step(p, .64, .88) * (1 - step(p, 1.12, 1.36)));
         set('--arc-data', step(p, mode==='trigger'?1.31:1.24, 1.55));
         set('--arc-a', mode === 'trigger' || p < 1.04 ? 1 : 0);
@@ -660,7 +667,8 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
         set('--arc-mobile-height', planeHeight);
         set('--arc-row-1', step(p, 1.38, 1.60));
         set('--arc-row-2', step(p, 1.49, 1.75));
-        const showEvidence = p >= 1.44, showQuestion = p >= .76 && p < (mode==='trigger'?1.30:1.36);
+        const showEvidence = p >= 1.44, showQuestion = mode==='trigger'
+          ? reading.first>.01 && p<1.30 : p>=.76&&p<1.36;
         if (showEvidence !== lastAccessible) {
           evidence.inert = !showEvidence;
           evidence.setAttribute('aria-hidden', String(!showEvidence));
@@ -673,7 +681,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
         el.dataset.arcBeat = p >= 1.8 ? 'evidence' : p > 1.04 ? 'backlight' : p >= .89 ? 'question' : p > .04 ? 'approach' : 'hero';
         el.dataset.arcProgress = p.toFixed(3);
         el.dataset.arcInput = lastInput.toFixed(3);
-        last = p;
+        last = p;lastReading=reading.progress;presentedReading=reading;
       }
       // Separate native H.264 tracks: short GOPs, bounded seeks, one update per
       // browser paint. While an old seek is pending, remember only the latest scroll.
@@ -702,13 +710,19 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
 
     if(mode==='trigger') {
       trigger=createRunnerTriggerPlayer(approach,state=>{
+        if(state.phase==='approach'&&state.direction==='reverse'&&nativeState.direction!=='reverse')reverseReading=presentedReading;
         if (backlight && !warmedBacklight && (state.phase==='question' || (state.phase==='approach' && state.progress>.62))) {
           warmedBacklight=true;
           backlight.warm();
         }
         if (backlight && (state.phase==='question' || state.phase==='hero') &&
           (nativeState.phase==='backlight' || nativeState.phase==='evidence')) backlight.reset();
-        if(state.phase==='question'&&nativeState.phase!=='question')questionAt=performance.now();
+        if(state.phase==='question'&&nativeState.phase!=='question'){
+          questionAt=performance.now();
+          // A lighting return restores the already-read question. The first
+          // arrival waits for this genuinely presented endpoint before reading.
+          readingAt=nativeState.phase==='backlight'?questionAt-RUNNER_QUESTION_REVEAL_MS:questionAt;
+        }
         if(state.phase==='evidence'&&nativeState.phase!=='evidence')evidenceAt=performance.now();
         if(returningToRun&&state.phase==='hero'){
           returningToRun=false;rearmAfter=performance.now();triggerAt=0;questionAt=0;desired=0;
