@@ -43,7 +43,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
   const entryPlate = useRef<HTMLCanvasElement>(null);
   const focusFrames = useRef<HTMLCanvasElement>(null);
   const leadTrail = useRef<HTMLDivElement>(null);
-  const leadKernel = useRef<SVGFEConvolveMatrixElement>(null);
+  const stalledCover = useRef<HTMLDivElement>(null);
   const canvas = useRef<HTMLCanvasElement>(null);
   const report = useRef<HTMLDivElement>(null);
   const controls = useRef<HTMLDivElement>(null);
@@ -81,8 +81,8 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
     let staticTransfer = false;
     let nativeFigure = stage.querySelector<HTMLElement>('[data-tracked-runner]');
     const gateFrames = [3,111,207];
-    let gateRun: {index:number;offset:number;start:number} | null = null;
-    let activeGate = -1, lastNativeSample = -1, lastNativeAt = 0;
+    let gateRun: {index:number;offset:number;start:number;backFrom?:number;backAt?:number} | null = null;
+    let activeGate = -1, lastNativeSample = -1, lastNativeAt = 0, closingShutterAt = 0;
     let leadSeconds = 0, leadStart = 0, leadReturnStart = 0, leadReturnFrom = 0;
     let lastOptics = '';
 
@@ -166,12 +166,6 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
         node.style.transform = transform;
       }
       if (leadTrail.current) leadTrail.current.style.opacity = String(.62 * strength);
-      // The kernel sums to one, so sharpening preserves the studio ink.
-      const k = Math.round(strength * 12) / 40;
-      if (leadKernel.current) leadKernel.current.setAttribute('kernelMatrix', [0,-k,0,-k,1+4*k,-k,0,-k,0].join(' '));
-      const filter = k ? 'url(#eva-runner-camera-focus)' : '';
-      if (nativeFigure) nativeFigure.style.filter = filter;
-      if (visual) visual.style.filter = filter;
     };
     const paintLead = (seconds:number, cameraSeconds=0) => {
       if (!mobileFocus) {paintFocus(cameraSeconds);return;}
@@ -294,6 +288,17 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
         if (mobileFocus) {
           // Start the lens, typography and reflection immediately. Keep the same
           // moving figure until one of its actual strides registers with the HD shot.
+          if (closingShutterAt) {
+            if (now-closingShutterAt>=110) {
+              closingShutterAt=0;
+              takePose(native?.currentTime ?? 0);
+              if (stalledCover.current) {
+                stalledCover.current.style.opacity='0';
+                stalledCover.current.animate?.([{opacity:1},{opacity:0}],{duration:125});
+              }
+            }
+            return;
+          }
           if (!native || native.paused || native.error || native.readyState < 2) {
             takePose(native?.currentTime ?? 0);return;
           }
@@ -312,9 +317,6 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
                 activeGate=i;
                 gateRun={index:i,offset,start:performance.now()};
                 takePose(time);
-                // Restore this exact gate behind the camera so its matching return
-                // can resume the original live figure without an offset in the gait.
-                if (remaining) try { native.currentTime = gateFrames[i]/60; } catch {}
                 return;
               }
               if (remaining<=1) {takePose(time);return;}
@@ -323,12 +325,19 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
           if (typeof native.requestVideoFrameCallback === 'function') {
             if (!nativeCb) nativeCb=native.requestVideoFrameCallback((_,meta)=>{
               nativeCb=0;
-              if (triggerAt && scrollY>=layout.top+2 && !cut) inspect(meta.mediaTime);
+              if (triggerAt && scrollY>=layout.top+2 && !cut && !closingShutterAt) inspect(meta.mediaTime);
               schedule();
             });
           } else inspect(native.currentTime);
-          // A decoder can claim to be playing without presenting another image.
-          if (!cut && now-lastNativeAt>.30*1000) takePose(native.currentTime);
+          // Some decoders stop presenting, or skip every usable gait window.
+          // Exit through ink in that exceptional case; never cut between opposite strides.
+          if (!cut && (now-lastNativeAt>300 || leadSeconds>2.25)) {
+            closingShutterAt=now;
+            if (stalledCover.current) {
+              stalledCover.current.style.opacity='1';
+              stalledCover.current.animate?.([{opacity:0},{opacity:1}],{duration:100});
+            }
+          }
           return;
         }
         if(!native||native.paused||native.error||wait>=140){takePose(native?.currentTime??0,true);return;}
@@ -453,6 +462,8 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
           else {signalReturnAt=0;signalAt(-1);}
         } else if(offset<2){
           triggerAt=0;waitingSince=0;desired=0;questionAt=0;
+          closingShutterAt=0;
+          if (stalledCover.current) stalledCover.current.style.opacity='0';
           restoreStride();setCut(false);
           if (returnLead(now)) {schedule();return;}
           leadStart=0;leadReturnStart=0;
@@ -478,17 +489,29 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
             signalAt(1);
             if (gateRun && mobileFocus) {
               const frame=gateRun.offset+Math.floor((now-gateRun.start)*.06);
-              if (frame<10) {
+              if (gateRun.backAt !== undefined && gateRun.backFrom !== undefined) {
+                const previous=gateRun.backFrom-Math.floor((now-gateRun.backAt)*.06);
+                mobileFocus.gate(gateRun.index,Math.max(gateRun.offset,previous));
+                if (previous<=gateRun.offset) {
+                  gateRun=null;activeGate=-1;triggerAt=0;desired=0;
+                  setCut(false);
+                  window.scrollTo({top:layout.top,behavior:'instant'});
+                }
+                schedule();
+              } else if (frame<10) {
                 mobileFocus.gate(gateRun.index,Math.max(gateRun.offset,frame));
                 leadSeconds=(now-leadStart)/1000;
                 paintLead(leadSeconds);
                 schedule();
               } else {
                 mobileFocus.gate(gateRun.index,10);
+                const native=stage.querySelector<HTMLVideoElement>('[data-tracked-runner] video');
+                // A full return resumes the original loop at the matching gate.
+                if (native && gateRun.offset<10) try { native.currentTime=gateFrames[gateRun.index]/60; } catch {}
                 gateRun=null;
               }
             }
-            if (!gateRun) trigger?.update(desired || 1, onStage&&stageInView);
+            if (cut && !gateRun) trigger?.update(desired || 1, onStage&&stageInView);
             el.dataset.arcIntent=String(desired);
           }
         }
@@ -692,6 +715,14 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
         if(amount>0&&began>rearmAfter&&!signalReturnAt){
           rearmAfter=0;delete el.dataset.arcReturned;
         }else return;
+      }
+      if (amount<0 && gateRun) {
+        const now=performance.now();
+        if (gateRun.backAt===undefined) {
+          gateRun.backFrom=Math.min(10,gateRun.offset+Math.floor((now-gateRun.start)*.06));
+          gateRun.backAt=now;
+        }
+        schedule();return;
       }
       if(amount>0 && nativeState.phase==='hero' && !cut && !triggerAt){
         if(scrollY-layout.top<12)window.scrollTo({top:layout.top+12,behavior:'instant'});
@@ -902,11 +933,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
     </div>
   </div>
   {mobileTrigger && <>
-    <svg aria-hidden="true" width="0" height="0" style={{position:'absolute',pointerEvents:'none'}}>
-      <filter id="eva-runner-camera-focus" colorInterpolationFilters="sRGB">
-        <feConvolveMatrix ref={leadKernel} order="3" kernelMatrix="0 0 0 0 1 0 0 0 0" preserveAlpha="true"/>
-      </filter>
-    </svg>
+    <div ref={stalledCover} aria-hidden="true" style={{position:'absolute',inset:0,zIndex:10,pointerEvents:'none',opacity:0,background:'var(--runner-field,#0b1010)'}}/>
     <div ref={leadTrail} aria-hidden="true" style={{position:'absolute',inset:0,zIndex:10,pointerEvents:'none',opacity:0,
       background:'var(--runner-field,#0b1010)',maskImage:'radial-gradient(ellipse 35% 32% at 17% 40%,#000 5%,transparent 100%)'}}/>
   </>}
