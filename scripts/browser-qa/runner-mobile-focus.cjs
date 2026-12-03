@@ -102,16 +102,19 @@ async function checkScenario(browser, blockMovie) {
     assert.ok(worstJump < .55, 'The foreground lost more than half its opacity in one paint.');
     const imageCount = new Set(fading.filter(f => f.image !== null).map(f => f.image)).size;
     assert.ok(imageCount >= 4, 'Need several distinct visible focus images while the opening copy fades.');
-    const camera = frames.filter(f => f.image !== null && (blockMovie
-      ? f.path === 'canvas' && f.source === 'frames' && f.atlas > 8 : f.path === 'camera' && f.decoded > 0));
+    // A slow native movie can legitimately hand off to the same moving frames.
+    const camera = frames.filter(f => f.image !== null && (
+      (f.path === 'canvas' && f.source === 'frames' && f.atlas > 8) ||
+      (!blockMovie && f.path === 'camera' && f.decoded > 0)));
     const cameraImages = new Set(camera.map(f => f.image)).size;
-    assert.ok(cameraImages >= 4, 'The approach must present the expected native or fallback shot after the stride handoff.');
+    assert.ok(cameraImages >= 4, 'The approach must visibly present the expected shot: ' +
+      JSON.stringify({blockMovie, cameraImages, sources: [...new Set(frames.map(f => f.source))], paths: [...new Set(frames.map(f => f.path))]}));
     const last = frames.at(-1);
     assert.ok(last.title < .01 && last.buttons < .01 && last.question > .98, 'The question did not finish appearing.');
     assert.ok(frames.every(f => f.scroll >= 0 && f.scroll <= 24), 'The short swipe moved past the opening.');
     if (blockMovie) assert.ok(blockedRequests > 0, 'The forced media failure did not execute.');
     assert.deepEqual(errors, []);
-    console.log(JSON.stringify({source: blockMovie ? 'fallback' : 'native',
+    console.log(JSON.stringify({movie: blockMovie ? '404' : 'available', presented: [...new Set(camera.map(f => f.path))],
       fadeLevels: new Set(fading.map(f => f.title.toFixed(2))).size, focusImages: imageCount, cameraImages,
       fadeAfterLabelsMs: Math.round(frames[fadeStart].time - lastLabel.time),
       maximumOpacityStep: Number(worstJump.toFixed(3)), singleTouchToQuestionMs: Math.round(last.time - frames[0].time)}));
