@@ -100,9 +100,10 @@
 .runner-arc-approach>.runner-arc-settle{mask-image:none}
 /* In trigger mode this is a shared matte, not a video-only shadow. */
 .runner-arc[data-arc-mode="trigger"] .runner-arc-approach{
-  --arc-matte-edge:rgba(0,0,0,var(--arc-edge-clear,0));
-  mask-image:linear-gradient(to right,var(--arc-matte-edge),#000 12%,#000 88%,var(--arc-matte-edge)),linear-gradient(to bottom,var(--arc-matte-edge),#000 9%,#000 88%,var(--arc-matte-edge));
-  mask-composite:intersect;
+  inset:auto;
+  left:var(--arc-media-left,0px);top:var(--arc-media-top,0px);
+  width:var(--arc-media-width,100%);height:var(--arc-media-height,100%);
+  mask-image:none;
 }
 .runner-arc[data-arc-mode="trigger"] .runner-arc-approach>:is(img,video){mask-image:none}
 @media(max-width:720px){
@@ -111,8 +112,7 @@
     inset:auto;
     left:var(--arc-media-left,0px);top:var(--arc-media-top,0px);
     width:var(--arc-media-width,100%);height:var(--arc-media-height,100%);
-    /* Blend only the physical film edge; the wider reading ink arrives later. */
-    mask-image:linear-gradient(to right,var(--arc-matte-edge),#000 12%,#000 88%,var(--arc-matte-edge)),linear-gradient(to bottom,var(--arc-matte-edge),#000 9% calc(100% - clamp(18px,2.6svh,22px)),transparent 100%);
+    mask-image:none;
   }
 }
 .runner-arc-frame{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:left center;z-index:3;opacity:0}
