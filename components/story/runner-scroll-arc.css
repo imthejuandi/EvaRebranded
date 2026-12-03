@@ -111,7 +111,8 @@
     inset:auto;
     left:var(--arc-media-left,0px);top:var(--arc-media-top,0px);
     width:var(--arc-media-width,100%);height:var(--arc-media-height,100%);
-    mask-image:linear-gradient(to right,var(--arc-matte-edge),#000 12%,#000 88%,var(--arc-matte-edge)),linear-gradient(to bottom,var(--arc-matte-edge),#000 9% 100%);
+    /* Blend only the physical film edge; the wider reading ink arrives later. */
+    mask-image:linear-gradient(to right,var(--arc-matte-edge),#000 12%,#000 88%,var(--arc-matte-edge)),linear-gradient(to bottom,var(--arc-matte-edge),#000 9% calc(100% - clamp(18px,2.6svh,22px)),transparent 100%);
   }
 }
 .runner-arc-frame{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:left center;z-index:3;opacity:0}
@@ -153,7 +154,7 @@
 .runner-arc[data-arc-mode="trigger"][data-arc-direction="reverse"] .runner-arc-approach video:not(.runner-arc-approach-return){visibility:hidden}
 .runner-arc[data-arc-mode="trigger"][data-arc-direction="reverse"] .runner-arc-approach video.runner-arc-approach-return{visibility:visible;opacity:1}
 
-/* Put the actual title and actions above both camera surfaces for the entire focus pull. */
+/* Hero content leaves with the biomarkers before the camera focus pull. */
 .runner-headline,.runner-headline>[data-hero-reveal]{position:absolute;inset:0;pointer-events:none}
 .runner-headline{z-index:2;font-family:Arial,Helvetica,sans-serif;color:#f3f0e8}
 .stage:has(.runner-arc[data-arc-mode="trigger"]) :is(.runner-headline,.hero-kit-slot){
@@ -173,7 +174,6 @@
   .runner-arc[data-arc-mode="trigger"] .runner-arc-approach{mask-image:none}
   .runner-arc[data-arc-mode="trigger"] .runner-arc-approach>:is(img,video,canvas){
     object-position:var(--arc-portrait-x,0px) center;
-    transition:object-position 100ms linear;
   }
 }
 
