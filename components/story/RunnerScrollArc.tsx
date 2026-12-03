@@ -213,7 +213,9 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
       let callback=0;
       const present=(_:number,meta:VideoFrameCallbackMetadata)=>{
         if(cut && !nativeState.sampled && (nativeState.direction==='reverse')===reversing && (nativeState.phase==='hero'||nativeState.phase==='approach')){
-          paintLead(leadSeconds, reversing ? Math.max(0,video.duration-1/60-meta.mediaTime) : meta.mediaTime);
+          const time = reversing ? Math.max(0,video.duration-1/60-meta.mediaTime) : meta.mediaTime;
+          cameraFrames?.warm(Math.min(1,time/(274/60)),reversing);
+          paintLead(leadSeconds,time);
         }
         callback=video.requestVideoFrameCallback(present);
       };
@@ -269,8 +271,9 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
       if (cut===on) return;
       cut=on;
       restoreStride();
-      if(on)measure();
-      else if(mode==='trigger')paintLead(leadSeconds);
+      // ResizeObserver keeps this geometry current. Rebuilding the aperture
+      // and reading layout here can stall the exact stride handoff on WebKit.
+      if(!on&&mode==='trigger')paintLead(leadSeconds);
       cutAt=on?at:.26;
       if(mode==='scroll')root.style.setProperty('--runner-scroll-span',scrollArcTrack(on?at:.24).toFixed(4));
       if(time!==undefined) el.dataset.arcHandoff=time.toFixed(3);
@@ -473,25 +476,36 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
     };
     const position = () => Math.max(0, Math.min(mode==='scroll'?3.55:1.92,(scrollY-layout.top)/layout.h));
     const geometry = (p: number, mobileHeight: number) => {
-      if(p>.72){
-        el.style.setProperty('--arc-shift-x','0px');
-        el.style.setProperty('--arc-shift-y','0px');
-        set('--arc-scale',1);return;
-      }
       const mobile=format==='mobile';
       const ar=approach.videoWidth && approach.videoHeight
         ? approach.videoWidth/approach.videoHeight : mobile?976/1080:1920/1080;
       const crop=mobile?mobileHeight:1;
       const matteH=layout.h*crop;
       const mediaH=Math.max(matteH,layout.w/ar), mediaW=mediaH*ar;
-      const xIn=(mobile?(628-325)/650:628/1280)*mediaW+(mobile?(layout.w-mediaW)/2:0);
-      const yIn=348/720*mediaH+(matteH-mediaH)*(mobile?.4:.5);
+      const mediaLeft=mobile?(layout.w-mediaW)/2:0;
+      const mediaTop=(matteH-mediaH)*(mobile?.4:.5);
+      if(mobileQuestion){
+        // Project the whole source before the outer viewport clips it. A
+        // phone-width cover box crops the trailing leg before registration.
+        el.style.setProperty('--arc-media-width',mediaW.toFixed(4)+'px');
+        el.style.setProperty('--arc-media-height',mediaH.toFixed(4)+'px');
+        el.style.setProperty('--arc-media-left',mediaLeft.toFixed(4)+'px');
+        el.style.setProperty('--arc-media-top',mediaTop.toFixed(4)+'px');
+      }
+      if(p>.72){
+        el.style.setProperty('--arc-shift-x','0px');
+        el.style.setProperty('--arc-shift-y','0px');
+        set('--arc-scale',1);return;
+      }
+      const xIn=(mobile?(628-325)/650:628/1280)*mediaW+mediaLeft;
+      const yIn=348/720*mediaH+mediaTop;
       const factor=layout.rh/(608/720*mediaH);
       const start=mode==='scroll'?.24:cutAt;
       const strength=1-step(p,start,Math.max(.59,start+.16));
-      el.style.setProperty('--arc-shift-x', ((layout.rx-xIn*factor)*strength).toFixed(2)+'px');
-      el.style.setProperty('--arc-shift-y', ((layout.ry-yIn*factor)*strength).toFixed(2)+'px');
-      set('--arc-scale',1+(factor-1)*strength);
+      const scale=1+(factor-1)*strength;
+      el.style.setProperty('--arc-shift-x', ((layout.rx-xIn*factor)*strength+(mobileQuestion?mediaLeft*(scale-1):0)).toFixed(2)+'px');
+      el.style.setProperty('--arc-shift-y', ((layout.ry-yIn*factor)*strength+(mobileQuestion?mediaTop*(scale-1):0)).toFixed(2)+'px');
+      set('--arc-scale',scale);
     };
     const set = (name: string, value: number) => el.style.setProperty(name, value.toFixed(4));
     const update = () => {
@@ -625,12 +639,18 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
         set('--arc-show', showCut ? 1 : 0);
         // Hold the camera at the question. Only stacked mobile copy needs
         // the lower portrait edge to recede as the evidence appears.
-        const opened = step(p, .24, .87);
         const closed = step(p, 1.04, 1.75);
         const mobileBase = Math.min(layout.h <= 660 ? .47 : 1, .76 - .26 * step(p, .20, .87));
-        const planeHeight = mobileBase + (mobileQuestion ? layout.questionRoom * opened : 0);
+        const firstWords = step(p, .715, .823);
+        const readingFade = step(p, .715, .762);
+        const questionHeight = (layout.h <= 660 ? .47 : .5) + layout.questionRoom;
+        // The moving shot fills the phone until the question begins. Reserve
+        // the caption's final space separately so its words never slide down
+        // with the picture. The displayed source clock owns this entire move.
+        const planeHeight = mobileQuestion ? 1 + (questionHeight - 1) * firstWords : mobileBase;
         const evidenceHeight = Math.min(mobileBase, planeHeight * .92);
-        const visibleHeight = mobileQuestion ? planeHeight + (evidenceHeight - planeHeight) * closed : planeHeight;
+        const questionAperture = 1 + (questionHeight - 1) * readingFade;
+        const visibleHeight = mobileQuestion ? questionAperture + (evidenceHeight - questionAperture) * closed : planeHeight;
         geometry(p, planeHeight);
         if (mode === 'trigger' && format === 'desktop') {
           // In the held portrait, the nose is about 0.73 frame heights from the left edge.
@@ -640,14 +660,13 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
         }
         if (mobileQuestion) {
           const end = 100 * visibleHeight / planeHeight;
-          // Retain a narrow edge feather on the photographed close-up. The
-          // broader reading fade starts only when the first words appear.
-          // Only the matte changes here; the registered picture plane stays put.
-          const firstWords = step(p, .715, .823);
-          const feather = (97.5 - 14.5 * firstWords - 7 * closed) / 100;
+          // There is no lower shade or internal edge before the first words.
+          // The reading matte arrives with the type, then closes for evidence.
+          const feather = (100 - 17 * readingFade - 7 * closed) / 100;
           el.style.setProperty('--arc-aperture-end', end.toFixed(4) + '%');
           el.style.setProperty('--arc-aperture-solid', (end * feather).toFixed(4) + '%');
           set('--arc-portrait-height', planeHeight);
+          set('--arc-question-height', questionHeight);
         }
         if(mode==='trigger'){
           // Release the entry feather before the live frame hands off to the HD still.

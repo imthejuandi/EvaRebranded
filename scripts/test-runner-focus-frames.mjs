@@ -51,3 +51,36 @@ test('a loading boundary retains the displayed sheet until a new frame is actual
   }
   assert.ok(frames.every(frame => frame.closed));
 });
+
+test('warming HD positions prepares only current and next sheets without painting or changing visibility', async () => {
+  const previousWorker = globalThis.Worker, requests = [], bitmaps = [];
+  let worker, draws = 0, reads = 0;
+  globalThis.Worker = class {
+    constructor() {worker = this;}
+    postMessage(request) {requests.push(request);}
+    terminate() {}
+    async finish(sheet) {
+      const request = requests.find(value => value.path.endsWith('/' + sheet + '.webp'));
+      const frames = Array.from({length: request.count}, () => ({closed: false, close() {this.closed = true;}}));
+      bitmaps.push(...frames);
+      this.onmessage({data: {id: request.id, frames}});await Promise.resolve();
+      return frames;
+    }
+  };
+  const context = {drawImage() {draws++;}, getImageData() {reads++;return {data: new Uint8ClampedArray(4)};}};
+  const canvas = {hidden: true, dataset: {}, getContext: () => context};
+  const sampler = createRunnerFocusFrames(canvas, 'desktop');
+  try {
+    await worker.finish('00');await worker.finish('01');
+    const before = {draws, reads, hidden: canvas.hidden, data: {...canvas.dataset}};
+    sampler.warm(150 / 274);sampler.warm(151 / 274);
+    assert.deepEqual(requests.map(request => request.path.split('/').at(-1)), ['00.webp','01.webp','05.webp','06.webp']);
+    const current = await worker.finish('05');await worker.finish('06');
+    assert.deepEqual({draws, reads, hidden: canvas.hidden, data: {...canvas.dataset}}, before);
+    sampler.warm(180 / 274);
+    assert.ok(current.every(frame => frame.closed), 'An obsolete hidden sheet is released by the bounded warm cache.');
+    assert.equal(requests.filter(request => request.path.endsWith('/07.webp')).length, 1);
+    assert.equal(requests.length, 5, 'Warming does not decode the whole camera shot.');
+  } finally {sampler.dispose();globalThis.Worker = previousWorker;}
+  assert.ok(bitmaps.every(frame => frame.closed));
+});

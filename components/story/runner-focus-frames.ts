@@ -51,7 +51,7 @@ export function createRunnerFocusFrames(canvas: HTMLCanvasElement, format: 'mobi
     cells.frames.forEach(frame => {if ('close' in frame) frame.close();});
     cells.frames = [];
   };
-  const load = (path: string, count: number, ready?: () => void): Cells => {
+  const load = (path: string, count: number, ready?: () => void, mayPrime = true): Cells => {
     const cells: Cells = {frames: [], ready: false, failed: false, disposed: false};
     const source = '/art/runner-scroll/focus-' + format + '/' + path + '.webp';
     void (async () => {
@@ -101,7 +101,7 @@ export function createRunnerFocusFrames(canvas: HTMLCanvasElement, format: 'mobi
       }
       if (!alive || cells.disposed) return;
       cells.ready = true;
-      if (context && !presented) {
+      if (context && !presented && mayPrime) {
         // Warm one already-decoded cell, only before the first presentation.
         // Never batch raster uploads or read pixels during the moving shot.
         context.drawImage(cells.frames[0], 0, 0);
@@ -123,12 +123,12 @@ export function createRunnerFocusFrames(canvas: HTMLCanvasElement, format: 'mobi
     context.drawImage(frame, 0, 0);
     return true;
   };
-  const get = (index: number) => {
+  const get = (index: number, mayPrime = true) => {
     let sheet = cache.get(index);
     if (!sheet) {
       sheet = load(String(index).padStart(2, '0'), Math.min(PER_SHEET, LAST_FRAME + 1 - index * PER_SHEET), () => {
-        if (alive && context && drawn < 0 && canvas.hidden && index === 0 && draw(sheet!, 0)) drawn = 0;
-      });
+        if (mayPrime && alive && context && drawn < 0 && canvas.hidden && index === 0 && draw(sheet!, 0)) drawn = 0;
+      },mayPrime);
       cache.set(index, sheet);
     }
     return sheet;
@@ -162,6 +162,16 @@ export function createRunnerFocusFrames(canvas: HTMLCanvasElement, format: 'mobi
 
   return {
     render,
+    warm(progress: number, reverse = false) {
+      const frame = Math.min(LAST_FRAME, Math.max(0, Math.round(progress * LAST_FRAME)));
+      const index = Math.floor(frame / PER_SHEET), next = index + (reverse ? -1 : 1);
+      get(index,false);
+      if (next >= 0 && next <= Math.floor(LAST_FRAME / PER_SHEET)) get(next,false);
+      const visible = drawn >= 0 ? Math.floor(drawn / PER_SHEET) : -1;
+      for (const [key, cells] of cache) if (key !== 0 && key !== index && key !== next && key !== visible) {
+        disposeCells(cells);cache.delete(key);
+      }
+    },
     ready() {return entry.ready && (format === 'desktop' || Boolean(gates?.ready && release?.ready));},
     status() {
       const required = [entry, ...(format === 'mobile' ? [gates!, release!] : [])];

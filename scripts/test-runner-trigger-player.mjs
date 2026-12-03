@@ -151,6 +151,7 @@ test('a fling during the approach cannot queue the aperture and the return keeps
     f.frame();
     assert.equal(f.state().phase, 'approach');
     assert.equal(f.approach.starts, 1);
+    f.approach.present(f.approach.duration - 1 / 60);
     f.approach.dispatchEvent(new Event('ended'));
     f.player.update(2, true);
     f.frame(10000);
@@ -158,10 +159,11 @@ test('a fling during the approach cannot queue the aperture and the return keeps
     f.player.update(0, true);
     assert.deepEqual(f.state(), {phase: 'approach', progress: 1, direction: 'reverse'});
     assert.equal(f.reverseApproach.starts, 1);
-    f.reverseApproach.currentTime = f.reverseApproach.duration / 2;
+    f.reverseApproach.present(f.reverseApproach.duration / 2);
     f.frame();
     closeTo(f.state().progress, .5);
     assert.equal(f.approach.paused, true);
+    f.reverseApproach.present(f.reverseApproach.duration - 1 / 60);
     f.reverseApproach.dispatchEvent(new Event('ended'));
     assert.deepEqual(f.state(), {phase: 'hero', progress: 0});
     assert.equal(f.reverseApproach.paused, true);
@@ -193,7 +195,7 @@ test('missing mobile media plays actual frames, holds a late sheet, and reverses
     assert.ok(f.state().progress > held.progress && f.state().progress < held.progress + .005);
     const last = f.state().progress;
     f.player.update(0, true);
-    closeTo(f.state().progress, last);
+    closeTo(f.state().progress, Math.round(last * 274) / 274);
     assert.equal(f.state().direction, 'reverse');
     for (let i = 0; i < 30; i++) f.frame();
     assert.equal(f.state().phase, 'hero');
@@ -301,9 +303,9 @@ test('HD claims the entry only when its actually presented frame matches the mov
     assert.equal(Math.round(f.state().progress * 274), 11);
     assert.equal(f.state().sampled, undefined);
     assert.equal(f.approach.paused, false);
-    assert.equal(f.approach.presented.size, 0);
+    assert.equal(f.approach.presented.size, 1, 'HD keeps observing presented frames after its entry claim.');
     const before = f.state().progress;
-    f.approach.currentTime = 12 / 60;
+    f.approach.present(12 / 60);
     f.frame(1000 / 72);
     assert.ok(f.state().progress > before, 'The HD shot continues forward from the registered pose.');
   } finally {f.close();}
@@ -332,7 +334,7 @@ test('unavailable entry cells retain playable native footage instead of forcing 
     f.frame(120);
     assert.equal(sampled, 0);
     assert.equal(f.state().phase, 'approach');
-    f.approach.currentTime = .25;
+    f.approach.present(.25);
     f.frame();
     assert.ok(f.state().progress > 0);
     assert.equal(f.state().sampled, undefined);
@@ -394,4 +396,121 @@ test('a committed unavailable-frame transfer finishes even when native presents 
     assert.equal(f.state().phase, 'question');
     assert.equal(f.approach.paused, true);
   } finally {f.close();}
+});
+
+test('native progress and a stall fallback stay at the presented pose when currentTime advances alone', () => {
+  const draws = [];
+  const f = fixture({frameFallback(progress, reverse) {draws.push({progress, reverse});return 'ready';}});
+  try {
+    f.player.update(1, true);f.frame();
+    f.approach.present(1);f.frame(0);
+    const shown = 60 / 274;
+    closeTo(f.state().progress, shown);
+    f.approach.currentTime = 2;f.frame(50);
+    closeTo(f.state().progress, shown);
+    assert.equal(f.state().sampled, undefined);
+    f.approach.currentTime = 3;f.frame(60);
+    closeTo(f.state().progress, shown);
+    assert.equal(f.state().sampled, true);
+    assert.equal(f.approach.paused, true);
+    closeTo(draws.at(-1).progress, shown);
+    f.frame();
+    assert.ok(f.state().progress > shown && f.state().progress < shown + .005);
+  } finally {f.close();}
+});
+
+test('a loading late fallback keeps HD live and follows its recovered presentation before an atomic handover', () => {
+  let ready = false;
+  const draws = [];
+  const f = fixture({frameFallback(progress) {draws.push(progress);return ready ? 'ready' : 'loading';}});
+  try {
+    f.player.update(1, true);f.frame();
+    f.approach.present(1);f.frame(0);
+    f.approach.currentTime = 3;f.frame(110);
+    assert.equal(f.approach.paused, false);
+    assert.equal(f.state().sampled, undefined);
+    closeTo(f.state().progress, 60 / 274);
+    f.approach.present(61 / 60);f.frame();
+    closeTo(f.state().progress, 61 / 274);
+    assert.equal(f.state().sampled, undefined);
+    assert.equal(f.approach.paused, false);
+    ready = true;f.frame(110);
+    closeTo(draws.at(-1), 61 / 274);
+    closeTo(f.state().progress, 61 / 274);
+    assert.equal(f.state().sampled, true);
+    assert.equal(f.approach.paused, true);
+    assert.ok(f.states.every((state, i) => !i || state.progress >= f.states[i - 1].progress));
+  } finally {f.close();}
+});
+
+test('an early native ended event completes moving frames from the visible pose before showing the question', () => {
+  const draws = [];
+  const f = fixture({frameFallback(progress) {draws.push(progress);return 'ready';}});
+  try {
+    f.player.update(1, true);f.frame();
+    f.approach.present(1.5);f.frame(0);
+    f.approach.present(91 / 60); // Presented after the last animation update.
+    f.approach.currentTime = f.approach.duration;
+    f.approach.ended = true;
+    f.approach.dispatchEvent(new Event('ended'));
+    assert.equal(f.state().phase, 'approach');
+    assert.equal(f.state().sampled, true);
+    closeTo(f.state().progress, 91 / 274);
+    closeTo(draws.at(-1), 91 / 274);
+    for (let i = 0; i < 100; i++) f.frame();
+    assert.equal(f.state().phase, 'approach');
+    for (let i = 0; i < 100; i++) f.frame();
+    assert.equal(f.state().phase, 'question');
+  } finally {f.close();}
+});
+
+test('reverse playback also ignores an advancing media clock until its frame is presented', () => {
+  const draws = [];
+  const f = fixture({withReturn: true, frameFallback(progress, reverse) {draws.push({progress, reverse});return 'ready';}});
+  try {
+    f.player.holdQuestion();f.player.update(0, true);
+    f.reverseApproach.present(2);f.frame(0);
+    const shown = 1 - 120 / 274;
+    closeTo(f.state().progress, shown);
+    f.reverseApproach.currentTime = 4;f.frame(50);
+    closeTo(f.state().progress, shown);
+    f.frame(60);
+    closeTo(f.state().progress, shown);
+    assert.equal(f.state().sampled, true);
+    assert.equal(f.state().direction, 'reverse');
+    assert.equal(draws.at(-1).reverse, true);
+    closeTo(draws.at(-1).progress, shown);
+  } finally {f.close();}
+});
+
+test('a dequeued presentation from before a top reset cannot clear the replay callback handle', () => {
+  const f = fixture({clockedEntry: true, frameFallback: () => 'ready'});
+  try {
+    f.player.update(1, true, {elapsedMs: 0, now: 0});
+    const stale = [...f.approach.presented.values()][0];
+    f.player.reset();
+    f.player.update(1, true, {elapsedMs: 0, now: 0});
+    assert.equal(f.approach.presented.size, 1);
+    stale(0, {mediaTime: 1});
+    f.player.reset();
+    assert.equal(f.approach.presented.size, 0, 'Reset must still cancel the newer presentation callback.');
+    assert.deepEqual(f.state(), {phase: 'hero', progress: 0});
+  } finally {f.close();}
+});
+
+test('a captured reverse seeks the exact mirrored source frame, including the two endpoint neighborhoods', () => {
+  for (const frame of [1, 60, 272, 274]) {
+    const f = fixture({withReturn: true, frameFallback: () => 'ready'});
+    try {
+      f.player.update(1, true);f.frame();
+      f.approach.present(frame / 60);f.frame(0);
+      f.player.update(0, true);
+      closeTo(f.reverseApproach.currentTime, (274 - frame) / 60);
+      assert.equal(f.state().phase, 'approach');
+      assert.equal(f.state().direction, 'reverse');
+      closeTo(f.state().progress, frame / 274);
+      f.reverseApproach.present((274 - frame) / 60);f.frame(0);
+      closeTo(f.state().progress, frame / 274);
+    } finally {f.close();}
+  }
 });
