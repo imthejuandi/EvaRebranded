@@ -1,6 +1,5 @@
 'use client';
 import {useSiteLanguage} from '@/components/site/SiteLanguage';
-import {reportUnderstanding} from '@/lib/site-content/report-understanding';
 import { AbsoluteFill, Img, staticFile, interpolate, useCurrentFrame, useVideoConfig, useRemotionEnvironment } from 'remotion';
 import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { createStoryScrollPainter, type StoryScrollDriver } from '@/lib/story-scroll-driver';
@@ -25,7 +24,7 @@ import './story-scene-passage.css';
 export const DURATION = 981;
 const clamp = { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' } as const;
 const range = (f: number, a: number, b: number, x: number, y: number) => interpolate(f, [a, b], [x, y], clamp);
-export function EvaFilm({ ambientRunner = true, onRunnerBlocked, language = 'es', onSignalsReady, signalsImmediate = false, arrivalEnabled = false, onArrivalUnavailable, scrollDriver, tassoVariant = 'clean', externalTasso = false, sceneMode = 'all', scrollWindow, scrollGeometry, kitLocalClock = false, kitTimedReveal = false, onKitLayoutOverflow }: {
+export function EvaFilm({ ambientRunner = true, onRunnerBlocked, language = 'es', onSignalsReady, signalsImmediate = false, arrivalEnabled = false, onArrivalUnavailable, scrollDriver, tassoVariant = 'clean', externalTasso = false, externalHeadline = false, sceneMode = 'all', scrollWindow, scrollGeometry, kitLocalClock = false, kitTimedReveal = false, onKitLayoutOverflow }: {
     ambientRunner?: boolean;
     onRunnerBlocked?: () => void;
     language?: SignalLanguage;
@@ -36,6 +35,7 @@ export function EvaFilm({ ambientRunner = true, onRunnerBlocked, language = 'es'
     scrollDriver?: StoryScrollDriver;
     tassoVariant?: 'clean' | 'labelled';
     externalTasso?: boolean;
+    externalHeadline?: boolean;
     sceneMode?: 'all' | 'opening' | 'insight' | 'life';
     scrollWindow?: readonly [number, number];
     scrollGeometry?: {top: number; span: number};
@@ -44,9 +44,7 @@ export function EvaFilm({ ambientRunner = true, onRunnerBlocked, language = 'es'
     onKitLayoutOverflow?: () => void;
 } = {}) {
     const __site = useSiteLanguage();
-    const heroLead = sceneMode === 'opening'
-      ? reportUnderstanding[__site.locale].heroLead
-      : [__site.t("Empieza gratis con tus"), __site.t("analíticas anteriores.")];
+    const heroLead = [__site.t("Empieza gratis con tus"), __site.t("analíticas anteriores.")];
     const kit = kitInsightCopy[__site.locale];
     const life = lifePassageCopy[__site.locale];
     const f = useCurrentFrame();
@@ -114,13 +112,13 @@ export function EvaFilm({ ambientRunner = true, onRunnerBlocked, language = 'es'
             void image.decode().then(() => { image.dataset.decodeState = 'ready'; }).catch(() => { });
         }
     }, [still]);
-    return <AbsoluteFill ref={root} data-story-scene={sceneMode} data-film-renders={renders.current} data-scroll-engine={nativeScroll ? 'native-transforms' : 'remotion'} data-rendered-frame={poseFrame} data-kit-clock={kitPose?.clock} data-kit-phase={kitPose?.phase} data-scene={scene} style={{ background: '#0b1010', color: '#f3f0e8', fontFamily: 'Arial, Helvetica, sans-serif', overflow: 'hidden' }}>
+    return <AbsoluteFill ref={root} data-story-scene={sceneMode} data-film-renders={renders.current} data-scroll-engine={nativeScroll ? 'native-transforms' : 'remotion'} data-rendered-frame={poseFrame} data-kit-clock={kitPose?.clock} data-kit-phase={kitPose?.phase} data-scene={scene} style={{ background: 'var(--runner-field,#0b1010)', color: '#f3f0e8', fontFamily: 'Arial, Helvetica, sans-serif', overflow: 'hidden' }}>
   {(sceneMode === 'all' || sceneMode === 'opening') && <>
   <AbsoluteFill data-layer="human" style={{ overflow: 'hidden', translate: `0 ${motion.humanY * h}px`, visibility: Math.abs(motion.humanY) >= 1 ? 'hidden' : 'visible', willChange: Math.abs(motion.humanY) < 1 ? 'translate' : 'auto' }}>
    <div data-layer="runner-plane" style={{ position: 'absolute', left: '50%', top: hero.runnerTop, width: hero.runnerWidth, height: hero.runnerHeight, translate: `calc(-50% + ${runnerX}px) 0`, scale: 1 + travel * .08, willChange: f < 200 ? 'translate, scale' : 'auto' }}><TrackedRunner width={hero.runnerWidth} height={hero.runnerHeight} viewportWidth={w} viewportHeight={h} top={hero.runnerTop} saludTop={hero.saludTop} enabled={ambientRunner} active={nativeScroll ? runnerActive : f < 200} language={__site.locale} onPlaybackBlocked={onRunnerBlocked} onSignalsReady={onSignalsReady} signalsImmediate={signalsImmediate} arrivalEnabled={arrivalEnabled} onArrivalUnavailable={onArrivalUnavailable}/></div>
-   <div data-hero-reveal="headline" style={{ position: 'absolute', inset: 0, pointerEvents: 'none' }}><HeroIntro width={hero.introWidth} height={hero.introHeight} style={{ position: 'absolute', left: pad, top: hero.introTop, translate: `${range(f, 45, 160, 0, -w * 1.05)}px 0` }}/>
+   {!externalHeadline && <div data-hero-reveal="headline" style={{ position: 'absolute', inset: 0, pointerEvents: 'none' }}><HeroIntro width={hero.introWidth} height={hero.introHeight} style={{ position: 'absolute', left: pad, top: hero.introTop, translate: `${range(f, 45, 160, 0, -w * 1.05)}px 0` }}/>
    <ScrollSalud scrollDriver={nativeScroll} text={__site.t("salud.")} frame={Math.min(f, 160)} width={hero.saludWidth} height={hero.saludHeight} style={{ position: 'absolute', right: pad, top: hero.saludTop, translate: `${range(f, 45, 160, 0, w * 1.05)}px 0` }}/>
-   {__site.t(!mobile && <p className="hero-support" data-hero-support style={{ position: 'absolute', left: pad, top: hero.supportTop, opacity: range(f, 20, 100, 1, 0) }}>{heroLead[0]}<br />{heroLead[1]}</p>)}</div>
+   {__site.t(sceneMode === 'all' && !mobile && <p className="hero-support" data-hero-support style={{ position: 'absolute', left: pad, top: hero.supportTop, opacity: range(f, 20, 100, 1, 0) }}>{heroLead[0]}<br />{heroLead[1]}</p>)}</div>}
   </AbsoluteFill>
   <AbsoluteFill data-layer="product-scene" style={{ background: externalTasso ? '#000' : '#f3f0e8', color: '#171b18', overflow: 'hidden', translate: `0 ${motion.productY * h}px`, visibility: Math.abs(motion.productY) >= 1 ? 'hidden' : 'visible', willChange: Math.abs(motion.productY) < 1 ? 'translate' : 'auto' }}>
    <>{!externalTasso ? <TassoFilmProcess frame={f} scrollDriver={nativeScroll} variant={tassoVariant}/> : null}</>

@@ -15,7 +15,7 @@ export const rangeProofCopy = {
     heading: ['There’s more', 'to “normal.”'],
     lead: 'A lab reference and an hs-CRP risk category answer different questions.',
     markerLabel: 'Inflammation signal',
-    exampleLabel: 'Example',
+    exampleLabel: 'Fictional example',
     unchangedLabel: 'One result. Two ranges.',
     lab: {
       label: 'Lab’s reference range',
@@ -48,7 +48,7 @@ export const rangeProofCopy = {
     heading: ['«Normal»', 'no lo cuenta todo.'],
     lead: 'Una referencia de laboratorio y una categoría de riesgo según la hs-CRP responden a preguntas distintas.',
     markerLabel: 'Señal de inflamación',
-    exampleLabel: 'Ejemplo',
+    exampleLabel: 'Ejemplo ficticio',
     unchangedLabel: 'Un resultado. Dos rangos.',
     lab: {
       label: 'Rango de referencia del laboratorio',

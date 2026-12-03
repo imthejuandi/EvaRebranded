@@ -68,4 +68,27 @@ export const signalStoryCopy = {
   },
 } as const;
 
-export type SignalStoryContent = typeof signalStoryCopy[keyof typeof signalStoryCopy];
+export const panelChoiceCopy = {
+  es: {
+    ...signalStoryCopy.es,
+    paths: ['Sigue lo que ya mides', 'Profundiza con otro panel'],
+    chapters: [
+      {id: 'first-panel', timeline: 'Primer panel', title: 'Tu primer panel.', body: 'El primer panel mide 13 biomarcadores y te da un punto de partida.'},
+      {id: 'results', timeline: 'Resultados', title: 'Lee tus resultados.', body: 'EVA te explica qué significa cada resultado.'},
+      {id: 'choice', timeline: 'Tu elección', title: 'Elige qué seguir.', body: 'Otro panel puede aportar más datos sobre lo que quieres entender mejor.'},
+      {id: 'quarter', timeline: 'Cada trimestre', title: 'Vuelve a elegir cada trimestre.', body: 'Tu elección puede cambiar con tus preguntas.'},
+    ],
+  },
+  en: {
+    ...signalStoryCopy.en,
+    paths: ['Keep tracking the same markers', 'Explore another panel'],
+    chapters: [
+      {id: 'first-panel', timeline: 'First panel', title: 'Your first panel.', body: 'Your first panel measures 13 biomarkers and gives you a starting point.'},
+      {id: 'results', timeline: 'Results', title: 'Read your results.', body: 'EVA explains what each result means.'},
+      {id: 'choice', timeline: 'Your choice', title: 'Choose what to track.', body: 'Another panel may tell you more about an area you want to understand better.'},
+      {id: 'quarter', timeline: 'Each quarter', title: 'Choose again each quarter.', body: 'As your questions change, so can your choice.'},
+    ],
+  },
+} as const;
+
+export type PanelChoiceContent = typeof panelChoiceCopy[keyof typeof panelChoiceCopy];

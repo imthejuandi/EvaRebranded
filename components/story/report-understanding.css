@@ -1,126 +1,94 @@
 .report-understanding {
-  --report-paper: #f3f0e8;
-  --report-ink: #202820;
-  --report-muted: #50594e;
-  --report-rule: #b9b9a9;
-  background: var(--report-paper);
-  color: var(--report-ink);
-  padding: clamp(56px, 6.5vw, 104px) var(--gutter);
-  font-family: 'EVA Hanken', Arial, sans-serif;
-}
-.report-poster {
+  --report-ink: #f3eee5;
+  --report-muted: #c6c6bd;
+  --report-rule: #46504e;
+  --report-paper: #0b1010;
+  position: relative;
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-  column-gap: clamp(40px, 6vw, 96px);
-  max-width: 1320px;
-  margin-inline: auto;
   align-items: start;
+  background: var(--report-paper);
+  color: var(--report-ink);
+  font-family: 'EVA Hanken', Arial, sans-serif;
+}
+.report-runner-portrait {
+  position: sticky;
+  top: 0;
+  display: block;
+  height: min(100svh, 960px);
+  overflow: hidden;
+  mask-image: linear-gradient(to right, #000 86%, transparent);
+}
+.report-runner-portrait img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 16% center;
+}
+.report-poster {
+  grid-column: 2;
+  min-width: 0;
+  width: min(100%, 46rem);
+  box-sizing: border-box;
+  padding: clamp(40px, 7svh, 88px) var(--gutter) clamp(36px, 6svh, 72px) clamp(16px, 2vw, 36px);
 }
 .report-poster h2 {
   margin: 0;
-  font-size: clamp(80px, 8.8vw, 136px);
-  line-height: .96;
-  letter-spacing: -.04em;
+  font-size: clamp(2.6rem, 4.65vw, 5.3rem);
+  line-height: .98;
+  letter-spacing: -.045em;
   font-weight: 400;
   text-wrap: balance;
 }
 .report-poster h2 em {
   display: block;
+  color: #edc6a3;
   font-family: Georgia, serif;
   font-weight: 400;
-  letter-spacing: -.04em;
-  line-height: 1.04;
+  line-height: 1.12;
 }
+.report-evidence {margin-top: clamp(24px, 3.8svh, 40px)}
 .report-lead, .report-source-context, .report-explanation, .report-finding {margin: 0}
-.report-lead {font-size: clamp(21px, 1.9vw, 28px); line-height: 1.21; max-width: 34ch; text-wrap: pretty}
-.report-findings {list-style: none; padding: 0; margin: 24px 0 0}
-.report-findings li {
-  border-top: 1px solid var(--report-rule);
-  display: flex;
-  align-items: center;
-  gap: 16px;
-  padding-block: 20px 16px;
-}
-.report-finding {
-  display: grid;
-  flex: 1;
-  grid-template-columns: minmax(124px, 39%) minmax(0, 1fr);
-  align-items: start;
-  gap: 16px;
-}
-.report-value {font-size: clamp(72px, 6.5vw, 100px); line-height: .92; letter-spacing: -.04em; white-space: nowrap}
-.report-value > span {display: inline-block; vertical-align: top; margin: .1em 0 0 .04em; font-size: .47em; line-height: 1; letter-spacing: 0}
-.report-description {padding-top: 4px; font-size: 18px; line-height: 1.28; text-wrap: pretty}
-.report-description a {
-  display: flex;
-  align-items: center;
-  width: fit-content;
-  min-width: 44px;
-  min-height: 44px;
-  color: var(--report-muted);
-  font-size: 14px;
-  text-decoration: underline;
-  text-underline-offset: .22em;
-}
-.report-description a:hover {color: var(--report-ink); text-decoration-thickness: 2px}
-.report-impression {width: clamp(44px, 4.8vw, 72px); height: auto; flex: none; fill: #b8b7a8}
-.report-marked-dot {fill: #a45b20}
-.report-source-context, .report-free-allowance {font-size: 14px; line-height: 1.4; color: var(--report-muted)}
+.report-lead {max-width: 33ch; font-size: clamp(1.05rem, 1.5vw, 1.4rem); line-height: 1.32; text-wrap: pretty}
+.report-findings {list-style: none; padding: 0; margin: 18px 0 0}
+.report-findings li {border-top: 1px solid var(--report-rule); display: flex; align-items: center; gap: 12px; padding: 16px 0 12px}
+.report-finding {display: grid; flex: 1; grid-template-columns: minmax(72px, 29%) minmax(0, 1fr); align-items: start; gap: 14px}
+.report-value {color: #edc6a3; font-size: clamp(2.8rem, 4.7vw, 4.8rem); line-height: .94; letter-spacing: -.05em; white-space: nowrap}
+.report-value > span {display: inline-block; vertical-align: top; margin: .13em 0 0 .025em; font-size: .48em; letter-spacing: 0}
+.report-description {padding-top: 2px; font-size: clamp(1rem, 1.27vw, 1.25rem); line-height: 1.28; text-wrap: pretty}
+.report-description a {display: flex; align-items: center; width: fit-content; min-height: 44px; color: var(--report-muted); font-size: .875rem; text-decoration: underline; text-underline-offset: .22em}
+.report-description a:hover {color: var(--report-ink)}
+.report-impression {width: clamp(32px, 3.3vw, 52px); height: auto; flex: none; fill: #454d49}
+.report-marked-dot {fill: #edb686}
+.report-source-context, .report-free-allowance {font-size: .875rem; line-height: 1.4; color: var(--report-muted)}
 .report-source-context {border-top: 1px solid var(--report-rule); padding-top: 12px}
-.report-close {
-  grid-column: 1 / -1;
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
-  align-items: center;
-  gap: 32px;
-  border-top: 1px solid var(--report-ink);
-  margin-top: clamp(40px, 5vw, 80px);
-  padding-top: 24px;
-}
-.report-explanation {max-width: 34ch; font-size: clamp(24px, 2.45vw, 36px); line-height: 1.14; letter-spacing: -.024em; text-wrap: pretty}
-.report-free-action {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  min-height: 48px;
-  padding: 0 20px;
-  background: var(--report-ink);
-  color: var(--report-paper);
-  font-size: 16px;
-  font-weight: 600;
-  border: 1px solid transparent;
-}
-.report-free-action:hover {background: #394433}
+.report-close {border-top: 1px solid var(--report-rule); margin-top: 28px; padding-top: 22px}
+.report-explanation {max-width: 33ch; font-size: clamp(1.25rem, 1.65vw, 1.7rem); line-height: 1.18; letter-spacing: -.025em; text-wrap: pretty}
+.report-action-group {margin-top: 16px}
+.report-free-action {display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 20px; background: var(--report-ink); color: var(--report-paper); font-size: 1rem; font-weight: 600; border: 1px solid transparent}
+.report-free-action:hover {background: #edc6a3}
 .report-free-allowance {margin: 8px 0 0}
-.report-understanding a:focus-visible {outline: 2px solid var(--report-ink); outline-offset: 4px}
+.report-understanding a:focus-visible {outline: 2px solid #edc6a3; outline-offset: 4px}
 .report-understanding ::selection {background: var(--report-ink); color: var(--report-paper)}
+.report-understanding[data-cinematic-evidence="true"] .report-poster {padding-block: 0 24px}
+.report-understanding[data-cinematic-evidence="true"] .report-close {margin: 0}
+.report-understanding .runner-motion-static-anchor {position: absolute; inset: 0 auto auto 0}
 .collection-after-problem {position: relative}
 .collection-after-problem .tasso-video-process {position: relative; inset: auto; min-height: 640px; height: 100svh}
 .hero-entrance .opening-runner {height: 100svh}
-@media (min-width: 1001px) {
-  .report-understanding:lang(es) .report-poster h2 {font-size: clamp(72px, 7.2vw, 112px)}
-}
-@media (max-width: 1000px) {
-  .report-poster {grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); column-gap: 32px}
-  .report-poster h2 {font-size: clamp(62px, 8.4vw, 84px)}
-  .report-finding {grid-template-columns: minmax(88px, 34%) minmax(0, 1fr); gap: 12px}
-  .report-value {font-size: 68px}
-  .report-description {font-size: 16px}
-  .report-impression {width: 40px}
-}
 @media (max-width: 720px) {
-  .report-understanding {padding-block: 44px 48px}
-  .report-poster {display: block}
-  .report-poster h2 {font-size: clamp(50px, 13.8vw, 80px); max-width: 12ch; text-wrap: initial}
-  .report-evidence {margin-top: 32px}
-  .report-lead {font-size: 21px}
-  .report-findings {margin-top: 20px}
-  .report-findings li {gap: 12px; padding-block: 16px 8px}
-  .report-finding {grid-template-columns: minmax(78px, 30%) minmax(0, 1fr)}
-  .report-value {font-size: clamp(58px, 16vw, 78px)}
-  .report-impression {width: clamp(32px, 9vw, 52px); align-self: flex-start; margin-top: 5px}
-  .report-close {display: block; margin-top: 32px; padding-top: 20px}
-  .report-action-group {margin-top: 20px}
+  .report-understanding {display: block}
+  .report-runner-portrait {
+    position: relative;
+    height: clamp(190px, 36svh, 360px);
+    mask-image: linear-gradient(to bottom, #000 75%, transparent);
+  }
+  .report-runner-portrait img {object-position: center 26%}
+  .report-poster {padding: 8px var(--gutter) 40px; margin-inline: auto}
+  .report-poster h2 {max-width: 16ch; font-size: clamp(2.25rem, 9.5vw, 3.75rem)}
+  .report-findings li {padding: 12px 0 8px}
+  .report-understanding[data-cinematic-evidence="true"] .report-poster {padding-block: 0 20px}
   .collection-after-problem .tasso-video-process {min-height: 620px}
 }
 @media (forced-colors: active) {

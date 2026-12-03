@@ -1,7 +1,6 @@
-/** The fictional Alex case demonstrates what earlier observations add to one result. */
+/** The fictional Alex case demonstrates what a series of observations adds to one result. */
 export const trendStoryCopy = {
   en: {
-    kicker: 'WHAT HISTORY REVEALS',
     heading: ['Trendlines,', 'not snapshots.'],
     lead: [
       {text: 'Repeated, comparable blood tests help establish ', emphasis: false},
@@ -12,29 +11,18 @@ export const trendStoryCopy = {
       {text: 'track changes', emphasis: true},
       {text: '. How often to test depends on the marker and your health.', emphasis: false},
     ],
-    latestLabel: 'Latest result',
-    historyLabel: 'Four readings',
-    readingLabel: 'Reading',
+    viewLabel: 'Choose which hs-CRP readings to show',
+    chartLabel: 'Alex’s hs-CRP readings in milligrams per litre',
     interpretations: {
-      latest: {
-        label: 'With one reading',
-        explanation: 'One reading shows the value, but not whether it has changed.',
-        question: 'What do earlier readings show?',
-      },
-      history: {
-        label: 'With history',
-        explanation: 'History reveals a rise whose cause and persistence remain uncertain.',
-        question: 'Is it temporary or persistent?',
-      },
+      focus: 'How does this reading compare with the others?',
+      history: (latestId: string, focusId: string) => `Alex’s latest reading, ${latestId}, was back near his first two results and within the optimal range. The readings alone cannot tell us why Reading ${focusId} was higher.`,
     },
     disclosure: 'Alex and these readings are fictional.',
     detailsLabel: 'More context',
-    contextSummary: 'Alex reports a hard workout within 24 hours and no recent illness.',
     methodLink: 'How to read changes over time',
-    controls: {latest: 'One reading', history: 'Show history'},
+    controls: {focus: 'One reading', history: 'Show history'},
   },
   es: {
-    kicker: 'LO QUE REVELA EL HISTORIAL',
     heading: ['Trayectorias,', 'no fotos.'],
     lead: [
       {text: 'Repetir análisis comparables ayuda a conocer ', emphasis: false},
@@ -45,25 +33,15 @@ export const trendStoryCopy = {
       {text: 'seguir cambios', emphasis: true},
       {text: '. La frecuencia depende del marcador y de tu salud.', emphasis: false},
     ],
-    latestLabel: 'Último resultado',
-    historyLabel: 'Cuatro lecturas',
-    readingLabel: 'Lectura',
+    viewLabel: 'Elige qué lecturas de hs-CRP quieres ver',
+    chartLabel: 'Lecturas de hs-CRP de Alex en miligramos por litro',
     interpretations: {
-      latest: {
-        label: 'Con una lectura',
-        explanation: 'Una lectura muestra el valor, pero no si ha cambiado.',
-        question: '¿Qué muestran las lecturas anteriores?',
-      },
-      history: {
-        label: 'Con su historial',
-        explanation: 'El historial muestra una subida cuya causa y persistencia siguen sin confirmar.',
-        question: '¿Es temporal o persiste?',
-      },
+      focus: '¿Cómo se compara esta lectura con las demás?',
+      history: (latestId: string, focusId: string) => `La última lectura de Alex, la ${latestId}, se acercó a las dos primeras y volvió al rango óptimo. Las cifras por sí solas no explican por qué la lectura ${focusId} fue más alta.`,
     },
     disclosure: 'Alex y estas lecturas son ficticios.',
     detailsLabel: 'Más contexto',
-    contextSummary: 'Alex declara ejercicio intenso en las últimas 24 horas y ninguna enfermedad reciente.',
     methodLink: 'Cómo leer los cambios en el tiempo',
-    controls: {latest: 'Una lectura', history: 'Ver historial'},
+    controls: {focus: 'Una lectura', history: 'Ver historial'},
   },
 } as const;

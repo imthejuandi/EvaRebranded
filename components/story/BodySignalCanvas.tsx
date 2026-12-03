@@ -113,7 +113,7 @@ export function BodySignalCanvas({state,ambient=false,active=true,language='es'}
   const interval=1000/30;
   const draw=()=>{
    const started=performance.now();
-   painter.current?.draw(bodySignalState(state.frame,state.layout.width,state.layout.height,{orb:state.orb,materialFrame:ambientFrame.current,language}));
+   painter.current?.draw(bodySignalState(state.frame,state.layout.width,state.layout.height,{orb:state.orb,materialFrame:ambientFrame.current,fork:state.fork,language}));
    if(canvas.current){canvas.current.dataset.ambientFrame=ambientFrame.current.toFixed(2);canvas.current.dataset.updateMs=(performance.now()-started).toFixed(2);}
   };
   const tick=(now:number)=>{

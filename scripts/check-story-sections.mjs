@@ -16,7 +16,7 @@ for (const frame of [...KIT_SCENE_WINDOW, ...LIFE_SCENE_WINDOW]) {
 }
 
 const source = readFileSync(new URL('../components/story/ScrollStory.tsx', import.meta.url), 'utf8');
-const sectionOrder = ['<ReportUnderstanding', 'id="recogida-en-casa"', '<StoryScenePassage kind="kit"', '<RangeProofSection', '<ResultsContent'];
+const sectionOrder = ['<ReportUnderstanding', '<RangeProofSection', '<OpeningExample', 'id="recogida-en-casa"', '<StoryScenePassage kind="kit"', '<ResultsContent'];
 let previous = -1;
 for (const section of sectionOrder) {
   const position = source.indexOf(section);

@@ -1,8 +1,8 @@
 'use client';
 
-import {useCallback,useEffect,useRef,useState} from 'react';
+import {useState} from 'react';
 import {useSiteLanguage} from '@/components/site/SiteLanguage';
-import {alexStoryCopy,alexStoryReadings} from '@/lib/site-content/alex-story-copy';
+import {alexFocusReading, alexStoryCopy, alexStoryReadings, formatAlexReadingId, formatAlexValue} from '@/lib/site-content/alex-story-copy';
 import {trendStoryCopy} from '@/lib/site-content/trend-story-copy';
 import {businessLinks} from '@/lib/landing-content';
 import {Arrow} from './Arrow';
@@ -10,94 +10,92 @@ import {DotNumber} from './DotNumber';
 import './guided-result-story.css';
 import './trend-story-section.css';
 
-type TrendMode='latest'|'history';
-const modes=['latest','history'] as const;
-const TRANSITION_MS=500;
-const points=alexStoryReadings.map((value,index)=>({x:56+index*224,y:236-value/3*204,value}));
-const historyPath=points.map((point,index)=>`${index?'L':'M'}${point.x} ${point.y}`).join(' ');
-const latest=points[points.length-1];
+const modes = ['focus', 'history'] as const;
+const ticks = [0, 1, 2, 3];
+const plotY = (value: number) => 236 - value * 68;
+const points = alexStoryReadings.map((reading, index) => ({
+  ...reading,
+  x: 56 + index * 224,
+  y: plotY(reading.value),
+}));
+const focusPoint = points.find(point => point.id === alexFocusReading.id)!;
+const latestReading = alexStoryReadings[alexStoryReadings.length - 1];
+const historyPath = points.map((point, index) => `${index ? 'L' : 'M'}${point.x} ${point.y}`).join(' ');
 
-/** The established Alex case gains temporal evidence without moving its latest reading. */
-export function TrendStorySection({calm=false}: {calm?:boolean}) {
-  const {locale,href}=useSiteLanguage(), c=trendStoryCopy[locale], alex=alexStoryCopy[locale];
-  const [mode,setMode]=useState<TrendMode>('latest'),[motionReady,setMotionReady]=useState(false),[phase,setPhase]=useState('complete');
-  const [announcement,setAnnouncement]=useState('');
-  const currentMode=useRef<TrendMode>('latest'), reduced=useRef(false), completion=useRef(0);
-  const number=(value:number)=>value.toFixed(1).replace('.',locale==='es'?',':'.');
-  const changeMode=useCallback((next:TrendMode,animate=true)=>{
-    if(next===currentMode.current)return;
-    currentMode.current=next;
-    clearTimeout(completion.current);
-    setMode(next);
-    if(animate&&!reduced.current){setPhase('playing');completion.current=window.setTimeout(()=>setPhase('complete'),TRANSITION_MS);}
-    else setPhase('complete');
-  },[]);
-
-  useEffect(()=>{
-    const preference=matchMedia('(prefers-reduced-motion: reduce)');
-    const sync=()=>{
-      reduced.current=calm||preference.matches;
-      if(reduced.current){clearTimeout(completion.current);setPhase('complete');}
-    };
-    setMotionReady(true);
-    sync();
-    preference.addEventListener('change',sync);
-    return()=>{preference.removeEventListener('change',sync);clearTimeout(completion.current);};
-  },[calm]);
-
-  const choose=(next:TrendMode)=>{
-    if(next===currentMode.current)return;
-    changeMode(next);
-    const interpretation=c.interpretations[next];
-    setAnnouncement(`${interpretation.label}. ${interpretation.explanation} ${interpretation.question}`);
+export function TrendStorySection({calm = false}: {calm?: boolean}) {
+  const {locale, href} = useSiteLanguage();
+  const c = trendStoryCopy[locale];
+  const alex = alexStoryCopy[locale];
+  const focusId = formatAlexReadingId(alexFocusReading.id);
+  const focusLabel = `${alex.reading} ${focusId}`;
+  const interpretations = {
+    focus: c.interpretations.focus,
+    history: c.interpretations.history(formatAlexReadingId(latestReading.id), focusId),
   };
-  const historyVisible=mode==='history';
-  return <section className="trend-story" id="por-que-eva" aria-labelledby="por-que-eva-title" data-trend-story data-trend-mode={mode} data-trend-motion-ready={motionReady} data-trend-calm={calm} data-trend-reveal-state={phase} data-trend-transition-ms={TRANSITION_MS}>
-    <header className="trend-story-heading"><h2 id="por-que-eva-title">{c.heading[0]}<br/><em>{c.heading[1]}</em></h2><p>{c.lead.map(part=>part.emphasis?<strong key={part.text}>{part.text}</strong>:part.text)}</p></header>
-    <div className="trend-view-controls bio-views" role="group" aria-label={c.historyLabel}>
-      <button type="button" aria-pressed={!historyVisible} aria-controls="trend-story-chart" onClick={()=>choose('latest')} data-trend-control="latest">{c.controls.latest}</button>
-      <button type="button" aria-pressed={historyVisible} aria-controls="trend-story-chart" onClick={()=>choose('history')} data-trend-control="history">{c.controls.history}</button>
-    </div>
+  const focusValue = formatAlexValue(alexFocusReading.value, locale);
+  const [announcement, setAnnouncement] = useState('');
+
+  return <section className="trend-story" id="por-que-eva" aria-labelledby="por-que-eva-title" data-trend-story data-trend-calm={calm}>
+    <header className="trend-story-heading">
+      <h2 id="por-que-eva-title">{c.heading[0]}<br/><em>{c.heading[1]}</em></h2>
+      <p>{c.lead.map(part => part.emphasis ? <strong key={part.text}>{part.text}</strong> : part.text)}</p>
+    </header>
+    <fieldset className="trend-view-controls bio-views">
+      <legend className="sr-only">{c.viewLabel}</legend>
+      {modes.map(mode => <label key={mode}>
+        <input type="radio" name="trend-view" value={mode} defaultChecked={mode === 'focus'}
+          aria-controls="trend-story-chart trend-story-interpretation" data-trend-control={mode}
+          onChange={() => setAnnouncement(interpretations[mode])}/>
+        <span>{c.controls[mode]}</span>
+      </label>)}
+    </fieldset>
     <div className="trend-instrument guided-instrument bio-glass">
       <div className="trend-instrument-head">
-        <div className="trend-instrument-title"><h3>hs-CRP</h3><p className="trend-example-label" data-trend-disclosure>{c.disclosure}</p></div>
-        <p className="trend-latest-value guided-value" data-trend-latest-value="2.1"><span className="sr-only">{number(latest.value)} mg/L</span><span aria-hidden="true"><DotNumber value={number(latest.value)} density="coarse" calm active={false}/><small>mg/L</small></span></p>
-      </div>
-      <div className="trend-evidence-grid">
-        <div className="trend-chart-block">
-          <div id="trend-story-chart" className="trend-plot" role="img" aria-label={historyVisible?alex.historyLabel:`${c.latestLabel}: hs-CRP ${number(latest.value)} mg/L.`} data-trend-axis-min="0" data-trend-axis-max="3">
-            <svg viewBox="0 0 800 260" preserveAspectRatio="none" aria-hidden="true">
-              {[0,1,2,3].map(tick=><path key={tick} className="trend-grid-line" d={`M56 ${236-tick*68}H752`} vectorEffect="non-scaling-stroke"/>)}
-              <path className="trend-latest-rule" d={`M${latest.x} 18V236`} vectorEffect="non-scaling-stroke"/>
-              <path className="trend-history-trace" d={historyPath} vectorEffect="non-scaling-stroke" data-trend-trace/>
-            </svg>
-            <div className="trend-axis-labels" aria-hidden="true">{[0,1,2,3].map(tick=><span key={tick} style={{top:`${(236-tick*68)/260*100}%`}}>{tick}</span>)}</div>
-            {points.slice(0,-1).map((point,index)=><span key={index} className="trend-history-point" style={{left:`${point.x/800*100}%`,top:`${point.y/260*100}%`}} data-trend-prior-point={index+1} data-trend-point-value={point.value} aria-hidden="true"/>)}
-            <span className="trend-latest-point" style={{left:`${latest.x/800*100}%`,top:`${latest.y/260*100}%`}} data-trend-latest-point data-trend-point-value={latest.value} aria-hidden="true"/>
-          </div>
-          <ol className="trend-reading-labels" aria-label={c.historyLabel}>
-            {points.map((point,index)=><li key={index} style={{left:`${point.x/800*100}%`}} data-trend-reading={index+1} data-history-reading={index<3} aria-hidden={index<3&&!historyVisible}><span className="sr-only">{c.readingLabel} {String(index+1).padStart(2,'0')}: </span><strong>{number(point.value)}</strong></li>)}
-          </ol>
+        <div className="trend-instrument-title">
+          <h3>hs-CRP <span className="trend-focus-label">{focusLabel}</span></h3>
+          <p className="trend-example-label" data-trend-disclosure>{c.disclosure}</p>
         </div>
-
+        <p className="trend-focus-value guided-value" data-trend-focus-value={alexFocusReading.value}>
+          <span className="sr-only">{focusValue} mg/L</span>
+          <span aria-hidden="true"><DotNumber value={focusValue} density="coarse" calm active={false}/><small>mg/L</small></span>
+        </p>
+      </div>
+      <div className="trend-evidence-grid" id="trend-story-chart">
+        <div className="trend-plot" aria-hidden="true" data-trend-axis-min="0" data-trend-axis-max="3">
+          <svg viewBox="0 0 800 260" preserveAspectRatio="none">
+            {ticks.map(tick => <path key={tick} className="trend-grid-line" d={`M56 ${plotY(tick)}H752`} vectorEffect="non-scaling-stroke"/>)}
+            <path className="trend-focus-rule" d={`M${focusPoint.x} 18V236`} vectorEffect="non-scaling-stroke"/>
+            <path className="trend-history-trace" d={historyPath} vectorEffect="non-scaling-stroke" data-trend-trace/>
+          </svg>
+          <div className="trend-axis-labels">{ticks.map(tick => <span key={tick} style={{top: `${plotY(tick) / 260 * 100}%`}}>{tick}</span>)}</div>
+          {points.map(point => {
+            const focused = point.id === alexFocusReading.id;
+            return <span key={point.id} className={focused ? 'trend-focus-point' : 'trend-history-point'}
+              style={{left: `${point.x / 800 * 100}%`, top: `${point.y / 260 * 100}%`}}
+              data-trend-focus-point={focused || undefined} data-trend-point-value={point.value}/>;
+          })}
+        </div>
+        <ol className="trend-reading-labels" role="list" aria-label={c.chartLabel}>
+          {points.map(point => <li key={point.id} style={{left: `${point.x / 800 * 100}%`}}
+            data-trend-reading={point.id} data-history-reading={point.id !== alexFocusReading.id}>
+            <span className="trend-reading-id"><span className="sr-only">{alex.reading} </span>{formatAlexReadingId(point.id)}</span>{' '}
+            <strong>{formatAlexValue(point.value, locale)}<span className="sr-only"> mg/L</span></strong>
+          </li>)}
+        </ol>
       </div>
       <div className="trend-insight" id="trend-story-interpretation">
-        {modes.map(view=>{
-          const interpretation=c.interpretations[view];
-          return <div key={view} className="trend-interpretation" data-trend-interpretation={view} data-active={view===mode} aria-hidden={view!==mode}>
-            <h3 className="trend-interpretation-question">{interpretation.question}</h3>
-          </div>;
-        })}
+        {modes.map(mode => <p key={mode} className="trend-interpretation" data-trend-interpretation={mode}>{interpretations[mode]}</p>)}
       </div>
-      <details className="trend-context-details"><summary><span>{c.detailsLabel}</span><Arrow direction="down"/></summary>
+      <details className="trend-context-details">
+        <summary><span>{c.detailsLabel}</span><Arrow direction="down"/></summary>
         <aside className="trend-context" aria-labelledby="trend-context-title" data-trend-context>
-          <p id="trend-context-title">{alex.contextTitle}<span>{alex.contextSource}</span></p>
-          <ul>{alex.contextNotes.map(note=><li key={note}>{note}</li>)}</ul>
+          <p id="trend-context-title">{alex.contextTitle} · {focusLabel}<span>{alex.contextSource}</span></p>
+          <ul>{alex.contextNotes.map(note => <li key={note}>{note}</li>)}</ul>
           <p className="trend-context-limit" data-trend-limit>{alex.limit}</p>
         </aside>
         <a className="trend-method-link" href={href(`${businessLinks.science}#science-comparison-title`)} data-trend-method>{c.methodLink}<Arrow/></a>
       </details>
-      <span className="sr-only" role="status" aria-live="polite" aria-atomic="true" data-trend-announcement>{announcement}</span>
+      <span className="sr-only" role="status" aria-atomic="true" data-trend-announcement>{announcement}</span>
     </div>
   </section>;
 }

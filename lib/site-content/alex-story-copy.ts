@@ -1,53 +1,72 @@
-/** Fictional teaching case. Context is self-reported and remains the same at every explanation level. */
-export const alexStoryReadings = [0.8, 0.9, 0.8, 2.1] as const;
+/** A fictional case shared by Alex's detailed result and the later Trendlines chapter. */
+export const alexStoryReadings = [
+  {id: 1, value: 0.8, workout: false},
+  {id: 2, value: 0.9, workout: false},
+  {id: 3, value: 2.1, workout: true},
+  {id: 4, value: 0.8, workout: false},
+] as const;
+
+// Front-end review cutoff, inclusive. Reconcile with the dashboard reference during migration.
+export const alexExampleOptimalUpper = 0.9;
+
+export const alexFocusReading = alexStoryReadings.find(reading => reading.id === 3)!;
+
+export function formatAlexValue(value: number, locale: 'en' | 'es') {
+  return value.toFixed(1).replace('.', locale === 'es' ? ',' : '.');
+}
+
+export function formatAlexReadingId(id: number) {
+  return String(id).padStart(2, '0');
+}
+
 export const alexStoryCopy = {
   en: {
-    eyebrow: 'ALEX · A FICTIONAL EXAMPLE',
-    title: 'Alex has one question.',
-    question: 'Why is my inflammation marker higher?',
-    invitation: 'His history and blood-draw notes help put the number in perspective.',
-    evidence: 'Reading 04 · Illustrative result',
+    eyebrow: 'Alex · Fictional example',
+    reading: 'Reading',
     contextTitle: 'Blood-draw notes',
-    contextSource: 'Self-reported',
-    contextNotes: ['Hard workout · previous 24 hours', 'No recent illness reported'],
-    purposes: {simple: 'Plain language', balanced: 'How it works', advanced: 'Clinical detail'},
+    contextSource: 'Self-reported by Alex',
+    contextNotes: ['Hard workout in the previous 24 hours', 'No recent illness reported'],
+    languageLabel: 'Choose a language level.',
+    levels: {simple: 'Beginner language', advanced: 'Advanced language'},
+    opener: 'EVA explains your result using earlier tests and what you tell us about the day your blood was drawn.',
+    previous: 'Previous result',
+    workout: 'Alex reported a hard workout in the 24 hours before this blood draw.',
+    optimalStatus: 'Above the optimal range',
+    optimalLimit: 'Optimal range: up to {value} mg/L',
+    question: 'What does this result mean?',
     paragraphs: {
-      simple: 'Alex’s inflammation marker is higher than before. A hard workout can temporarily raise it, but does not prove the cause. More than one measurement is needed to know whether the rise persists.',
-      balanced: 'Alex’s hs-CRP rose from 0.8 to 2.1 mg/L. Recent strenuous exercise may contribute, but neither the cause nor persistence is established. Comparable repeat measurements can help clarify the pattern.',
-      advanced: 'hs-CRP is a nonspecific marker of inflammation. Alex’s 0.8 → 2.1 mg/L rise follows self-reported strenuous exercise. Causality and persistence remain unconfirmed; biological and assay variation also affect interpretation. Comparable repeat measurements can help clarify the pattern.',
+      simple: 'This test measures a protein that can rise when there’s inflammation. Alex’s level went up since his last test. A hard workout can raise it for a while, so his training could be part of the story. One result alone can’t tell us why it rose or whether it will stay higher.',
+      advanced: 'hs-CRP is a nonspecific marker of inflammation. Alex’s result is higher than his prior reading. Recent strenuous exercise could have contributed to a transient rise, but a single measurement cannot establish its cause or whether it persists.',
     },
-    history: 'His results over time',
-    historyLabel: 'Fictional hs-CRP readings: 0.8, 0.9, 0.8 and 2.1 milligrams per litre. The latest draw follows a self-reported hard workout. This timing does not establish the cause of the rise.',
+    history: 'Results up to this reading',
     limit: 'Context informs the interpretation. It does not prove the cause.',
-    closing: 'The same result. The same context. At your level.',
     disclosure: 'Fictional example. Not a medical assessment.',
     detailsLabel: 'View history and blood-draw notes',
-    followUp: 'A clinician can assess whether another measurement after recovery would help.',
     explore: 'Explore sample dashboard',
     exploreDetail: 'Markers, history and ranges',
   },
   es: {
-    eyebrow: 'ALEX · UN EJEMPLO FICTICIO',
-    title: 'Alex tiene una pregunta.',
-    question: '¿Por qué subió mi marcador de inflamación?',
-    invitation: 'Su historial y los datos de la extracción ayudan a poner la cifra en contexto.',
-    evidence: 'Lectura 04 · Resultado ilustrativo',
+    eyebrow: 'Alex · Ejemplo ficticio',
+    reading: 'Lectura',
     contextTitle: 'Datos de la extracción',
-    contextSource: 'Declarados por Alex',
-    contextNotes: ['Ejercicio intenso · últimas 24 horas', 'Sin enfermedad reciente declarada'],
-    purposes: {simple: 'Lenguaje claro', balanced: 'Cómo funciona', advanced: 'Detalle clínico'},
+    contextSource: 'Según Alex',
+    contextNotes: ['Entrenamiento intenso en las 24 horas previas', 'No refirió ninguna enfermedad reciente'],
+    languageLabel: 'Elige el nivel de lenguaje.',
+    levels: {simple: 'Lenguaje básico', advanced: 'Lenguaje avanzado'},
+    opener: 'EVA explica tu resultado a partir de tus análisis anteriores y de lo que nos cuentas del día de la extracción.',
+    previous: 'Resultado anterior',
+    workout: 'Alex contó que había entrenado intensamente en las 24 horas previas a esta extracción.',
+    optimalStatus: 'Por encima del rango óptimo',
+    optimalLimit: 'Rango óptimo: hasta {value} mg/L',
+    question: '¿Qué significa este resultado?',
     paragraphs: {
-      simple: 'El marcador de inflamación de Alex subió. El ejercicio intenso puede elevarlo temporalmente, pero no demuestra la causa. Hacen falta más mediciones para saber si la subida persiste.',
-      balanced: 'La hs-CRP de Alex pasó de 0,8 a 2,1 mg/L. El ejercicio reciente podría influir, pero la causa y la persistencia siguen sin confirmar. Comparar mediciones repetidas en condiciones similares puede aclarar el patrón.',
-      advanced: 'La hs-CRP es un marcador inespecífico de inflamación. La subida de Alex de 0,8 a 2,1 mg/L sigue al ejercicio intenso declarado. La causa y la persistencia no están confirmadas; también importan la variación biológica y analítica.',
+      simple: 'Este análisis mide una proteína que puede subir cuando hay inflamación. El nivel de Alex subió respecto a su último análisis. Un entrenamiento intenso puede elevarlo durante un tiempo, así que el ejercicio pudo influir. Un solo resultado no dice por qué subió ni si se mantendrá más alto.',
+      advanced: 'La hs-CRP es un marcador inespecífico de inflamación. El resultado de Alex es superior al anterior. El ejercicio intenso reciente pudo contribuir a una elevación transitoria, pero una sola medición no permite determinar su causa ni si persiste.',
     },
-    history: 'Sus resultados en el tiempo',
-    historyLabel: 'Lecturas ficticias de hs-CRP: 0,8, 0,9, 0,8 y 2,1 miligramos por litro. Alex declaró ejercicio intenso antes de la última extracción. La coincidencia no demuestra la causa de la subida.',
+    history: 'Resultados hasta esta lectura',
     limit: 'El contexto orienta la interpretación. No demuestra la causa.',
-    closing: 'El mismo resultado. El mismo contexto. A tu nivel.',
     disclosure: 'Ejemplo ficticio. No es una valoración médica.',
     detailsLabel: 'Ver historial y datos de la extracción',
-    followUp: 'Un profesional puede valorar si conviene repetir la medición tras la recuperación.',
     explore: 'Explora el panel de ejemplo',
     exploreDetail: 'Marcadores, historial e intervalos',
   },

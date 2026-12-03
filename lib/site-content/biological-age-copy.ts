@@ -2,7 +2,7 @@
 export const biologicalAgeCopy = {
   en: {
     kicker: 'YOUR EVOLUTION',
-    availability: 'WHEN THE REQUIRED DATA ARE AVAILABLE',
+    availability: 'ONLY EVA SCORE AT LAUNCH',
     headline: ['Your age tells', 'part of the story.'],
     intro: 'Individual values tell you one part. These two measures bring them together from different perspectives.',
     definitions: [
@@ -13,21 +13,19 @@ export const biologicalAgeCopy = {
       },
       {
         id: 'longevity-score',
-        label: 'Longevity score',
+        label: 'EVA Score',
         description: 'How close your values are to the targets used by EVA’s method.',
       },
     ],
-    exampleLabel: 'An illustrative comparison of chronological and estimated biological age',
-    chronologicalLabel: 'Chronological age',
-    estimatedLabel: 'Estimated biological age',
-    years: 'years',
-    differenceCaption: 'Difference between the two ages in this example.',
-    note: 'Illustrative ages, not a prediction of your result. Availability depends on the data in your report.',
+    exampleLabel: 'Biological age prototype · fictional data',
+    ageValue: '29 years',
+    ageDifference: '5 years below chronological age',
+    note: 'At launch, you’ll see your EVA Score if there’s enough data. Biological age is shown only in the prototype.',
     link: 'How these measures work',
   },
   es: {
     kicker: 'TU EVOLUCIÓN',
-    availability: 'CUANDO ESTÁN LOS DATOS NECESARIOS',
+    availability: 'SOLO EVA SCORE EN EL LANZAMIENTO',
     headline: ['Tu edad cuenta', 'una parte.'],
     intro: 'Cada valor cuenta una parte. Estas dos medidas los reúnen desde perspectivas distintas.',
     definitions: [
@@ -38,16 +36,14 @@ export const biologicalAgeCopy = {
       },
       {
         id: 'longevity-score',
-        label: 'Puntuación de longevidad',
+        label: 'EVA Score',
         description: 'Hasta qué punto tus valores se acercan a los objetivos del método de EVA.',
       },
     ],
-    exampleLabel: 'Una comparación ilustrativa de la edad cronológica y la edad biológica estimada',
-    chronologicalLabel: 'Edad cronológica',
-    estimatedLabel: 'Edad biológica estimada',
-    years: 'años',
-    differenceCaption: 'Diferencia entre las dos edades de este ejemplo.',
-    note: 'Edades ilustrativas, no una predicción de tu resultado. La disponibilidad depende de los datos de tu informe.',
+    exampleLabel: 'Prototipo de edad biológica · datos ficticios',
+    ageValue: '29 años',
+    ageDifference: '5 años menos que la edad cronológica',
+    note: 'En el lanzamiento verás tu EVA Score si hay datos suficientes. La edad biológica solo aparece en el prototipo.',
     link: 'Cómo funcionan estas medidas',
   },
 } as const;

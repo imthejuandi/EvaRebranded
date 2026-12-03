@@ -30,9 +30,19 @@ export function bodyLampGuidance(progress:number,col:number,row:number){
 }
 type Site={x:number;y:number;col:number;row:number;maskIndex:number;quiet:number;seed:number;delay:number;orbLight:number};
 const cache=new Map<string,{layout:ReturnType<typeof bodySignalLayout>;sites:Site[]}>();
-function screen(width:number,height:number){
- const key=`${width}/${height}`,cached=cache.get(key);if(cached)return cached;
+function screen(width:number,height:number,panelSequence:boolean){
+ const key=`${width}/${height}/${panelSequence}`,cached=cache.get(key);if(cached)return cached;
  const layout=bodySignalLayout(width,height),{mobile,pitch,left,top}=layout,sites:Site[]=[];
+ // Sample the original glyphs into the clear space between headline and caption.
+ // The underlying physical lamp grid never changes, including during a fork.
+ const captionLimit=height-288;
+ const compact=panelSequence && mobile && height>width && top+(HALFTONE_ROWS-1)*pitch>captionLimit;
+ const titleLimit=height*.15+2.06*Math.min(width*.117,height*.065)+12;
+ const glyphPitch=compact?Math.max(1,Math.min(pitch,(captionLimit-titleLimit)/(HALFTONE_ROWS-1))):pitch;
+ const glyphTop=compact?captionLimit-(HALFTONE_ROWS-1)*glyphPitch:top;
+ const midCol=(HALFTONE_COLS-1)/2;
+ const orbRadius=compact?Math.max(12,(captionLimit-titleLimit)*.48):Math.min(width*(mobile?.49:.27),height*.3);
+ const orbCenterY=compact?(captionLimit+titleLimit)/2:height*.48;
  for(let row=Math.floor(-top/pitch)-1;row<=Math.ceil((height-top)/pitch)+1;row++)for(let col=Math.floor(-left/pitch)-1;col<=Math.ceil((width-left)/pitch)+1;col++){
   const x=left+col*pitch,y=top+row*pitch;
   const introFont=mobile?Math.min(width*.109,height*.059):width*.047;
@@ -43,19 +53,32 @@ function screen(width:number,height:number){
   const controls=quietSpot(x,y,width*.5,height-38,width*.9,35);
   const quiet=title*caption*kicker*controls;
   const seed=lampSeed(col,row),delay=.12*clamp(row/(HALFTONE_ROWS-1))+.06*seed;
-  const orbRadius=Math.min(width*(mobile?.49:.27),height*.3);
-  const distance=Math.hypot((x-width*(mobile?.5:.73))/orbRadius,(y-height*.48)/orbRadius);
+  const distance=Math.hypot((x-width*(mobile?.5:.73))/orbRadius,(y-orbCenterY)/orbRadius);
   const orbLight=smooth((1.12-distance)/.4)*Math.sqrt(Math.max(0,1-Math.min(1,distance*.82)**2));
-  sites.push({x,y,col,row,seed,delay,maskIndex:col>=0&&col<HALFTONE_COLS&&row>=0&&row<HALFTONE_ROWS?row*HALFTONE_COLS+col:-1,quiet,orbLight});
+  const maskCol=compact?Math.round(midCol+(col-midCol)*pitch/glyphPitch):col;
+  const maskRow=compact?Math.round((y-glyphTop)/glyphPitch):row;
+  const maskIndex=maskCol>=0&&maskCol<HALFTONE_COLS&&maskRow>=0&&maskRow<HALFTONE_ROWS?maskRow*HALFTONE_COLS+maskCol:-1;
+  sites.push({x,y,col,row,seed,delay,maskIndex,quiet,orbLight});
  }
  if(cache.size>5)cache.clear();const result={layout,sites};cache.set(key,result);return result;
 }
+type SignalFork = {mix:number;spread:number;startX:number;endX:number;centerY:number;halfGap:number};
+
+/** Two arms share the same origin, lamp grid and material clock. */
+function forkLight(x:number,y:number,pitch:number,fork:SignalFork){
+ const u=(x-fork.startX)/(fork.endX-fork.startX);
+ const offset=fork.halfGap*fork.spread*smooth((u-.12)/.77);
+ const dx=Math.max(fork.startX-x,0,x-fork.endX);
+ const dy=Math.abs(y-fork.centerY)-offset;
+ return smooth((2.1-Math.hypot(dx,dy)/pitch)/1.2);
+}
+
 /** Gradual light guidance reveals numerals inside the continuous living field. */
-export function bodySignalState(frame:number,width=1440,height=900,options:{materialFrame?:number;orb?:number;language?:'es'|'en'}={}){
+export function bodySignalState(frame:number,width=1440,height=900,options:{materialFrame?:number;orb?:number;language?:'es'|'en';fork?:SignalFork}={}){
  const f=Math.max(0,Math.min(BODY_SIGNAL_DURATION-1,frame));
  const materialFrame=options.materialFrame??f,orb=clamp(options.orb??0);
  const progress=clamp((f-BODY_RESOLVE_START)/(BODY_RESOLVE_END-BODY_RESOLVE_START)),resolve=smooth(progress);
- const {sites,layout}=screen(width,height),{pitch}=layout;
+ const {sites,layout}=screen(width,height,!!options.fork),{pitch}=layout;
  const phase=bodyNumberPhase(f);
  const points=sites.map(p=>{
   const lamp=livingLamp(p.col,p.row,materialFrame,p.seed);
@@ -68,10 +91,16 @@ export function bodySignalState(frame:number,width=1440,height=900,options:{mate
   const veil=.2+.8*p.quiet;
   const glyphEnergy=clamp(lamp.light*veil+local*bias*(on?1:veil));
   const orbEnergy=clamp((lamp.light*(.08+.92*p.orbLight)+.16*p.orbLight)*veil);
-  const energy=glyphEnergy*(1-orb)+orbEnergy*orb;
+  let energy=glyphEnergy*(1-orb)+orbEnergy*orb;
+  if(options.fork && options.fork.mix>0){
+   const fork=options.fork,light=forkLight(p.x,p.y,pitch,fork);
+   const background=clamp(lamp.light*.23+.035)*veil;
+   const pathEnergy=background+(1-background)*light*(.88+.12*lamp.light);
+   energy+=(pathEnergy-energy)*fork.mix;
+  }
   const floor=layout.mobile?.14:.10;
   const opacity=floor+(1-floor)*energy;
   return {x:p.x,y:p.y,r:pitch*lamp.radius,opacity,on};
  });
- return {frame:f,materialFrame,orb,resolve,chapter:bodySignalChapter(f),phase:f<BODY_RESOLVE_START?'body' as const:f<BODY_RESOLVE_END?'interpret' as const:'data' as const,points,layout};
+ return {frame:f,materialFrame,orb,resolve,fork:options.fork,chapter:bodySignalChapter(f),phase:f<BODY_RESOLVE_START?'body' as const:f<BODY_RESOLVE_END?'interpret' as const:'data' as const,points,layout};
 }

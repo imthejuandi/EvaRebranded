@@ -18,30 +18,37 @@ function DotImpression({percent}: {percent: number}) {
   </svg>;
 }
 
-export function ReportUnderstanding({calm}: {calm: boolean}) {
+export function ReportUnderstanding({calm, cinematic = false, fallbackAnchor = false}: {calm: boolean; cinematic?: boolean; fallbackAnchor?:boolean}) {
   const {locale, href} = useSiteLanguage();
   const copy = reportUnderstanding[locale];
   const uploadHref = flowHref(businessLinks.signup, {plan: 'free', returnTo: businessLinks.upload, reportId: null, invalidPlan: false});
 
-  return <section id={reportChapterId} className="report-understanding" data-problem-chapter data-calm={calm}
-    aria-labelledby="report-understanding-title" tabIndex={-1}>
+  return <section id={reportChapterId} className="report-understanding" data-problem-chapter data-calm={calm} data-cinematic-evidence={cinematic}
+    aria-labelledby={cinematic ? undefined : "report-understanding-title"} tabIndex={-1}>
+    {fallbackAnchor&&<div id="runner-motion-static" className="runner-motion-static-anchor" tabIndex={-1}/>}
+    {!cinematic && <picture className="report-runner-portrait" aria-hidden="true">
+      <source media="(max-width: 720px)" srcSet="/art/runner-scroll/approach-hold-60-mobile.png"/>
+      <img src="/art/runner-scroll/approach-hold-60-desktop.png" width="1920" height="1080" alt=""/>
+    </picture>}
     <div className="report-poster">
-      <h2 id="report-understanding-title">{copy.heading[0]} <em>{copy.heading[1]}</em></h2>
-      <div className="report-evidence">
-        <p className="report-lead">{copy.lead}</p>
-        <ul className="report-findings">
-          {copy.statistics.map(stat => <li key={stat.value} data-statement-fact>
-            <p className="report-finding">
-              <span className="report-value">{stat.value.slice(0, -1)}<span>%</span></span>{' '}
-              <span className="report-description">{stat.text}{' '}
-                <a href={stat.sourceHref} aria-label={stat.sourceDescription} data-statement-source>{stat.sourceLabel}</a>
-              </span>
-            </p>
-            <DotImpression percent={parseInt(stat.value, 10)}/>
-          </li>)}
-        </ul>
-        <p className="report-source-context">{copy.sourceContext}</p>
-      </div>
+      {!cinematic && <>
+        <h2 id="report-understanding-title">{copy.heading[0]} <em>{copy.heading[1]}</em></h2>
+        <div className="report-evidence">
+          <p className="report-lead">{copy.lead}</p>
+          <ul className="report-findings">
+            {copy.statistics.map(stat => <li key={stat.value} data-statement-fact>
+              <p className="report-finding">
+                <span className="report-value">{stat.value.slice(0, -1)}<span>%</span></span>{' '}
+                <span className="report-description">{stat.text}{' '}
+                  <a href={stat.sourceHref} aria-label={stat.sourceDescription} data-statement-source>{stat.sourceLabel}</a>
+                </span>
+              </p>
+              <DotImpression percent={parseInt(stat.value, 10)}/>
+            </li>)}
+          </ul>
+          <p className="report-source-context">{copy.sourceContext}</p>
+        </div>
+      </>}
       <div className="report-close" data-problem-choices>
         <p className="report-explanation">{copy.explanation}</p>
         <div className="report-action-group">

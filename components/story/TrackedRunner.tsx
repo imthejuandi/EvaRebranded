@@ -7,6 +7,7 @@ import {GlowMotion} from './GlowMotion';
 import {glowRunner} from '@/lib/design';
 import {HERO_ENTRANCE_RATE} from '@/lib/story-scroll-timing';
 import {setRunnerStyle} from '@/lib/runner-media';
+import {signalVisualEnd,signalRevealAt} from './runner-signal-clock';
 import {runnerPoint,runnerSignals,runnerSignalCopy,signalStart,signalProgress,signalsSettledAt,type SignalLanguage} from '@/lib/runner-signals';
 
 type Props={width:number;height:number;viewportWidth:number;viewportHeight:number;top:number;saludTop:number;enabled:boolean;active:boolean;language?:SignalLanguage;onPlaybackBlocked?:()=>void;onSignalsReady?:()=>void;signalsImmediate?:boolean;arrivalEnabled?:boolean;onArrivalUnavailable?:()=>void};
@@ -39,6 +40,8 @@ export function TrackedRunner({width,height,viewportWidth,viewportHeight,top,sal
  };
  // Save the renderer for both the decoded-video callback and the Studio clock.
  const draw=useRef<(time:number,revealSeconds:number)=>void>(()=>{});
+ const exitProgress=useRef<number|null>(null);
+ const freezeAt=useRef<number|null>(null);
  useEffect(()=>{
   const root=container.current;if(!root)return;
   const entries=runnerSignals.map(key=>({key,
@@ -48,9 +51,15 @@ export function TrackedRunner({width,height,viewportWidth,viewportHeight,top,sal
    label:root.querySelector<SVGGElement>(`[data-runner-signal="${key}"] [data-label]`)!,
    letters:Array.from(root.querySelectorAll<SVGTSpanElement>(`[data-runner-signal="${key}"] tspan`)),
   }));
+  const visualEnd=Math.max(...entries.map(e=>signalVisualEnd(signalStart[e.key],e.letters.length)));
+  root.dataset.signalEnd=String(visualEnd);
   draw.current=(time,revealSeconds)=>{
    if(arrivalConfig.current.enabled&&!timed)revealSeconds=Math.max(0,revealSeconds-RUNNER_ARRIVAL_LABEL_OFFSET);
    if(signalsImmediate)revealSeconds=5;
+   if(exitProgress.current===null)freezeAt.current=null;
+   else if(freezeAt.current===null)freezeAt.current=Math.min(revealSeconds,visualEnd);
+   revealSeconds=signalRevealAt(revealSeconds,freezeAt.current,exitProgress.current,signalStart.head/24);
+   root.dataset.signalReveal=revealSeconds.toFixed(4);
    const sourceHead=runnerPoint(time,'head',width,height);
    const driftX=(sourceHead[0]-width*.53)*.16;
    const driftY=(sourceHead[1]-height*.2)*.12;
@@ -75,6 +84,16 @@ export function TrackedRunner({width,height,viewportWidth,viewportHeight,top,sal
   };
   if(lastTime.current!==null||signalsImmediate)draw.current(lastTime.current??0,elapsed.current);
  },[width,height,viewportWidth,viewportHeight,top,saludTop,language,mobile,fontSize,signalsImmediate,timed]);
+ useEffect(()=>{
+  const root=container.current;
+  if(!root||timed)return;
+  const reverse=(event: Event)=>{
+   exitProgress.current=(event as CustomEvent<number|null>).detail;
+   draw.current(lastTime.current??0,elapsed.current);
+  };
+  root.addEventListener('eva-runner-reverse',reverse);
+  return()=>root.removeEventListener('eva-runner-reverse',reverse);
+ },[timed]);
  useEffect(()=>{
   if(timed){draw.current(frame/fps,frame/fps);return}
   const video=container.current?.querySelector('video');if(!video)return;
@@ -153,7 +172,7 @@ export function TrackedRunner({width,height,viewportWidth,viewportHeight,top,sal
  // The native playback loop survives scroll frames and pauses; no React render per frame.
  },[timed,timed?frame:0,fps,active]);
  return <div ref={container} data-tracked-runner data-arrival-state={!arrivalEnabled?'skipped':arrivalDone?'complete':'running'} style={{position:'relative',width:'100%',height:'100%'}}>
-  <GlowMotion {...glowRunner} inComposition priority mobileInkEdges featherSides={!mobile} enabled={enabled} active={active} onPlaybackBlocked={onPlaybackBlocked} onMediaError={onArrivalUnavailable}/>
+  <GlowMotion {...glowRunner} inComposition priority seekable mobileInkEdges featherSides={!mobile} enabled={enabled} active={active} onPlaybackBlocked={onPlaybackBlocked} onMediaError={onArrivalUnavailable}/>
   {arrivalEnabled&&!timed&&!arrivalDone&&<div ref={arrivalLayer} data-runner-arrival-layer style={{position:'absolute',left:-planeLeft,top:-top,width:viewportWidth,height:viewportHeight,zIndex:1,pointerEvents:'none'}}>
    <RunnerArrival ref={arrival} width={viewportWidth} height={viewportHeight} mediaRect={{x:planeLeft,y:top,width,height}} onComplete={()=>setArrivalDone(true)} onError={onArrivalUnavailable}/>
   </div>}

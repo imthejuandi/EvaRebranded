@@ -49,3 +49,40 @@ body:has(#una-senal[data-signal-in-view="true"]) .content-review-dock{visibility
   .signal-story-summary .signal-narrative h3{font-size:22px}
   .signal-story-summary .signal-narrative p{font-size:16px;line-height:1.55;margin-top:8px}
 }
+
+.signal-fork-labels p {
+  position: absolute;
+  z-index: 1;
+  transform: translateY(-50%);
+  font: 400 clamp(18px, 1.8vw, 28px)/1.2 'EVA Hanken', Arial, sans-serif;
+  letter-spacing: -.025em;
+  text-wrap: balance;
+  color: var(--paper);
+  text-shadow: 0 1px 2px var(--ink);
+}
+@media (max-width: 700px) {
+  .signal-fork-labels p {font-size: 18px}
+}
+.signal-narrative .signal-transcript-paths {margin: 12px 0 0; padding-left: 1.15em}
+.signal-narrative .signal-transcript-paths li {
+  display: list-item;
+  padding: 0;
+  border: 0;
+  font-size: 16px;
+  line-height: 1.5;
+}
+@media (scripting: none) {
+  #una-senal.signal-story {height: auto; padding: 80px var(--gutter)}
+  #una-senal.signal-story .signal-stage {display: none}
+  #una-senal .signal-accessible-summary {
+    position: static;
+    width: auto;
+    height: auto;
+    margin: 0;
+    overflow: visible;
+    clip: auto;
+    clip-path: none;
+    white-space: normal;
+  }
+  .signal-accessible-summary h2 {max-width: 20ch; margin: 0 0 32px; font-size: clamp(32px, 4vw, 58px); font-weight: 400; line-height: 1.06}
+}
