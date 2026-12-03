@@ -7,21 +7,23 @@ export type RunnerTriggerState = {
 
 type Request = 0 | 1 | 2;
 type Track = 'approach' | 'approach-return';
+type BacklightPlayback = {
+  advance(from: number, next: number, reverse: boolean): number;
+  pause(): void;
+};
 type FrameFallback = (progress: number, reverse: boolean) => 'ready' | 'loading' | 'unavailable';
 
 const UNAVAILABLE_TRACK_MS = 3600;
 const STALLED_TRACK_MS = 2400;
 const APPROACH_SECONDS = 4.583;
-// Match the full duration of the original 148-frame, 60 Hz light transition.
+// Match the authored lighting shot when advancing its decoded frame fallback.
 const APERTURE_MS = 148 * 1000 / 60;
 
-/** The approach follows native media time. From the held portrait onward,
- * the same plate remains on glass and a reversible clock opens its aperture.
- */
+/** Scroll requests a beat; presented footage owns the camera and the synced copy. */
 export function createRunnerTriggerPlayer(
   approach: HTMLVideoElement,
   onTick: (state: RunnerTriggerState) => void,
-  {reverseApproach, frameFallback, onFramesUnavailable}: {reverseApproach?: HTMLVideoElement; frameFallback?: FrameFallback; onFramesUnavailable?: () => void} = {},
+  {reverseApproach, frameFallback, onFramesUnavailable, backlight}: {reverseApproach?: HTMLVideoElement; frameFallback?: FrameFallback; onFramesUnavailable?: () => void; backlight?: BacklightPlayback} = {},
 ): {update(request: Request, visible: boolean): void; holdQuestion(): void; dispose(): void} {
   const tracks: Array<readonly [Track, HTMLVideoElement]> = [['approach', approach]];
   if (reverseApproach) tracks.push(['approach-return', reverseApproach]);
@@ -199,7 +201,8 @@ export function createRunnerTriggerPlayer(
     else if (state.phase === 'question' && desired === 2) tell('backlight', 0, 'forward');
     else if (state.phase === 'backlight') {
       const direction = state.direction === 'reverse' ? -1 : 1;
-      const position = state.progress + direction * delta / APERTURE_MS;
+      const next = Math.max(0, Math.min(1, state.progress + direction * delta / APERTURE_MS));
+      const position = backlight?.advance(state.progress, next, direction < 0) ?? next;
       if (position >= 1 - 1e-9 && direction > 0) tell('evidence', 1);
       else if (position <= 1e-9 && direction < 0) tell('question', 1);
       else tell('backlight', position, state.direction);
@@ -307,6 +310,7 @@ export function createRunnerTriggerPlayer(
 
   function wake() {
     if (!canPlayNow()) {
+      backlight?.pause();
       if (active) pause(clip(active));
       cancel();
       return;
