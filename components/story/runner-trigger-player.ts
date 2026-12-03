@@ -259,7 +259,20 @@ export function createRunnerTriggerPlayer(
       // sheet holds its own presentation clock below and never accrues debt.
       const increment = Math.min(180, delta) * RUNNER_CAMERA_PLAYBACK_RATE / (275 / 60 * 1000);
       const next = Math.max(0, Math.min(1, state.progress + (reverse ? -increment : increment)));
-      if (fadingToStill) {
+      const currentFrame = Math.round(state.progress * 274), nextFrame = Math.round(next * 274);
+      const decodedFrame = Math.round(presentedTime * 60);
+      if (enteringOnFrames && decodedFrame > Math.max(8, currentFrame) && decodedFrame <= nextFrame && !approach.seeking) {
+        // Native may have presented one of the source frames crossed by this
+        // refresh. Claim it before asking for an unready fallback sheet; it
+        // advances the displayed pose without skipping ahead of the clock.
+        enteringOnFrames = sampling = entryHeld = false;
+        if (entryCallback) approach.cancelVideoFrameCallback(entryCallback);
+        entryCallback = 0;
+        previousTime = approach.currentTime;
+        stagnant = 0;
+        tell('approach', decodedFrame / 274);
+        resume();
+      } else if (fadingToStill) {
         waitingForSheet += delta;
         if (waitingForSheet >= 160) finish(active);
       } else {
@@ -270,29 +283,16 @@ export function createRunnerTriggerPlayer(
           else {
             tell('approach', next, reverse ? 'reverse' : undefined);
             if (enteringOnFrames) {
-              const frame = Math.round(next * 274), decoded = Math.round(presentedTime * 60);
-              if (frame > 8 && decoded === frame && !approach.seeking) {
-                // Changing the displayed surface cannot change the pose:
-                // this exact HD frame has already reached the compositor.
-                enteringOnFrames = sampling = entryHeld = false;
-                if (entryCallback) approach.cancelVideoFrameCallback(entryCallback);
-                entryCallback = 0;
-                previousTime = approach.currentTime;
-                stagnant = 0;
-                tell('approach', next);
-                resume();
-              } else {
-                if (entryHeld && decoded < frame) {entryHeld = false;resume();}
-                const target = frame / 60;
-                if (!entryHeld && frame > 8 && approach.readyState >= 2 && !approach.seeking &&
-                    target - approach.currentTime > 2 / 60 && now - entrySeekAt > 160) {
-                  // Only the hidden decoder seeks. The visible source clock
-                  // never stops, restarts or jumps to cover decoder startup.
-                  entrySeekAt = now;
-                  try {approach.currentTime = Math.min(target + 3 / 60, approach.duration - 1 / 60);} catch {}
-                }
-                resume();
+              if (entryHeld && decodedFrame < nextFrame) {entryHeld = false;resume();}
+              const target = nextFrame / 60;
+              if (!entryHeld && nextFrame > 8 && approach.readyState >= 2 && !approach.seeking &&
+                  target - approach.currentTime > 2 / 60 && now - entrySeekAt > 160) {
+                // Only the hidden decoder seeks. The visible source clock
+                // never stops, restarts or jumps to cover decoder startup.
+                entrySeekAt = now;
+                try {approach.currentTime = Math.min(target + 3 / 60, approach.duration - 1 / 60);} catch {}
               }
+              resume();
             }
           }
         } else {
