@@ -183,7 +183,7 @@ async function check(browser, mobile, blocked) {
         assert.ok(sources.has('video'), 'The decoded native backlight movie was never painted.');
         const used = await page.locator('video[data-light-track="' + direction + '"]').evaluate(video =>
           ({time: video.currentTime, speed: video.playbackRate}));
-        assert.ok(used.time > 1 && used.speed === 1, 'Native backlight must play at its authored speed.');
+        assert.ok(used.time > 1 && used.speed === 1.2, 'Native backlight must play 20 percent faster.');
       }
       assert.ok(samples.some(r => r.frame < 25) && samples.some(r => r.frame > 124), 'The shot must reach both ends.');
       assert.ok(samples.filter(r => r.frame > 22 && r.frame < 116 && r.evidence > .05).length >= 2, 'Movie motion must coincide with the second text.');

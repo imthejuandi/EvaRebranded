@@ -1,3 +1,5 @@
+export const RUNNER_CAMERA_PLAYBACK_RATE = 1.2;
+
 export type RunnerTriggerState = {
   phase: 'hero' | 'approach' | 'question' | 'backlight' | 'evidence';
   progress: number;
@@ -10,6 +12,7 @@ type Track = 'approach' | 'approach-return';
 type BacklightPlayback = {
   advance(from: number, next: number, reverse: boolean): number;
   pause(): void;
+  reset(): void;
 };
 type FrameFallback = (progress: number, reverse: boolean) => 'ready' | 'loading' | 'unavailable';
 
@@ -17,14 +20,14 @@ const UNAVAILABLE_TRACK_MS = 3600;
 const STALLED_TRACK_MS = 2400;
 const APPROACH_SECONDS = 4.583;
 // Match the authored lighting shot when advancing its decoded frame fallback.
-const APERTURE_MS = 148 * 1000 / 60;
+const APERTURE_MS = 148 * 1000 / (60 * RUNNER_CAMERA_PLAYBACK_RATE);
 
 /** Scroll requests a beat; presented footage owns the camera and the synced copy. */
 export function createRunnerTriggerPlayer(
   approach: HTMLVideoElement,
   onTick: (state: RunnerTriggerState) => void,
   {reverseApproach, frameFallback, onFramesUnavailable, backlight}: {reverseApproach?: HTMLVideoElement; frameFallback?: FrameFallback; onFramesUnavailable?: () => void; backlight?: BacklightPlayback} = {},
-): {update(request: Request, visible: boolean): void; holdQuestion(): void; dispose(): void} {
+): {update(request: Request, visible: boolean): void; holdQuestion(): void; reset(): void; dispose(): void} {
   const tracks: Array<readonly [Track, HTMLVideoElement]> = [['approach', approach]];
   if (reverseApproach) tracks.push(['approach-return', reverseApproach]);
   const clip = (track: Track) => track === 'approach' ? approach : reverseApproach!;
@@ -32,8 +35,8 @@ export function createRunnerTriggerPlayer(
     video.defaultMuted = true;
     video.muted = true;
     video.playsInline = true;
-    video.defaultPlaybackRate = 1;
-    video.playbackRate = 1;
+    video.defaultPlaybackRate = RUNNER_CAMERA_PLAYBACK_RATE;
+    video.playbackRate = RUNNER_CAMERA_PLAYBACK_RATE;
     video.loop = false;
   }
 
@@ -212,7 +215,7 @@ export function createRunnerTriggerPlayer(
       const reverse = active === 'approach-return';
       // Respect real shot duration even on a low-refresh display. A delayed
       // sheet holds its own presentation clock below and never accrues debt.
-      const increment = Math.min(180, delta) / (275 / 60 * 1000);
+      const increment = Math.min(180, delta) * RUNNER_CAMERA_PLAYBACK_RATE / (275 / 60 * 1000);
       const next = Math.max(0, Math.min(1, state.progress + (reverse ? -increment : increment)));
       if (fadingToStill) {
         waitingForSheet += delta;
@@ -329,6 +332,19 @@ export function createRunnerTriggerPlayer(
   document.addEventListener('visibilitychange', wake);
   return {
     update,
+    reset() {
+      if (disposed) return;
+      cancel();
+      stop();
+      backlight?.reset();
+      for (const [, video] of tracks) rewind(video);
+      desired = 0;
+      previousRequest = 0;
+      stagnant = 0;
+      previousTime = 0;
+      lastSent = undefined;
+      tell('hero', 0);
+    },
     holdQuestion() {
       if (disposed) return;
       stop();

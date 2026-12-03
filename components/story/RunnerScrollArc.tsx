@@ -100,6 +100,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
     let prevExit = -1, triggerAt = 0;
     let desired: 0|1|2 = 0, stageInView = true, leftEarly = false;
     let returningToRun=false, rearmAfter=0, signalReturnAt=0;
+    let internalTopScroll = false;
     let questionAt = 0, evidenceAt = 0, wheelAt = -Infinity, wheelStart = 0, wheelAccum = 0;
     let touch: {x:number;y:number;started:number;used:boolean;captured:boolean} | null = null;
     let lastInput = 0, visualScroll = 0;
@@ -276,6 +277,51 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
       el.dataset.arcCut = cut ? 'live' : 'original';
       stage.dispatchEvent(new Event('eva-arc-cut'));
     };
+    const scrollToOpening = () => {
+      internalTopScroll = Math.abs(scrollY - layout.top) > 1;
+      window.scrollTo({top:layout.top,behavior:'instant'});
+    };
+    const resetAtTop = () => {
+      const native=stage.querySelector<HTMLVideoElement>('[data-tracked-runner] video');
+      if (nativeCb) native?.cancelVideoFrameCallback?.(nativeCb);
+      nativeCb=0;
+      returningToRun=false;
+      rearmAfter=signalReturnAt=triggerAt=questionAt=evidenceAt=0;
+      leadSeconds=leadStart=leadReturnStart=leadReturnFrom=0;
+      returnStart=returnAmount=waitingSince=closingShutterAt=0;
+      desired=0;
+      gateRun=null;
+      activeGate=lastNativeSample=-1;
+      touch=null;
+      wheelAccum=0;
+      wheelAt=-Infinity;
+      for (const node of [el,visual,stalledCover.current]) {
+        node?.getAnimations().forEach(animation=>animation.cancel());
+      }
+      if (stalledCover.current) stalledCover.current.style.opacity='0';
+      if (staticTransfer && visual) visual.style.opacity='';
+      staticTransfer=false;
+      delete el.dataset.arcReturned;
+      trigger?.reset();
+      restoreStride();
+      setCut(false);
+      paintLead(0);
+      signalAt(-1);
+      set('--arc-show',0);
+      el.dataset.arcBeat='hero';
+      el.dataset.arcProgress='0';
+      last=-1;
+      if (native?.paused) void native.play().catch(()=>{});
+    };
+    const onScroll = () => {
+      if (mode==='trigger' && scrollY<=layout.top+1) {
+        // Captured reverse gestures own their return. Browser jump-to-top
+        // actions restore the hero immediately, including from below the story.
+        if (internalTopScroll) internalTopScroll=false;
+        else if (triggerAt || cut || returningToRun || rearmAfter || nativeState.phase!=='hero') resetAtTop();
+      } else internalTopScroll=false;
+      schedule();
+    };
     const syncCut = (p: number) => {
       if (p <= .24) {setCut(false);return;}
       if (cut || (mode==='legacy' && approach.readyState < 2 && p < .82)) return;
@@ -408,6 +454,10 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
       const section=root.getBoundingClientRect();
       const box=stage.getBoundingClientRect();
       const runner=stage.querySelector('[data-layer="runner-plane"]')?.getBoundingClientRect();
+      const native=stage.querySelector<HTMLVideoElement>('[data-tracked-runner] video');
+      const nativeWidth=native?.videoWidth || 864;
+      const nativeHeight=native?.videoHeight || 1080;
+      const nativeScale=runner ? Math.max(runner.width/nativeWidth,runner.height/nativeHeight) : 1;
       if(mode==='trigger'&&runner&&entryAperture.current)drawEntryAperture(entryAperture.current,box,runner,field,box.width<=700);
       // Frame the question against its live text height so longer lines and safe areas still fit.
       const evidenceHeight = box.height * (box.height <= 660 ? .47 : .50);
@@ -420,9 +470,9 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
         questionRoom = (Math.max(0, Math.min(preferred, available)) - evidenceHeight) / box.height;
       }
       layout={questionRoom, top:section.top+scrollY,w:box.width||1,h:box.height||1,span:section.height||1,
-        rx:box.width/2,
+        rx:runner ? runner.left+runner.width/2-box.left : box.width/2,
         ry:runner?runner.top+runner.height/2-box.top:box.height/2,
-        rh:runner?.height??box.height*.82};
+        rh:runner ? nativeHeight*nativeScale : box.height*.82};
       last=-1;schedule();
     };
     const position = () => Math.max(0, Math.min(mode==='scroll'?3.55:1.92,(scrollY-layout.top)/layout.h));
@@ -433,7 +483,8 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
         set('--arc-scale',1);return;
       }
       const mobile=format==='mobile';
-      const ar=mobile?650/720:1280/720;
+      const ar=approach.videoWidth && approach.videoHeight
+        ? approach.videoWidth/approach.videoHeight : mobile?976/1080:1920/1080;
       const crop=mobile?mobileHeight:1;
       const matteH=layout.h*crop;
       const mediaH=Math.max(matteH,layout.w/ar), mediaW=mediaH*ar;
@@ -519,7 +570,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
                 if (previous<=gateRun.offset) {
                   gateRun=null;activeGate=-1;triggerAt=0;desired=0;
                   setCut(false);
-                  window.scrollTo({top:layout.top,behavior:'instant'});
+                  scrollToOpening();
                 }
                 schedule();
               } else if (frame<10) {
@@ -764,7 +815,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
       }else if(amount<0&&(nativeState.phase==='approach'||(nativeState.phase==='question'&&began>questionAt))){
         returningToRun=true;desired=0;schedule();
       }else if(amount<0 && !cut && triggerAt){
-        window.scrollTo({top:layout.top,behavior:'instant'});schedule();
+        scrollToOpening();schedule();
       }
     };
     const touchStart = (event: TouchEvent) => {
@@ -867,7 +918,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
     const runnerPlane=stage.querySelector('[data-layer="runner-plane"]');
     if(runnerPlane)observer.observe(runnerPlane);
     measure();
-    window.addEventListener('scroll', schedule, {passive: true});
+    window.addEventListener('scroll', onScroll, {passive: true});
     window.addEventListener('pageshow', schedule);
     document.addEventListener('visibilitychange', schedule);
     schedule();
@@ -905,7 +956,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
       if(mode==='trigger')foregroundControls.forEach(node=>{node.inert=false;node.removeAttribute('aria-hidden');});
       stage.querySelector('[data-tracked-runner]')?.dispatchEvent(new CustomEvent('eva-runner-reverse', {detail:null}));
       cancelAnimationFrame(raf);
-      window.removeEventListener('scroll', schedule);
+      window.removeEventListener('scroll', onScroll);
       window.removeEventListener('pageshow', schedule);
       document.removeEventListener('visibilitychange', schedule);
       approach.removeEventListener('loadeddata', readyA);
