@@ -88,7 +88,11 @@ async function check(browser, locale, width, height, mobile) {
   try {
     await page.addInitScript(installFrameClock);
     await page.goto(origin + '/' + locale, {waitUntil: 'domcontentloaded'});
-    await page.waitForFunction(() => Number(document.querySelector('[data-tracked-runner]')?.dataset.signalReveal) > 3.7);
+    await page.waitForFunction(() => {
+      const runner = document.querySelector('[data-tracked-runner]');
+      return document.querySelector('.runner-arc')?.dataset.arcMode === 'trigger' &&
+        runner?.querySelector('video')?.readyState >= 2 && Number(runner.dataset.signalReveal) > 0;
+    });
     await page.mouse.move(280, 390);
     const gesture = distance => advance(cdp, page, mobile, distance);
     const finish = name => page.waitForFunction(beat => {

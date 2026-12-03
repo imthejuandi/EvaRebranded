@@ -1,4 +1,19 @@
 {
+  "latest_runner_aperture_publication": {
+    "date": "2026-12-03",
+    "version": 81,
+    "status": "succeeded",
+    "site_commit": "0dc390e4cf65d662f36437b396c9041ea4c66ff0",
+    "version_id": "appgprj_6ae2409926cc819180f1453af398551d~appgver_ca078cf4cb288191b0e499cb9f41db65",
+    "deployment_id": "appgdep_6b11452bff108191a1fb8bb2bcd94c48",
+    "url": "https://eva-content-review.jdlagop.chatgpt.site/en",
+    "spanish_url": "https://eva-content-review.jdlagop.chatgpt.site/es",
+    "github_review_branch": "review/runner-aperture",
+    "github_review_commit": "3b1ca33c81fc70ace5b078ef09eef38c027d1e1e",
+    "scope": "Integrated the approved HD opening into the full review landing. The question, aperture reveal and return share one fixed portrait. The mask and the copy use one reversible clock. The normal-range chapter and all following sections match the last full review.",
+    "verification": "TypeScript, production build, clock unit tests, Chromium touch and wheel navigation, English/Spanish phone/desktop, reduced motion, and frame comparison. 149 rendered timestamps at 60 Hz per format including both endpoints. The permanently exposed face/torso regions were pixel-identical. Tested the deployed landing through the article and signup route. Physical iPhone Safari was not tested.",
+    "test": "scripts/browser-qa/runner-aperture.cjs"
+  },
   "schema_version": 1,
   "title": "EVA current landing refinement session handoff",
   "prepared_date": "2026-11-24",
