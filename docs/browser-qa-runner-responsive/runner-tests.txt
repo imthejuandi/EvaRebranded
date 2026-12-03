@@ -1,0 +1,37 @@
+✔ a loading boundary retains the displayed sheet until a new frame is actually drawn (5.132604ms)
+✔ warming HD positions prepares only current and next sheets without painting or changing visibility (4.634054ms)
+✔ desktop handoff waits for exact-phase preroll and registered release cells (1.790294ms)
+✔ equal scroll distance advances equal footage time in both beats (1.957789ms)
+✔ scrubbing is reversible and does not jump on a matching-stride cut (0.400073ms)
+✔ reverse starts at the visible reveal time, and ends with no labels visible (1.625753ms)
+✔ every reverse frame retraces the entrance at the original speed, including a partial arrival (0.524109ms)
+✔ the complete forward and reverse lighting shot runs 20 percent faster at differing refresh rates (8.488964ms)
+✔ a direction change retraces the current aperture with a proportional remaining distance (0.372194ms)
+✔ tab and offscreen suspensions preserve the aperture without banking hidden time (0.819853ms)
+✔ a fling during the approach cannot queue the aperture and the return keeps its native decoder (1.177629ms)
+✔ missing mobile media plays actual frames, holds a late sheet, and reverses at the displayed pose (0.992887ms)
+✔ a rejected inline play uses the mobile camera sequence and never jumps to the portrait (1.36104ms)
+✔ when both moving sources fail, the player allows a transfer through ink before the static question (0.692595ms)
+✔ jump-to-top resets active camera, reverse and lighting without replay or queued work (0.952455ms)
+✔ the entry carries preroll elapsed time into moving source cells without replaying frame zero (1.425325ms)
+✔ HD claims the entry only when its actually presented frame matches the moving source clock (0.820124ms)
+✔ jump-to-top cancels the hidden decoder presentation callback during the entry bridge (0.332165ms)
+✔ unavailable entry cells retain playable native footage instead of forcing an early static question (0.275181ms)
+✔ a native entry failure preserves the already running source clock on the next paint (0.374066ms)
+✔ a crossed native frame claims the bridge before a delayed next fallback cell is requested (0.325311ms)
+✔ a committed unavailable-frame transfer finishes even when native presents a crossed frame during its fade (0.328788ms)
+✔ native progress and a stall fallback stay at the presented pose when currentTime advances alone (0.287029ms)
+✔ a loading late fallback keeps HD live and follows its recovered presentation before an atomic handover (0.53208ms)
+✔ an early native ended event completes moving frames from the visible pose before showing the question (1.070797ms)
+✔ reverse playback also ignores an advancing media clock until its frame is presented (0.290282ms)
+✔ a dequeued presentation from before a top reset cannot clear the replay callback handle (0.274253ms)
+✔ a captured reverse seeks the exact mirrored source frame, including the two endpoint neighborhoods (0.546364ms)
+✔ the approach keeps native cadence and advances exactly sixty fallback source frames per second (0.704119ms)
+ℹ tests 29
+ℹ suites 0
+ℹ pass 29
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 485.770152

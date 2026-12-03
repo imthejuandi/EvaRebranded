@@ -1,36 +1,41 @@
 {
   "latest_unified_landing": {
     "date": "2026-12-03",
-    "native_review_version": 92,
-    "sites_deployment": "appgdep_6b117cc61a208191b2e5f9cf4ad92503",
+    "native_review_version": 93,
+    "sites_deployment": "appgdep_6b1187d722f881919cd5d6303571b5cb",
     "sites_url": "https://eva-content-review.jdlagop.chatgpt.site",
     "vercel_project": "eva-rebranded",
     "vercel_url": "https://eva-rebranded.vercel.app",
-    "vercel_deployment": "dpl_Dfc45BDuxFqsPTSUadYTksPoWbtm",
+    "vercel_deployment": "dpl_DFi27C43gCgvdkyKnrZ6XTDitUeD",
     "vercel_status": "READY",
     "section_boundary": "Current runner opening and report introduction, followed by the private Alex review v9 from #otra-lectura through the end of the footer.",
     "lower_page_origin": "fada0496dd1a206e3d862ca5d6364558661a1da7",
     "github_review": "https://github.com/imthejuandi/EvaRebranded/pull/3",
-    "github_ui_commit": "e9724970a0fd66251cc91f4e117b01ad530ad47b",
-    "sites_ui_commit": "7563383995a3b51155f9003c7b8ae7588d369de0",
+    "github_ui_commit": "ede1d2a4c7b4b3dd930231356152711ef72dba40",
+    "sites_ui_commit": "614a9aa940906f5243a53966eeffa6578d83b130",
     "scope": "The unified landing includes the runner opening and report introduction, followed by Alex review v9 from #otra-lectura through the footer. The second opening text once again uses its original animated backlight shot.",
     "verification": "Matched server markup and linked resources in both languages. Verified the 0.9/1.0/2.9/3.0 mg/L boundaries, accessible range controls, Alex settings, manual trend views, Tasso, kit, results and footer. Browser tests used emulated mobile and desktop Chromium.",
     "launch": "The Vercel redesign project is separate from eva-health. The live customer domain and its real account, upload and purchase flows require a deliberate production integration and cutover.",
-    "runner_opening": "Version 92 repairs the owner-rejected version 91 playback/layout path. Native framing and stall recovery follow sustained presented-frame metadata, with exact forward/reverse poses. Matching backup cells are prepared in a bounded cache before retiring native playback. Mobile footage fills the viewport until the first words. A full-width source surface projects before physical viewport clipping, and caption coordinates remain fixed as the reading matte arrives. The accepted question/evidence portrait, rounded mobile light, immediate browser return-to-top, intentional reverse and 1.2 playback remain. Desktop framing and media are preserved.",
-    "runner_verification": "27 runner tests, TypeScript and production builds pass. Chromium normal/cold, a deliberately held F104 with drifting media clock, delayed fallback recovery, reverse, reset/replay and fixed portrait checks pass. Same-pose fallback claims F104 in 115 ms, with a recorded initial two-rAF state catch-up. Native recovery retains ownership while backup sheets are delayed. Four healthy-native Linux WebKit EN/ES warm/cold cases and desktop 1366/721 controls pass. Independent consecutive-frame review verifies the full pre-text viewport and readable early caption. Published main preview completed the whole sequence and replay with 662 captured frames and no errors. Sites compiled runner SHA matches the packaged artifact. See docs/runner-transition-repair-qa.json for evidence and limits. Physical-iPhone Safari timing and perfectly even 60 fps remain unverified. The retained original clip has a pre-existing early shoe cutoff, explicitly outside the renderer repair.",
+    "runner_opening": "Version93 refines the accepted v92 presented-frame repair. Runner/media, mobile ink gradient and captions are independent layers. Mobile question and evidence sit14px above the dynamic visible stage bottom, with71px additional evidence picture room at390×844 versus the previous published comparison. Image projection no longer depends on active-caption height. Hero, exact-phase preroll/release, clear camera and reverse run1×; approved lighting alone remains1.2×. Removed competing optical scale/translation and hero retiming. Three exact stride gates are registered on both formats, with source-velocity-conditioned bridge cells. Titles/buttons hold until actual camera movement. Preserves native-presentation clock, atomic fallback preparation, delayed recovery, immediate browser top reset, replay, mobile-only text shade and accepted rounded light. Redundant desktop mask removed without visual change. All lower-page content is preserved.",
+    "runner_verification": "Three agents reviewed all three stride entries on mobile/desktop, rendered geometry, source velocity, bilingual responsive layout and final mask comparison.29 tests,TypeScript and both builds pass. EN/ES320–720,721desktop boundary, doubled-text containment, resize, heldF104with drifting clock, reverse, reset/replay and LinuxWebKit native callbacks checked. Live EN sequence/replay and ES evidence passed; both origins HTML/resources verified. Final desktop test still has83.3ms rendering gaps and56–68ms long tasks: no perfect60Hz guarantee. Profiled redundant-mask removal reduced aggregate rasterwork~98%, not all pauses. PhysicaliPhone nottested. See docs/runner-responsive-handoff-qa.json. All temporary evidence limits and preexisting original-clip shoe cutoff remain explicit.",
     "runner_frame_audit": {
       "source_camera_frames": 275,
-      "independently_reviewed_adjacent_capture_pairs": 162,
-      "runner_tests": 20,
       "source_rate_fps": 60,
-      "playback_rate": 1.2,
-      "local_delayed_boundary_trace": "/tmp/eva87-boundary-final-warm/trace.json",
-      "published_vercel_trace": "/tmp/eva87-final-vercel-warm/trace.json",
-      "published_sites_trace": "/tmp/eva87-final-sites-warm/trace.json",
-      "evidence_scope": "Trace paths belong to the current Cloud workspace. Future sessions should rerun the tracked test scripts when temporary traces are unavailable. Later documentation commits are not new UI deployments.",
-      "mobile_finish_qa": "docs/runner-transition-repair-qa.json"
+      "runner_tests": 29,
+      "playback_rate": 1,
+      "lighting_playback_rate": 1.2,
+      "registered_native_frame_gates": [
+        3,
+        111,
+        207
+      ],
+      "mobile_consecutive_pairs_reviewed": 166,
+      "desktop_first_800ms_images_reviewed": 87,
+      "qa": "docs/runner-responsive-handoff-qa.json",
+      "proof": "docs/browser-qa-runner-responsive",
+      "evidence_scope": "All delivered capture frames reviewed; not every physical refresh. Later docs commits do not change deployed UI. Final desktop rendering performance remains qualified."
     },
-    "runner_mobile_finish_qa": "docs/runner-transition-repair-qa.json"
+    "runner_mobile_finish_qa": "docs/runner-responsive-handoff-qa.json"
   },
   "latest_runner_aperture_publication": {
     "date": "2026-12-03",

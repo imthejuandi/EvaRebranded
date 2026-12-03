@@ -1,0 +1,218 @@
+{
+  "scope": "Independent v93 headless Chromium motion, pixel registration, responsive layout, and regression QA on local production port 4302; v92 baseline also captured on public Vercel.",
+  "state": "QA complete with desktop rendering-performance qualification.",
+  "baseline": {
+    "problem": "Matched cut followed by a shrink then grow CSS projection and a gait rate increase.",
+    "localMobileOrderedScaleReversalPercent": -7.712,
+    "nominalRateJumpPercent": [
+      20,
+      38.55
+    ],
+    "actualCameraMediaSecondsPerWallSecond": 1.20006
+  },
+  "mobile": {
+    "actualSelectedGates": [
+      0,
+      1,
+      2
+    ],
+    "nativeRate": 1,
+    "cameraRate": 1,
+    "presentedCameraMediaSecondsPerWallSecond": [
+      1.00015,
+      1.0001,
+      1.00008
+    ],
+    "opticalTransform": "none",
+    "projectionScale": "monotonically increases in every first 0.8 second trace",
+    "cameraSourceBacksteps": 0,
+    "renderedNativeToPrerollTorsoSimilarityScaleRange": [
+      1.0005,
+      1.00359
+    ],
+    "renderedNativeToPrerollMedianFeatureDisplacementCssPxRange": [
+      0.33,
+      1.38
+    ],
+    "finalGate2ForegroundDuringPreroll": 1,
+    "finalGate2PrerollMs": 166.6,
+    "finalNoScreencastFirst800msMaxRafGapMs": 33.4,
+    "finalNoScreencastFirst800msLongTasks": 0
+  },
+  "desktop": {
+    "actualSelectedGates": [
+      0,
+      1,
+      2
+    ],
+    "nativeRate": 1,
+    "cameraRate": 1,
+    "opticalTransform": "none",
+    "cameraSourceBacksteps": 0,
+    "renderedNativeToPrerollTorsoSimilarityScaleRange": [
+      0.99996,
+      1.00098
+    ],
+    "renderedNativeToPrerollMedianFeatureDisplacementCssPxRange": [
+      0.17,
+      0.91
+    ],
+    "maskedControlFirst800msMaxRafGapMs": 83.3,
+    "maskedControlLongTaskMs": 60,
+    "profileCause": "Main renderer Commit takes 48\u201364ms inside long tasks; JavaScript calls take about 1\u20134ms. Shared mask creates substantial raster work.",
+    "maskNoneProfileAggregateRasterMs": [
+      304.5,
+      6.4
+    ],
+    "maskNoneProfileAggregateCommitMs": [
+      270.9,
+      169.9
+    ],
+    "frozenRelease2Comparison": {
+      "wholeImageMaxRgbDifference": 1,
+      "wholeImageMeanAbsoluteRgbDifference": 0.109,
+      "orangeBodyPixelsCompared": 24193,
+      "orangeBodyMaxRgbDifference": 0
+    },
+    "finalUnmaskedControl": {
+      "computedMask": "none",
+      "first800msMaxRafGapMs": 83.3,
+      "first800msGapsGreaterThan34ms": 4,
+      "longTasksMs": [
+        56,
+        56,
+        68
+      ],
+      "questionRgbComparisonToPreviousMaskedQuestion": {
+        "wholeImageMeanAbsoluteDifference": 0,
+        "wholeImageMaxDifference": 0
+      },
+      "questionAndEvidenceReferenceBounds": [
+        0,
+        0,
+        1366,
+        840
+      ],
+      "cameraSourceBacksteps": 0,
+      "browserErrors": [],
+      "qualification": "Removing the redundant mask lowered measured raster work but did not eliminate the observed desktop renderer gaps in this environment. Do not claim perfect 60Hz."
+    }
+  },
+  "responsive": {
+    "languages": [
+      "en",
+      "es"
+    ],
+    "normalViewports": [
+      [
+        390,
+        844
+      ],
+      [
+        375,
+        667
+      ],
+      [
+        430,
+        932
+      ],
+      [
+        320,
+        568
+      ],
+      [
+        700,
+        844
+      ],
+      [
+        720,
+        844
+      ]
+    ],
+    "visibleCaptionBottomMarginCssPx": 14,
+    "horizontalOverflow": false,
+    "browserErrors": [],
+    "questionToEvidenceProjection": "Reference image boxes are identical at each viewport. Lighting changes the image, while the picture projection stays registered.",
+    "dynamicResize": "390px return produces identical boxes.",
+    "enlargedText": "At 320\u00d7568, explicitly doubled computed text sizes stay within stat columns and scroll internally to the source footer after the grid fix.",
+    "edge721": "EN/ES select the 1920\u00d71080 desktop source, with mobile ink hidden, mobile variables absent, and no horizontal overflow or browser errors."
+  },
+  "regressions": {
+    "fault": "Real presented F104 paused for 350ms; currentTime getter drifts 1.2\u00d7 and play is intercepted. Same F104 atlas appears at +114ms, then 105+ advance forward. After initial 31ms state catch-up, geometry holds until fallback.",
+    "reverse": "Approach returns to hero; after the actual signal restoration event, a new gesture reaches question.",
+    "reset": "Instant top jump restores hero/original/foreground=1/native rate=1, then replay reaches question.",
+    "lightingPresentedMediaSecondsPerWallSecond": 1.1999,
+    "browserErrors": []
+  },
+  "artifacts": {
+    "baseline": "/tmp/eva93-independent-baseline.json",
+    "mobileMotion": [
+      "/tmp/eva93-candidate-gate0-capture",
+      "/tmp/eva93-candidate-gate1-capture",
+      "/tmp/eva93-candidate-retry-gate2-capture"
+    ],
+    "desktopMotion": "/tmp/eva93-final-desktop-gate{0,1,2}-capture",
+    "layout": "/tmp/eva93-layout/summary.json",
+    "finalLayout": "/tmp/eva93-layout-final/summary.json",
+    "edge721": "/tmp/eva93-edge721/summary.json",
+    "regressions": "/tmp/eva93-final-regression-checked-warm/trace.json",
+    "profile": "/tmp/eva93-desktop-profile-summary.json",
+    "cadence": "/tmp/eva93-presented-cadence.json",
+    "finalUnmaskedDesktop": "/tmp/eva93-final-unmasked-gate2/trace.json",
+    "webkit": "/tmp/eva93-final-webkit-warm-es/summary.json"
+  },
+  "limits": [
+    "Headless Chromium and installed Linux WebKit viewport emulation are not physical mobile Safari testing.",
+    "Every delivered screencast image is saved; screencast can coalesce or drop compositor paints, so it does not prove every physical display refresh.",
+    "Torso feature fits mix natural gait, authored camera zoom, and CSS projection; they do not prove every body landmark matches perfectly.",
+    "Profile event sums span threads and are not elapsed wall time. Tracing adds overhead.",
+    "The 200% text test explicitly doubles computed sizes; it is not OS text scaling or browser page zoom.",
+    "No perfect 60Hz or 99% claim."
+  ],
+  "appSourceEdits": "none",
+  "ownedBrowsers": "All owned browsers closed.",
+  "sourceC1Audit": {
+    "provenance": "Executor offline DIS optical-flow audits, read independently here; separate from actual rendered-pixel fits.",
+    "mobileAudit": "/tmp/eva-c1-release-candidate/q93-motion-audit.json",
+    "desktopAudit": "/tmp/eva-c1-release-desktop/q93-motion-audit.json",
+    "nativePhases": [
+      3,
+      111,
+      207
+    ],
+    "mobileFrontFootIncomingVectorErrorReductionPercent": [
+      67.74,
+      71.63,
+      68.44
+    ],
+    "desktopFrontFootIncomingVectorErrorReductionPercent": [
+      70.16,
+      67.04,
+      69.34
+    ],
+    "mobileReleaseEndSpeedRatioRange": [
+      0.98415,
+      1.0275
+    ],
+    "desktopReleaseEndSpeedRatioRange": [
+      0.98487,
+      1.05262
+    ],
+    "qualification": "Compression and optical-flow estimation leave small residual errors; this is not exact derivative equality at every body pixel."
+  },
+  "webkitWarmSpanish": {
+    "engine": "Installed Linux WebKit/WPE, 390\u00d7844; native camera and backlight presented callbacks observed; no screenshots during motion timing.",
+    "questionBottomMarginCssPx": 14.015625,
+    "evidenceBottomMarginCssPx": 14.015625,
+    "stageHeightCssPx": 843.984375,
+    "cameraPlaybackRate": 1,
+    "cameraPresentedCallbacks": 157,
+    "cameraMedianMediaSecondsPerWallSecond": 1.0027676,
+    "lightPlaybackRate": 1.2,
+    "lightPresentedCallbacks": 67,
+    "lightMedianMediaSecondsPerWallSecond": 1.1961722,
+    "browserErrors": [],
+    "qualification": "Known Linux native-video color artifact is not color acceptance for physical Safari."
+  },
+  "rootReportedChecks": "29 runner tests, TypeScript, and both production builds passed; root owns publication and final live HTTPS verification."
+}
