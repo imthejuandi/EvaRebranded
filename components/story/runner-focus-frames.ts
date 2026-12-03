@@ -63,7 +63,7 @@ export function createRunnerFocusFrames(canvas: HTMLCanvasElement, format: 'mobi
   };
   const load = (path: string, count: number, ready?: () => void, mayPrime = true): Cells => {
     const cells: Cells = {frames: [], ready: false, failed: false, disposed: false};
-    const source = '/art/runner-scroll/focus-unpaced-' + format + '/' + path + '.webp';
+    const source = '/art/runner-scroll/focus-reframed-' + format + '/' + path + '.webp';
     void (async () => {
       let prepared: ImageBitmap[] | undefined;
       try {prepared = await decodeInWorker(source, count);} catch {/* Retain compatibility without workers. */}

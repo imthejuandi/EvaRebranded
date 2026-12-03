@@ -56,10 +56,11 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
   const [format, setFormat] = useState<'desktop' | 'mobile' | null>(null);
   const file = (name: string, extension = 'webp') => format ? `${base}/${name}-${format}.${extension}` : undefined;
   const [returnFormat,setReturnFormat] = useState<string|null>(null);
-  const approachPath=mode!=='scroll'?file(mode==='trigger'?'approach-unpaced-60':'approach','mp4'):undefined;
+  const cameraFile=(name:string,extension='mp4')=>format?`${base}/${name}-desktop.${extension}`:undefined;
+  const approachPath=mode!=='scroll'?(mode==='trigger'?cameraFile('approach-reframed-60'):file('approach','mp4')):undefined;
   const lightPath=mode==='legacy'?file('light','mp4'):undefined;
   const returnPath=(name:string)=>mode==='trigger'&&returnFormat===format
-    ? file(format==='mobile'&&name.startsWith('light-')?name+'-rounded':name,'mp4') : undefined;
+    ? cameraFile(name.replace('approach-unpaced','approach-reframed').replace('light-','light-reframed-')) : undefined;
   const mobileTrigger = mode === 'trigger' && format === 'mobile';
   // A whole-file 200 response to a byte-range probe delays the first frame on
   // the review host. Let mobile's native player stream its forward-only shot.
@@ -83,10 +84,10 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
     const inputSurface=root.parentElement??stage;
     let registrationMask:RunnerRegistrationMask|undefined;
     let cameraPresentedProgress=0;
-    const cameraFrames = mode === 'trigger' && focusFrames.current ? createRunnerFocusFrames(focusFrames.current,format,()=>registrationMask) : null;
+    const cameraFrames = mode === 'trigger' && focusFrames.current ? createRunnerFocusFrames(focusFrames.current,'desktop',()=>registrationMask) : null;
     const mobileFocus = format === 'mobile' ? cameraFrames : null;
     const backlight = mode==='trigger' && litPortrait.current && forwardLight.current && reverseLight.current && litEndpoint.current
-      ? createRunnerBacklight(litPortrait.current,forwardLight.current,reverseLight.current,litEndpoint.current,format) : undefined;
+      ? createRunnerBacklight(litPortrait.current,forwardLight.current,reverseLight.current,litEndpoint.current,'desktop') : undefined;
     let warmedBacklight=false;
     const visual = el.querySelector<HTMLElement>('.runner-arc-visual');
     let staticTransfer = false;
@@ -138,21 +139,11 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
       return ()=>video.cancelVideoFrameCallback(callback);
     };
     const stopHoldA=watchEndpoint(approach,approachHold.current,'heldApproach');
-    const holdSampledPortrait = () => {
-      const plate=approachHold.current, cell=focusFrames.current;
-      const photo=el.querySelector<HTMLImageElement>('.runner-arc-settle');
-      const context=plate?.getContext('2d',{alpha:false});
-      if (!plate || !cell || !context || !mobileFocus) return;
-      // Use one opaque surface for the entire question and evidence sequence.
-      // Stacking a live atlas under an image makes mobile browsers resample the
-      // portrait when the edge mask begins moving, even above the feather.
-      const source=photo?.complete && photo.naturalWidth ? photo : cell;
-      plate.width=source instanceof HTMLImageElement ? source.naturalWidth : source.width;
-      plate.height=source instanceof HTMLImageElement ? source.naturalHeight : source.height;
-      context.drawImage(source,0,0);
-      el.dataset.heldApproach='true';
-      el.style.setProperty('--arc-still','1');
-      mobileFocus.hide();
+    // A healthy endpoint remains on the surface that actually presented F299.
+    // Avoid promoting a differently sampled PNG/canvas at the instant of rest.
+    const retainEndpoint = (sampled:boolean) => {
+      el.dataset.endpointSurface=sampled?'frames':'video';
+      el.style.setProperty('--arc-still','0');
     };
     const paintForeground=(signalExit:number)=>{
       const opacity=runnerForegroundOpacity(signalExit);
@@ -413,7 +404,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
     const mobileQuestion = format === 'mobile' && mode === 'trigger'
       ? el.querySelector<HTMLElement>('.runner-arc-question') : null;
     let layout={top:0,w:1,h:1,span:1,rx:0,ry:0,rh:0,nativeScale:1,nativeLeft:0,nativeTop:0,questionTop:1,evidenceTop:1};
-    const cameraLayout=()=>({width:layout.w,height:layout.h,mobile:format==='mobile',nativeScale:layout.nativeScale,nativeLeft:layout.nativeLeft,nativeTop:layout.nativeTop});
+    const cameraLayout=()=>({width:layout.w,height:layout.h,mobile:format==='mobile',nativeScale:layout.nativeScale,nativeLeft:layout.nativeLeft,nativeTop:layout.nativeTop,artTop:format==='mobile'&&layout.h<=660?52:64,artBottom:format==='mobile'?Math.min(layout.questionTop,layout.evidenceTop)-(layout.h<=660?40:52):layout.h-32,copyLeft:layout.w*.517});
     const paintCameraAt=(progress:number,allowReading=true)=>{
       cameraPresentedProgress=Math.max(0,Math.min(1,progress));
       const pose=runnerCameraPose(cameraPresentedProgress,cameraLayout());
@@ -450,7 +441,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
         rh:runner ? nativeHeight*nativeScale : box.height*.82};
       if(mode==='trigger'&&runner){
         const pose=runnerCameraPose(0,cameraLayout());
-        const w=format==='mobile'?366:640,h=format==='mobile'?405:360;
+        const w=640,h=360;
         registrationMask={left:(runner.left-box.left-pose.x)/pose.rawScale*w/pose.sourceWidth,
           top:(runner.top-box.top-pose.y)/pose.rawScale*h/1080,
           width:runner.width/pose.rawScale*w/pose.sourceWidth,height:runner.height/pose.rawScale*h/1080,
@@ -643,7 +634,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
           const mix=step(p,1.10,1.35);
           const questionEnd=Math.min(pictureBottom,layout.questionTop-10);
           const end=questionEnd+(layout.evidenceTop-10-questionEnd)*mix;
-          const feather=Math.min(96,Math.max(48,layout.h*(.08+.03*mix)));
+          const feather=Math.min(48,Math.max(32,layout.h*.055));
           el.style.setProperty('--arc-ink-start',Math.max(0,end-feather).toFixed(2)+'px');
           el.style.setProperty('--arc-ink-end',Math.max(0,end).toFixed(2)+'px');
           set('--arc-ink-alpha',readingFade);
@@ -651,6 +642,10 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
           el.style.setProperty('--arc-aperture-end','100%');
           el.style.setProperty('--arc-aperture-solid','100%');
           set('--arc-portrait-height', planeHeight);
+        } else if(mode==='trigger') {
+          // Protect only the adjacent text column; the face is outside this fade.
+          set('--arc-ink-alpha',readingFade);
+          el.style.setProperty('--arc-copy-feather',(Math.max(35,Math.min(75,layout.w*.05))+32).toFixed(2)+'px');
         }
         if(mode==='trigger'){
           // Release the entry feather before the live frame hands off to the HD still.
@@ -665,7 +660,8 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
         set('--arc-a', mode === 'trigger' || p < 1.04 ? 1 : 0);
         set('--arc-b', mode === 'trigger' || p < 1.04 ? 0 : 1);
         // Hold the exact presented endpoint if a mobile decoder resets on ended.
-        set('--arc-still',mode==='trigger'?Number(['question','backlight','evidence'].includes(nativeState.phase)||(missedA&&p>=.89)):Number(p>=.89));
+        const lostHeldVideo=mode==='trigger'&&el.dataset.endpointSurface==='video'&&nativeState.phase==='question'&&approach.readyState<2&&el.dataset.heldApproach==='true';
+        set('--arc-still',mode==='trigger'?Number(lostHeldVideo||(missedA&&nativeState.phase==='question'&&el.dataset.endpointSurface!=='frames')):Number(p>=.89));
         // Place the matching still underneath the final live frames, including on return.
         const settledLight = mode==='trigger' ? nativeState.phase==='evidence' : p >= 1.81;
         set('--arc-final', settledLight ? 1 : 0);
@@ -739,7 +735,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
           waitingSince=0;
           // The cached zero frame belongs to this format and remains valid on return.
         }
-        if (state.phase==='question' && nativeState.phase==='approach' && nativeState.sampled) holdSampledPortrait();
+        if(state.phase==='question'&&nativeState.phase==='approach')retainEndpoint(Boolean(nativeState.sampled));
         nativeState=state;
         if (state.phase === 'approach') el.dataset.approachSource = state.sampled ? 'frames' : 'video';
         if (cameraFrames) {
@@ -749,7 +745,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
             if(showingGate&&!state.sampled)cameraFrames.gate(activeGate,cell,true);
             if (!showingGate && !state.sampled) cameraFrames.hide();
             el.dataset.focusStage='approach';
-          } else if (state.phase === 'question' || state.phase === 'hero') {
+          } else if (state.phase === 'hero' || (state.phase === 'question' && el.dataset.endpointSurface!=='frames')) {
             cameraFrames.hide();
           }
         }
@@ -761,8 +757,10 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
         if(state.phase==='approach')paintCameraAt(state.progress,state.direction!=='reverse');
         if(state.phase==='question'||state.phase==='backlight'||state.phase==='evidence')paintCameraAt(1,false);
         if(state.phase==='hero'){readingAt=0;paintCameraAt(0,false);}
-        if(state.phase==='approach'||state.phase==='question')setReturnFormat(format);
-        if(state.phase==='approach'&&state.direction!=='reverse'&&reverseA.current?.preload==='metadata')reverseA.current.preload='auto';
+        // Secondary HD decoders start during the reading hold, outside the lens move.
+        if(state.phase==='question')setReturnFormat(format);
+        if(state.phase==='question'&&reverseA.current)reverseA.current.preload='auto';
+        if(state.phase==='evidence'&&reverseLight.current)reverseLight.current.preload='auto';
         const button=controls.current?.querySelector<HTMLButtonElement>('[data-motion-step]');
         if(button){
           const next=state.phase==='question', previous=state.phase==='evidence';
@@ -1004,19 +1002,18 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
   return <><div className="runner-arc" ref={layer} data-arc-beat="hero" data-arc-mode={mode}>
     <div className="runner-arc-visual" aria-hidden="true">
       <div className="runner-arc-approach">
-        {mobileTrigger && <img alt="" src={file('entry')}/>}
         {mode==='trigger'?<canvas className="runner-arc-entry" ref={entryPlate}/>:<img alt="" src={file('entry')}/>}
         <video ref={a} data-runner-source={approachPath} src={approachSrc} preload="auto" muted playsInline disablePictureInPicture disableRemotePlayback/>
         {mode==='trigger'&&<video className="runner-arc-approach-return" ref={reverseA} data-runner-source={returnPath('approach-unpaced-reverse-60')} src={returnASrc} preload="metadata" muted playsInline disablePictureInPicture disableRemotePlayback/>}
         {mode==='trigger' && <canvas hidden className="runner-arc-entry runner-arc-focus-frames" ref={focusFrames} style={{zIndex:2}}/>}
         {mode==='trigger'&&<canvas className="runner-arc-entry runner-held-approach" ref={approachHold}/>}
-        <img className="runner-arc-settle" alt="" src={mode==='trigger'?file('approach-unpaced-hold-60','png'):file('portrait')}/>
+        <img className="runner-arc-settle" alt="" src={mode==='trigger'?cameraFile('approach-reframed-hold-60','png'):file('portrait')}/>
         {mode==='trigger' && <canvas ref={litPortrait} hidden className="runner-arc-entry runner-arc-lit-portrait"/>}
       </div>
       {mode==='trigger' && <div className="runner-light-decoders" aria-hidden="true">
         <video ref={forwardLight} data-light-track="forward" src={returnPath('light-60')} preload="auto" muted playsInline disablePictureInPicture disableRemotePlayback/>
-        <video ref={reverseLight} data-light-track="reverse" src={returnPath('light-reverse-60')} preload="auto" muted playsInline disablePictureInPicture disableRemotePlayback/>
-        <img ref={litEndpoint} alt="" src={returnFormat===format?file(mobileTrigger?'backlight-60-rounded':'backlight-60','png'):undefined}/>
+        <video ref={reverseLight} data-light-track="reverse" src={returnPath('light-reverse-60')} preload="none" muted playsInline disablePictureInPicture disableRemotePlayback/>
+        <img ref={litEndpoint} alt="" src={returnFormat===format?cameraFile('backlight-reframed-60','png'):undefined}/>
       </div>}
       {mode!=='trigger' && <div className="runner-arc-backlight">
         <img alt="" src={file('portrait')}/>

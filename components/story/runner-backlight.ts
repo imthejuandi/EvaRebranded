@@ -33,7 +33,7 @@ export function createRunnerBacklight(
       image = new Image();
       image.decoding = 'async';
       const directory = format === 'mobile' ? 'mobile-rounded' : format;
-      image.src = '/art/runner-scroll/backlight-frames/' + directory + '/' + String(index).padStart(2, '0') + '.webp';
+      image.src = '/art/runner-scroll/backlight-reframed-frames/' + directory + '/' + String(index).padStart(2, '0') + '.webp';
       cache.set(index,image);
       void image.decode().catch(() => {});
     }
