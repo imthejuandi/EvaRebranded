@@ -1,0 +1,176 @@
+{
+  "scope": "Desktop1366x840 controlled actual gate2, no screencast, V8 sampling+timeline both conditions",
+  "comparison": [
+    {
+      "case": "profile-base",
+      "maxRafGapMs": 100.0,
+      "gapsGreaterThan34ms": 6,
+      "longTasks": [
+        {
+          "relativeMs": 0.19999999701940396,
+          "durationMs": 61
+        },
+        {
+          "relativeMs": 84.49999999403917,
+          "durationMs": 66
+        },
+        {
+          "relativeMs": 151.5999999955293,
+          "durationMs": 60
+        },
+        {
+          "relativeMs": 447.0999999955293,
+          "durationMs": 55
+        }
+      ],
+      "eventDurationSumsMsAcrossThreads": {
+        "FunctionCall": 132.16,
+        "FireAnimationFrame": 96.57,
+        "UpdateLayoutTree": 112.383,
+        "Layout": 2.794,
+        "Paint": 10.258,
+        "RasterTask": 304.499,
+        "Decode Image": 61.56,
+        "Commit": 270.879
+      },
+      "mainLongTasks": [
+        {
+          "relativeMs": 0.16399999237060547,
+          "durationMs": 60.991,
+          "children": [
+            {
+              "event": "FunctionCall",
+              "durationMs": 1.229
+            },
+            {
+              "event": "FireAnimationFrame",
+              "durationMs": 1.346
+            },
+            {
+              "event": "FunctionCall",
+              "durationMs": 1.27
+            },
+            {
+              "event": "UpdateLayoutTree",
+              "durationMs": 1.051
+            },
+            {
+              "event": "Commit",
+              "durationMs": 54.389
+            }
+          ]
+        },
+        {
+          "relativeMs": 84.48899999237061,
+          "durationMs": 66.677,
+          "children": [
+            {
+              "event": "Commit",
+              "durationMs": 63.835
+            }
+          ]
+        },
+        {
+          "relativeMs": 151.5389999923706,
+          "durationMs": 60.095,
+          "children": [
+            {
+              "event": "Commit",
+              "durationMs": 58.976
+            }
+          ]
+        },
+        {
+          "relativeMs": 446.9729999923706,
+          "durationMs": 55.645,
+          "children": [
+            {
+              "event": "UpdateLayoutTree",
+              "durationMs": 3.709
+            },
+            {
+              "event": "Commit",
+              "durationMs": 47.993
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case": "profile-mask-none",
+      "maxRafGapMs": 66.59999999999945,
+      "gapsGreaterThan34ms": 2,
+      "longTasks": [
+        {
+          "relativeMs": 347.5,
+          "durationMs": 62
+        }
+      ],
+      "eventDurationSumsMsAcrossThreads": {
+        "FunctionCall": 149.121,
+        "FireAnimationFrame": 111.907,
+        "UpdateLayoutTree": 158.06,
+        "Layout": 2.201,
+        "Paint": 16.084,
+        "RasterTask": 6.41,
+        "Decode Image": 52.036,
+        "Commit": 169.916
+      },
+      "mainLongTasks": [
+        {
+          "relativeMs": 347.53,
+          "durationMs": 62.209,
+          "children": [
+            {
+              "event": "FireAnimationFrame",
+              "durationMs": 3.19
+            },
+            {
+              "event": "FunctionCall",
+              "durationMs": 3.155
+            },
+            {
+              "event": "FireAnimationFrame",
+              "durationMs": 0.877
+            },
+            {
+              "event": "FunctionCall",
+              "durationMs": 0.851
+            },
+            {
+              "event": "FireAnimationFrame",
+              "durationMs": 2.062
+            },
+            {
+              "event": "FunctionCall",
+              "durationMs": 1.109
+            },
+            {
+              "event": "UpdateLayoutTree",
+              "durationMs": 5.677
+            },
+            {
+              "event": "Commit",
+              "durationMs": 47.442
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pixelComparison": {
+    "wholeMAE": 0.10902182249180785,
+    "wholeMax": 1.0,
+    "changedPixelsGreaterThan1": 0,
+    "bodyWarmPixels": 24193,
+    "bodyWarmMAE": 0.0,
+    "bodyWarmMax": 0.0,
+    "frozenFrame": 2
+  },
+  "conclusion": "Main renderer commit/raster cost dominates seam stalls. Removing redundant shared mask materially lowers raster cost with orangebodypixels identical at frozenrelease2. Does not prove perfect60Hz, traces still have occasionalcommit delays.",
+  "limits": [
+    "Trace instrumentation contributes overhead.",
+    "Raster totals sum events across threads and are not elapsedwalltime.",
+    "Frozenpixelcomparison is one actualearlypose, not everypossiblepose."
+  ]
+}

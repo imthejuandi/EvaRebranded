@@ -1,0 +1,556 @@
+{
+  "schema_version": 1,
+  "prepared_at_utc": "2026-12-03T15:18:26.956489+00:00",
+  "candidate": "v93 runner position, stride and cadence refinement",
+  "status": "published_and_live_verified_with_desktop_performance_qualification",
+  "scope": {
+    "goal": "Align blurred native running, registered preroll and incoming camera motion in position, stride phase and playback speed on mobile and desktop.",
+    "retained": "Version92 presented-frame clock, atomic prepared-frame recovery, reverse, immediate top reset, accepted mobile shading, original lighting narrative, EN/ES copy and lower-page content.",
+    "copy_medical_translation": "Not applicable: no wording, health claims, statistics, sources, prices or translation changed."
+  },
+  "implementation": {
+    "approach_playback_rate": 1.0,
+    "lighting_playback_rate": 1.2,
+    "same_rate_parts": [
+      "native running loop",
+      "registered preroll",
+      "registered release",
+      "forward/reverse camera native playback",
+      "camera frame fallback"
+    ],
+    "camera_frame_clock": "Presented 60fps source frame IDs /274; fallback advances exact source-frame units. Native currentTime alone does not advance visible-state geometry.",
+    "removed_discontinuities": [
+      "0.85–1.18 hero alignment retiming",
+      "1x preroll to1.2x camera rate step",
+      "competing optical translate/scale that made the composed picture shrink then grow"
+    ],
+    "registration": {
+      "native_frame_phases": [
+        3,
+        111,
+        207
+      ],
+      "preroll_cells_per_format": 33,
+      "preroll_cells_per_gate": 11,
+      "release_cells_per_format": 27,
+      "release_cells_per_gate": 9,
+      "mobile_cell_dimensions": [
+        366,
+        405
+      ],
+      "desktop_cell_dimensions": [
+        640,
+        360
+      ],
+      "cut_rule": "Use the actual presented native frame inside the10-frame preregistered window, continue to the exact target phase, then release into sourceA0…A8. No nearest-phase substitution.",
+      "atomic_release_selection": "Registered cells are selected inside frameFallback, including duplicate-progress ticks; no raw first-cell paint before a later onTick override."
+    },
+    "velocity_conditioning": "Offline foreground-supported, advected Hermite velocity correction8*u*(1-u)^2 over release1…7; release0 and8 retain registered endpoint positions. Runtime draws prepared cells without new per-pixel effects.",
+    "layout": "Independent picture projection, visible matte and caption positioning; mobile caption target is14CSSpx from the stage bottom. Desktop redundant shared mask removed after profiling and pixel comparison."
+  },
+  "specialist_reviews": [
+    {
+      "agent": "/root/handoff_executor",
+      "role": "Motion engineer and source-velocity audit",
+      "evidence": [
+        "/tmp/eva-cadence-native-period.json",
+        "/tmp/eva-cadence-dis-audit.json",
+        "/tmp/eva-c1-release-candidate/audit.json",
+        "/tmp/eva-c1-release-candidate/q93-motion-audit.json",
+        "/tmp/eva-c1-release-desktop/audit.json",
+        "/tmp/eva-c1-release-desktop/q93-motion-audit.json"
+      ],
+      "result": "Implemented and source-audited; rendered continuity assessed separately by the independent browser agent. No claim of exact derivative equality at every pixel."
+    },
+    {
+      "agent": "/root/handoff_frames",
+      "role": "Independent rendered motion, responsive and performance reviewer",
+      "evidence": [
+        "/tmp/eva93-independent-summary.json",
+        "/tmp/eva93-final-desktop-pixel-motion-summary.json",
+        "/tmp/eva93-layout-final/summary.json",
+        "/tmp/eva93-desktop-profile-summary.json",
+        "/tmp/eva93-final-unmasked-gate2/trace.json"
+      ],
+      "result": "Actual3-gate mobile/desktop phase, rate and optical controls passed; responsive/control checks passed with the explicit desktop rendering-performance limitation."
+    },
+    {
+      "agent": "/root/handoff_review",
+      "role": "Independent motion UX, typography and spacing review",
+      "result": "Passed all three mobile/desktop stride entries and responsive bilingual layout. Final redundant desktop mask removal visually identical; full image maximum RGB-channel difference1/255, body pixels identical. This is agent review rather than owner acceptance. Reviewed169 delivered mobile images/166 consecutive pairs and87 early desktop images across three exact gates. Independently confirmed71px extra visible evidence image versus the previous published screenshot at390×844, with identical upper-face pixels.",
+      "evidence": [
+        "docs/browser-qa-runner-responsive/desktop-mask-before.png",
+        "docs/browser-qa-runner-responsive/desktop-mask-after.png",
+        "docs/browser-qa-runner-responsive/desktop-mask-pixel-comparison.json",
+        "docs/browser-qa-runner-responsive/responsive-matrix.jpg",
+        "docs/browser-qa-runner-responsive/mobile-gate0-all-delivered-frames.jpg",
+        "docs/browser-qa-runner-responsive/mobile-gate1-all-delivered-frames.jpg",
+        "docs/browser-qa-runner-responsive/mobile-gate2-all-delivered-frames.jpg",
+        "docs/browser-qa-runner-responsive/desktop-gate0-all-delivered-frames.jpg",
+        "docs/browser-qa-runner-responsive/desktop-gate1-all-delivered-frames.jpg",
+        "docs/browser-qa-runner-responsive/desktop-gate2-all-delivered-frames.jpg",
+        "docs/browser-qa-runner-responsive/previous-published-en-question.png",
+        "docs/browser-qa-runner-responsive/previous-published-en-evidence.png"
+      ]
+    }
+  ],
+  "source_optical_velocity": {
+    "evidence_scope": "Decoded delivered q93 source pixels, separate from rendered torso feature fits.",
+    "method": "DIS medium finestScale0, sigma1,foregroundgradient>8 andgray>38,forward/backconsistency<.8px",
+    "mobile": {
+      "delivered_q93_first_interval": {
+        "3": {
+          "head": {
+            "previous_vector_error_px_per_source_frame": 0.28448,
+            "delivered_vector_error_px_per_source_frame": 0.05631,
+            "error_reduction_percent": 80.20654
+          },
+          "torso": {
+            "previous_vector_error_px_per_source_frame": 0.3453,
+            "delivered_vector_error_px_per_source_frame": 0.06306,
+            "error_reduction_percent": 81.7388
+          },
+          "front_hand": {
+            "previous_vector_error_px_per_source_frame": 0.07579,
+            "delivered_vector_error_px_per_source_frame": 0.11716,
+            "error_reduction_percent": -54.59169
+          },
+          "front_foot": {
+            "previous_vector_error_px_per_source_frame": 1.44165,
+            "delivered_vector_error_px_per_source_frame": 0.46507,
+            "error_reduction_percent": 67.74027
+          },
+          "rear_foot": {
+            "previous_vector_error_px_per_source_frame": 0.34734,
+            "delivered_vector_error_px_per_source_frame": 0.04669,
+            "error_reduction_percent": 86.55665
+          }
+        },
+        "111": {
+          "head": {
+            "previous_vector_error_px_per_source_frame": 0.22294,
+            "delivered_vector_error_px_per_source_frame": 0.05563,
+            "error_reduction_percent": 75.04888
+          },
+          "torso": {
+            "previous_vector_error_px_per_source_frame": 0.30331,
+            "delivered_vector_error_px_per_source_frame": 0.10019,
+            "error_reduction_percent": 66.9667
+          },
+          "front_hand": {
+            "previous_vector_error_px_per_source_frame": 0.07907,
+            "delivered_vector_error_px_per_source_frame": 0.05605,
+            "error_reduction_percent": 29.11631
+          },
+          "front_foot": {
+            "previous_vector_error_px_per_source_frame": 1.54441,
+            "delivered_vector_error_px_per_source_frame": 0.43815,
+            "error_reduction_percent": 71.63016
+          },
+          "rear_foot": {
+            "previous_vector_error_px_per_source_frame": 0.54218,
+            "delivered_vector_error_px_per_source_frame": 0.2098,
+            "error_reduction_percent": 61.30484
+          }
+        },
+        "207": {
+          "head": {
+            "previous_vector_error_px_per_source_frame": 0.31903,
+            "delivered_vector_error_px_per_source_frame": 0.09203,
+            "error_reduction_percent": 71.1523
+          },
+          "torso": {
+            "previous_vector_error_px_per_source_frame": 0.43005,
+            "delivered_vector_error_px_per_source_frame": 0.09925,
+            "error_reduction_percent": 76.92009
+          },
+          "front_hand": {
+            "previous_vector_error_px_per_source_frame": 0.48854,
+            "delivered_vector_error_px_per_source_frame": 0.24442,
+            "error_reduction_percent": 49.96955
+          },
+          "front_foot": {
+            "previous_vector_error_px_per_source_frame": 2.15628,
+            "delivered_vector_error_px_per_source_frame": 0.68045,
+            "error_reduction_percent": 68.4434
+          },
+          "rear_foot": {
+            "previous_vector_error_px_per_source_frame": 0.87071,
+            "delivered_vector_error_px_per_source_frame": 0.3426,
+            "error_reduction_percent": 60.65306
+          }
+        }
+      },
+      "last_handoff_all_roi_speed_ratio_range": [
+        0.98415,
+        1.0275
+      ],
+      "delivered_audit": "/tmp/eva-c1-release-candidate/q93-motion-audit.json"
+    },
+    "desktop": {
+      "delivered_q93_first_interval": {
+        "3": {
+          "head": {
+            "previous_vector_error_px_per_source_frame": 0.26637,
+            "delivered_vector_error_px_per_source_frame": 0.08818,
+            "error_reduction_percent": 66.8952
+          },
+          "torso": {
+            "previous_vector_error_px_per_source_frame": 0.39261,
+            "delivered_vector_error_px_per_source_frame": 0.14428,
+            "error_reduction_percent": 63.25065
+          },
+          "front_hand": {
+            "previous_vector_error_px_per_source_frame": 0.12389,
+            "delivered_vector_error_px_per_source_frame": 0.05158,
+            "error_reduction_percent": 58.36902
+          },
+          "front_foot": {
+            "previous_vector_error_px_per_source_frame": 1.32884,
+            "delivered_vector_error_px_per_source_frame": 0.39658,
+            "error_reduction_percent": 70.15564
+          },
+          "rear_foot": {
+            "previous_vector_error_px_per_source_frame": 0.35771,
+            "delivered_vector_error_px_per_source_frame": 0.161,
+            "error_reduction_percent": 54.98967
+          }
+        },
+        "111": {
+          "head": {
+            "previous_vector_error_px_per_source_frame": 0.23532,
+            "delivered_vector_error_px_per_source_frame": 0.03579,
+            "error_reduction_percent": 84.78903
+          },
+          "torso": {
+            "previous_vector_error_px_per_source_frame": 0.30075,
+            "delivered_vector_error_px_per_source_frame": 0.04965,
+            "error_reduction_percent": 83.49224
+          },
+          "front_hand": {
+            "previous_vector_error_px_per_source_frame": 0.08706,
+            "delivered_vector_error_px_per_source_frame": 0.07191,
+            "error_reduction_percent": 17.40383
+          },
+          "front_foot": {
+            "previous_vector_error_px_per_source_frame": 1.27315,
+            "delivered_vector_error_px_per_source_frame": 0.41963,
+            "error_reduction_percent": 67.03977
+          },
+          "rear_foot": {
+            "previous_vector_error_px_per_source_frame": 0.34125,
+            "delivered_vector_error_px_per_source_frame": 0.05842,
+            "error_reduction_percent": 82.88049
+          }
+        },
+        "207": {
+          "head": {
+            "previous_vector_error_px_per_source_frame": 0.28507,
+            "delivered_vector_error_px_per_source_frame": 0.05396,
+            "error_reduction_percent": 81.07196
+          },
+          "torso": {
+            "previous_vector_error_px_per_source_frame": 0.35292,
+            "delivered_vector_error_px_per_source_frame": 0.1274,
+            "error_reduction_percent": 63.90052
+          },
+          "front_hand": {
+            "previous_vector_error_px_per_source_frame": 0.45578,
+            "delivered_vector_error_px_per_source_frame": 0.21984,
+            "error_reduction_percent": 51.76744
+          },
+          "front_foot": {
+            "previous_vector_error_px_per_source_frame": 1.77985,
+            "delivered_vector_error_px_per_source_frame": 0.54571,
+            "error_reduction_percent": 69.33977
+          },
+          "rear_foot": {
+            "previous_vector_error_px_per_source_frame": 0.88645,
+            "delivered_vector_error_px_per_source_frame": 0.23343,
+            "error_reduction_percent": 73.66705
+          }
+        }
+      },
+      "last_handoff_all_roi_speed_ratio_range": [
+        0.98487,
+        1.05262
+      ],
+      "delivered_audit": "/tmp/eva-c1-release-desktop/q93-motion-audit.json"
+    },
+    "no_map_folds": {
+      "mobile": true,
+      "desktop": true
+    },
+    "no_audited_roi_direction_reversals": {
+      "mobile": true,
+      "desktop": true
+    },
+    "qualification": "Compression and optical-flow estimation leave residual error. Source-camera full-cycle cadence was not inferred from duration because the zoom removes the legs before a complete cycle."
+  },
+  "rendered_motion": {
+    "baseline": {
+      "problem": "Matched cut followed by a shrink then grow CSS projection and a gait rate increase.",
+      "localMobileOrderedScaleReversalPercent": -7.712,
+      "nominalRateJumpPercent": [
+        20,
+        38.55
+      ],
+      "actualCameraMediaSecondsPerWallSecond": 1.20006
+    },
+    "mobile": {
+      "actualSelectedGates": [
+        0,
+        1,
+        2
+      ],
+      "nativeRate": 1,
+      "cameraRate": 1,
+      "presentedCameraMediaSecondsPerWallSecond": [
+        1.00015,
+        1.0001,
+        1.00008
+      ],
+      "opticalTransform": "none",
+      "projectionScale": "monotonically increases in every first 0.8 second trace",
+      "cameraSourceBacksteps": 0,
+      "renderedNativeToPrerollTorsoSimilarityScaleRange": [
+        1.0005,
+        1.00359
+      ],
+      "renderedNativeToPrerollMedianFeatureDisplacementCssPxRange": [
+        0.33,
+        1.38
+      ],
+      "finalNoScreencastFirst800msMaxRafGapMs": 33.4,
+      "finalNoScreencastFirst800msLongTasks": 0
+    },
+    "desktop": {
+      "actualSelectedGates": [
+        0,
+        1,
+        2
+      ],
+      "nativeRate": 1,
+      "cameraRate": 1,
+      "opticalTransform": "none",
+      "cameraSourceBacksteps": 0,
+      "renderedNativeToPrerollTorsoSimilarityScaleRange": [
+        0.99996,
+        1.00098
+      ],
+      "renderedNativeToPrerollMedianFeatureDisplacementCssPxRange": [
+        0.17,
+        0.91
+      ]
+    },
+    "qualification": "Torso similarity fits include natural gait, authored camera zoom and CSS projection. They do not prove perfect matching of every limb or every physical display refresh."
+  },
+  "responsive_and_reading": {
+    "languages": [
+      "en",
+      "es"
+    ],
+    "normal_viewports": [
+      [
+        390,
+        844
+      ],
+      [
+        375,
+        667
+      ],
+      [
+        430,
+        932
+      ],
+      [
+        320,
+        568
+      ],
+      [
+        700,
+        844
+      ],
+      [
+        720,
+        844
+      ]
+    ],
+    "desktop_boundary": [
+      721,
+      844
+    ],
+    "independent_layers": [
+      "same registered source picture for question/evidence",
+      "mobile matte changes visible coverage",
+      "caption layout measured separately from picture sizing"
+    ],
+    "caption_bottom_margin_css_px": 14,
+    "additional_mobile_content_room_css_px": 71,
+    "additional_room_evidence": "Root-reported71CSSpx comparison, independently corroborated by the motion/UX reviewer using en/es390x844 evidence PNGs versus /tmp/eva90-published-main-en/{question,evidence}.png.",
+    "horizontal_overflow": false,
+    "question_evidence_picture_bounds": "Identical at each tested viewport.",
+    "dynamic_resize": "390px→smaller viewport→390px returns identical picture boxes.",
+    "enlarged_text": {
+      "viewport": [
+        320,
+        568
+      ],
+      "languages": [
+        "en",
+        "es"
+      ],
+      "method": "Explicit computed text-size enlargement stress labeled200%; not OS text scaling or browser page zoom.",
+      "result": "Statistics remain inside columns, no horizontal document overflow, internal evidence scrolling reaches the source footer."
+    },
+    "edge721": "Both languages use the1920×1080 desktop source; mobile ink hidden and mobile-only variables absent.",
+    "browser_errors": []
+  },
+  "regressions": {
+    "unit_tests": {
+      "passed": 29,
+      "authority": "Root-reported in independent summary; no tests were rerun while drafting this record."
+    },
+    "typescript": "passed, root-reported",
+    "production_builds": "Both production builds passed, root-reported",
+    "forced_stall": "Real presented F104 paused for 350ms; currentTime getter drifts 1.2× and play is intercepted. Same F104 atlas appears at +114ms, then 105+ advance forward. After initial 31ms state catch-up, geometry holds until fallback.",
+    "reverse_and_replay": "Approach returns to hero; after the actual signal restoration event, a new gesture reaches question.",
+    "top_reset_and_replay": "Instant top jump restores hero/original/foreground=1/native rate=1, then replay reaches question.",
+    "measured_lighting_media_seconds_per_wall_second": 1.1999,
+    "preserved_unit_coverage": [
+      "queued-callback cancellation after top reset",
+      "exact mirrored reverse frame origin including endpoint neighborhoods",
+      "early-ended native completion through genuine remaining frames",
+      "loading fallback keeps native live until a matching prepared cell is ready",
+      "nondrawing bounded warm cache",
+      "delayed sheet retains the displayed source",
+      "camera60sourceframes/s at30/60/120Hz and independent1.2lighting"
+    ],
+    "browser_errors": [],
+    "evidence": "/tmp/eva93-final-regression-checked-warm/trace.json"
+  },
+  "desktop_performance": {
+    "status": "Qualified improvement; no perfect60Hz claim.",
+    "controlled_profile": {
+      "viewport": [
+        1366,
+        840
+      ],
+      "actual_gate_index": 2,
+      "screencast": false,
+      "aggregate_raster_event_ms_before_after": [
+        304.499,
+        6.41
+      ],
+      "aggregate_raster_work_reduction_percent": 97.8949,
+      "aggregate_commit_event_ms_before_after": [
+        270.879,
+        169.916
+      ],
+      "pixel_control": {
+        "wholeMAE": 0.10902182249180785,
+        "wholeMax": 1.0,
+        "changedPixelsGreaterThan1": 0,
+        "bodyWarmPixels": 24193,
+        "bodyWarmMAE": 0.0,
+        "bodyWarmMax": 0.0,
+        "frozenFrame": 2
+      },
+      "qualification": "Event-duration sums span threads and are not elapsed wall time. Profiling adds overhead. The98% figure describes measured aggregate raster work only."
+    },
+    "final_built_no_screencast_control": {
+      "computedMask": "none",
+      "first800msMaxRafGapMs": 83.3,
+      "first800msGapsGreaterThan34ms": 4,
+      "longTasksMs": [
+        56,
+        56,
+        68
+      ],
+      "questionRgbComparisonToPreviousMaskedQuestion": {
+        "wholeImageMeanAbsoluteDifference": 0,
+        "wholeImageMaxDifference": 0
+      },
+      "questionAndEvidenceReferenceBounds": [
+        0,
+        0,
+        1366,
+        840
+      ],
+      "cameraSourceBacksteps": 0,
+      "browserErrors": [],
+      "qualification": "Removing the redundant mask lowered measured raster work but did not eliminate the observed desktop renderer gaps in this environment. Do not claim perfect 60Hz."
+    },
+    "remaining_observed_limit": "The final built desktop control still had83.3ms refresh gaps, four gaps>34ms in the first800ms and56/56/68ms long tasks. Removing redundant mask raster work did not eliminate the remaining renderer Commit delays.",
+    "evidence": "/tmp/eva93-desktop-profile-summary.json"
+  },
+  "additional_engine_check": {
+    "engine": "Installed Linux WebKit/WPE, 390×844; native camera and backlight presented callbacks observed; no screenshots during motion timing.",
+    "questionBottomMarginCssPx": 14.015625,
+    "evidenceBottomMarginCssPx": 14.015625,
+    "stageHeightCssPx": 843.984375,
+    "cameraPlaybackRate": 1,
+    "cameraPresentedCallbacks": 157,
+    "cameraMedianMediaSecondsPerWallSecond": 1.0027676,
+    "lightPlaybackRate": 1.2,
+    "lightPresentedCallbacks": 67,
+    "lightMedianMediaSecondsPerWallSecond": 1.1961722,
+    "browserErrors": [],
+    "qualification": "Known Linux native-video color artifact is not color acceptance for physical Safari."
+  },
+  "remaining_limits": [
+    "Physical iPhone and macOS Safari were not tested. Installed Linux WebKit/WPE and headless Chromium are emulation evidence, not device acceptance.",
+    "The original early shoe/calf cutoff is baked into approach footage aroundF25–50 and remains; no uncropped same-camera local master was found or substituted.",
+    "Screencast captures may coalesce/drop compositor paints; saved images do not prove every physical display refresh.",
+    "No claim of perfectly even60fps, exact every-pixel velocity equality, or owner acceptance."
+  ],
+  "evidence_artifacts": {
+    "baseline": "/tmp/eva93-independent-baseline.json",
+    "mobileMotion": [
+      "/tmp/eva93-candidate-gate0-capture",
+      "/tmp/eva93-candidate-gate1-capture",
+      "/tmp/eva93-candidate-retry-gate2-capture"
+    ],
+    "desktopMotion": "/tmp/eva93-final-desktop-gate{0,1,2}-capture",
+    "layout": "/tmp/eva93-layout/summary.json",
+    "finalLayout": "/tmp/eva93-layout-final/summary.json",
+    "edge721": "/tmp/eva93-edge721/summary.json",
+    "regressions": "/tmp/eva93-final-regression-checked-warm/trace.json",
+    "profile": "/tmp/eva93-desktop-profile-summary.json",
+    "cadence": "/tmp/eva93-presented-cadence.json",
+    "finalUnmaskedDesktop": "/tmp/eva93-final-unmasked-gate2/trace.json",
+    "webkit": "/tmp/eva93-final-webkit-warm-es/summary.json",
+    "durable_directory": "docs/browser-qa-runner-responsive",
+    "frame_proof": "Six all-delivered-frame montages and compressed complete frame traces retained. Screencast can coalesce physical paints: these are every delivered capture frame, not proof of every device refresh.",
+    "tracked_check_logs": [
+      "docs/browser-qa-runner-responsive/runner-tests.txt",
+      "docs/browser-qa-runner-responsive/github-typescript.txt",
+      "docs/browser-qa-runner-responsive/github-build.txt",
+      "docs/browser-qa-runner-responsive/sites-typescript.txt",
+      "docs/browser-qa-runner-responsive/sites-build.txt"
+    ]
+  },
+  "publication": {
+    "status": "published_and_live_verified",
+    "github_ui_commit": "ede1d2a4c7b4b3dd930231356152711ef72dba40",
+    "sites_ui_commit": "614a9aa940906f5243a53966eeffa6578d83b130",
+    "sites_version": 93,
+    "sites_saved_version_id": "appgprj_6ae2409926cc819180f1453af398551d~appgver_39f26032c6688191bff9fc37a338c0c1",
+    "sites_deployment_id": "appgdep_6b1187d722f881919cd5d6303571b5cb",
+    "sites_status": "succeeded",
+    "vercel_deployment_id": "dpl_DFi27C43gCgvdkyKnrZ6XTDitUeD",
+    "vercel_status": "READY",
+    "published_review_urls": [
+      "https://eva-rebranded.vercel.app/en",
+      "https://eva-rebranded.vercel.app/es",
+      "https://eva-content-review.jdlagop.chatgpt.site/en",
+      "https://eva-content-review.jdlagop.chatgpt.site/es"
+    ],
+    "live_https_verification": "Live English hero→approach→question→backlight→evidence→instant top reset→replay reached question with914 rAF samples,263 native,404 camera and76 lighting callbacks, no errors; native/camera rates1. Spanish live Q/E bottoms14px, no horizontal overflow, independent shade, lighting1.2. Both EN/ES HTML shells and five resources per origin checked. Native compiled runner and shared CSS/three media assets match their packaged hashes. Vercel rebuilt JS is linked by actual live HTML andHTTP200; its distinct build hash is not claimed byte-identical to local build. Its exact source SHA is verified by Vercel receipt.",
+    "durable_proof_directory": "docs/browser-qa-runner-responsive",
+    "receipt": "docs/browser-qa-runner-responsive/publication-receipt.json",
+    "later_documentation_commit": "Documentation-only commit follows these UI commits; it does not deploy new UI.",
+    "scope_hold": "Existing eva-rebranded redesign and EVA Content Review only; GitHub main, eva-health and evahealth.es untouched."
+  },
+  "draft_provenance": "Root finalized the executor draft against three agent verdicts, exact deployment receipts and actual live checks. Temporary paths describe original workspace evidence; durable copies are in browser-qa-runner-responsive."
+}

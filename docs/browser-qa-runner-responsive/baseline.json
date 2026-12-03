@@ -1,0 +1,30 @@
+{
+  "scope": "Independent baseline v92 handoff review, local4302 and public eva-rebranded.vercel.app/en, mobile390x844 and desktop1366x840",
+  "observations": {
+    "matchedControlPoint": "Cut itself aligns the source-space registration point to the last native center within0.06CSSpx locally; this is not proof every body landmark matches.",
+    "mobilePostCutOptics": "Combined CSS projection scale reverses after the matched cut: local peak-to-later-low-7.71%, public-1.57%; variation follows gait-wait/lead duration. Local registered anchor drifts-1.96px horizontally,+11.88px vertically over the reversal.",
+    "cadence": "Observed pre-cut native rates1.0 or0.866\u20130.871 then camera1.2, producing20\u201338.55%rate jumps.1.2 shortens a period16.7% versus1x.",
+    "renderedPixels": "Every delivered screencast frame in the measured window is preserved. Local mobile torso-feature similarity fits shrink during180\u2013400ms then grow during400\u2013800ms; estimates mix gait, camera and CSS effects.",
+    "intermediateAtlasDraw": "rAF dataset release1\u2192rawA1\u2192release3 found, but rendered screenshot matches registered release pixels better. Treat as coalescible code/state hazard, not a confirmed visible raw flash."
+  },
+  "artifacts": {
+    "exactTransformsAndRates": "/tmp/eva93-optics-summary.json",
+    "rawPixelsAndTrace": "/tmp/eva93-baseline-{local,vercel}-{warm,desktop}-capture/",
+    "perDeliveredFrameMontage": "every-delivered-frame.jpg",
+    "estimatedPixelMotion": "rendered-pixel-motion.json",
+    "pixelMatchQualification": "/tmp/eva93-baseline-local-warm-capture/pixel-matched-switch.json"
+  },
+  "recommendations": [
+    "Remove the post-match optical scale reversal or preserve a monotonic projection through camera ownership.",
+    "Keep the displayed gait cadence consistent across native/preroll/release/camera; avoid pre-cut rate tuning that amplifies the change.",
+    "If camera rate changes, preserve backlight timing explicitly rather than accidentally through a shared constant."
+  ],
+  "limits": [
+    "Screencast can drop/coalesce compositor paints; these are all delivered frames, not a claim of every physical display refresh.",
+    "Control-point registration is geometric, not a full-body pixel identity claim.",
+    "Pixel similarity fits include real gait deformation.",
+    "No physical-device/perfect60fps/99%claim."
+  ],
+  "browser": "all owned browsers closed",
+  "appSourceEdits": "none"
+}

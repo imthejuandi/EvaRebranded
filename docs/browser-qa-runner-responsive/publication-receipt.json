@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-03",
+  "github_ui_commit": "ede1d2a4c7b4b3dd930231356152711ef72dba40",
+  "sites_ui_commit": "614a9aa940906f5243a53966eeffa6578d83b130",
+  "sites_saved_version": {
+    "id": "appgprj_6ae2409926cc819180f1453af398551d~appgver_39f26032c6688191bff9fc37a338c0c1",
+    "project_id": "appgprj_6ae2409926cc819180f1453af398551d",
+    "version_number": 93,
+    "source": {
+      "commit_sha": "614a9aa940906f5243a53966eeffa6578d83b130"
+    },
+    "archive_storage": {
+      "archive_format": "tar",
+      "sediment_file_id": "file_00000000c430822fb85947d4c9c504e0",
+      "content_hash": "sha256:1afdaab10bf6c310ce565b24ba5aafcafec8ba1aa35d82dd33096c38a061c172",
+      "size_bytes": 217405440,
+      "file_count": 868
+    },
+    "screenshot_url": null,
+    "deployment_id": null
+  },
+  "sites_deployment": {
+    "id": "appgdep_6b1187d722f881919cd5d6303571b5cb",
+    "project_id": "appgprj_6ae2409926cc819180f1453af398551d",
+    "title": "EVA Content Review",
+    "version_id": "appgprj_6ae2409926cc819180f1453af398551d~appgver_39f26032c6688191bff9fc37a338c0c1",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://eva-content-review.jdlagop.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "site---6ae2409926cc819180f1453af398551d",
+    "failure_message": null,
+    "env_set_revision": 0,
+    "updated_at": "2026-12-03T15:16:51.863856+00:00"
+  },
+  "vercel_deployment": {
+    "id": "dpl_DFi27C43gCgvdkyKnrZ6XTDitUeD",
+    "name": "eva-rebranded",
+    "url": "eva-rebranded-adggaxn2h-juanlago96-1445s-projects.vercel.app",
+    "type": "LAMBDAS",
+    "state": "READY",
+    "createdAt": 1796310892303,
+    "creator": {
+      "uid": "nJjtXfzd2bbAWgRD4Q4OwLZT",
+      "username": "juanlago96-1445"
+    },
+    "project": {
+      "id": "prj_Xc9yLo3ArIN3QQxQwezjj0VNZWLQ",
+      "name": "eva-rebranded",
+      "framework": null
+    },
+    "meta": {
+      "githubCommitRef": "review/runner-aperture",
+      "githubCommitSha": "ede1d2a4c7b4b3dd930231356152711ef72dba40",
+      "githubCommitMessage": "Remove redundant desktop compositing from the runner handoff",
+      "githubRepo": "EvaRebranded",
+      "githubOrg": "imthejuandi"
+    },
+    "alias": [
+      "eva-rebranded.vercel.app",
+      "eva-rebranded-juanlago96-1445s-projects.vercel.app",
+      "eva-rebranded-git-review-runne-df1426-juanlago96-1445s-projects.vercel.app"
+    ],
+    "target": "production",
+    "regions": [
+      "iad1"
+    ],
+    "buildingAt": 1796310893502,
+    "ready": 1796310928119,
+    "readyState": "READY",
+    "source": "redeploy",
+    "aliasError": null
+  },
+  "scope": "Existing eva-rebranded redesign and EVA Content Review only; GitHub main, eva-health and evahealth.es untouched."
+}
