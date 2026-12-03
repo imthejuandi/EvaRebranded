@@ -1,0 +1,113 @@
+{
+  "status": "PASS for clock, stall recovery, pre-text full viewport, registration, reset/replay and desktop breakpoint controls; final matte pixel judgment remains with independent UX reviewer",
+  "candidate": "local4302 final .762 reading fade; UI source e972497, native source7563383 per root",
+  "fault350": {
+    "heldSourceFrame": 104,
+    "fallbackFirstVisibleMs": 115,
+    "sameFrameOnClaim": true,
+    "noBackwardSource": true,
+    "initialStateApplicationLagMs": 32,
+    "continuousFakeClockDidNotMoveSettledGeometry": true
+  },
+  "delayedFault": {
+    "nativeRecoveryMs": 200,
+    "currentSheetReadyMs": 1287,
+    "nextSheetReadyMs": 1740,
+    "nativeOwnershipPreserved": true,
+    "staleFallbackNotPainted": true,
+    "controllerPauseWhileLoading": false
+  },
+  "webkit": [
+    {
+      "case": "warm",
+      "path": "/tmp/eva92-release-webkit-warm",
+      "nativeCallbacks": 100
+    },
+    {
+      "case": "cold",
+      "path": "/tmp/eva92-release-webkit-cold",
+      "nativeCallbacks": 106
+    },
+    {
+      "case": "warm-es",
+      "path": "/tmp/eva92-release-webkit-warm-es",
+      "nativeCallbacks": 107
+    },
+    {
+      "case": "cold-es",
+      "path": "/tmp/eva92-release-webkit-cold-es",
+      "nativeCallbacks": 122
+    }
+  ],
+  "negativeControls": [
+    {
+      "mode": "desktop",
+      "errors": [],
+      "completionError": "",
+      "finalPhase": "question",
+      "nativePresentedCallbacks": 145,
+      "intrinsic": [
+        [
+          1920,
+          1080
+        ]
+      ],
+      "fit": [
+        "cover"
+      ],
+      "mediaWidthVars": [
+        ""
+      ],
+      "planeHeightVars": [
+        ""
+      ],
+      "lastPlane": [
+        0,
+        0,
+        1366,
+        840
+      ]
+    },
+    {
+      "mode": "edge721",
+      "errors": [],
+      "completionError": "",
+      "finalPhase": "question",
+      "nativePresentedCallbacks": 91,
+      "intrinsic": [
+        [
+          1920,
+          1080
+        ]
+      ],
+      "fit": [
+        "cover"
+      ],
+      "mediaWidthVars": [
+        ""
+      ],
+      "planeHeightVars": [
+        ""
+      ],
+      "lastPlane": [
+        0,
+        0,
+        721,
+        844
+      ]
+    }
+  ],
+  "visualCapture": "/tmp/eva92-release-matte-warm-capture",
+  "resetAndEvidenceTrace": "/tmp/eva92-candidate-final-warm-capture/trace.json",
+  "faultTrace": "/tmp/eva92-candidate-stall350-warm/trace.json",
+  "delayedTrace": "/tmp/eva92-candidate-delay200-warm/trace.json",
+  "limits": [
+    "Tests use desktop Chromium and installed Linux WebKit, not physical iPhone Safari.",
+    "Linux WebKit video color channel artifact was observed and not treated as physical Safari color evidence.",
+    "Software rendering/capture cadence is variable; no perfect60fps claim.",
+    "Pre-existing source crop atF25\u201350 is not attributed to the corrected CSS layout.",
+    "Final deployment has not been visually validated by this agent."
+  ],
+  "browser": "all owned browsers closed",
+  "sourceEdits": "none"
+}

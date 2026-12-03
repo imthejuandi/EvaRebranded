@@ -1,0 +1,135 @@
+{
+  "date": "2026-12-03",
+  "status": "published_and_verified_for_reported_clock_and_layout_regressions",
+  "owner_report": "Version91 froze mid close-up, retained the early lower shade and resized a held runner. The previous endpoint/matte checks missed this alternate playback path.",
+  "ui_source": {
+    "github": "e9724970a0fd66251cc91f4e117b01ad530ad47b",
+    "sites": "7563383995a3b51155f9003c7b8ae7588d369de0"
+  },
+  "changes": [
+    "Native progress and stall detection follow sustained presented-frame metadata in both directions. Matching fallback frames are prepared before native playback is retired.",
+    "Bounded current/next sheet preparation during HD playback makes matching backup frames available without visible canvas work. A recovered native decoder retains ownership when fallback is still loading.",
+    "Mobile approach fills the viewport with no lower matte before first words. The source projects onto a wide surface before physical viewport clipping. Caption position is separate from changing picture height.",
+    "The reading matte starts at clock0.715 and settles by0.762. The picture settles into the accepted question frame by0.823 and stays registered through evidence. Cached ResizeObserver geometry is reused at the stride handoff.",
+    "Reverse seeks use exact60Hz frame positions. Epoch-guarded callbacks cannot corrupt a later replay after reset."
+  ],
+  "checks": {
+    "runner_unit_tests": 27,
+    "typescript": "passed in both checkouts",
+    "production_builds": "passed in both checkouts",
+    "normal_chromium": "Full approach, question, evidence, instant top reset and replay completed without errors.",
+    "cold_chromium": "passed",
+    "fault_ready": {
+      "heldSourceFrame": 104,
+      "fallbackFirstVisibleMs": 115,
+      "sameFrameOnClaim": true,
+      "noBackwardSource": true,
+      "initialStateApplicationLagMs": 32,
+      "continuousFakeClockDidNotMoveSettledGeometry": true
+    },
+    "fault_delayed": {
+      "nativeRecoveryMs": 200,
+      "currentSheetReadyMs": 1287,
+      "nextSheetReadyMs": 1740,
+      "nativeOwnershipPreserved": true,
+      "staleFallbackNotPainted": true,
+      "controllerPauseWhileLoading": false
+    },
+    "webkit": [
+      {
+        "case": "warm",
+        "path": "/tmp/eva92-release-webkit-warm",
+        "nativeCallbacks": 100
+      },
+      {
+        "case": "cold",
+        "path": "/tmp/eva92-release-webkit-cold",
+        "nativeCallbacks": 106
+      },
+      {
+        "case": "warm-es",
+        "path": "/tmp/eva92-release-webkit-warm-es",
+        "nativeCallbacks": 107
+      },
+      {
+        "case": "cold-es",
+        "path": "/tmp/eva92-release-webkit-cold-es",
+        "nativeCallbacks": 122
+      }
+    ],
+    "desktop_negative_controls": [
+      {
+        "mode": "desktop",
+        "errors": [],
+        "completionError": "",
+        "finalPhase": "question",
+        "nativePresentedCallbacks": 145,
+        "intrinsic": [
+          [
+            1920,
+            1080
+          ]
+        ],
+        "fit": [
+          "cover"
+        ],
+        "mediaWidthVars": [
+          ""
+        ],
+        "planeHeightVars": [
+          ""
+        ],
+        "lastPlane": [
+          0,
+          0,
+          1366,
+          840
+        ]
+      },
+      {
+        "mode": "edge721",
+        "errors": [],
+        "completionError": "",
+        "finalPhase": "question",
+        "nativePresentedCallbacks": 91,
+        "intrinsic": [
+          [
+            1920,
+            1080
+          ]
+        ],
+        "fit": [
+          "cover"
+        ],
+        "mediaWidthVars": [
+          ""
+        ],
+        "planeHeightVars": [
+          ""
+        ],
+        "lastPlane": [
+          0,
+          0,
+          721,
+          844
+        ]
+      }
+    ],
+    "matte_visual": "Independent review of every delivered onset frame passed. By approximately25%first-line opacity the words sit on dark ink. Caption bounds remained y663.305/h139.828 on390×844.",
+    "registration": "The face matches the prior accepted question at offset0,0. Question reference and evidence film share the same bounds.",
+    "physical_device": "Not tested. Installed Linux WebKit and Chromium do not establish physical-iPhone Safari performance or perfectly even60fps."
+  },
+  "known_source_limit": "The retained original v9 footage has a brief baked shoe/calf cutoff around camera frames25–50. This predates versions89/91 and cannot be restored by a CSS matte. No uncropped same-camera local source was found. The requested playback/layout repair preserves the existing footage and rounded light.",
+  "publication": {
+    "status": "succeeded",
+    "sites_version": 92,
+    "sites_saved_version": "appgprj_6ae2409926cc819180f1453af398551d~appgver_0738bdc2d6688191b241d97eca4a0da3",
+    "sites_deployment": "appgdep_6b117cc61a208191b2e5f9cf4ad92503",
+    "sites_url": "https://eva-content-review.jdlagop.chatgpt.site",
+    "vercel_deployment": "dpl_Dfc45BDuxFqsPTSUadYTksPoWbtm",
+    "vercel_status": "READY",
+    "vercel_url": "https://eva-rebranded.vercel.app",
+    "live_checks": "Published Vercel completed approach, question, evidence, instant top reset and replay without errors. All286 pre-text live ticks had full height and opaque matte. Sites runner module SHA matches the local packaged build.",
+    "owner_acceptance": "Not yet reviewed by owner. Agent verification is not physical-device acceptance."
+  }
+}
