@@ -639,7 +639,11 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
         }
         if (mobileQuestion) {
           const end = 100 * visibleHeight / planeHeight;
-          const feather = (76 + 7 * opened * (1 - closed)) / 100;
+          // Retain a narrow edge feather on the photographed close-up. The
+          // broader reading fade starts only when the first words appear.
+          // Only the matte changes here; the registered picture plane stays put.
+          const firstWords = step(p, .715, .823);
+          const feather = (97.5 - 14.5 * firstWords - 7 * closed) / 100;
           el.style.setProperty('--arc-aperture-end', end.toFixed(4) + '%');
           el.style.setProperty('--arc-aperture-solid', (end * feather).toFixed(4) + '%');
           set('--arc-portrait-height', planeHeight);
