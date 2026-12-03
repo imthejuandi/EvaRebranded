@@ -1,3 +1,5 @@
+import {RUNNER_APPROACH_LAST_FRAME,RUNNER_APPROACH_DURATION} from './runner-approach-clock.ts';
+
 export const RUNNER_CAMERA_PLAYBACK_RATE = 1.2;
 export const RUNNER_APPROACH_PLAYBACK_RATE = 1;
 
@@ -20,7 +22,7 @@ type EntryClock = {elapsedMs: number; now: number};
 
 const UNAVAILABLE_TRACK_MS = 3600;
 const STALLED_TRACK_MS = 2400;
-const APPROACH_SECONDS = 4.583;
+const APPROACH_SECONDS = RUNNER_APPROACH_DURATION;
 // Match the authored lighting shot when advancing its decoded frame fallback.
 const APERTURE_MS = 148 * 1000 / (60 * RUNNER_CAMERA_PLAYBACK_RATE);
 
@@ -72,7 +74,7 @@ export function createRunnerTriggerPlayer(
       presentedTime = metadata.mediaTime;
       // A decoded frame may be ahead of the source clock after a catch-up
       // seek. Park it behind the moving cells until that exact frame is due.
-      if (enteringOnFrames && track === 'approach' && Math.round(presentedTime * 60) > Math.round(state.progress * 274)) {
+      if (enteringOnFrames && track === 'approach' && Math.round(presentedTime * 60) > Math.round(state.progress * RUNNER_APPROACH_LAST_FRAME)) {
         entryHeld = true;
         pause(approach);
       }
@@ -135,7 +137,7 @@ export function createRunnerTriggerPlayer(
 
   function visibleProgress(track: Track) {
     if (!sampling && active === track && presentedTime >= 0 && typeof clip(track).requestVideoFrameCallback === 'function') {
-      const progress = Math.min(1, Math.max(0, Math.round(presentedTime * 60) / 274));
+      const progress = Math.min(1, Math.max(0, Math.round(presentedTime * 60) / RUNNER_APPROACH_LAST_FRAME));
       return track === 'approach-return' ? Math.min(state.progress, 1 - progress) : Math.max(state.progress, progress);
     }
     return state.progress;
@@ -201,7 +203,7 @@ export function createRunnerTriggerPlayer(
       // The last preroll cell is camera frame zero. Continue its source
       // clock on decoded cells while the HD decoder starts behind them.
       enteringOnFrames = sampling = true;
-      const progress = Math.min(1, (entry?.elapsedMs ?? 0) * RUNNER_APPROACH_PLAYBACK_RATE / (274 / 60 * 1000));
+      const progress = Math.min(1, (entry?.elapsedMs ?? 0) * RUNNER_APPROACH_PLAYBACK_RATE / (RUNNER_APPROACH_LAST_FRAME / 60 * 1000));
       previousClock = entry?.now ?? performance.now();
       frameFallback(progress, false);
       tell('approach', progress);
@@ -223,15 +225,15 @@ export function createRunnerTriggerPlayer(
     const video = reverseApproach;
     const duration = video?.duration ?? 0;
     const frameClock = Boolean(video && typeof video.requestVideoFrameCallback === 'function');
-    const sourceFrame = Math.min(274, Math.max(0, Math.round(from * 274)));
+    const sourceFrame = Math.min(RUNNER_APPROACH_LAST_FRAME, Math.max(0, Math.round(from * RUNNER_APPROACH_LAST_FRAME)));
     const atHero = frameClock ? sourceFrame === 0 : from <= 1/120;
-    if (frameClock) from = sourceFrame / 274;
+    if (frameClock) from = sourceFrame / RUNNER_APPROACH_LAST_FRAME;
     if (video && frameFallback && !atHero && (video.error || video.readyState < 2 || !Number.isFinite(duration))) {
       useFrames('approach-return', from);
       return;
     }
     if (!video || video.error || atHero) { tell('hero', 0); return; }
-    const fromEnd = frameClock ? sourceFrame === 274 : from >= 1 - 1/120;
+    const fromEnd = frameClock ? sourceFrame === RUNNER_APPROACH_LAST_FRAME : from >= 1 - 1/120;
     if (!fromEnd && (video.readyState < 2 || !Number.isFinite(duration) || duration <= 0)) {
       // Keep the forward frame on glass until we can decode its matching return.
       const retry = () => returnToHero(from);
@@ -248,7 +250,7 @@ export function createRunnerTriggerPlayer(
       video.preload = 'auto';
       return;
     }
-    const position = fromEnd ? 0 : frameClock ? (274 - sourceFrame) / 60 : (1 - from) * duration;
+    const position = fromEnd ? 0 : frameClock ? (RUNNER_APPROACH_LAST_FRAME - sourceFrame) / 60 : (1 - from) * duration;
     if (position > 1/120 && !Array.from({length: video.seekable.length}, (_, i) => i)
       .some(i => video.seekable.start(i) <= position && video.seekable.end(i) >= position)) {
       if (frameFallback) useFrames('approach-return', from); else tell('hero', 0);
@@ -290,9 +292,9 @@ export function createRunnerTriggerPlayer(
       const reverse = active === 'approach-return';
       // Respect real shot duration even on a low-refresh display. A delayed
       // sheet holds its own presentation clock below and never accrues debt.
-      const increment = Math.min(180, delta) * RUNNER_APPROACH_PLAYBACK_RATE / (274 / 60 * 1000);
+      const increment = Math.min(180, delta) * RUNNER_APPROACH_PLAYBACK_RATE / (RUNNER_APPROACH_LAST_FRAME / 60 * 1000);
       const next = Math.max(0, Math.min(1, state.progress + (reverse ? -increment : increment)));
-      const currentFrame = Math.round(state.progress * 274), nextFrame = Math.round(next * 274);
+      const currentFrame = Math.round(state.progress * RUNNER_APPROACH_LAST_FRAME), nextFrame = Math.round(next * RUNNER_APPROACH_LAST_FRAME);
       const decodedFrame = Math.round(presentedTime * 60);
       if (enteringOnFrames && !fadingToStill && decodedFrame > Math.max(8, currentFrame) && decodedFrame <= nextFrame && !approach.seeking) {
         // Native may have presented one of the source frames crossed by this
@@ -302,7 +304,7 @@ export function createRunnerTriggerPlayer(
         previousTime = presentedTime;
         seenPresentation = presentationSerial;
         stagnant = 0;
-        tell('approach', decodedFrame / 274);
+        tell('approach', decodedFrame / RUNNER_APPROACH_LAST_FRAME);
         resume();
       } else if (fadingToStill) {
         waitingForSheet += delta;
@@ -353,7 +355,7 @@ export function createRunnerTriggerPlayer(
       const duration = Number.isFinite(video.duration) && video.duration > 0 ? video.duration : APPROACH_SECONDS;
       const complete = time >= duration - 1 / 60 - .002;
       if (!video.seeking && video.readyState >= 2 && time >= 0) {
-        const progress = Math.min(1, Math.max(0, frameClock ? Math.round(time * 60) / 274 : time / duration));
+        const progress = Math.min(1, Math.max(0, frameClock ? Math.round(time * 60) / RUNNER_APPROACH_LAST_FRAME : time / duration));
         if (track === 'approach-return') {
           const priorProgress = pendingReverseFrame ? 1 : state.progress;
           pendingReverseFrame = false;

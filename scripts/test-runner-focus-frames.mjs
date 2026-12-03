@@ -1,3 +1,4 @@
+import {RUNNER_APPROACH_LAST_FRAME,RUNNER_APPROACH_DURATION} from '../components/story/runner-approach-clock.ts';
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import {createRunnerFocusFrames} from '../components/story/runner-focus-frames.ts';
@@ -29,17 +30,17 @@ test('a loading boundary retains the displayed sheet until a new frame is actual
   try {
     const entry = await worker.finish('00');
     const displayed = await worker.finish('01');
-    assert.equal(sampler.render(57 / 274, false), 'ready');
-    assert.equal(sampler.render(61 / 274, false), 'loading');
+    assert.equal(sampler.render(57 / RUNNER_APPROACH_LAST_FRAME, false), 'ready');
+    assert.equal(sampler.render(61 / RUNNER_APPROACH_LAST_FRAME, false), 'loading');
     assert.equal(requests.filter(request => request.path.endsWith('/03.webp')).length, 0,
       'An unready target must not repeatedly prefetch beyond its own sheet.');
     assert.ok(displayed.every(frame => !frame.closed), 'A pending new sheet cannot dispose the visible sheet.');
-    assert.equal(sampler.render(58 / 274, false), 'ready');
+    assert.equal(sampler.render(58 / RUNNER_APPROACH_LAST_FRAME, false), 'ready');
     assert.equal(requests.filter(request => request.path.endsWith('/01.webp')).length, 1, 'Frame58 must reuse its prepared sheet.');
-    assert.equal(sampler.render(60 / 274, false), 'loading');
+    assert.equal(sampler.render(60 / RUNNER_APPROACH_LAST_FRAME, false), 'loading');
     assert.ok(displayed.every(frame => !frame.closed));
     await worker.finish('02');
-    assert.equal(sampler.render(60 / 274, false), 'ready');
+    assert.equal(sampler.render(60 / RUNNER_APPROACH_LAST_FRAME, false), 'ready');
     assert.equal(requests.filter(request => request.path.endsWith('/03.webp')).length, 1,
       'The next sheet is prefetched once the target is actually displayed.');
     assert.ok(displayed.every(frame => frame.closed), 'The old sheet is released after the next sheet is displayed.');
@@ -73,11 +74,11 @@ test('warming HD positions prepares only current and next sheets without paintin
   try {
     await worker.finish('00');await worker.finish('01');
     const before = {draws, reads, hidden: canvas.hidden, data: {...canvas.dataset}};
-    sampler.warm(150 / 274);sampler.warm(151 / 274);
+    sampler.warm(150 / RUNNER_APPROACH_LAST_FRAME);sampler.warm(151 / RUNNER_APPROACH_LAST_FRAME);
     assert.deepEqual(requests.filter(request=>/\/\d\d\.webp$/.test(request.path)).map(request => request.path.split('/').at(-1)), ['00.webp','01.webp','05.webp','06.webp']);
     const current = await worker.finish('05');await worker.finish('06');
     assert.deepEqual({draws, reads, hidden: canvas.hidden, data: {...canvas.dataset}}, before);
-    sampler.warm(180 / 274);
+    sampler.warm(180 / RUNNER_APPROACH_LAST_FRAME);
     assert.ok(current.every(frame => frame.closed), 'An obsolete hidden sheet is released by the bounded warm cache.');
     assert.equal(requests.filter(request => request.path.endsWith('/07.webp')).length, 1);
     assert.equal(requests.filter(request=>/\/\d\d\.webp$/.test(request.path)).length, 5, 'Warming does not decode the whole camera shot.');
@@ -105,7 +106,7 @@ test('desktop handoff waits for exact-phase preroll and registered release cells
     assert.equal(sampler.ready(),false);
     await worker.finish('native-preroll');
     assert.equal(sampler.status(),'loading');
-    await worker.finish('native-release-c1');
+    await worker.finish('native-release');
     assert.equal(sampler.ready(),true);
     assert.equal(sampler.gate(2,8,true),true);
     assert.equal(canvas.dataset.focusSource,'release');

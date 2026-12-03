@@ -1,16 +1,26 @@
-// These are the same 275 frames as the 60 Hz mobile camera shot. A compact
+import {RUNNER_APPROACH_LAST_FRAME} from './runner-approach-clock.ts';
+import {runnerRegistrationOverlay,type RunnerRegistrationMask} from './runner-registration-mask.ts';
+
+// These are the same 300 frames as the 60 Hz mobile camera shot. A compact
 // set of sheets keeps the focus pull available when inline video cannot play.
-const LAST_FRAME = 274, PER_SHEET = 30, COLUMNS = 6;
+const LAST_FRAME = RUNNER_APPROACH_LAST_FRAME, PER_SHEET = 30, COLUMNS = 6;
 
 type Frame = ImageBitmap | HTMLCanvasElement;
 type Cells = {frames: Frame[]; ready: boolean; failed: boolean; disposed: boolean};
 
-export function createRunnerFocusFrames(canvas: HTMLCanvasElement, format: 'mobile' | 'desktop' = 'mobile') {
+export function createRunnerFocusFrames(canvas: HTMLCanvasElement, format: 'mobile' | 'desktop' = 'mobile', registration?:()=>RunnerRegistrationMask|undefined) {
   const WIDTH = format === 'mobile' ? 366 : 640, HEIGHT = format === 'mobile' ? 405 : 360;
   const context = canvas.getContext('2d', {alpha: false});
   const cache = new Map<number, Cells>();
   let drawn = -1, alive = true, presented = false;
   let worker: Worker | undefined, requestId = 0;
+  let overlay:HTMLCanvasElement|null=null,overlayKey='';
+  const registered=(weight:number)=>{
+    const mask=registration?.();if(!mask||!context||weight<=0)return;
+    const key=JSON.stringify(mask);
+    if(key!==overlayKey){overlay=runnerRegistrationOverlay(WIDTH,HEIGHT,mask);overlayKey=key;}
+    if(overlay){context.globalAlpha=weight;context.drawImage(overlay,0,0);context.globalAlpha=1;}
+  };
   const requests = new Map<number, {resolve(frames: ImageBitmap[]): void; reject(error: Error): void; timeout: ReturnType<typeof setTimeout>}>();
   canvas.width = WIDTH;
   canvas.height = HEIGHT;
@@ -53,7 +63,7 @@ export function createRunnerFocusFrames(canvas: HTMLCanvasElement, format: 'mobi
   };
   const load = (path: string, count: number, ready?: () => void, mayPrime = true): Cells => {
     const cells: Cells = {frames: [], ready: false, failed: false, disposed: false};
-    const source = '/art/runner-scroll/focus-' + format + '/' + path + '.webp';
+    const source = '/art/runner-scroll/focus-unpaced-' + format + '/' + path + '.webp';
     void (async () => {
       let prepared: ImageBitmap[] | undefined;
       try {prepared = await decodeInWorker(source, count);} catch {/* Retain compatibility without workers. */}
@@ -134,7 +144,7 @@ export function createRunnerFocusFrames(canvas: HTMLCanvasElement, format: 'mobi
     return sheet;
   };
   const gates = load('native-preroll', 33);
-  const release = load('native-release-c1', 27);
+  const release = load('native-release', 27);
   const entry = get(0);
   get(1);
 
@@ -182,6 +192,8 @@ export function createRunnerFocusFrames(canvas: HTMLCanvasElement, format: 'mobi
       const cells = enteringCamera ? release : gates;
       if (!cells) return false;
       if (!draw(cells, index * (enteringCamera ? 9 : 11) + offset)) return false;
+      const t=offset/8;
+      registered(enteringCamera?1-t*t*(3-2*t):1);
       presented = true;
       drawn = -1;
       canvas.dataset.focusSource = enteringCamera ? 'release' : 'preroll';

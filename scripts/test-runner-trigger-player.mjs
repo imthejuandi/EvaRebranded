@@ -1,3 +1,4 @@
+import {RUNNER_APPROACH_LAST_FRAME,RUNNER_APPROACH_DURATION} from '../components/story/runner-approach-clock.ts';
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import {createRunnerTriggerPlayer, RUNNER_APPROACH_PLAYBACK_RATE, RUNNER_CAMERA_PLAYBACK_RATE} from '../components/story/runner-trigger-player.ts';
@@ -16,7 +17,7 @@ function fixture({withReturn = false, frameFallback, clockedEntry, onFramesUnava
 
   class Video extends EventTarget {
     currentSrc = 'approach.mp4';
-    duration = 4.583;
+    duration = RUNNER_APPROACH_DURATION;
     readyState = 4;
     currentTime = 0;
     seekable = {length: 1, start: () => 0, end: () => this.duration};
@@ -161,7 +162,7 @@ test('a fling during the approach cannot queue the aperture and the return keeps
     assert.equal(f.reverseApproach.starts, 1);
     f.reverseApproach.present(f.reverseApproach.duration / 2);
     f.frame();
-    closeTo(f.state().progress, .5);
+    closeTo(f.state().progress,1-Math.round(f.reverseApproach.duration/2*60)/RUNNER_APPROACH_LAST_FRAME);
     assert.equal(f.approach.paused, true);
     f.reverseApproach.present(f.reverseApproach.duration - 1 / 60);
     f.reverseApproach.dispatchEvent(new Event('ended'));
@@ -195,7 +196,7 @@ test('missing mobile media plays actual frames, holds a late sheet, and reverses
     assert.ok(f.state().progress > held.progress && f.state().progress < held.progress + .005);
     const last = f.state().progress;
     f.player.update(0, true);
-    closeTo(f.state().progress, Math.round(last * 274) / 274);
+    closeTo(f.state().progress, Math.round(last * RUNNER_APPROACH_LAST_FRAME) / RUNNER_APPROACH_LAST_FRAME);
     assert.equal(f.state().direction, 'reverse');
     for (let i = 0; i < 30; i++) f.frame();
     assert.equal(f.state().phase, 'hero');
@@ -213,8 +214,8 @@ test('a rejected inline play uses the mobile camera sequence and never jumps to 
     for (let i = 0; i < 90; i++) f.frame();
     assert.equal(f.state().phase, 'approach');
     assert.equal(f.state().sampled, true);
-    assert.equal(Math.round(f.state().progress * 274), 90);
-    for (let i = 0; i < 190; i++) f.frame();
+    assert.equal(Math.round(f.state().progress * RUNNER_APPROACH_LAST_FRAME), 90);
+    for (let i = 0; i < RUNNER_APPROACH_LAST_FRAME-90+2; i++) f.frame();
     assert.equal(f.state().phase, 'question');
   } finally {f.close();}
 });
@@ -274,10 +275,10 @@ test('jump-to-top resets active camera, reverse and lighting without replay or q
 
 test('the entry carries preroll elapsed time into moving source cells without replaying frame zero', () => {
   const frames = [];
-  const f = fixture({clockedEntry: true, frameFallback: progress => {frames.push(Math.round(progress * 274));return 'ready';}});
+  const f = fixture({clockedEntry: true, frameFallback: progress => {frames.push(Math.round(progress * RUNNER_APPROACH_LAST_FRAME));return 'ready';}});
   try {
     f.player.update(1, true, {elapsedMs: 40, now: 0});
-    closeTo(f.state().progress, 40 * RUNNER_APPROACH_PLAYBACK_RATE / (274 / 60 * 1000));
+    closeTo(f.state().progress, 40 * RUNNER_APPROACH_PLAYBACK_RATE / (RUNNER_APPROACH_LAST_FRAME / 60 * 1000));
     assert.equal(f.state().sampled, true);
     assert.ok(frames[0] > 0);
     for (let i = 0; i < 8; i++) f.frame();
@@ -293,14 +294,14 @@ test('HD claims the entry only when its actually presented frame matches the mov
     f.player.update(1, true, {elapsedMs: 0, now: 0});
     await Promise.resolve();
     f.frame(10 / 60 * 1000);
-    assert.equal(Math.round(f.state().progress * 274), 10);
+    assert.equal(Math.round(f.state().progress * RUNNER_APPROACH_LAST_FRAME), 10);
     f.approach.present(9 / 60);
     f.frame(0);
     assert.equal(f.state().sampled, true, 'An earlier native pose cannot replace the displayed pose.');
     f.approach.present(11 / 60);
     assert.equal(f.approach.paused, true, 'An ahead native frame waits behind the moving source cells.');
     f.frame(1000 / 60);
-    assert.equal(Math.round(f.state().progress * 274), 11);
+    assert.equal(Math.round(f.state().progress * RUNNER_APPROACH_LAST_FRAME), 11);
     assert.equal(f.state().sampled, undefined);
     assert.equal(f.approach.paused, false);
     assert.equal(f.approach.presented.size, 1, 'HD keeps observing presented frames after its entry claim.');
@@ -351,7 +352,7 @@ test('a native entry failure preserves the already running source clock on the n
       await Promise.resolve();
       const before = f.state().progress;
       f.frame();
-      closeTo(f.state().progress, before + (1000 / 60) * RUNNER_APPROACH_PLAYBACK_RATE / (274 / 60 * 1000));
+      closeTo(f.state().progress, before + (1000 / 60) * RUNNER_APPROACH_PLAYBACK_RATE / (RUNNER_APPROACH_LAST_FRAME / 60 * 1000));
       assert.equal(f.state().sampled, true);
     } finally {f.close();}
   }
@@ -360,7 +361,7 @@ test('a native entry failure preserves the already running source clock on the n
 test('a crossed native frame claims the bridge before a delayed next fallback cell is requested', async () => {
   const requested = [];
   const f = fixture({clockedEntry: true, frameFallback: progress => {
-    const frame = Math.round(progress * 274);
+    const frame = Math.round(progress * RUNNER_APPROACH_LAST_FRAME);
     requested.push(frame);
     return frame >= 12 ? 'loading' : 'ready';
   }});
@@ -368,10 +369,10 @@ test('a crossed native frame claims the bridge before a delayed next fallback ce
     f.player.update(1, true, {elapsedMs: 0, now: 0});
     await Promise.resolve();
     f.frame(10 / 60 * 1000);
-    assert.equal(Math.round(f.state().progress * 274), 10);
+    assert.equal(Math.round(f.state().progress * RUNNER_APPROACH_LAST_FRAME), 10);
     f.approach.present(11 / 60);
     f.frame(2 / 60 * 1000);
-    assert.equal(Math.round(f.state().progress * 274), 11);
+    assert.equal(Math.round(f.state().progress * RUNNER_APPROACH_LAST_FRAME), 11);
     assert.equal(f.state().sampled, undefined);
     assert.equal(f.approach.paused, false);
     assert.ok(!requested.includes(12), 'The already presented HD frame does not depend on the next atlas cell.');
@@ -385,7 +386,7 @@ test('a committed unavailable-frame transfer finishes even when native presents 
     f.player.update(1, true, {elapsedMs: 0, now: 0});
     await Promise.resolve();
     f.frame(10 / 60 * 1000);
-    assert.equal(Math.round(f.state().progress * 274), 10);
+    assert.equal(Math.round(f.state().progress * RUNNER_APPROACH_LAST_FRAME), 10);
     failed = true;
     f.frame(1000 / 60);
     assert.equal(fades, 1);
@@ -404,7 +405,7 @@ test('native progress and a stall fallback stay at the presented pose when curre
   try {
     f.player.update(1, true);f.frame();
     f.approach.present(1);f.frame(0);
-    const shown = 60 / 274;
+    const shown = 60 / RUNNER_APPROACH_LAST_FRAME;
     closeTo(f.state().progress, shown);
     f.approach.currentTime = 2;f.frame(50);
     closeTo(f.state().progress, shown);
@@ -429,14 +430,14 @@ test('a loading late fallback keeps HD live and follows its recovered presentati
     f.approach.currentTime = 3;f.frame(110);
     assert.equal(f.approach.paused, false);
     assert.equal(f.state().sampled, undefined);
-    closeTo(f.state().progress, 60 / 274);
+    closeTo(f.state().progress, 60 / RUNNER_APPROACH_LAST_FRAME);
     f.approach.present(61 / 60);f.frame();
-    closeTo(f.state().progress, 61 / 274);
+    closeTo(f.state().progress, 61 / RUNNER_APPROACH_LAST_FRAME);
     assert.equal(f.state().sampled, undefined);
     assert.equal(f.approach.paused, false);
     ready = true;f.frame(110);
-    closeTo(draws.at(-1), 61 / 274);
-    closeTo(f.state().progress, 61 / 274);
+    closeTo(draws.at(-1), 61 / RUNNER_APPROACH_LAST_FRAME);
+    closeTo(f.state().progress, 61 / RUNNER_APPROACH_LAST_FRAME);
     assert.equal(f.state().sampled, true);
     assert.equal(f.approach.paused, true);
     assert.ok(f.states.every((state, i) => !i || state.progress >= f.states[i - 1].progress));
@@ -455,11 +456,11 @@ test('an early native ended event completes moving frames from the visible pose 
     f.approach.dispatchEvent(new Event('ended'));
     assert.equal(f.state().phase, 'approach');
     assert.equal(f.state().sampled, true);
-    closeTo(f.state().progress, 91 / 274);
-    closeTo(draws.at(-1), 91 / 274);
+    closeTo(f.state().progress, 91 / RUNNER_APPROACH_LAST_FRAME);
+    closeTo(draws.at(-1), 91 / RUNNER_APPROACH_LAST_FRAME);
     for (let i = 0; i < 100; i++) f.frame();
     assert.equal(f.state().phase, 'approach');
-    for (let i = 0; i < 100; i++) f.frame();
+    for (let i = 0; i < RUNNER_APPROACH_LAST_FRAME-91-100+2; i++) f.frame();
     assert.equal(f.state().phase, 'question');
   } finally {f.close();}
 });
@@ -470,7 +471,7 @@ test('reverse playback also ignores an advancing media clock until its frame is 
   try {
     f.player.holdQuestion();f.player.update(0, true);
     f.reverseApproach.present(2);f.frame(0);
-    const shown = 1 - 120 / 274;
+    const shown = 1 - 120 / RUNNER_APPROACH_LAST_FRAME;
     closeTo(f.state().progress, shown);
     f.reverseApproach.currentTime = 4;f.frame(50);
     closeTo(f.state().progress, shown);
@@ -499,18 +500,18 @@ test('a dequeued presentation from before a top reset cannot clear the replay ca
 });
 
 test('a captured reverse seeks the exact mirrored source frame, including the two endpoint neighborhoods', () => {
-  for (const frame of [1, 60, 272, 274]) {
+  for (const frame of [1, 60, RUNNER_APPROACH_LAST_FRAME-2, RUNNER_APPROACH_LAST_FRAME]) {
     const f = fixture({withReturn: true, frameFallback: () => 'ready'});
     try {
       f.player.update(1, true);f.frame();
       f.approach.present(frame / 60);f.frame(0);
       f.player.update(0, true);
-      closeTo(f.reverseApproach.currentTime, (274 - frame) / 60);
+      closeTo(f.reverseApproach.currentTime, (RUNNER_APPROACH_LAST_FRAME - frame) / 60);
       assert.equal(f.state().phase, 'approach');
       assert.equal(f.state().direction, 'reverse');
-      closeTo(f.state().progress, frame / 274);
-      f.reverseApproach.present((274 - frame) / 60);f.frame(0);
-      closeTo(f.state().progress, frame / 274);
+      closeTo(f.state().progress, frame / RUNNER_APPROACH_LAST_FRAME);
+      f.reverseApproach.present((RUNNER_APPROACH_LAST_FRAME - frame) / 60);f.frame(0);
+      closeTo(f.state().progress, frame / RUNNER_APPROACH_LAST_FRAME);
     } finally {f.close();}
   }
 });
@@ -524,7 +525,7 @@ test('the approach keeps native cadence and advances exactly sixty fallback sour
       f.approach.error = new Error('Use the genuine frame fallback');
       f.player.update(1, true, {elapsedMs: 0, now: 0});
       for (let i = 0; i < hz; i++) f.frame(1000 / hz);
-      assert.equal(Math.round(f.state().progress * 274), 60);
+      assert.equal(Math.round(f.state().progress * RUNNER_APPROACH_LAST_FRAME), 60);
       assert.equal(f.state().sampled, true);
       assert.equal(f.approach.playbackRate, 1);
       assert.equal(f.reverseApproach.playbackRate, 1);
