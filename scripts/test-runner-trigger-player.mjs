@@ -1,8 +1,8 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import {createRunnerTriggerPlayer} from '../components/story/runner-trigger-player.ts';
+import {createRunnerTriggerPlayer, RUNNER_CAMERA_PLAYBACK_RATE} from '../components/story/runner-trigger-player.ts';
 
-const duration = 148 * 1000 / 60;
+const duration = 148 * 1000 / (60 * RUNNER_CAMERA_PLAYBACK_RATE);
 const closeTo = (actual, expected) => assert.ok(Math.abs(actual - expected) < 1e-7, `${actual} should equal ${expected}`);
 
 function fixture({withReturn = false, frameFallback, onFramesUnavailable} = {}) {
@@ -47,7 +47,7 @@ function fixture({withReturn = false, frameFallback, onFramesUnavailable} = {}) 
   };
 }
 
-test('the complete forward and reverse aperture lasts 148/60 seconds at differing display refresh rates', () => {
+test('the complete forward and reverse lighting shot runs 20 percent faster at differing refresh rates', () => {
   for (const hz of [30, 60, 120]) {
     const f = fixture();
     try {
@@ -55,10 +55,10 @@ test('the complete forward and reverse aperture lasts 148/60 seconds at differin
       f.player.update(2, true);
       f.frame();
       assert.deepEqual(f.state(), {phase: 'backlight', progress: 0, direction: 'forward'});
-      const count = Math.round(148 * hz / 60);
+      const count = Math.ceil(duration * hz / 1000);
       for (let i = 1; i < count; ++i) {
         f.frame(1000 / hz);
-        closeTo(f.state().progress, i / count);
+        closeTo(f.state().progress, i * 1000 / hz / duration);
       }
       f.frame(1000 / hz);
       assert.deepEqual(f.state(), {phase: 'evidence', progress: 1});
@@ -67,7 +67,7 @@ test('the complete forward and reverse aperture lasts 148/60 seconds at differin
       f.frame();
       for (let i = 1; i < count; ++i) {
         f.frame(1000 / hz);
-        closeTo(f.state().progress, 1 - i / count);
+        closeTo(f.state().progress, 1 - i * 1000 / hz / duration);
       }
       f.frame(1000 / hz);
       assert.deepEqual(f.state(), {phase: 'question', progress: 1});
@@ -201,7 +201,7 @@ test('a rejected inline play uses the mobile camera sequence and never jumps to 
     for (let i = 0; i < 90; i++) f.frame();
     assert.equal(f.state().phase, 'approach');
     assert.equal(f.state().sampled, true);
-    assert.ok(f.state().progress > .30 && f.state().progress < .34);
+    assert.ok(f.state().progress > .38 && f.state().progress < .41);
     for (let i = 0; i < 190; i++) f.frame();
     assert.equal(f.state().phase, 'question');
   } finally {f.close();}
@@ -221,4 +221,41 @@ test('when both moving sources fail, the player allows a transfer through ink be
     assert.equal(f.state().phase, 'question');
     assert.equal(fades, 1);
   } finally {f.close();}
+});
+
+
+test('jump-to-top resets active camera, reverse and lighting without replay or queued work', () => {
+  for (const phase of ['approach', 'reverse', 'backlight']) {
+    const f = fixture({withReturn: true});
+    try {
+      f.player.update(1, true);
+      f.frame();
+      assert.equal(f.approach.playbackRate, 1.2);
+      assert.equal(f.reverseApproach.playbackRate, 1.2);
+      f.approach.currentTime = 1;
+      f.frame();
+      if (phase === 'reverse') {
+        f.approach.dispatchEvent(new Event('ended'));
+        f.player.update(0, true);
+        assert.equal(f.state().direction, 'reverse');
+      } else if (phase === 'backlight') {
+        f.player.holdQuestion();
+        f.player.update(2, true);
+        f.frame();
+        f.frame(duration * .4);
+        assert.equal(f.state().phase, 'backlight');
+      }
+      f.player.reset();
+      assert.deepEqual(f.state(), {phase: 'hero', progress: 0});
+      assert.equal(f.pending.size, 0);
+      assert.ok(f.approach.paused && f.reverseApproach.paused);
+      assert.equal(f.approach.currentTime, 0);
+      assert.equal(f.reverseApproach.currentTime, 0);
+      f.frame(10000);
+      assert.deepEqual(f.state(), {phase: 'hero', progress: 0});
+      f.player.update(1, true);
+      f.frame();
+      assert.equal(f.state().phase, 'approach');
+    } finally {f.close();}
+  }
 });

@@ -1,3 +1,5 @@
+import {RUNNER_CAMERA_PLAYBACK_RATE} from './runner-trigger-player';
+
 // Both directions were exported from the same 148-frame, 60 Hz lighting shot.
 const FRAMES = 148;
 const LAST = FRAMES - 1;
@@ -12,6 +14,10 @@ export function createRunnerBacklight(
   canvas: HTMLCanvasElement, forward: HTMLVideoElement, backward: HTMLVideoElement,
   final: HTMLImageElement, format: 'desktop' | 'mobile',
 ) {
+  for (const video of [forward, backward]) {
+    video.defaultPlaybackRate = RUNNER_CAMERA_PLAYBACK_RATE;
+    video.playbackRate = RUNNER_CAMERA_PLAYBACK_RATE;
+  }
   const ctx = canvas.getContext('2d', {alpha: false});
   const cellWidth = format === 'desktop' ? 640 : 366;
   const cellHeight = format === 'desktop' ? 360 : 405;
