@@ -65,3 +65,4 @@ Use NOT APPLICABLE with a reason for genuinely unaffected fields. Use NOT VERIFI
 Latest loop: the owner requested a rendered preview and a new independent judge. Preserve that distinction from publication; see [preview QA](normal-explanation-preview-qa.json).
 
 Current proposed explanation: [normal-explanation-proposal.md](normal-explanation-proposal.md). Current deployed range QA: [range-graphic-qa.json](range-graphic-qa.json). Subsequent owner corrections must update this ledger and supersede older constraints explicitly.
+| The full redesign preview was missing the range work from the separate refinement conversation. | Use the interactive hs-CRP instrument from Alex review v9. Verify the lab and EVA targets at 0.9, 1.0, 2.9 and 3.0 mg/L, in English and Spanish, whenever migrating this chapter. |
