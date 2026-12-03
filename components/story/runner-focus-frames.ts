@@ -133,8 +133,8 @@ export function createRunnerFocusFrames(canvas: HTMLCanvasElement, format: 'mobi
     }
     return sheet;
   };
-  const gates = format === 'mobile' ? load('native-preroll', 33) : undefined;
-  const release = format === 'mobile' ? load('native-release', 27) : undefined;
+  const gates = load('native-preroll', 33);
+  const release = load('native-release-c1', 27);
   const entry = get(0);
   get(1);
 
@@ -172,9 +172,9 @@ export function createRunnerFocusFrames(canvas: HTMLCanvasElement, format: 'mobi
         disposeCells(cells);cache.delete(key);
       }
     },
-    ready() {return entry.ready && (format === 'desktop' || Boolean(gates?.ready && release?.ready));},
+    ready() {return entry.ready && gates.ready && release.ready;},
     status() {
-      const required = [entry, ...(format === 'mobile' ? [gates!, release!] : [])];
+      const required = [entry,gates,release];
       if (required.some(cells => cells.failed)) return 'unavailable' as const;
       return required.every(cells => cells.ready) ? 'ready' as const : 'loading' as const;
     },
