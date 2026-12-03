@@ -1,0 +1,260 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-03",
+  "status": "published_and_live_verified",
+  "scope": "Runner opening only; existing source footage, branding, EN/ES wording, clinical claims, dashboard and all lower-page chapters preserved. No new media generation.",
+  "owner_request": [
+    "All surrounding hero content leaves with the biomarkers before zoom.",
+    "End the zoom at the final first-text framing, with no held-image reposition or resize.",
+    "Two independent frame reviewers; retain previous fixes."
+  ],
+  "implementation": {
+    "hero_outro": "runnerForegroundOpacity follows actual signalAt outro amount, including partial reverse. It reaches0 before stride wait/preroll/camera. Aperture stays on its separate source clock.",
+    "picture": "Fixed accepted viewport-derived projection for the whole approach; the native registration geometry compensates the starting projection. Text arrival never changes image dimensions. Desktop object-position follows the presented clock directly, with no100ms transition.",
+    "question": "The actual presented endpoint owns entry to question. After that, a separate650ms word reveal runs over fixed picture coordinates. A lighting return restores the already-read question. Reverse caps each line to its last actual painted opacity, so unread words cannot flash.",
+    "edge": "The fixed projection exposed a moving lower film edge. A shared18–22CSSpx terminal feather now blends movie/atlas/hold consistently; broader independent reading ink stays off until words appear.",
+    "retained": [
+      "1× native/approach/reverse/fallback cadence",
+      "Exact three stride gates and velocity-conditioned cells",
+      "Presented-frame stall protection and atomic prepared fallback ownership",
+      "Immediate browser/OS top jump, intentional reverse and replay",
+      "Independent bottom-aligned mobile copy/ink/media and14px safe inset",
+      "Desktop side-by-side composition without mobile ink",
+      "Rounded mobile backlight and original1.2× lighting shot"
+    ]
+  },
+  "reviewers": [
+    {
+      "agent": "/root/handoff_frames",
+      "role": "Independent engineering, presentation clocks, rendered frames and regressions",
+      "verdict": "PASS for the requested foreground ordering and final framing, with the recording/performance limits below.",
+      "record": "docs/browser-qa-runner-final-sequence/engineering-review.json"
+    },
+    {
+      "agent": "/root/handoff_review",
+      "role": "Independent visual and motion UX, every delivered frame and pixel registration",
+      "verdict": "PASS.1958 images across six forward runs plus352 final shared-edge images reviewed. Every captured Q/text face ROI remains byte-identical; all hero content leaves before zoom. Final reverse traces retain per-line caps.",
+      "record": "docs/browser-qa-runner-final-sequence/visual-edge-review.json"
+    }
+  ],
+  "checks": {
+    "runner_unit_tests": 32,
+    "typescript": "Passed in both checkouts.",
+    "production_builds": "Passed in both checkouts.",
+    "engineering": {
+      "status": "PASS for the requested foreground ordering and final framing, with the recording/performance limits below.",
+      "scope": "Independent engineering and rendered-motion review of v94 on local production port 4302. Root owns final live publication checks.",
+      "foreground": {
+        "actualGatesBothFormats": [
+          0,
+          1,
+          2
+        ],
+        "result": "Title, CTA, note/nav buttons and biomarker groups are all opacity 0 before the first camera/release frame. They share the biomarker outro clock.",
+        "cameraRate": 1,
+        "nativeRate": 1
+      },
+      "framing": {
+        "result": "Mobile media projection is fixed at the accepted final picture ratio throughout the approach; native starting registration is preserved. No separate optical transform or desktop 100ms object-position transition remains.",
+        "lateGeometrySignaturesPerCase": 1,
+        "lateGeometryWindow": "Last 400ms of camera through at least question +1200ms, native and forced fallback, both formats.",
+        "captionBeforeQuestionAlpha": 0,
+        "finalEmphasisAlpha": 1,
+        "terminalSourceFrame": 274,
+        "endpointImageAnalysis": {
+          "cases": 5,
+          "deliveredImagesAnalyzed": 224,
+          "window": "Last 250ms of camera through the delivered reading paints.",
+          "maxFaceFeatureTranslationCssPx": 0.443,
+          "similarityScaleRange": [
+            0.997879,
+            1.000015
+          ],
+          "postQuestionFaceRgbMaeAllCases": 0,
+          "interpretation": "Small pre-endpoint authored motion/codec differences remain; every captured post-question face is byte-identical through the text reveal. There is no post-freeze image reposition or resize."
+        },
+        "effectiveZoom": "The complete forward sequences show overall enlargement into the final frame, without the former second image-framing move. Head-feature fits include gait/blur/tracking noise and do not establish mathematical monotonicity at every physical refresh."
+      },
+      "finalMobileEdge": {
+        "sharedTerminalFeatherCssPx": 22,
+        "independentVisualReviewerResult": "PASS",
+        "adjacentRowEdgeBefore": [
+          62,
+          63,
+          57
+        ],
+        "adjacentRowEdgeAfter": [
+          3.6,
+          3.2,
+          3.3
+        ],
+        "sampleSourceFrames": [
+          80,
+          132,
+          205
+        ],
+        "shoeSupport": "115–127px clear at cut and 81px at frame30, reported by the independent visual reviewer.",
+        "facePixelsAcrossReading": "Identical in all 35 final question screenshots reviewed."
+      },
+      "recordings": {
+        "initialSixGateCaptures": 1958,
+        "nativeAndForcedFallbackEndpointCaptures": 1409,
+        "finalFeatherCapture": 352,
+        "twoReverseCaptures": 1591,
+        "totalDeliveredJpegImagesSaved": 5310,
+        "provenance": "The initial six forward captures precede the isolated reverse-cap fix. Four endpoint captures include that fix. The final feather, reverse, fault/replay and WebKit checks use the final build; the feather changes only the mobile shared lower mask."
+      },
+      "regressions": {
+        "midApproachReverse": "At presented frame235 all caption alphas are 0 and remain 0 over 277 reverse rAF observations; returns to hero without errors.",
+        "earlyQuestionReverse": "Gesture requested about100ms after question. Normal reveal continues during input/decoder preparation; actual reverse begins about203ms later and caps the already-painted alphas at .8681/.4436/.0512. None increases thereafter over 317 reverse observations. This is an actual-reverse cap, not an instantaneous touchstart cap.",
+        "fault": "Real frame104 paused350ms with drifting currentTime getter/play interception. Same104 fallback appears at +112.7ms, then advances forward. Presented-frame stall guard remains active.",
+        "reverseResetReplay": "Normal reverse reaches hero, waits actual signal restoration, and resumes. Instant top reset restores original hero/foreground1/native rate1; replay reaches question with emphasis1.",
+        "lightingPresentedMediaSecondsPerWallSecond": 1.20006,
+        "browserErrors": []
+      },
+      "readabilityAndWebKit": {
+        "compactEnglishAndSpanish": "Final question screenshots have emphasis1; mobile question/evidence bottom remains14px.",
+        "webkit": "Installed Linux WebKit/WPE, warm native Spanish390×844, no screenshots during motion timing.",
+        "webkitNativeCameraPresentedCallbacks": 190,
+        "webkitCameraRate": 1,
+        "webkitLightingRate": 1.2,
+        "webkitQuestionAndEvidenceBottomCssPx": 14.015625,
+        "webkitStageHeightCssPx": 843.984375,
+        "webkitEmphasis": 1,
+        "webkitErrors": []
+      },
+      "artifacts": {
+        "baselineDecodedSourceMotion": "/tmp/eva94-source-end-motion.json",
+        "sixGates": "/tmp/eva94-candidate-{mobile,desktop}-gate{0,1,2}-capture/",
+        "nativeEndpoints": "/tmp/eva94-final-{mobile,desktop}-gate2-capture/",
+        "forcedFallbackEndpoints": "/tmp/eva94-final-fallback-{mobile,desktop}-gate2-capture/",
+        "finalFeather": "/tmp/eva94-feather-mobile-gate0-capture/",
+        "endpointPixelRegistration": "/tmp/eva94-end-registration-summary.json",
+        "headFeatureFitQualification": "/tmp/eva94-head-motion-summary.json",
+        "midReverse": "/tmp/eva94-reverse-mid-warm-capture/trace.json",
+        "earlyReverse": "/tmp/eva94-reverse-early-warm-capture/trace.json",
+        "faultResetReplayLighting": "/tmp/eva94-regression-warm/trace.json",
+        "webkit": "/tmp/eva94-final-webkit-warm-es/trace.json"
+      },
+      "limits": [
+        "All delivered screencast images are saved, plus every sampled rAF and actual video presentation callbacks. Screencast can coalesce/drop paints; this is not proof of every physical display refresh.",
+        "Once the text/image stop changing, CDP stops sending new images. State recording continues through question +1200ms, and the final static screenshot confirms emphasis1.",
+        "Headless Chromium and installed Linux WebKit are not physical-device Safari validation. The known Linux native-video color artifact is not color acceptance.",
+        "The previously measured desktop renderer/recording cadence limitations remain qualified; no new perfect60Hz or 99% claim is made.",
+        "Body gait and codec detail change image-feature fits; those fits do not prove every body landmark follows an identical mathematical trajectory."
+      ],
+      "rootReportedChecks": "32 runner tests, TypeScript and both production builds passed.",
+      "appSourceEditsByThisAgent": "none",
+      "ownedBrowsers": "All closed. No further browser work planned."
+    },
+    "live_english": {
+      "errors": [],
+      "timeout": "",
+      "raf_samples": 885,
+      "first_cut_foreground": 0,
+      "first_cut_labels": [
+        0,
+        0,
+        0
+      ],
+      "native_rates": [
+        1
+      ],
+      "camera_rates": [
+        1
+      ],
+      "question_before_endpoint_max": 0,
+      "phases": [
+        "hero",
+        "approach",
+        "question",
+        "backlight",
+        "evidence"
+      ],
+      "instant_reset": [
+        {
+          "t": 15369,
+          "role": "test",
+          "event": "reset-state",
+          "phase": "hero",
+          "cut": "original",
+          "foreground": "1",
+          "paused": false,
+          "rate": 1
+        }
+      ]
+    },
+    "live_integrity": "docs/browser-qa-runner-final-sequence/live-integrity.json"
+  },
+  "publication": {
+    "date": "2026-12-03",
+    "github_ui_commit": "172f1bebee84e0210f2c03491b31b3e6a8544128",
+    "sites_ui_commit": "39f812659c2e8dd56a63d922c817393826df8de9",
+    "sites_saved_version": {
+      "id": "appgprj_6ae2409926cc819180f1453af398551d~appgver_6f5481e8a96481919b2d2407ea987b08",
+      "project_id": "appgprj_6ae2409926cc819180f1453af398551d",
+      "version_number": 94,
+      "source": {
+        "commit_sha": "39f812659c2e8dd56a63d922c817393826df8de9"
+      },
+      "archive_storage": {
+        "archive_format": "tar",
+        "sediment_file_id": "file_00000000e690822f9589aae6505e8b79",
+        "content_hash": "sha256:a20247f8dfeae5edfa076998c8e9f52d6123c85324608041baf6318097f859e1",
+        "size_bytes": 217405440,
+        "file_count": 868
+      },
+      "screenshot_url": null,
+      "deployment_id": null
+    },
+    "sites_deployment": {
+      "id": "appgdep_6b118d62e9b48191992db229a45f7dda",
+      "project_id": "appgprj_6ae2409926cc819180f1453af398551d",
+      "title": "EVA Content Review",
+      "version_id": "appgprj_6ae2409926cc819180f1453af398551d~appgver_6f5481e8a96481919b2d2407ea987b08",
+      "type": "publish",
+      "status": "succeeded",
+      "url": "https://eva-content-review.jdlagop.chatgpt.site",
+      "has_mcp": false,
+      "screenshot_asset_pointer": null,
+      "provider_deployment_id": "site---6ae2409926cc819180f1453af398551d",
+      "failure_message": null,
+      "env_set_revision": 0,
+      "updated_at": "2026-12-03T15:40:29.260973+00:00"
+    },
+    "vercel_deployment": {
+      "id": "dpl_2a3qrFUCr32EP6erwqd9jYN5dLtq",
+      "state": "READY",
+      "project": {
+        "id": "prj_Xc9yLo3ArIN3QQxQwezjj0VNZWLQ",
+        "name": "eva-rebranded",
+        "framework": null
+      },
+      "meta": {
+        "githubCommitRef": "review/runner-aperture",
+        "githubCommitSha": "172f1bebee84e0210f2c03491b31b3e6a8544128",
+        "githubCommitMessage": "Finish hero outro before zoom and hold the final runner framing",
+        "githubRepo": "EvaRebranded",
+        "githubOrg": "imthejuandi"
+      },
+      "alias": [
+        "eva-rebranded.vercel.app",
+        "eva-rebranded-juanlago96-1445s-projects.vercel.app",
+        "eva-rebranded-git-review-runne-df1426-juanlago96-1445s-projects.vercel.app"
+      ],
+      "target": "production"
+    },
+    "scope": "Existing EVA redesign previews only. GitHub main, eva-health and evahealth.es untouched."
+  },
+  "proof_directory": "docs/browser-qa-runner-final-sequence",
+  "capture_provenance": "Initial six forward captures precede the isolated reverse-cap fix, which does not change forward behavior. Four native/fallback endpoint cases include it. Final mobile feather, reverse, fault/reset/replay and WebKit cases use the final built source. Every delivered frame is in the applicable montage; raw traces are compressed alongside it.",
+  "limits": [
+    "All delivered screencast images are saved, plus every sampled rAF and actual video presentation callbacks. Screencast can coalesce/drop paints; this is not proof of every physical display refresh.",
+    "Once the text/image stop changing, CDP stops sending new images. State recording continues through question +1200ms, and the final static screenshot confirms emphasis1.",
+    "Headless Chromium and installed Linux WebKit are not physical-device Safari validation. The known Linux native-video color artifact is not color acceptance.",
+    "The previously measured desktop renderer/recording cadence limitations remain qualified; no new perfect60Hz or 99% claim is made.",
+    "Body gait and codec detail change image-feature fits; those fits do not prove every body landmark follows an identical mathematical trajectory.",
+    "Agent reviews do not establish owner acceptance. The original source-footage early shoe/calf cutoff remains an existing media limitation, not a new correction in this change."
+  ],
+  "documentation": "These receipts identify deployed UI commits. Later documentation-only commits do not deploy another UI version."
+}
