@@ -17,6 +17,7 @@
 .runner-arc[data-arc-light-ready="false"] .runner-arc-backlight-end{opacity:var(--arc-b)}
 .runner-arc-copy{position:absolute;inset:0 max(5.2vw,28px) 0 51.7%;z-index:3;display:grid;align-items:center}
 .runner-arc-copy>*{grid-area:1/1;min-width:0}
+.runner-arc-ink{display:none;pointer-events:none}
 .runner-arc h2{margin:0;font-weight:400;text-wrap:balance}
 .runner-arc-question{
   opacity:var(--arc-title);font-size:clamp(38px,min(5.25vw,9.2svh),92px);
@@ -42,10 +43,24 @@
 @media(max-width:720px){
   .runner-arc-visual{height:calc(var(--arc-mobile-height) * 100%);mask-image:linear-gradient(#000 0 var(--arc-feather-start,76%),transparent 100%)}
   .runner-arc[data-arc-mode="trigger"] .runner-arc-visual{
-    height:calc(var(--arc-portrait-height,.76) * 100%);
-    mask-image:linear-gradient(to bottom,#000 var(--arc-aperture-solid,100%),transparent var(--arc-aperture-end,100%));
-    mask-repeat:no-repeat;
+    height:100%;mask-image:none;
   }
+  .opening-runner .stage:has(.runner-arc[data-arc-mode="trigger"]){height:100svh;height:100dvh}
+  .runner-arc[data-arc-mode="trigger"] .runner-arc-ink{
+    display:block;position:absolute;inset:0;z-index:2;opacity:var(--arc-ink-alpha,0);
+    background:linear-gradient(to bottom,transparent var(--arc-ink-start,100%),var(--runner-field,#0b1010) var(--arc-ink-end,100%));
+  }
+  .runner-arc[data-arc-mode="trigger"] .runner-arc-copy{
+    align-items:end;padding-bottom:max(14px,env(safe-area-inset-bottom,0px));
+  }
+  .runner-arc[data-arc-mode="trigger"] .runner-arc-evidence{
+    max-height:calc(100svh - 76px - max(14px,env(safe-area-inset-bottom,0px)));
+    max-height:calc(100dvh - 76px - max(14px,env(safe-area-inset-bottom,0px)));
+    overflow-y:auto;overscroll-behavior:contain;
+  }
+  .runner-arc[data-arc-mode="trigger"] .runner-arc-evidence:not([inert]){pointer-events:auto}
+  .runner-arc[data-arc-mode="trigger"] .runner-arc-evidence li{grid-template-columns:max-content minmax(0,1fr)}
+  .runner-arc[data-arc-mode="trigger"] .runner-arc-evidence li>div{min-width:0;overflow-wrap:anywhere}
   .runner-arc-visual img,.runner-arc-visual video{object-fit:cover;object-position:center 40%}
   .runner-arc-copy{inset:0 clamp(20px,6vw,42px);align-items:end;padding-bottom:max(8svh,env(safe-area-inset-bottom))}
   .runner-arc-question{font-size:clamp(38px,11vw,65px);margin-bottom:clamp(45px,14svh,160px)!important;max-width:100%;width:100%;text-align:center;justify-self:center}
@@ -74,10 +89,8 @@
 @media(max-width:720px){
   .runner-arc[data-arc-mode="trigger"]{--arc-safe-bottom:env(safe-area-inset-bottom,0px)}
   .runner-arc[data-arc-mode="trigger"] .runner-arc-question{
-    position:absolute;
-    inset-inline:0;
-    top:calc(50% + 50% * var(--arc-question-height,var(--arc-mobile-height)) - var(--arc-safe-bottom) / 2);
-    transform:translateY(-50%);
+    position:static;inset:auto;top:auto;
+    transform:none;
     margin:0!important;
   }
 }
@@ -155,6 +168,9 @@
 .runner-arc-entry{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:left center}
 @media(max-width:720px){.runner-arc-entry{object-position:center 40%}}
 @media(width > 720px){
+  /* The footage already carries the matched ink field; this extra composite
+     mask repainted the desktop surface without changing the runner pixels. */
+  .runner-arc[data-arc-mode="trigger"] .runner-arc-approach{mask-image:none}
   .runner-arc[data-arc-mode="trigger"] .runner-arc-approach>:is(img,video,canvas){
     object-position:var(--arc-portrait-x,0px) center;
     transition:object-position 100ms linear;

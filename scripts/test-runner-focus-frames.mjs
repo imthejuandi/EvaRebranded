@@ -74,13 +74,42 @@ test('warming HD positions prepares only current and next sheets without paintin
     await worker.finish('00');await worker.finish('01');
     const before = {draws, reads, hidden: canvas.hidden, data: {...canvas.dataset}};
     sampler.warm(150 / 274);sampler.warm(151 / 274);
-    assert.deepEqual(requests.map(request => request.path.split('/').at(-1)), ['00.webp','01.webp','05.webp','06.webp']);
+    assert.deepEqual(requests.filter(request=>/\/\d\d\.webp$/.test(request.path)).map(request => request.path.split('/').at(-1)), ['00.webp','01.webp','05.webp','06.webp']);
     const current = await worker.finish('05');await worker.finish('06');
     assert.deepEqual({draws, reads, hidden: canvas.hidden, data: {...canvas.dataset}}, before);
     sampler.warm(180 / 274);
     assert.ok(current.every(frame => frame.closed), 'An obsolete hidden sheet is released by the bounded warm cache.');
     assert.equal(requests.filter(request => request.path.endsWith('/07.webp')).length, 1);
-    assert.equal(requests.length, 5, 'Warming does not decode the whole camera shot.');
+    assert.equal(requests.filter(request=>/\/\d\d\.webp$/.test(request.path)).length, 5, 'Warming does not decode the whole camera shot.');
   } finally {sampler.dispose();globalThis.Worker = previousWorker;}
   assert.ok(bitmaps.every(frame => frame.closed));
+});
+
+test('desktop handoff waits for exact-phase preroll and registered release cells',async()=>{
+  const previousWorker=globalThis.Worker,requests=[];
+  let worker;
+  globalThis.Worker=class{
+    constructor(){worker=this;}
+    postMessage(request){requests.push(request);}
+    terminate(){}
+    async finish(name){
+      const request=requests.find(r=>r.path.endsWith('/'+name+'.webp'));
+      const frames=Array.from({length:request.count},()=>({close(){}}));
+      this.onmessage({data:{id:request.id,frames}});await Promise.resolve();
+    }
+  };
+  const canvas={hidden:true,dataset:{},getContext:()=>({drawImage(){},getImageData(){return{data:new Uint8ClampedArray(4)}}})};
+  const sampler=createRunnerFocusFrames(canvas,'desktop');
+  try{
+    await worker.finish('00');await worker.finish('01');
+    assert.equal(sampler.ready(),false);
+    await worker.finish('native-preroll');
+    assert.equal(sampler.status(),'loading');
+    await worker.finish('native-release-c1');
+    assert.equal(sampler.ready(),true);
+    assert.equal(sampler.gate(2,8,true),true);
+    assert.equal(canvas.dataset.focusSource,'release');
+    assert.equal(canvas.dataset.focusGate,'2');
+    assert.equal(canvas.dataset.focusOffset,'8');
+  }finally{sampler.dispose();globalThis.Worker=previousWorker;}
 });

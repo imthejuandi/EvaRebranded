@@ -1,4 +1,5 @@
 export const RUNNER_CAMERA_PLAYBACK_RATE = 1.2;
+export const RUNNER_APPROACH_PLAYBACK_RATE = 1;
 
 export type RunnerTriggerState = {
   phase: 'hero' | 'approach' | 'question' | 'backlight' | 'evidence';
@@ -36,8 +37,8 @@ export function createRunnerTriggerPlayer(
     video.defaultMuted = true;
     video.muted = true;
     video.playsInline = true;
-    video.defaultPlaybackRate = RUNNER_CAMERA_PLAYBACK_RATE;
-    video.playbackRate = RUNNER_CAMERA_PLAYBACK_RATE;
+    video.defaultPlaybackRate = RUNNER_APPROACH_PLAYBACK_RATE;
+    video.playbackRate = RUNNER_APPROACH_PLAYBACK_RATE;
     video.loop = false;
   }
 
@@ -200,7 +201,7 @@ export function createRunnerTriggerPlayer(
       // The last preroll cell is camera frame zero. Continue its source
       // clock on decoded cells while the HD decoder starts behind them.
       enteringOnFrames = sampling = true;
-      const progress = Math.min(1, (entry?.elapsedMs ?? 0) * RUNNER_CAMERA_PLAYBACK_RATE / (275 / 60 * 1000));
+      const progress = Math.min(1, (entry?.elapsedMs ?? 0) * RUNNER_APPROACH_PLAYBACK_RATE / (274 / 60 * 1000));
       previousClock = entry?.now ?? performance.now();
       frameFallback(progress, false);
       tell('approach', progress);
@@ -289,7 +290,7 @@ export function createRunnerTriggerPlayer(
       const reverse = active === 'approach-return';
       // Respect real shot duration even on a low-refresh display. A delayed
       // sheet holds its own presentation clock below and never accrues debt.
-      const increment = Math.min(180, delta) * RUNNER_CAMERA_PLAYBACK_RATE / (275 / 60 * 1000);
+      const increment = Math.min(180, delta) * RUNNER_APPROACH_PLAYBACK_RATE / (274 / 60 * 1000);
       const next = Math.max(0, Math.min(1, state.progress + (reverse ? -increment : increment)));
       const currentFrame = Math.round(state.progress * 274), nextFrame = Math.round(next * 274);
       const decodedFrame = Math.round(presentedTime * 60);

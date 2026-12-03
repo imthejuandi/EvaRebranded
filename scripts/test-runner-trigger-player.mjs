@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import {createRunnerTriggerPlayer, RUNNER_CAMERA_PLAYBACK_RATE} from '../components/story/runner-trigger-player.ts';
+import {createRunnerTriggerPlayer, RUNNER_APPROACH_PLAYBACK_RATE, RUNNER_CAMERA_PLAYBACK_RATE} from '../components/story/runner-trigger-player.ts';
 
 const duration = 148 * 1000 / (60 * RUNNER_CAMERA_PLAYBACK_RATE);
 const closeTo = (actual, expected) => assert.ok(Math.abs(actual - expected) < 1e-7, `${actual} should equal ${expected}`);
@@ -213,7 +213,7 @@ test('a rejected inline play uses the mobile camera sequence and never jumps to 
     for (let i = 0; i < 90; i++) f.frame();
     assert.equal(f.state().phase, 'approach');
     assert.equal(f.state().sampled, true);
-    assert.ok(f.state().progress > .38 && f.state().progress < .41);
+    assert.equal(Math.round(f.state().progress * 274), 90);
     for (let i = 0; i < 190; i++) f.frame();
     assert.equal(f.state().phase, 'question');
   } finally {f.close();}
@@ -242,8 +242,8 @@ test('jump-to-top resets active camera, reverse and lighting without replay or q
     try {
       f.player.update(1, true);
       f.frame();
-      assert.equal(f.approach.playbackRate, 1.2);
-      assert.equal(f.reverseApproach.playbackRate, 1.2);
+      assert.equal(f.approach.playbackRate, 1);
+      assert.equal(f.reverseApproach.playbackRate, 1);
       f.approach.currentTime = 1;
       f.frame();
       if (phase === 'reverse') {
@@ -277,7 +277,7 @@ test('the entry carries preroll elapsed time into moving source cells without re
   const f = fixture({clockedEntry: true, frameFallback: progress => {frames.push(Math.round(progress * 274));return 'ready';}});
   try {
     f.player.update(1, true, {elapsedMs: 40, now: 0});
-    closeTo(f.state().progress, 40 * RUNNER_CAMERA_PLAYBACK_RATE / (275 / 60 * 1000));
+    closeTo(f.state().progress, 40 * RUNNER_APPROACH_PLAYBACK_RATE / (274 / 60 * 1000));
     assert.equal(f.state().sampled, true);
     assert.ok(frames[0] > 0);
     for (let i = 0; i < 8; i++) f.frame();
@@ -292,21 +292,21 @@ test('HD claims the entry only when its actually presented frame matches the mov
   try {
     f.player.update(1, true, {elapsedMs: 0, now: 0});
     await Promise.resolve();
-    f.frame(10 / 72 * 1000);
+    f.frame(10 / 60 * 1000);
     assert.equal(Math.round(f.state().progress * 274), 10);
     f.approach.present(9 / 60);
     f.frame(0);
     assert.equal(f.state().sampled, true, 'An earlier native pose cannot replace the displayed pose.');
     f.approach.present(11 / 60);
     assert.equal(f.approach.paused, true, 'An ahead native frame waits behind the moving source cells.');
-    f.frame(1000 / 72);
+    f.frame(1000 / 60);
     assert.equal(Math.round(f.state().progress * 274), 11);
     assert.equal(f.state().sampled, undefined);
     assert.equal(f.approach.paused, false);
     assert.equal(f.approach.presented.size, 1, 'HD keeps observing presented frames after its entry claim.');
     const before = f.state().progress;
     f.approach.present(12 / 60);
-    f.frame(1000 / 72);
+    f.frame(1000 / 60);
     assert.ok(f.state().progress > before, 'The HD shot continues forward from the registered pose.');
   } finally {f.close();}
 });
@@ -351,7 +351,7 @@ test('a native entry failure preserves the already running source clock on the n
       await Promise.resolve();
       const before = f.state().progress;
       f.frame();
-      closeTo(f.state().progress, before + (1000 / 60) * RUNNER_CAMERA_PLAYBACK_RATE / (275 / 60 * 1000));
+      closeTo(f.state().progress, before + (1000 / 60) * RUNNER_APPROACH_PLAYBACK_RATE / (274 / 60 * 1000));
       assert.equal(f.state().sampled, true);
     } finally {f.close();}
   }
@@ -367,10 +367,10 @@ test('a crossed native frame claims the bridge before a delayed next fallback ce
   try {
     f.player.update(1, true, {elapsedMs: 0, now: 0});
     await Promise.resolve();
-    f.frame(10 / 72 * 1000);
+    f.frame(10 / 60 * 1000);
     assert.equal(Math.round(f.state().progress * 274), 10);
     f.approach.present(11 / 60);
-    f.frame(2 / 72 * 1000);
+    f.frame(2 / 60 * 1000);
     assert.equal(Math.round(f.state().progress * 274), 11);
     assert.equal(f.state().sampled, undefined);
     assert.equal(f.approach.paused, false);
@@ -384,13 +384,13 @@ test('a committed unavailable-frame transfer finishes even when native presents 
   try {
     f.player.update(1, true, {elapsedMs: 0, now: 0});
     await Promise.resolve();
-    f.frame(10 / 72 * 1000);
+    f.frame(10 / 60 * 1000);
     assert.equal(Math.round(f.state().progress * 274), 10);
     failed = true;
-    f.frame(1000 / 72);
+    f.frame(1000 / 60);
     assert.equal(fades, 1);
     f.approach.present(11 / 60);
-    f.frame(1000 / 72);
+    f.frame(1000 / 60);
     assert.equal(f.state().sampled, true, 'A committed static transfer cannot claim a hidden HD surface mid-fade.');
     f.frame(150);
     assert.equal(f.state().phase, 'question');
@@ -511,6 +511,23 @@ test('a captured reverse seeks the exact mirrored source frame, including the tw
       closeTo(f.state().progress, frame / 274);
       f.reverseApproach.present((274 - frame) / 60);f.frame(0);
       closeTo(f.state().progress, frame / 274);
+    } finally {f.close();}
+  }
+});
+
+test('the approach keeps native cadence and advances exactly sixty fallback source frames per second', () => {
+  assert.equal(RUNNER_APPROACH_PLAYBACK_RATE, 1);
+  assert.equal(RUNNER_CAMERA_PLAYBACK_RATE, 1.2, 'The existing lighting rate stays independent.');
+  for (const hz of [30, 60, 120]) {
+    const f = fixture({withReturn: true, clockedEntry: true, frameFallback: () => 'ready'});
+    try {
+      f.approach.error = new Error('Use the genuine frame fallback');
+      f.player.update(1, true, {elapsedMs: 0, now: 0});
+      for (let i = 0; i < hz; i++) f.frame(1000 / hz);
+      assert.equal(Math.round(f.state().progress * 274), 60);
+      assert.equal(f.state().sampled, true);
+      assert.equal(f.approach.playbackRate, 1);
+      assert.equal(f.reverseApproach.playbackRate, 1);
     } finally {f.close();}
   }
 });
