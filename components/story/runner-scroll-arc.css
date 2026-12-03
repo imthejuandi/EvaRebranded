@@ -168,6 +168,9 @@
 .runner-arc-entry{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:left center}
 @media(max-width:720px){.runner-arc-entry{object-position:center 40%}}
 @media(width > 720px){
+  /* The footage already carries the matched ink field; this extra composite
+     mask repainted the desktop surface without changing the runner pixels. */
+  .runner-arc[data-arc-mode="trigger"] .runner-arc-approach{mask-image:none}
   .runner-arc[data-arc-mode="trigger"] .runner-arc-approach>:is(img,video,canvas){
     object-position:var(--arc-portrait-x,0px) center;
     transition:object-position 100ms linear;
