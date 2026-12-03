@@ -1,0 +1,537 @@
+{
+  "verdict": "PASS",
+  "role": "Independent visual, responsive and photographed-motion judge",
+  "formalLoop": 2,
+  "component": "EVA runner focus\u2192question\u2192evidence",
+  "observations": [
+    "Full protected crown, ponytail, face and neck fit above phone copy and beside desktop copy.",
+    "Color enhancement no longer produces a second cool rim. Side copy plane no longer cuts the lobe.",
+    "The foreground is genuinely photographed: outline and nose are completely unaffected by desktop copy backdrop.",
+    "5 tested responsive viewport sizes, plus simulated Spanish 200% in CSS. Short-phone normal neck clears text by 56px and large text by 51px, and the footer was reachable.",
+    "Actual meaning-bearing displayed words and backgrounds all passed contrast with lowest ratio 11.85:1. Camera gentler in first half second and no lens reversal in all tracked optical pairs."
+  ],
+  "opticalPosePairs": 661,
+  "opticalPosePairsTracked": 661,
+  "firstHalfSecondMagnification": [
+    {
+      "capture": "/tmp/eva96-L2-desktop-desktop-capture",
+      "ratio": 1.134
+    },
+    {
+      "capture": "/tmp/eva96-L2-fallback393-es-warm-capture",
+      "ratio": 1.073
+    },
+    {
+      "capture": "/tmp/eva96-L2-owner393-warm-capture",
+      "ratio": 1.085
+    }
+  ],
+  "layout": [
+    {
+      "image": "/tmp/ev83opt/v96/L2-responsive/es-320x568-q.png",
+      "inliers": 150,
+      "localScale": 0.23771,
+      "points": {
+        "crown": [
+          172.9,
+          56.2
+        ],
+        "backHair": [
+          86.3,
+          163.6
+        ],
+        "nose": [
+          233.7,
+          128.0
+        ],
+        "jaw": [
+          217.0,
+          166.3
+        ],
+        "lowerNeck": [
+          189.4,
+          199.3
+        ],
+        "eye": [
+          215.4,
+          110.4
+        ],
+        "farPonyEdge": [
+          88.9,
+          177.3
+        ]
+      }
+    },
+    {
+      "tag": "es-320x568-e",
+      "textSample": 48,
+      "lowestRatio": 11.85,
+      "failedWords": [],
+      "failedCount": 0,
+      "faceLuma": {
+        "cheek": 30.4,
+        "neck": 28.9,
+        "brow": 37.5,
+        "eye": 40.9
+      },
+      "boxTop": 255.6875,
+      "vp": [
+        320,
+        568
+      ],
+      "bodyBottom": 554,
+      "scroll": [
+        0,
+        298,
+        298,
+        280,
+        280
+      ],
+      "errors": [],
+      "neckClearance": 56.4
+    },
+    {
+      "tag": "es-320x568-e-font200",
+      "textSample": 20,
+      "lowestRatio": 13.76,
+      "failedWords": [],
+      "failedCount": 0,
+      "faceLuma": {
+        "cheek": 30.9,
+        "neck": 28.9,
+        "brow": 39.9,
+        "eye": 39.7
+      },
+      "boxTop": 200,
+      "vp": [
+        320,
+        568
+      ],
+      "bodyBottom": 554,
+      "scroll": [
+        0,
+        984,
+        354,
+        280,
+        280
+      ],
+      "errors": [],
+      "neckClearance": 50.9
+    },
+    {
+      "image": "/tmp/ev83opt/v96/L2-responsive/es-320x568-q-font200.png",
+      "inliers": 72,
+      "localScale": 0.15669,
+      "points": {
+        "crown": [
+          168.9,
+          54.7
+        ],
+        "backHair": [
+          111.7,
+          125.4
+        ],
+        "nose": [
+          208.9,
+          102.2
+        ],
+        "jaw": [
+          197.8,
+          127.4
+        ],
+        "lowerNeck": [
+          179.6,
+          149.1
+        ],
+        "eye": [
+          196.8,
+          90.5
+        ],
+        "farPonyEdge": [
+          113.4,
+          134.5
+        ]
+      }
+    },
+    {
+      "image": "/tmp/ev83opt/v96/L2-responsive/es-720x844-q.png",
+      "inliers": 269,
+      "localScale": 0.45501,
+      "points": {
+        "crown": [
+          385.3,
+          72.6
+        ],
+        "backHair": [
+          219.4,
+          278.0
+        ],
+        "nose": [
+          501.6,
+          210.1
+        ],
+        "jaw": [
+          469.6,
+          283.3
+        ],
+        "lowerNeck": [
+          416.8,
+          346.5
+        ],
+        "eye": [
+          466.6,
+          176.4
+        ],
+        "farPonyEdge": [
+          224.4,
+          304.4
+        ]
+      }
+    },
+    {
+      "tag": "es-720x844-e",
+      "textSample": 54,
+      "lowestRatio": 11.85,
+      "failedWords": [],
+      "failedCount": 0,
+      "faceLuma": {
+        "cheek": 30.9,
+        "neck": 28.9,
+        "brow": 39.4,
+        "eye": 41.3
+      },
+      "boxTop": 430.171875,
+      "vp": [
+        720,
+        844
+      ],
+      "bodyBottom": 830,
+      "scroll": [
+        0,
+        400,
+        400,
+        636,
+        636
+      ],
+      "errors": [],
+      "neckClearance": 83.7
+    },
+    {
+      "image": "/tmp/ev83opt/v96/L2-responsive/en-721x844-q.png",
+      "inliers": 284,
+      "localScale": 0.43145,
+      "points": {
+        "crown": [
+          181.5,
+          296.9
+        ],
+        "backHair": [
+          24.4,
+          491.9
+        ],
+        "nose": [
+          291.9,
+          427.2
+        ],
+        "jaw": [
+          261.7,
+          496.7
+        ],
+        "lowerNeck": [
+          211.7,
+          556.6
+        ],
+        "eye": [
+          258.7,
+          395.3
+        ],
+        "farPonyEdge": [
+          29.2,
+          516.9
+        ]
+      }
+    },
+    {
+      "tag": "en-721x844-e",
+      "textSample": 47,
+      "lowestRatio": 11.85,
+      "failedWords": [],
+      "failedCount": 0,
+      "faceLuma": {
+        "cheek": 30.6,
+        "neck": 28.9,
+        "brow": 38.4,
+        "eye": 40.3
+      },
+      "boxTop": 242.21875,
+      "vp": [
+        721,
+        844
+      ],
+      "bodyBottom": 601.765625,
+      "scroll": [
+        0,
+        360,
+        360,
+        311,
+        311
+      ],
+      "errors": [],
+      "neckClearance": -314.4
+    },
+    {
+      "image": "/tmp/ev83opt/v96/L2-responsive/en-375x667-q.png",
+      "inliers": 196,
+      "localScale": 0.31901,
+      "points": {
+        "crown": [
+          205.0,
+          69.6
+        ],
+        "backHair": [
+          88.8,
+          213.7
+        ],
+        "nose": [
+          286.6,
+          166.0
+        ],
+        "jaw": [
+          264.2,
+          217.3
+        ],
+        "lowerNeck": [
+          227.2,
+          261.6
+        ],
+        "eye": [
+          262.1,
+          142.4
+        ],
+        "farPonyEdge": [
+          92.3,
+          232.2
+        ]
+      }
+    },
+    {
+      "tag": "en-375x667-e",
+      "textSample": 47,
+      "lowestRatio": 11.85,
+      "failedWords": [],
+      "failedCount": 0,
+      "faceLuma": {
+        "cheek": 30.8,
+        "neck": 28.9,
+        "brow": 38.4,
+        "eye": 40.9
+      },
+      "boxTop": 335.59375,
+      "vp": [
+        375,
+        667
+      ],
+      "bodyBottom": 653,
+      "scroll": [
+        0,
+        317,
+        317,
+        330,
+        330
+      ],
+      "errors": [],
+      "neckClearance": 74.0
+    },
+    {
+      "image": "/tmp/ev83opt/v96/L2-responsive/en-1366x840-q.png",
+      "inliers": 371,
+      "localScale": 0.8877,
+      "points": {
+        "crown": [
+          357.4,
+          145.9
+        ],
+        "backHair": [
+          34.3,
+          547.2
+        ],
+        "nose": [
+          584.7,
+          414.0
+        ],
+        "jaw": [
+          522.6,
+          556.9
+        ],
+        "lowerNeck": [
+          419.6,
+          680.3
+        ],
+        "eye": [
+          516.3,
+          348.3
+        ],
+        "farPonyEdge": [
+          44.1,
+          598.7
+        ]
+      }
+    },
+    {
+      "tag": "en-1366x840-e",
+      "textSample": 47,
+      "lowestRatio": 11.85,
+      "failedWords": [],
+      "failedCount": 0,
+      "faceLuma": {
+        "cheek": 30.8,
+        "neck": 28.9,
+        "brow": 38.6,
+        "eye": 40.5
+      },
+      "boxTop": 192.71875,
+      "vp": [
+        1366,
+        840
+      ],
+      "bodyBottom": 647.265625,
+      "scroll": [
+        0,
+        455,
+        455,
+        589,
+        589
+      ],
+      "errors": [],
+      "neckClearance": -487.6
+    }
+  ],
+  "copyInkAblation": [
+    {
+      "viewport": [
+        1366,
+        840
+      ],
+      "region": "headHairNeck",
+      "pixelCount": 222083,
+      "changed": 0,
+      "maxRGB": 0,
+      "overallChanged": 59840,
+      "nose": [
+        584.7,
+        414.0
+      ]
+    },
+    {
+      "viewport": [
+        1366,
+        840
+      ],
+      "region": "nose",
+      "pixelCount": 4984,
+      "changed": 0,
+      "maxRGB": 0,
+      "overallChanged": 59840,
+      "nose": [
+        584.7,
+        414.0
+      ]
+    },
+    {
+      "viewport": [
+        721,
+        844
+      ],
+      "region": "headHairNeck",
+      "pixelCount": 52486,
+      "changed": 0,
+      "maxRGB": 0,
+      "overallChanged": 39878,
+      "nose": [
+        291.9,
+        427.2
+      ]
+    },
+    {
+      "viewport": [
+        721,
+        844
+      ],
+      "region": "nose",
+      "pixelCount": 1161,
+      "changed": 0,
+      "maxRGB": 0,
+      "overallChanged": 39878,
+      "nose": [
+        291.9,
+        427.2
+      ]
+    }
+  ],
+  "sideFade": {
+    "/tmp/eva96-L1-desktop-desktop-capture/end.png": {
+      "w": 1366,
+      "maxCommon16pxLumaDrop": 89.51,
+      "dropStartX": 682,
+      "rowRange": [
+        218,
+        529
+      ],
+      "searchX": [
+        580,
+        686
+      ]
+    },
+    "/tmp/eva96-L2-desktop-desktop-capture/end.png": {
+      "w": 1366,
+      "maxCommon16pxLumaDrop": 40.36,
+      "dropStartX": 605,
+      "rowRange": [
+        218,
+        529
+      ],
+      "searchX": [
+        580,
+        686
+      ]
+    },
+    "/tmp/ev83opt/v96/L1-responsive/en-721x844-e-background.png": {
+      "w": 721,
+      "maxCommon16pxLumaDrop": 80.73,
+      "dropStartX": 348,
+      "rowRange": [
+        219,
+        532
+      ],
+      "searchX": [
+        306,
+        354
+      ]
+    },
+    "/tmp/ev83opt/v96/L2-responsive/en-721x844-e-background.png": {
+      "w": 721,
+      "maxCommon16pxLumaDrop": 62.72,
+      "dropStartX": 306,
+      "rowRange": [
+        219,
+        532
+      ],
+      "searchX": [
+        306,
+        354
+      ]
+    }
+  },
+  "visuals": [
+    "/tmp/ev83opt/v96/L2-owner393.jpg",
+    "/tmp/ev83opt/v96/L2-desktop-side.jpg",
+    "/tmp/ev83opt/v96/L2-compact-boundary.jpg",
+    "/tmp/ev83opt/v96/L2-raw-endpoints.jpg"
+  ],
+  "reproduction": [
+    "/tmp/ev83opt/v96/L2-responsive/summary.json",
+    "/tmp/ev83opt/v96/L2-responsive/judgment.json",
+    "/tmp/ev83opt/v96/L2-responsive/ink-actual.json"
+  ],
+  "limits": "Simulated phone browser and text size. No controlled physical-display brightness or actual device refresh measurement. Evidence uses intentional backlighting, so the face remains darker than in the question. Technical fault/replay regression and source-frame audit belong to the separate frame judge."
+}
