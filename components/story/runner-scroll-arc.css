@@ -7,10 +7,6 @@
 }
 .runner-arc-visual,.runner-arc-approach,.runner-arc-backlight,.runner-arc-visual img,.runner-arc-visual video{position:absolute;inset:0;width:100%;height:100%}
 .runner-arc-visual img,.runner-arc-visual video{display:block;object-fit:cover;object-position:left center}
-.runner-arc[data-arc-mode="trigger"] .runner-arc-visual{
-  mask-image:linear-gradient(to bottom,#000 var(--arc-aperture-solid,100%),transparent var(--arc-aperture-end,100%));
-  mask-repeat:no-repeat;
-}
 .runner-arc-approach{opacity:var(--arc-a)}
 .runner-arc-backlight{opacity:var(--arc-b)}
 .runner-arc-visual video{opacity:0}
@@ -45,7 +41,11 @@
 .runner-arc-source{border-top:1px solid #55605b;padding-top:clamp(6px,1.8svh,15px)}
 @media(max-width:720px){
   .runner-arc-visual{height:calc(var(--arc-mobile-height) * 100%);mask-image:linear-gradient(#000 0 var(--arc-feather-start,76%),transparent 100%)}
-  .runner-arc[data-arc-mode="trigger"] .runner-arc-visual{height:calc(var(--arc-portrait-height,.76) * 100%)}
+  .runner-arc[data-arc-mode="trigger"] .runner-arc-visual{
+    height:calc(var(--arc-portrait-height,.76) * 100%);
+    mask-image:linear-gradient(to bottom,#000 var(--arc-aperture-solid,100%),transparent var(--arc-aperture-end,100%));
+    mask-repeat:no-repeat;
+  }
   .runner-arc-visual img,.runner-arc-visual video{object-fit:cover;object-position:center 40%}
   .runner-arc-copy{inset:0 clamp(20px,6vw,42px);align-items:end;padding-bottom:max(8svh,env(safe-area-inset-bottom))}
   .runner-arc-question{font-size:clamp(38px,11vw,65px);margin-bottom:clamp(45px,14svh,160px)!important;max-width:100%;width:100%;text-align:center;justify-self:center}
@@ -145,6 +145,12 @@
    already identical. Neither visibility nor opacity gates the live decoder. */
 .runner-arc-entry{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:left center}
 @media(max-width:720px){.runner-arc-entry{object-position:center 40%}}
+@media(width > 720px){
+  .runner-arc[data-arc-mode="trigger"] .runner-arc-approach>:is(img,video,canvas){
+    object-position:var(--arc-portrait-x,0px) center;
+    transition:object-position 100ms linear;
+  }
+}
 
 .runner-entry-aperture{position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none;opacity:var(--run-aperture,1)}
 .runner-held-approach{z-index:3;opacity:0}
