@@ -140,6 +140,22 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
       return ()=>video.cancelVideoFrameCallback(callback);
     };
     const stopHoldA=watchEndpoint(approach,approachHold.current,'heldApproach');
+    const holdSampledPortrait = () => {
+      const plate=approachHold.current, cell=focusFrames.current;
+      const photo=el.querySelector<HTMLImageElement>('.runner-arc-settle');
+      const context=plate?.getContext('2d',{alpha:false});
+      if (!plate || !cell || !context || !mobileFocus) return;
+      // Use one opaque surface for the entire question and evidence sequence.
+      // Stacking a live atlas under an image makes mobile browsers resample the
+      // portrait when the edge mask begins moving, even above the feather.
+      const source=photo?.complete && photo.naturalWidth ? photo : cell;
+      plate.width=source instanceof HTMLImageElement ? source.naturalWidth : source.width;
+      plate.height=source instanceof HTMLImageElement ? source.naturalHeight : source.height;
+      context.drawImage(source,0,0);
+      el.dataset.heldApproach='true';
+      el.style.setProperty('--arc-still','1');
+      mobileFocus.hide();
+    };
     const paintFocus=(seconds:number,apertureSeconds=seconds)=>{
       const opacity=1-step(seconds,0,.75);
       el.style.setProperty('--run-aperture',String(1-step(apertureSeconds,0,.292)));
@@ -645,6 +661,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
           waitingSince=0;
           // The cached zero frame belongs to this format and remains valid on return.
         }
+        if (state.phase==='question' && nativeState.phase==='approach' && nativeState.sampled) holdSampledPortrait();
         nativeState=state;
         if (mobileFocus) {
           if (state.phase === 'approach') {
@@ -654,9 +671,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
             if (!showingGate && !state.sampled) mobileFocus.hide();
             el.dataset.focusStage='approach';
           } else if (state.phase === 'question' || state.phase === 'hero') {
-            // Keep the final decoded cell under the HD still until its paint.
-            // Otherwise a denied video can briefly show its old entry frame here.
-            if (state.phase === 'hero') mobileFocus.hide();
+            mobileFocus.hide();
             if (staticTransfer && visual) {
               staticTransfer = false;
               visual.style.opacity = '';

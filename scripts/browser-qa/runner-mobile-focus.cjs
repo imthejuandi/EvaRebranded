@@ -83,6 +83,9 @@ async function checkScenario(browser, blockMovie) {
       return document.querySelector('.runner-arc')?.dataset.arcMode === 'trigger' && groups.length === 3 &&
         groups.every(el => Number(getComputedStyle(el).opacity) > .99);
     });
+    // The control case specifically exercises a decoded native movie. Cold media
+    // choosing the frame fallback is valid and is covered by the second case.
+    if (!blockMovie) await page.waitForFunction(() => document.querySelector('.runner-arc-approach video')?.readyState >= 2);
     await page.evaluate(observeOpening);
     await shortSwipe(input);
     await page.waitForFunction(() => window.runnerFocusQA.complete, null, {timeout: 18000});
@@ -105,7 +108,8 @@ async function checkScenario(browser, blockMovie) {
     const camera = frames.filter(f => f.image !== null && (blockMovie
       ? f.path === 'canvas' && f.source === 'frames' && f.atlas > 8 : f.path === 'camera' && f.decoded > 0));
     const cameraImages = new Set(camera.map(f => f.image)).size;
-    assert.ok(cameraImages >= 4, 'The approach must present the expected native or fallback shot after the stride handoff.');
+    assert.ok(cameraImages >= 4, 'The approach must visibly present the expected shot: ' +
+      JSON.stringify({blockMovie, cameraImages, sources: [...new Set(frames.map(f => f.source))], paths: [...new Set(frames.map(f => f.path))]}));
     const last = frames.at(-1);
     assert.ok(last.title < .01 && last.buttons < .01 && last.question > .98, 'The question did not finish appearing.');
     assert.ok(frames.every(f => f.scroll >= 0 && f.scroll <= 24), 'The short swipe moved past the opening.');
