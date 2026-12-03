@@ -354,3 +354,24 @@ test('a native entry failure preserves the already running source clock on the n
     } finally {f.close();}
   }
 });
+
+test('a crossed native frame claims the bridge before a delayed next fallback cell is requested', async () => {
+  const requested = [];
+  const f = fixture({clockedEntry: true, frameFallback: progress => {
+    const frame = Math.round(progress * 274);
+    requested.push(frame);
+    return frame >= 12 ? 'loading' : 'ready';
+  }});
+  try {
+    f.player.update(1, true, {elapsedMs: 0, now: 0});
+    await Promise.resolve();
+    f.frame(10 / 72 * 1000);
+    assert.equal(Math.round(f.state().progress * 274), 10);
+    f.approach.present(11 / 60);
+    f.frame(2 / 72 * 1000);
+    assert.equal(Math.round(f.state().progress * 274), 11);
+    assert.equal(f.state().sampled, undefined);
+    assert.equal(f.approach.paused, false);
+    assert.ok(!requested.includes(12), 'The already presented HD frame does not depend on the next atlas cell.');
+  } finally {f.close();}
+});

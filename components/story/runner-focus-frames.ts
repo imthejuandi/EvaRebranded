@@ -145,12 +145,14 @@ export function createRunnerFocusFrames(canvas: HTMLCanvasElement, format: 'mobi
     const sheet = get(index);
     const next = index + (reverse ? -1 : 1);
     if (next >= 0 && next <= Math.floor(LAST_FRAME / PER_SHEET)) get(next);
-    // Keep the prepared entry sheet for a new gesture after a top reset.
-    for (const [key, cells] of cache) if (key !== 0 && key !== index && key !== next) {disposeCells(cells);cache.delete(key);}
     if (drawn !== frame) {
       if (!draw(sheet, frame % PER_SHEET)) return sheet.failed ? 'unavailable' as const : 'loading' as const;
       drawn = frame;
     }
+    // A pending target must not evict the sheet still on screen. The source
+    // clock may request an earlier cell there on its next paint while waiting.
+    // Keep the prepared entry sheet for a new gesture after a top reset.
+    for (const [key, cells] of cache) if (key !== 0 && key !== index && key !== next) {disposeCells(cells);cache.delete(key);}
     canvas.dataset.focusFrame = String(frame);
     canvas.dataset.focusSource = 'camera';
     presented = true;

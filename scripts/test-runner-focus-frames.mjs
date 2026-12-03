@@ -1,0 +1,49 @@
+import assert from 'node:assert/strict';
+import test from 'node:test';
+import {createRunnerFocusFrames} from '../components/story/runner-focus-frames.ts';
+
+test('a loading boundary retains the displayed sheet until a new frame is actually drawn', async () => {
+  const previousWorker = globalThis.Worker;
+  const requests = [], frames = [];
+  let worker;
+  class Bitmap {
+    closed = false;
+    close() {this.closed = true;}
+  }
+  globalThis.Worker = class {
+    constructor() {worker = this;}
+    postMessage(request) {requests.push(request);}
+    terminate() {}
+    async finish(sheet) {
+      const request = requests.find(value => value.path.endsWith('/' + sheet + '.webp'));
+      const decoded = Array.from({length: request.count}, () => new Bitmap());
+      frames.push(...decoded);
+      this.onmessage({data: {id: request.id, frames: decoded}});
+      await Promise.resolve();
+      return decoded;
+    }
+  };
+  const context = {drawImage() {}, getImageData() {return {data: new Uint8ClampedArray(4)};}};
+  const canvas = {hidden: true, dataset: {}, getContext: () => context};
+  const sampler = createRunnerFocusFrames(canvas, 'desktop');
+  try {
+    const entry = await worker.finish('00');
+    const displayed = await worker.finish('01');
+    assert.equal(sampler.render(57 / 274, false), 'ready');
+    assert.equal(sampler.render(61 / 274, false), 'loading');
+    assert.ok(displayed.every(frame => !frame.closed), 'A pending new sheet cannot dispose the visible sheet.');
+    assert.equal(sampler.render(58 / 274, false), 'ready');
+    assert.equal(requests.filter(request => request.path.endsWith('/01.webp')).length, 1, 'Frame58 must reuse its prepared sheet.');
+    assert.equal(sampler.render(60 / 274, false), 'loading');
+    assert.ok(displayed.every(frame => !frame.closed));
+    await worker.finish('02');
+    assert.equal(sampler.render(60 / 274, false), 'ready');
+    assert.ok(displayed.every(frame => frame.closed), 'The old sheet is released after the next sheet is displayed.');
+    assert.ok(entry.every(frame => !frame.closed), 'The initial entry remains prepared for a top reset.');
+    assert.equal(requests.filter(request => request.path.endsWith('/02.webp')).length, 1);
+  } finally {
+    sampler.dispose();
+    globalThis.Worker = previousWorker;
+  }
+  assert.ok(frames.every(frame => frame.closed));
+});
