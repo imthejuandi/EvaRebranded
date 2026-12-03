@@ -12,7 +12,7 @@ import {signalStart} from '@/lib/runner-signals';
 import {pacedApproachSourceProgress} from './runner-slowdown-clock';
 import {scrollArcSample, scrollArcTrack} from './runner-scroll-clock';
 import {createRunnerVideoScrubber} from './runner-video-scrubber';
-import {createRunnerTriggerPlayer, type RunnerTriggerState} from './runner-trigger-player';
+import {createRunnerTriggerPlayer, RUNNER_CAMERA_PLAYBACK_RATE, type RunnerTriggerState} from './runner-trigger-player';
 import {useRunnerVideoSource} from './use-runner-video-source';
 import './runner-scroll-arc.css';
 
@@ -80,8 +80,8 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
     const stage = el.parentElement;
     if (!root || !stage) return;
     const inputSurface=root.parentElement??stage;
-    const mobileFocus = mode === 'trigger' && format === 'mobile' && focusFrames.current
-      ? createRunnerFocusFrames(focusFrames.current) : null;
+    const cameraFrames = mode === 'trigger' && focusFrames.current ? createRunnerFocusFrames(focusFrames.current,format) : null;
+    const mobileFocus = format === 'mobile' ? cameraFrames : null;
     const backlight = mode==='trigger' && litPortrait.current && forwardLight.current && reverseLight.current && litEndpoint.current
       ? createRunnerBacklight(litPortrait.current,forwardLight.current,reverseLight.current,litEndpoint.current,format) : undefined;
     let warmedBacklight=false;
@@ -111,7 +111,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
     const matchPhases = [1/24, 44/24, 83/24];
     const matched = (time: number) => matchPhases.some(t => Math.abs(time-t) <= 1.15/24);
     // These are nearest presented 60 Hz samples to the two closest registered stride poses.
-    const registeredStrides = [4,111,207];
+    const registeredStrides = gateFrames.map(frame => (frame - (mobileFocus ? 4 : 1) + 300) % 300);
     const poseFrames = new Set([3,4,111,112,207,208]);
     let timedRunner:HTMLVideoElement|null=null;
     const restoreStride = () => {
@@ -194,7 +194,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
     };
     const paintLead = (seconds:number, cameraSeconds=0) => {
       if (!mobileFocus) {paintFocus(cameraSeconds);return;}
-      const strength = (1 - Math.exp(-2.6 * seconds)) * (1 - step(cameraSeconds,0,.58));
+      const strength = (1 - Math.exp(-2.6 * (seconds + cameraSeconds / RUNNER_CAMERA_PLAYBACK_RATE))) * (1 - step(cameraSeconds,0,.58));
       optics(strength);
       paintFocus(seconds + cameraSeconds, cameraSeconds);
     };
@@ -332,32 +332,31 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
         if(!waitingSince)waitingSince=now;
         const wait=now-waitingSince;
         primeEntry();
-        if(!mobileFocus && (!entryPresented||approach.seeking||approach.error)){
+        const frameStatus=cameraFrames?.status() ?? 'unavailable';
+        if (frameStatus==='loading' && wait<3600) return;
+        if(frameStatus!=='ready' && (!entryPresented||approach.seeking||approach.error)){
           if(!approach.error && wait<3600)return;
           setCut(true,.24);
           trigger?.holdQuestion();
           schedule();
           return;
         }
-        const takePose=(time:number, bridge=false)=>{
+        const takePose=(time:number)=>{
           if(nativeCb)native?.cancelVideoFrameCallback?.(nativeCb);
           nativeCb=0;
           native?.pause();
           setCut(true,.24,time);
-          // A cold swipe can arrive before a full stride is available. Reveal the
-          // incoming image through a narrow, moving feather to keep a single silhouette.
-          if(bridge && typeof el.animate==='function'){
-            const matte={maskImage:'linear-gradient(#000 0 47%,transparent 53%)',maskSize:'100% 300%',maskRepeat:'no-repeat'};
-            el.animate([{...matte,maskPosition:'0% 100%'},{...matte,maskPosition:'0% 0%'}],
-              {duration:mobileFocus?110:160,easing:mobileFocus?'ease-out':'linear'});
-          }
           schedule();
         };
         // Paused media and older browsers may never deliver another compositor
         // callback. The animation can still start from the decoded entry plate.
-        if (mobileFocus) {
+        if (mobileFocus && frameStatus==='ready') {
           // Start the lens, typography and reflection immediately. Keep the same
           // moving figure until one of its actual strides registers with the HD shot.
+          if (!leadStart) {leadStart=now;lastNativeAt=now;}
+          leadSeconds=(now-leadStart)/1000;
+          paintLead(leadSeconds);
+          el.dataset.focusStage='native';
           if (closingShutterAt) {
             if (now-closingShutterAt>=110) {
               closingShutterAt=0;
@@ -372,10 +371,6 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
           if (!native || native.paused || native.error || native.readyState < 2) {
             takePose(native?.currentTime ?? 0);return;
           }
-          if (!leadStart) {leadStart=now;lastNativeAt=now;}
-          leadSeconds=(now-leadStart)/1000;
-          paintLead(leadSeconds);
-          el.dataset.focusStage='native';
           const inspect = (time:number) => {
             const frame = Math.round(time*60) % 300;
             if (frame !== lastNativeSample) {lastNativeSample=frame;lastNativeAt=performance.now();}
@@ -410,7 +405,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
           }
           return;
         }
-        if(!native||native.paused||native.error||wait>=140){takePose(native?.currentTime??0,true);return;}
+        if(!native||native.paused||native.error||wait>=3600){takePose(native?.currentTime??0);return;}
         if(typeof native.requestVideoFrameCallback!=='function'){
           if(matched(native.currentTime))takePose(native.currentTime);
           return;
@@ -562,6 +557,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
           }
           if(cut) {
             signalAt(1);
+            let entryClock: {elapsedMs:number;now:number} | undefined;
             if (gateRun && mobileFocus) {
               const frame=gateRun.offset+Math.floor((now-gateRun.start)*.06);
               if (gateRun.backAt !== undefined && gateRun.backFrom !== undefined) {
@@ -580,13 +576,15 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
                 schedule();
               } else {
                 mobileFocus.gate(gateRun.index,10);
+                entryClock={elapsedMs:Math.max(0,now-gateRun.start-(10-gateRun.offset)*1000/60),now};
+                leadSeconds=Math.max(0,(gateRun.start-leadStart)/1000+(10-gateRun.offset)/60);
                 const native=stage.querySelector<HTMLVideoElement>('[data-tracked-runner] video');
                 // A full return resumes the original loop at the matching gate.
                 if (native && gateRun.offset<10) try { native.currentTime=gateFrames[gateRun.index]/60; } catch {}
                 gateRun=null;
               }
             }
-            if (cut && !gateRun) trigger?.update(desired || 1, onStage&&stageInView);
+            if (cut && !gateRun) trigger?.update(desired || 1, onStage&&stageInView,entryClock);
             el.dataset.arcIntent=String(desired);
           }
         }
@@ -728,27 +726,29 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
         }
         if (state.phase==='question' && nativeState.phase==='approach' && nativeState.sampled) holdSampledPortrait();
         nativeState=state;
+        if (state.phase === 'approach') el.dataset.approachSource = state.sampled ? 'frames' : 'video';
         if (mobileFocus) {
           if (state.phase === 'approach') {
-            el.dataset.approachSource = state.sampled ? 'frames' : 'video';
             const cell=Math.round(state.progress*274);
             const showingGate=activeGate>=0 && cell<=8 && mobileFocus.gate(activeGate,cell,true);
             if (!showingGate && !state.sampled) mobileFocus.hide();
             el.dataset.focusStage='approach';
           } else if (state.phase === 'question' || state.phase === 'hero') {
             mobileFocus.hide();
-            if (staticTransfer && visual) {
-              staticTransfer = false;
-              visual.style.opacity = '';
-              visual.animate?.([{opacity:0},{opacity:1}], {duration:180,easing:'ease-out'});
-            }
           }
+        } else if (cameraFrames && (state.phase !== 'approach' || !state.sampled)) {
+          cameraFrames.hide();
+        }
+        if ((state.phase === 'question' || state.phase === 'hero') && staticTransfer && visual) {
+          staticTransfer = false;
+          visual.style.opacity = '';
+          visual.animate?.([{opacity:0},{opacity:1}], {duration:180,easing:'ease-out'});
         }
         if(state.phase==='approach'&&(state.sampled||typeof approach.requestVideoFrameCallback!=='function')){
           paintLead(leadSeconds,state.progress*(Number.isFinite(approach.duration)?approach.duration:4.583));
         }
         if(state.phase==='question'||state.phase==='backlight'||state.phase==='evidence')paintLead(leadSeconds,.75);
-        if((state.phase==='approach'&&state.progress===0)||state.phase==='question')setReturnFormat(format);
+        if(state.phase==='approach'||state.phase==='question')setReturnFormat(format);
         if(state.phase==='approach'&&state.direction!=='reverse'&&reverseA.current?.preload==='metadata')reverseA.current.preload='auto';
         const button=controls.current?.querySelector<HTMLButtonElement>('[data-motion-step]');
         if(button){
@@ -763,7 +763,8 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
       }, {
         reverseApproach:reverseA.current??undefined,
         backlight,
-        frameFallback:mobileFocus?.render,
+        frameFallback:cameraFrames?.render,
+        clockedEntry:() => Boolean(cameraFrames?.ready()),
         onFramesUnavailable:() => {
           if (!visual) return;
           staticTransfer = true;
@@ -933,7 +934,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
       stepButton?.removeEventListener('click',explicitStep);
       framePlayer?.dispose();
       if (mobileFocus) optics(0);
-      mobileFocus?.dispose();
+      cameraFrames?.dispose();
       backlight?.dispose();
       if (staticTransfer && visual) visual.style.opacity = '';
       if(mode==='scroll')root.style.removeProperty('--runner-scroll-span');
@@ -977,7 +978,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
         {mode==='trigger'?<canvas className="runner-arc-entry" ref={entryPlate}/>:<img alt="" src={file('entry')}/>}
         <video ref={a} data-runner-source={approachPath} src={approachSrc} preload="auto" muted playsInline disablePictureInPicture disableRemotePlayback/>
         {mode==='trigger'&&<video className="runner-arc-approach-return" ref={reverseA} data-runner-source={returnPath('approach-reverse-60')} src={returnASrc} preload="metadata" muted playsInline disablePictureInPicture disableRemotePlayback/>}
-        {mobileTrigger && <canvas hidden className="runner-arc-entry runner-arc-focus-frames" ref={focusFrames} style={{zIndex:2}}/>}
+        {mode==='trigger' && <canvas hidden className="runner-arc-entry runner-arc-focus-frames" ref={focusFrames} style={{zIndex:2}}/>}
         {mode==='trigger'&&<canvas className="runner-arc-entry runner-held-approach" ref={approachHold}/>}
         <img className="runner-arc-settle" alt="" src={mode==='trigger'?file('approach-hold-60','png'):file('portrait')}/>
         {mode==='trigger' && <canvas ref={litPortrait} hidden className="runner-arc-entry runner-arc-lit-portrait"/>}
