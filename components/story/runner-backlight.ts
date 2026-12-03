@@ -104,7 +104,28 @@ export function createRunnerBacklight(
     if (!w || !h) return;
     if (canvas.width!==w || canvas.height!==h) {canvas.width=w; canvas.height=h;}
     ctx.drawImage(img,0,0);
+    roundMobileLight(img,0,0,w,h);
     stamp(frame,kind);
+  }
+
+  // Extend only the existing background light beside the cheek. Each strip
+  // reads the original source, so the face and both playback directions retain
+  // their exact pixels. The edge returns to the same ink at the image boundary.
+  function roundMobileLight(img: HTMLVideoElement | HTMLImageElement, sx:number, sy:number, sw:number, sh:number) {
+    if (!ctx || format !== 'mobile') return;
+    const w=canvas.width, h=canvas.height;
+    const left=.64, contour=.80, right=.96, bands=64;
+    for (let band=0; band<bands; band++) {
+      const top=band/bands, bottom=(band+1)/bands;
+      const y=(top+bottom)/2;
+      const shift=y<.9 ? .065*Math.sin(Math.PI*y/.9)**2 : 0;
+      if (shift<.0001) continue;
+      // Fractional overlap prevents seams when the canvas scales to device pixels.
+      const sourceY=sy+top*sh, sourceH=Math.min(sh-top*sh,sh/bands+sh/h*.5);
+      const destY=top*h, destH=sourceH/sh*h;
+      ctx.drawImage(img,sx+left*sw,sourceY,(contour-left)*sw,sourceH,left*w,destY,(contour+shift-left)*w,destH);
+      ctx.drawImage(img,sx+contour*sw,sourceY,(right-contour)*sw,sourceH,(contour+shift)*w,destY,(right-contour-shift)*w,destH);
+    }
   }
 
   function advance(from:number, next:number, reverse:boolean) {
@@ -150,6 +171,7 @@ export function createRunnerBacklight(
           if (canvas.width!==cellWidth || canvas.height!==cellHeight) {canvas.width=cellWidth;canvas.height=cellHeight;}
           const cell=frame%30;
           ctx.drawImage(image,cell%6*cellWidth,Math.floor(cell/6)*cellHeight,cellWidth,cellHeight,0,0,cellWidth,cellHeight);
+          roundMobileLight(image,cell%6*cellWidth,Math.floor(cell/6)*cellHeight,cellWidth,cellHeight);
           stamp(frame,'frames');
         }
         awaitingSheet=-1;
