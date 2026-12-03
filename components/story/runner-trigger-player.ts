@@ -15,6 +15,7 @@ type BacklightPlayback = {
   reset(): void;
 };
 type FrameFallback = (progress: number, reverse: boolean) => 'ready' | 'loading' | 'unavailable';
+type EntryClock = {elapsedMs: number; now: number};
 
 const UNAVAILABLE_TRACK_MS = 3600;
 const STALLED_TRACK_MS = 2400;
@@ -26,8 +27,8 @@ const APERTURE_MS = 148 * 1000 / (60 * RUNNER_CAMERA_PLAYBACK_RATE);
 export function createRunnerTriggerPlayer(
   approach: HTMLVideoElement,
   onTick: (state: RunnerTriggerState) => void,
-  {reverseApproach, frameFallback, onFramesUnavailable, backlight}: {reverseApproach?: HTMLVideoElement; frameFallback?: FrameFallback; onFramesUnavailable?: () => void; backlight?: BacklightPlayback} = {},
-): {update(request: Request, visible: boolean): void; holdQuestion(): void; reset(): void; dispose(): void} {
+  {reverseApproach, frameFallback, clockedEntry = false, onFramesUnavailable, backlight}: {reverseApproach?: HTMLVideoElement; frameFallback?: FrameFallback; clockedEntry?: boolean | (() => boolean); onFramesUnavailable?: () => void; backlight?: BacklightPlayback} = {},
+): {update(request: Request, visible: boolean, entry?: EntryClock): void; holdQuestion(): void; reset(): void; dispose(): void} {
   const tracks: Array<readonly [Track, HTMLVideoElement]> = [['approach', approach]];
   if (reverseApproach) tracks.push(['approach-return', reverseApproach]);
   const clip = (track: Track) => track === 'approach' ? approach : reverseApproach!;
@@ -50,6 +51,24 @@ export function createRunnerTriggerPlayer(
   let raf: number | undefined, previousClock: number | undefined;
   let stagnant = 0, previousTime = 0, pendingReverseFrame = false, sampling = false;
   let waitingForSheet = 0, fadingToStill = false;
+  let enteringOnFrames = false, entryHeld = false, entrySeekAt = -Infinity;
+  let presentedTime = -1, entryCallback = 0;
+
+  const watchEntry = () => {
+    if (!enteringOnFrames || typeof approach.requestVideoFrameCallback !== 'function') return;
+    entryCallback = approach.requestVideoFrameCallback((_, metadata) => {
+      entryCallback = 0;
+      if (!enteringOnFrames || disposed) return;
+      presentedTime = metadata.mediaTime;
+      // A decoded frame may be ahead of the source clock after a catch-up
+      // seek. Park it behind the moving cells until that exact frame is due.
+      if (Math.round(presentedTime * 60) > Math.round(state.progress * 274)) {
+        entryHeld = true;
+        pause(approach);
+      }
+      watchEntry();
+    });
+  };
 
   const canPlayNow = () => visible && !document.hidden && !disposed;
   const tell = (phase: RunnerTriggerState['phase'], progress: number, direction?: RunnerTriggerState['direction']) => {
@@ -74,6 +93,11 @@ export function createRunnerTriggerPlayer(
     pendingEpoch = -1;
     active = undefined;
     sampling = false;
+    enteringOnFrames = entryHeld = false;
+    presentedTime = -1;
+    entrySeekAt = -Infinity;
+    if (entryCallback) approach.cancelVideoFrameCallback(entryCallback);
+    entryCallback = 0;
     waitingForSheet = 0;
     fadingToStill = false;
     pendingReverseFrame = false;
@@ -98,20 +122,24 @@ export function createRunnerTriggerPlayer(
 
   function useFrames(track: Track, from = state.progress) {
     if (!frameFallback) {finish(track); return;}
+    const continuingEntry = enteringOnFrames;
     pause(clip(track));
     playbackEpoch++;
     pendingEpoch = -1;
     active = track;
     sampling = true;
+    enteringOnFrames = entryHeld = false;
+    if (entryCallback) approach.cancelVideoFrameCallback(entryCallback);
+    entryCallback = 0;
     waitingForSheet = 0;
     frameFallback(from, track === 'approach-return');
-    previousClock = undefined;
+    if (!continuingEntry) previousClock = undefined;
     tell('approach', from, track === 'approach-return' ? 'reverse' : undefined);
     schedule();
   }
 
   function resume() {
-    if (!active || sampling || cancelReturnLoad || !canPlayNow()) return;
+    if (!active || (sampling && !enteringOnFrames) || entryHeld || cancelReturnLoad || !canPlayNow()) return;
     const track = active, video = clip(track), epoch = playbackEpoch;
     if (!video.paused || video.seeking || (!video.currentSrc && !video.getAttribute('src')) || pendingEpoch === epoch) return;
     pendingEpoch = epoch;
@@ -136,12 +164,26 @@ export function createRunnerTriggerPlayer(
     }
   }
 
-  function beginApproach() {
+  function beginApproach(entry?: EntryClock) {
     stop();
     active = 'approach';
     previousTime = 0;
     stagnant = 0;
     rewind(approach);
+    if ((typeof clockedEntry === 'function' ? clockedEntry() : clockedEntry) && frameFallback) {
+      // The last preroll cell is camera frame zero. Continue its source
+      // clock on decoded cells while the HD decoder starts behind them.
+      enteringOnFrames = sampling = true;
+      const progress = Math.min(1, (entry?.elapsedMs ?? 0) * RUNNER_CAMERA_PLAYBACK_RATE / (275 / 60 * 1000));
+      previousClock = entry?.now ?? performance.now();
+      frameFallback(progress, false);
+      tell('approach', progress);
+      watchEntry();
+      if (approach.error) useFrames('approach', progress);
+      else resume();
+      schedule();
+      return;
+    }
     tell('approach', 0);
     if (approach.error || (frameFallback && approach.readyState < 2)) useFrames('approach', 0);
     else resume();
@@ -225,7 +267,34 @@ export function createRunnerTriggerPlayer(
         if (status === 'ready') {
           waitingForSheet = 0;
           if (next === (reverse ? 0 : 1)) finish(active);
-          else tell('approach', next, reverse ? 'reverse' : undefined);
+          else {
+            tell('approach', next, reverse ? 'reverse' : undefined);
+            if (enteringOnFrames) {
+              const frame = Math.round(next * 274), decoded = Math.round(presentedTime * 60);
+              if (frame > 8 && decoded === frame && !approach.seeking) {
+                // Changing the displayed surface cannot change the pose:
+                // this exact HD frame has already reached the compositor.
+                enteringOnFrames = sampling = entryHeld = false;
+                if (entryCallback) approach.cancelVideoFrameCallback(entryCallback);
+                entryCallback = 0;
+                previousTime = approach.currentTime;
+                stagnant = 0;
+                tell('approach', next);
+                resume();
+              } else {
+                if (entryHeld && decoded < frame) {entryHeld = false;resume();}
+                const target = frame / 60;
+                if (!entryHeld && frame > 8 && approach.readyState >= 2 && !approach.seeking &&
+                    target - approach.currentTime > 2 / 60 && now - entrySeekAt > 160) {
+                  // Only the hidden decoder seeks. The visible source clock
+                  // never stops, restarts or jumps to cover decoder startup.
+                  entrySeekAt = now;
+                  try {approach.currentTime = Math.min(target + 3 / 60, approach.duration - 1 / 60);} catch {}
+                }
+                resume();
+              }
+            }
+          }
         } else {
           // Keep both camera and type on the last frame the decoder actually supplied.
           waitingForSheet += delta;
@@ -246,7 +315,8 @@ export function createRunnerTriggerPlayer(
       }
       const duration = Number.isFinite(video.duration) && video.duration > 0 ? video.duration : APPROACH_SECONDS;
       if (video.ended) finish(track);
-      else if (frameFallback && stagnant >= 100) useFrames(track, pendingReverseFrame ? 1 - previousTime / duration : state.progress);
+      else if (frameFallback && stagnant >= 100 && (typeof clockedEntry !== 'function' || clockedEntry()))
+        useFrames(track, pendingReverseFrame ? 1 - previousTime / duration : state.progress);
       else if (stagnant >= (previousTime > 0 ? STALLED_TRACK_MS : UNAVAILABLE_TRACK_MS)) finish(track);
       else if (!video.seeking && video.readyState >= 2) {
         const progress = Math.min(1, time / duration);
@@ -269,7 +339,7 @@ export function createRunnerTriggerPlayer(
     if (raf === undefined && canPlayNow() && needed) raf = requestAnimationFrame(tick);
   }
 
-  function update(request: Request, isVisible: boolean) {
+  function update(request: Request, isVisible: boolean, entry?: EntryClock) {
     if (disposed) return;
     visible = isVisible;
     const freshEvidence = request === 2 && previousRequest !== 2;
@@ -307,7 +377,7 @@ export function createRunnerTriggerPlayer(
         desired = 1;
       }
     }
-    if (frameFallback && !active && desired >= 1 && state.phase === 'hero' && canPlayNow()) beginApproach();
+    if (frameFallback && !active && desired >= 1 && state.phase === 'hero' && canPlayNow()) beginApproach(entry);
     wake();
   }
 

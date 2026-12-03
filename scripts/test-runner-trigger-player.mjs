@@ -5,7 +5,7 @@ import {createRunnerTriggerPlayer, RUNNER_CAMERA_PLAYBACK_RATE} from '../compone
 const duration = 148 * 1000 / (60 * RUNNER_CAMERA_PLAYBACK_RATE);
 const closeTo = (actual, expected) => assert.ok(Math.abs(actual - expected) < 1e-7, `${actual} should equal ${expected}`);
 
-function fixture({withReturn = false, frameFallback, onFramesUnavailable} = {}) {
+function fixture({withReturn = false, frameFallback, clockedEntry, onFramesUnavailable} = {}) {
   const originals = [globalThis.document, globalThis.requestAnimationFrame, globalThis.cancelAnimationFrame];
   const doc = Object.assign(new EventTarget(), {hidden: false});
   const pending = new Map();
@@ -22,14 +22,24 @@ function fixture({withReturn = false, frameFallback, onFramesUnavailable} = {}) 
     seekable = {length: 1, start: () => 0, end: () => this.duration};
     paused = true;
     starts = 0;
+    presented = new Map();
+    presentationId = 0;
     pause() {this.paused = true;}
     async play() {this.starts++; this.paused = false;}
+    requestVideoFrameCallback(callback) {this.presented.set(++this.presentationId, callback);return this.presentationId;}
+    cancelVideoFrameCallback(id) {this.presented.delete(id);}
+    present(time) {
+      this.currentTime = time;
+      const callbacks = [...this.presented.values()];
+      this.presented.clear();
+      for (const callback of callbacks) callback(now, {mediaTime: time});
+    }
   }
 
   const approach = new Video();
   const reverseApproach = withReturn ? new Video() : undefined;
   const states = [];
-  const player = createRunnerTriggerPlayer(approach, state => states.push(state), {reverseApproach, frameFallback, onFramesUnavailable});
+  const player = createRunnerTriggerPlayer(approach, state => states.push(state), {reverseApproach, frameFallback, clockedEntry, onFramesUnavailable});
   return {
     approach, reverseApproach, player, pending, states,
     state: () => states.at(-1),
@@ -256,6 +266,91 @@ test('jump-to-top resets active camera, reverse and lighting without replay or q
       f.player.update(1, true);
       f.frame();
       assert.equal(f.state().phase, 'approach');
+    } finally {f.close();}
+  }
+});
+
+test('the entry carries preroll elapsed time into moving source cells without replaying frame zero', () => {
+  const frames = [];
+  const f = fixture({clockedEntry: true, frameFallback: progress => {frames.push(Math.round(progress * 274));return 'ready';}});
+  try {
+    f.player.update(1, true, {elapsedMs: 40, now: 0});
+    closeTo(f.state().progress, 40 * RUNNER_CAMERA_PLAYBACK_RATE / (275 / 60 * 1000));
+    assert.equal(f.state().sampled, true);
+    assert.ok(frames[0] > 0);
+    for (let i = 0; i < 8; i++) f.frame();
+    assert.ok(frames.every((frame, index) => index === 0 || frame > frames[index - 1]));
+    assert.equal(f.approach.presented.size, 1, 'The hidden decoder is still waiting to present its matching frame.');
+    assert.equal(f.state().sampled, true, 'The visible source cells must keep moving while native playback starts.');
+  } finally {f.close();}
+});
+
+test('HD claims the entry only when its actually presented frame matches the moving source clock', async () => {
+  const f = fixture({clockedEntry: true, frameFallback: () => 'ready'});
+  try {
+    f.player.update(1, true, {elapsedMs: 0, now: 0});
+    await Promise.resolve();
+    f.frame(10 / 72 * 1000);
+    assert.equal(Math.round(f.state().progress * 274), 10);
+    f.approach.present(9 / 60);
+    f.frame(0);
+    assert.equal(f.state().sampled, true, 'An earlier native pose cannot replace the displayed pose.');
+    f.approach.present(11 / 60);
+    assert.equal(f.approach.paused, true, 'An ahead native frame waits behind the moving source cells.');
+    f.frame(1000 / 72);
+    assert.equal(Math.round(f.state().progress * 274), 11);
+    assert.equal(f.state().sampled, undefined);
+    assert.equal(f.approach.paused, false);
+    assert.equal(f.approach.presented.size, 0);
+    const before = f.state().progress;
+    f.approach.currentTime = 12 / 60;
+    f.frame(1000 / 72);
+    assert.ok(f.state().progress > before, 'The HD shot continues forward from the registered pose.');
+  } finally {f.close();}
+});
+
+test('jump-to-top cancels the hidden decoder presentation callback during the entry bridge', () => {
+  const f = fixture({clockedEntry: true, frameFallback: () => 'ready'});
+  try {
+    f.player.update(1, true, {elapsedMs: 40, now: 0});
+    assert.equal(f.approach.presented.size, 1);
+    f.player.reset();
+    assert.deepEqual(f.state(), {phase: 'hero', progress: 0});
+    assert.equal(f.approach.presented.size, 0);
+    assert.equal(f.pending.size, 0);
+    assert.equal(f.approach.currentTime, 0);
+    assert.equal(f.approach.paused, true);
+  } finally {f.close();}
+});
+
+test('unavailable entry cells retain playable native footage instead of forcing an early static question', () => {
+  let sampled = 0;
+  const f = fixture({clockedEntry: () => false, frameFallback: () => {sampled++;return 'unavailable';}});
+  try {
+    f.player.update(1, true);
+    f.frame();
+    f.frame(120);
+    assert.equal(sampled, 0);
+    assert.equal(f.state().phase, 'approach');
+    f.approach.currentTime = .25;
+    f.frame();
+    assert.ok(f.state().progress > 0);
+    assert.equal(f.state().sampled, undefined);
+  } finally {f.close();}
+});
+
+test('a native entry failure preserves the already running source clock on the next paint', async () => {
+  for (const failure of ['media', 'play']) {
+    const f = fixture({clockedEntry: true, frameFallback: () => 'ready'});
+    try {
+      if (failure === 'media') f.approach.error = new Error('Unavailable native movie');
+      else f.approach.play = () => Promise.reject(new DOMException('Blocked', 'NotAllowedError'));
+      f.player.update(1, true, {elapsedMs: 40, now: 0});
+      await Promise.resolve();
+      const before = f.state().progress;
+      f.frame();
+      closeTo(f.state().progress, before + (1000 / 60) * RUNNER_CAMERA_PLAYBACK_RATE / (275 / 60 * 1000));
+      assert.equal(f.state().sampled, true);
     } finally {f.close();}
   }
 });

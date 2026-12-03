@@ -1,42 +1,142 @@
 // These are the same 275 frames as the 60 Hz mobile camera shot. A compact
 // set of sheets keeps the focus pull available when inline video cannot play.
-const LAST_FRAME = 274, PER_SHEET = 30, COLUMNS = 6, WIDTH = 366, HEIGHT = 405;
+const LAST_FRAME = 274, PER_SHEET = 30, COLUMNS = 6;
 
-export function createRunnerFocusFrames(canvas: HTMLCanvasElement) {
+type Frame = ImageBitmap | HTMLCanvasElement;
+type Cells = {frames: Frame[]; ready: boolean; failed: boolean; disposed: boolean};
+
+export function createRunnerFocusFrames(canvas: HTMLCanvasElement, format: 'mobile' | 'desktop' = 'mobile') {
+  const WIDTH = format === 'mobile' ? 366 : 640, HEIGHT = format === 'mobile' ? 405 : 360;
   const context = canvas.getContext('2d', {alpha: false});
-  const cache = new Map<number, HTMLImageElement>();
-  let drawn = -1, alive = true;
+  const cache = new Map<number, Cells>();
+  let drawn = -1, alive = true, presented = false;
+  let worker: Worker | undefined, requestId = 0;
+  const requests = new Map<number, {resolve(frames: ImageBitmap[]): void; reject(error: Error): void; timeout: ReturnType<typeof setTimeout>}>();
   canvas.width = WIDTH;
   canvas.height = HEIGHT;
 
+  const stopWorker = () => {
+    worker?.terminate();worker = undefined;
+    for (const request of requests.values()) {
+      clearTimeout(request.timeout);
+      request.reject(new Error('Frame worker unavailable'));
+    }
+    requests.clear();
+  };
+  if (typeof Worker !== 'undefined') {
+    try {
+      worker = new Worker('/art/runner-scroll/frame-decoder.js', {name: 'eva-runner-focus-frames'});
+      worker.onerror = event => {event.preventDefault();stopWorker();};
+      worker.onmessage = (event: MessageEvent<{id: number; frames?: ImageBitmap[]; error?: string}>) => {
+        const {id, frames, error} = event.data;
+        const request = requests.get(id);
+        if (!request) {frames?.forEach(frame => frame.close());return;}
+        requests.delete(id);clearTimeout(request.timeout);
+        if (frames && !error) request.resolve(frames);
+        else {frames?.forEach(frame => frame.close());request.reject(new Error(error ?? 'Missing decoded frames'));}
+      };
+    } catch {stopWorker();}
+  }
+  const decodeInWorker = (path: string, count: number) => new Promise<ImageBitmap[]>((resolve, reject) => {
+    if (!worker) {reject(new Error('Use main decoder'));return;}
+    const id = ++requestId;
+    const timeout = setTimeout(() => {requests.delete(id);reject(new Error('Frame decode timed out'));}, 3600);
+    requests.set(id, {resolve, reject, timeout});
+    try {worker.postMessage({id, path, count, width: WIDTH, height: HEIGHT});}
+    catch {requests.delete(id);clearTimeout(timeout);reject(new Error('Frame worker transfer unavailable'));}
+  });
+
+  const disposeCells = (cells: Cells) => {
+    cells.disposed = true;
+    cells.frames.forEach(frame => {if ('close' in frame) frame.close();});
+    cells.frames = [];
+  };
+  const load = (path: string, count: number, ready?: () => void): Cells => {
+    const cells: Cells = {frames: [], ready: false, failed: false, disposed: false};
+    const source = '/art/runner-scroll/focus-' + format + '/' + path + '.webp';
+    void (async () => {
+      let prepared: ImageBitmap[] | undefined;
+      try {prepared = await decodeInWorker(source, count);} catch {/* Retain compatibility without workers. */}
+      if (!alive || cells.disposed) {prepared?.forEach(frame => frame.close());return;}
+      if (prepared) cells.frames = prepared;
+      else {
+        let decoded: ImageBitmap | HTMLImageElement;
+        try {
+          if (typeof createImageBitmap !== 'function') throw new Error('Use raster cells');
+          const response = await fetch(source);
+          if (!response.ok) throw new Error('Missing frame sheet');
+          // Decode the compressed sheet once, off the presentation path. Cropping
+          // the HTML image separately for every cell can retain a LazyPixelRef
+          // and decode the full WebP again for each cell on a later paint.
+          decoded = await createImageBitmap(await response.blob());
+        } catch {
+          decoded = new Image();
+          decoded.decoding = 'async';
+          decoded.src = source;
+          await decoded.decode();
+        }
+        try {
+          for (let cell = 0; cell < count; cell++) {
+            if (!alive || cells.disposed) return;
+            const x = cell % COLUMNS * WIDTH, y = Math.floor(cell / COLUMNS) * HEIGHT;
+            let frame: Frame;
+            try {
+              if (typeof createImageBitmap !== 'function' || decoded instanceof HTMLImageElement) throw new Error('Use raster cells');
+              frame = await createImageBitmap(decoded, x, y, WIDTH, HEIGHT);
+            } catch {
+              // Older WebKit still gets a small raster source, never the full
+              // compressed sheet on the critical presentation path.
+              frame = document.createElement('canvas');
+              frame.width = WIDTH;frame.height = HEIGHT;
+              const raster = frame.getContext('2d', {alpha: false, willReadFrequently: true});
+              if (!raster) throw new Error('No frame raster');
+              raster.drawImage(decoded, x, y, WIDTH, HEIGHT, 0, 0, WIDTH, HEIGHT);
+            }
+            if (!alive || cells.disposed) {if ('close' in frame) frame.close();return;}
+            cells.frames.push(frame);
+          }
+        } finally {
+          if ('close' in decoded) decoded.close();
+        }
+      }
+      if (!alive || cells.disposed) return;
+      cells.ready = true;
+      if (context && !presented) {
+        // Warm one already-decoded cell, only before the first presentation.
+        // Never batch raster uploads or read pixels during the moving shot.
+        context.drawImage(cells.frames[0], 0, 0);
+        try {
+          context.getImageData(0, 0, 1, 1);
+        } catch {/* Frame rendering does not require pixel readback. */}
+        const entry = cache.get(0)?.frames[0];
+        if (entry) {context.drawImage(entry, 0, 0);drawn = 0;}
+        else drawn = -1;
+      }
+      ready?.();
+    })().catch(() => {cells.failed = true;});
+    return cells;
+  };
+  const draw = (cells: Cells, cell: number) => {
+    if (!context || !cells.ready) return false;
+    const frame = cells.frames[cell];
+    if (!frame) return false;
+    context.drawImage(frame, 0, 0);
+    return true;
+  };
   const get = (index: number) => {
     let sheet = cache.get(index);
     if (!sheet) {
-      sheet = new Image();
-      sheet.decoding = 'async';
-      sheet.src = '/art/runner-scroll/focus-mobile/' + String(index).padStart(2, '0') + '.webp';
+      sheet = load(String(index).padStart(2, '0'), Math.min(PER_SHEET, LAST_FRAME + 1 - index * PER_SHEET), () => {
+        if (alive && context && drawn < 0 && canvas.hidden && index === 0 && draw(sheet!, 0)) drawn = 0;
+      });
       cache.set(index, sheet);
-      void sheet.decode().catch(() => {});
     }
     return sheet;
   };
-  // Upload the first cell while it is hidden so the gesture does not need
-  // to pay for image decoding and the initial canvas draw on the same paint.
-  const gates = new Image();
-  gates.decoding = 'async';
-  gates.src = '/art/runner-scroll/focus-mobile/native-preroll.webp';
-  void gates.decode().catch(() => {});
-  const release = new Image();
-  release.decoding = 'async';
-  release.src = '/art/runner-scroll/focus-mobile/native-release.webp';
-  void release.decode().catch(() => {});
-  const first = get(0);
-  void first.decode().then(() => {
-    if (alive && context && drawn < 0 && canvas.hidden) {
-      context.drawImage(first, 0, 0, WIDTH, HEIGHT, 0, 0, WIDTH, HEIGHT);
-      drawn = 0;
-    }
-  }).catch(() => {});
+  const gates = format === 'mobile' ? load('native-preroll', 33) : undefined;
+  const release = format === 'mobile' ? load('native-release', 27) : undefined;
+  const entry = get(0);
+  get(1);
 
   function render(progress: number, reverse: boolean) {
     if (!context) return 'unavailable' as const;
@@ -45,40 +145,49 @@ export function createRunnerFocusFrames(canvas: HTMLCanvasElement) {
     const sheet = get(index);
     const next = index + (reverse ? -1 : 1);
     if (next >= 0 && next <= Math.floor(LAST_FRAME / PER_SHEET)) get(next);
-    for (const key of cache.keys()) if (key !== index && key !== next) cache.delete(key);
-    if (drawn === frame) {
-      canvas.dataset.focusFrame = String(frame);
-      canvas.hidden = false;
-      return 'ready' as const;
-    }
-    if (sheet.complete && sheet.naturalWidth) {
-      const cell = frame % PER_SHEET;
-      context.drawImage(sheet, cell % COLUMNS * WIDTH, Math.floor(cell / COLUMNS) * HEIGHT,
-        WIDTH, HEIGHT, 0, 0, WIDTH, HEIGHT);
+    // Keep the prepared entry sheet for a new gesture after a top reset.
+    for (const [key, cells] of cache) if (key !== 0 && key !== index && key !== next) {disposeCells(cells);cache.delete(key);}
+    if (drawn !== frame) {
+      if (!draw(sheet, frame % PER_SHEET)) return sheet.failed ? 'unavailable' as const : 'loading' as const;
       drawn = frame;
-      canvas.dataset.focusFrame = String(frame);
-    } else {
-      return sheet.complete ? 'unavailable' as const : 'loading' as const;
     }
+    canvas.dataset.focusFrame = String(frame);
+    canvas.dataset.focusSource = 'camera';
+    presented = true;
     canvas.hidden = false;
     return 'ready' as const;
   }
 
   return {
     render,
+    ready() {return entry.ready && (format === 'desktop' || Boolean(gates?.ready && release?.ready));},
+    status() {
+      const required = [entry, ...(format === 'mobile' ? [gates!, release!] : [])];
+      if (required.some(cells => cells.failed)) return 'unavailable' as const;
+      return required.every(cells => cells.ready) ? 'ready' as const : 'loading' as const;
+    },
     gate(index: number, offset: number, enteringCamera = false) {
-      const image = enteringCamera ? release : gates;
-      if (!context || !image.complete || !image.naturalWidth) return false;
-      const cell = index * (enteringCamera ? 9 : 11) + offset;
-      context.drawImage(image, cell % COLUMNS * WIDTH, Math.floor(cell / COLUMNS) * HEIGHT,
-        WIDTH, HEIGHT, 0, 0, WIDTH, HEIGHT);
+      const cells = enteringCamera ? release : gates;
+      if (!cells) return false;
+      if (!draw(cells, index * (enteringCamera ? 9 : 11) + offset)) return false;
+      presented = true;
       drawn = -1;
+      canvas.dataset.focusSource = enteringCamera ? 'release' : 'preroll';
+      canvas.dataset.focusGate = String(index);
+      canvas.dataset.focusOffset = String(offset);
       if (enteringCamera) canvas.dataset.focusFrame = String(offset);
       else delete canvas.dataset.focusFrame;
       canvas.hidden = false;
       return true;
     },
     hide() {canvas.hidden = true; drawn = -1;},
-    dispose() {alive = false; cache.clear(); canvas.hidden = true;},
+    dispose() {
+      alive = false;
+      stopWorker();
+      for (const cells of cache.values()) disposeCells(cells);
+      if (gates) disposeCells(gates);
+      if (release) disposeCells(release);
+      cache.clear();canvas.hidden = true;
+    },
   };
 }
