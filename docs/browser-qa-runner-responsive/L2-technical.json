@@ -1,0 +1,165 @@
+{
+  "loop": "L2",
+  "verdict": "PASS_WITH_MEASURED_LIMITS",
+  "browserClosed": true,
+  "remainingMaterialDefectsObserved": [],
+  "scope": [
+    "Startup first800ms oncontrollednativegate2 withoutrecording andthree actualcapturedflows.",
+    "Nativevideo\u2192heldquestion andforcedfallback\u2192heldquestion pixel/surfacecontinuity.",
+    "Owner393724EN,desktop1366840EN,forcedfallback393724ES;393724ESWebKitengine.",
+    "Primerghost,neverread/partialreadreverse,F104decoderstall,reverse/topreset/replay,1\u00d7cameraand1.2lighting."
+  ],
+  "changesVerified": {
+    "startup": {
+      "L1NoCapturePoseHoldMs": 200,
+      "L1NoCaptureMaxRafGapMs": 150,
+      "L2NoCaptureMaxRafGapMs": 16.800000000000182,
+      "L2NoCaptureEarlyLongtasks": [],
+      "L2InitialPreroll0HoldMs": 50,
+      "L2LaterRelease1to8Ms": [
+        16.6,
+        16.8
+      ],
+      "nativeSecondsPerWallSecondNoCapture": 0.999868057293514,
+      "note": "NoScreencast gate2 traversedpreroll1..9/release1..8 withoutcatchup; occasional33msnativepose dwell/oneframeskip remains."
+    },
+    "EOF": {
+      "nativePhone": "SamevideoDOMid retainedvisibleopacity1at299; heldcanvas/PNG0.",
+      "nativeDesktop": "SamevideoDOMid retainedvisibleopacity1through294..299andQ; no lowresolutiontakeover.",
+      "forcedFallback": "Same640360focuscanvas retainedat299throughQ; no PNGpromotion.",
+      "losslessRetainedEOFImages": 93,
+      "sourceSurfaceCrossings": 0,
+      "finalConsecutiveFacePairsRgbMae": 0,
+      "baselineDesktopSharpnessDropRemoved": "L1native\u2192atlasfaceLaplacianratio.377; L2no surfaceswitch andfinalheldpairsRGBMAE0.",
+      "endedState": "Leancontrolpausedactual299atcurrentTime4.979048,endedfalse; captured/WebKitcasescanalreadybeendedtruewhenlastcallbackarrives, butretainhealthyvideo299/still0."
+    },
+    "primer": {
+      "samePausedHeroRgbMaxDifference": 0,
+      "restoredHeroRgbMaxDifference": 0,
+      "viewports": [
+        [
+          393,
+          724
+        ],
+        [
+          1366,
+          840
+        ]
+      ],
+      "actualComputedState": "arcOpacity.001/canvasOpacity.001; hiddenfocuscanvascomputeddisplaynone. Pixelidentityprovesnoghost, notGPUcanvasresidency orsolecausalmechanism."
+    },
+    "regressions": {
+      "F104Fault": {
+        "realPauseMs": 350,
+        "fakeCurrentTime": "driftingwhileactualvideoheld",
+        "cameraAndVisibleSourceHeldFrame": 104,
+        "sameFrameAtlasHandoffMs": 114.8,
+        "noResizedFrozenPose": true
+      },
+      "neverReadReverse": {
+        "actualFrame": 200,
+        "initialAlphas": [
+          0,
+          0,
+          0
+        ],
+        "maxAlphasDuringReverse": [
+          0,
+          0,
+          0
+        ],
+        "returnedHero": true
+      },
+      "partialReadReverse": {
+        "touchStartFrame": 264,
+        "actualDirectionChangeFrame": 275,
+        "actuallyPaintedCaps": [
+          0.9854,
+          0.6118,
+          0.1106
+        ],
+        "maxAlphasDuringReverse": [
+          0.9854,
+          0.6118,
+          0.1106
+        ],
+        "returnedHero": true,
+        "note": "Normalreadingcontinuedbeforeactualdirectionchange; capscomparethatpaintedstate, nottouchstart."
+      },
+      "fullReverse": "Returnedhero",
+      "topReset": {
+        "phase": "hero",
+        "cut": "original",
+        "foreground": 1,
+        "nativePaused": false,
+        "nativeRate": 1
+      },
+      "replay": "question/emphasis1",
+      "errors": []
+    },
+    "webkit": {
+      "viewport": [
+        393,
+        724
+      ],
+      "locale": "es",
+      "actualVideoFrameAtQuestion": 299,
+      "endpoint": "samevideo;held/PNGopacity0",
+      "questionAndEvidenceBottomMarginPx": 14,
+      "cameraRate": 1,
+      "lightRate": 1.2,
+      "errors": []
+    }
+  },
+  "coverage": {
+    "retainedBrowserPaints": 1501,
+    "everyRetainedConsecutivePairAudited": 1498,
+    "visibleCameraRows": 882,
+    "sourceCameraMismatches": 0,
+    "freshNativeGateCoverage": [
+      0,
+      1,
+      2
+    ],
+    "gateDetails": "Gate0capturednormalflows;gate1fault/reverse/replay;controlledgate2leanandWebKit. Sourcegatebanks15approach/gateassetsunchangedL1.",
+    "independentSourceSecondDecode": {
+      "approachFrames": 300,
+      "lightFrames": 148,
+      "consecutiveApproachPairs": 299,
+      "consecutiveLightPairs": 147,
+      "resolution": [
+        640,
+        360
+      ],
+      "path": "/tmp/eva96-L2-all448-source-pairs.json"
+    }
+  },
+  "artifacts": {
+    "captures": [
+      "/tmp/eva96-L2-desktop-desktop-capture",
+      "/tmp/eva96-L2-fallback393-es-warm-capture",
+      "/tmp/eva96-L2-owner393-warm-capture"
+    ],
+    "eofSummary": "/tmp/eva96-L2-eof-summary.json",
+    "allRetainedSummary": "/tmp/eva96-L2-rendered-summary.json",
+    "pace": "/tmp/eva96-L2-actual-pace.json",
+    "sourceEveryPair": "/tmp/eva96-L2-all448-source-pairs.json",
+    "leanControl": "/tmp/eva96-L2-lean-mobile/summary.json",
+    "primer": "/tmp/eva96-L2-primer-{393,1366}/",
+    "faultReset": "/tmp/eva96-L2-fault-reset-warm/trace.json",
+    "neverReadReverse": "/tmp/eva96-L2-neverread-warm/trace.json",
+    "partialReadReverse": "/tmp/eva96-L2-partialread-warm/trace.json",
+    "webkit": "/tmp/eva96-L2-webkit-warm-es/trace.json",
+    "independentUXInkProof": "/tmp/ev83opt/v96/L2-responsive/ink-actual.json"
+  },
+  "remainingLimits": [
+    "Initialpreroll0canremain50ms; occasionalnative33msdwell/frameskip remains. No universal60fpsclaim.",
+    "CDPscreencast coalesces frames;1501retainedpaints/1498pairs do not constituteeveryphysicaldisplayrefresh. rAF/rVFCsourceIDs canlead/lagpixelsbyone refresh.",
+    "Source448frame audit isa secondindependentdecodeat640360; fullrasterphotometry/tag/hash evidenceishelperaudit. Natural anatomicalgait/bob remains; straightneutralcameraisnotanatomicalheadpinning.",
+    "Recordednativeclock fit.9938\u2013.9970\u00d7 versus no-capture.99987\u00d7; capturedlightingfit1.1817\u20131.2010\u00d7 withrate1.2preserved. Theseareengine/recordingobservations, notphysicalphonebenchmarks.",
+    "Evidence intentionallyremainsbacklit/darkerthanquestion; warmface/neck exposureissourceauthored. Newframingandcontrastarenotowneracceptance.",
+    "InstalledLinuxWebKit is anengineproxy; knowncodec/video-canvascolorartifactprecludesphysicaliPhonecoloracceptance.",
+    "Responsive200%/320/375/720/721andactualdesktopinkablationaredifferentindependentUXjudgeartifacts; notclaimedasourfreshbrowsermatrix.",
+    "No productsourceedits/publicationbythisjudge. Loop2passesobservedmaterialscope; no thirdloopinitiated."
+  ]
+}

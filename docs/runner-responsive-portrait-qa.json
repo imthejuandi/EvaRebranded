@@ -1,0 +1,129 @@
+{
+  "status": "PASS within the recorded scope; not a universal device/perfect-frame guarantee",
+  "date": "2026-12-03",
+  "scope": "Existing opening runner only: responsive profile framing, gentler continuous zoom, natural pause and rounded visible backlight. No marketing/medical/translation/product-data changes.",
+  "owner_request": "Show the silhouette on every device; soften blur-to-clear zoom and video-to-picture freeze; two independent judges, at most three correction loops.",
+  "review_loops": {
+    "completed": 2,
+    "maximum": 3,
+    "limit_reached": false,
+    "loop1": "Both independent reviewers FIX: cropped/dim profile improved, but healthy EOF could promote lower-resolution atlas, startup had real compositor holds, hair gain doubled the rim and light was cut at a straight desktop edge.",
+    "loop2": "Both independent reviewers PASS. All material findings addressed on the same final source.",
+    "last_feedback": "No observed material transition blocker in tested cases. Remaining qualification: initial preroll0 up to50ms, occasional33ms native pose dwell; physical iPhone/color not verified.",
+    "reviewers": [
+      "Independent engineering/pixel/presented-frame reviewer",
+      "Independent UX/responsive/photographic-motion reviewer"
+    ]
+  },
+  "implementation": {
+    "camera": "Wide1920×1080 plane on phones and desktop; protected crown/ponytail/nose/neck fit above/beside independent copy. One inverse-source straight anchor/scale path, proportional enlargement and350ms pickup/arrival ramps; actual presentedF255 starts words, same B through question/evidence.",
+    "gait": "Existing unpaced300frames/60Hz/5s shot at1×, native stride gates3/111/207; lighting remains1.2×. Original24fps source was interpolated, not newly captured at60fps.",
+    "pause": "Pause on actual final nativeF299 callback; allow queued final callback after healthy endedF298. Keep the actual paused movie or actual sampledF299 surface. PNG/captured plate reserved for failure.",
+    "tail": "Bounded last0.6s high-frequency normalization: sigma≤~.737rawpx reduces inheritedF290→295 sharpness rise52.4%→11.85%, with source pose/time unchanged.",
+    "lighting": "Original photographic subject exposure only, broad skin/neck/shirt preserved. Exclude hair/ponytail/cool rim from gain. Background ellipse470/530,radii470/530 and narrow physical source-border blend reach stage ink without a rectangle. No second portrait pasted into face.",
+    "text": "Phone question/evidence remain14px from stage bottom with safe-area allowance; compact and200% text keep a scrollable evidence block. Desktop gap and broad copy-only fade preserve face pixels.",
+    "startup": "Prime the camera composite before ownership and defer secondary HD decoder work to reading holds. Measured improvement is verified; hidden-canvas GPU residency itself is NOT VERIFIED."
+  },
+  "checks": {
+    "logic_tests": {
+      "passed": 37,
+      "command": "node --test scripts/test-runner-*.mjs"
+    },
+    "typescript": "PASS both checkouts",
+    "production_builds": "PASS both checkouts; source and23 media+dist hashes matched before publication",
+    "independent_source_audit": {
+      "decoded_frames": 448,
+      "approach_frames": 300,
+      "light_frames": 148,
+      "adjacent_pairs": 446,
+      "analysis_dimensions": "640×360 second decode; separate HD metadata/endpoint/photometry audits retained in media records",
+      "artifact": "browser-qa-runner-responsive/all448-source-pairs.json"
+    },
+    "rendered_L2": {
+      "retained_images": 1501,
+      "consecutive_pairs": 1498,
+      "visible_camera_rows": 882,
+      "clock_mismatches": 0,
+      "independent_optical_pairs_tracked": 661,
+      "actual_native_rate_measured": 0.99987
+    },
+    "startup_control": "Controlled393×724 gate2, no screencast: maxrAF16.8ms/no early longtasks; L1 control150ms. Initialpreroll0 could hold50ms, occasional33ms native dwell remains.",
+    "endpoint_pixels": "Native phone/desktop and forced fallback retainF299; final consecutive PNG face RGBMAE0, no healthy atlas promotion. Primer normal/hidden/restored same paused hero RGBdifference0 at393/1366.",
+    "responsive": "320,375,390,393,720,721,1366 viewport cases across both review rounds; ES320 simulated200% remains reachable to footer. L2 actual word contrast≥11.85:1. Copy ink leaves274,569 upper profile pixels including6,145 nose pixels exactly unchanged at721/1366.",
+    "regressions": "F104actual350ms pause with drifting getter stays at104 until matching atlas handoff114.8ms; never-readF200reverse allalphas0; partialreadcaps; reverse-to-hero; light; instanttopreset/replay; installedLinuxWebKit pass.",
+    "lenses": {
+      "UX_motion_engineering": "PASS two independent reviewers",
+      "rendered_typography_spacing_contrast": "PASS current EN/ES phone/desktop, established EVA/Impeccable context; no claim of rerunning unavailable Impeccable engine",
+      "medical_marketing_copy_explanation_EN_ES_translation": "NOT APPLICABLE: exact wording, data, sources and lower-page content unchanged"
+    }
+  },
+  "publication": {
+    "date": "2026-12-03",
+    "github_ui_commit": "5e0c6f2dfc9ebf1ca4571b36ed1eb6f7af46eeef",
+    "sites_ui_commit": "6fccacb5c3a37479d05d50a75f923af2a038905c",
+    "sites_saved_version": {
+      "id": "appgprj_6ae2409926cc819180f1453af398551d~appgver_f12c7a5fa3188191a6648d906dd5983c",
+      "project_id": "appgprj_6ae2409926cc819180f1453af398551d",
+      "version_number": 96,
+      "source": {
+        "commit_sha": "6fccacb5c3a37479d05d50a75f923af2a038905c"
+      },
+      "archive_storage": {
+        "archive_format": "tar",
+        "sediment_file_id": "file_00000000db888210841020e035a74457",
+        "content_hash": "sha256:25c69f54e62b09e90f4a7bf82339a9af12d4bae2d0974ea227a56b3cec17176f",
+        "size_bytes": 252088320,
+        "file_count": 921
+      },
+      "screenshot_url": null,
+      "deployment_id": null
+    },
+    "sites_deployment": {
+      "id": "appgdep_6b11aad0e29c81918f29a15a25199458",
+      "project_id": "appgprj_6ae2409926cc819180f1453af398551d",
+      "title": "EVA Content Review",
+      "version_id": "appgprj_6ae2409926cc819180f1453af398551d~appgver_f12c7a5fa3188191a6648d906dd5983c",
+      "type": "publish",
+      "status": "succeeded",
+      "url": "https://eva-content-review.jdlagop.chatgpt.site",
+      "has_mcp": false,
+      "screenshot_asset_pointer": null,
+      "provider_deployment_id": "site---6ae2409926cc819180f1453af398551d",
+      "failure_message": null,
+      "env_set_revision": 0,
+      "updated_at": "2026-12-03T17:49:22.276480+00:00"
+    },
+    "vercel_receipt": "/tmp/eva96-vercel-release.json",
+    "sites_timeout": "Initial deploy_site_version call timed out; reconciled saved version deployment_id and polled that same deployment to succeeded. No duplicate publish.",
+    "vercel": {
+      "previewId": "dpl_Fc8CixxtDHuRPqLSCWGFGM99u5ng",
+      "productionId": "dpl_DF7cBeeJmibRAmX7jJrumuPWWTKE",
+      "projectId": "prj_Xc9yLo3ArIN3QQxQwezjj0VNZWLQ",
+      "name": "eva-rebranded",
+      "teamId": "team_6qIdH7ORoJh8amU5IAGoSY0X",
+      "sha": "5e0c6f2dfc9ebf1ca4571b36ed1eb6f7af46eeef",
+      "repo": "imthejuandi/EvaRebranded",
+      "url": "https://eva-rebranded-3wa1l4cbh-juanlago96-1445s-projects.vercel.app",
+      "target": "production",
+      "state": "READY",
+      "createCount": 1,
+      "alias": "eva-rebranded.vercel.app",
+      "aliasVerified": true,
+      "aliasDeploymentId": "dpl_DF7cBeeJmibRAmX7jJrumuPWWTKE"
+    }
+  },
+  "live": {
+    "both_hosts": "PASS EN/ES HTML shell and all23 media hashes; native JS/CSS exact local build; Vercel rebuilt JS linked200 plus exact source SHA receipt. Both CSS hashes verified.",
+    "spanish": "Both public hosts390×844→Q/E→320×568→returnedQ:14px bottom, no overflow/pageerrors,1× approach/1.2× light.",
+    "english": "Vercel393×724 fullflow→E→topreset→replayQ, same nativeF299, screenshots byte-identical.",
+    "network": "Runner resources200/206. A generic console404 was identified as unchangedmissing/favicon.ico, absent from the95source too; no animation resource or page-script failure.",
+    "proof": "browser-qa-runner-responsive/live-integrity.json"
+  },
+  "limits": [
+    "Browser viewport simulations and installedLinuxWebKit are not physicaliPhone/Safari color testing.",
+    "Screencast can drop/coalesce paints; every retained image was analyzed, not every physical screen scanout.",
+    "No100%/99%universal-device or perfectlyflat60Hz guarantee. Initial50ms preroll and occasional33msnative dwell remain recorded.",
+    "Natural gait/head motion and intentional photographic backlighting remain; neutral camera straightness does not pin every anatomical point."
+  ],
+  "preserved": "Blurred native source/hair cleanup; no rightward exit; biometric/hero outro before zoom; no preword body scrim; same Q/E pose; reverse/readcaps/topjump/replay; lower landing/Alex9/range/kit/pricing/data/EN-EScopy. evahealth.es/customer services/GitHubmain unchanged."
+}

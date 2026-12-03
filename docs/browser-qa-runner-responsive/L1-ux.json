@@ -1,0 +1,166 @@
+{
+  "verdict": "FIX",
+  "scope": "Rendered UX and responsive composition, formal loop 1",
+  "passing": [
+    "Full protected crown, ponytail, face and neck fit the new camera endpoint.",
+    "Initial photographed magnification in 0.5s is approximately +8% at 393, +10% at 390, +16.5% at desktop.",
+    "Phone and 720px copy respects the 14px bottom inset; 721px is beside the photograph.",
+    "Spanish 320px 200% font case scrolls all 630px to the footer with no horizontal clip."
+  ],
+  "revise": [
+    "The side-copy backdrop produces a long, straight vertical cutoff on the desktop evidence halo.",
+    "The interior gain produces a second cool rim just inside the photographed crown/ponytail outline.",
+    "Other judge found separate real EOF surface change and an early 200ms preroll dwell."
+  ],
+  "checks": [
+    {
+      "tag": "es-320x568-e",
+      "textSample": 48,
+      "lowestRatio": 11.85,
+      "failedWords": [],
+      "failedCount": 0,
+      "faceLuma": {
+        "cheek": 30.1,
+        "neck": 28.9,
+        "brow": 37.4,
+        "eye": 40.9
+      },
+      "boxTop": 255.6875,
+      "vp": [
+        320,
+        568
+      ],
+      "bodyBottom": 554,
+      "scroll": [
+        0,
+        298,
+        298,
+        280,
+        280
+      ],
+      "errors": [],
+      "neckClearance": 56.4
+    },
+    {
+      "tag": "es-320x568-e-font200",
+      "textSample": 20,
+      "lowestRatio": 13.76,
+      "failedWords": [],
+      "failedCount": 0,
+      "faceLuma": {
+        "cheek": 30.8,
+        "neck": 28.9,
+        "brow": 39.9,
+        "eye": 39.7
+      },
+      "boxTop": 200,
+      "vp": [
+        320,
+        568
+      ],
+      "bodyBottom": 554,
+      "scroll": [
+        0,
+        984,
+        354,
+        280,
+        280
+      ],
+      "errors": [],
+      "neckClearance": 50.9
+    },
+    {
+      "tag": "es-720x844-e",
+      "textSample": 54,
+      "lowestRatio": 11.85,
+      "failedWords": [],
+      "failedCount": 0,
+      "faceLuma": {
+        "cheek": 30.6,
+        "neck": 28.9,
+        "brow": 39.8,
+        "eye": 41.4
+      },
+      "boxTop": 430.171875,
+      "vp": [
+        720,
+        844
+      ],
+      "bodyBottom": 830,
+      "scroll": [
+        0,
+        400,
+        400,
+        636,
+        636
+      ],
+      "errors": [],
+      "neckClearance": 83.7
+    },
+    {
+      "tag": "en-721x844-e",
+      "textSample": 47,
+      "lowestRatio": 11.85,
+      "failedWords": [],
+      "failedCount": 0,
+      "faceLuma": {
+        "cheek": 30.8,
+        "neck": 28.9,
+        "brow": 39.9,
+        "eye": 41.5
+      },
+      "boxTop": 242.21875,
+      "vp": [
+        721,
+        844
+      ],
+      "bodyBottom": 601.765625,
+      "scroll": [
+        0,
+        360,
+        360,
+        311,
+        311
+      ],
+      "errors": [],
+      "neckClearance": -329.7
+    },
+    {
+      "tag": "en-375x667-e",
+      "textSample": 47,
+      "lowestRatio": 11.85,
+      "failedWords": [],
+      "failedCount": 0,
+      "faceLuma": {
+        "cheek": 30.6,
+        "neck": 28.9,
+        "brow": 38.5,
+        "eye": 40.9
+      },
+      "boxTop": 335.59375,
+      "vp": [
+        375,
+        667
+      ],
+      "bodyBottom": 653,
+      "scroll": [
+        0,
+        317,
+        317,
+        330,
+        330
+      ],
+      "errors": [],
+      "neckClearance": 74.0
+    }
+  ],
+  "artifacts": [
+    "/tmp/ev83opt/v96/L1-compact-review.jpg",
+    "/tmp/ev83opt/v96/L1-desktop-actual.jpg",
+    "/tmp/ev83opt/v96/L1-owner393-e-top.jpg",
+    "/tmp/ev83opt/v96/detail-lights.jpg",
+    "/tmp/ev83opt/v96/L1-responsive/summary.json",
+    "/tmp/ev83opt/v96/L1-responsive/judgment.json"
+  ],
+  "limits": "Headless browser and CSS font-size stress. Physical phone hardware and real OS text-size rendering not measured."
+}
