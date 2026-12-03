@@ -31,6 +31,8 @@ test('a loading boundary retains the displayed sheet until a new frame is actual
     const displayed = await worker.finish('01');
     assert.equal(sampler.render(57 / 274, false), 'ready');
     assert.equal(sampler.render(61 / 274, false), 'loading');
+    assert.equal(requests.filter(request => request.path.endsWith('/03.webp')).length, 0,
+      'An unready target must not repeatedly prefetch beyond its own sheet.');
     assert.ok(displayed.every(frame => !frame.closed), 'A pending new sheet cannot dispose the visible sheet.');
     assert.equal(sampler.render(58 / 274, false), 'ready');
     assert.equal(requests.filter(request => request.path.endsWith('/01.webp')).length, 1, 'Frame58 must reuse its prepared sheet.');
@@ -38,6 +40,8 @@ test('a loading boundary retains the displayed sheet until a new frame is actual
     assert.ok(displayed.every(frame => !frame.closed));
     await worker.finish('02');
     assert.equal(sampler.render(60 / 274, false), 'ready');
+    assert.equal(requests.filter(request => request.path.endsWith('/03.webp')).length, 1,
+      'The next sheet is prefetched once the target is actually displayed.');
     assert.ok(displayed.every(frame => frame.closed), 'The old sheet is released after the next sheet is displayed.');
     assert.ok(entry.every(frame => !frame.closed), 'The initial entry remains prepared for a top reset.');
     assert.equal(requests.filter(request => request.path.endsWith('/02.webp')).length, 1);
