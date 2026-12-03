@@ -58,7 +58,8 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
   const [returnFormat,setReturnFormat] = useState<string|null>(null);
   const approachPath=mode!=='scroll'?file(mode==='trigger'?'approach-paced-60':'approach','mp4'):undefined;
   const lightPath=mode==='legacy'?file('light','mp4'):undefined;
-  const returnPath=(name:string)=>mode==='trigger'&&returnFormat===format?file(name,'mp4'):undefined;
+  const returnPath=(name:string)=>mode==='trigger'&&returnFormat===format
+    ? file(format==='mobile'&&name.startsWith('light-')?name+'-rounded':name,'mp4') : undefined;
   const mobileTrigger = mode === 'trigger' && format === 'mobile';
   // A whole-file 200 response to a byte-range probe delays the first frame on
   // the review host. Let mobile's native player stream its forward-only shot.
@@ -990,7 +991,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
       {mode==='trigger' && <div className="runner-light-decoders" aria-hidden="true">
         <video ref={forwardLight} data-light-track="forward" src={returnPath('light-60')} preload="auto" muted playsInline disablePictureInPicture disableRemotePlayback/>
         <video ref={reverseLight} data-light-track="reverse" src={returnPath('light-reverse-60')} preload="auto" muted playsInline disablePictureInPicture disableRemotePlayback/>
-        <img ref={litEndpoint} alt="" src={returnFormat===format?file('backlight-60','png'):undefined}/>
+        <img ref={litEndpoint} alt="" src={returnFormat===format?file(mobileTrigger?'backlight-60-rounded':'backlight-60','png'):undefined}/>
       </div>}
       {mode!=='trigger' && <div className="runner-arc-backlight">
         <img alt="" src={file('portrait')}/>
