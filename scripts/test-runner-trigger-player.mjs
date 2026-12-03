@@ -5,7 +5,7 @@ import {createRunnerTriggerPlayer} from '../components/story/runner-trigger-play
 const duration = 148 * 1000 / 60;
 const closeTo = (actual, expected) => assert.ok(Math.abs(actual - expected) < 1e-7, `${actual} should equal ${expected}`);
 
-function fixture({withReturn = false} = {}) {
+function fixture({withReturn = false, frameFallback, onFramesUnavailable} = {}) {
   const originals = [globalThis.document, globalThis.requestAnimationFrame, globalThis.cancelAnimationFrame];
   const doc = Object.assign(new EventTarget(), {hidden: false});
   const pending = new Map();
@@ -29,7 +29,7 @@ function fixture({withReturn = false} = {}) {
   const approach = new Video();
   const reverseApproach = withReturn ? new Video() : undefined;
   const states = [];
-  const player = createRunnerTriggerPlayer(approach, state => states.push(state), {reverseApproach});
+  const player = createRunnerTriggerPlayer(approach, state => states.push(state), {reverseApproach, frameFallback, onFramesUnavailable});
   return {
     approach, reverseApproach, player, pending, states,
     state: () => states.at(-1),
@@ -155,5 +155,70 @@ test('a fling during the approach cannot queue the aperture and the return keeps
     f.reverseApproach.dispatchEvent(new Event('ended'));
     assert.deepEqual(f.state(), {phase: 'hero', progress: 0});
     assert.equal(f.reverseApproach.paused, true);
+  } finally {f.close();}
+});
+
+
+test('missing mobile media plays actual frames, holds a late sheet, and reverses at the displayed pose', () => {
+  let decoded = true;
+  const draws = [];
+  const f = fixture({withReturn: true, frameFallback(progress, reverse) {
+    if (!decoded) return 'loading';
+    draws.push({progress, reverse});
+    return 'ready';
+  }});
+  try {
+    f.approach.readyState = f.reverseApproach.readyState = 0;
+    f.player.update(1, true);
+    f.frame();
+    for (let i = 0; i < 16; i++) f.frame();
+    const held = f.state();
+    assert.equal(held.sampled, true);
+    assert.ok(held.progress > .04 && held.progress < .08);
+    decoded = false;
+    for (let i = 0; i < 60; i++) f.frame();
+    assert.deepEqual(f.state(), held);
+    decoded = true;
+    f.frame();
+    assert.ok(f.state().progress > held.progress && f.state().progress < held.progress + .005);
+    const last = f.state().progress;
+    f.player.update(0, true);
+    closeTo(f.state().progress, last);
+    assert.equal(f.state().direction, 'reverse');
+    for (let i = 0; i < 30; i++) f.frame();
+    assert.equal(f.state().phase, 'hero');
+    assert.ok(draws.some(x => x.reverse));
+  } finally {f.close();}
+});
+
+test('a rejected inline play uses the mobile camera sequence and never jumps to the portrait', async () => {
+  const f = fixture({frameFallback: () => 'ready'});
+  try {
+    f.approach.play = () => Promise.reject(new DOMException('Blocked', 'NotAllowedError'));
+    f.player.update(1, true);
+    f.frame();
+    await Promise.resolve();
+    for (let i = 0; i < 90; i++) f.frame();
+    assert.equal(f.state().phase, 'approach');
+    assert.equal(f.state().sampled, true);
+    assert.ok(f.state().progress > .30 && f.state().progress < .34);
+    for (let i = 0; i < 190; i++) f.frame();
+    assert.equal(f.state().phase, 'question');
+  } finally {f.close();}
+});
+
+test('when both moving sources fail, the player allows a transfer through ink before the static question', () => {
+  let fades = 0;
+  const f = fixture({frameFallback: () => 'unavailable', onFramesUnavailable: () => fades++});
+  try {
+    f.approach.readyState = 0;
+    f.player.update(1, true);
+    f.frame();
+    f.frame(100);
+    assert.equal(f.state().phase, 'approach');
+    f.frame(90);
+    f.frame(90);
+    assert.equal(f.state().phase, 'question');
+    assert.equal(fades, 1);
   } finally {f.close();}
 });

@@ -1,4 +1,4 @@
-// Usage: node scripts/browser-qa/runner-aperture.cjs http://127.0.0.1:4296
+// Usage: node scripts/browser-qa/runner-aperture.cjs http://127.0.0.1:4297
 // Step the application's own animation callbacks at every 60 fps frame after the
 // native approach finishes. The initial and final inputs use ordinary browser time.
 const assert = require('node:assert/strict');
@@ -57,11 +57,11 @@ function installFrameClock() {
         arc.querySelector('.runner-arc-settle');
       const source = getComputedStyle(photo);
       const rect = el => { const r = el.getBoundingClientRect(); return [r.x, r.y, r.width, r.height]; };
+      const stop = name => Number.parseFloat(style.getPropertyValue(name).trim() || '100');
       return {
         beat: arc.dataset.arcBeat, ready: document.querySelector('[data-motion-step]').dataset.ready === 'true',
-        end: Number.parseFloat(style.getPropertyValue('--arc-aperture-end')),
-        solid: Number.parseFloat(style.getPropertyValue('--arc-aperture-solid')),
-        mask: style.maskImage, scroll: scrollY, plane: rect(visual),
+        end: stop('--arc-aperture-end'), solid: stop('--arc-aperture-solid'),
+        mask: style.maskImage, scroll: scrollY, plane: rect(visual), copyLeft: rect(arc.querySelector('.runner-arc-copy'))[0],
         portrait: [photo.tagName, photo.className, source.objectFit, source.objectPosition, source.opacity,
           source.zIndex, source.transform, ...rect(photo)],
       };
@@ -104,25 +104,49 @@ async function check(browser, locale, width, height, mobile) {
     await finish('question');
     await page.waitForTimeout(420);
     const start = await page.evaluate(() => runnerQA.measure());
-    const clip = {x: 13, y: start.scroll + Math.floor(start.plane[3] * .20),
-      width: Math.floor(width * .48), height: Math.ceil(start.plane[3] * .12), scale: 1};
-    async function facePixels() {
+    // The desktop portrait must stay identically lit from crown to lower torso.
+    // End exactly at the text column so its intentional fades do not enter this comparison.
+    const clip = mobile
+      ? {x: 13, y: start.scroll + Math.floor(start.plane[3] * .20),
+        width: Math.floor(width * .48), height: Math.ceil(start.plane[3] * .12), scale: 1}
+      : {x: start.plane[0], y: start.scroll + start.plane[1],
+        width: Math.floor(start.copyLeft - start.plane[0]), height: Math.floor(start.plane[3]), scale: 1};
+    if (!mobile) assert.ok(clip.width >= width * .45 && clip.height === height, 'The full desktop portrait must be sampled.');
+    async function portraitPixels() {
       const {data} = await cdp.send('Page.captureScreenshot', {format: 'png', fromSurface: true, clip});
       const image = Buffer.from(data, 'base64');
-      assert.ok(image.length > 3000, 'The face sample contains no detail.');
+      assert.ok(image.length > 3000, 'The portrait sample contains no detail.');
       return createHash('sha256').update(image).digest('hex');
     }
-    const reference = await facePixels();
-    assert.ok(start.end === 100 && start.portrait[4] === '1' && start.mask.includes('gradient'));
+    function checkMask(current) {
+      if (mobile) {
+        assert.ok(current.mask.includes('linear-gradient'), 'The mobile portrait lost its gradient.');
+        const stops = [...current.mask.matchAll(/([\d.]+)%/g)].map(match => Number(match[1]));
+        assert.equal(stops.length, 2);
+        assert.ok(Math.abs(stops[0] - current.solid) < .001 && Math.abs(stops[1] - current.end) < .001,
+          'The painted mobile gradient must follow both authored stops.');
+      } else {
+        assert.equal(current.mask, 'none', 'The desktop portrait received a mask.');
+        assert.deepEqual([current.solid, current.end], [100, 100], 'The desktop aperture must stay fully open.');
+      }
+    }
+    const reference = await portraitPixels();
+    assert.equal(start.end, 100);
+    assert.equal(start.portrait[4], '1');
+    checkMask(start);
     await page.evaluate(() => runnerQA.freeze());
     const results = [];
+    const mobileStops = [];
 
     async function samplePass(target, direction, initial) {
       await gesture(130 * direction);
       await page.waitForTimeout(60); // The native wheel event arrives asynchronously.
       let previous = initial, moved = false, peak = 0;
+      const stops = [];
       for (let frame = 1; frame <= 240; frame++) {
         const current = await page.evaluate(() => { runnerQA.step(); return runnerQA.measure(); });
+        checkMask(current);
+        if (mobile) stops.push([current.end, current.solid]);
         const edge = (previous.end - current.end) * direction;
         const feather = (previous.solid - current.solid) * direction;
         assert.ok(edge >= -.001 && feather >= -.001, 'The aperture changed direction.');
@@ -130,12 +154,16 @@ async function check(browser, locale, width, height, mobile) {
         assert.deepEqual(current.plane, start.plane, 'The portrait plane shifted.');
         assert.deepEqual(current.portrait, start.portrait, 'The frozen portrait changed.');
         assert.equal(current.scroll, start.scroll, 'The page moved before the shot finished.');
-        assert.equal(await facePixels(), reference, 'Pixels changed inside the unobscured runner silhouette.');
+        assert.equal(await portraitPixels(), reference, 'The lighting or image changed inside the sampled portrait.');
         peak = Math.max(peak, edge);
         if (current.beat === 'backlight' || !current.ready) moved = true;
         if (moved && current.beat === target && current.ready) {
           assert.ok(frame >= 148, 'The shot finished before its 148 authored frames.');
-          assert.ok((initial.end - current.end) * direction > 4, 'The aperture did not travel.');
+          if (mobile) {
+            assert.ok((initial.end - current.end) * direction > 4, 'The mobile aperture did not travel.');
+            // Discard only the held endpoints. Every intermediate frame must recur in reverse order.
+            mobileStops.push(stops.filter(([end]) => end !== initial.end && end !== current.end));
+          }
           results.push({target, frames: frame, from: initial.end, to: current.end,
             maxEdgeStepPercent: Number(peak.toFixed(4))});
           return current;
@@ -151,6 +179,10 @@ async function check(browser, locale, width, height, mobile) {
     const returned = await samplePass('question', -1, evidence);
     assert.equal(returned.end, start.end);
     assert.equal(returned.solid, start.solid);
+    if (mobile) {
+      assert.deepEqual(mobileStops[0], mobileStops[1].reverse(), 'The reverse must retrace every mobile gradient frame at the same speed.');
+      assert.ok(Math.abs(results[0].frames - results[1].frames) <= 2, 'Directional timing diverged at a held endpoint.');
+    }
 
     await separateGesture();
     await page.evaluate(() => runnerQA.resume());
@@ -161,7 +193,8 @@ async function check(browser, locale, width, height, mobile) {
     await page.waitForFunction(() => document.querySelector('.report-understanding')?.getBoundingClientRect().top < innerHeight * .85,
       null, {timeout: 4000});
     assert.deepEqual(errors, []);
-    console.log(JSON.stringify({locale, width, height, plane: start.plane, results, exitScroll: await page.evaluate(() => scrollY)}));
+    console.log(JSON.stringify({locale, width, height, plane: start.plane, sampledPixels: [clip.width, clip.height],
+      matchedMobileStops: mobileStops[0]?.length, results, exitScroll: await page.evaluate(() => scrollY)}));
   } finally { await page.close(); }
 }
 
