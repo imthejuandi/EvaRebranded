@@ -1,0 +1,142 @@
+[
+  {
+    "format": "mobile",
+    "observedRafStates": 210,
+    "observedUniqueCameraFrames": 103,
+    "initialFrame": 2,
+    "initialHeadCssPx": [
+      216.6669898456894,
+      236.03078158851713
+    ],
+    "finalHeadCssPx": [
+      139.672131147541,
+      243.2116898148148
+    ],
+    "maxHeadDistanceFromStraightABLineCssPx": 86.96141711438105,
+    "maxDistanceFromConstantTimedABPointCssPx": 87.11353711732963,
+    "maxScaleDistanceFromLinearGrowth": 0.1280962272823658,
+    "initialCompositeScaleRelativeToFinal": 0.19859385862383613,
+    "finalToInitialHeadMagnification": 5.035402438572566,
+    "initialProjectionHeightCssPx": 700.055419921875,
+    "finalProjectionHeightCssPx": 622.4375,
+    "projectionHeightChangePercent": -11.08739647077327,
+    "growthWindows": [
+      {
+        "frames": [
+          2,
+          60
+        ],
+        "growthPerSecond": 0.19512784428794486,
+        "magnificationRatio": 1.9497956488622281
+      },
+      {
+        "frames": [
+          60,
+          120
+        ],
+        "growthPerSecond": 0.1581900022778785,
+        "magnificationRatio": 1.4085301573488707
+      },
+      {
+        "frames": [
+          120,
+          180
+        ],
+        "growthPerSecond": 0.2403208454443685,
+        "magnificationRatio": 1.4406262661326168
+      },
+      {
+        "frames": [
+          180,
+          240
+        ],
+        "growthPerSecond": 0.2139247145055494,
+        "magnificationRatio": 1.2722629660373554
+      },
+      {
+        "frames": [
+          240,
+          274
+        ],
+        "growthPerSecond": 0.0006123464765072542,
+        "magnificationRatio": 1.0003471167849403
+      }
+    ],
+    "qualification": [
+      "Source anchor tracks an anatomical face patch and includes gait/rotation, not pure camera movement.",
+      "Mobile crop uses encodedF/60 as verified from master-runner.py.",
+      "Earlyrelease0..8uses C1 replacement pixels; sourceface records there approximate the underlying rawcamera, so interpret earlyendpoint fit cautiously.",
+      "Every actualrAF state is retained; missing sourceIDs in the chart are interpolation, not claimed physicalpaint observations."
+    ]
+  },
+  {
+    "format": "desktop",
+    "observedRafStates": 346,
+    "observedUniqueCameraFrames": 201,
+    "initialFrame": 2,
+    "initialHeadCssPx": [
+      707.5427769661915,
+      203.3931875467059
+    ],
+    "finalHeadCssPx": [
+      479.11111111111114,
+      328.22222222222223
+    ],
+    "maxHeadDistanceFromStraightABLineCssPx": 58.500736949317485,
+    "maxDistanceFromConstantTimedABPointCssPx": 77.37172869133524,
+    "maxScaleDistanceFromLinearGrowth": 0.13379576909675406,
+    "initialCompositeScaleRelativeToFinal": 0.17147195330894152,
+    "finalToInitialHeadMagnification": 5.831857517819821,
+    "initialProjectionHeightCssPx": 815.7239990234375,
+    "finalProjectionHeightCssPx": 840.0,
+    "projectionHeightChangePercent": 2.9760067137444945,
+    "growthWindows": [
+      {
+        "frames": [
+          2,
+          60
+        ],
+        "growthPerSecond": 0.18455976805107738,
+        "magnificationRatio": 2.0404487284358996
+      },
+      {
+        "frames": [
+          60,
+          120
+        ],
+        "growthPerSecond": 0.17906082907503396,
+        "magnificationRatio": 1.5117782317366824
+      },
+      {
+        "frames": [
+          120,
+          180
+        ],
+        "growthPerSecond": 0.256086333073531,
+        "magnificationRatio": 1.4841495497360429
+      },
+      {
+        "frames": [
+          180,
+          240
+        ],
+        "growthPerSecond": 0.21472675995604262,
+        "magnificationRatio": 1.2735279037598435
+      },
+      {
+        "frames": [
+          240,
+          274
+        ],
+        "growthPerSecond": 0.0004347331830754348,
+        "magnificationRatio": 1.0002464095064298
+      }
+    ],
+    "qualification": [
+      "Source anchor tracks an anatomical face patch and includes gait/rotation, not pure camera movement.",
+      "Mobile crop uses encodedF/60 as verified from master-runner.py.",
+      "Earlyrelease0..8uses C1 replacement pixels; sourceface records there approximate the underlying rawcamera, so interpret earlyendpoint fit cautiously.",
+      "Every actualrAF state is retained; missing sourceIDs in the chart are interpolation, not claimed physicalpaint observations."
+    ]
+  }
+]

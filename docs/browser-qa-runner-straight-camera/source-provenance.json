@@ -1,0 +1,67 @@
+{
+  "kind": "source_motion_provenance",
+  "current_master": {
+    "file": "/workspace/eva81-github-review/public/art/runner-scroll/approach-paced-60-desktop.mp4",
+    "frames": 275,
+    "fps": 60,
+    "duration": 4.583333,
+    "source": "/workspace/eva-runner-v12/public/art/runner-scroll/approach-paced-desktop.mp4",
+    "generator": "/workspace/eva-runner-v12/QA/master-runner.py",
+    "procedure": "DIS bidirectional optical-flow interpolation at original VFR PTS; retains baked camera trajectory and authored slowdown"
+  },
+  "pre_retime_input": {
+    "file": "/workspace/eva-runner-v12/public/art/runner-scroll/approach-desktop.mp4",
+    "width": 1920,
+    "height": 1080,
+    "frames": 119,
+    "fps": 24,
+    "duration": 4.958333,
+    "qualification": "This precedes the 1.30 average retime only. Its original authored camera move, slowdown and hand removal are already baked. No clean earlier same-camera uncropped master or original authoring recipe found in local source inventory."
+  },
+  "authored_retime": {
+    "script": "/workspace/eva-runner-v12/scripts/retime-runner-slowdown.py",
+    "source_start_seconds": 2.7916666666666665,
+    "source_stop_seconds": 4.416666666666667,
+    "average_speed_factor": 1.3,
+    "central_speed_factor": 1.3916449086161882,
+    "saved_seconds": 0.3750000000000002,
+    "edge_fraction": 0.18,
+    "equation": "x=(T-start)/(stop-start); F(x)=e*(u^3-.5*u^4) for x<e, x-e/2 for e<=x<1-e, 1-e-e*(r^3-.5*r^4) thereafter; u=x/e, r=(1-x)/e; outputPTS=T-saved*F(x)/(1-e). Outside interval outputPTS=T or T-saved.",
+    "central_original_interval_seconds": [
+      3.0841666666666665,
+      4.1241666666666665
+    ]
+  },
+  "mobile_added_camera": {
+    "script": "/workspace/eva-runner-v12/QA/master-runner.py",
+    "output_crop": [
+      976,
+      1080
+    ],
+    "equation": "x=round(486-262*smooth((elapsed-.20)/3.60)); smooth(u)=clamp(u,0,1)^2*(3-2*clamp(u,0,1))",
+    "maximum_sideways_crop_velocity_source_px_per_second": 109.16666666666666,
+    "qualification": "A second independent eased sideways camera is added to the already moving desktop master; phone is a moving HD crop, not a pure fixed crop."
+  },
+  "native": {
+    "file": "/workspace/eva81-github-review/public/art/runner-athletic-loop.mp4",
+    "frames": 120,
+    "fps": 24,
+    "duration": 5,
+    "delivery": "/workspace/eva81-github-review/public/art/runner-athletic-60-desktop.mp4",
+    "delivery_frames": 300,
+    "delivery_fps": 60
+  },
+  "other_sources": {
+    "matched_portrait_attachment": "/workspace/attachments/ea6d5e43-0188-4e63-9f7e-deda010d89b5/EVA Runner - Matched Portrait.mp4",
+    "qualification": "1280x720, 461 frames at30fps, 15.366667s composed comparison recording; not a clean uncropped approach master."
+  },
+  "reconstruction_recommendation": "Use full desktop HD raster as the single source, separate its low-frequency global similarity camera motion from high-frequency natural head/shoulder gait, and apply one planned A-to-B similarity/crop trajectory shared by both viewport derivatives. Undo paced timing via preserved pre-retime source (or exact PTS inverse), then assess remaining source gait timing before further retime. Do not normalize gait by independently pinning head/shoulder points; that causes nonrigid body distortion. Rebuild forward/reverse, endpoint and fallback atlases from the same corrected frames only after trajectory choice.",
+  "prior_optical_entry": {
+    "script": "/workspace/eva-runner-v12/QA/grade-entry.py",
+    "entry_bridge_seconds": 0.292,
+    "focus_grade_seconds": 0.75,
+    "native_target": "Original 24fps native frame83 projected to the initial approach plane",
+    "equation": "gradedFrame + (1-smoothstep(t/.292))*advected(native83Projected-gradedFrame0)",
+    "qualification": "Residual is advected using DIS flow before fading away. Thus the first~18 delivered60fps frames include a changing local silhouette/color correction, and current C1 release adds another bounded registration overfirst8intervals. Preserved unpaced approach-desktop input predates this v12 conditioning."
+  }
+}
