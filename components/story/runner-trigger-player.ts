@@ -261,7 +261,7 @@ export function createRunnerTriggerPlayer(
       const next = Math.max(0, Math.min(1, state.progress + (reverse ? -increment : increment)));
       const currentFrame = Math.round(state.progress * 274), nextFrame = Math.round(next * 274);
       const decodedFrame = Math.round(presentedTime * 60);
-      if (enteringOnFrames && decodedFrame > Math.max(8, currentFrame) && decodedFrame <= nextFrame && !approach.seeking) {
+      if (enteringOnFrames && !fadingToStill && decodedFrame > Math.max(8, currentFrame) && decodedFrame <= nextFrame && !approach.seeking) {
         // Native may have presented one of the source frames crossed by this
         // refresh. Claim it before asking for an unready fallback sheet; it
         // advances the displayed pose without skipping ahead of the clock.

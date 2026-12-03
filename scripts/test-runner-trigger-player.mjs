@@ -375,3 +375,23 @@ test('a crossed native frame claims the bridge before a delayed next fallback ce
     assert.ok(!requested.includes(12), 'The already presented HD frame does not depend on the next atlas cell.');
   } finally {f.close();}
 });
+
+test('a committed unavailable-frame transfer finishes even when native presents a crossed frame during its fade', async () => {
+  let failed = false, fades = 0;
+  const f = fixture({clockedEntry: true, frameFallback: () => failed ? 'unavailable' : 'ready', onFramesUnavailable: () => fades++});
+  try {
+    f.player.update(1, true, {elapsedMs: 0, now: 0});
+    await Promise.resolve();
+    f.frame(10 / 72 * 1000);
+    assert.equal(Math.round(f.state().progress * 274), 10);
+    failed = true;
+    f.frame(1000 / 72);
+    assert.equal(fades, 1);
+    f.approach.present(11 / 60);
+    f.frame(1000 / 72);
+    assert.equal(f.state().sampled, true, 'A committed static transfer cannot claim a hidden HD surface mid-fade.');
+    f.frame(150);
+    assert.equal(f.state().phase, 'question');
+    assert.equal(f.approach.paused, true);
+  } finally {f.close();}
+});
