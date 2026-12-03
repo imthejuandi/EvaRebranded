@@ -5,6 +5,7 @@ import {useSiteLanguage} from '@/components/site/SiteLanguage';
 import {reportUnderstanding} from '@/lib/site-content/report-understanding';
 import {drawEntryAperture} from './runner-entry-aperture';
 import {createRunnerFocusFrames} from './runner-focus-frames';
+import {createRunnerBacklight} from './runner-backlight';
 import {signalTravelMs} from './runner-signal-clock';
 import {HERO_ENTRANCE_RATE} from '@/lib/story-scroll-timing';
 import {signalStart} from '@/lib/runner-signals';
@@ -36,6 +37,10 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
   const layer = useRef<HTMLDivElement>(null);
   const a = useRef<HTMLVideoElement>(null);
   const b = useRef<HTMLVideoElement>(null);
+  const forwardLight = useRef<HTMLVideoElement>(null);
+  const reverseLight = useRef<HTMLVideoElement>(null);
+  const litPortrait = useRef<HTMLCanvasElement>(null);
+  const litEndpoint = useRef<HTMLImageElement>(null);
   const reverseA = useRef<HTMLVideoElement>(null);
   const finalPlate = useRef<HTMLImageElement>(null);
   const entryAperture=useRef<HTMLCanvasElement>(null);
@@ -77,6 +82,9 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
     const inputSurface=root.parentElement??stage;
     const mobileFocus = mode === 'trigger' && format === 'mobile' && focusFrames.current
       ? createRunnerFocusFrames(focusFrames.current) : null;
+    const backlight = mode==='trigger' && litPortrait.current && forwardLight.current && reverseLight.current && litEndpoint.current
+      ? createRunnerBacklight(litPortrait.current,forwardLight.current,reverseLight.current,litEndpoint.current,format) : undefined;
+    let warmedBacklight=false;
     const visual = el.querySelector<HTMLElement>('.runner-arc-visual');
     let staticTransfer = false;
     let nativeFigure = stage.querySelector<HTMLElement>('[data-tracked-runner]');
@@ -651,6 +659,12 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
 
     if(mode==='trigger') {
       trigger=createRunnerTriggerPlayer(approach,state=>{
+        if (backlight && !warmedBacklight && (state.phase==='question' || (state.phase==='approach' && state.progress>.62))) {
+          warmedBacklight=true;
+          backlight.warm();
+        }
+        if (backlight && (state.phase==='question' || state.phase==='hero') &&
+          (nativeState.phase==='backlight' || nativeState.phase==='evidence')) backlight.reset();
         if(state.phase==='question'&&nativeState.phase!=='question')questionAt=performance.now();
         if(state.phase==='evidence'&&nativeState.phase!=='evidence')evidenceAt=performance.now();
         if(returningToRun&&state.phase==='hero'){
@@ -697,6 +711,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
         schedule();
       }, {
         reverseApproach:reverseA.current??undefined,
+        backlight,
         frameFallback:mobileFocus?.render,
         onFramesUnavailable:() => {
           if (!visual) return;
@@ -868,6 +883,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
       framePlayer?.dispose();
       if (mobileFocus) optics(0);
       mobileFocus?.dispose();
+      backlight?.dispose();
       if (staticTransfer && visual) visual.style.opacity = '';
       if(mode==='scroll')root.style.removeProperty('--runner-scroll-span');
       trigger?.dispose();
@@ -913,7 +929,13 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
         {mobileTrigger && <canvas hidden className="runner-arc-entry runner-arc-focus-frames" ref={focusFrames} style={{zIndex:2}}/>}
         {mode==='trigger'&&<canvas className="runner-arc-entry runner-held-approach" ref={approachHold}/>}
         <img className="runner-arc-settle" alt="" src={mode==='trigger'?file('approach-hold-60','png'):file('portrait')}/>
+        {mode==='trigger' && <canvas ref={litPortrait} hidden className="runner-arc-entry runner-arc-lit-portrait"/>}
       </div>
+      {mode==='trigger' && <div className="runner-light-decoders" aria-hidden="true">
+        <video ref={forwardLight} data-light-track="forward" src={returnPath('light-60')} preload="auto" muted playsInline disablePictureInPicture disableRemotePlayback/>
+        <video ref={reverseLight} data-light-track="reverse" src={returnPath('light-reverse-60')} preload="auto" muted playsInline disablePictureInPicture disableRemotePlayback/>
+        <img ref={litEndpoint} alt="" src={returnFormat===format?file('backlight-60','png'):undefined}/>
+      </div>}
       {mode!=='trigger' && <div className="runner-arc-backlight">
         <img alt="" src={file('portrait')}/>
         <video ref={b} data-runner-source={lightPath} src={lightSrc} preload="auto" muted playsInline disablePictureInPicture disableRemotePlayback/>

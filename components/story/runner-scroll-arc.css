@@ -162,3 +162,8 @@
 
 /* The shot controls take the masthead's place as soon as a gesture starts. */
 .hero-entrance > .masthead[data-runner-hidden]{opacity:0!important;pointer-events:none;transition:opacity 140ms ease-out}
+
+/* Both halves of the lighting shot share the registered portrait's crop and
+   foreground plane. Native decoders paint into this single visible surface. */
+.runner-arc-lit-portrait{z-index:4}
+.runner-light-decoders{position:absolute;inset:0;opacity:0;pointer-events:none}
