@@ -3,6 +3,15 @@
 import {useEffect, useRef, useState} from 'react';
 import {useSiteLanguage} from '@/components/site/SiteLanguage';
 import {reportUnderstanding} from '@/lib/site-content/report-understanding';
+import {drawEntryAperture} from './runner-entry-aperture';
+import {signalTravelMs} from './runner-signal-clock';
+import {HERO_ENTRANCE_RATE} from '@/lib/story-scroll-timing';
+import {signalStart} from '@/lib/runner-signals';
+import {pacedApproachSourceProgress} from './runner-slowdown-clock';
+import {scrollArcSample, scrollArcTrack} from './runner-scroll-clock';
+import {createRunnerVideoScrubber} from './runner-video-scrubber';
+import {createRunnerTriggerPlayer, type RunnerTriggerState} from './runner-trigger-player';
+import {useRunnerVideoSource} from './use-runner-video-source';
 import './runner-scroll-arc.css';
 
 const base = '/art/runner-scroll';
@@ -18,15 +27,32 @@ function seek(video: HTMLVideoElement, progress: number) {
   if (Math.abs(video.currentTime - target) >= 1 / 36) video.currentTime = target;
 }
 
-export function RunnerScrollArc() {
+export type RunnerMotionMode = 'legacy' | 'scroll' | 'trigger';
+
+export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMode;onBypass?:(jump:boolean)=>void}) {
   const {locale} = useSiteLanguage();
   const copy = reportUnderstanding[locale];
   const layer = useRef<HTMLDivElement>(null);
   const a = useRef<HTMLVideoElement>(null);
   const b = useRef<HTMLVideoElement>(null);
+  const reverseA = useRef<HTMLVideoElement>(null);
+  const finalPlate = useRef<HTMLImageElement>(null);
+  const entryAperture=useRef<HTMLCanvasElement>(null);
+  const approachHold=useRef<HTMLCanvasElement>(null);
+  const entryPlate = useRef<HTMLCanvasElement>(null);
+  const canvas = useRef<HTMLCanvasElement>(null);
   const report = useRef<HTMLDivElement>(null);
+  const controls = useRef<HTMLDivElement>(null);
+  const [scrubUnavailable,setScrubUnavailable] = useState(false);
   const [format, setFormat] = useState<'desktop' | 'mobile' | null>(null);
-  const [loadedMedia, setLoadedMedia] = useState<{format: string; approach?: string; light?: string} | null>(null);
+  const file = (name: string, extension = 'webp') => format ? `${base}/${name}-${format}.${extension}` : undefined;
+  const [returnFormat,setReturnFormat] = useState<string|null>(null);
+  const approachPath=mode!=='scroll'?file(mode==='trigger'?'approach-paced-60':'approach','mp4'):undefined;
+  const lightPath=mode==='legacy'?file('light','mp4'):undefined;
+  const returnPath=(name:string)=>mode==='trigger'&&returnFormat===format?file(name,'mp4'):undefined;
+  const approachSrc=useRunnerVideoSource(approachPath);
+  const lightSrc=useRunnerVideoSource(lightPath);
+  const returnASrc=useRunnerVideoSource(returnPath('approach-reverse-60'));
   useEffect(() => {
     const breakpoint = matchMedia('(max-width: 720px)');
     const update = () => setFormat(breakpoint.matches ? 'mobile' : 'desktop');
@@ -35,56 +61,141 @@ export function RunnerScrollArc() {
     return () => breakpoint.removeEventListener('change', update);
   }, []);
   useEffect(() => {
-    if (!format) return;
-    const controller = new AbortController();
-    const objectUrls: string[] = [];
-    // Some static deployments respond to byte ranges with the whole response.
-    // Load each short silent asset once and give the decoder a genuinely seekable local URL.
-    const media = async (clip: 'approach' | 'light') => {
-      try {
-        const result = await fetch(`${base}/${clip}-${format}.mp4`, {signal: controller.signal});
-        if (!result.ok) throw new Error('Runner track unavailable');
-        const bytes = await result.blob();
-        if (controller.signal.aborted) return;
-        const url = URL.createObjectURL(bytes);
-        objectUrls.push(url);
-        setLoadedMedia(previous => ({...(previous?.format === format ? previous : {format}), [clip]: url}));
-      } catch {
-        // Posters remain available on a blocked connection. Never hold the user in the pin.
-      }
-    };
-    void media('approach').then(() => {
-      if (!controller.signal.aborted) void media('light');
-    });
-    return () => {
-      controller.abort();
-      objectUrls.forEach(url => URL.revokeObjectURL(url));
-    };
-  }, [format]);
-  useEffect(() => {
-    if (!format || !layer.current || !a.current || !b.current || !report.current) return;
+    if (!format || !layer.current || !a.current || !report.current) return;
     const el = layer.current, approach = a.current, light = b.current, evidence = report.current;
     const root = el.closest<HTMLElement>('.opening-runner');
     const stage = el.parentElement;
     if (!root || !stage) return;
+    const inputSurface=root.parentElement??stage;
+    const masthead=inputSurface.querySelector<HTMLElement>(':scope > .masthead');
     let raf = 0, last = -1, lastAccessible = false, lastQuestion = false;
     let missedA = false, missedB = false, cut = false, nativeCb = 0, cutAt = .26;
-    let prevExit = -1;
+    let prevExit = -1, triggerAt = 0;
+    let desired: 0|1|2 = 0, stageInView = true, leftEarly = false;
+    let returningToRun=false, rearmAfter=0, signalReturnAt=0;
+    let questionAt = 0, evidenceAt = 0, wheelAt = -Infinity, wheelStart = 0, wheelAccum = 0;
+    let touch: {x:number;y:number;started:number;used:boolean;captured:boolean} | null = null;
+    let lastInput = 0, visualScroll = 0;
+    let nativeState: RunnerTriggerState = {phase:'hero',progress:0};
+    let framePlayer: ReturnType<typeof createRunnerVideoScrubber> | undefined;
+    let trigger: ReturnType<typeof createRunnerTriggerPlayer> | undefined;
     // In these phases the original narrow running source matches the incoming stride.
     const matchPhases = [1/24, 44/24, 83/24];
     const matched = (time: number) => matchPhases.some(t => Math.abs(time-t) <= 1.15/24);
-    const signal = (p: number) => {
-      const amount = p < .015 ? -1 : step(p, .025, .24);
-      if (Math.abs(amount-prevExit) < .001) return;
+    // These are nearest presented 60 Hz samples to the two closest registered stride poses.
+    const registeredStrides = [4,111,207];
+    const poseFrames = new Set([3,4,111,112,207,208]);
+    let timedRunner:HTMLVideoElement|null=null;
+    const restoreStride = () => {
+      if(timedRunner){timedRunner.playbackRate=1;timedRunner=null;}
+    };
+    const approachStride = (durationMs:number) => {
+      restoreStride();
+      const video=stage.querySelector<HTMLVideoElement>('[data-tracked-runner] video');
+      if(!video||video.paused||!Number.isFinite(video.duration)||durationMs<350)return;
+      // Bring the nearest available matching stride into the existing label
+      // outro, instead of making the reader wait for it after the labels end.
+      const window=(durationMs+65)/1000;
+      const rates=registeredStrides.map(frame=>((frame/60-video.currentTime+video.duration)%video.duration)/window);
+      const best=rates.filter(rate=>rate>=.85&&rate<=1.18).sort((a,b)=>Math.abs(a-1)-Math.abs(b-1))[0];
+      if(best!==undefined){video.playbackRate=best;timedRunner=video;}
+    };
+    const foregroundControls=Array.from(stage.querySelectorAll<HTMLElement>('.hero-kit-slot,.chapter-nav,.stage-note'));
+    let focusOpacity=-1, signalDuration=1, field='#0b1010';
+    const watchEndpoint=(video:HTMLVideoElement,canvas:HTMLCanvasElement|null,key:string)=>{
+      delete el.dataset[key];
+      if(mode!=='trigger'||!canvas||typeof video.requestVideoFrameCallback!=='function')return ()=>{};
+      let callback=0;
+      const sample=(_:number,meta:VideoFrameCallbackMetadata)=>{
+        if(meta.mediaTime>=video.duration-1/60-.002){
+          const ctx=canvas.getContext('2d',{alpha:false});
+          if(ctx){
+            canvas.width=video.videoWidth;canvas.height=video.videoHeight;
+            ctx.drawImage(video,0,0);el.dataset[key]='true';
+            return;
+          }
+        }
+        callback=video.requestVideoFrameCallback(sample);
+      };
+      callback=video.requestVideoFrameCallback(sample);
+      return ()=>video.cancelVideoFrameCallback(callback);
+    };
+    const stopHoldA=watchEndpoint(approach,approachHold.current,'heldApproach');
+    const paintFocus=(seconds:number)=>{
+      const opacity=1-step(seconds,0,.75);
+      el.style.setProperty('--run-aperture',String(1-step(seconds,0,.292)));
+      if(opacity===focusOpacity)return;
+      stage.style.setProperty('--run-foreground',String(opacity));
+      if((opacity===0)!==(focusOpacity===0)){
+        foregroundControls.forEach(node=>{node.inert=opacity===0;node.setAttribute('aria-hidden',String(opacity===0));});
+      }
+      focusOpacity=opacity;
+    };
+    const watchFocus=(video:HTMLVideoElement,reversing:boolean)=>{
+      if(mode!=='trigger'||typeof video.requestVideoFrameCallback!=='function')return ()=>{};
+      let callback=0;
+      const present=(_:number,meta:VideoFrameCallbackMetadata)=>{
+        if(cut && (nativeState.direction==='reverse')===reversing && (nativeState.phase==='hero'||nativeState.phase==='approach')){
+          paintFocus(reversing ? Math.max(0,video.duration-1/60-meta.mediaTime) : meta.mediaTime);
+        }
+        callback=video.requestVideoFrameCallback(present);
+      };
+      callback=video.requestVideoFrameCallback(present);
+      return ()=>video.cancelVideoFrameCallback(callback);
+    };
+    const startSignals=(now:number)=>{
+      const tracked=stage.querySelector<HTMLElement>('[data-tracked-runner]');
+      const start=Math.min(Number(tracked?.dataset.signalReveal)||0,Number(tracked?.dataset.signalEnd)||0);
+      const resuming=prevExit>0 && prevExit<1;
+      if(!resuming)signalDuration=signalTravelMs(start,signalStart.head/24,HERO_ENTRANCE_RATE);
+      triggerAt=now-(resuming?prevExit*signalDuration:0);
+      returnStart=0;desired=1;
+      approachStride((1-(resuming?prevExit:0))*signalDuration);
+      // Freeze exactly what is visible on an early gesture, even mid-entrance.
+      signalAt(resuming ? prevExit : 0);
+    };
+    const restoredFocus=watchFocus(approach,false);
+    const restoredReverseFocus=reverseA.current?watchFocus(reverseA.current,true):()=>{};
+
+    let entryPresented=false, waitingSince=0;
+    let returnStart=0, returnAmount=0;
+    const primeEntry=()=>{
+      if(mode!=='trigger'||entryPresented||approach.readyState<2||approach.seeking)return;
+      // A paused decoder can already have presented frame zero before our listeners mount.
+      // Reading its decoded image needs no seek or second presentation of the same frame.
+      if(approach.currentTime>1/120)return;
+      const plate=entryPlate.current;
+      const ctx=plate?.getContext('2d',{alpha:false});
+      if(!plate||!ctx||!approach.videoWidth||!approach.videoHeight)return;
+      plate.width=approach.videoWidth;
+      plate.height=approach.videoHeight;
+      try{ctx.drawImage(approach,0,0);}catch{return;}
+      try{
+        const pixel=ctx.getImageData(plate.width-4,3,1,1).data;
+        if(Math.max(pixel[0],pixel[1],pixel[2])<35){
+          field='rgb('+pixel[0]+' '+pixel[1]+' '+pixel[2]+')';
+          stage.style.setProperty('--runner-field',field);
+        }
+      }catch{/* The authored ink also works when readback is restricted. */}
+      entryPresented=true;
+      schedule();
+    };
+    const signalAt = (amount:number) => {
+      if (amount===prevExit || (amount!==1 && Math.abs(amount-prevExit)<.0001)) return;
       const target = stage.querySelector('[data-tracked-runner]');
       if (!target) return;
       target.dispatchEvent(new CustomEvent('eva-runner-reverse', {detail: amount < 0 ? null : amount}));
       prevExit=amount;
     };
+    const signal = (p:number) => signalAt(p < .015 ? -1 : step(p, .025, .24));
     const setCut = (on: boolean, at = .26, time?: number) => {
       if (cut===on) return;
       cut=on;
+      restoreStride();
+      if(on)measure();
+      else if(mode==='trigger')paintFocus(0);
       cutAt=on?at:.26;
+      if(mode==='scroll')root.style.setProperty('--runner-scroll-span',scrollArcTrack(on?at:.24).toFixed(4));
       if(time!==undefined) el.dataset.arcHandoff=time.toFixed(3);
       else delete el.dataset.arcHandoff;
       el.dataset.arcCut = cut ? 'live' : 'original';
@@ -92,9 +203,57 @@ export function RunnerScrollArc() {
     };
     const syncCut = (p: number) => {
       if (p <= .24) {setCut(false);return;}
-      if (cut || (approach.readyState < 2 && p < .82)) return;
+      if (cut || (mode==='legacy' && approach.readyState < 2 && p < .82)) return;
       // Optional pause/reduced media fallbacks are allowed to reach the article.
       const native=stage.querySelector<HTMLVideoElement>('[data-tracked-runner] video');
+      if(mode==='trigger'){
+        const now=performance.now();
+        if(!waitingSince)waitingSince=now;
+        const wait=now-waitingSince;
+        primeEntry();
+        if(!entryPresented||approach.seeking||approach.error){
+          if(!approach.error && wait<3600)return;
+          setCut(true,.24);
+          trigger?.holdQuestion();
+          schedule();
+          return;
+        }
+        const takePose=(time:number, bridge=false)=>{
+          if(nativeCb)native?.cancelVideoFrameCallback?.(nativeCb);
+          nativeCb=0;
+          native?.pause();
+          setCut(true,.24,time);
+          // A cold swipe can arrive before a full stride is available. Reveal the
+          // incoming image through a narrow, moving feather to keep a single silhouette.
+          if(bridge && typeof el.animate==='function'){
+            const matte={maskImage:'linear-gradient(#000 0 47%,transparent 53%)',maskSize:'100% 300%',maskRepeat:'no-repeat'};
+            el.animate([{...matte,maskPosition:'0% 100%'},{...matte,maskPosition:'0% 0%'}],
+              {duration:160,easing:'linear'});
+          }
+          schedule();
+        };
+        // Paused media and older browsers may never deliver another compositor
+        // callback. The animation can still start from the decoded entry plate.
+        if(!native||native.paused||native.error||wait>=140){takePose(native?.currentTime??0,true);return;}
+        if(typeof native.requestVideoFrameCallback!=='function'){
+          if(matched(native.currentTime))takePose(native.currentTime);
+          return;
+        }
+        if(nativeCb)return;
+        let previous=native.currentTime;
+        const onStride=(_:number,meta:VideoFrameCallbackMetadata)=>{
+          nativeCb=0;
+          if(!triggerAt || scrollY < layout.top + 2 || cut)return;
+          const frame=Math.round(meta.mediaTime*60);
+          const skipped=meta.mediaTime>previous && meta.mediaTime-previous<.1 &&
+            [...poseFrames].some(target=>target>previous*60&&target<=frame);
+          if(poseFrames.has(frame)||skipped){takePose(meta.mediaTime);return;}
+          previous=meta.mediaTime;
+          nativeCb=native.requestVideoFrameCallback(onStride);
+        };
+        nativeCb=native.requestVideoFrameCallback(onStride);
+        return;
+      }
       if (p>=.68) {
         setCut(true,.26);
       } else if(native && !native.paused && matched(native.currentTime)) {
@@ -102,7 +261,7 @@ export function RunnerScrollArc() {
       } else if (!nativeCb && typeof native?.requestVideoFrameCallback==='function') {
         nativeCb=native.requestVideoFrameCallback((_now,metadata)=>{
           nativeCb=0;
-          const current=Math.max(0,-root.getBoundingClientRect().top/(stage.clientHeight||1));
+          const current=position();
           if(current>.24&&matched(metadata.mediaTime)) setCut(true,current,metadata.mediaTime);
           schedule();
         });
@@ -110,45 +269,190 @@ export function RunnerScrollArc() {
         schedule();
       }
     };
-    const geometry = (p: number) => {
+    // Cache layout separately from the scroll clock. On iOS, reading several
+    // changing geometry boxes each paint otherwise forces style/layout flushes.
+    const mobileQuestion = format === 'mobile' && mode === 'trigger'
+      ? el.querySelector<HTMLElement>('.runner-arc-question') : null;
+    let layout={top:0,w:1,h:1,span:1,rx:0,ry:0,rh:0,questionRoom:0};
+    const measure = () => {
+      const section=root.getBoundingClientRect();
+      const box=stage.getBoundingClientRect();
       const runner=stage.querySelector('[data-layer="runner-plane"]')?.getBoundingClientRect();
-      const matte=el.querySelector('.runner-arc-visual')?.getBoundingClientRect();
-      if(!runner||!matte||!runner.height)return;
+      if(mode==='trigger'&&runner&&entryAperture.current)drawEntryAperture(entryAperture.current,box,runner,field,box.width<=700);
+      // Frame the question against its live text height so longer lines and safe areas still fit.
+      const evidenceHeight = box.height * (box.height <= 660 ? .47 : .50);
+      let questionRoom = 0;
+      if (mobileQuestion && box.height) {
+        const safeBottom = parseFloat(getComputedStyle(el).getPropertyValue('--arc-safe-bottom')) || 0;
+        const captionPadding = Math.min(40, box.width * .08);
+        const available = box.height - safeBottom - mobileQuestion.offsetHeight - 2 * captionPadding;
+        const preferred = 1.25 * (evidenceHeight + Math.min(78, .09 * box.height));
+        questionRoom = (Math.max(0, Math.min(preferred, available)) - evidenceHeight) / box.height;
+      }
+      layout={questionRoom, top:section.top+scrollY,w:box.width||1,h:box.height||1,span:section.height||1,
+        rx:box.width/2,
+        ry:runner?runner.top+runner.height/2-box.top:box.height/2,
+        rh:runner?.height??box.height*.82};
+      last=-1;schedule();
+    };
+    const position = () => Math.max(0, Math.min(mode==='scroll'?3.55:1.92,(scrollY-layout.top)/layout.h));
+    const geometry = (p: number, mobileHeight: number) => {
+      if(p>.72){
+        el.style.setProperty('--arc-shift-x','0px');
+        el.style.setProperty('--arc-shift-y','0px');
+        set('--arc-scale',1);return;
+      }
       const mobile=format==='mobile';
       const ar=mobile?650/720:1280/720;
-      const mediaH=Math.max(matte.height,matte.width/ar), mediaW=mediaH*ar;
-      const xIn=(mobile?(628-325)/650:628/1280)*mediaW+(mobile?(matte.width-mediaW)/2:0);
-      const yIn=348/720*mediaH+(matte.height-mediaH)*(mobile?.4:.5);
-      const factor=runner.height/(608/720*mediaH);
-      const strength=1-step(p,cutAt,Math.max(.59,cutAt+.16));
-      el.style.setProperty('--arc-shift-x', ((runner.left+runner.width/2-matte.left-xIn*factor)*strength).toFixed(2)+'px');
-      el.style.setProperty('--arc-shift-y', ((runner.top+runner.height/2-matte.top-yIn*factor)*strength).toFixed(2)+'px');
+      const crop=mobile?mobileHeight:1;
+      const matteH=layout.h*crop;
+      const mediaH=Math.max(matteH,layout.w/ar), mediaW=mediaH*ar;
+      const xIn=(mobile?(628-325)/650:628/1280)*mediaW+(mobile?(layout.w-mediaW)/2:0);
+      const yIn=348/720*mediaH+(matteH-mediaH)*(mobile?.4:.5);
+      const factor=layout.rh/(608/720*mediaH);
+      const start=mode==='scroll'?.24:cutAt;
+      const strength=1-step(p,start,Math.max(.59,start+.16));
+      el.style.setProperty('--arc-shift-x', ((layout.rx-xIn*factor)*strength).toFixed(2)+'px');
+      el.style.setProperty('--arc-shift-y', ((layout.ry-yIn*factor)*strength).toFixed(2)+'px');
       set('--arc-scale',1+(factor-1)*strength);
     };
     const set = (name: string, value: number) => el.style.setProperty(name, value.toFixed(4));
     const update = () => {
       raf = 0;
       if (document.hidden) return;
-      const h = stage.clientHeight || 1;
-      const p = Math.max(0, Math.min(1.92, -root.getBoundingClientRect().top / h));
-      signal(p);
-      syncCut(p);
-      const first = clamp((p - cutAt) / Math.max(.2,.89 - cutAt));
-      const second = clamp((p - 1.04) / .77);
-      if (Math.abs(p - last) > .00005 || (el.dataset.paintedCut==='true')!==cut) {
-        el.dataset.paintedCut=String(cut);
-        set('--arc-show', cut ? 1 : 0);
-        geometry(p);
-        set('--arc-title', step(p, .64, .88) * (1 - step(p, 1.12, 1.36)));
-        set('--arc-data', step(p, 1.24, 1.55));
-        set('--arc-a', p < 1.04 ? 1 : 0);
-        set('--arc-b', p < 1.04 ? 0 : 1);
-        set('--arc-still', p >= .89 ? 1 : 0);
-        set('--arc-final', p >= 1.81 ? 1 : 0);
-        set('--arc-mobile-height', .76 - .26 * step(p, .20, .87));
+      const offset=scrollY-layout.top;
+      const onStage=offset<layout.span&&offset>-innerHeight;
+      const rawP=position();
+      lastInput=rawP;
+      let p=rawP;
+      if(mode==='trigger'){
+        const now=performance.now();
+        if(offset>layout.span-layout.h*.72&&!leftEarly&&nativeState.phase!=='evidence'){
+          leftEarly=true;
+          onBypass?.(false);
+        }
+        if(offset<2)leftEarly=false;
+        if(controls.current){
+          const visible=Boolean(triggerAt||cut||returningToRun)&&offset>=0&&offset<=layout.span-layout.h+1;
+          if(controls.current.dataset.active!==String(visible)){
+            if(masthead){
+              masthead.inert=visible;
+              masthead.toggleAttribute('data-runner-hidden',visible);
+            }
+            controls.current.dataset.active=String(visible);
+            controls.current.inert=!visible;
+          }
+        }
+        if(!returningToRun && cut && offset<2 && nativeState.phase!=='hero'){
+          returningToRun=true;desired=0;
+        }
+        if(returningToRun){
+          const onLight=nativeState.phase==='backlight'||nativeState.phase==='evidence';
+          trigger?.update(onLight?1:0,onStage&&stageInView);
+        } else if(rearmAfter){
+          const t=clamp((now-signalReturnAt)/Math.max(1,signalDuration));
+          if(signalReturnAt&&t<1){signalAt(1-t);schedule();}
+          else {signalReturnAt=0;signalAt(-1);}
+        } else if(offset<2){
+          triggerAt=0;waitingSince=0;desired=0;questionAt=0;
+          restoreStride();setCut(false);
+          if(prevExit>0){
+            if(!returnStart){returnStart=now;returnAmount=prevExit;}
+            const remaining=Math.max(0,returnAmount-(now-returnStart)/Math.max(1,signalDuration));
+            signalAt(remaining);
+            if(remaining>0)schedule();
+          }else{signal(0);returnStart=0;}
+          trigger?.update(0,true);
+        } else {
+          // Also support native scrollbar/assistive scrolling without a touch or wheel event.
+          if(offset>=8&&!triggerAt)startSignals(now);
+          if(triggerAt&&!cut){
+            // A scroll gesture starts an authored label outro. The initial
+            // hero keeps running natively until the cut can match its stride.
+            const t=clamp((now-triggerAt)/Math.max(1,signalDuration));
+            signalAt(t);
+            if(t===1) syncCut(.255);
+            if(!cut) schedule();
+          }
+          if(cut) {
+            signalAt(1);
+            trigger?.update(desired || 1, onStage&&stageInView);
+            el.dataset.arcIntent=String(desired);
+          }
+        }
+        p=!cut?0:nativeState.phase==='hero'?.24:nativeState.phase==='approach'?
+          .24+pacedApproachSourceProgress(nativeState.progress)*.65:nativeState.phase==='question'?.91:
+          nativeState.phase==='backlight'?1.04+nativeState.progress*.77:1.88;
+      } else {
+        signal(rawP);
+        syncCut(rawP);
+        if(mode==='scroll') {
+          if(!cut)visualScroll=rawP;
+          const delta=rawP-visualScroll;
+          if(Math.abs(delta)>.0015){
+            // Short visual catch-up eases low-rate touch events without ever
+            // changing scroll position or seeking a video decoder.
+            visualScroll+=delta*.38;
+            schedule();
+          } else visualScroll=rawP;
+          p=visualScroll;
+        }
+      }
+      const showCut=cut&&(mode!=='scroll'||el.dataset.arcFrameReady==='true'||p>=.80);
+      const arc=mode==='scroll'&&cut?scrollArcSample(p,cutAt):null;
+      if(arc)p=arc.visual;
+      const first = arc?.approach??clamp((p - cutAt) / Math.max(.2,.89 - cutAt));
+      const second = arc?.light??clamp((p - 1.04) / .77);
+      const direction=nativeState.direction??'forward';
+      if (Math.abs(p - last) > .00005 || (el.dataset.paintedCut==='true')!==showCut || (mode==='trigger'&&el.dataset.arcDirection!==direction)) {
+        // Selecting a decoder and revealing its camera surface is one paint.
+        if(mode==='trigger'){
+          el.dataset.arcDirection=direction;
+          // The browser can briefly demote its movie surface on play().
+          // Keep the departing close-up underneath until the return has visibly moved.
+          el.dataset.returnFromPortrait=String(direction==='reverse'&&nativeState.phase==='approach'&&nativeState.progress>.93);
+        }
+        el.dataset.paintedCut=String(showCut);
+        set('--arc-show', showCut ? 1 : 0);
+        // Finish the camera move at the question. From here on, its exact
+        // endpoint stays in place and only the lower edge of the matte travels.
+        const opened = step(p, .24, .87);
+        const closed = step(p, 1.04, 1.75);
+        const mobileBase = Math.min(layout.h <= 660 ? .47 : 1, .76 - .26 * step(p, .20, .87));
+        const planeHeight = mobileBase + (mobileQuestion ? layout.questionRoom * opened : 0);
+        const evidenceHeight = Math.min(mobileBase, planeHeight * .92);
+        const visibleHeight = mobileQuestion ? planeHeight + (evidenceHeight - planeHeight) * closed : planeHeight;
+        geometry(p, planeHeight);
+        if (mode === 'trigger') {
+          const end = mobileQuestion ? 100 * visibleHeight / planeHeight : 100 - 22 * closed;
+          const feather = mobileQuestion ? (76 + 7 * opened * (1 - closed)) / 100 : 1 - .16 * closed;
+          el.style.setProperty('--arc-aperture-end', end.toFixed(4) + '%');
+          el.style.setProperty('--arc-aperture-solid', (end * feather).toFixed(4) + '%');
+          set('--arc-portrait-height', planeHeight);
+        }
+        if(mode==='trigger'){
+          // Release the entry feather before the live frame hands off to the HD still.
+          // The clip and still share this matte so the freeze cannot remove a shadow in one frame.
+          set('--arc-edge-clear',step(p,.57,.82));
+          set('--arc-title',1-step(p,1.10,1.30));
+          set('--arc-title-first',step(p,.715,.823));
+          set('--arc-title-second',step(p,.741,.855));
+          set('--arc-title-em',step(p,.772,.881));
+        } else set('--arc-title', step(p, .64, .88) * (1 - step(p, 1.12, 1.36)));
+        set('--arc-data', step(p, mode==='trigger'?1.31:1.24, 1.55));
+        set('--arc-a', mode === 'trigger' || p < 1.04 ? 1 : 0);
+        set('--arc-b', mode === 'trigger' || p < 1.04 ? 0 : 1);
+        // Hold the exact presented endpoint if a mobile decoder resets on ended.
+        set('--arc-still',mode==='trigger'?Number(['question','backlight','evidence'].includes(nativeState.phase)||(missedA&&p>=.89)):Number(p>=.89));
+        // Place the matching still underneath the final live frames, including on return.
+        const settledLight = mode==='trigger' ? nativeState.phase==='evidence' : p >= 1.81;
+        set('--arc-final', settledLight ? 1 : 0);
+        el.dataset.arcLightHold = String(mode==='trigger' && settledLight);
+        set('--arc-frame-use', p < .89 || (p >= 1.04 && p < 1.81) ? 1 : 0);
+        set('--arc-mobile-height', visibleHeight);
         set('--arc-row-1', step(p, 1.38, 1.60));
         set('--arc-row-2', step(p, 1.49, 1.75));
-        const showEvidence = p >= 1.44, showQuestion = p >= .76 && p < 1.36;
+        const showEvidence = p >= 1.44, showQuestion = p >= .76 && p < (mode==='trigger'?1.30:1.36);
         if (showEvidence !== lastAccessible) {
           evidence.inert = !showEvidence;
           evidence.setAttribute('aria-hidden', String(!showEvidence));
@@ -160,17 +464,183 @@ export function RunnerScrollArc() {
         }
         el.dataset.arcBeat = p >= 1.8 ? 'evidence' : p > 1.04 ? 'backlight' : p >= .89 ? 'question' : p > .04 ? 'approach' : 'hero';
         el.dataset.arcProgress = p.toFixed(3);
+        el.dataset.arcInput = lastInput.toFixed(3);
         last = p;
       }
       // Separate native H.264 tracks: short GOPs, bounded seeks, one update per
       // browser paint. While an old seek is pending, remember only the latest scroll.
-      if (cut && p < 1.13 && !missedA) seek(approach, first);
-      if (p > 1.00 && !missedB) seek(light, second);
-      el.dataset.arcMediaPosition = [approach.currentTime, light.currentTime].map(t => t.toFixed(2)).join("/");
+      if(mode==='legacy'){
+        if (cut && p < 1.13 && !missedA) seek(approach, first);
+        if (light && p > 1.00 && !missedB) seek(light, second);
+      } else if(mode==='scroll') {
+        if(p<1.04) {
+          framePlayer?.render('approach',first);
+          if(first>=.63)framePlayer?.warm('light',0);
+        }
+        else framePlayer?.render('light',second);
+      }
+      el.dataset.arcMediaPosition = [approach.currentTime, (light?.currentTime ?? 0)].map(t => t.toFixed(2)).join("/");
     };
-    const schedule = () => { if (!raf) raf = requestAnimationFrame(update); };
-    const readyA = () => {el.dataset.arcApproachReady = 'true'; schedule();};
+    function schedule() { if (!raf) raf = requestAnimationFrame(update); }
+    if (mode==='scroll' && canvas.current) {
+      setScrubUnavailable(false);
+      framePlayer = createRunnerVideoScrubber(canvas.current,format,(clip,value)=>{
+        el.dataset.arcFrameReady='true';
+        el.dataset.arcDrawn=clip+':'+value.toFixed(3);
+        schedule();
+      },()=>setScrubUnavailable(true));
+      framePlayer.render('approach',0);
+    }
+
+    if(mode==='trigger') {
+      trigger=createRunnerTriggerPlayer(approach,state=>{
+        if(state.phase==='question'&&nativeState.phase!=='question')questionAt=performance.now();
+        if(state.phase==='evidence'&&nativeState.phase!=='evidence')evidenceAt=performance.now();
+        if(returningToRun&&state.phase==='hero'){
+          returningToRun=false;rearmAfter=performance.now();triggerAt=0;questionAt=0;desired=0;
+          el.dataset.arcReturned='true';
+          setCut(false);
+          signalReturnAt=performance.now();
+          waitingSince=0;
+          // The cached zero frame belongs to this format and remains valid on return.
+        }
+        nativeState=state;
+        if(state.phase==='approach'&&typeof approach.requestVideoFrameCallback!=='function'){
+          paintFocus(state.progress*(Number.isFinite(approach.duration)?approach.duration:4.583));
+        }
+        if(state.phase==='question'||state.phase==='backlight'||state.phase==='evidence')paintFocus(.75);
+        if((state.phase==='approach'&&state.progress===0)||state.phase==='question')setReturnFormat(format);
+        if(state.phase==='approach'&&state.direction!=='reverse'&&reverseA.current?.preload==='metadata')reverseA.current.preload='auto';
+        const button=controls.current?.querySelector<HTMLButtonElement>('[data-motion-step]');
+        if(button){
+          const next=state.phase==='question', previous=state.phase==='evidence';
+          button.dataset.ready=String(next||previous);
+          button.setAttribute('aria-disabled',String(!next&&!previous));
+          const label=locale==='es'?(previous?'Volver a la pregunta':'Ver datos'):(previous?'Back to the question':'See the data');
+          if(button.textContent!==label)button.textContent=label;
+        }
+        // The native player's clock also times the typography.
+        schedule();
+      }, {reverseApproach:reverseA.current??undefined});
+    }
+    // Consume vertical gestures only while this full-screen sequence owns the stage.
+    // A new gesture after evidence hands scrolling back to the document.
+    const onPinnedStage = () => {
+      const offset=scrollY-layout.top;
+      return offset>=-1 && offset<=layout.span-layout.h+1 && !location.hash;
+    };
+    const ownsGesture = (delta:number,began:number) => {
+      if(!onPinnedStage())return false;
+      if(delta>0 && nativeState.phase==='evidence' && desired===2 && began>evidenceAt)return false;
+      return delta>0 || Boolean(triggerAt||cut||returningToRun);
+    };
+    const leaveEvidence = (delta:number,began:number) => {
+      if(delta>0 && nativeState.phase==='evidence' && began>evidenceAt && onPinnedStage()){
+        // This entire range has the same sticky picture. Give the next native
+        // scroll the page below it instead of several blank screens of runway.
+        window.scrollTo({top:layout.top+layout.span-layout.h,behavior:'instant'});
+      }
+    };
+    const intent = (amount: number, began: number) => {
+      if(!onPinnedStage()||returningToRun)return;
+      if(rearmAfter){
+        if(amount>0&&began>rearmAfter&&!signalReturnAt){
+          rearmAfter=0;delete el.dataset.arcReturned;
+        }else return;
+      }
+      if(amount>0 && nativeState.phase==='hero' && !cut && !triggerAt){
+        if(scrollY-layout.top<12)window.scrollTo({top:layout.top+12,behavior:'instant'});
+        startSignals(performance.now());schedule();
+      }else if(amount>0&&nativeState.phase==='question'&&began>questionAt&&desired===1){
+        desired=2;schedule();
+      }else if(amount<0&&(desired===2||nativeState.phase==='backlight'||nativeState.phase==='evidence')){
+        desired=1;schedule();
+      }else if(amount<0&&(nativeState.phase==='approach'||(nativeState.phase==='question'&&began>questionAt))){
+        returningToRun=true;desired=0;schedule();
+      }else if(amount<0 && !cut && triggerAt){
+        window.scrollTo({top:layout.top,behavior:'instant'});schedule();
+      }
+    };
+    const touchStart = (event: TouchEvent) => {
+      const t=event.touches[0];if(event.touches.length!==1||!t){touch=null;return;}
+      touch={x:t.clientX,y:t.clientY,started:performance.now(),used:false,captured:false};
+    };
+    const touchMove = (event: TouchEvent) => {
+      const t=event.touches[0];
+      if(!t||event.touches.length!==1||!touch)return;
+      if(touch.captured && event.cancelable)event.preventDefault();
+      if(touch.used)return;
+      const delta=touch.y-t.clientY;
+      if(delta===0||Math.abs(delta)<Math.abs(touch.x-t.clientX)*1.3)return;
+      if(!ownsGesture(delta,touch.started)){
+        leaveEvidence(delta,touch.started);
+        touch.used=true;return;
+      }
+      // Cancel the first vertical move, before a fast fling starts native momentum.
+      if(event.cancelable)event.preventDefault();
+      touch.captured=true;
+      if(Math.abs(delta)<8)return;
+      touch.used=true;intent(delta,touch.started);
+    };
+    const touchEnd = () => {touch=null;};
+    const wheel = (event: WheelEvent) => {
+      if(event.ctrlKey||!event.deltaY||Math.abs(event.deltaX)>Math.abs(event.deltaY))return;
+      const now=performance.now();
+      const delta=event.deltaY*(event.deltaMode===1?20:event.deltaMode===2?innerHeight:1);
+      if(now-wheelAt>180 || Math.sign(delta)!==Math.sign(wheelAccum)){wheelStart=now;wheelAccum=0;}
+      wheelAt=now;wheelAccum+=delta;
+      if(!ownsGesture(delta,wheelStart)){leaveEvidence(delta,wheelStart);return;}
+      if(event.cancelable)event.preventDefault();
+      if(Math.abs(wheelAccum)>=8)intent(wheelAccum,wheelStart);
+    };
+    let capturedKey = '';
+    const keyUp = (event: KeyboardEvent) => {if(event.key===capturedKey)capturedKey='';};
+    const keyIntent = (event: KeyboardEvent) => {
+      if(event.defaultPrevented||event.altKey||event.metaKey||event.ctrlKey||
+        (event.target instanceof HTMLElement&&(event.target.closest('input,textarea,select,dialog,[role=dialog],[contenteditable=true]')||
+          (event.key===' '&&event.target.closest('button')))))return;
+      const down=['ArrowDown','PageDown',' '].includes(event.key);
+      if(!down&&!['ArrowUp','PageUp'].includes(event.key))return;
+      if(event.repeat && capturedKey===event.key){event.preventDefault();return;}
+      const delta=down&&!event.shiftKey?36:-36, now=performance.now();
+      if(!ownsGesture(delta,now)){leaveEvidence(delta,now);return;}
+      event.preventDefault();
+      capturedKey=event.key;
+      if(!event.repeat)intent(delta,now);
+    };
+    if(mode==='trigger'){
+      inputSurface.addEventListener('touchstart',touchStart,{passive:true});
+      inputSurface.addEventListener('touchmove',touchMove,{passive:false});
+      inputSurface.addEventListener('touchend',touchEnd,{passive:true});
+      inputSurface.addEventListener('touchcancel',touchEnd,{passive:true});
+      inputSurface.addEventListener('wheel',wheel,{passive:false});
+      window.addEventListener('keydown',keyIntent);
+      window.addEventListener('keyup',keyUp);
+    }
+    const stepButton = controls.current?.querySelector('[data-motion-step]');
+    const explicitStep = () => {
+      if(nativeState.phase==='question'){desired=2;schedule();}
+      else if(nativeState.phase==='evidence'){desired=1;schedule();}
+    };
+    stepButton?.addEventListener('click',explicitStep);
+    if(controls.current)controls.current.inert=true;
+    const visibility=new IntersectionObserver(([entry])=>{
+      stageInView=entry.isIntersecting&&entry.intersectionRatio>=.18;
+      schedule();
+    },{threshold:[0,.18]});
+    if(mode==='trigger')visibility.observe(stage);
+    const readyA = () => {el.dataset.arcApproachReady = 'true'; primeEntry();schedule();};
     const readyB = () => {el.dataset.arcLightReady = 'true'; schedule();};
+    const still = finalPlate.current;
+    const readyStill = () => {
+      if(!still?.naturalWidth)return;
+      void still.decode().then(()=>{
+        if(still===finalPlate.current)el.dataset.arcLightStillReady='true';
+      }).catch(()=>{ /* Keep the native layer if the still can't decode. */ });
+    };
+    el.dataset.arcLightStillReady='false';
+    still?.addEventListener('load',readyStill);
+    if(still?.complete)readyStill();
     const errorA = () => {missedA = true; el.dataset.arcApproachReady = 'false';};
     const errorB = () => {missedB = true; el.dataset.arcLightReady = 'false';};
     evidence.inert = true;
@@ -178,55 +648,91 @@ export function RunnerScrollArc() {
     el.dataset.arcLightReady = 'false';
     el.dataset.arcCut='original';
     approach.addEventListener('loadeddata', readyA);
-    light.addEventListener('loadeddata', readyB);
+    light?.addEventListener('loadeddata', readyB);
     approach.addEventListener('error', errorA);
-    light.addEventListener('error', errorB);
+    light?.addEventListener('error', errorB);
     approach.addEventListener('seeked', schedule);
-    light.addEventListener('seeked', schedule);
+    light?.addEventListener('seeked', schedule);
     if (approach.readyState >= 2) readyA();
-    if (light.readyState >= 2) readyB();
-    const observer = new ResizeObserver(schedule);
+    if (light && light.readyState >= 2) readyB();
+    const observer = new ResizeObserver(measure);
     observer.observe(stage);
+    if(mobileQuestion)observer.observe(mobileQuestion);
+    const runnerPlane=stage.querySelector('[data-layer="runner-plane"]');
+    if(runnerPlane)observer.observe(runnerPlane);
+    measure();
     window.addEventListener('scroll', schedule, {passive: true});
     window.addEventListener('pageshow', schedule);
     document.addEventListener('visibilitychange', schedule);
     schedule();
     return () => {
       observer.disconnect();
+      visibility.disconnect();
+      restoreStride();
+      if(masthead?.hasAttribute('data-runner-hidden')){
+        masthead.inert=false;
+        masthead.removeAttribute('data-runner-hidden');
+      }
+      stepButton?.removeEventListener('click',explicitStep);
+      framePlayer?.dispose();
+      if(mode==='scroll')root.style.removeProperty('--runner-scroll-span');
+      trigger?.dispose();
+      if(mode==='trigger'){
+        inputSurface.removeEventListener('touchstart',touchStart);
+        inputSurface.removeEventListener('touchmove',touchMove);
+        inputSurface.removeEventListener('touchend',touchEnd);
+        inputSurface.removeEventListener('touchcancel',touchEnd);
+        inputSurface.removeEventListener('wheel',wheel);
+        window.removeEventListener('keydown',keyIntent);
+        window.removeEventListener('keyup',keyUp);
+      }
       const native=stage.querySelector<HTMLVideoElement>('[data-tracked-runner] video');
       if(nativeCb)native?.cancelVideoFrameCallback?.(nativeCb);
+
+      restoredFocus();restoredReverseFocus();stopHoldA();
+      stage.style.removeProperty('--runner-field');
+      stage.style.removeProperty('--run-foreground');
+      if(mode==='trigger')foregroundControls.forEach(node=>{node.inert=false;node.removeAttribute('aria-hidden');});
       stage.querySelector('[data-tracked-runner]')?.dispatchEvent(new CustomEvent('eva-runner-reverse', {detail:null}));
       cancelAnimationFrame(raf);
       window.removeEventListener('scroll', schedule);
       window.removeEventListener('pageshow', schedule);
       document.removeEventListener('visibilitychange', schedule);
       approach.removeEventListener('loadeddata', readyA);
-      light.removeEventListener('loadeddata', readyB);
+      light?.removeEventListener('loadeddata', readyB);
+      still?.removeEventListener('load',readyStill);
       approach.removeEventListener('error', errorA);
-      light.removeEventListener('error', errorB);
+      light?.removeEventListener('error', errorB);
       approach.removeEventListener('seeked', schedule);
-      light.removeEventListener('seeked', schedule);
+      light?.removeEventListener('seeked', schedule);
     };
-  }, [format]);
+  }, [format, mode, onBypass, locale]);
 
-  const file = (image: string, extension = 'webp') => format ? `${base}/${image}-${format}.${extension}` : undefined;
 
-  return <div className="runner-arc" ref={layer} data-arc-beat="hero">
+  return <><div className="runner-arc" ref={layer} data-arc-beat="hero" data-arc-mode={mode}>
     <div className="runner-arc-visual" aria-hidden="true">
       <div className="runner-arc-approach">
-        <img alt="" src={file('entry')}/>
-        <video ref={a} src={loadedMedia?.format === format ? loadedMedia?.approach : undefined} preload="auto" muted playsInline disablePictureInPicture disableRemotePlayback/>
-        <img className="runner-arc-settle" alt="" src={file('portrait')}/>
+        {mode==='trigger'?<canvas className="runner-arc-entry" ref={entryPlate}/>:<img alt="" src={file('entry')}/>}
+        <video ref={a} data-runner-source={approachPath} src={approachSrc} preload="auto" muted playsInline disablePictureInPicture disableRemotePlayback/>
+        {mode==='trigger'&&<video className="runner-arc-approach-return" ref={reverseA} data-runner-source={returnPath('approach-reverse-60')} src={returnASrc} preload="metadata" muted playsInline disablePictureInPicture disableRemotePlayback/>}
+        {mode==='trigger'&&<canvas className="runner-arc-entry runner-held-approach" ref={approachHold}/>}
+        <img className="runner-arc-settle" alt="" src={mode==='trigger'?file('approach-hold-60','png'):file('portrait')}/>
       </div>
-      <div className="runner-arc-backlight">
+      {mode!=='trigger' && <div className="runner-arc-backlight">
         <img alt="" src={file('portrait')}/>
-        <video ref={b} src={loadedMedia?.format === format ? loadedMedia?.light : undefined} preload="auto" muted playsInline disablePictureInPicture disableRemotePlayback/>
-        <img className="runner-arc-backlight-end" alt="" src={file('backlight')}/>
-      </div>
+        <video ref={b} data-runner-source={lightPath} src={lightSrc} preload="auto" muted playsInline disablePictureInPicture disableRemotePlayback/>
+        <img ref={finalPlate} className="runner-arc-backlight-end" alt="" src={file('backlight')}/>
+      </div>}
+      {mode==='scroll' && <canvas className="runner-arc-frame" ref={canvas}/>}
     </div>
+    {mode==='trigger'&&<canvas ref={entryAperture} aria-hidden="true" className="runner-entry-aperture"/>}
     <div className="runner-arc-copy">
       <h2 className="runner-arc-question" aria-hidden="true">
-        {locale === 'es' ? <>¿Qué significa<br/>estar «sano»</> : copy.heading[0]} <em>{copy.heading[1]}</em>
+        {mode==='trigger' ? <>
+          {locale==='es'?<><span data-question-line="first">¿Qué significa</span><span data-question-line="second">estar «sano»</span></>
+            :<span data-question-line="first">{copy.heading[0]}</span>}
+          <em>{copy.heading[1]}</em>
+        </> : <>{locale==='es'?<>¿Qué significa<br/>estar «sano»</>:copy.heading[0]} <em>{copy.heading[1]}</em></>}
       </h2>
       <div className="runner-arc-evidence" ref={report} aria-hidden="true">
         <p className="runner-arc-kicker">{copy.heading.join(' ')}</p>
@@ -244,5 +750,16 @@ export function RunnerScrollArc() {
         <p className="runner-arc-source">{copy.sourceContext}</p>
       </div>
     </div>
-  </div>;
+  </div>
+  {mode==='trigger'&&<div className="runner-arc-controls" ref={controls} data-active="false" aria-label={locale==='es'?'Controles de la animación':'Animation controls'}>
+    <button type="button" data-motion-step data-ready="false" aria-disabled="true">{locale==='es'?'Ver datos':'See the data'}</button>
+    <a href="#runner-motion-static" onClick={event=>{event.preventDefault();onBypass?.(true);}}>
+      {locale==='es'?'Saltar animación':'Skip animation'}
+    </a>
+  </div>}
+  {mode==='scroll'&&scrubUnavailable&&<a href="?motion=trigger" className="runner-scrub-fallback">
+    {locale==='es'?'Este navegador no admite el vídeo ligado al desplazamiento. Prueba la opción B.':
+      'This browser cannot scrub the video. Try option B.'}
+  </a>}
+  </>;
 }

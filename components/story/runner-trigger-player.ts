@@ -1,0 +1,291 @@
+export type RunnerTriggerState = {
+  phase: 'hero' | 'approach' | 'question' | 'backlight' | 'evidence';
+  progress: number;
+  direction?: 'forward' | 'reverse';
+};
+
+type Request = 0 | 1 | 2;
+type Track = 'approach' | 'approach-return';
+
+const UNAVAILABLE_TRACK_MS = 3600;
+const STALLED_TRACK_MS = 2400;
+const APPROACH_SECONDS = 4.583;
+// Match the full duration of the original 148-frame, 60 Hz light transition.
+const APERTURE_MS = 148 * 1000 / 60;
+
+/** The approach follows native media time. From the held portrait onward,
+ * the same plate remains on glass and a reversible clock opens its aperture.
+ */
+export function createRunnerTriggerPlayer(
+  approach: HTMLVideoElement,
+  onTick: (state: RunnerTriggerState) => void,
+  {reverseApproach}: {reverseApproach?: HTMLVideoElement} = {},
+): {update(request: Request, visible: boolean): void; holdQuestion(): void; dispose(): void} {
+  const tracks: Array<readonly [Track, HTMLVideoElement]> = [['approach', approach]];
+  if (reverseApproach) tracks.push(['approach-return', reverseApproach]);
+  const clip = (track: Track) => track === 'approach' ? approach : reverseApproach!;
+  for (const [, video] of tracks) {
+    video.defaultMuted = true;
+    video.muted = true;
+    video.playsInline = true;
+    video.defaultPlaybackRate = 1;
+    video.playbackRate = 1;
+    video.loop = false;
+  }
+
+  let desired: Request = 0, previousRequest: Request = 0;
+  let visible = false, disposed = false;
+  let state: RunnerTriggerState = {phase: 'hero', progress: 0};
+  let lastSent: RunnerTriggerState | undefined;
+  let active: Track | undefined;
+  let playbackEpoch = 0, pendingEpoch = -1;
+  let cancelReturnLoad: (() => void) | undefined;
+  let raf: number | undefined, previousClock: number | undefined;
+  let stagnant = 0, previousTime = 0, pendingReverseFrame = false;
+
+  const canPlayNow = () => visible && !document.hidden && !disposed;
+  const tell = (phase: RunnerTriggerState['phase'], progress: number, direction?: RunnerTriggerState['direction']) => {
+    state = direction ? {phase, progress, direction} : {phase, progress};
+    if (lastSent?.phase === phase && lastSent.direction === direction && Math.abs(lastSent.progress - progress) < .001) return;
+    lastSent = state;
+    onTick(state);
+  };
+  const cancel = () => {
+    if (raf !== undefined) cancelAnimationFrame(raf);
+    raf = undefined;
+    previousClock = undefined;
+  };
+  const pause = (video: HTMLVideoElement) => {
+    if (!video.paused) video.pause();
+  };
+  const stop = () => {
+    cancelReturnLoad?.();
+    cancelReturnLoad = undefined;
+    playbackEpoch++;
+    pendingEpoch = -1;
+    active = undefined;
+    pendingReverseFrame = false;
+    for (const [, video] of tracks) pause(video);
+  };
+  const rewind = (video: HTMLVideoElement) => {
+    if (video.currentTime < 1/48) return;
+    try {
+      video.currentTime = 0;
+    } catch {
+      // If the source was revoked, its replacement will already start at zero.
+    }
+  };
+
+  function finish(track: Track) {
+    if (disposed || active !== track) return;
+    stop();
+    if (track === 'approach-return') tell('hero', 0);
+    else tell('question', 1);
+    schedule();
+  }
+
+  function resume() {
+    if (!active || cancelReturnLoad || !canPlayNow()) return;
+    const track = active, video = clip(track), epoch = playbackEpoch;
+    if (!video.paused || video.seeking || (!video.currentSrc && !video.getAttribute('src')) || pendingEpoch === epoch) return;
+    pendingEpoch = epoch;
+    try {
+      void video.play().then(() => {
+        if (playbackEpoch !== epoch || active !== track || disposed) {
+          if (active !== track) pause(video);
+          return;
+        }
+        pendingEpoch = -1;
+        if (!canPlayNow()) pause(video);
+      }, (error: unknown) => {
+        if (playbackEpoch !== epoch || active !== track || disposed) return;
+        pendingEpoch = -1;
+        if (!canPlayNow()) return;
+        if (error instanceof DOMException && error.name === 'AbortError') return;
+        if (error instanceof DOMException && error.name === 'NotSupportedError' && !video.currentSrc) return;
+        finish(track);
+      });
+    } catch {
+      finish(track);
+    }
+  }
+
+  function beginApproach() {
+    stop();
+    active = 'approach';
+    previousTime = 0;
+    stagnant = 0;
+    rewind(approach);
+    tell('approach', 0);
+    if (approach.error) finish('approach');
+    else resume();
+  }
+
+  function returnToHero(from: number) {
+    cancel();
+    stop();
+    const video = reverseApproach;
+    const duration = video?.duration ?? 0;
+    if (!video || video.error || from <= 1/120) { tell('hero', 0); return; }
+    const fromEnd = from >= 1 - 1/120;
+    if (!fromEnd && (video.readyState < 2 || !Number.isFinite(duration) || duration <= 0)) {
+      // Keep the forward frame on glass until we can decode its matching return.
+      const retry = () => returnToHero(from);
+      const fail = () => {stop(); tell('hero', 0);};
+      const timeout = setTimeout(fail, UNAVAILABLE_TRACK_MS);
+      cancelReturnLoad = () => {
+        clearTimeout(timeout);
+        video.removeEventListener('loadeddata', retry);
+        video.removeEventListener('error', fail);
+      };
+      active = 'approach-return';
+      video.addEventListener('loadeddata', retry, {once: true});
+      video.addEventListener('error', fail, {once: true});
+      video.preload = 'auto';
+      return;
+    }
+    const position = fromEnd ? 0 : (1 - from) * duration;
+    if (position > 1/120 && !Array.from({length: video.seekable.length}, (_, i) => i)
+      .some(i => video.seekable.start(i) <= position && video.seekable.end(i) >= position)) {
+      tell('hero', 0);
+      return;
+    }
+    try {
+      if (Math.abs(video.currentTime - position) > 1/120) video.currentTime = position;
+    } catch { tell('hero', 0); return; }
+    active = 'approach-return';
+    previousTime = position;
+    stagnant = 0;
+    pendingReverseFrame = video.seeking || video.readyState < 2;
+    if (!pendingReverseFrame) tell('approach', from, 'reverse');
+    resume();
+    schedule();
+  }
+
+  function tick(now: number) {
+    raf = undefined;
+    if (cancelReturnLoad || !canPlayNow()) return;
+    const delta = previousClock === undefined ? 0 : Math.max(0, now - previousClock);
+    previousClock = now;
+    if (!active && state.phase === 'hero' && desired >= 1) beginApproach();
+    else if (state.phase === 'question' && desired === 2) tell('backlight', 0, 'forward');
+    else if (state.phase === 'backlight') {
+      const direction = state.direction === 'reverse' ? -1 : 1;
+      const position = state.progress + direction * delta / APERTURE_MS;
+      if (position >= 1 - 1e-9 && direction > 0) tell('evidence', 1);
+      else if (position <= 1e-9 && direction < 0) tell('question', 1);
+      else tell('backlight', position, state.direction);
+    }
+
+    if (active) {
+      const track = active, video = clip(track), time = video.currentTime;
+      if (time > previousTime + 1/300) {
+        previousTime = time;
+        stagnant = 0;
+      } else {
+        stagnant += Math.min(delta, 125);
+      }
+      const duration = Number.isFinite(video.duration) && video.duration > 0 ? video.duration : APPROACH_SECONDS;
+      if (video.ended || stagnant >= (previousTime > 0 ? STALLED_TRACK_MS : UNAVAILABLE_TRACK_MS)) finish(track);
+      else if (!video.seeking && video.readyState >= 2) {
+        const progress = Math.min(1, time / duration);
+        if (track === 'approach-return') {
+          const priorProgress = pendingReverseFrame ? 1 : state.progress;
+          pendingReverseFrame = false;
+          tell('approach', Math.min(priorProgress, 1 - progress), 'reverse');
+        } else {
+          tell('approach', Math.max(state.progress, progress));
+        }
+        resume();
+      }
+    }
+    schedule();
+  }
+
+  function schedule() {
+    const needed = active !== undefined || state.phase === 'backlight' || (state.phase === 'hero' && desired >= 1)
+      || (state.phase === 'question' && desired === 2);
+    if (raf === undefined && canPlayNow() && needed) raf = requestAnimationFrame(tick);
+  }
+
+  function update(request: Request, isVisible: boolean) {
+    if (disposed) return;
+    visible = isVisible;
+    const freshEvidence = request === 2 && previousRequest !== 2;
+    previousRequest = request;
+    if (request === 0 && active !== 'approach-return') {
+      if (reverseApproach && (state.phase === 'question' || state.phase === 'approach') && desired !== 0) {
+        desired = 0;
+        returnToHero(state.phase === 'question' ? 1 : state.progress);
+        return;
+      }
+      if (desired !== 0 || state.phase !== 'hero' || active !== undefined) {
+        cancel();
+        stop();
+        for (const [, video] of tracks) rewind(video);
+      }
+      desired = 0;
+      tell('hero', 0);
+      return;
+    }
+    if (active !== 'approach-return') {
+      if (request === 1) {
+        desired = 1;
+        if (state.phase === 'evidence' || (state.phase === 'backlight' && state.direction === 'forward')) {
+          previousClock = undefined;
+          tell('backlight', state.progress, 'reverse');
+        }
+      } else if (freshEvidence && (state.phase === 'question' || (state.phase === 'backlight' && state.direction === 'reverse'))) {
+        desired = 2;
+        if (state.phase === 'backlight') {
+          previousClock = undefined;
+          tell('backlight', state.progress, 'forward');
+        }
+      } else if (desired === 0) {
+        // A gesture that began at the hero may only start the approach.
+        desired = 1;
+      }
+    }
+    wake();
+  }
+
+  function wake() {
+    if (!canPlayNow()) {
+      if (active) pause(clip(active));
+      cancel();
+      return;
+    }
+    resume();
+    schedule();
+  }
+
+  const ended = tracks.map(([track, video]) => ({video, end: () => finish(track)}));
+  for (const {video, end} of ended) {
+    video.addEventListener('ended', end);
+    video.addEventListener('error', end);
+    video.addEventListener('loadeddata', wake);
+  }
+  document.addEventListener('visibilitychange', wake);
+  return {
+    update,
+    holdQuestion() {
+      if (disposed) return;
+      stop();
+      cancel();
+      desired = 1;
+      tell('question', 1);
+    },
+    dispose() {
+      if (disposed) return;
+      disposed = true;
+      cancel();
+      stop();
+      for (const {video, end} of ended) {
+        video.removeEventListener('ended', end);
+        video.removeEventListener('error', end);
+        video.removeEventListener('loadeddata', wake);
+      }
+      document.removeEventListener('visibilitychange', wake);
+    },
+  };
+}
