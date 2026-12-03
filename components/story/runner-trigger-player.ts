@@ -52,21 +52,31 @@ export function createRunnerTriggerPlayer(
   let stagnant = 0, previousTime = 0, pendingReverseFrame = false, sampling = false;
   let waitingForSheet = 0, fadingToStill = false;
   let enteringOnFrames = false, entryHeld = false, entrySeekAt = -Infinity;
-  let presentedTime = -1, entryCallback = 0;
+  let presentedTime = -1, entryCallback = 0, presentationSerial = 0, seenPresentation = 0;
+  let callbackTrack: Track | undefined, nativeEnded = false;
+  let pendingFrames: {track: Track; from: number; forced: boolean; waiting: number} | undefined;
 
-  const watchEntry = () => {
-    if (!enteringOnFrames || typeof approach.requestVideoFrameCallback !== 'function') return;
-    entryCallback = approach.requestVideoFrameCallback((_, metadata) => {
+  const cancelPresentation = () => {
+    if (entryCallback && callbackTrack) clip(callbackTrack).cancelVideoFrameCallback(entryCallback);
+    entryCallback = 0;callbackTrack = undefined;
+  };
+  const watchPresentation = (track: Track) => {
+    const video = clip(track), epoch = playbackEpoch;
+    if (active !== track || entryCallback || typeof video.requestVideoFrameCallback !== 'function') return;
+    callbackTrack = track;
+    entryCallback = video.requestVideoFrameCallback((_, metadata) => {
+      if (active !== track || playbackEpoch !== epoch || disposed) return;
       entryCallback = 0;
-      if (!enteringOnFrames || disposed) return;
+      if (presentedTime < 0 || Math.abs(metadata.mediaTime - presentedTime) > 1 / 300) presentationSerial++;
       presentedTime = metadata.mediaTime;
       // A decoded frame may be ahead of the source clock after a catch-up
       // seek. Park it behind the moving cells until that exact frame is due.
-      if (Math.round(presentedTime * 60) > Math.round(state.progress * 274)) {
+      if (enteringOnFrames && track === 'approach' && Math.round(presentedTime * 60) > Math.round(state.progress * 274)) {
         entryHeld = true;
         pause(approach);
       }
-      watchEntry();
+      watchPresentation(track);
+      schedule();
     });
   };
 
@@ -95,9 +105,11 @@ export function createRunnerTriggerPlayer(
     sampling = false;
     enteringOnFrames = entryHeld = false;
     presentedTime = -1;
+    presentationSerial = seenPresentation = 0;
+    nativeEnded = false;
+    pendingFrames = undefined;
     entrySeekAt = -Infinity;
-    if (entryCallback) approach.cancelVideoFrameCallback(entryCallback);
-    entryCallback = 0;
+    cancelPresentation();
     waitingForSheet = 0;
     fadingToStill = false;
     pendingReverseFrame = false;
@@ -120,28 +132,42 @@ export function createRunnerTriggerPlayer(
     schedule();
   }
 
-  function useFrames(track: Track, from = state.progress) {
+  function visibleProgress(track: Track) {
+    if (!sampling && active === track && presentedTime >= 0 && typeof clip(track).requestVideoFrameCallback === 'function') {
+      const progress = Math.min(1, Math.max(0, Math.round(presentedTime * 60) / 274));
+      return track === 'approach-return' ? Math.min(state.progress, 1 - progress) : Math.max(state.progress, progress);
+    }
+    return state.progress;
+  }
+
+  function useFrames(track: Track, from = visibleProgress(track), forced = true) {
     if (!frameFallback) {finish(track); return;}
-    const continuingEntry = enteringOnFrames;
+    const status = frameFallback(from, track === 'approach-return');
+    if (status === 'loading' || (status === 'unavailable' && !forced)) {
+      const waiting = pendingFrames?.track === track ? pendingFrames.waiting : 0;
+      pendingFrames = {track, from, forced, waiting};
+      if (!active) active = track;
+      schedule();
+      return;
+    }
     pause(clip(track));
     playbackEpoch++;
     pendingEpoch = -1;
     active = track;
     sampling = true;
     enteringOnFrames = entryHeld = false;
-    if (entryCallback) approach.cancelVideoFrameCallback(entryCallback);
-    entryCallback = 0;
+    cancelPresentation();
+    pendingFrames = undefined;
     waitingForSheet = 0;
-    frameFallback(from, track === 'approach-return');
-    if (!continuingEntry) previousClock = undefined;
+    if (status === 'unavailable') {fadingToStill = true;onFramesUnavailable?.();}
     tell('approach', from, track === 'approach-return' ? 'reverse' : undefined);
     schedule();
   }
 
   function resume() {
-    if (!active || (sampling && !enteringOnFrames) || entryHeld || cancelReturnLoad || !canPlayNow()) return;
+    if (!active || (sampling && !enteringOnFrames) || entryHeld || pendingFrames?.forced || nativeEnded || cancelReturnLoad || !canPlayNow()) return;
     const track = active, video = clip(track), epoch = playbackEpoch;
-    if (!video.paused || video.seeking || (!video.currentSrc && !video.getAttribute('src')) || pendingEpoch === epoch) return;
+    if (video.error || video.ended || !video.paused || video.seeking || (!video.currentSrc && !video.getAttribute('src')) || pendingEpoch === epoch) return;
     pendingEpoch = epoch;
     try {
       void video.play().then(() => {
@@ -178,13 +204,14 @@ export function createRunnerTriggerPlayer(
       previousClock = entry?.now ?? performance.now();
       frameFallback(progress, false);
       tell('approach', progress);
-      watchEntry();
+      watchPresentation('approach');
       if (approach.error) useFrames('approach', progress);
       else resume();
       schedule();
       return;
     }
     tell('approach', 0);
+    watchPresentation('approach');
     if (approach.error || (frameFallback && approach.readyState < 2)) useFrames('approach', 0);
     else resume();
   }
@@ -194,12 +221,16 @@ export function createRunnerTriggerPlayer(
     stop();
     const video = reverseApproach;
     const duration = video?.duration ?? 0;
-    if (video && frameFallback && from > 1/120 && (video.error || video.readyState < 2 || !Number.isFinite(duration))) {
+    const frameClock = Boolean(video && typeof video.requestVideoFrameCallback === 'function');
+    const sourceFrame = Math.min(274, Math.max(0, Math.round(from * 274)));
+    const atHero = frameClock ? sourceFrame === 0 : from <= 1/120;
+    if (frameClock) from = sourceFrame / 274;
+    if (video && frameFallback && !atHero && (video.error || video.readyState < 2 || !Number.isFinite(duration))) {
       useFrames('approach-return', from);
       return;
     }
-    if (!video || video.error || from <= 1/120) { tell('hero', 0); return; }
-    const fromEnd = from >= 1 - 1/120;
+    if (!video || video.error || atHero) { tell('hero', 0); return; }
+    const fromEnd = frameClock ? sourceFrame === 274 : from >= 1 - 1/120;
     if (!fromEnd && (video.readyState < 2 || !Number.isFinite(duration) || duration <= 0)) {
       // Keep the forward frame on glass until we can decode its matching return.
       const retry = () => returnToHero(from);
@@ -216,7 +247,7 @@ export function createRunnerTriggerPlayer(
       video.preload = 'auto';
       return;
     }
-    const position = fromEnd ? 0 : (1 - from) * duration;
+    const position = fromEnd ? 0 : frameClock ? (274 - sourceFrame) / 60 : (1 - from) * duration;
     if (position > 1/120 && !Array.from({length: video.seekable.length}, (_, i) => i)
       .some(i => video.seekable.start(i) <= position && video.seekable.end(i) >= position)) {
       if (frameFallback) useFrames('approach-return', from); else tell('hero', 0);
@@ -233,6 +264,7 @@ export function createRunnerTriggerPlayer(
     stagnant = 0;
     pendingReverseFrame = video.seeking || video.readyState < 2;
     if (!pendingReverseFrame) tell('approach', from, 'reverse');
+    watchPresentation('approach-return');
     resume();
     schedule();
   }
@@ -266,9 +298,8 @@ export function createRunnerTriggerPlayer(
         // refresh. Claim it before asking for an unready fallback sheet; it
         // advances the displayed pose without skipping ahead of the clock.
         enteringOnFrames = sampling = entryHeld = false;
-        if (entryCallback) approach.cancelVideoFrameCallback(entryCallback);
-        entryCallback = 0;
-        previousTime = approach.currentTime;
+        previousTime = presentedTime;
+        seenPresentation = presentationSerial;
         stagnant = 0;
         tell('approach', decodedFrame / 274);
         resume();
@@ -306,20 +337,22 @@ export function createRunnerTriggerPlayer(
         }
       }
     } else if (active) {
-      const track = active, video = clip(track), time = video.currentTime;
-      if (time > previousTime + 1/300) {
+      const track = active, video = clip(track);
+      const frameClock = typeof video.requestVideoFrameCallback === 'function';
+      const time = frameClock ? presentedTime : video.currentTime;
+      const moved = time >= 0 && (frameClock ? presentationSerial !== seenPresentation : time > previousTime + 1/300);
+      if (moved) {
         previousTime = time;
+        seenPresentation = presentationSerial;
         stagnant = 0;
+        if (pendingFrames && !pendingFrames.forced) pendingFrames = undefined;
       } else {
         stagnant += Math.min(delta, 125);
       }
       const duration = Number.isFinite(video.duration) && video.duration > 0 ? video.duration : APPROACH_SECONDS;
-      if (video.ended) finish(track);
-      else if (frameFallback && stagnant >= 100 && (typeof clockedEntry !== 'function' || clockedEntry()))
-        useFrames(track, pendingReverseFrame ? 1 - previousTime / duration : state.progress);
-      else if (stagnant >= (previousTime > 0 ? STALLED_TRACK_MS : UNAVAILABLE_TRACK_MS)) finish(track);
-      else if (!video.seeking && video.readyState >= 2) {
-        const progress = Math.min(1, time / duration);
+      const complete = time >= duration - 1 / 60 - .002;
+      if (!video.seeking && video.readyState >= 2 && time >= 0) {
+        const progress = Math.min(1, Math.max(0, frameClock ? Math.round(time * 60) / 274 : time / duration));
         if (track === 'approach-return') {
           const priorProgress = pendingReverseFrame ? 1 : state.progress;
           pendingReverseFrame = false;
@@ -329,6 +362,22 @@ export function createRunnerTriggerPlayer(
         }
         resume();
       }
+      if ((nativeEnded || video.ended) && (!frameClock || complete)) finish(track);
+      else if (pendingFrames?.forced || nativeEnded || video.ended || video.error ||
+          (frameFallback && stagnant >= 100 && (typeof clockedEntry !== 'function' || clockedEntry()))) {
+        useFrames(track, state.phase === 'approach' ? state.progress : pendingFrames?.from ?? state.progress,
+          Boolean(pendingFrames?.forced || nativeEnded || video.ended || video.error));
+        if (pendingFrames) {
+          pendingFrames.waiting += delta;
+          if (pendingFrames.waiting > UNAVAILABLE_TRACK_MS) {
+            const from = pendingFrames.from;
+            pendingFrames = undefined;
+            pause(video);cancelPresentation();
+            sampling = true;enteringOnFrames = false;fadingToStill = true;waitingForSheet = 0;
+            onFramesUnavailable?.();tell('approach', from, track === 'approach-return' ? 'reverse' : undefined);
+          }
+        }
+      } else if (stagnant >= (previousTime > 0 ? STALLED_TRACK_MS : UNAVAILABLE_TRACK_MS)) finish(track);
     }
     schedule();
   }
@@ -347,7 +396,7 @@ export function createRunnerTriggerPlayer(
     if (request === 0 && active !== 'approach-return') {
       if (reverseApproach && (state.phase === 'question' || state.phase === 'approach') && desired !== 0) {
         desired = 0;
-        returnToHero(state.phase === 'question' ? 1 : state.progress);
+        returnToHero(state.phase === 'question' ? 1 : visibleProgress('approach'));
         return;
       }
       if (desired !== 0 || state.phase !== 'hero' || active !== undefined) {
@@ -392,7 +441,13 @@ export function createRunnerTriggerPlayer(
     schedule();
   }
 
-  const ended = tracks.map(([track, video]) => ({video, end: () => {if (!sampling) finish(track);},
+  const ended = tracks.map(([track, video]) => ({video, end: () => {
+    if (active !== track || sampling) return;
+    nativeEnded = true;
+    const time = typeof video.requestVideoFrameCallback === 'function' ? presentedTime : video.currentTime;
+    if (time >= video.duration - 1 / 60 - .002) finish(track);
+    else {useFrames(track, visibleProgress(track));schedule();}
+  },
     fail: () => {if (active === track && !sampling) useFrames(track);}}));
   for (const {video, end, fail} of ended) {
     video.addEventListener('ended', end);

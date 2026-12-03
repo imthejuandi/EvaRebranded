@@ -76,7 +76,7 @@
   .runner-arc[data-arc-mode="trigger"] .runner-arc-question{
     position:absolute;
     inset-inline:0;
-    top:calc(50% + 50% * var(--arc-mobile-height) - var(--arc-safe-bottom) / 2);
+    top:calc(50% + 50% * var(--arc-question-height,var(--arc-mobile-height)) - var(--arc-safe-bottom) / 2);
     transform:translateY(-50%);
     margin:0!important;
   }
@@ -95,6 +95,9 @@
 @media(max-width:720px){
   /* The outer aperture owns the lower fade, timed to the question's first words. */
   .runner-arc[data-arc-mode="trigger"] .runner-arc-approach{
+    inset:auto;
+    left:var(--arc-media-left,0px);top:var(--arc-media-top,0px);
+    width:var(--arc-media-width,100%);height:var(--arc-media-height,100%);
     mask-image:linear-gradient(to right,var(--arc-matte-edge),#000 12%,#000 88%,var(--arc-matte-edge)),linear-gradient(to bottom,var(--arc-matte-edge),#000 9% 100%);
   }
 }
