@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "status": "published_and_verified",
+  "status": "superseded_after_owner_regression_report",
   "scope": "Two mobile-only runner refinements. Delay the broad lower fade until the first question words appear and round the violet background beside the face in the second scene.",
   "mobile_fade": {
     "pre_text_solid_percent": 97.5,
@@ -65,5 +65,11 @@
   "ui_source": {
     "github": "45bda2b4e45774724bd2747116ccf56636dccb5e",
     "sites": "6afab8ea6de81525c13b5d30e3ce1b3c87e847be"
+  },
+  "owner_regression_report": {
+    "date": "2026-12-03",
+    "reported": "Freeze, remaining early lower shade and resizing while held.",
+    "verification_gap": "The version91 finishing checks covered matte values/endpoints and a smooth warm deployment run. They did not reject the stalled-presentation path or the early boxed picture plane.",
+    "repair_record": "docs/runner-transition-repair-qa.json"
   }
 }
