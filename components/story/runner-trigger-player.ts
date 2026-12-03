@@ -72,6 +72,11 @@ export function createRunnerTriggerPlayer(
       entryCallback = 0;
       if (presentedTime < 0 || Math.abs(metadata.mediaTime - presentedTime) > 1 / 300) presentationSerial++;
       presentedTime = metadata.mediaTime;
+      // Freeze the actual final movie frame before `ended` can change its
+      // compositor surface or start a lower-resolution fallback.
+      if(!sampling&&!video.seeking&&video.readyState>=2&&Math.round(presentedTime*60)>=RUNNER_APPROACH_LAST_FRAME){
+        finish(track);return;
+      }
       // A decoded frame may be ahead of the source clock after a catch-up
       // seek. Park it behind the moving cells until that exact frame is due.
       if (enteringOnFrames && track === 'approach' && Math.round(presentedTime * 60) > Math.round(state.progress * RUNNER_APPROACH_LAST_FRAME)) {
@@ -365,7 +370,10 @@ export function createRunnerTriggerPlayer(
         }
         resume();
       }
-      if ((nativeEnded || video.ended) && (!frameClock || complete)) finish(track);
+      const awaitingFinal=frameClock&&nativeEnded&&!video.error&&video.readyState>=2
+        &&time>=(RUNNER_APPROACH_LAST_FRAME-1)/60-.002&&!complete&&stagnant<100;
+      if ((frameClock&&complete)||((nativeEnded||video.ended)&&(!frameClock||complete))) finish(track);
+      else if(awaitingFinal) schedule();
       else if (pendingFrames?.forced || nativeEnded || video.ended || video.error ||
           (frameFallback && stagnant >= 100 && (typeof clockedEntry !== 'function' || clockedEntry()))) {
         useFrames(track, state.phase === 'approach' ? state.progress : pendingFrames?.from ?? state.progress,
@@ -449,6 +457,11 @@ export function createRunnerTriggerPlayer(
     nativeEnded = true;
     const time = typeof video.requestVideoFrameCallback === 'function' ? presentedTime : video.currentTime;
     if (time >= video.duration - 1 / 60 - .002) finish(track);
+    // A final compositor callback can be queued just behind ended. Keep the
+    // healthy movie visible for that callback; an early-ended moving shot
+    // still completes through the frame bank immediately.
+    else if(typeof video.requestVideoFrameCallback==='function'&&!video.error&&video.readyState>=2
+      &&time>=(RUNNER_APPROACH_LAST_FRAME-1)/60-.002){stagnant=0;schedule();}
     else {useFrames(track, visibleProgress(track));schedule();}
   },
     fail: () => {if (active === track && !sampling) useFrames(track);}}));

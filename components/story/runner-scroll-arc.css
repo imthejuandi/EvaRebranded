@@ -54,8 +54,8 @@
     align-items:end;padding-bottom:max(14px,env(safe-area-inset-bottom,0px));
   }
   .runner-arc[data-arc-mode="trigger"] .runner-arc-evidence{
-    max-height:calc(100svh - 76px - max(14px,env(safe-area-inset-bottom,0px)));
-    max-height:calc(100dvh - 76px - max(14px,env(safe-area-inset-bottom,0px)));
+    max-height:calc(100svh - max(200px,30svh) - max(14px,env(safe-area-inset-bottom,0px)));
+    max-height:calc(100dvh - max(200px,30dvh) - max(14px,env(safe-area-inset-bottom,0px)));
     overflow-y:auto;overscroll-behavior:contain;
   }
   .runner-arc[data-arc-mode="trigger"] .runner-arc-evidence:not([inert]){pointer-events:auto}
@@ -192,3 +192,22 @@
    foreground plane. Native decoders paint into this single visible surface. */
 .runner-arc-lit-portrait{z-index:4}
 .runner-light-decoders{position:absolute;inset:0;opacity:0;pointer-events:none}
+
+/* Beside-copy contrast lives outside the protected profile. It arrives with
+   the first words and stays unchanged between question and evidence. */
+@media(width > 720px){
+  .runner-arc[data-arc-mode="trigger"] .runner-arc-ink{
+    display:block;position:absolute;inset:0;z-index:2;
+    opacity:var(--arc-ink-alpha,0);
+    background:linear-gradient(to right,transparent calc(51.7% - var(--arc-copy-feather,100px)),var(--runner-field,#0b1010) 51.7%);
+  }
+}
+
+/* Prepare the camera compositor while the native runner still owns the screen.
+   The tiny primer is below one display code value. During the shot, hidden
+   canvases have zero opacity; the healthy held movie remains the sole image. */
+.runner-arc[data-arc-mode="trigger"]{opacity:clamp(.001,var(--arc-show),1);will-change:opacity}
+.runner-arc[data-arc-mode="trigger"] .runner-arc-approach{will-change:transform}
+.runner-arc[data-arc-mode="trigger"] .runner-arc-focus-frames{will-change:opacity}
+.runner-arc[data-arc-mode="trigger"] .runner-arc-focus-frames[hidden]{display:block!important;opacity:0}
+.runner-arc[data-arc-mode="trigger"][data-arc-cut="original"] .runner-arc-focus-frames[hidden]{opacity:.001}

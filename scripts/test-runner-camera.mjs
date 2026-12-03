@@ -6,16 +6,16 @@ const cases=[
  {width:390,height:844,mobile:true,nativeScale:.5474247685,nativeLeft:-41.4875,nativeTop:126.375},
  {width:1366,height:840,mobile:false,nativeScale:.6377748843,nativeLeft:407.48125,nativeTop:75.59375},
 ];
-test('one camera follows a straight line at constant middle velocity, then holds through the remaining real pose',()=>{
+test('one camera follows a straight path with steady proportional enlargement, then holds during the real settling pose',()=>{
  for(const layout of cases){
   const start=runnerCameraPose(0,layout),end=runnerCameraPose(1,layout);
   let prior=0;
   for(let f=0;f<=299;f++){
-   const p=runnerCameraPose(f/299,layout),u=runnerCameraTravel(f/60);
+   const p=runnerCameraPose(f/299,layout),u=p.travel;
    assert.ok(u>=prior);prior=u;
    for(const key of ['neutralScale','neutralX','neutralY'])assert.ok(Math.abs(p[key]-(start[key]+(end[key]-start[key])*u))<1e-8);
    if(f>=RUNNER_CAMERA_ARRIVAL_FRAME)for(const key of ['neutralScale','neutralX','neutralY'])assert.equal(p[key],end[key]);
-   if(f>8&&f<225){const next=runnerCameraPose((f+1)/299,layout);assert.ok(Math.abs((next.travel-p.travel)-1/(60*(3.9-.12)))<1e-8);}
+   if(f>22&&f<232){const next=runnerCameraPose((f+1)/299,layout);const clockStep=runnerCameraTravel((f+1)/60)-runnerCameraTravel(f/60);assert.ok(Math.abs(Math.log(next.neutralScale/p.neutralScale)-Math.log(end.neutralScale/start.neutralScale)*clockStep)<1e-8);}
   }
  }
 });
@@ -23,10 +23,26 @@ test('one camera follows a straight line at constant middle velocity, then holds
 test('the first registered source transform exactly restores the native video projection on both layouts',()=>{
  const g=.960297372263512,n=.8444444444444444*g,nx=577.2*g+39.11564669,ny=66*g+21.95357208;
  for(const layout of cases){
-  const pose=runnerCameraPose(0,layout),crop=layout.mobile?224:0;
+  const pose=runnerCameraPose(0,layout),crop=0;
   for(const [x,y] of [[0,0],[432,540],[864,1080]]){
    assert.ok(Math.abs(pose.x+pose.rawScale*(n*x+nx-crop)-(layout.nativeLeft+layout.nativeScale*x))<1e-7);
    assert.ok(Math.abs(pose.y+pose.rawScale*(n*y+ny)-(layout.nativeTop+layout.nativeScale*y))<1e-7);
   }
+ }
+});
+
+// The close-up must fit the actual picture space, even with short mobile copy.
+test('protected profile fits the art rectangle and pickup avoids a sudden enlargement',()=>{
+ for(const c of [{width:393,height:724,mobile:true,artBottom:365-52},
+ {width:390,height:844,mobile:true,artBottom:504-52},
+ {width:320,height:568,mobile:true,artTop:52,artBottom:255-40},
+ {width:721,height:844,mobile:false,copyLeft:721*.517,artBottom:812}]){
+  const layout={nativeScale:.5474247685,nativeLeft:-41.4875,nativeTop:126.375,artTop:64,...c};
+  const a=runnerCameraPose(0,layout),b=runnerCameraPose(1,layout),half=runnerCameraPose(30/299,layout);
+  const point=(x,y)=>[b.x+b.rawScale*x,b.y+b.rawScale*y];
+  const [left,top]=point(145,155),[right,bottom]=point(805,805);
+  assert.ok(left>=15);assert.ok(right<=(layout.mobile?layout.width:layout.copyLeft-20)-15);
+  assert.ok(top>=layout.artTop);assert.ok(bottom<=layout.artBottom);
+  assert.ok(half.neutralScale/a.neutralScale<1.27);
  }
 });

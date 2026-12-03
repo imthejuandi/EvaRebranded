@@ -532,3 +532,31 @@ test('the approach keeps native cadence and advances exactly sixty fallback sour
     } finally {f.close();}
   }
 });
+
+
+test('the actual final movie frame pauses before ended without changing to sampled frames',()=>{
+ const requested=[],f=fixture({frameFallback(p){requested.push(p);return 'ready';}});
+ try{
+  f.player.update(1,true);f.frame();
+  f.approach.present(298/60);f.frame();
+  assert.equal(f.state().phase,'approach');
+  f.approach.present(299/60);
+  assert.deepEqual(f.state(),{phase:'question',progress:1});
+  assert.equal(f.approach.paused,true);assert.ok(!f.approach.ended);
+  assert.equal(requested.length,0);
+ }finally{f.close();}
+});
+
+test('ended just ahead of the final compositor callback preserves the healthy video surface',()=>{
+ const requested=[],f=fixture({frameFallback(p){requested.push(p);return 'ready';}});
+ try{
+  f.player.update(1,true);f.frame();
+  f.approach.present(298/60);f.frame();
+  f.approach.ended=true;f.approach.dispatchEvent(new Event('ended'));f.frame();
+  assert.equal(f.state().phase,'approach');assert.ok(!f.state().sampled);
+  assert.equal(requested.length,0);
+  f.approach.present(299/60);
+  assert.deepEqual(f.state(),{phase:'question',progress:1});
+  assert.equal(requested.length,0);
+ }finally{f.close();}
+});
