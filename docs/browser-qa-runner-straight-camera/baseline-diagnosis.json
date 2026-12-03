@@ -1,0 +1,121 @@
+{
+  "scope": "Independent current published94 diagnosis; verified local production, UI source172f1be and documentationHEADc024a07. No repository changes.",
+  "browser": "All owned browsers closed; baseline full-flow captures and same-frame ablations complete.",
+  "shade": {
+    "readingInk": "Opacity0 beforewords; removing it changes exactly0 RGB pixels at sampledF8/80/132/205.",
+    "bottomFeather": {
+      "frames": [
+        80,
+        132,
+        205
+      ],
+      "bodyPixelsBrightenedOver2LumaWhenRemoved": [
+        3509,
+        4423,
+        6769
+      ],
+      "maxLumaGains": [
+        186.2696,
+        168.618,
+        144.8486
+      ]
+    },
+    "topAndSides": "No warm-body pixels brighten by more than2 luma in sampledphases when these alone are removed.",
+    "stalledCover": "Opacity0 and pixel-identical when removed in the healthy sampled earlypath.",
+    "conclusion": "Three measured pretext darkening contributors exist: early radial trail, early entry aperture, later shared bottom feather. The reading ink is not the measured cause.",
+    "lockedEarlyFrame10": {
+      "baselineRestoreRgbMaxDifference": 0,
+      "baselineRestoreRgbMae": 0,
+      "mobileTrail": {
+        "opacity": 0.293985,
+        "bodyPixelsBrightenedOver2": 4986,
+        "maxLumaGain": 20.3518
+      },
+      "mobileEntry": {
+        "opacity": 0.253893,
+        "bodyPixelsBrightenedOver2": 1439,
+        "maxLumaGain": 14.8544
+      },
+      "mobileAllFxOff": {
+        "bodyPixelsBrightenedOver2": 6425,
+        "maxLumaGain": 28.5644
+      },
+      "desktopEntry": {
+        "opacity": 0.31626,
+        "bodyPixelsBrightenedOver2": 2124,
+        "maxLumaGain": 20.2074
+      },
+      "inkAndHealthyCover": "Removing either is RGB-identical."
+    }
+  },
+  "motion": {
+    "method": "Composed sourceworker's275 anatomical face-patch records with every measured renderedCSS rectangle and source frame. Mobilecrop uses encodedF/60, verified from master-runner.py.",
+    "mobile": {
+      "observedCameraRafStates": 210,
+      "observedUniqueCameraFrames": 103,
+      "headStartCssPx": [
+        216.667,
+        236.031
+      ],
+      "headEndCssPx": [
+        139.672,
+        243.212
+      ],
+      "maxDistanceFromStraightABLineCssPx": 86.9614,
+      "initialToFinalHeadMagnification": 5.0354,
+      "cssProjectionHeightStartEnd": [
+        700.0554,
+        622.4375
+      ],
+      "cssProjectionHeightChangePercent": -11.0874
+    },
+    "desktop": {
+      "observedCameraRafStates": 346,
+      "observedUniqueCameraFrames": 201,
+      "headStartCssPx": [
+        707.543,
+        203.393
+      ],
+      "headEndCssPx": [
+        479.111,
+        328.222
+      ],
+      "maxDistanceFromStraightABLineCssPx": 58.5007,
+      "initialToFinalHeadMagnification": 5.8319,
+      "cssProjectionHeightStartEnd": [
+        815.724,
+        840
+      ],
+      "cssProjectionHeightChangePercent": 2.976
+    },
+    "conclusion": "Runtime1x does not imply constant anatomical zoom/gait. Authored source, cropfollow and additional runtime registration easing combine into a curved, nonuniform head path and a near-hold at the end. Pure camera motion cannot be inferred by calling anatomical head motion camera-only."
+  },
+  "fullFlow": {
+    "mobileDeliveredFrames": 341,
+    "desktopDeliveredFrames": 382,
+    "errors": [],
+    "actualGate": 0
+  },
+  "artifacts": {
+    "fullFlow": "/tmp/eva95-baseline-{warm,desktop}-capture/",
+    "individualSameFrameAblations": "/tmp/eva95-shade-{mobile,desktop}-f{8,80,132,205}/",
+    "correctedRadialTrailAblation": "/tmp/eva95-trail-mobile-f8/",
+    "shadeMetrics": "/tmp/eva95-shade-initial-metrics.json",
+    "trailMetrics": "/tmp/eva95-trail-mobile-f8/metrics.json",
+    "motionSummary": "/tmp/eva95-composite-summary.json",
+    "motionPlot": "/tmp/eva95-composite-trajectory.png",
+    "perRafAndInterpolatedSourceSeries": "/tmp/eva95-baseline-{warm,desktop}-capture/composite-head-trajectory.json",
+    "lockedEarlyAblation": "/tmp/eva95-locked-{mobile,desktop}-f8/ (actualsourceframe10)",
+    "lockedEarlyMetrics": "/tmp/eva95-locked-metrics.json",
+    "nativeACalibration": "/tmp/eva95-native-A-calibration.json"
+  },
+  "limits": [
+    "Anatomical patch includes actual gait, head rotation and blur; reported path is not a pure-camera measurement.",
+    "Source rawface records approximate the C1 replacement bridge in the first9camera cells; interpret that boundary with actualsourcepixel comparisons.",
+    "All delivered screencast frames are retained, but captures can drop/coalesce paints; absent sourceIDs in the275frame chart are explicitly interpolated.",
+    "Partialmask ablations on desktop are not used as causal evidence: its originalsharedmask is already none.",
+    "Originalablation script missed radialtrail because Chromium serialized away the wordellipse. Correctedradial-gradient selector reran the F8case and supplied the reported trailmetrics.",
+    "Early firstpass desktop ablation had a canvas/native ownership race and is rejected. Finalearlyverification blocks bothRAF andrVFC, disablesplay, and restoresbaselinepixel-identically.",
+    "Desktopnative rawsize was initially confused with approachwidth; freshffprobe confirmsnative864x1080bothformats. Correctednativeaffine is recorded in calibrationJSON and was sent before encoding."
+  ]
+}

@@ -1,0 +1,442 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-03",
+  "status": "published_and_live_verified",
+  "scope": "Runner opening only; approved wording, clinical claims, dashboard, lower-page chapters and real customer services preserved.",
+  "owner_request": [
+    "Remove dark shade before text.",
+    "Straight even A→B zoom, matching native and clear running pace; inspect consecutive frames and correct failures."
+  ],
+  "root_causes": [
+    "Version94 short622px projection exposed an internal film edge on844px phone; the22px feather darkened actual body pixels.",
+    "Extra radial trail and fixed entry aperture also darkened early body pixels.",
+    "Baked1.3×retime, mobile followpan and independent CSS ease produced a compound nonuniform camera; playbackRate1 was insufficient proof."
+  ],
+  "implementation": {
+    "source": "300frames,60fps,5s original unpaced gait; established hair/ink cleanup retained; exact mirrored reverse and endpoint PNGs;30new assets.",
+    "camera": "One neutral global similarity: desired straight A→B path multiplied by inverse source camera. Constant middle speed and120ms start/end ramps. Camera arrivesF234/3.9s atfull-height picture with5% overscan; natural stride/head movement remains.",
+    "atomic_clock": "Native rVFC and ready fallback draw apply the same source-frame correction in the same paint; a later RAF uses stored presented progress rather than rolling geometry back.",
+    "coverage": "Full source plane projects before viewport clipping on all widths; no persistent approach/body mask, radial trail, entry aperture or internal lower feather. Prepared native-matching feather is composited only into preroll/R0–7, withR8raw. Hero700px feather breakpoint respected even where camera format remains mobile to720px.",
+    "reading": "Words start only after the actually presented camera arrivalF234, while the real finishing pose continues toEOF299. This supersedes version94 waiting untilEOF, and avoids a stationary empty pause. First text and evidence share one fixed terminal camera. Independent ink arrives with words; mobile copy keeps14px bottom inset.",
+    "retained": "Biomarker/hero outro before zoom, exact gait gates3/111/207, source-presentation stall guard, bounded caches, reverse caps, instant top reset/replay,1.2× rounded backlight, responsive copy and source history."
+  },
+  "reviewers": [
+    {
+      "agent": "/root/handoff_executor",
+      "role": "Source cadence, camera calibration, master/reverse/media and composed C1 renderer",
+      "record": "docs/browser-qa-runner-straight-camera/asset-manifest.json"
+    },
+    {
+      "agent": "/root/handoff_frames",
+      "role": "Independent browser frame/clock, shade, startup and regression reviewer",
+      "verdict": "PASS for requested pretextshade removal, onecamera path, sourcegaittiming and retained functionalguards; correctedneverreadreverse passes atF200 withallalphaszero.",
+      "record": "docs/browser-qa-runner-straight-camera/engineering-summary.json"
+    },
+    {
+      "agent": "/root/handoff_review",
+      "role": "Independent visual/UX reviewer of1308 consecutive delivered images and lean startup controls",
+      "verdict": "PASS",
+      "record": "docs/browser-qa-runner-straight-camera/visual-review.json"
+    }
+  ],
+  "checks": {
+    "unit_tests": 34,
+    "typescript": "Both checkouts pass.",
+    "production_builds": "Both pass.",
+    "browser": {
+      "status": "PASS for requested pretextshade removal, onecamera path, sourcegaittiming and retained functionalguards; correctedneverreadreverse passes atF200 withallalphaszero.",
+      "uiSource": "ba5cb25",
+      "nativeSource": "9f1977a",
+      "baseline": "/tmp/eva95-baseline-diagnosis.json",
+      "camera": {
+        "allThreeActualGatesBothFormats": true,
+        "firstPassObservedCameraRafStates": 1136,
+        "sourceFrameAndCorrectionFrameMatch": "1136/1136 exactly matched in initial390/1366/721 rendered traces.",
+        "maxNeutralAnchorErrorCssPx": 0.000601,
+        "maxNeutralScaleError": 8.7e-08,
+        "path": "One neutral A→B path,120ms start/end ramps and constant middle velocity; arrivalF234 at3.9s, then locked. Natural gait/head residual remains in the source.",
+        "wordCue": "First observed words atF235/236, aftercameraTravel1. Reading during phaseapproach is intentional; controls reachquestion atEOF299.",
+        "sourceAndHelperEvidence": "/tmp/eva95-camera-alignment-summary.json"
+      },
+      "shade": {
+        "sameFrameAllDomFxOff": "All6pausedsamples are RGB-pixel-identical to their baselines; mean/maxdifference0 andrestoredbaseline0.",
+        "actualCameraFrames": {
+          "mobile": [
+            12,
+            80,
+            132,
+            205
+          ],
+          "desktop": [
+            11,
+            132
+          ]
+        },
+        "persistentLayers": "Entry aperture and lead trail removed. Emergency stalledCover retained for rare decoder failure and opacity0 in healthy tests. Approach mask none; mobile reading ink0 before words and hidden on desktop.",
+        "preparedPrefix": "R0–7 retain only prepared native-matching feather inside sourcecells; R8 israw. This is separate from the removed persistent DOMshades.",
+        "evidence": "/tmp/eva95-final-shade-summary.json"
+      },
+      "pace": {
+        "source": "300frames/5s unpaced; source time=min(F/60,118/24), with shortterminalduplicatehold. Original1.3x baked retime removed.",
+        "measuredInitialBeatSeconds": [
+          0.833333,
+          0.833333
+        ],
+        "measuredNativeBeatRangeSeconds": [
+          0.783333,
+          0.9
+        ],
+        "qualification": "These are initial anatomical beats, not a claim that the finishingpose has metronomic motion. PlaybackRate1 alone was not used as proof.",
+        "evidence": "/tmp/eva95-source-motion/gait-period.json"
+      },
+      "startup": {
+        "controls": [
+          "/tmp/eva95-lean-control/summary.json",
+          "/tmp/eva95-lean-control-gate0/summary.json"
+        ],
+        "actualGates": [
+          2,
+          0
+        ],
+        "maxFirst800msRafGapMs": 33.4,
+        "maxSourceStateDwellMs": 33.4,
+        "earlyLongTasks": 0,
+        "result": "The50/67ms heldR2/R3 seen during JPEGcapture did not reproduce withoutcapture. Occasional33msupdates and isolated skippedcells remain; no perfect60Hzclaim."
+      },
+      "responsive": "390,1366,721 andfinal720 actualflowscompleted. Explicit full sourceplane prevents pre-transform source clipping; final720 native-sidefeather breakpoint matches actualhero>700. EN/ES captions reach emphasis1; mobilebottom14px.",
+      "reverse": {
+        "neverread": {
+          "requestedAt": {
+            "t": 10737.29999999702,
+            "role": "test",
+            "event": "reverse-test-start",
+            "frame": 200,
+            "cameraFrame": 200,
+            "travel": 0.865961,
+            "phase": "approach",
+            "first": 0,
+            "second": 0,
+            "em": 0
+          },
+          "reverseRafRows": 252,
+          "firstActualReverseAlphas": [
+            0,
+            0,
+            0
+          ],
+          "maximumDuringReverse": [
+            0,
+            0,
+            0
+          ],
+          "doesNotExceedPaintedCaps": true,
+          "neverReadIsZero": true,
+          "finalPhase": "hero",
+          "errors": [],
+          "path": "/tmp/eva95-reverse-neverread-checked-warm/trace.json"
+        },
+        "partial": {
+          "requestedAt": {
+            "t": 10587.90000000596,
+            "role": "test",
+            "event": "reverse-test-start",
+            "frame": 241,
+            "cameraFrame": 241,
+            "travel": 1,
+            "phase": "approach",
+            "first": 0.2078,
+            "second": 0.0031,
+            "em": 0
+          },
+          "reverseRafRows": 342,
+          "firstActualReverseAlphas": [
+            0.5652,
+            0.1182,
+            0.0008
+          ],
+          "maximumDuringReverse": [
+            0.5652,
+            0.1182,
+            0.0008
+          ],
+          "doesNotExceedPaintedCaps": true,
+          "finalPhase": "hero",
+          "errors": []
+        },
+        "invalidOriginalNeverread": {
+          "requestedAt": {
+            "t": 11154.800000011921,
+            "role": "test",
+            "event": "reverse-test-start",
+            "frame": 263,
+            "cameraFrame": 263,
+            "travel": 1,
+            "phase": "approach",
+            "first": 1,
+            "second": 1,
+            "em": 0.7083
+          },
+          "reverseRafRows": 362,
+          "firstActualReverseAlphas": [
+            1,
+            0.9388,
+            0.6536
+          ],
+          "maximumDuringReverse": [
+            1,
+            0.9388,
+            0.6536
+          ],
+          "doesNotExceedPaintedCaps": true,
+          "finalPhase": "hero",
+          "errors": [],
+          "qualification": "Native-only wait triggeredF263 afterwords; invalidforneverreadcoverage, retainedonlyaslate-readingcaps evidence."
+        }
+      },
+      "regressions": {
+        "faultFrame": 104,
+        "faultMs": 350,
+        "sameFrameFallbackLatencyMs": 116.3999999910593,
+        "firstFallbackFrame": 104,
+        "cameraFramesWhileHeld": [
+          104
+        ],
+        "resetEvents": [
+          {
+            "t": 32199.19999998808,
+            "role": "test",
+            "event": "reset-state",
+            "phase": "hero",
+            "cut": "original",
+            "foreground": "1",
+            "paused": false,
+            "rate": 1
+          }
+        ],
+        "finalPhase": "question",
+        "finalEmphasis": 1,
+        "lightingPresentedMediaSecondsPerWallSecond": 1.2000000000000002,
+        "errors": []
+      },
+      "webkit": {
+        "question": {
+          "emphasis": 1,
+          "phase": "question",
+          "viewport": [
+            390,
+            844
+          ],
+          "caption": [
+            23.390625,
+            690.1875,
+            343.21875,
+            139.796875
+          ],
+          "bottomMargin": 14.015625,
+          "nativeCameraRate": 1,
+          "stage": 843.984375,
+          "ink": "block",
+          "visualMask": "none"
+        },
+        "evidence": {
+          "phase": "evidence",
+          "caption": [
+            23.390625,
+            504.21875,
+            343.21875,
+            325.765625
+          ],
+          "bottomMargin": 14.015625,
+          "lightRate": 1.2
+        },
+        "nativeApproachPresentedCallbacks": 237,
+        "errors": [],
+        "recording": "No screenshots during timing; known Linux native-video color artifact is not physical-Safari color acceptance."
+      },
+      "recordings": {
+        "deliveredJpegImagesSaved": 5681,
+        "cases": [
+          {
+            "case": "candidate-warm",
+            "deliveredImages": 446,
+            "errors": [],
+            "path": "/tmp/eva95-candidate-warm-capture"
+          },
+          {
+            "case": "candidate-desktop",
+            "deliveredImages": 407,
+            "errors": [],
+            "path": "/tmp/eva95-candidate-desktop-capture"
+          },
+          {
+            "case": "candidate-edge721",
+            "deliveredImages": 455,
+            "errors": [],
+            "path": "/tmp/eva95-candidate-edge721-capture"
+          },
+          {
+            "case": "gates-mobile-gate1",
+            "deliveredImages": 357,
+            "errors": [],
+            "path": "/tmp/eva95-gates-mobile-gate1-capture"
+          },
+          {
+            "case": "gates-mobile-gate2",
+            "deliveredImages": 367,
+            "errors": [],
+            "path": "/tmp/eva95-gates-mobile-gate2-capture"
+          },
+          {
+            "case": "gates-desktop-gate1",
+            "deliveredImages": 358,
+            "errors": [],
+            "path": "/tmp/eva95-gates-desktop-gate1-capture"
+          },
+          {
+            "case": "final-gate-desktop-gate2",
+            "deliveredImages": 344,
+            "errors": [],
+            "path": "/tmp/eva95-final-gate-desktop-gate2-capture"
+          },
+          {
+            "case": "final-fallback-mobile-warm",
+            "deliveredImages": 447,
+            "errors": [],
+            "path": "/tmp/eva95-final-fallback-mobile-warm-capture"
+          },
+          {
+            "case": "final-fallback-desktop-warm",
+            "deliveredImages": 430,
+            "errors": [],
+            "path": "/tmp/eva95-final-fallback-desktop-warm-capture"
+          },
+          {
+            "case": "final720-edge720",
+            "deliveredImages": 438,
+            "errors": [],
+            "path": "/tmp/eva95-final720-edge720-capture"
+          },
+          {
+            "case": "reverse-neverread-warm",
+            "deliveredImages": 826,
+            "errors": [],
+            "path": "/tmp/eva95-reverse-neverread-warm-capture"
+          },
+          {
+            "case": "reverse-partial-warm",
+            "deliveredImages": 806,
+            "errors": [],
+            "path": "/tmp/eva95-reverse-partial-warm-capture"
+          }
+        ],
+        "reuse": "The first390/1366/721 and four extra gaitcaptures have unchangedcore/sourceV3 assets; finalonly701–720sidecondition was verified by dedicated720capture.",
+        "allConsecutiveImages": "Every delivered screencast image is retained in each case frames directory.",
+        "qualification": "5681JPEGimages includes the826image late-triggerattempt, explicitlyinvalidforneverread coverage. Correctedneverread proof is a leanno-JPEG run with actualF200trigger."
+      },
+      "artifacts": {
+        "720": "/tmp/eva95-final720-edge720-capture",
+        "nativeAndFallback": "/tmp/eva95-final-fallback-{mobile,desktop}-warm-capture",
+        "faultReverseResetLighting": "/tmp/eva95-final-regression-warm/trace.json",
+        "webkit": "/tmp/eva95-final-webkit-warm-es/trace.json",
+        "sourceNeutralCamera": "/tmp/eva95-unpaced-candidate/camera-table.json",
+        "composedSourceC1Audit": "/tmp/eva95-unpaced-candidate/neutral-delivery-audit.json",
+        "correctedNeverRead": "/tmp/eva95-reverse-neverread-checked-warm/trace.json"
+      },
+      "limits": [
+        "HeadlessChromium/installedLinuxWebKit are notphysicalmobileSafari testing.",
+        "Screencast can drop/coalesce paints and adds overhead; sourceIDs/rVFC/rAF and no-capturecontrols are separately recorded.",
+        "Natural gait ispreserved; straightneutralcamera does notpin every anatomicalpoint toaline.",
+        "No99%orperfect60Hz/perfectderivative claim. SourceC1composedaudit reportshead/torsoseamerror<=.129sourcepx/frame andpositiveJacobian/no folds.",
+        "InitialdesktopnativeAwidth was mistakenlyassumed1920; freshffprobe corrected bothnativeheroes to864x1080 beforeassetencoding. Camera-wide1920diagnostics wereunaffected."
+      ],
+      "rootReportedChecks": "34runner tests,TypeScript,bothproductionbuilds andsource/30assetparity passed.",
+      "appSourceEditsByThisAgent": "none",
+      "ownedBrowsers": "Allclosedaftercorrectedneverreadcase; nofurtherbrowserworkplanned."
+    },
+    "live_english": {
+      "errors": [],
+      "timeout": "",
+      "raf_samples": 1064,
+      "pre_arrival_caption_max": 0,
+      "first_words_source_frame": 236,
+      "first_words_camera_travel": 1,
+      "native_rates": [
+        1
+      ],
+      "camera_rates": [
+        1
+      ]
+    },
+    "live_integrity": "docs/browser-qa-runner-straight-camera/live-integrity.json"
+  },
+  "publication": {
+    "date": "2026-12-03",
+    "github_ui_commit": "ba5cb25104516dae5514f7082dda1afc27eed1b7",
+    "sites_ui_commit": "9f1977adf78d0b1e7fe717e53c78ac9838dbbf0d",
+    "sites_saved_version": {
+      "id": "appgprj_6ae2409926cc819180f1453af398551d~appgver_02eec967c3208191a4adb2b1d8447333",
+      "project_id": "appgprj_6ae2409926cc819180f1453af398551d",
+      "version_number": 95,
+      "source": {
+        "commit_sha": "9f1977adf78d0b1e7fe717e53c78ac9838dbbf0d"
+      },
+      "archive_storage": {
+        "archive_format": "tar",
+        "sediment_file_id": "file_00000000342c81f484edaa6ef5dc99c7",
+        "content_hash": "sha256:852769fa2d6ae36b45f24b8863b2dd794c95a35162351b83239401d118e3dcf5",
+        "size_bytes": 237168640,
+        "file_count": 898
+      },
+      "screenshot_url": null,
+      "deployment_id": null
+    },
+    "sites_deployment": {
+      "id": "appgdep_6b119c8c51788191ace45642205c307d",
+      "project_id": "appgprj_6ae2409926cc819180f1453af398551d",
+      "title": "EVA Content Review",
+      "version_id": "appgprj_6ae2409926cc819180f1453af398551d~appgver_02eec967c3208191a4adb2b1d8447333",
+      "type": "publish",
+      "status": "succeeded",
+      "url": "https://eva-content-review.jdlagop.chatgpt.site",
+      "has_mcp": false,
+      "screenshot_asset_pointer": null,
+      "provider_deployment_id": "site---6ae2409926cc819180f1453af398551d",
+      "failure_message": null,
+      "env_set_revision": 0,
+      "updated_at": "2026-12-03T16:45:24.492066+00:00"
+    },
+    "vercel_deployment": {
+      "id": "dpl_4w4twYjEt5PN2sxsMzqCMAHbp1Vx",
+      "state": "READY",
+      "project": {
+        "id": "prj_Xc9yLo3ArIN3QQxQwezjj0VNZWLQ",
+        "name": "eva-rebranded",
+        "framework": null
+      },
+      "meta": {
+        "githubCommitRef": "review/runner-aperture",
+        "githubCommitSha": "ba5cb25104516dae5514f7082dda1afc27eed1b7",
+        "githubCommitMessage": "Use one presented camera path and unpaced runner footage without pre-text shading",
+        "githubRepo": "EvaRebranded",
+        "githubOrg": "imthejuandi"
+      },
+      "alias": [
+        "eva-rebranded.vercel.app",
+        "eva-rebranded-juanlago96-1445s-projects.vercel.app",
+        "eva-rebranded-git-review-runne-df1426-juanlago96-1445s-projects.vercel.app"
+      ],
+      "target": "production"
+    },
+    "scope": "Existing EVA redesign previews only; GitHub main, eva-health and evahealth.es remain untouched."
+  },
+  "proof_directory": "docs/browser-qa-runner-straight-camera",
+  "provenance": "Earlier width390/1366/721 and extra gait traces use unchanged core/30assets. The final only701–720native-side-feather condition is checked in its own720capture.5681saved JPEGs includes a late263-trigger case invalid for never-read coverage; corrected leanF200reverse is the accepted proof. Montages retain every delivered image for the seven complete camera/gait views; other full traces are compressed alongside them.",
+  "limits": [
+    "HeadlessChromium/installedLinuxWebKit are notphysicalmobileSafari testing.",
+    "Screencast can drop/coalesce paints and adds overhead; sourceIDs/rVFC/rAF and no-capturecontrols are separately recorded.",
+    "Natural gait ispreserved; straightneutralcamera does notpin every anatomicalpoint toaline.",
+    "No99%orperfect60Hz/perfectderivative claim. SourceC1composedaudit reportshead/torsoseamerror<=.129sourcepx/frame andpositiveJacobian/no folds.",
+    "InitialdesktopnativeAwidth was mistakenlyassumed1920; freshffprobe corrected bothnativeheroes to864x1080 beforeassetencoding. Camera-wide1920diagnostics wereunaffected.",
+    "Agent reviews do not establish owner acceptance. Later documentation-only commits do not deploy new UI."
+  ]
+}

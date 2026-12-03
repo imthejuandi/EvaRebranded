@@ -1,0 +1,114 @@
+[
+  {
+    "format": "mobile",
+    "actualFrame": {
+      "t": 6301.3,
+      "now": 6306.5,
+      "phase": "approach",
+      "p": "0.253",
+      "source": "frames",
+      "display": "camera",
+      "frame": 10,
+      "gate": "2"
+    },
+    "baselineRestoreRgbMaxDifference": 0.0,
+    "baselineRestoreRgbMae": 0.0,
+    "entryOpacity": "0.253893",
+    "trailState": {
+      "opacity": "0.293985",
+      "mask": "radial-gradient(35% 32% at 17% 40%, rgb(0, 0, 0) 5%, rgba(0, 0, 0, 0) 100%)",
+      "z": "10",
+      "box": [
+        0,
+        0,
+        390,
+        844
+      ]
+    },
+    "cases": {
+      "trail": {
+        "bodyPixelsLighterGreaterThan2": 4986,
+        "maxLumaGain": 20.351799999999997,
+        "bodyMeanLumaGain": 1.6187848391495379,
+        "rgbMae": 0.7526248632883704
+      },
+      "entry": {
+        "bodyPixelsLighterGreaterThan2": 1439,
+        "maxLumaGain": 14.854399999999998,
+        "bodyMeanLumaGain": 0.31244217968789456,
+        "rgbMae": 0.44582776360027543
+      },
+      "ink": {
+        "bodyPixelsLighterGreaterThan2": 0,
+        "maxLumaGain": 0.0,
+        "bodyMeanLumaGain": 0.0,
+        "rgbMae": 0.0
+      },
+      "cover": {
+        "bodyPixelsLighterGreaterThan2": 0,
+        "maxLumaGain": 0.0,
+        "bodyMeanLumaGain": 0.0,
+        "rgbMae": 0.0
+      },
+      "shared_mask": {
+        "bodyPixelsLighterGreaterThan2": 0,
+        "maxLumaGain": 0.7874,
+        "bodyMeanLumaGain": 2.491793343770517e-05,
+        "rgbMae": 0.08178798557945477
+      },
+      "all": {
+        "bodyPixelsLighterGreaterThan2": 6425,
+        "maxLumaGain": 28.564399999999996,
+        "bodyMeanLumaGain": 1.93125193677087,
+        "rgbMae": 1.2742972009559688
+      }
+    }
+  },
+  {
+    "format": "desktop",
+    "actualFrame": {
+      "t": 5222.9,
+      "now": 5228.10000000149,
+      "phase": "approach",
+      "p": "0.251",
+      "source": "frames",
+      "display": "camera",
+      "frame": 10,
+      "gate": "2"
+    },
+    "baselineRestoreRgbMaxDifference": 0.0,
+    "baselineRestoreRgbMae": 0.0,
+    "entryOpacity": "0.31626",
+    "trailState": {
+      "opacity": "1",
+      "mask": "radial-gradient(rgb(0, 0, 0) 36%, rgba(0, 0, 0, 0) 73%), linear-gradient(to right, rgba(0, 0, 0, 0), rgb(0, 0, 0) 14%, rgb(0, 0, 0) 86%, rgba(0, 0, 0, 0))",
+      "z": "auto",
+      "box": [
+        471.2734375,
+        75.59375,
+        423.453125,
+        688.796875
+      ]
+    },
+    "cases": {
+      "entry": {
+        "bodyPixelsLighterGreaterThan2": 2124,
+        "maxLumaGain": 20.2074,
+        "bodyMeanLumaGain": 0.4042949037037037,
+        "rgbMae": 0.24428960700922633
+      },
+      "ink": {
+        "bodyPixelsLighterGreaterThan2": 0,
+        "maxLumaGain": 0.0,
+        "bodyMeanLumaGain": 0.0,
+        "rgbMae": 0.0
+      },
+      "shared_mask": {
+        "bodyPixelsLighterGreaterThan2": 0,
+        "maxLumaGain": 0.0,
+        "bodyMeanLumaGain": 0.0,
+        "rgbMae": 0.0
+      }
+    }
+  }
+]

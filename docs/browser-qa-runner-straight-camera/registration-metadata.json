@@ -1,0 +1,176 @@
+{
+  "nativeDimensions": [
+    864,
+    1080
+  ],
+  "sourceWideDimensions": [
+    1920,
+    1080
+  ],
+  "canonicalAnchor": [
+    616,
+    422
+  ],
+  "nativeGates": [
+    3,
+    111,
+    207
+  ],
+  "nativeFPS": 60,
+  "Gwide": [
+    [
+      0.960297372263512,
+      0.0,
+      39.11564669194166
+    ],
+    [
+      0.0,
+      0.960297372263512,
+      21.9535720774835
+    ]
+  ],
+  "MnativeWide": [
+    [
+      0.8444444444444444,
+      0.0,
+      577.2
+    ],
+    [
+      0.0,
+      0.8444444444444444,
+      66.0
+    ]
+  ],
+  "sourceNativeToWide": [
+    [
+      0.8109177810225212,
+      0.0,
+      593.3992899624409
+    ],
+    [
+      0.0,
+      0.8109177810225212,
+      85.33319864687529
+    ]
+  ],
+  "sourceNativeToWideMeaning": "All nativepreroll and releaseR0 unmasked pixels projected by G\u00d7Mnative; choose initial wide-source-to-viewport H_A=actualNativeToViewport\u00d7inverse(G\u00d7Mnative).",
+  "entryMask": "Prepare once per layout from measured native visible wrapper feather. Preroll and releaseR0 use actual native feather. Release1..7 release prepared mask to raw8. No runtime body darkening overlay.",
+  "cameraArrivalSeconds": 3.9,
+  "cameraArrivalFrame": 234,
+  "cameraRampSeconds": 0.12,
+  "endpointOverscan": 1.05,
+  "deliveryFrames": 300,
+  "deliveryLast": 299,
+  "formats": {
+    "desktop": {
+      "videoDimensions": [
+        1920,
+        1080
+      ],
+      "cellDimensions": [
+        640,
+        360
+      ],
+      "cropX": 0,
+      "wideToCell": [
+        [
+          0.3333333333333333,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.3333333333333333,
+          0.0
+        ]
+      ],
+      "cellToWide": [
+        [
+          3.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          3.0,
+          0.0
+        ]
+      ],
+      "nativeToCell": [
+        [
+          0.27030592700750705,
+          0.0,
+          197.79976332081358
+        ],
+        [
+          0.0,
+          0.27030592700750705,
+          28.44439954895843
+        ]
+      ],
+      "focusDirectory": "focus-unpaced-desktop",
+      "prerollFilename": "native-preroll.webp",
+      "releaseFilename": "native-release.webp",
+      "prerollCells": 33,
+      "releaseCells": 27,
+      "columns": 6,
+      "prerollRows": 6,
+      "releaseRows": 5
+    },
+    "mobile": {
+      "videoDimensions": [
+        976,
+        1080
+      ],
+      "cellDimensions": [
+        366,
+        405
+      ],
+      "cropX": 224,
+      "wideToCell": [
+        [
+          0.375,
+          0.0,
+          -84.0
+        ],
+        [
+          0.0,
+          0.375,
+          0.0
+        ]
+      ],
+      "cellToWide": [
+        [
+          2.6666666666666665,
+          0.0,
+          224.0
+        ],
+        [
+          0.0,
+          2.6666666666666665,
+          0.0
+        ]
+      ],
+      "nativeToCell": [
+        [
+          0.30409416788344545,
+          0.0,
+          138.52473373591528
+        ],
+        [
+          0.0,
+          0.30409416788344545,
+          31.99994949257823
+        ]
+      ],
+      "focusDirectory": "focus-unpaced-mobile",
+      "prerollFilename": "native-preroll.webp",
+      "releaseFilename": "native-release.webp",
+      "prerollCells": 33,
+      "releaseCells": 27,
+      "columns": 6,
+      "prerollRows": 6,
+      "releaseRows": 5
+    }
+  }
+}
