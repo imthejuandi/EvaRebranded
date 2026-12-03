@@ -66,7 +66,6 @@ export function ScrollStory({tassoVariant = 'clean'}: {tassoVariant?: 'clean' | 
 
     const [arcCovered, setArcCovered] = useState(false);
     const [calm, setCalm] = useState(false);
-    const initialCalmHash = useRef('');
     const [runnerPaused, setRunnerPaused] = useState(false);
     const entrance = useRef<HTMLElement>(null);
     const hero = size ? heroLayout(size.width, size.height) : null;
@@ -95,7 +94,6 @@ export function ScrollStory({tassoVariant = 'clean'}: {tassoVariant?: 'clean' | 
     }, [skipEntry]);
     useEffect(() => {
         const mq = matchMedia('(prefers-reduced-motion: reduce)');
-        if (mq.matches) initialCalmHash.current = location.hash;
         setCalm(mq.matches);
         const change = () => setCalm(mq.matches);
         mq.addEventListener('change', change);
@@ -118,15 +116,42 @@ export function ScrollStory({tassoVariant = 'clean'}: {tassoVariant?: 'clean' | 
         };
     }, [bypassMotion]);
     useEffect(() => {
-        if (!calm || !initialCalmHash.current) return;
-        // Hydration replaces the film with shorter static sections after the browser's fragment jump.
-        const frame = requestAnimationFrame(() => {
-            if (initialCalmHash.current === location.hash)
-                document.getElementById(location.hash.slice(1))?.scrollIntoView({behavior: 'instant'});
-            initialCalmHash.current = '';
+        const hash = location.hash;
+        const navigation = performance.getEntriesByType('navigation')[0] as PerformanceNavigationTiming | undefined;
+        const main = entrance.current;
+        if (!hash || !main || (navigation && navigation.type !== 'navigate')) return;
+        let id: string;
+        try { id = decodeURIComponent(hash.slice(1)); } catch { return; }
+        const target = document.getElementById(id);
+        if (!target || !main.contains(target)) return;
+
+        const top = (el: HTMLElement) => el.getBoundingClientRect().top + window.scrollY;
+        let previousTop = top(target);
+        const root = document.documentElement;
+        const inset = (parseFloat(getComputedStyle(target).scrollMarginTop) || 0) + (parseFloat(getComputedStyle(root).scrollPaddingTop) || 0);
+        const expected = Math.max(0, Math.min(previousTop - inset, root.scrollHeight - root.clientHeight));
+        // A reader can move away from the browser's initial fragment before JS hydrates.
+        if (window.scrollY > 1 && Math.abs(window.scrollY - expected) > 3) return;
+
+        // The runner, evidence and calm layouts all resize above deep-linked chapters.
+        // Follow their document position only while the initial link still owns the viewport.
+        const observer = new ResizeObserver(() => {
+            const current = document.getElementById(id);
+            if (!current || location.hash !== hash) return;
+            const nextTop = top(current);
+            if (Math.abs(nextTop - previousTop) > .5) {
+                previousTop = nextTop;
+                current.scrollIntoView({block: 'start', behavior: 'instant'});
+            }
         });
-        return () => cancelAnimationFrame(frame);
-    }, [calm]);
+        observer.observe(main);
+        const events = new AbortController();
+        const stop = () => { observer.disconnect(); events.abort(); };
+        for (const event of ['pointerdown', 'touchstart', 'wheel', 'keydown', 'hashchange', 'popstate', 'pagehide']) {
+            window.addEventListener(event, stop, {capture: true, passive: true, signal: events.signal});
+        }
+        return stop;
+    }, []);
     useEffect(() => { if (calm || !stage.current)
         return;
         const el = stage.current;
