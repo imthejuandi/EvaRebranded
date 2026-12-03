@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-03",
+  "status": "published_and_verified",
+  "scope": "Two mobile-only runner refinements. Delay the broad lower fade until the first question words appear and round the violet background beside the face in the second scene.",
+  "mobile_fade": {
+    "pre_text_solid_percent": 97.5,
+    "narrow_edge_feather_percent": 2.5,
+    "first_words_clock": [
+      0.715,
+      0.823
+    ],
+    "question_solid_percent": 83,
+    "evidence_solid_percent": 76,
+    "geometry": "The accepted picture-plane dimensions, native framing, question position and evidence crop remain unchanged. The inner mobile matte no longer applies a competing lower fade.",
+    "final_local_profiles": [
+      "English 390×844",
+      "Spanish 390×844",
+      "English 375×667"
+    ],
+    "captured_frames": {
+      "en": 280,
+      "es": 284,
+      "short": 298
+    },
+    "verification": "Before first text, all measured mobile mask values remained97.5%. Independent rendered review checked39 consecutive bright pre-title frames and measured a continuous final-pixel edge fade. The broader fade follows the first question words. No page errors in the three profiles."
+  },
+  "mobile_light": {
+    "method": "Offline correction of the existing mobile lighting footage, endpoint and fallback frame sheets. The accepted runner motion and timestamps remain unchanged.",
+    "mapping": "Protect x≤64% of the source. Extend the existing80%light contour by at most6.5%width beside the cheek, tapering to zero toward the top and lower edge. Preserve the outer96–100%ink field.",
+    "runtime": "Use the original playback renderer. No additional pixel processing during playback. Desktop keeps the original assets and renderer.",
+    "cache": "Use new mobile asset filenames and a new mobile-rounded fallback directory. Keep original media intact.",
+    "audit": "Both148-frame60fps976×1080 videos retain all five color/chroma tags. All148 native frames preserve protected ink pixels exactly after encoding. Protected face luma mean absolute error is0.316forward/0.328reverse from compression. PNG protected pixels remain exact. Source assets are retained unchanged.",
+    "manifest": "browser-qa-mobile-finish/baked-media-manifest.json"
+  },
+  "specialist_review": {
+    "motion_ux": "Independent source and actual English/Spanish screen review passed the delayed fade and rounded background composition.",
+    "engineering": "Source review confirmed isolated mobile routing, registered face and identical forward/reverse mapping.",
+    "frame_review": "All delivered first-text onset frames and source/mask traces were reviewed. Final baked native and forced-fallback playback completed forward and reverse with monotonic displayed frame order, no errors and identical returned-question images. Native and fallback final evidence images match exactly.",
+    "copy_medical_translation": "Not applicable. Wording, statistics, sources, prices, meaning and EN/ES copy are unchanged."
+  },
+  "checks": {
+    "runner_regression_tests": 20,
+    "typescript": "passed",
+    "production_builds": "Final GitHub and native Sites production builds passed.",
+    "physical_device": "Not tested. Browser checks use Chromium viewport emulation. Native software video-to-canvas rendering has its own timing cost, so these checks do not prove physical-device60fps.",
+    "final_playback": "Exactly one existing base draw per rendered frame in both directions. No scratch copy, strips or other runtime warp work. Forced-fallback median 0 ms / p95 0.1 ms synchronous draw cost. Software native base drawing remained variable (forward 39.6 ms median, reverse 22.8 ms median), so actual-device 60 fps remains unverified."
+  },
+  "publication": {
+    "status": "succeeded",
+    "superseded_saved_version": {
+      "number": 90,
+      "id": "appgprj_6ae2409926cc819180f1453af398551d~appgver_c74ef3d94ee4819183e432ac3425e066",
+      "deployed": false,
+      "reason": "The superseded runtime glow effect was rejected by the measured performance check. Do not deploy this version."
+    },
+    "sites_version": 91,
+    "sites_saved_version": "appgprj_6ae2409926cc819180f1453af398551d~appgver_d754069d35a48191845eb2d011c4a5df",
+    "sites_deployment": "appgdep_6b1175c3233c8191984e77f5764fa7a3",
+    "sites_url": "https://eva-content-review.jdlagop.chatgpt.site",
+    "vercel_deployment": "dpl_AyN2FXkPaEwnGKpwJ9CFuBxPeMki",
+    "vercel_status": "READY",
+    "vercel_url": "https://eva-rebranded.vercel.app",
+    "live_verification": "All 8 new media assets match their SHA256 on both hosts. EN/ES HTML passed on both hosts. Actual main Vercel browser playback reached the final lighting frame and rendered evidence without errors, with97.5%pre-text mask throughout."
+  },
+  "ui_source": {
+    "github": "45bda2b4e45774724bd2747116ccf56636dccb5e",
+    "sites": "6afab8ea6de81525c13b5d30e3ce1b3c87e847be"
+  }
+}

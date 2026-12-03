@@ -1,0 +1,366 @@
+{
+  "source_directory": "/workspace/eva81-github-review/public/art/runner-scroll",
+  "output_directory": "/tmp/eva90-baked-mobile-light-v3",
+  "mapping": {
+    "left": 0.64,
+    "contour": 0.8,
+    "right": 0.96,
+    "max_shift": 0.065,
+    "vertical_center": 0.45,
+    "vertical_cutoff": 0.9,
+    "y_mapping": "identity",
+    "x_mapping": "piecewise inverse continuous sine-squared right-tail warp",
+    "protected_preencode": "all x<=.64, x>=.96 and y>=.9 pixels copied verbatim at each Y/U/V or RGB resolution"
+  },
+  "assets": {
+    "light-60-mobile.mp4": {
+      "frames": 148,
+      "fps": 60,
+      "dimensions": [
+        976,
+        1080
+      ],
+      "pixel_format": "yuv420p",
+      "colorspace": {
+        "color_range": "tv",
+        "color_space": "bt709",
+        "color_transfer": "iec61966-2-1",
+        "color_primaries": "bt709",
+        "chroma_location": "left"
+      },
+      "preencode_protected_yuv_max_delta": 0,
+      "encode": {
+        "codec": "libx264",
+        "crf": 15,
+        "preset": "medium",
+        "gop": 30
+      },
+      "bytes": 1273114,
+      "source_bytes": 1437785,
+      "sha256": "7ab2a7f4792258d60b2311c7d6cf758d7ea1e75c63848aad89cbdb8f9f39d234",
+      "decoded_audit": {
+        "decoded_frames": 148,
+        "regions": {
+          "Y": {
+            "face_left": {
+              "mean_mae": 0.3164450950950951,
+              "max_frame_mae": 0.5741022222222222,
+              "mean_signed_delta": 0.02196251251251251,
+              "max_sample_delta": 14
+            },
+            "ink_right": {
+              "mean_mae": 0.0,
+              "max_frame_mae": 0.0,
+              "mean_signed_delta": 0.0,
+              "max_sample_delta": 0
+            }
+          },
+          "U": {
+            "face_left": {
+              "mean_mae": 0.1425249367957701,
+              "max_frame_mae": 0.2848824786324786,
+              "mean_signed_delta": 0.01724300422217089,
+              "max_sample_delta": 8
+            },
+            "ink_right": {
+              "mean_mae": 0.0,
+              "max_frame_mae": 0.0,
+              "mean_signed_delta": 0.0,
+              "max_sample_delta": 0
+            }
+          },
+          "V": {
+            "face_left": {
+              "mean_mae": 0.11302945573778905,
+              "max_frame_mae": 0.25605413105413105,
+              "mean_signed_delta": 0.01632650278483612,
+              "max_sample_delta": 9
+            },
+            "ink_right": {
+              "mean_mae": 0.0,
+              "max_frame_mae": 0.0,
+              "mean_signed_delta": 0.0,
+              "max_sample_delta": 0
+            }
+          }
+        }
+      }
+    },
+    "light-reverse-60-mobile.mp4": {
+      "frames": 148,
+      "fps": 60,
+      "dimensions": [
+        976,
+        1080
+      ],
+      "pixel_format": "yuv420p",
+      "colorspace": {
+        "color_range": "tv",
+        "color_space": "bt709",
+        "color_transfer": "iec61966-2-1",
+        "color_primaries": "bt709",
+        "chroma_location": "left"
+      },
+      "preencode_protected_yuv_max_delta": 0,
+      "encode": {
+        "codec": "libx264",
+        "crf": 15,
+        "preset": "medium",
+        "gop": 30
+      },
+      "bytes": 1277686,
+      "source_bytes": 1470671,
+      "sha256": "3d14048d575a5444570a768dbff167bd28ae6b444994adcaca8b7d1e2887a950",
+      "decoded_audit": {
+        "decoded_frames": 148,
+        "regions": {
+          "Y": {
+            "face_left": {
+              "mean_mae": 0.3275847347347347,
+              "max_frame_mae": 0.7328562962962963,
+              "mean_signed_delta": 0.0115505005005005,
+              "max_sample_delta": 20
+            },
+            "ink_right": {
+              "mean_mae": 0.0,
+              "max_frame_mae": 0.0,
+              "mean_signed_delta": 0.0,
+              "max_sample_delta": 0
+            }
+          },
+          "U": {
+            "face_left": {
+              "mean_mae": 0.1450764867431534,
+              "max_frame_mae": 0.32042378917378916,
+              "mean_signed_delta": 0.019434739226405894,
+              "max_sample_delta": 8
+            },
+            "ink_right": {
+              "mean_mae": 0.0,
+              "max_frame_mae": 0.0,
+              "mean_signed_delta": 0.0,
+              "max_sample_delta": 0
+            }
+          },
+          "V": {
+            "face_left": {
+              "mean_mae": 0.11129603160853159,
+              "max_frame_mae": 0.3001661918328585,
+              "mean_signed_delta": 0.012470924450091118,
+              "max_sample_delta": 9
+            },
+            "ink_right": {
+              "mean_mae": 0.0,
+              "max_frame_mae": 0.0,
+              "mean_signed_delta": 0.0,
+              "max_sample_delta": 0
+            }
+          }
+        }
+      }
+    },
+    "backlight-60-mobile.png": {
+      "dimensions": [
+        976,
+        1080
+      ],
+      "preencode_protected_rgb_max_delta": 0,
+      "color_chunks": [
+        "sRGB",
+        "cHRM",
+        "gAMA"
+      ],
+      "bytes": 309100,
+      "source_bytes": 431506,
+      "sha256": "9cf8e5f1e2fda24118df1ae0b1514b633a03e4d36b4156b66c83de7b78b586d0",
+      "decoded_protected": {
+        "face_left": {
+          "mae": 0.0,
+          "mean_delta": 0.0,
+          "max_delta": 0
+        },
+        "ink_right": {
+          "mae": 0.0,
+          "mean_delta": 0.0,
+          "max_delta": 0
+        }
+      }
+    },
+    "backlight-frames/mobile/00.webp": {
+      "dimensions": [
+        2196,
+        2025
+      ],
+      "authored_cells": 30,
+      "padding_cells": 0,
+      "all_30_cells_warped_from_original": true,
+      "preencode_protected_rgb_max_delta": 0,
+      "encode": {
+        "format": "WebP",
+        "quality": 92,
+        "method": 6
+      },
+      "bytes": 254362,
+      "source_bytes": 206144,
+      "sha256": "e5d29b2edc84e3006d79d6cff8c69472e083b6c4571d974115ffd8bc29168727",
+      "decoded_protected": {
+        "face_left": {
+          "mean_mae": 0.8999148816432768,
+          "max_frame_mae": 0.9348739052442756,
+          "max_sample_delta": 16
+        },
+        "ink_right": {
+          "mean_mae": 0.3615937149270482,
+          "max_frame_mae": 0.5212869435091657,
+          "max_sample_delta": 10
+        }
+      }
+    },
+    "backlight-frames/mobile/01.webp": {
+      "dimensions": [
+        2196,
+        2025
+      ],
+      "authored_cells": 30,
+      "padding_cells": 0,
+      "all_30_cells_warped_from_original": true,
+      "preencode_protected_rgb_max_delta": 0,
+      "encode": {
+        "format": "WebP",
+        "quality": 92,
+        "method": 6
+      },
+      "bytes": 240492,
+      "source_bytes": 179130,
+      "sha256": "9a9a80bb3b6de2749043fae0684a765ce5ec98ebfd03dd11d15aaf9dfc8f7463",
+      "decoded_protected": {
+        "face_left": {
+          "mean_mae": 0.9352783933030847,
+          "max_frame_mae": 0.9749780169533256,
+          "max_sample_delta": 17
+        },
+        "ink_right": {
+          "mean_mae": 0.42552437959845374,
+          "max_frame_mae": 0.7482977927422372,
+          "max_sample_delta": 13
+        }
+      }
+    },
+    "backlight-frames/mobile/02.webp": {
+      "dimensions": [
+        2196,
+        2025
+      ],
+      "authored_cells": 30,
+      "padding_cells": 0,
+      "all_30_cells_warped_from_original": true,
+      "preencode_protected_rgb_max_delta": 0,
+      "encode": {
+        "format": "WebP",
+        "quality": 92,
+        "method": 6
+      },
+      "bytes": 202834,
+      "source_bytes": 141188,
+      "sha256": "f5f197559ac68593e7cdea9b25fc8dbeaaa8fae584be2f7989c3c261bb4f5c62",
+      "decoded_protected": {
+        "face_left": {
+          "mean_mae": 0.7780306707467204,
+          "max_frame_mae": 0.8324891843410362,
+          "max_sample_delta": 16
+        },
+        "ink_right": {
+          "mean_mae": 0.4713979299164484,
+          "max_frame_mae": 0.7814440703329593,
+          "max_sample_delta": 12
+        }
+      }
+    },
+    "backlight-frames/mobile/03.webp": {
+      "dimensions": [
+        2196,
+        2025
+      ],
+      "authored_cells": 30,
+      "padding_cells": 0,
+      "all_30_cells_warped_from_original": true,
+      "preencode_protected_rgb_max_delta": 0,
+      "encode": {
+        "format": "WebP",
+        "quality": 92,
+        "method": 6
+      },
+      "bytes": 191434,
+      "source_bytes": 133300,
+      "sha256": "fb64371eb2a885797ec6cc4b532580fc981b0d09ea57673b43f9a1964d118d20",
+      "decoded_protected": {
+        "face_left": {
+          "mean_mae": 0.7319465841276541,
+          "max_frame_mae": 0.7499595511941191,
+          "max_sample_delta": 19
+        },
+        "ink_right": {
+          "mean_mae": 0.46956228956228957,
+          "max_frame_mae": 0.7354283576505799,
+          "max_sample_delta": 10
+        }
+      }
+    },
+    "backlight-frames/mobile/04.webp": {
+      "dimensions": [
+        2196,
+        2025
+      ],
+      "authored_cells": 28,
+      "padding_cells": 2,
+      "all_30_cells_warped_from_original": true,
+      "preencode_protected_rgb_max_delta": 0,
+      "encode": {
+        "format": "WebP",
+        "quality": 92,
+        "method": 6
+      },
+      "bytes": 191936,
+      "source_bytes": 134430,
+      "sha256": "757bbc50cfa761984672cb08dd9abccfce1749ac21ca2e5ba14afe14c1cd0a54",
+      "decoded_protected": {
+        "face_left": {
+          "mean_mae": 0.7328188044237427,
+          "max_frame_mae": 0.7553656220322887,
+          "max_sample_delta": 20
+        },
+        "ink_right": {
+          "mean_mae": 0.4907113462669018,
+          "max_frame_mae": 0.7837635615413393,
+          "max_sample_delta": 12
+        }
+      }
+    }
+  },
+  "source_inputs_unchanged": true,
+  "source_sha256": {
+    "/workspace/eva81-github-review/public/art/runner-scroll/light-60-mobile.mp4": "5e2a6b01ff22bd8f6fad8cb391113a5a48d0ca9fbf3db5b226ea973be322dccd",
+    "/workspace/eva81-github-review/public/art/runner-scroll/light-reverse-60-mobile.mp4": "16798fe98f9a4c43e92a759aaaf9af196e2d5d74521a119c1d69aacf6a45831a",
+    "/workspace/eva81-github-review/public/art/runner-scroll/backlight-60-mobile.png": "861d7d6b33d32ace7eb2f7fe3c5f5083b73d9df4598efcc8c0125c5f20f417fd",
+    "/workspace/eva81-github-review/public/art/runner-scroll/backlight-frames/mobile/01.webp": "2b870de0c34fe25674dc3d1c2bb5354d19537a5bb1b95593a7d612304275de96",
+    "/workspace/eva81-github-review/public/art/runner-scroll/backlight-frames/mobile/03.webp": "75b2b51b905dad675fb6a094fedd0e77cf861ddbf6f0a703ec8f7560061a83cd",
+    "/workspace/eva81-github-review/public/art/runner-scroll/backlight-frames/mobile/02.webp": "eb4d0512ad1705ed884926ba27c52b0e6f8c843786c6c469d66dc59364904b82",
+    "/workspace/eva81-github-review/public/art/runner-scroll/backlight-frames/mobile/04.webp": "548bede3b2e39c048d1dacaa321d25945ee52f71310dd79de2af75804b6b81ac",
+    "/workspace/eva81-github-review/public/art/runner-scroll/backlight-frames/mobile/00.webp": "d4fced9ede0ee2a74c4210466893bf0d03fac45f9d8b7f78e13deae4e69aeb5b"
+  },
+  "total_source_bytes": 4134154,
+  "total_output_bytes": 3940958,
+  "audit_qualification": "Protected pixels are byte-identical before encoding. Lossy H.264/WebP outputs have independently reported compression differences; no RGB roundtrip occurred in native video processing.",
+  "native_raw_input_color_declarations": "tv/bt709/iec61966-2-1/bt709/left before raw input and output; no default-matrix conversion",
+  "processor": "/tmp/bake_mobile_light.py",
+  "published_filename_mapping": {
+    "light-60-mobile.mp4": "light-60-rounded-mobile.mp4",
+    "light-reverse-60-mobile.mp4": "light-reverse-60-rounded-mobile.mp4",
+    "backlight-60-mobile.png": "backlight-60-rounded-mobile.png",
+    "backlight-frames/mobile/00.webp": "backlight-frames/mobile-rounded/00.webp",
+    "backlight-frames/mobile/01.webp": "backlight-frames/mobile-rounded/01.webp",
+    "backlight-frames/mobile/02.webp": "backlight-frames/mobile-rounded/02.webp",
+    "backlight-frames/mobile/03.webp": "backlight-frames/mobile-rounded/03.webp",
+    "backlight-frames/mobile/04.webp": "backlight-frames/mobile-rounded/04.webp"
+  }
+}

@@ -1,23 +1,23 @@
 {
   "latest_unified_landing": {
     "date": "2026-12-03",
-    "native_review_version": 89,
-    "sites_deployment": "appgdep_6b116f11c9508191b472e486c187d86d",
+    "native_review_version": 91,
+    "sites_deployment": "appgdep_6b1175c3233c8191984e77f5764fa7a3",
     "sites_url": "https://eva-content-review.jdlagop.chatgpt.site",
     "vercel_project": "eva-rebranded",
     "vercel_url": "https://eva-rebranded.vercel.app",
-    "vercel_deployment": "dpl_8iYiFiZQvoEBYKkLc5HL2uE4Ld3j",
+    "vercel_deployment": "dpl_AyN2FXkPaEwnGKpwJ9CFuBxPeMki",
     "vercel_status": "READY",
     "section_boundary": "Current runner opening and report introduction, followed by the private Alex review v9 from #otra-lectura through the end of the footer.",
     "lower_page_origin": "fada0496dd1a206e3d862ca5d6364558661a1da7",
     "github_review": "https://github.com/imthejuandi/EvaRebranded/pull/3",
-    "github_ui_commit": "a0ccd1679a9c205d66d7ffac4a2ef5ea4064256d",
-    "sites_ui_commit": "0670f0d2c53aa2ebec859aeb1f135547b3d95f89",
+    "github_ui_commit": "45bda2b4e45774724bd2747116ccf56636dccb5e",
+    "sites_ui_commit": "6afab8ea6de81525c13b5d30e3ce1b3c87e847be",
     "scope": "The unified landing includes the runner opening and report introduction, followed by Alex review v9 from #otra-lectura through the footer. The second opening text once again uses its original animated backlight shot.",
     "verification": "Matched server markup and linked resources in both languages. Verified the 0.9/1.0/2.9/3.0 mg/L boundaries, accessible range controls, Alex settings, manual trend views, Tasso, kit, results and footer. Browser tests used emulated mobile and desktop Chromium.",
     "launch": "The Vercel redesign project is separate from eva-health. The live customer domain and its real account, upload and purchase flows require a deliberate production integration and cutover.",
-    "runner_opening": "The blurred-runner preroll, release and camera approach share a continuous source clock and registered stride. Prepared frame cells advance while the hidden HD decoder warms, then yield only to a matching presented HD frame. Same-origin Worker decoding keeps pixel preparation off the main animation thread; bounded caches retain the displayed sheet and prefetch the next sheet after a successful draw. Native browser return-to-top still resets immediately, captured upward gestures still reverse, and camera/backlight remain at 1.2 speed. The original backlight shot, mobile crop, shared silhouette, lower-page content and copy remain intact.",
-    "runner_verification": "Audited every source frame in the 275-frame camera shot and all gated preroll/release frames. Independently reviewed 162 adjacent captured mobile/desktop frame pairs. Twenty runner regression tests, TypeScript and production builds passed. Delayed-sheet testing with native footage unavailable completed without backward source frames or repeated boundary fetches. Six native top-jump cases and four native/blocked mobile/desktop backlight runs passed. Final solo live Vercel and Sites checks reached the question, loaded the decoder Worker successfully and made zero main-thread createImageBitmap calls. Vercel used matching HD takeover; Sites exercised the genuine-frame fallback. The Sites analyzer labels the final hidden-video handoff as frame zero, while the completed portrait is held on the opaque canvas. This is not a visible frame-zero replay. Software Chromium retained variable renderer/GC cadence, including isolated 83 ms Vercel canvas pose dwell and a longer Sites startup hold. These checks do not establish perfectly even 60 fps or physical iPhone/macOS performance.",
+    "runner_opening": "The registered stride, preroll, release and HD camera approach share the continuous version 89 source clock and Worker-prepared fallback. On mobile the filmed close-up retains only a 2.5% terminal edge feather until the first question words appear, then the lower fade deepens with those words. Question/evidence portrait geometry remains registered. The mobile evidence violet light is rounded beside the cheek using baked forward/reverse/endpoint/fallback assets with new URLs. Playback uses the original one-draw renderer with no runtime pixel effect. Desktop visuals and media are unchanged. Preserve immediate browser return-to-top, captured intentional reverse scrolling, 1.2 playback and the restored original backlight shot.",
+    "runner_verification": "Version 91 passes TypeScript and production builds in both checkouts. 20 runner regression tests pass. EN 390×844, ES 390×844 and EN 375×667 rendered checks verify delayed fade, registered portrait and legible text. Native and forced-fallback mobile lighting complete both directions with monotonic frame IDs, no errors and identical returned-question images. All 148 frames in each baked 60 fps lighting clip preserve color/chroma tags and protected ink, with only ordinary face compression differences. All 8 new asset SHA-256 hashes and EN/ES HTML match on both published previews. Actual main Vercel browser rendering confirms 97.5% pre-text mask and final lighting/evidence rendering. See docs/runner-mobile-finishing-qa.json. Earlier version 89 full camera/source and top-jump checks remain historical evidence. Software Chromium base video drawing is variable. Physical iPhone/Mac timing and perfectly even 60 fps remain unverified.",
     "runner_frame_audit": {
       "source_camera_frames": 275,
       "independently_reviewed_adjacent_capture_pairs": 162,
@@ -27,8 +27,10 @@
       "local_delayed_boundary_trace": "/tmp/eva87-boundary-final-warm/trace.json",
       "published_vercel_trace": "/tmp/eva87-final-vercel-warm/trace.json",
       "published_sites_trace": "/tmp/eva87-final-sites-warm/trace.json",
-      "evidence_scope": "Trace paths belong to the current Cloud workspace. Future sessions should rerun the tracked test scripts when temporary traces are unavailable. Later documentation commits are not new UI deployments."
-    }
+      "evidence_scope": "Trace paths belong to the current Cloud workspace. Future sessions should rerun the tracked test scripts when temporary traces are unavailable. Later documentation commits are not new UI deployments.",
+      "mobile_finish_qa": "docs/runner-mobile-finishing-qa.json"
+    },
+    "runner_mobile_finish_qa": "docs/runner-mobile-finishing-qa.json"
   },
   "latest_runner_aperture_publication": {
     "date": "2026-12-03",
