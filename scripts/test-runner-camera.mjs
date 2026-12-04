@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import {runnerCameraPose,runnerCameraTravel,RUNNER_CAMERA_ARRIVAL_FRAME} from '../components/story/runner-camera.ts';
+import {runnerCameraPose,runnerCameraTravel,runnerSceneEndpoint,RUNNER_CAMERA_ARRIVAL_FRAME} from '../components/story/runner-camera.ts';
 
 const cases=[
  {width:390,height:844,mobile:true,nativeScale:.5474247685,nativeLeft:-41.4875,nativeTop:126.375},
@@ -44,5 +44,37 @@ test('protected profile fits the art rectangle and pickup avoids a sudden enlarg
   assert.ok(left>=15);assert.ok(right<=(layout.mobile?layout.width:layout.copyLeft-20)-15);
   assert.ok(top>=layout.artTop);assert.ok(bottom<=layout.artBottom);
   assert.ok(half.neutralScale/a.neutralScale<1.27);
+ }
+});
+
+test('both B02 compositions are already reached in A and retain the same source affine after its final frame',()=>{
+ for(const dimensions of [
+  {width:393,height:724,mobile:true,artTop:64,artBottom:313},
+  {width:320,height:568,mobile:true,artTop:52,artBottom:215},
+  {width:1440,height:900,mobile:false,artTop:64,artBottom:868,copyLeft:1440*.517},
+ ])for(const scenePosition of ['reference','centered']){
+  const layout={nativeScale:.5474247685,nativeLeft:-41.4875,nativeTop:126.375,...dimensions,scenePosition};
+  const endpoint=runnerSceneEndpoint(layout),held=runnerCameraPose(1,layout);
+  assert.ok(Math.abs(held.rawScale-endpoint.scale)<1e-12);
+  assert.ok(Math.abs(held.x-endpoint.x)<1e-10);
+  assert.ok(Math.abs(held.y-endpoint.y)<1e-10);
+  assert.ok(endpoint.y+170*endpoint.scale>=layout.artTop-1e-10);
+  assert.ok(endpoint.y+690*endpoint.scale<=layout.artBottom+1e-10);
+  for(const progress of [1,1.04,1.8,2])assert.deepEqual(runnerCameraPose(progress,layout),held);
+ }
+});
+
+test('B02 review changes horizontal destination only and preserves native registration',()=>{
+ for(const dimensions of [
+  {width:393,height:724,mobile:true,artTop:64,artBottom:313},
+  {width:1440,height:900,mobile:false,artTop:64,artBottom:868,copyLeft:1440*.517},
+ ]){
+  const layout={nativeScale:.5474247685,nativeLeft:-41.4875,nativeTop:126.375,...dimensions};
+  const reference={...layout,scenePosition:'reference'},centered={...layout,scenePosition:'centered'};
+  assert.deepEqual(runnerCameraPose(0,reference),runnerCameraPose(0,centered));
+  const a=runnerSceneEndpoint(reference),b=runnerSceneEndpoint(centered);
+  assert.equal(a.scale,b.scale);assert.equal(a.y,b.y);
+  assert.ok(Math.abs((b.x-a.x)-(layout.mobile?layout.width*.206:b.artWidth*.065))<1e-10);
+  assert.ok(Math.abs(b.headCenterX-(layout.mobile?layout.width:layout.copyLeft)/2)<1e-10);
  }
 });

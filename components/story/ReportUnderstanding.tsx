@@ -1,10 +1,13 @@
 'use client';
 
+import {useLayoutEffect,useRef} from 'react';
 import {useSiteLanguage} from '@/components/site/SiteLanguage';
 import {businessLinks} from '@/lib/landing-content';
 import {flowHref} from '@/lib/preview/policy';
 import {reportUnderstanding} from '@/lib/site-content/report-understanding';
 import {uploadAllowance} from '@/lib/site-content/upload-allowance';
+import {runnerSceneEndpoint} from './runner-camera';
+import {RUNNER_REFERENCE_PORTRAIT,useRunnerSceneReview} from './runner-scene-review';
 import './report-understanding.css';
 
 export const reportChapterId = 'entender-tus-analisis';
@@ -20,16 +23,44 @@ function DotImpression({percent}: {percent: number}) {
 
 export function ReportUnderstanding({calm, cinematic = false, fallbackAnchor = false}: {calm: boolean; cinematic?: boolean; fallbackAnchor?:boolean}) {
   const {locale, href} = useSiteLanguage();
+  const {scenePosition}=useRunnerSceneReview();
+  const section=useRef<HTMLElement>(null);
+  const portrait=useRef<HTMLElement>(null);
+  const poster=useRef<HTMLDivElement>(null);
   const copy = reportUnderstanding[locale];
   const uploadHref = flowHref(businessLinks.signup, {plan: 'free', returnTo: businessLinks.upload, reportId: null, invalidPlan: false});
 
-  return <section id={reportChapterId} className="report-understanding" data-problem-chapter data-calm={calm} data-cinematic-evidence={cinematic}
+  useLayoutEffect(()=>{
+    if(cinematic||!section.current||!portrait.current||!poster.current)return;
+    let active=true;
+    const measure=()=>{
+      if(!active||!section.current||!portrait.current||!poster.current)return;
+      const box=section.current.getBoundingClientRect(),picture=portrait.current.getBoundingClientRect();
+      const width=box.width,height=picture.height,mobile=width<=720;
+      const artTop=mobile&&height<=660?52:64;
+      const copyTop=poster.current.getBoundingClientRect().top-box.top;
+      const artBottom=mobile?Math.min(height-32,copyTop-(height<=660?40:52)):height-32;
+      const endpoint=runnerSceneEndpoint({width,height,mobile,artTop,artBottom,copyLeft:width*.517,scenePosition});
+      portrait.current.style.setProperty('--report-scene-width',`${1920*endpoint.scale}px`);
+      portrait.current.style.setProperty('--report-scene-left',`${endpoint.x}px`);
+      portrait.current.style.setProperty('--report-scene-top',`${endpoint.y}px`);
+      portrait.current.style.setProperty('--report-scene-bottom',`${endpoint.y+1080*endpoint.scale}px`);
+    };
+    measure();
+    const observer=new ResizeObserver(measure);
+    observer.observe(section.current);observer.observe(portrait.current);observer.observe(poster.current);
+    window.addEventListener('resize',measure);
+    void document.fonts.ready.then(measure);
+    return ()=>{active=false;observer.disconnect();window.removeEventListener('resize',measure);};
+  },[cinematic,locale,scenePosition]);
+
+  return <section ref={section} id={reportChapterId} className="report-understanding" data-problem-chapter data-calm={calm} data-cinematic-evidence={cinematic} data-runner-scene={scenePosition}
     aria-labelledby={cinematic ? undefined : "report-understanding-title"} tabIndex={-1}>
     {fallbackAnchor&&<div id="runner-motion-static" className="runner-motion-static-anchor" tabIndex={-1}/>}
-    {!cinematic && <picture className="report-runner-portrait" data-report-portrait="photographic-backlight" aria-hidden="true">
-      <img src="/art/runner-scroll/final-20261204/backlight-photographic-60-desktop.png" width="1920" height="1080" alt="" loading="lazy"/>
+    {!cinematic && <picture ref={portrait} className="report-runner-portrait" data-report-portrait="approved-B02-backlight" aria-hidden="true">
+      <img src={RUNNER_REFERENCE_PORTRAIT} width="1920" height="1080" alt="" loading="lazy"/>
     </picture>}
-    <div className="report-poster">
+    <div ref={poster} className="report-poster">
       {!cinematic && <>
         <h2 id="report-understanding-title">{copy.heading[0]} <em>{copy.heading[1]}</em></h2>
         <div className="report-evidence">

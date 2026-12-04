@@ -14,13 +14,14 @@ type Source = 'video' | 'frames' | 'still';
 export function createRunnerBacklight(
   canvas: HTMLCanvasElement, forward: HTMLVideoElement, backward: HTMLVideoElement,
   final: HTMLImageElement, format: 'desktop' | 'mobile',
+  options:{bankURL?:string;sheetBase?:string}={},
 ) {
   for (const video of [forward, backward]) {
     video.defaultPlaybackRate = RUNNER_CAMERA_PLAYBACK_RATE;
     video.playbackRate = RUNNER_CAMERA_PLAYBACK_RATE;
   }
   const ctx = canvas.getContext('2d', {alpha: false});
-  const hdFrames=format==='desktop' && ctx ? createRunnerLightingKeyframes(canvas,ctx) : undefined;
+  const hdFrames=format==='desktop' && ctx ? createRunnerLightingKeyframes(canvas,ctx,options.bankURL) : undefined;
   const cellWidth = format === 'desktop' ? 640 : 366;
   const cellHeight = format === 'desktop' ? 360 : 405;
   const cache = new Map<number, HTMLImageElement>();
@@ -107,7 +108,7 @@ export function createRunnerBacklight(
       image = new Image();
       image.decoding = 'async';
       const directory = format === 'mobile' ? 'mobile-rounded' : format;
-      image.src = '/art/runner-scroll/backlight-reframed-frames/' + directory + '/' + String(index).padStart(2, '0') + '.webp';
+      image.src = (options.sheetBase??'/art/runner-scroll/backlight-reframed-frames/' + directory) + '/' + String(index).padStart(2, '0') + '.webp';
       cache.set(index,image);
       void image.decode().catch(() => {});
     }

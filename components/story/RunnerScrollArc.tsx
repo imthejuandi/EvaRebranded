@@ -9,6 +9,7 @@ import type {RunnerRegistrationMask} from './runner-registration-mask';
 import {runnerForegroundOpacity,runnerQuestionReading,runnerQuestionReturn,RUNNER_QUESTION_REVEAL_MS} from './runner-reading-clock';
 import {createRunnerFocusFrames} from './runner-focus-frames';
 import {createRunnerBacklight} from './runner-backlight';
+import {useRunnerSceneReview} from './runner-scene-review';
 import {signalTravelMs} from './runner-signal-clock';
 import {HERO_ENTRANCE_RATE} from '@/lib/story-scroll-timing';
 import {signalStart} from '@/lib/runner-signals';
@@ -36,6 +37,7 @@ export type RunnerMotionMode = 'legacy' | 'scroll' | 'trigger';
 
 export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMode;onBypass?:(jump:boolean)=>void}) {
   const {locale} = useSiteLanguage();
+  const {scenePosition}=useRunnerSceneReview();
   const copy = reportUnderstanding[locale];
   const layer = useRef<HTMLDivElement>(null);
   const a = useRef<HTMLVideoElement>(null);
@@ -64,7 +66,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
   const approachPath=mode!=='scroll'?(mode==='trigger'?cameraFile('final-20261204/approach-complete-60'):file('approach','mp4')):undefined;
   const lightPath=mode==='legacy'?file('light','mp4'):undefined;
   const returnPath=(name:string)=>mode==='trigger'&&returnFormat===format
-    ? cameraFile(name.replace('approach-unpaced','final-20261204/approach-complete').replace('light-','final-20261204/light-photographic-')) : undefined;
+    ? cameraFile(name.replace('approach-unpaced','final-20261204/approach-complete')) : undefined;
   const mobileTrigger = mode === 'trigger' && format === 'mobile';
   // The lens move begins only after its whole native film is local. This keeps
   // a cold connection from starving the moving camera and avoids relying on
@@ -91,7 +93,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
     const cameraFrames = mode === 'trigger' && focusFrames.current ? createRunnerFocusFrames(focusFrames.current,'desktop',()=>registrationMask,true) : null;
     const mobileFocus = format === 'mobile' ? cameraFrames : null;
     const backlight = mode==='trigger' && litPortrait.current && forwardLight.current && reverseLight.current && litEndpoint.current
-      ? createRunnerBacklight(litPortrait.current,forwardLight.current,reverseLight.current,litEndpoint.current,'desktop') : undefined;
+      ? createRunnerBacklight(litPortrait.current,forwardLight.current,reverseLight.current,litEndpoint.current,'desktop',{bankURL:`${base}/review-b02/lighting-hd.pack`,sheetBase:`${base}/backlight-frames/desktop`}) : undefined;
     let warmedBacklight=false;
     let prefetchedBacklight=false;
     let preparedLighting=false, preparedLightingReturn=false;
@@ -109,6 +111,15 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
     let desired: 0|1|2 = 0, stageInView = true, leftEarly = false;
     let returningToRun=false, rearmAfter=0, signalReturnAt=0;
     let internalTopScroll = false;
+    let lastDocumentY = scrollY, lastVerticalInput = 0, systemTopHold = false, systemTopTimer = 0;
+    const clearSystemTopHold = () => {systemTopHold=false;clearTimeout(systemTopTimer);};
+    const guardSystemTop = () => {
+      systemTopHold=true;clearTimeout(systemTopTimer);
+      systemTopTimer=window.setTimeout(()=>{systemTopHold=false;},180);
+    };
+    const openingHeight = root.style.getPropertyValue('height');
+    const openingHeightPriority = root.style.getPropertyPriority('height');
+    let releasedOffset: number | null = null;
     let questionAt = 0, readingAt = 0, evidenceAt = 0, transitionAt = 0, wheelAt = -Infinity, wheelStart = 0, wheelAccum = 0;
     let touch: {x:number;y:number;started:number;used:boolean;captured:boolean} | null = null;
     let lastInput = 0, visualScroll = 0;
@@ -284,6 +295,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
       try{void approach.play().then(settled,settled);}catch{settled();}
     };
     const bypassUnreadyEntry=()=>{
+      restoreOpeningRunway();
       entryBypassed=true;
       stopPrimingDecode();
       approach.pause();
@@ -337,6 +349,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
       window.scrollTo({top:layout.top,behavior:'instant'});
     };
     const resetAtTop = () => {
+      restoreOpeningRunway();
       const native=stage.querySelector<HTMLVideoElement>('[data-tracked-runner] video');
       if (nativeCb) native?.cancelVideoFrameCallback?.(nativeCb);
       nativeCb=0;
@@ -370,11 +383,26 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
       if (native?.paused) void native.play().catch(()=>{});
     };
     const onScroll = () => {
-      if (mode==='trigger' && scrollY<=layout.top+1) {
+      const currentY=scrollY;
+      // Coalesced fling callbacks can miss zero by hundreds of pixels after an
+      // instant top command. A large backward jump with forward input still
+      // current is a system return, while a genuine reverse records its input.
+      const crossedReleasedTop=releasedOffset!==null && !location.hash && lastVerticalInput>0 &&
+        ((currentY<=layout.top+releasedOffset+1 && lastDocumentY>layout.top+releasedOffset+25) ||
+          lastDocumentY-currentY>layout.h*.4);
+      lastDocumentY=currentY;
+      if(location.hash)clearSystemTopHold();
+      if (mode==='trigger' && (currentY<=layout.top+1 || crossedReleasedTop)) {
         // Captured reverse gestures own their return. Browser jump-to-top
         // actions restore the hero immediately, including from below the story.
         if (internalTopScroll) internalTopScroll=false;
-        else if (triggerAt || cut || returningToRun || rearmAfter || nativeState.phase!=='hero') resetAtTop();
+        else if (triggerAt || cut || returningToRun || rearmAfter || nativeState.phase!=='hero') {
+          resetAtTop();guardSystemTop();
+          if(scrollY>layout.top+1)window.scrollTo({top:layout.top,behavior:'instant'});
+        }
+      } else if(mode==='trigger' && systemTopHold) {
+        // Only finish the old fling. Any fresh input releases this short guard.
+        guardSystemTop();window.scrollTo({top:layout.top,behavior:'instant'});
       } else internalTopScroll=false;
       schedule();
     };
@@ -515,7 +543,15 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
     const mobileQuestion = format === 'mobile' && mode === 'trigger'
       ? el.querySelector<HTMLElement>('.runner-arc-question') : null;
     let layout={top:0,w:1,h:1,span:1,rx:0,ry:0,rh:0,nativeScale:1,nativeLeft:0,nativeTop:0,questionTop:1,evidenceTop:1};
-    const cameraLayout=()=>({width:layout.w,height:layout.h,mobile:format==='mobile',nativeScale:layout.nativeScale,nativeLeft:layout.nativeLeft,nativeTop:layout.nativeTop,artTop:format==='mobile'&&layout.h<=660?52:64,artBottom:format==='mobile'?Math.min(layout.questionTop,layout.evidenceTop)-(layout.h<=660?40:52):layout.h-32,copyLeft:layout.w*.517});
+    function restoreOpeningRunway() {
+      if(releasedOffset===null)return;
+      if(openingHeight)root!.style.setProperty('height',openingHeight,openingHeightPriority);
+      else root!.style.removeProperty('height');
+      releasedOffset=null;
+      delete el.dataset.arcScrollReleased;
+      layout.span=root!.getBoundingClientRect().height||layout.span;
+    }
+    const cameraLayout=()=>({width:layout.w,height:layout.h,mobile:format==='mobile',nativeScale:layout.nativeScale,nativeLeft:layout.nativeLeft,nativeTop:layout.nativeTop,artTop:format==='mobile'&&layout.h<=660?52:64,artBottom:format==='mobile'?Math.min(layout.questionTop,layout.evidenceTop)-(layout.h<=660?40:52):layout.h-32,copyLeft:layout.w*.517,scenePosition});
     const paintCameraAt=(progress:number,allowReading=true)=>{
       cameraPresentedProgress=Math.max(0,Math.min(1,progress));
       const pose=runnerCameraPose(cameraPresentedProgress,cameraLayout());
@@ -534,6 +570,10 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
     const measure = () => {
       const section=root.getBoundingClientRect();
       const box=stage.getBoundingClientRect();
+      // Keep the released boundary attached to the viewport after an actual
+      // resize, without moving that boundary on each native scroll event.
+      const releasedSpan=releasedOffset===null?null:releasedOffset+(box.height||1);
+      if(releasedSpan!==null)root.style.height=releasedSpan+'px';
       const runner=stage.querySelector('[data-layer="runner-plane"]')?.getBoundingClientRect();
       const native=stage.querySelector<HTMLVideoElement>('[data-tracked-runner] video');
       const nativeWidth=native?.videoWidth || 864;
@@ -544,7 +584,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
       const copyBox=el.querySelector<HTMLElement>('.runner-arc-copy');
       const captionTop=(caption:HTMLElement|null)=>copyBox&&caption?copyBox.offsetTop+caption.offsetTop:box.height;
       layout={questionTop:captionTop(mobileQuestion),evidenceTop:captionTop(evidence),
-        top:section.top+scrollY,w:box.width||1,h:box.height||1,span:section.height||1,
+        top:section.top+scrollY,w:box.width||1,h:box.height||1,span:releasedSpan??(section.height||1),
         nativeScale,nativeLeft:runner?runner.left-box.left+(runner.width-nativeWidth*nativeScale)/2:0,
         nativeTop:runner?runner.top-box.top+(runner.height-nativeHeight*nativeScale)/2:0,
         rx:runner ? runner.left+runner.width/2-box.left : box.width/2,
@@ -911,23 +951,34 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
       });
     }
     // Consume vertical gestures only while this full-screen sequence owns the stage.
-    // A new gesture after evidence hands scrolling back to the document.
+    // The held evidence releases into native scrolling without moving the
+    // document by several viewports. A short ready window also frees an
+    // ongoing wheel burst once the final reading has actually arrived.
     const onPinnedStage = () => {
       const offset=scrollY-layout.top;
       return !entryBypassed && offset>=-1 && offset<=layout.span-layout.h+1 && !location.hash;
     };
+    const evidenceCanExit = (delta:number,began:number) => delta>0 &&
+      nativeState.phase==='evidence' && desired===2 &&
+      (began>evidenceAt || performance.now()-evidenceAt>=120);
     const ownsGesture = (delta:number,began:number) => {
+      // Native reverse scrolling first brings the released portrait back to
+      // the top. Only then restore its runway and resume cinematic reversal.
+      if(delta<0 && releasedOffset!==null && scrollY-layout.top<=releasedOffset+1)restoreOpeningRunway();
       if(!onPinnedStage())return false;
-      if(delta>0 && nativeState.phase==='evidence' && desired===2 && began>evidenceAt)return false;
+      if(evidenceCanExit(delta,began))return false;
       return delta>0 || Boolean(triggerAt||cut||returningToRun);
     };
     const leaveEvidence = (delta:number,began:number) => {
       const offset=scrollY-layout.top;
-      if(delta>0 && nativeState.phase==='evidence' && began>evidenceAt &&
-        !entryBypassed && !location.hash && offset>=-1 && offset<layout.span){
-        // Leave the entire opening, not just its sticky runway. Keeping the
-        // report under the finger lets its contained scroller trap the gesture.
-        window.scrollTo({top:layout.top+layout.span,behavior:'instant'});
+      if(releasedOffset===null && evidenceCanExit(delta,began) && onPinnedStage()){
+        // The current picture stays in place. The next native pixel of scroll
+        // moves it up, with the following chapter immediately underneath.
+        releasedOffset=Math.max(0,offset);
+        layout.span=releasedOffset+layout.h;
+        root.style.height=layout.span+'px';
+        el.dataset.arcScrollReleased='true';
+        schedule();
       }
     };
     const intent = (amount: number, began: number) => {
@@ -969,6 +1020,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
       return delta>0?evidence.scrollTop<evidence.scrollHeight-evidence.clientHeight-1:delta<0&&evidence.scrollTop>1;
     };
     const touchStart = (event: TouchEvent) => {
+      clearSystemTopHold();
       // Small finger movement on Skip/step controls is a tap, not an opening
       // gesture. Cancelling its touchmove can suppress Safari's link click.
       if(event.target instanceof Element&&event.target.closest('.runner-arc-controls a,.runner-arc-controls button')){touch=null;return;}
@@ -979,13 +1031,16 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
       const t=event.touches[0];
       if(!t||event.touches.length!==1||!touch)return;
       const delta=touch.y-t.clientY;
-      if(!touch.captured&&scrollReading(event.target,delta)){touch.used=true;return;}
+      if(delta!==0 && Math.abs(delta)>=Math.abs(touch.x-t.clientX)*1.3)lastVerticalInput=Math.sign(delta);
+      if(!touch.captured&&scrollReading(event.target,delta))return;
       if(touch.captured && event.cancelable)event.preventDefault();
       if(touch.used)return;
       if(delta===0||Math.abs(delta)<Math.abs(touch.x-t.clientX)*1.3)return;
       if(!ownsGesture(delta,touch.started)){
         leaveEvidence(delta,touch.started);
-        touch.used=true;return;
+        // A native swipe can return to the released boundary in later moves.
+        // Keep checking it until the cinematic layer actually captures it.
+        touch.used=releasedOffset===null;return;
       }
       // Cancel the first vertical move, before a fast fling starts native momentum.
       if(event.cancelable)event.preventDefault();
@@ -995,7 +1050,9 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
     };
     const touchEnd = () => {touch=null;};
     const wheel = (event: WheelEvent) => {
+      clearSystemTopHold();
       if(event.ctrlKey||!event.deltaY||Math.abs(event.deltaX)>Math.abs(event.deltaY))return;
+      lastVerticalInput=Math.sign(event.deltaY);
       if(scrollReading(event.target,event.deltaY))return;
       const now=performance.now();
       const delta=event.deltaY*(event.deltaMode===1?20:event.deltaMode===2?innerHeight:1);
@@ -1008,12 +1065,14 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
     let capturedKey = '';
     const keyUp = (event: KeyboardEvent) => {if(event.key===capturedKey)capturedKey='';};
     const keyIntent = (event: KeyboardEvent) => {
+      clearSystemTopHold();
       if(entryBypassed)return;
       if(event.defaultPrevented||event.altKey||event.metaKey||event.ctrlKey||
         (event.target instanceof HTMLElement&&(event.target.closest('input,textarea,select,dialog,[role=dialog],[contenteditable=true]')||
           (event.key===' '&&event.target.closest('button')))))return;
       const down=['ArrowDown','PageDown',' '].includes(event.key);
       if(!down&&!['ArrowUp','PageUp'].includes(event.key))return;
+      lastVerticalInput=down&&!event.shiftKey?1:-1;
       if(scrollReading(event.target,down&&!event.shiftKey?1:-1))return;
       if(event.repeat && capturedKey===event.key){event.preventDefault();return;}
       const delta=down&&!event.shiftKey?36:-36, now=performance.now();
@@ -1023,6 +1082,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
       if(!event.repeat)intent(delta,now);
     };
     if(mode==='trigger'){
+      inputSurface.addEventListener('pointerdown',clearSystemTopHold,{passive:true});
       inputSurface.addEventListener('touchstart',touchStart,{passive:true});
       inputSurface.addEventListener('touchmove',touchMove,{passive:false});
       inputSurface.addEventListener('touchend',touchEnd,{passive:true});
@@ -1034,7 +1094,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
     const stepButton = controls.current?.querySelector('[data-motion-step]');
     const explicitStep = () => {
       if(nativeState.phase==='question'){desired=2;schedule();}
-      else if(nativeState.phase==='evidence'){desired=1;schedule();}
+      else if(nativeState.phase==='evidence'){restoreOpeningRunway();desired=1;schedule();}
     };
     stepButton?.addEventListener('click',explicitStep);
     if(controls.current)controls.current.inert=true;
@@ -1087,6 +1147,8 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
     document.addEventListener('visibilitychange', schedule);
     schedule();
     return () => {
+      clearSystemTopHold();
+      restoreOpeningRunway();
       stopPrimingDecode();
       observer.disconnect();
       visibility.disconnect();
@@ -1103,6 +1165,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
       if(mode==='scroll')root.style.removeProperty('--runner-scroll-span');
       trigger?.dispose();
       if(mode==='trigger'){
+        inputSurface.removeEventListener('pointerdown',clearSystemTopHold);
         inputSurface.removeEventListener('touchstart',touchStart);
         inputSurface.removeEventListener('touchmove',touchMove);
         inputSurface.removeEventListener('touchend',touchEnd);
@@ -1137,10 +1200,10 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
       approach.removeEventListener('seeked', schedule);
       light?.removeEventListener('seeked', schedule);
     };
-  }, [format, mode, onBypass, locale]);
+  }, [format, mode, onBypass, locale, scenePosition]);
 
 
-  return <><div className="runner-arc" ref={layer} data-arc-beat="hero" data-arc-mode={mode} data-runner-refinement={mode==='trigger'?'final-20261204':undefined} style={mode==='trigger'?{'--runner-a-width':supportLayout.sourceWidth,'--runner-a-height':supportLayout.sourceHeight,'--runner-a-left':supportLayout.sourceLeft} as CSSProperties:undefined}>
+  return <><div className="runner-arc" ref={layer} data-arc-beat="hero" data-arc-mode={mode} data-runner-scene={scenePosition} data-runner-refinement={mode==='trigger'?'review-b02':undefined} style={mode==='trigger'?{'--runner-a-width':supportLayout.sourceWidth,'--runner-a-height':supportLayout.sourceHeight,'--runner-a-left':supportLayout.sourceLeft} as CSSProperties:undefined}>
     <div className="runner-arc-visual" aria-hidden="true">
       <div className="runner-arc-approach">
         {mode==='trigger'?<canvas className="runner-arc-entry runner-arc-a-surface" ref={entryPlate}/>:<img alt="" src={file('entry')}/>}
@@ -1149,13 +1212,13 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
         {mode==='trigger' && <canvas hidden className="runner-arc-entry runner-arc-focus-frames runner-arc-a-surface" ref={focusFrames} style={{zIndex:2}}/>}
         {mode==='trigger'&&<canvas className="runner-arc-entry runner-held-approach runner-arc-a-surface" ref={approachHold}/>}
         <img className={'runner-arc-settle'+(mode==='trigger'?' runner-arc-a-surface':'')} alt="" src={mode==='trigger'?(needsApproachPlate?cameraFile('final-20261204/approach-complete-hold-60','png'):undefined):file('portrait')}/>
-        {mode==='trigger' && <div className="runner-arc-reading-boundary" aria-hidden="true"/>}
         {mode==='trigger' && <canvas ref={litPortrait} hidden className="runner-arc-entry runner-arc-lit-portrait"/>}
+        {mode==='trigger' && <div className="runner-arc-lit-field"/>}
       </div>
       {mode==='trigger' && <div className="runner-light-decoders" aria-hidden="true">
-        <video ref={forwardLight} data-light-track="forward" src={lightingFormat===format?cameraFile('final-20261204/light-photographic-60'):undefined} preload="auto" muted playsInline disablePictureInPicture disableRemotePlayback/>
-        <video ref={reverseLight} data-light-track="reverse" src={lightingReturnFormat===format?cameraFile('final-20261204/light-photographic-reverse-60'):undefined} preload="auto" muted playsInline disablePictureInPicture disableRemotePlayback/>
-        <img ref={litEndpoint} alt="" data-runner-endpoint={cameraFile('final-20261204/backlight-photographic-60','png')}/>
+        <video ref={forwardLight} data-light-track="forward" src={lightingFormat===format?cameraFile('light-60'):undefined} preload="auto" muted playsInline disablePictureInPicture disableRemotePlayback/>
+        <video ref={reverseLight} data-light-track="reverse" src={lightingReturnFormat===format?cameraFile('light-reverse-60'):undefined} preload="auto" muted playsInline disablePictureInPicture disableRemotePlayback/>
+        <img ref={litEndpoint} alt="" data-runner-endpoint={`${base}/review-b02/hold-native.png`}/>
       </div>}
       {mode!=='trigger' && <div className="runner-arc-backlight">
         <img alt="" src={file('portrait')}/>

@@ -32,7 +32,7 @@ async function readBank(blob:Blob):Promise<Bank> {
 // The photographed pose stays fixed in this shot. Full-HD source photographs
 // and the measured blend for each of its148 frames retain HD detail without
 // downloading or decoding a new full-frame sheet during playback.
-export function createRunnerLightingKeyframes(canvas:HTMLCanvasElement, ctx:CanvasRenderingContext2D) {
+export function createRunnerLightingKeyframes(canvas:HTMLCanvasElement, ctx:CanvasRenderingContext2D, bankURL=BANK_URL) {
   const controller=new AbortController();
   const images:Array<Raster|undefined>=new Array(8);
   const objectURLs:string[]=[];
@@ -80,7 +80,7 @@ export function createRunnerLightingKeyframes(canvas:HTMLCanvasElement, ctx:Canv
   function prefetch() {
     if (prefetching || disposed) return;
     prefetching=(async()=>{
-      const response=await fetch(BANK_URL,{cache:'force-cache',priority:'low',signal:controller.signal});
+      const response=await fetch(bankURL,{cache:'force-cache',priority:'low',signal:controller.signal});
       if (!response.ok) throw new Error('Lighting bank unavailable');
       const decoded=await readBank(await response.blob());
       if (!disposed && !failed) bank=decoded;

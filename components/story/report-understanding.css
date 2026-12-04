@@ -5,31 +5,43 @@
   --report-paper: #0b1010;
   position: relative;
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  grid-template-columns: minmax(0, 51.7fr) minmax(0, 48.3fr);
   align-items: start;
   background: var(--report-paper);
   color: var(--report-ink);
   font-family: 'EVA Hanken', Arial, sans-serif;
 }
 .report-runner-portrait {
-  --report-portrait-height: min(100svh, 960px);
-  --report-portrait-width: min(calc(100% * 1920 / 976), calc(var(--report-portrait-height) * 1920 / 1080));
   position: sticky;
   top: 0;
   display: block;
-  height: var(--report-portrait-height);
+  height: 100svh;
+  height: 100dvh;
   overflow: hidden;
-  mask-image: linear-gradient(to right, #000 86%, transparent);
 }
 .report-runner-portrait img {
+  position: absolute;
+  left: var(--report-scene-left, -100px);
+  top: var(--report-scene-top, -60px);
   display: block;
-  width: var(--report-portrait-width);
+  width: var(--report-scene-width, 1500px);
   height: auto;
   max-width: none;
   max-height: none;
 }
-.report-understanding[data-cinematic-evidence="false"] {--report-paper: #090e0f}
+@media (min-width:721px) and (max-width:1000px) {
+  /* At narrow desktop ratios only the authored picture edges meet the field.
+     Keep this outside the face, on the static scene with its words present. */
+  .report-runner-portrait::after {
+    content:"";position:absolute;inset:0;pointer-events:none;
+    background:
+      linear-gradient(to right,transparent calc(100% - 32px),var(--report-paper) 100%),
+      linear-gradient(to bottom,transparent calc(var(--report-scene-bottom,100%) - 32px),var(--report-paper) var(--report-scene-bottom,100%));
+  }
+}
+.report-understanding[data-cinematic-evidence="false"] {--report-paper: #0b1010;min-height:100svh;min-height:100dvh}
 .report-poster {
+  position: relative;
   grid-column: 2;
   min-width: 0;
   width: min(100%, 46rem);
@@ -82,17 +94,35 @@
 .hero-entrance .opening-runner {height: 100svh}
 @media (max-width: 720px) {
   .report-understanding {display: block}
-  .report-runner-portrait {
-    --report-portrait-height: clamp(190px, 36svh, 360px);
-    position: relative;
-    mask-image: linear-gradient(to bottom, #000 75%, transparent);
+  .report-understanding[data-cinematic-evidence="false"] {display:flex;flex-direction:column}
+  .report-understanding[data-cinematic-evidence="false"]::before {
+    content:"";flex:1 0 clamp(220px,40svh,360px);
+    min-height:clamp(220px,40svh,360px);
   }
-  .report-runner-portrait img {margin-left: max(0px, calc((100% - var(--report-portrait-width) * 976 / 1920) / 2))}
-  .report-poster {padding: 8px var(--gutter) 40px; margin-inline: auto}
+  .report-runner-portrait {
+    --report-scene-width:min(calc((100vw - 16px) * 1920 / 780),calc((clamp(220px,40svh,360px) - 116px) * 1920 / 520));
+    --report-scene-left:calc(29.4vw - var(--report-scene-width) * 530 / 1920);
+    --report-scene-top:calc(64px - var(--report-scene-width) * 170 / 1920);
+    position:absolute;inset:0 0 auto;
+    width:100%;
+  }
+  .report-understanding[data-runner-scene="centered"] .report-runner-portrait {--report-scene-left:calc(50vw - var(--report-scene-width) * 530 / 1920)}
+  .report-poster {padding: 0 var(--gutter) max(14px,env(safe-area-inset-bottom,0px)); margin-inline: auto}
+  .report-understanding[data-cinematic-evidence="false"] .report-poster {isolation:isolate}
+  .report-understanding[data-cinematic-evidence="false"] .report-poster::before {
+    content:"";position:absolute;inset:-64px 0 0;z-index:-1;pointer-events:none;
+    background:linear-gradient(to bottom,transparent,var(--report-paper) 64px);
+  }
   .report-poster h2 {max-width: 16ch; font-size: clamp(2.25rem, 9.5vw, 3.75rem)}
   .report-findings li {padding: 12px 0 8px}
   .report-understanding[data-cinematic-evidence="true"] .report-poster {padding-block: 0 20px}
   .collection-after-problem .tasso-video-process {min-height: 620px}
+}
+@media (max-width:720px) and (max-height:660px) {
+  .report-runner-portrait {
+    --report-scene-width:min(calc((100vw - 16px) * 1920 / 780),calc((clamp(220px,40svh,360px) - 92px) * 1920 / 520));
+    --report-scene-top:calc(52px - var(--report-scene-width) * 170 / 1920);
+  }
 }
 @media (forced-colors: active) {
   .report-impression {display: none}
