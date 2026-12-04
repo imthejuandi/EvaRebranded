@@ -166,7 +166,7 @@
   "schema_version": 1,
   "purpose": "Maintain the combined EVA baseline and record the user-requested full switch to the current continuation chat.",
   "prepared_date": "2026-12-04",
-  "delivery_status": "PUBLISHED_VERIFIED_TWO_VISUAL_FIXES_WITH_DECLARED_COLD_AND_STRESS_LIMITS",
+  "delivery_status": "SCROLL_TRAP_CORRECTION_VERIFIED_LOCALLY_PUBLICATION_PENDING",
   "recipient": "The other EVA session that refined MethodJourney, and any session continuing this landing.",
   "acknowledgment_status": "acknowledged_by_continuation_session",
   "acknowledgments": [
@@ -503,5 +503,85 @@
     }
   },
   "updated_utc": "2026-12-04T21:53:21.401507+00:00",
-  "current_release_precedence": "Current runner repair/publication fields supersede older Native70 and isolated-proposal directives. Historical release facts and business/content decisions remain preserved."
+  "current_release_precedence": "Latest current_scroll_recovery supersedes earlier UI7 opening/navigation conclusions. Preserve all prior business,clinical,design and lower-page decisions.",
+  "current_scroll_recovery": {
+    "UTC": "2026-12-04T22:52:24.795187+00:00",
+    "status": "LOCAL_VERIFIED_PUBLICATION_PENDING",
+    "baselineCommit": "df221eef56ccfe14dbdcff0a8ef66a7cf57eb180",
+    "uiSHA256": "abf7940b4329500d413d24cd95f742b70c4aca17ae2e769dca42522cc4931dfe",
+    "all20MediaAssetsExactlyUnchanged": true,
+    "logicTests": {
+      "passed": 43,
+      "failed": 0
+    },
+    "typescript": "PASS",
+    "productionBuild": "PASS",
+    "coreRegression": "Published baseline reproduces metadata-only/noerror/bufferless trap; corrected code reaches readings and naturally exits opening",
+    "Chrome": "Normal EN/ESmobile/desktop,metadata-only native,allmediaunavailable:recoveryandrealchapterexit pass",
+    "WebKit": "HTTPSoverlay40 finalcompiledfiles+realunchangedHTTPSmedia;normal,metadata-onlyand7.4sretryrecovery pass. Trustedtouchtransitions/nativewheelforactualpageadvance;physicaliPhonenottested",
+    "knownLimit": "SoftwareWPEWebKitcanuse26–28sfallback; newforwardgestureafter6.5s unfinishedmotionusesstaticexplanation andreleasespage. No100percentperformanceclaim.",
+    "evidence": [
+      {
+        "path": "QA/frozen-ui-scroll-recovery.json",
+        "bytes": 201810,
+        "sha256": "8c1de9d76bdbc699bbbdd5630be5e2a8899ad9d0cf5785cf39ebd2969a114aa7"
+      },
+      {
+        "path": "QA/scroll-trap-fix/before-live-metadata-bufferless-desktop.json",
+        "bytes": 20488,
+        "sha256": "9f6654d2447a0724cb37413833730e2891edf09cb54cc551eab8d088cc2ee4a6"
+      },
+      {
+        "path": "QA/scroll-trap-fix/final-metadata-mobile-en.json",
+        "bytes": 15651,
+        "sha256": "7a2819ad741ee63c9369cb562eb6503dee0a3b92ac73afec2d3f8e469c319f0e"
+      },
+      {
+        "path": "QA/scroll-trap-fix/final-metadata-desktop-en.json",
+        "bytes": 16579,
+        "sha256": "68a3db83055f7de975f7d48ea06adea1cf2cb244765405066bb3952d7e57584d"
+      },
+      {
+        "path": "QA/scroll-trap-fix/final-normal-desktop-es.json",
+        "bytes": 10389,
+        "sha256": "9d87f25e2a3d3d8fe6c02de75ff1a31b7f49e0c1b9b135848feab3eae7ccd2d1"
+      },
+      {
+        "path": "QA/scroll-trap-fix/final-unavailable-mobile-es.json",
+        "bytes": 4679,
+        "sha256": "6f86b144caad2008ec4cf1313aba4c9963631936bf87f6ac9d24845d8a3e2f5f"
+      },
+      {
+        "path": "QA/scroll-trap-fix/publish-normal-mobile-en.json",
+        "bytes": 11404,
+        "sha256": "1cc91a97e1428a17370f6f77a52437347df36ff0b58ed3575ca65de9f94d6093"
+      },
+      {
+        "path": "QA/scroll-trap-fix/publish-all-unavailable-desktop-es.json",
+        "bytes": 5044,
+        "sha256": "4cd3d9b1b784072110c735b676fdd43b284b2dbb1015e8e7a5715b52ad22fcbe"
+      },
+      {
+        "path": "tools/webkit-libs/fixed-overlay-normal.json",
+        "bytes": 101682,
+        "sha256": "f601402e9195a55d704ba76bb57fdf47df3428f4df0d04ca57c3da4117aeef29"
+      },
+      {
+        "path": "tools/webkit-libs/fixed-overlay-metadata-stall.json",
+        "bytes": 207997,
+        "sha256": "7597ff14a883a55b317d3a292da697338dc99d16a87a589453931748a611676d"
+      },
+      {
+        "path": "tools/webkit-libs/fixed-overlay-slow-retry.json",
+        "bytes": 30433,
+        "sha256": "7076cab0b1d22fb36d61246fdc8dbfb54c8967d6e966740a4dcf41fe3b078a5c"
+      }
+    ],
+    "publication": {
+      "state": "PENDING",
+      "GitHub": "https://github.com/imthejuandi/EvaRebranded",
+      "vercel": "https://eva-rebranded.vercel.app/en",
+      "site": "https://eva-content-review.jdlagop.chatgpt.site/en"
+    }
+  }
 }

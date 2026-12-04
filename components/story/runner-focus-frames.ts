@@ -78,7 +78,12 @@ export function createRunnerFocusFrames(canvas: HTMLCanvasElement, format: 'mobi
   const decodeInWorker = (path: string, count: number, width = WIDTH, height = HEIGHT, bounds?:number[][]) => new Promise<DecodedCells>((resolve, reject) => {
     if (!worker) {reject(new Error('Use main decoder'));return;}
     const id = ++requestId;
-    const timeout = setTimeout(() => {requests.delete(id);reject(new Error('Frame decode timed out'));}, 3600);
+    const timeout = setTimeout(() => {
+      // A timed-out extended decode can retain a large atlas while the main
+      // fallback allocates another. Terminate it before starting that fallback.
+      if(extended){stopWorker();return;}
+      requests.delete(id);reject(new Error('Frame decode timed out'));
+    }, 3600);
     requests.set(id, {resolve, reject, timeout});
     try {worker.postMessage({id, path, count, width, height, ...(extended?{alpha:true,trim:true,...(bounds?{bounds}:{})}:{})});}
     catch {requests.delete(id);clearTimeout(timeout);reject(new Error('Frame worker transfer unavailable'));}

@@ -1,3 +1,5 @@
+> Latest correction: read [the scroll-trap repair](../runner-scroll-recovery-20261204.md) and its RELEASE.json first. It supersedes the UI7 readiness/exit conclusions below after the owner reproduced a blocked scroll.
+
 # EVA runner repair — current UI7 handoff
 
 **Qualified delivery: the two requested fixes and observed normal paths are

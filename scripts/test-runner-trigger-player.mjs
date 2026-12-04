@@ -312,6 +312,21 @@ test('HD claims the entry only when its actually presented frame matches the mov
   } finally {f.close();}
 });
 
+test('a parked native frame can claim its identical already-displayed entry pose', async () => {
+  const f = fixture({clockedEntry: true, frameFallback: () => 'ready'});
+  try {
+    f.player.update(1, true, {elapsedMs: 19 / 60 * 1000, now: 0});
+    await Promise.resolve();
+    const before = f.state().progress;
+    f.approach.pause();
+    f.approach.present(19 / 60);
+    f.frame(0);
+    assert.equal(f.state().sampled, undefined, 'The same pose releases the sampled bridge without needing another atlas.');
+    closeTo(f.state().progress, before);
+    assert.equal(f.approach.paused, false, 'The HD film resumes from that exact presented pose.');
+  } finally {f.close();}
+});
+
 test('jump-to-top cancels the hidden decoder presentation callback during the entry bridge', () => {
   const f = fixture({clockedEntry: true, frameFallback: () => 'ready'});
   try {

@@ -109,7 +109,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
     let desired: 0|1|2 = 0, stageInView = true, leftEarly = false;
     let returningToRun=false, rearmAfter=0, signalReturnAt=0;
     let internalTopScroll = false;
-    let questionAt = 0, readingAt = 0, evidenceAt = 0, wheelAt = -Infinity, wheelStart = 0, wheelAccum = 0;
+    let questionAt = 0, readingAt = 0, evidenceAt = 0, transitionAt = 0, wheelAt = -Infinity, wheelStart = 0, wheelAccum = 0;
     let touch: {x:number;y:number;started:number;used:boolean;captured:boolean} | null = null;
     let lastInput = 0, visualScroll = 0;
     let nativeState: RunnerTriggerState = {phase:'hero',progress:0};
@@ -234,10 +234,11 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
     const restoredFocus=watchFocus(approach,false);
     const restoredReverseFocus=reverseA.current?watchFocus(reverseA.current,true):()=>{};
 
-    let entryPresented=false, waitingSince=0;
+    let entryPresented=false, waitingSince=0, entryBypassed=false;
+    let primedDecodeSource='', stopPrimingDecode=()=>{};
     let returnStart=0, returnAmount=0;
     const primeEntry=()=>{
-      if(mode!=='trigger'||entryPresented||approach.readyState<2||approach.seeking)return;
+      if(mode!=='trigger'||entryBypassed||entryPresented||approach.readyState<2||approach.seeking)return;
       // A paused decoder can already have presented frame zero before our listeners mount.
       // Reading its decoded image needs no seek or second presentation of the same frame.
       if(approach.currentTime>1/120)return;
@@ -257,6 +258,44 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
       }catch{/* The authored ink also works when readback is restricted. */}
       entryPresented=true;
       schedule();
+    };
+    const wakeEntryDecoder=()=>{
+      // iOS may preload only metadata for a hidden, paused video. Local Blob
+      // bytes do not imply a decoded first frame; ask for playback before
+      // testing readiness, then park the hidden decoder back at frame zero.
+      const source=approach.currentSrc||approach.getAttribute('src');
+      if(!source||approach.error||approach.readyState>=2||primedDecodeSource===source)return;
+      primedDecodeSource=source;
+      let active=true;
+      const settled=()=>{
+        if(!active)return;
+        active=false;
+        approach.removeEventListener('loadeddata',settled);
+        if(!cut){
+          approach.pause();
+          if(approach.currentTime>1/120)try{approach.currentTime=0;}catch{}
+          primeEntry();
+        }
+        schedule();
+      };
+      stopPrimingDecode();
+      stopPrimingDecode=()=>{active=false;approach.removeEventListener('loadeddata',settled);};
+      approach.addEventListener('loadeddata',settled,{once:true});
+      try{void approach.play().then(settled,settled);}catch{settled();}
+    };
+    const bypassUnreadyEntry=()=>{
+      entryBypassed=true;
+      stopPrimingDecode();
+      approach.pause();
+      touch=null;
+      trigger?.reset();
+      cameraFrames?.dispose();
+      setCut(false);
+      signalAt(-1);
+      el.dataset.arcEntryRecovery='static';
+      if(masthead){masthead.inert=false;masthead.removeAttribute('data-runner-hidden');}
+      if(controls.current){controls.current.dataset.active='false';controls.current.inert=true;}
+      onBypass?.(true);
     };
     const signalAt = (amount:number) => {
       if(mode==='trigger')paintForeground(amount);
@@ -348,15 +387,24 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
         const now=performance.now();
         if(!waitingSince)waitingSince=now;
         const wait=now-waitingSince;
+        wakeEntryDecoder();
         primeEntry();
         // A cold connection must not begin a five-second lens move whose
         // source bitrate exceeds its delivery rate. Keep the existing hero
         // running while its labels leave; only the fully buffered native shot
         // may claim that moving surface. A real media error still uses the
         // prepared photographic fallback, and Skip remains available.
-        if(!approach.error&&!fullyBuffered(approach))return;
         const frameStatus=cameraFrames?.status() ?? 'unavailable';
+        const nativeReady=fullyBuffered(approach);
+        // A metadata-only decoder or a pending fetch can have error=null
+        // forever. Never let it keep the document's gestures indefinitely.
+        // Prefer the existing moving frames after a short native grace period.
+        if(!approach.error&&!nativeReady&&(wait<1600||(frameStatus==='loading'&&wait<3600)))return;
         if (frameStatus==='loading' && wait<3600) return;
+        if(!nativeReady&&frameStatus!=='ready'){
+          bypassUnreadyEntry();return;
+        }
+        if(!nativeReady)el.dataset.arcEntryRecovery='frames';
         if(frameStatus!=='ready' && (!entryPresented||approach.seeking||approach.error)){
           if(!approach.error && wait<3600)return;
           setCut(true,.24);
@@ -551,6 +599,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
     const update = () => {
       raf = 0;
       if (document.hidden) return;
+      if(entryBypassed)return;
       prefetchLightingWhenSafe();
       const offset=scrollY-layout.top;
       const onStage=offset<layout.span&&offset>-innerHeight;
@@ -777,6 +826,9 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
 
     if(mode==='trigger') {
       trigger=createRunnerTriggerPlayer(approach,state=>{
+        if(state.phase==='approach'||state.phase==='backlight'){
+          if(state.phase!==nativeState.phase||state.direction!==nativeState.direction)transitionAt=performance.now();
+        }else transitionAt=0;
         if(state.phase==='approach'&&state.direction==='reverse'&&nativeState.direction!=='reverse')reverseReading=presentedReading;
         if (backlight && !warmedBacklight && (state.phase==='question' || (state.phase==='approach' && state.progress>.62))) {
           warmedBacklight=true;
@@ -862,7 +914,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
     // A new gesture after evidence hands scrolling back to the document.
     const onPinnedStage = () => {
       const offset=scrollY-layout.top;
-      return offset>=-1 && offset<=layout.span-layout.h+1 && !location.hash;
+      return !entryBypassed && offset>=-1 && offset<=layout.span-layout.h+1 && !location.hash;
     };
     const ownsGesture = (delta:number,began:number) => {
       if(!onPinnedStage())return false;
@@ -870,14 +922,22 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
       return delta>0 || Boolean(triggerAt||cut||returningToRun);
     };
     const leaveEvidence = (delta:number,began:number) => {
-      if(delta>0 && nativeState.phase==='evidence' && began>evidenceAt && onPinnedStage()){
-        // This entire range has the same sticky picture. Give the next native
-        // scroll the page below it instead of several blank screens of runway.
-        window.scrollTo({top:layout.top+layout.span-layout.h,behavior:'instant'});
+      const offset=scrollY-layout.top;
+      if(delta>0 && nativeState.phase==='evidence' && began>evidenceAt &&
+        !entryBypassed && !location.hash && offset>=-1 && offset<layout.span){
+        // Leave the entire opening, not just its sticky runway. Keeping the
+        // report under the finger lets its contained scroller trap the gesture.
+        window.scrollTo({top:layout.top+layout.span,behavior:'instant'});
       }
     };
     const intent = (amount: number, began: number) => {
       if(!onPinnedStage()||returningToRun)return;
+      // If a device cannot keep up with the five-second film, another forward
+      // gesture must still reach the explanation instead of being swallowed.
+      if(amount>0&&transitionAt&&performance.now()-transitionAt>6500&&
+        (nativeState.phase==='approach'||nativeState.phase==='backlight')){
+        bypassUnreadyEntry();return;
+      }
       if(rearmAfter){
         if(amount>0&&began>rearmAfter&&!signalReturnAt){
           rearmAfter=0;delete el.dataset.arcReturned;
@@ -909,6 +969,9 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
       return delta>0?evidence.scrollTop<evidence.scrollHeight-evidence.clientHeight-1:delta<0&&evidence.scrollTop>1;
     };
     const touchStart = (event: TouchEvent) => {
+      // Small finger movement on Skip/step controls is a tap, not an opening
+      // gesture. Cancelling its touchmove can suppress Safari's link click.
+      if(event.target instanceof Element&&event.target.closest('.runner-arc-controls a,.runner-arc-controls button')){touch=null;return;}
       const t=event.touches[0];if(event.touches.length!==1||!t){touch=null;return;}
       touch={x:t.clientX,y:t.clientY,started:performance.now(),used:false,captured:false};
     };
@@ -945,6 +1008,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
     let capturedKey = '';
     const keyUp = (event: KeyboardEvent) => {if(event.key===capturedKey)capturedKey='';};
     const keyIntent = (event: KeyboardEvent) => {
+      if(entryBypassed)return;
       if(event.defaultPrevented||event.altKey||event.metaKey||event.ctrlKey||
         (event.target instanceof HTMLElement&&(event.target.closest('input,textarea,select,dialog,[role=dialog],[contenteditable=true]')||
           (event.key===' '&&event.target.closest('button')))))return;
@@ -1023,6 +1087,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
     document.addEventListener('visibilitychange', schedule);
     schedule();
     return () => {
+      stopPrimingDecode();
       observer.disconnect();
       visibility.disconnect();
       restoreStride();

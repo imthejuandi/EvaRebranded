@@ -312,7 +312,7 @@ export function createRunnerTriggerPlayer(
         Math.max(entryDueProgress, state.progress) + increment,
       );
       const entryDueFrame = Math.max(nextFrame, Math.floor(entryDueProgress * RUNNER_APPROACH_LAST_FRAME + 1e-6));
-      if (enteringOnFrames && !fadingToStill && decodedFrame > Math.max(8, currentFrame) && decodedFrame <= entryDueFrame && !approach.seeking) {
+      if (enteringOnFrames && !fadingToStill && decodedFrame > 8 && decodedFrame >= currentFrame && decodedFrame <= entryDueFrame && !approach.seeking) {
         // Native may have presented one of the source frames crossed by this
         // refresh or its bounded entry lead. Claim it when genuinely due,
         // before asking for an unready sheet. A late atlas must not keep an
