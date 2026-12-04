@@ -1,4 +1,29 @@
 {
+  "current_runner_repair": {
+    "date": "2026-12-04",
+    "status": "UI7_FROZEN_NINE_SCOPED_REVIEWS_PASS_FINAL_TIMING_PUBLICATION_PENDING",
+    "checkout": "/workspace/eva-runner-final/site",
+    "working_branch": "review/runner-final-20261204",
+    "canonical_repository": "https://github.com/imthejuandi/EvaRebranded",
+    "canonical_branch": "main",
+    "uiSHA256": "6d003f54ebac41fdd91ac96269cddc83cff292d53f9e8eda61c07b8ed2303c84",
+    "frozen_receipt": "QA/frozen-ui-v7.json",
+    "frozen_receipt_sha256": "511575346b8e2d9a143528511d6328fe4b95271165c0b44cd6f66cf37e57f6a5",
+    "tests": {
+      "logic": 42,
+      "typescript": "PASS",
+      "build": "PASS"
+    },
+    "raw_master": "V5",
+    "native_delivery": "V5",
+    "combined_ten_judge_acceptance": false,
+    "timing": "Final nine-case collection complete; canonical analysis/possible separately declared controls pending. Do not claim all strict tests pass.",
+    "publication": "Pending; root will add actual UI commit/version/deployment/live receipts. Last published Site baseline96.",
+    "preserved_lower_page_source": "fada0496dd1a206e3d862ca5d6364558661a1da7",
+    "content_revision": "Alex review v9",
+    "review_index": "docs/runner-final-20261204/REVIEW_INDEX.json",
+    "handoff": "docs/runner-final-20261204/MANAGER_HANDOFF.md"
+  },
   "latest_unified_landing": {
     "date": "2026-12-03",
     "native_review_version": 96,
@@ -36,7 +61,8 @@
       "previous_qa": "docs/runner-straight-zoom-qa.json",
       "limits": "Initialpreroll≤50ms, occasional33msnative dwell, coalescedscreencast, no physicaliPhone/color or100%perfection proof."
     },
-    "runner_mobile_finish_qa": "docs/runner-responsive-portrait-qa.json"
+    "runner_mobile_finish_qa": "docs/runner-responsive-portrait-qa.json",
+    "record_kind": "LAST_KNOWN_PUBLISHED_V96_BASELINE_NOT_CURRENT_UI7_WORKTREE"
   },
   "latest_runner_aperture_publication": {
     "date": "2026-12-03",
@@ -55,8 +81,8 @@
   },
   "schema_version": 1,
   "purpose": "Maintain the combined EVA baseline and record the user-requested full switch to the current continuation chat.",
-  "prepared_date": "2026-11-24",
-  "delivery_status": "The continuation chat fetched current main, read this shared repository note and verified the native version 33 succeeded receipt. This records repository acknowledgment, not a direct message to the prior chat.",
+  "prepared_date": "2026-12-04",
+  "delivery_status": "UI7_FROZEN_NINE_SCOPED_REVIEWS_PASS_FINAL_TIMING_PUBLICATION_PENDING",
   "recipient": "The other EVA session that refined MethodJourney, and any session continuing this landing.",
   "acknowledgment_status": "acknowledged_by_continuation_session",
   "acknowledgments": [
@@ -72,15 +98,12 @@
   ],
   "baseline": {
     "project_id": "appgprj_6ae2409926cc819180f1453af398551d",
-    "site": "https://eva-content-review.jdlagop.chatgpt.site",
-    "live_version": 64,
-    "deployed_ui_commit": "6fa98668afea2d912e6e5e8d38102afa18bacba5",
-    "saved_version_id": "appgprj_6ae2409926cc819180f1453af398551d~appgver_e3fa99d0b9e881919ccaa51a6dedef96",
-    "deployment_id": "appgdep_6b04bbbfc4608191b2d0322a08ec05d2",
-    "main_head_before_coordination": "9f2f16ac5ec134ccb6ea3773c7834ac01775d924",
-    "review_url": "https://eva-content-review.jdlagop.chatgpt.site/en?review=64#otra-lectura"
+    "last_known_published_version": 96,
+    "current_worktree_ui_sha256": "6d003f54ebac41fdd91ac96269cddc83cff292d53f9e8eda61c07b8ed2303c84",
+    "current_candidate_published": false,
+    "source_parent": "d8a93cc162c4d08a8c8f7ae58c267263a0c2fcd9"
   },
-  "message_to_other_session": "Version 33 and the coordination note have been pulled into continuation chat 6af4821e-7ab0-8191-a284-1767aa9110e7 at the user’s request for a full switch. Both the version 32 MethodJourney and version 33 Trendlines refinements are preserved. This is a shared-repository acknowledgment; it is not proof the prior chat has read it.",
+  "message_to_other_session": "Repository coordination record: current UI7 runner candidate preserves the unified Alexv9/lower-page work. Current review index and handoff supersede old Native70/private-proposal directives; final timing/publication are pending. No direct delivery to another chat is claimed.",
   "reconciled_work": [
     {
       "section": "#el-metodo",
@@ -222,19 +245,31 @@
   ],
   "work_status": {
     "active_continuation": {
-      "thread_id": "6af4821e-7ab0-8191-a284-1767aa9110e7",
-      "status": "Native70 live unchanged. Owner-requested explanation preview is isolated on preview/normal-explanation-20261124; nine rendered profiles pass and new independent judge recommends ready to show.",
-      "next_section": null,
-      "pending_verification": "Owner review before applying explanation to main or publishing; actual native deployment/real browser zoom/backend capabilities not established by preview.",
-      "section": "#otra-lectura — visible explanation preview only",
-      "files": [
-        "docs/normal-explanation-proposal.md",
-        "docs/normal-explanation-preview-qa.json",
-        "docs/normal-explanation-preview"
-      ],
-      "owner_feedback_status": "Rendered preview requested; no owner acceptance inferred."
+      "date": "2026-12-04",
+      "status": "UI7_FROZEN_NINE_SCOPED_REVIEWS_PASS_FINAL_TIMING_PUBLICATION_PENDING",
+      "checkout": "/workspace/eva-runner-final/site",
+      "working_branch": "review/runner-final-20261204",
+      "canonical_repository": "https://github.com/imthejuandi/EvaRebranded",
+      "canonical_branch": "main",
+      "uiSHA256": "6d003f54ebac41fdd91ac96269cddc83cff292d53f9e8eda61c07b8ed2303c84",
+      "frozen_receipt": "QA/frozen-ui-v7.json",
+      "frozen_receipt_sha256": "511575346b8e2d9a143528511d6328fe4b95271165c0b44cd6f66cf37e57f6a5",
+      "tests": {
+        "logic": 42,
+        "typescript": "PASS",
+        "build": "PASS"
+      },
+      "raw_master": "V5",
+      "native_delivery": "V5",
+      "combined_ten_judge_acceptance": false,
+      "timing": "Final nine-case collection complete; canonical analysis/possible separately declared controls pending. Do not claim all strict tests pass.",
+      "publication": "Pending; root will add actual UI commit/version/deployment/live receipts. Last published Site baseline96.",
+      "preserved_lower_page_source": "fada0496dd1a206e3d862ca5d6364558661a1da7",
+      "content_revision": "Alex review v9",
+      "review_index": "docs/runner-final-20261204/REVIEW_INDEX.json",
+      "handoff": "docs/runner-final-20261204/MANAGER_HANDOFF.md"
     },
-    "prior_session": "Its published version 33 work and coordination note are preserved. The prior chat has not been archived, stopped or directly messaged by this acknowledgment."
+    "historical_status": "Prior session/current directives are preserved under historical_current_fields_before_runner_ui7; no direct messaging or owner acceptance is fabricated."
   },
   "next_content_section": null,
   "preserve": [
@@ -255,13 +290,14 @@
     "Before publication, verify the exact pushed commit includes both sessions’ changes and that its build matches. Reuse existing saved/deployed versions after uncertain outcomes.",
     "Update the handoff and this note with the actual release receipt and verification scope. Keep documentation-only commits distinct from UI releases. Routine work remains authorized; do not introduce another confirmation loop."
   ],
-  "forward_to_other_chat": "The user requested full continuation in chat 6af4821e-7ab0-8191-a284-1767aa9110e7. That chat has pulled the combined version 33 baseline and acknowledged this note. Preserve both accepted refinements and reconcile any further concurrent work before pushing.",
+  "forward_to_other_chat": "Read current_runner_repair and docs/runner-final-20261204/MANAGER_HANDOFF.md before continuing. Preserve both histories/current checked tree; reconcile any newer work before publication. This is a repository handoff, not evidence another chat received a message.",
   "review_complete": true,
   "canonical_github": {
     "url": "https://github.com/imthejuandi/EvaRebranded",
     "branch": "main",
-    "role": "Consolidated rebrand workspace; production cutover on hold.",
-    "verified_source_snapshot": "58bac762100a18c440b38429dee95f4663194e2d"
+    "role": "Canonical consolidated rebrand; customer-domain cutover remains on hold.",
+    "current_review_ui_sha256": "6d003f54ebac41fdd91ac96269cddc83cff292d53f9e8eda61c07b8ed2303c84",
+    "published_source_commit": null
   },
   "impeccable_workflow": {
     "skill_version": "4.9.0",
@@ -283,5 +319,54 @@
       "record": "docs/range-graphic-qa.json"
     }
   },
-  "agent_review_workflow": "docs/AGENT_REVIEW_WORKFLOW.md"
+  "agent_review_workflow": "docs/AGENT_REVIEW_WORKFLOW.md",
+  "historical_mobile_hero_publication_v80": {
+    "date": "2026-12-02",
+    "version": 80,
+    "status": "succeeded",
+    "site_commit": "d2fddab2a12930a04642721cb24a7b5befb5959a",
+    "deployment_id": "appgdep_6b109a26e910819187cc2b203c4b8048",
+    "github_commit": "475e1b25225206950d866b9fe38bccb42eb4abd7",
+    "url": "https://eva-content-review.jdlagop.chatgpt.site/en",
+    "scope": "Mobile opening hero actions in app/hero-kit.css. The animated layout places the action row 8px above chapter controls. The reduced-motion layout anchors the actions above the safe area.",
+    "verification": "TypeScript and production build passed. Chromium viewport checks covered 393x714 EN, 320x568 ES, 430x932 EN, 375x667 ES reduced motion and 1440x900 EN. Both link centers hit their targets in every case. Phone hardware was not tested."
+  },
+  "historical_current_fields_before_runner_ui7": {
+    "delivery_status": "The continuation chat fetched current main, read this shared repository note and verified the native version 33 succeeded receipt. This records repository acknowledgment, not a direct message to the prior chat.",
+    "work_status": {
+      "active_continuation": {
+        "thread_id": "6af4821e-7ab0-8191-a284-1767aa9110e7",
+        "status": "Native70 live unchanged. Owner-requested explanation preview is isolated on preview/normal-explanation-20261124; nine rendered profiles pass and new independent judge recommends ready to show.",
+        "next_section": null,
+        "pending_verification": "Owner review before applying explanation to main or publishing; actual native deployment/real browser zoom/backend capabilities not established by preview.",
+        "section": "#otra-lectura — visible explanation preview only",
+        "files": [
+          "docs/normal-explanation-proposal.md",
+          "docs/normal-explanation-preview-qa.json",
+          "docs/normal-explanation-preview"
+        ],
+        "owner_feedback_status": "Rendered preview requested; no owner acceptance inferred."
+      },
+      "prior_session": "Its published version 33 work and coordination note are preserved. The prior chat has not been archived, stopped or directly messaged by this acknowledgment."
+    },
+    "baseline": {
+      "project_id": "appgprj_6ae2409926cc819180f1453af398551d",
+      "site": "https://eva-content-review.jdlagop.chatgpt.site",
+      "live_version": 64,
+      "deployed_ui_commit": "6fa98668afea2d912e6e5e8d38102afa18bacba5",
+      "saved_version_id": "appgprj_6ae2409926cc819180f1453af398551d~appgver_e3fa99d0b9e881919ccaa51a6dedef96",
+      "deployment_id": "appgdep_6b04bbbfc4608191b2d0322a08ec05d2",
+      "main_head_before_coordination": "9f2f16ac5ec134ccb6ea3773c7834ac01775d924",
+      "review_url": "https://eva-content-review.jdlagop.chatgpt.site/en?review=64#otra-lectura"
+    },
+    "message_to_other_session": "Version 33 and the coordination note have been pulled into continuation chat 6af4821e-7ab0-8191-a284-1767aa9110e7 at the user’s request for a full switch. Both the version 32 MethodJourney and version 33 Trendlines refinements are preserved. This is a shared-repository acknowledgment; it is not proof the prior chat has read it.",
+    "forward_to_other_chat": "The user requested full continuation in chat 6af4821e-7ab0-8191-a284-1767aa9110e7. That chat has pulled the combined version 33 baseline and acknowledged this note. Preserve both accepted refinements and reconcile any further concurrent work before pushing.",
+    "canonical_github": {
+      "url": "https://github.com/imthejuandi/EvaRebranded",
+      "branch": "main",
+      "role": "Consolidated rebrand workspace; production cutover on hold.",
+      "verified_source_snapshot": "58bac762100a18c440b38429dee95f4663194e2d"
+    }
+  },
+  "updated_utc": "2026-12-04T21:53:21.401507+00:00"
 }

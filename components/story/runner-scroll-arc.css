@@ -211,3 +211,24 @@
 .runner-arc[data-arc-mode="trigger"] .runner-arc-focus-frames{will-change:opacity}
 .runner-arc[data-arc-mode="trigger"] .runner-arc-focus-frames[hidden]{display:block!important;opacity:0}
 .runner-arc[data-arc-mode="trigger"][data-arc-cut="original"] .runner-arc-focus-frames[hidden]{opacity:.001}
+
+/* A gains real source support without changing its original camera plane.
+   B remains on the protected 1920x1080 plane. Caption arrival never changes
+   the runner's projection or intrinsic aspect ratio. */
+.runner-arc[data-arc-mode="trigger"] .runner-arc-approach>.runner-arc-a-surface,
+.runner-arc[data-arc-mode="trigger"] .runner-arc-reading-boundary{
+  position:absolute;inset:auto;
+  left:calc(-100% * var(--runner-a-left,960) / 1920);top:0;
+  width:calc(100% * var(--runner-a-width,2880) / 1920);
+  height:calc(100% * var(--runner-a-height,3072) / 1080);
+  max-width:none;max-height:none;
+  object-fit:fill;object-position:0 0;mask-image:none;
+}
+/* The old edge belongs to the reading, not to the moving runner asset.
+   It has zero opacity until the first words and shares their reveal clock. */
+.runner-arc[data-arc-mode="trigger"] .runner-arc-reading-boundary{
+  z-index:3;pointer-events:none;background:var(--runner-field,#0b1010);
+  opacity:var(--arc-ink-alpha,0);
+  mask-image:url('/art/runner-scroll/final-20261204/reading-boundary.png');
+  mask-mode:alpha;mask-size:100% 100%;mask-repeat:no-repeat;
+}

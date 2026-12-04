@@ -1,0 +1,117 @@
+{
+  "judge": "J10 /root/judge_creative_final",
+  "producer": false,
+  "UTC": "2026-12-04T21:44:14.674869+00:00",
+  "status": "PASS \u2014 nine bounded visual criteria",
+  "criteriaPassed": 9,
+  "criteriaFailed": 0,
+  "candidate": {
+    "receipt": "/workspace/eva-runner-final/QA/frozen-ui-v7.json",
+    "receiptSHA256": "511575346b8e2d9a143528511d6328fe4b95271165c0b44cd6f66cf37e57f6a5",
+    "uiSHA256": "6d003f54ebac41fdd91ac96269cddc83cff292d53f9e8eda61c07b8ed2303c84",
+    "master": {
+      "path": "/workspace/eva-runner-final/A/candidate-v5-final/FROZEN-MASTER-MANIFEST.json",
+      "sha256": "62b67feb2ec2cdbb3e446185205755301ed20842e6c64ad1b884389b033bd770"
+    },
+    "opticalRoot": "/workspace/eva-runner-final/QA/playback/optical-ui-v7"
+  },
+  "criteria": [
+    {
+      "id": "C01",
+      "status": "PASS",
+      "finding": "In all three retained V7 forward web sequences, the runner is unobstructed before words. The prior early horizontal darkness is absent; the reading backdrop appears with the reading reveal."
+    },
+    {
+      "id": "C02",
+      "status": "PASS",
+      "finding": "The retained initial handoff preserves subject identity, stride registration and a straight progressive approach. No new rightward exit, double subject or camera pop was observed."
+    },
+    {
+      "id": "C03",
+      "status": "PASS",
+      "finding": "The previously viewed300 native overviews remain the source-art baseline. The final photographic ridge restoration was directly reviewed in all17actual-native detailed cropsF32..48 across five comparison sheets; the false straight/dark shoe edge is removed without a new calf/heel seam. All36finalV7 web storyboards also retain coherent anatomy. J01 independently rechecked all300new forward native frames; its final verdict49304a00 remains the separate full-raster fidelity authority."
+    },
+    {
+      "id": "C04",
+      "status": "PASS",
+      "finding": "The forward arrival, first reading and held portrait retain the same settled head/shoulder identity and framing. No newly pasted portrait, facial replacement or final-size pop was observed in the retained web frames."
+    },
+    {
+      "id": "C05",
+      "status": "PASS",
+      "finding": "All148 native B4 portrait contacts and actual phone/desktop holds retain photographic hair, face, jaw, neck, shoulder and cloth detail. The older B3 cool jaw ledge concern is not reproduced in B4."
+    },
+    {
+      "id": "C06",
+      "status": "PASS",
+      "finding": "The violet halo builds and retracts as one rounded light field. No straight face-glow cutoff, green rectangle, double jaw or new field box was observed in the reviewed final B4/web sequences."
+    },
+    {
+      "id": "C07",
+      "status": "PASS",
+      "finding": "The viewed phone readings are bottom anchored and legible, with a large independent photographic subject; desktop keeps the established side-by-side typography and full subject without mobile bottom ink. No generic redesign or new type treatment was introduced. Complementary responsive sizes and protected copy remain J04/J05/J06 scope."
+    },
+    {
+      "id": "C08",
+      "status": "PASS",
+      "finding": "Q, lighting, evidence and lighting-return retain the same registered silhouette and framing; the change reads as lighting/visibility rather than a second head or an overlaid screenshot."
+    },
+    {
+      "id": "C09",
+      "status": "PASS",
+      "finding": "The oldV5native1.3second stale-pose overlay and forced-A blank return are both resolved in literalV7compositor images. All nine every-retained cut pages and seven actual postcut pages were viewed; native phone continues visible gait for more than2seconds, forced-A phone stays visible and moving immediately after cut, and desktop retains continuous return. No new visual jump, duplicate plate or blank subject is observed in retained final frames. Uncontended timing and nonvisual control cases remain J03/J09scope."
+    }
+  ],
+  "literalFinalReview": {
+    "wholeFlow": "All36finalV7ordered flow sheets:13nativephone,12desktop,11forced-Aphone. All549selected actual compositor images were literally viewed (198+185+166). No interpolated images or invented absent frames.",
+    "forwardGates": [
+      "contacts/mobile/handoff-all-retained/09.jpg",
+      "contacts/mobile/handoff-all-retained/10.jpg",
+      "contacts/desktop/handoff-all-retained/06.jpg",
+      "contacts/desktop/handoff-all-retained/07.jpg",
+      "contacts/desktop/handoff-all-retained/08.jpg",
+      "contacts/mobile-forced-A/handoff-all-retained/04.jpg",
+      "contacts/mobile-forced-A/handoff-all-retained/05.jpg"
+    ],
+    "returnCut": "All nine return-contacts/<context>/cut-every-retained/01..03.jpg sheets, nativephone/desktop/forced-Aphone.",
+    "returnMotion": "All seven return-contacts/<context>/postcut-actual-10fps sheets. Full-flow phone recording retains2.497seconds actual postcut coverage; desktop0.994seconds and forced-A0.949seconds. These finite durations are not rounded up to longer tests.",
+    "sourceDelta": "All17actual native ridge detail frames32..48 in QA/J01-native-full-final-v5/all17-actual-native-ridge-{00,04,08,12,16}.png were literally viewed. The11modified raw frames are37..47; neighbors remain controls.",
+    "sourceBaseline": "Prior literal review: all300A native overview frames in25sheets; all148B4portrait frames in10sheets. FinalB4/first9/F299 source endpoints are unchanged. The new forward300native verdict is an independent J01check, not falsely presented as a second literal J10fullnative scan."
+  },
+  "closure": [
+    {
+      "id": "J10-V5-RETURN-OVERLAY",
+      "status": "CLOSED",
+      "evidence": "FinalV7actual native phone postcut sheets show advancing visible strides in place of the old repeated plate. First arcShow0 metadata supplements, rather than substitutes for, the observed images."
+    },
+    {
+      "id": "J10-V5-RETURN-BLANK",
+      "status": "CLOSED",
+      "evidence": "FinalV7forced-A cut and postcut sheets keep the photographic subject visible through the return; the old1.3second empty field is absent."
+    },
+    {
+      "id": "prior-early-shading",
+      "status": "CLOSED",
+      "evidence": "All three actual finalV7forward preword sequences retain unobstructed support; the reading shade appears only with the words, including the literal first gate."
+    },
+    {
+      "id": "prior-B3-jaw-ledge",
+      "status": "CLOSED",
+      "evidence": "FinalB4native portraits and actual finalV7lighting flow preserve the natural jaw/neck/shoulder and rounded halo; the earlier staleB3concern is not reproduced."
+    }
+  ],
+  "supplementalIndependentReport": {
+    "path": "/workspace/eva-runner-final/QA/J01-native-full-final-v5/J01-final-v5-forward-native300-verdict.json",
+    "sha256": "49304a00d5c1f3b35c55b64b1c3cbdcacf00c578333078279a23944a3f796301"
+  },
+  "limits": [
+    "PASSmeans the nine declared creative/photographic criteria in the literal reviewed material. It does not certify every physical iPhone,Safari,Mac,network or display.",
+    "Optical recordings average well above10fpsbut include isolated retained-image gaps(up to266.655msin phone reverse and116.662msin forced-A B-forward). No fabricated/interpolated missing frames or continuous uniform10fpscoverage is claimed. J03uncontended timing and J08source temporal checks remain separate.",
+    "Final responsive and bilingual complementary profiles are J05/J06scope; protected content is J04scope. J10did not claim its own fresh screenshots of every viewport.",
+    "J10performed no application edit, new browser capture, encode or localimage processing. Only existing host images and small JSON evidence were read.",
+    "This visual pass does not itself claim publication or replace the combined release gates."
+  ],
+  "priorFailedCandidate": "J10-ui-v5-creative-verdict.json remains immutable historical FIX evidence.",
+  "published": false,
+  "applicationFilesChanged": 0
+}

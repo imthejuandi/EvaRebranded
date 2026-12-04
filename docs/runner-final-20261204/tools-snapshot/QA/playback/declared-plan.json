@@ -1,0 +1,105 @@
+{
+  "judge": "J03 independent whole-site clocks and performance",
+  "status": "PREPARED PLAN; no new candidate browser tests run",
+  "historicalEvidence": "Prior R3 failed native-prepared first-use startup123.3ms/rAFp9550ms. That result remains historical failure, never counted as new acceptance.",
+  "candidate": "/workspace/eva-runner-final/site; await frozen build and asset receipt",
+  "exclusiveSlotRequired": true,
+  "execution": "One Chromium context and browser at a time; no renderer/media CPU work in parallel. No screenshots, screencast, geometry reads or canvas readback in timed runs. Separate visual collection only after timing slot.",
+  "matrix": [
+    {
+      "name": "mobile-ordinary-early",
+      "viewport": [
+        393,
+        724
+      ],
+      "action": "Normal native A; dispatch next-step click at first actionable Q without waiting for bank, prime or native readiness. Test reverse and top-jump/replay."
+    },
+    {
+      "name": "mobile-native-primed",
+      "viewport": [
+        390,
+        844
+      ],
+      "action": "A then ordinary reading hold sufficient for native priming; log hold duration and actual readiness. B forward/reverse."
+    },
+    {
+      "name": "desktop-ordinary-early",
+      "viewport": [
+        1440,
+        900
+      ],
+      "action": "Normal native A; first actionable Q click; B forward/reverse."
+    },
+    {
+      "name": "mobile-cold-early",
+      "viewport": [
+        393,
+        724
+      ],
+      "network": "8Mbps,100msRTT,cache disabled before navigation",
+      "action": "Actual user gesture as soon as hero is interactive; click first Q immediately. Include delivery/readiness time in latency."
+    },
+    {
+      "name": "mobile-forced-B-bank",
+      "viewport": [
+        393,
+        724
+      ],
+      "action": "Block native B films only through CDP; actual first Q click with bank not assumed warm. B forward/reverse."
+    },
+    {
+      "name": "desktop-forced-B-bank",
+      "viewport": [
+        1440,
+        900
+      ],
+      "action": "Block native B films; actual first Q click; verify native/fullHD bank dimensions and durations."
+    },
+    {
+      "name": "mobile-forced-A-fallback",
+      "viewport": [
+        393,
+        724
+      ],
+      "action": "Block A forward/reverse native films only; full300 A source frames, reverse return and replay; test Q/B."
+    },
+    {
+      "name": "desktop-forced-A-fallback",
+      "viewport": [
+        1440,
+        900
+      ],
+      "action": "Block A native films; full300 fallback forward/reverse. Verify extended mapped raster support dimensions and no F200 text."
+    },
+    {
+      "name": "mobile-A-stalled-F200",
+      "viewport": [
+        393,
+        724
+      ],
+      "action": "Separate explicit fault fixture: hold actual A native decoder at F200 after presentation, preserve real currentTime state, log blocked play calls and recovery. No early text; fallback continues from exact source progress. Then reverse and replay."
+    }
+  ],
+  "latencyOrigin": "Trusted DOM click capture or first actual gesture touchmove/wheel; never reset at readiness or loading completion. Record ignored/disabled click attempts and readiness holds. Earliest visible sampled source/frame/transform movement is measured, not just internal phase.",
+  "guards": {
+    "startupMs": 100,
+    "rAFP95Ms": 33.4,
+    "maxRafGapMs": 100,
+    "maxMovingSourceIndexDwellMs": 100,
+    "nominalANativeRate": 1,
+    "nominalASeconds": 5,
+    "nominalBRate": 1.2,
+    "nominalBMilliseconds": 2055.555555555555,
+    "durationToleranceMs": 100,
+    "rateRelativeTolerance": 0.03,
+    "grouping": "Group full frame-only source stream before filtering F1..298, across source switches; close at next observed change including F299. Report F0 entry separately; censored moving endings cannot pass. Record both rAF nominal t and actual performance.now sampleNow.",
+    "starvation": "Visible, intended, unpaused/unseeking native playback with readiness<=2 and currentTime variation<=1ms intersecting waiting>100ms; correlate rVFC mediaTime/frame/expectedDisplayTime, longtasks and resources. Delayed state/callback is not optical freeze proof; resource overlap is not causality.",
+    "A": "No source backtracking or abrupt frame jumps beyond elapsed-time allowance; native 1x, full300 frame clock; typography/reading ink absent beforeF255 in initial/replay/stalled paths. Native F299 held; no extra camera pose move at final freeze. Reverse preserves already-read copy only by its explicit intended phase.",
+    "B": "Actual click-to-first movement<=100ms including bank/native readiness;148frame source progression at1.2x and near2055.6ms; fullHD1920x1080 native/bank; no still-only substitution.",
+    "reset": "Mobile instant top jump resets immediately<=100ms without reverse approach; ordinary reverse remains available. Replay clocks and text gates hold.",
+    "delivery": "B bank may begin in idle hero only when BOTH hero and A are fully buffered; in moving A only when A fully buffered; Q always permits it. Exact bank-fetch-call snapshot records both native buffered ranges and durations. Warm alone must not fetch; native prime only at Q. All actual intent-to-movement holds remain counted."
+  },
+  "resourceLifecycle": "Record real bitmap create/close and worker requests only in separate correctness fixture if timing instrumentation cost would distort results. Preserve disposal during pending decode/yield/final-readiness coverage where current code changed.",
+  "opticalLimits": "Timing metadata does not establish full optical perfection, HD source identity or all-device behavior. Independent frame-by-frame visual judges cover optical artifacts. No ten-judge or production-ready claim from this report alone.",
+  "publication": false
+}

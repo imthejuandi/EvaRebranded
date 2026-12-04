@@ -1,0 +1,206 @@
+{
+  "judge": "J07 independent fields/boundaries/holds",
+  "status": "V5 FIX: original requested forward shade and HD scopes pass; forced-A reverse hero-occlusion regression blocks complete-flow acceptance",
+  "UTC": "2026-12-04T20:43:22.338243+00:00",
+  "uiSHA256": "ee20c64e2c3f27cbee1b51a1834689c60e2f1e3b19b237a1f15555eb41fb9072",
+  "frozenReceiptSHA256": "94bbdf15f22a1bfe4368a34018ca266a380b6e5f6839eaf886754dded04c7d79",
+  "opticalSummarySHA256": "289dc24f009ad292fd4498e4788a106a8aee5160df74ff7bd0e75f59fae3879b",
+  "contactsManifestSHA256": "cbee327cc181ce11915427ecd0dcd24f8de6df6eceacbf36d3140476d40b0497",
+  "nativeReportReused": {
+    "path": "/workspace/eva-runner-final/QA/field-continuity/final-native-v4/J07-native-verdict.json",
+    "condition": "All20media exact unchanged in V5 summary; source native pass is scoped to the same fingerprints."
+  },
+  "cases": [
+    {
+      "name": "mobile",
+      "receiptSHA256": "68fd240657427c4e7d6e58170eff1fe6ac116cdc1e7f6a65b5b600a609e015ab",
+      "opticalImages": 1088,
+      "prewordRecordedRows": 253,
+      "prewordFirstOrInkViolations": 0,
+      "questionReturnEntirePNG_RGBExact": true,
+      "questionReturnWholeMAE": 0.0,
+      "movingCaptureCadence": {
+        "A-forward-preword": {
+          "frames": 260,
+          "spanMs": 4333.16015625,
+          "averageFPS": 59.77161947878326,
+          "maxGapMs": 33.3310546875
+        },
+        "A-forward-tail": {
+          "frames": 44,
+          "spanMs": 733.304931640625,
+          "averageFPS": 58.63863468611344,
+          "maxGapMs": 33.331298828125
+        },
+        "B-forward": {
+          "frames": 96,
+          "spanMs": 1933.25634765625,
+          "averageFPS": 49.13988779355186,
+          "maxGapMs": 33.3330078125
+        },
+        "B-reverse": {
+          "frames": 110,
+          "spanMs": 1999.921142578125,
+          "averageFPS": 54.5021489494764,
+          "maxGapMs": 33.3330078125
+        },
+        "A-reverse": {
+          "frames": 277,
+          "spanMs": 4883.137939453125,
+          "averageFPS": 56.521032873159,
+          "maxGapMs": 266.655029296875
+        }
+      },
+      "browserClosed": true
+    },
+    {
+      "name": "desktop",
+      "receiptSHA256": "01d4252323fec8aed32cbf23b1f2f6612f857022a02f1f93786e5e8d0e7a3838",
+      "opticalImages": 877,
+      "prewordRecordedRows": 239,
+      "prewordFirstOrInkViolations": 0,
+      "questionReturnEntirePNG_RGBExact": true,
+      "questionReturnWholeMAE": 0.0,
+      "movingCaptureCadence": {
+        "A-forward-preword": {
+          "frames": 248,
+          "spanMs": 4299.8291015625,
+          "averageFPS": 57.444143514969824,
+          "maxGapMs": 83.330078125
+        },
+        "A-forward-tail": {
+          "frames": 33,
+          "spanMs": 699.97216796875,
+          "averageFPS": 45.71610338859734,
+          "maxGapMs": 33.3330078125
+        },
+        "B-forward": {
+          "frames": 85,
+          "spanMs": 1916.590087890625,
+          "averageFPS": 43.82783806027576,
+          "maxGapMs": 49.998779296875
+        },
+        "B-reverse": {
+          "frames": 91,
+          "spanMs": 1999.9189453125,
+          "averageFPS": 45.001823804382695,
+          "maxGapMs": 49.9990234375
+        },
+        "A-reverse": {
+          "frames": 249,
+          "spanMs": 4899.803955078125,
+          "averageFPS": 50.614269932774434,
+          "maxGapMs": 83.330078125
+        }
+      },
+      "browserClosed": true
+    },
+    {
+      "name": "mobile-forced-A",
+      "receiptSHA256": "f5346b4c42d10765777485f6f789dcb32851cc972060ab02ce9e6c8a5937a34e",
+      "opticalImages": 1059,
+      "prewordRecordedRows": 246,
+      "prewordFirstOrInkViolations": 0,
+      "questionReturnEntirePNG_RGBExact": true,
+      "questionReturnWholeMAE": 0.0,
+      "movingCaptureCadence": {
+        "A-forward-preword": {
+          "frames": 244,
+          "spanMs": 4449.82177734375,
+          "averageFPS": 54.60892866254409,
+          "maxGapMs": 233.323974609375
+        },
+        "A-forward-tail": {
+          "frames": 39,
+          "spanMs": 716.63818359375,
+          "averageFPS": 53.02536324458753,
+          "maxGapMs": 83.328857421875
+        },
+        "B-forward": {
+          "frames": 102,
+          "spanMs": 1966.587890625,
+          "averageFPS": 51.35798937920911,
+          "maxGapMs": 83.329833984375
+        },
+        "B-reverse": {
+          "frames": 110,
+          "spanMs": 1999.920166015625,
+          "averageFPS": 54.50217556291614,
+          "maxGapMs": 83.330078125
+        },
+        "A-reverse": {
+          "frames": 274,
+          "spanMs": 4933.135986328125,
+          "averageFPS": 55.34005159326689,
+          "maxGapMs": 266.656005859375
+        }
+      },
+      "browserClosed": true
+    }
+  ],
+  "criteria": {
+    "prewordsIndependentRunnerAndShade": "PASS actual native phone/desktop and forced-Aphone imagery; recorded F9..254 first/ink0 in738rows; shade arrives with words",
+    "forwardBlurClearGateNoNearBlackDip": "PASS V5 all retained live handoff images in all three contexts; V4 failure closed",
+    "fallbackAlphaFieldOwnership": "PASS actual lossless forced-A canvases F60/F150/F240 show complete visible photographic support on canonicalfield with first/ink0; F299hold exported; no black-flatten box",
+    "nativeF299HeldPoseAndQtoB0": "PASS actual native-sized endpoints and flow sheets have no pose/size jump, original-photo alignment preserved",
+    "roundedBLightHaloAndReverse": "PASS reviewed native phone/desktop and forced-A flows5..8 plus lossless E images; no new hard halo boundary",
+    "questionReturnIdentity": "PASS entire Q and returnedQ screenshot RGBexact in all three contexts",
+    "originalHeroReturnSurface": "FIX specific forced-Apath; healthy native original is occluded for>=1.15sec in literal JPEG evidence"
+  },
+  "resolvedPriorFailure": {
+    "failure": "V4 F0\u20138 near-black dip",
+    "status": "RESOLVED on V5 actual forward/reverse handoff images",
+    "proof": {
+      "mobile": [
+        "contacts/mobile/handoff-all-retained/09.jpg",
+        "contacts/mobile/handoff-all-retained/10.jpg",
+        "contacts/mobile/handoff-all-retained/11.jpg"
+      ],
+      "desktop": [
+        "contacts/desktop/handoff-all-retained/07.jpg",
+        "contacts/desktop/handoff-all-retained/08.jpg",
+        "contacts/desktop/handoff-all-retained/09.jpg"
+      ],
+      "forcedA": [
+        "contacts/mobile-forced-A/handoff-all-retained/08.jpg",
+        "contacts/mobile-forced-A/handoff-all-retained/09.jpg",
+        "contacts/mobile-forced-A/handoff-all-retained/10.jpg"
+      ]
+    }
+  },
+  "remainingFailure": {
+    "id": "FORCED-A-REVERSE-HERO-OCCLUDED",
+    "status": "FIX; release-blocking within all-flow regression scope",
+    "scope": "Forced-Aphone return from sampled F0 to original hero",
+    "evidence": [
+      {
+        "file": "/workspace/eva-runner-final/QA/playback/optical-ui-v5/mobile-forced-A/frames/000915.jpg",
+        "timeMs": 23846.85595703125,
+        "observation": "runner remains visible at last live sampled F0"
+      },
+      {
+        "file": "/workspace/eva-runner-final/QA/playback/optical-ui-v5/mobile-forced-A/frames/000919.jpg",
+        "timeMs": 23946.85205078125,
+        "observation": "stage completely empty except navigation"
+      },
+      {
+        "file": "/workspace/eva-runner-final/QA/playback/optical-ui-v5/mobile-forced-A/frames/000980.jpg",
+        "timeMs": 25013.47509765625,
+        "observation": "stage still completely empty except navigation"
+      }
+    ],
+    "contactSheets": [
+      "/workspace/eva-runner-final/QA/playback/optical-ui-v5/contacts/mobile-forced-A/handoff-all-retained/10.jpg",
+      "/workspace/eva-runner-final/QA/playback/optical-ui-v5/contacts/mobile-forced-A/handoff-all-retained/11.jpg"
+    ],
+    "traceFacts": "After optical916, cut=original, phase=approach, cameraFrame0, focus.hidden=true, heroForeground0. Original hero video is healthy/ready4/fullybuffered; it plays from0.119s to1.186s while the screenshot is empty. Stage surface handoff/occlusion rather than missing native media should be investigated.",
+    "recommendedScope": "Ensure original hero is actually visible when sampled A releases to original; preserve position, cadence, source media, foreground return timing and all Q/B geometry. Recheck both forced-A and native return after the narrow fix."
+  },
+  "coverageLimits": [
+    "Original screencast frames are actual JPEG94; review sheets select actual images rather than interpolate. This judge viewed selected10fps story/critical retained handoff sheets and raw failure images, not every one of3024JPEGs.",
+    "Optical capture has isolated266.7ms native reverse and233.3/266.7ms forced-A capture gaps; these are explicit coverage limits and are not timing assertions.",
+    "No physical-device guarantee or global ten-judge PASS from this report.",
+    "No new browser, encode or heavy scan launched by J07."
+  ],
+  "allJ07JobsStopped": true
+}

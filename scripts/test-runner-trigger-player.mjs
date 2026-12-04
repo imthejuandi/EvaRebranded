@@ -379,6 +379,71 @@ test('a crossed native frame claims the bridge before a delayed next fallback ce
   } finally {f.close();}
 });
 
+test('a late entry sheet cannot deadlock a genuinely due native frame three source frames ahead', async () => {
+  for (const hz of [30, 60, 120]) {
+    const requested = [];
+    const f = fixture({clockedEntry: true, frameFallback: progress => {
+      const frame = Math.round(progress * RUNNER_APPROACH_LAST_FRAME);
+      requested.push(frame);
+      return frame >= 30 ? 'loading' : 'ready';
+    }});
+    try {
+      f.player.update(1, true, {elapsedMs: 29 / 60 * 1000, now: 0});
+      await Promise.resolve();
+      assert.equal(Math.round(f.state().progress * RUNNER_APPROACH_LAST_FRAME), 29);
+      f.approach.present(32 / 60);
+      assert.equal(f.approach.paused, true);
+      const step = 1000 / hz;
+      let elapsed = 0;
+      while (elapsed + step < 50 - 1e-6) {
+        f.frame(step);elapsed += step;
+        assert.equal(f.state().sampled, true, 'An early native pose remains hidden until its actual source time.');
+        assert.equal(Math.round(f.state().progress * RUNNER_APPROACH_LAST_FRAME), 29);
+      }
+      f.frame(step);elapsed += step;
+      assert.ok(elapsed >= 50 - 1e-6 && elapsed <= 2000 / 30 + 1e-6);
+      assert.equal(Math.round(f.state().progress * RUNNER_APPROACH_LAST_FRAME), 32);
+      assert.equal(f.state().sampled, undefined, 'The ready native pose does not wait for the missing atlas.');
+      assert.equal(f.approach.paused, false);
+      assert.ok(!requested.includes(32), 'The native claim does not ask the blocked atlas for the same pose.');
+      f.approach.present(33 / 60);f.frame(step);
+      assert.equal(Math.round(f.state().progress * RUNNER_APPROACH_LAST_FRAME), 33);
+    } finally {f.close();}
+  }
+});
+
+test('entry due time cannot promote a distant native pose or bank suspended time', async () => {
+  for (const suspend of ['tab', 'offscreen']) {
+    const f = fixture({clockedEntry: true, frameFallback: progress => Math.round(progress * RUNNER_APPROACH_LAST_FRAME) >= 30 ? 'loading' : 'ready'});
+    try {
+      f.player.update(1, true, {elapsedMs: 29 / 60 * 1000, now: 0});
+      await Promise.resolve();
+      f.approach.present(32 / 60);
+      f.frame(1000 / 60);
+      if (suspend === 'tab') f.tab(true);else f.player.update(1, false);
+      f.frame(10000);
+      if (suspend === 'tab') f.tab(false);else f.player.update(1, true);
+      f.frame(10000);
+      assert.equal(Math.round(f.state().progress * RUNNER_APPROACH_LAST_FRAME), 29);
+      assert.equal(f.state().sampled, true, 'Suspended wall time does not make the hidden native pose due.');
+      f.frame(1000 / 60);
+      assert.equal(f.state().sampled, true);
+      f.frame(1000 / 60);
+      assert.equal(Math.round(f.state().progress * RUNNER_APPROACH_LAST_FRAME), 32);
+      assert.equal(f.state().sampled, undefined);
+    } finally {f.close();}
+  }
+  const f = fixture({clockedEntry: true, frameFallback: progress => Math.round(progress * RUNNER_APPROACH_LAST_FRAME) >= 30 ? 'loading' : 'ready'});
+  try {
+    f.player.update(1, true, {elapsedMs: 29 / 60 * 1000, now: 0});
+    await Promise.resolve();
+    f.approach.present(200 / 60);
+    for (let i = 0; i < 30; i++) f.frame();
+    assert.equal(Math.round(f.state().progress * RUNNER_APPROACH_LAST_FRAME), 29);
+    assert.equal(f.state().sampled, true, 'A remote decoded pose cannot spend an accumulated clock debt.');
+  } finally {f.close();}
+});
+
 test('a committed unavailable-frame transfer finishes even when native presents a crossed frame during its fade', async () => {
   let failed = false, fades = 0;
   const f = fixture({clockedEntry: true, frameFallback: () => failed ? 'unavailable' : 'ready', onFramesUnavailable: () => fades++});

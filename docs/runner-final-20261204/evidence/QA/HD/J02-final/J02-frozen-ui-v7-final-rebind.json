@@ -1,0 +1,160 @@
+{
+  "judge": "J02 /root/judge_photographic_hd_final",
+  "UTC": "2026-12-04T21:45:08.017931+00:00",
+  "verdict": "PASS \u2014 final bounded B4 photographic HD/source rebind and captured V7 Q/E finish",
+  "frozenUI": {
+    "path": "/workspace/eva-runner-final/QA/frozen-ui-v7.json",
+    "receiptSHA256": "511575346b8e2d9a143528511d6328fe4b95271165c0b44cd6f66cf37e57f6a5",
+    "declaredUIContentSHA256": "6d003f54ebac41fdd91ac96269cddc83cff292d53f9e8eda61c07b8ed2303c84"
+  },
+  "acceptedSourceEvidence": {
+    "path": "/workspace/eva-runner-final/QA/HD/J02-final/J02-v4-final-verdict.json",
+    "sha256": "189a95143436b6e9e3da720501c9646d655d0f240792708774717c23a8229bfc",
+    "carriedStructuredChecks": 25,
+    "carriedVisualCriteria": 8,
+    "all148NativeForwardAndReversePlusFallbackEvidenceCarriedByExactSHA": true,
+    "repeated148Review": false
+  },
+  "B4PublicBindings": [
+    {
+      "path": "public/art/runner-scroll/final-20261204/light-photographic-60-desktop.mp4",
+      "bytes": 1360458,
+      "acceptedAndActualSHA256": "e06f8cf61307026d20c25e21557c0825cc502c25df234285f3b082ec53bd0a38",
+      "exactToAcceptedB4": true
+    },
+    {
+      "path": "public/art/runner-scroll/final-20261204/light-photographic-reverse-60-desktop.mp4",
+      "bytes": 1441146,
+      "acceptedAndActualSHA256": "827511ff68c30fce41d7edcae832c6600d55a8cbae4de903d8c905af47f376fa",
+      "exactToAcceptedB4": true
+    },
+    {
+      "path": "public/art/runner-scroll/final-20261204/backlight-photographic-60-desktop.png",
+      "bytes": 867144,
+      "acceptedAndActualSHA256": "08011867d5ccbce9a3a52b9a468747af168a70ce584ef5a12652c06e70345145",
+      "exactToAcceptedB4": true
+    },
+    {
+      "path": "public/art/runner-scroll/final-20261204/lighting-hd.pack",
+      "bytes": 2752385,
+      "acceptedAndActualSHA256": "f36151e554e43046fafd305c4d47a18ad0eb056556e892138e1afd8169205995",
+      "exactToAcceptedB4": true
+    }
+  ],
+  "B4BindingChecksPassed": 4,
+  "B4BindingChecksTotal": 4,
+  "unchangedBCode": [
+    {
+      "path": "components/story/runner-backlight.ts",
+      "acceptedReviewedAndActualSHA256": "52632a2e54a211be404bc48e278b0eaec2c3ed9144862840850250dc10dbdcf9",
+      "unchanged": true
+    },
+    {
+      "path": "components/story/runner-lighting-keyframes.ts",
+      "acceptedReviewedAndActualSHA256": "30d919ba7e0dcdcb6dea37786074dd42258bc750a39883a1438bb1e60e4d1691",
+      "unchanged": true
+    }
+  ],
+  "capturedFinalQEViews": [
+    {
+      "path": "/workspace/eva-runner-final/QA/playback/optical-ui-v7/mobile/question-hold.png",
+      "sha256": "d69914fcaa781b4c3dbef8e826089b247a37851cc871ab97e2dcd510c46b77db",
+      "dimensions": [
+        393,
+        844
+      ],
+      "viewed": true,
+      "finding": "PASS for captured photographic finish: corrected jaw/edge, facial and hair detail and rounded halo remain coherent."
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/playback/optical-ui-v7/mobile/evidence-hold.png",
+      "sha256": "63d595ce9ff5164f505f2f27b602f3d405f947703830ce77143638ec85a57b06",
+      "dimensions": [
+        393,
+        844
+      ],
+      "viewed": true,
+      "finding": "PASS for captured photographic finish: corrected jaw/edge, facial and hair detail and rounded halo remain coherent."
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/playback/optical-ui-v7/desktop/question-hold.png",
+      "sha256": "335859e108ef398ffab4ca918d0109a58d50483e821c57a3ca9075c21ef2c1e6",
+      "dimensions": [
+        1440,
+        900
+      ],
+      "viewed": true,
+      "finding": "PASS for captured photographic finish: corrected jaw/edge, facial and hair detail and rounded halo remain coherent."
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/playback/optical-ui-v7/desktop/evidence-hold.png",
+      "sha256": "5d082d389b564065de8f6b14b45099f1b4cadad3a45976fe949e9a116d43a99f",
+      "dimensions": [
+        1440,
+        900
+      ],
+      "viewed": true,
+      "finding": "PASS for captured photographic finish: corrected jaw/edge, facial and hair detail and rounded halo remain coherent."
+    }
+  ],
+  "captureManifests": {
+    "contacts": {
+      "path": "/workspace/eva-runner-final/QA/playback/optical-ui-v7/contacts/manifest.json",
+      "sha256": "8b1385d7e7eb31a58037164ff3a044a12561735993760eeb937861d03ef06501"
+    },
+    "returnContacts": {
+      "path": "/workspace/eva-runner-final/QA/playback/optical-ui-v7/return-contacts/manifest.json",
+      "sha256": "60e33a9115bddb96f46e4892a223dfef56073c29722bc2aa7b627eea18e2a555"
+    }
+  },
+  "returnPhotoOverlayCheck": {
+    "status": "PASS in the inspected V7 return handoff evidence",
+    "historicalV5OpenFinding": "The earlier source-specific retained-Arc concern is resolved in these inspected V7 captures; this report does not carry the historical V5 OPEN status into this tested handoff.",
+    "inspectedViews": [
+      {
+        "path": "/workspace/eva-runner-final/QA/playback/optical-ui-v7/return-contacts/mobile/postcut-actual-10fps/01.jpg",
+        "sha256": "6e056381a8fd484a32892a0e55a227ecd1e222c068bdd1e5d6021a653740c290",
+        "viewed": true,
+        "visualFinding": "Actual retained images show the close-up/held Arc released and the native blurred running source advancing after return; no persistent held photographic plate is visible in the inspected first return sheet.",
+        "literalAssertion": {
+          "verdict": "PASS",
+          "cutExitMs": 23920.20000000298,
+          "firstArcShow": 0,
+          "postCutSamples": 97,
+          "staleHeldArcSamples": [],
+          "nativeCallbackCount": 87,
+          "nativePresentedDelta": 93,
+          "qualification": "Literal style/cut assertion only; original screenshots remain the actual visibility/motion proof. Native counters alone do not prove the held arc has released."
+        },
+        "fullCapturePostcutCoverageMs": 2496.8742187470198,
+        "coverageLimit": "This judge viewed the first ordered return sheet only; remaining sequence and functional/timing acceptance belong to the other exact-V7 flow reviews."
+      },
+      {
+        "path": "/workspace/eva-runner-final/QA/playback/optical-ui-v7/return-contacts/desktop/postcut-actual-10fps/01.jpg",
+        "sha256": "1e438d35627fb2cf1451c31049151f2a73c1f0a853479be3b35bcc293ebc159c",
+        "viewed": true,
+        "visualFinding": "Actual retained images show the close-up/held Arc released and the native blurred running source advancing after return; no persistent held photographic plate is visible in the inspected first return sheet.",
+        "literalAssertion": {
+          "verdict": "PASS",
+          "cutExitMs": 24142.10000000149,
+          "firstArcShow": 0,
+          "postCutSamples": 38,
+          "staleHeldArcSamples": [],
+          "nativeCallbackCount": 32,
+          "nativePresentedDelta": 37,
+          "qualification": "Literal style/cut assertion only; original screenshots remain the actual visibility/motion proof. Native counters alone do not prove the held arc has released."
+        },
+        "fullCapturePostcutCoverageMs": 994.0479492172599,
+        "coverageLimit": "This judge viewed the first ordered return sheet only; remaining sequence and functional/timing acceptance belong to the other exact-V7 flow reviews."
+      }
+    ],
+    "qualification": "Literal style assertion alone is not optical proof. The actual retained return images were also viewed. Complete reverse/return controls and performance remain separate exact-candidate reviews."
+  },
+  "limits": [
+    "Only four B4 media files and two unchanged B code files were hashed. No whole-repository or all20-asset scan was performed; the changed A assets and bounds are outside J02 photographic B scope.",
+    "Q/E PNGs and the first retained return sheet per phone/desktop were viewed. This does not claim an independent full moving-A or whole-flow optical review.",
+    "Media/source fidelity and captured photographic finish pass; comprehensive app controls, loading, FPS, physical-device behavior and publication remain separately qualified.",
+    "No browser, rendering, source edit, heavy audit, repeated148-frame review or universal-perfection claim."
+  ],
+  "quiescent": true
+}

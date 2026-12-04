@@ -1,0 +1,421 @@
+{
+  "judge": "J05",
+  "verdict": "PASS within declared mobile optical/layout scope",
+  "candidate": "frozen-ui-v7",
+  "uiSHA256": "6d003f54ebac41fdd91ac96269cddc83cff292d53f9e8eda61c07b8ed2303c84",
+  "frozenReceiptSHA256": "511575346b8e2d9a143528511d6328fe4b95271165c0b44cd6f66cf37e57f6a5",
+  "checks": {
+    "Exact final UI and optical receipt binding": true,
+    "Seven-profile geometry rebind by unchanged layout/camera/reading/copy fingerprints": true,
+    "560 literal A plane comparisons retain one proportional projection": true,
+    "Question and evidence camera poses match in all seven profiles": true,
+    "Both mobile readings retain14px bottom gap in all seven DPR1 profiles": true,
+    "No horizontal text overflow; ONS context and disease-specific denominator readable": true,
+    "63 computed preword reading opacity probes remain valid by unchanged CSS and reading clock": true,
+    "Final native and forced-A forward preword traces have no early text or ink": true,
+    "Actual F0\u20139 gate images keep the runner visible without former opaque-aperture darkness": true,
+    "Native and forced-A final Q/E holds retain coherent photographic runner and rounded HD B halo": true,
+    "Forced-A return no longer exposes an empty field on original selection": true,
+    "Native return pixels show continuing original runner gait after Arc release": true,
+    "Literal Arc visibility clears at cut in the two reviewed phone contexts": true,
+    "All owned browser contexts are closed; no application edits by this judge": true
+  },
+  "passedChecks": 14,
+  "totalChecks": 14,
+  "layoutDependencies": {
+    "components/story/runner-scroll-arc.css": {
+      "V4": "a1fa092119862ab07027285caa5d0f57da51dfe415c9c8997cc56cb5e7ab25cd",
+      "V7": "a1fa092119862ab07027285caa5d0f57da51dfe415c9c8997cc56cb5e7ab25cd",
+      "unchanged": true
+    },
+    "components/story/runner-camera.ts": {
+      "V4": "2bb94b2551ce9738a083e4c377a41c46bc51c255cb7f947dec658a711317bdf3",
+      "V7": "2bb94b2551ce9738a083e4c377a41c46bc51c255cb7f947dec658a711317bdf3",
+      "unchanged": true
+    },
+    "components/story/runner-camera-data.json": {
+      "V4": "4c616fb2e81873a9a7d5b510aad50ed738b40f63d1f7853b41feb5049eb2405a",
+      "V7": "4c616fb2e81873a9a7d5b510aad50ed738b40f63d1f7853b41feb5049eb2405a",
+      "unchanged": true
+    },
+    "components/story/runner-reading-clock.ts": {
+      "V4": "ba89cce4df43ba420aa17d6ec95c63cae15edc63cd7ab7d0c029d06360353176",
+      "V7": "ba89cce4df43ba420aa17d6ec95c63cae15edc63cd7ab7d0c029d06360353176",
+      "unchanged": true
+    },
+    "components/story/runner-trigger-player.ts": {
+      "V4": "0f8800a579dda2fbe3e3f3146312c7ab06b78b57c39f0afec4646687ec86eae7",
+      "V7": "0f8800a579dda2fbe3e3f3146312c7ab06b78b57c39f0afec4646687ec86eae7",
+      "unchanged": true
+    },
+    "components/story/runner-support-layout.json": {
+      "V4": "1b4c22b53ec066acdf3739fc3cda61fc9ff4c8c2318b51da6a136fde70f4f121",
+      "V7": "1b4c22b53ec066acdf3739fc3cda61fc9ff4c8c2318b51da6a136fde70f4f121",
+      "unchanged": true
+    },
+    "lib/site-content/report-understanding.ts": {
+      "V4": "95e7c12864550cd2ad76251d8b5d2e19586b5138affaa8437e78b6dc08430e81",
+      "V7": "95e7c12864550cd2ad76251d8b5d2e19586b5138affaa8437e78b6dc08430e81",
+      "unchanged": true
+    }
+  },
+  "reboundGeometryEvidence": [
+    {
+      "name": "en-320x520",
+      "receipt": "/workspace/eva-runner-final/QA/mobile-layout/run-ui-v4/en-320x520/receipt.json",
+      "sha256": "49a3ed11121f752d7589376a71bee232781851e954d6bc5e9b6b45f710625451",
+      "QEvidencePoseExact": true,
+      "QBottomGap": 14,
+      "EBottomGap": 14,
+      "horizontalOverflow": false,
+      "literalAPlaneComparisons": 80,
+      "APlaneFailures": [],
+      "computedPrewordProbes": 9,
+      "computedEarlyReadingFaults": 0,
+      "B": {
+        "width": 1920,
+        "height": 1080,
+        "source": "video",
+        "frame": "147"
+      },
+      "flowStates": [
+        "hero",
+        "question",
+        "evidence",
+        "question-return",
+        "hero-return",
+        "top-reset"
+      ],
+      "browserClosed": true,
+      "rawFirstCaseAuditCorrection": "SeparateBcanvaswasincorrectlyincludedasA; rawrecordandcorrected-audit.json preserved"
+    },
+    {
+      "name": "en-393x724",
+      "receipt": "/workspace/eva-runner-final/QA/mobile-layout/run-ui-v4-remaining/en-393x724/receipt.json",
+      "sha256": "edeeb7242db9dffa66ac207b87f0a7fd14c29f92fe92dec8b414c0209e6ebf37",
+      "QEvidencePoseExact": true,
+      "QBottomGap": 14,
+      "EBottomGap": 14,
+      "horizontalOverflow": false,
+      "literalAPlaneComparisons": 80,
+      "APlaneFailures": [],
+      "computedPrewordProbes": 9,
+      "computedEarlyReadingFaults": 0,
+      "B": {
+        "width": 1920,
+        "height": 1080,
+        "source": "video",
+        "frame": "147"
+      },
+      "flowStates": [
+        "hero",
+        "question",
+        "evidence",
+        "question-return",
+        "hero-return",
+        "top-reset"
+      ],
+      "browserClosed": true,
+      "rawFirstCaseAuditCorrection": null
+    },
+    {
+      "name": "en-430x932",
+      "receipt": "/workspace/eva-runner-final/QA/mobile-layout/run-ui-v4-remaining/en-430x932/receipt.json",
+      "sha256": "aa3bcb0f131f04df247864b5b13e565fbcde0cf7ffbadf19586c257e25b62f68",
+      "QEvidencePoseExact": true,
+      "QBottomGap": 14,
+      "EBottomGap": 14,
+      "horizontalOverflow": false,
+      "literalAPlaneComparisons": 80,
+      "APlaneFailures": [],
+      "computedPrewordProbes": 9,
+      "computedEarlyReadingFaults": 0,
+      "B": {
+        "width": 1920,
+        "height": 1080,
+        "source": "video",
+        "frame": "147"
+      },
+      "flowStates": [
+        "hero",
+        "question",
+        "evidence",
+        "question-return",
+        "hero-return",
+        "top-reset"
+      ],
+      "browserClosed": true,
+      "rawFirstCaseAuditCorrection": null
+    },
+    {
+      "name": "es-320x520",
+      "receipt": "/workspace/eva-runner-final/QA/mobile-layout/run-ui-v4-remaining/es-320x520/receipt.json",
+      "sha256": "fe9296ecc213531ab03174e4a76d730191db0996ddad66563119e9638c409752",
+      "QEvidencePoseExact": true,
+      "QBottomGap": 14,
+      "EBottomGap": 14,
+      "horizontalOverflow": false,
+      "literalAPlaneComparisons": 80,
+      "APlaneFailures": [],
+      "computedPrewordProbes": 9,
+      "computedEarlyReadingFaults": 0,
+      "B": {
+        "width": 1920,
+        "height": 1080,
+        "source": "video",
+        "frame": "147"
+      },
+      "flowStates": [
+        "hero",
+        "question",
+        "evidence",
+        "question-return",
+        "hero-return",
+        "top-reset"
+      ],
+      "browserClosed": true,
+      "rawFirstCaseAuditCorrection": null
+    },
+    {
+      "name": "es-393x724",
+      "receipt": "/workspace/eva-runner-final/QA/mobile-layout/run-ui-v4-remaining/es-393x724/receipt.json",
+      "sha256": "a2c6c2935718c0f38b361da4dfa3c57f17c0e42b53c55e8eb0e06d5d9a9cd599",
+      "QEvidencePoseExact": true,
+      "QBottomGap": 14,
+      "EBottomGap": 14,
+      "horizontalOverflow": false,
+      "literalAPlaneComparisons": 80,
+      "APlaneFailures": [],
+      "computedPrewordProbes": 9,
+      "computedEarlyReadingFaults": 0,
+      "B": {
+        "width": 1920,
+        "height": 1080,
+        "source": "video",
+        "frame": "147"
+      },
+      "flowStates": [
+        "hero",
+        "question",
+        "evidence",
+        "question-return",
+        "hero-return",
+        "top-reset"
+      ],
+      "browserClosed": true,
+      "rawFirstCaseAuditCorrection": null
+    },
+    {
+      "name": "es-393x844-optical",
+      "receipt": "/workspace/eva-runner-final/QA/mobile-layout/run-ui-v4-remaining/es-393x844-optical/receipt.json",
+      "sha256": "e19ae01c6efb51e2f0be24efb6ee72b3db5bab4f4082eace721a3cad88a4b2e3",
+      "QEvidencePoseExact": true,
+      "QBottomGap": 14,
+      "EBottomGap": 14,
+      "horizontalOverflow": false,
+      "literalAPlaneComparisons": 80,
+      "APlaneFailures": [],
+      "computedPrewordProbes": 9,
+      "computedEarlyReadingFaults": 0,
+      "B": {
+        "width": 1920,
+        "height": 1080,
+        "source": "video",
+        "frame": "147"
+      },
+      "flowStates": [
+        "hero",
+        "question",
+        "evidence",
+        "question-return",
+        "hero-return",
+        "top-reset"
+      ],
+      "browserClosed": true,
+      "rawFirstCaseAuditCorrection": null
+    },
+    {
+      "name": "es-430x932",
+      "receipt": "/workspace/eva-runner-final/QA/mobile-layout/run-ui-v4-remaining/es-430x932/receipt.json",
+      "sha256": "4ad3169f3c41cc40b44de8a9b31bcd0796263352b3363a1819c890bf3237b876",
+      "QEvidencePoseExact": true,
+      "QBottomGap": 14,
+      "EBottomGap": 14,
+      "horizontalOverflow": false,
+      "literalAPlaneComparisons": 80,
+      "APlaneFailures": [],
+      "computedPrewordProbes": 9,
+      "computedEarlyReadingFaults": 0,
+      "B": {
+        "width": 1920,
+        "height": 1080,
+        "source": "video",
+        "frame": "147"
+      },
+      "flowStates": [
+        "hero",
+        "question",
+        "evidence",
+        "question-return",
+        "hero-return",
+        "top-reset"
+      ],
+      "browserClosed": true,
+      "rawFirstCaseAuditCorrection": null
+    }
+  ],
+  "computedPrewordProbeCount": 63,
+  "APlaneComparisonCount": 560,
+  "freshFinalPhonePrewordRows": 512,
+  "freshFinalOpticalContexts": [
+    {
+      "name": "mobile",
+      "receipt": "/workspace/eva-runner-final/QA/playback/optical-ui-v7/mobile/receipt.json",
+      "receiptSHA256": "28d4a205d08ef9951db89c3204f076915b12a8763fb3c37087bc877cdd536eee",
+      "actualImages": 1094,
+      "forwardPrewordRows": 262,
+      "earlyTextOrInkRows": 0,
+      "movingCadence": {
+        "A-forward-preword": {
+          "frames": 256,
+          "spanMs": 4249.8291015625,
+          "averageFPS": 60.00241278084482,
+          "maxGapMs": 16.667236328125
+        },
+        "A-forward-tail": {
+          "frames": 45,
+          "spanMs": 733.304931640625,
+          "averageFPS": 60.002323864860266,
+          "maxGapMs": 16.667236328125
+        },
+        "B-forward": {
+          "frames": 96,
+          "spanMs": 1916.5908203125,
+          "averageFPS": 49.567178864245136,
+          "maxGapMs": 33.3330078125
+        },
+        "B-reverse": {
+          "frames": 116,
+          "spanMs": 1983.25390625,
+          "averageFPS": 57.985515438840444,
+          "maxGapMs": 33.33203125
+        },
+        "A-reverse": {
+          "frames": 244,
+          "spanMs": 4799.80908203125,
+          "averageFPS": 50.627013668044455,
+          "maxGapMs": 266.655029296875
+        }
+      },
+      "returnLiteralAssertion": {
+        "verdict": "PASS",
+        "cutExitMs": 23920.20000000298,
+        "firstArcShow": 0,
+        "postCutSamples": 97,
+        "staleHeldArcSamples": [],
+        "nativeCallbackCount": 87,
+        "nativePresentedDelta": 93,
+        "qualification": "Literal style/cut assertion only; original screenshots remain the actual visibility/motion proof. Native counters alone do not prove the held arc has released."
+      },
+      "recordedPostcutCoverageMs": 2496.8742187470198,
+      "browserClosed": true,
+      "manualPixelReview": {
+        "orderedWholeFlowSheets": "01\u201313",
+        "allRetainedGateSheets": "09\u201310 forward; return cut-every-retained01\u201303",
+        "postcutActual10fpsSheets": "01\u201303",
+        "nativeFinalOriginalsAdditionallyViewed": [
+          1073,
+          1085,
+          1093
+        ],
+        "fullSizeHolds": [
+          "question-hold.png",
+          "evidence-hold.png"
+        ]
+      }
+    },
+    {
+      "name": "mobile-forced-A",
+      "receipt": "/workspace/eva-runner-final/QA/playback/optical-ui-v7/mobile-forced-A/receipt.json",
+      "receiptSHA256": "b12613cd2f44b039aee115a108d6c21ed31c2f2df54ffc1854e2cbe4d4bb7e0f",
+      "actualImages": 917,
+      "forwardPrewordRows": 250,
+      "earlyTextOrInkRows": 0,
+      "movingCadence": {
+        "A-forward-preword": {
+          "frames": 249,
+          "spanMs": 4216.498046875,
+          "averageFPS": 58.81658125842174,
+          "maxGapMs": 66.6650390625
+        },
+        "A-forward-tail": {
+          "frames": 43,
+          "spanMs": 716.637939453125,
+          "averageFPS": 58.60700039416097,
+          "maxGapMs": 33.3330078125
+        },
+        "B-forward": {
+          "frames": 106,
+          "spanMs": 1966.587158203125,
+          "averageFPS": 53.391989041532604,
+          "maxGapMs": 116.662109375
+        },
+        "B-reverse": {
+          "frames": 110,
+          "spanMs": 1983.25390625,
+          "averageFPS": 54.96018419855312,
+          "maxGapMs": 83.330078125
+        },
+        "A-reverse": {
+          "frames": 275,
+          "spanMs": 4883.13720703125,
+          "averageFPS": 56.11146858733894,
+          "maxGapMs": 266.655029296875
+        }
+      },
+      "returnLiteralAssertion": {
+        "verdict": "PASS",
+        "cutExitMs": 21900.89999999851,
+        "firstArcShow": 0,
+        "postCutSamples": 59,
+        "staleHeldArcSamples": [],
+        "nativeCallbackCount": 52,
+        "nativePresentedDelta": 56,
+        "qualification": "Literal style/cut assertion only; original screenshots remain the actual visibility/motion proof. Native counters alone do not prove the held arc has released."
+      },
+      "recordedPostcutCoverageMs": 949.2049804702401,
+      "browserClosed": true,
+      "manualPixelReview": {
+        "orderedWholeFlowSheets": "01\u201311",
+        "allRetainedGateSheets": "04\u201306 forward/reverse; return cut-every-retained01\u201303",
+        "postcutActual10fpsSheets": "01\u201302",
+        "nativeFinalOriginalsAdditionallyViewed": [],
+        "fullSizeHolds": [
+          "question-hold.png",
+          "evidence-hold.png"
+        ]
+      }
+    }
+  ],
+  "visualFailureClosure": {
+    "V3splitRunner": "Closed by A-specific max-width:none/max-height:none, retained seven-profile actual measurements and screenshots.",
+    "V4darkFirstGate": "Closed by preserving original transparent aperture within extended registration overlay; V7 retained F0\u20139 images checked again.",
+    "V5forcedAReturnBlank": "Closed by atomically clearing Arc visibility when original hero is selected. Actual V7 cut and following moving pixels show no blank.",
+    "nativeHeldReturn": "Actual V7 original runner changes pose continuously after release; final original images1073/1085/1093 independently viewed.",
+    "priorFailureRecordsRetained": true
+  },
+  "evidenceManifests": [
+    "/workspace/eva-runner-final/QA/playback/optical-ui-v7/contacts/manifest.json",
+    "/workspace/eva-runner-final/QA/playback/optical-ui-v7/return-contacts/manifest.json"
+  ],
+  "coverageLimits": [
+    "Seven EN/ES geometry profiles are explicitly reused from V4 by exact unchanged layout dependencies, not presented as seven fresh V7 browser runs. Arc differs only in the reviewed return visibility repair; final native/forced phone captures cover that change.",
+    "Final runtime asset identity comes from frozen V7. This does not claim all20 assets are unchanged from V4; media/source-detail acceptance remains with the independent media judges.",
+    "Native phone actual retained postcut coverage is2.497s; ordered return contact selection reaches2.164s and final literal originals extend the pixel review to2.497s. Forced-A recorded postcut coverage is~0.949s; no later unseen seconds are claimed.",
+    "Moving optical captures exceed10fps on average; retained capture gaps remain visible in receipts. This is not a strict playback-timing, every-display-frame or physical iPhone/Safari certification and does not waive separate J03 findings.",
+    "CSS safe-area behavior is preserved; the seven measured emulated profiles have safe-area0.",
+    "Existing320\u00d7520 hero biomarker label overlap is unchanged baseline outside these two repair targets; no universal mobile aesthetic perfection claim."
+  ],
+  "noBrowserOrProcessingJobsRunning": true,
+  "applicationEditedByJudge": false
+}

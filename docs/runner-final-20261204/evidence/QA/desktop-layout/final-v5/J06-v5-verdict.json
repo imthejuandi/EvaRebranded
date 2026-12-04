@@ -1,0 +1,147 @@
+{
+  "judge": "J06",
+  "UTC": "2026-12-04T20:46:36.099548+00:00",
+  "verdict": "PASS_SCOPED_RESPONSIVE_LAYOUT",
+  "uiSHA256": "ee20c64e2c3f27cbee1b51a1834689c60e2f1e3b19b237a1f15555eb41fb9072",
+  "frozenReceipt": "/workspace/eva-runner-final/QA/frozen-ui-v5.json",
+  "frozenReceiptSHA256": "94bbdf15f22a1bfe4368a34018ca266a380b6e5f6839eaf886754dded04c7d79",
+  "scope": "Independent actual desktop/tablet reading and photographic-plane layout, EN/ES responsive breakpoints, and requested forward shade/HD composition. The known final hero returnLead visibility bug is retained as a separate release blocker; this is not whole-animation production acceptance.",
+  "caseCount": 14,
+  "profiles": [
+    [
+      1366,
+      768
+    ],
+    [
+      1920,
+      1080
+    ],
+    [
+      768,
+      1024
+    ],
+    [
+      700,
+      900
+    ],
+    [
+      701,
+      900
+    ],
+    [
+      720,
+      900
+    ],
+    [
+      721,
+      900
+    ]
+  ],
+  "locales": [
+    "en",
+    "es"
+  ],
+  "measuredChecks": 260,
+  "checks": [
+    {
+      "criterion": "Fourteen real EN/ES profiles complete without page or harness errors",
+      "pass": true
+    },
+    {
+      "criterion": "Frozen source and all20 public/dist media preflight exact; source stable throughout collection",
+      "pass": true
+    },
+    {
+      "criterion": "All260 measured responsive/reading/source-plane guards pass",
+      "pass": true
+    },
+    {
+      "criterion": "Every native-size question/evidence screenshot reviewed across14 profiles",
+      "pass": true
+    },
+    {
+      "criterion": "Hero14-profile diagnostic overview reviewed; accepted layout retained",
+      "pass": true
+    },
+    {
+      "criterion": "All14 portrait regions identical in question versus question-return screenshots",
+      "pass": true
+    },
+    {
+      "criterion": "Independent actual desktop12 ordered flow sheets plus9 retained handoff sheets reviewed",
+      "pass": true
+    },
+    {
+      "criterion": "Requested forward preword shade/aperture and B photographic contour composition pass",
+      "pass": true
+    },
+    {
+      "criterion": "All owned browsers, contexts and process sessions closed",
+      "pass": true
+    }
+  ],
+  "caseEvidence": "/workspace/eva-runner-final/QA/desktop-layout/final-v5/summary.json",
+  "geometryEvidence": "/workspace/eva-runner-final/QA/desktop-layout/final-v5/geometry-analysis.json",
+  "portraitReturnEvidence": "/workspace/eva-runner-final/QA/desktop-layout/final-v5/portrait-question-return-comparison.json",
+  "actualRenderedEvidence": {
+    "questionEvidencePNGs": 28,
+    "heroOverviews": "/workspace/eva-runner-final/QA/desktop-layout/final-v5/hero-reviewed-overviews.jpg",
+    "questionReturn": "12/14 full screenshots RGB-exact; remaining2 have only tiny text-region antialias differences, with14/14 complete left portrait regions RGB-exact.",
+    "prewordOpacity": "17 or more sampled forward source positions per case before actual F255 have computed reading ink and boundary opacity0."
+  },
+  "sharedDesktopOptical": {
+    "manifest": "/workspace/eva-runner-final/QA/playback/optical-ui-v5/contacts/manifest.json",
+    "manifestSHA256": "cbee327cc181ce11915427ecd0dcd24f8de6df6eceacbf36d3140476d40b0497",
+    "actualFullFlowCount": 877,
+    "tenFPSActualSelectedCount": 185,
+    "allRetainedGateCount": 139,
+    "flowSheetsReviewed": 12,
+    "gateSheetsReviewed": 9,
+    "source": "Actual retained CDP JPEG94 screenshots with original timestamps; no synthesized frames. Optical capture is not timing evidence.",
+    "movingCadence": {
+      "A-forward-preword": {
+        "frames": 248,
+        "spanMs": 4299.8291015625,
+        "averageFPS": 57.444143514969824,
+        "maxGapMs": 83.330078125
+      },
+      "A-forward-tail": {
+        "frames": 33,
+        "spanMs": 699.97216796875,
+        "averageFPS": 45.71610338859734,
+        "maxGapMs": 33.3330078125
+      },
+      "B-forward": {
+        "frames": 85,
+        "spanMs": 1916.590087890625,
+        "averageFPS": 43.82783806027576,
+        "maxGapMs": 49.998779296875
+      },
+      "B-reverse": {
+        "frames": 91,
+        "spanMs": 1999.9189453125,
+        "averageFPS": 45.001823804382695,
+        "maxGapMs": 49.9990234375
+      },
+      "A-reverse": {
+        "frames": 249,
+        "spanMs": 4899.803955078125,
+        "averageFPS": 50.614269932774434,
+        "maxGapMs": 83.330078125
+      }
+    }
+  },
+  "knownV5ReturnIssue": {
+    "status": "REPORTED_AND_ROOT_REPAIRING",
+    "description": "After A reaches hero at cut=original, an arc release surface remains visible during returnLead. This is visible in final12th flow sheet; root is applying only setCut(false) visibility correction after this source-stable run.",
+    "requires": "New coherent frozen candidate plus narrow actual return recapture and unchanged-dependency rebind before combined release."
+  },
+  "notCertified": [
+    "Physical Mac,iPad,iPhone Safari performance",
+    "Playback timing from screenshots",
+    "Every-frame native source anatomy/clinical source review, handled by separate independent judges",
+    "Whole production acceptance before known return correction recheck"
+  ],
+  "allBrowsersClosed": true,
+  "appEditedByJ06": false
+}

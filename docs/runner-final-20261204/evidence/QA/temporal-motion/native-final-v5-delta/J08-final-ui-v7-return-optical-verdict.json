@@ -1,0 +1,100 @@
+{
+  "judge": "J08 independent temporal motion",
+  "sealedUTC": "2026-12-04T21:50:50.324079+00:00",
+  "status": "PASS_SCOPED_FINAL_UI_V7_THREE_CONTEXT_RETURN_OPTICAL_AND_MOBILE_FIRST_GATE",
+  "uiSHA256": "6d003f54ebac41fdd91ac96269cddc83cff292d53f9e8eda61c07b8ed2303c84",
+  "uiReceiptSHA256": "511575346b8e2d9a143528511d6328fe4b95271165c0b44cd6f66cf37e57f6a5",
+  "nativeAggregateSHA256": "fce3f174c7280ebdb5941076015026fb4e85f80d6beeb55f49a8de8ca615dce2",
+  "scope": "Literal reading of all16 final actual V7 return sheets in mobile, desktop and mobile-forced-A, plus actual mobile first-gate sheets09\u201310. Other entire-flow/layout coverage remains owned by independent J03/J05/J07/J10; no claim to having reread every V7 flow sheet.",
+  "coverage": [
+    {
+      "context": "mobile",
+      "actualPostcutCoverageMs": 2496.8742187470198,
+      "literalAssertion": {
+        "verdict": "PASS",
+        "cutExitMs": 23920.20000000298,
+        "firstArcShow": 0,
+        "postCutSamples": 97,
+        "staleHeldArcSamples": [],
+        "nativeCallbackCount": 87,
+        "nativePresentedDelta": 93,
+        "qualification": "Literal style/cut assertion only; original screenshots remain the actual visibility/motion proof. Native counters alone do not prove the held arc has released."
+      },
+      "orderedSheetsActuallyRead": 3,
+      "everyRetainedCutSheetsActuallyRead": 3
+    },
+    {
+      "context": "desktop",
+      "actualPostcutCoverageMs": 994.0479492172599,
+      "literalAssertion": {
+        "verdict": "PASS",
+        "cutExitMs": 24142.10000000149,
+        "firstArcShow": 0,
+        "postCutSamples": 38,
+        "staleHeldArcSamples": [],
+        "nativeCallbackCount": 32,
+        "nativePresentedDelta": 37,
+        "qualification": "Literal style/cut assertion only; original screenshots remain the actual visibility/motion proof. Native counters alone do not prove the held arc has released."
+      },
+      "orderedSheetsActuallyRead": 2,
+      "everyRetainedCutSheetsActuallyRead": 3
+    },
+    {
+      "context": "mobile-forced-A",
+      "actualPostcutCoverageMs": 949.2049804702401,
+      "literalAssertion": {
+        "verdict": "PASS",
+        "cutExitMs": 21900.89999999851,
+        "firstArcShow": 0,
+        "postCutSamples": 59,
+        "staleHeldArcSamples": [],
+        "nativeCallbackCount": 52,
+        "nativePresentedDelta": 56,
+        "qualification": "Literal style/cut assertion only; original screenshots remain the actual visibility/motion proof. Native counters alone do not prove the held arc has released."
+      },
+      "orderedSheetsActuallyRead": 2,
+      "everyRetainedCutSheetsActuallyRead": 3
+    }
+  ],
+  "findings": [
+    "At the first actual retained original-cut image, the moving blurred runner is visible in all three contexts. No empty field replaces the runner and no stale A held plate remains over the resumed native video.",
+    "Every retained cut boundary sample in all9 cut sheets was literally viewed. The runner returns from A to the original hero at the same on-screen trajectory without a new position or scale pop.",
+    "Actual ordered native-phone follow-through covers2496.874ms after cut, directly exceeding and resolving the prior approximately1.3s stale-overlay failure window. The runner visibly changes stride through the whole observation, with hero copy returning over it.",
+    "Desktop994.048ms and forced-A949.205ms of actual postcut coverage likewise show visible resumed motion, no blank return, and normal hero-copy restoration.",
+    "Final mobile first-gate09\u201310 actual retained images show the hero copy absent before source release, uninterrupted runner visibility and a progressive blur-to-clear release in place, with no early reading shading cutting the runner."
+  ],
+  "actualViewedArtifacts": {
+    "/workspace/eva-runner-final/QA/playback/optical-ui-v7/return-contacts/mobile/postcut-actual-10fps/01.jpg": "6e056381a8fd484a32892a0e55a227ecd1e222c068bdd1e5d6021a653740c290",
+    "/workspace/eva-runner-final/QA/playback/optical-ui-v7/return-contacts/mobile/postcut-actual-10fps/02.jpg": "f5f447e169430313a310f3b4c3b22b732f59fc6b3e617ffb2096e5cb91927e72",
+    "/workspace/eva-runner-final/QA/playback/optical-ui-v7/return-contacts/mobile/postcut-actual-10fps/03.jpg": "7708d397794b08dc3ac54e8afc959b9853c95c144c46a963babd800406f6da86",
+    "/workspace/eva-runner-final/QA/playback/optical-ui-v7/return-contacts/mobile/cut-every-retained/01.jpg": "4af39f1b071ef7cc5091c01a04362ab82d9edda438bd386360cf2bd1a2545c7e",
+    "/workspace/eva-runner-final/QA/playback/optical-ui-v7/return-contacts/mobile/cut-every-retained/02.jpg": "6073de4167c778b96b290d4106e56bbcf50405f44f973a2da9a7284f2eafff8b",
+    "/workspace/eva-runner-final/QA/playback/optical-ui-v7/return-contacts/mobile/cut-every-retained/03.jpg": "f528cbe2b86f5ba663afa48b178e34ceab7853542fd261e020dfe136a8d30fa0",
+    "/workspace/eva-runner-final/QA/playback/optical-ui-v7/return-contacts/desktop/postcut-actual-10fps/01.jpg": "1e438d35627fb2cf1451c31049151f2a73c1f0a853479be3b35bcc293ebc159c",
+    "/workspace/eva-runner-final/QA/playback/optical-ui-v7/return-contacts/desktop/postcut-actual-10fps/02.jpg": "0d7e007298630b5168800918b8be64d43755a50f5c1e37f2a882c1b5a9cb17ad",
+    "/workspace/eva-runner-final/QA/playback/optical-ui-v7/return-contacts/desktop/cut-every-retained/01.jpg": "64826f579948b2c7426e8264aebf875aaf5b3dcd4eda985fbb1ada03ae2d0064",
+    "/workspace/eva-runner-final/QA/playback/optical-ui-v7/return-contacts/desktop/cut-every-retained/02.jpg": "9ecd4ee2d2c4a7cd3c41db70a529ac23c2659294cf744f57c7464d851bafa6e9",
+    "/workspace/eva-runner-final/QA/playback/optical-ui-v7/return-contacts/desktop/cut-every-retained/03.jpg": "066d4b5d041992fdf0231b9b27079dcf7efcefd89611b4a2b5a5b2e92fcafd2e",
+    "/workspace/eva-runner-final/QA/playback/optical-ui-v7/return-contacts/mobile-forced-A/postcut-actual-10fps/01.jpg": "fcf9438818735d66029a83119a72532710d3205e073a6d11ffb45b531827b98c",
+    "/workspace/eva-runner-final/QA/playback/optical-ui-v7/return-contacts/mobile-forced-A/postcut-actual-10fps/02.jpg": "5be53aca378ca8f188ccbd009cc9df14ae77c6cf342501c29ffc7c2cf4af15f0",
+    "/workspace/eva-runner-final/QA/playback/optical-ui-v7/return-contacts/mobile-forced-A/cut-every-retained/01.jpg": "b7d8c60828acd0c6ce36f7e7e5f2df46e60d32adba0158543db43c68a3069a9c",
+    "/workspace/eva-runner-final/QA/playback/optical-ui-v7/return-contacts/mobile-forced-A/cut-every-retained/02.jpg": "10a8adad2dab0c2815805148345c89748e7cd71720a0501ae225f4c5e8ac0c05",
+    "/workspace/eva-runner-final/QA/playback/optical-ui-v7/return-contacts/mobile-forced-A/cut-every-retained/03.jpg": "fb646c07b8297c88cab5f9c63c9e841e41ed77aa4b6e9c841e48eba39d830099",
+    "/workspace/eva-runner-final/QA/playback/optical-ui-v7/contacts/mobile/handoff-all-retained/09.jpg": "36f4a28c3e744b1df5830bd67b2131247b8dfa0f96e656e34dfd9e0799589c99",
+    "/workspace/eva-runner-final/QA/playback/optical-ui-v7/contacts/mobile/handoff-all-retained/10.jpg": "74a026713ebe9b0aa63be6375ec6a443e818fbc45820a7f2807b3f161bf69b39"
+  },
+  "inputSHA256": {
+    "/workspace/eva-runner-final/QA/playback/optical-ui-v7/return-contacts/manifest.json": "60e33a9115bddb96f46e4892a223dfef56073c29722bc2aa7b627eea18e2a555",
+    "/workspace/eva-runner-final/QA/playback/optical-ui-v7/preflight.json": "5e73ca1dd7291b20e29964a420534ed0cf55bf5a11dd0ef33303269395b99fff",
+    "/workspace/eva-runner-final/QA/playback/optical-ui-v7/summary.json": "405f5f5acf5848b3b80b1e34e3a1310fc256433f86859e5a46e66e41bbb3927c",
+    "/workspace/eva-runner-final/QA/playback/optical-ui-v7/contacts/manifest.json": "8b1385d7e7eb31a58037164ff3a044a12561735993760eeb937861d03ef06501",
+    "/workspace/eva-runner-final/QA/frozen-ui-v7.json": "511575346b8e2d9a143528511d6328fe4b95271165c0b44cd6f66cf37e57f6a5"
+  },
+  "qualifications": [
+    "Actual images, not arcShow/native callback counters alone, establish this optical return PASS.",
+    "The 16 returned sheets contain real retained screenshots and original timestamps. They are not synthesized uniform video frames. Capture delivery gaps remain recorded, not certified away by this verdict.",
+    "No real-time timing/performance or physical iPhone Safari certification is inferred. J03 exclusive timing is a separate gate.",
+    "This bounded app verdict covers the previously failed return and the two explicitly read final mobile first-gate sheets; source/native300/299 temporal content is sealed separately."
+  ],
+  "workersBrowsersEncodersRunning": false
+}

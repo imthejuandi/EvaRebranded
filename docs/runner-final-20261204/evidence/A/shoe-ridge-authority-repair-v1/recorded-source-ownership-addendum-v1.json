@@ -1,0 +1,275 @@
+{
+  "status": "IMMUTABLE METADATA QUALIFICATION; no pixel or frozen-packet modification",
+  "createdUTC": "2026-12-04T21:11:20.134328+00:00",
+  "parentManifest": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/FROZEN-MANIFEST.json",
+  "parentManifestSHA256": "14cf060bc55fd8780b2788b760650c11cca82707a6908844fe6cad5d53b66a1a",
+  "all13RGBFilesByteUnchanged": true,
+  "independentDiagnostic": "/workspace/eva-runner-final/QA/J01-shoe-ridge-repair-v1/dark-field-label-qualification.json",
+  "independentDiagnosticSHA256": "a80e3305b1e6a3624f85f9bdc845326057c456cb924869ad651db35f6a879e3f",
+  "quantification": [
+    {
+      "frame": 37,
+      "fieldMaskPixels": 198,
+      "notLiteralBG": 194,
+      "example": {
+        "sourceXY": [
+          512,
+          918
+        ],
+        "sourceRGB": [
+          9,
+          13,
+          17
+        ]
+      }
+    },
+    {
+      "frame": 38,
+      "fieldMaskPixels": 156,
+      "notLiteralBG": 156,
+      "example": {
+        "sourceXY": [
+          500,
+          916
+        ],
+        "sourceRGB": [
+          9,
+          13,
+          17
+        ]
+      }
+    },
+    {
+      "frame": 39,
+      "fieldMaskPixels": 238,
+      "notLiteralBG": 238,
+      "example": {
+        "sourceXY": [
+          490,
+          912
+        ],
+        "sourceRGB": [
+          9,
+          14,
+          13
+        ]
+      }
+    },
+    {
+      "frame": 40,
+      "fieldMaskPixels": 339,
+      "notLiteralBG": 326,
+      "example": {
+        "sourceXY": [
+          480,
+          902
+        ],
+        "sourceRGB": [
+          9,
+          13,
+          17
+        ]
+      }
+    },
+    {
+      "frame": 41,
+      "fieldMaskPixels": 522,
+      "notLiteralBG": 518,
+      "example": {
+        "sourceXY": [
+          470,
+          896
+        ],
+        "sourceRGB": [
+          9,
+          13,
+          17
+        ]
+      }
+    },
+    {
+      "frame": 42,
+      "fieldMaskPixels": 679,
+      "notLiteralBG": 642,
+      "example": {
+        "sourceXY": [
+          470,
+          892
+        ],
+        "sourceRGB": [
+          9,
+          13,
+          15
+        ]
+      }
+    },
+    {
+      "frame": 43,
+      "fieldMaskPixels": 692,
+      "notLiteralBG": 678,
+      "example": {
+        "sourceXY": [
+          464,
+          886
+        ],
+        "sourceRGB": [
+          9,
+          13,
+          15
+        ]
+      }
+    },
+    {
+      "frame": 44,
+      "fieldMaskPixels": 590,
+      "notLiteralBG": 563,
+      "example": {
+        "sourceXY": [
+          458,
+          882
+        ],
+        "sourceRGB": [
+          9,
+          13,
+          15
+        ]
+      }
+    },
+    {
+      "frame": 45,
+      "fieldMaskPixels": 561,
+      "notLiteralBG": 456,
+      "example": {
+        "sourceXY": [
+          456,
+          878
+        ],
+        "sourceRGB": [
+          9,
+          15,
+          17
+        ]
+      }
+    },
+    {
+      "frame": 46,
+      "fieldMaskPixels": 546,
+      "notLiteralBG": 463,
+      "example": {
+        "sourceXY": [
+          452,
+          873
+        ],
+        "sourceRGB": [
+          11,
+          15,
+          17
+        ]
+      }
+    },
+    {
+      "frame": 47,
+      "fieldMaskPixels": 509,
+      "notLiteralBG": 446,
+      "example": {
+        "sourceXY": [
+          449,
+          869
+        ],
+        "sourceRGB": [
+          11,
+          15,
+          17
+        ]
+      }
+    }
+  ],
+  "totalLowRGBDiagnosticPixels": 5030,
+  "totalNonliteralDarkPhotographicPixels": 4680,
+  "semanticCorrection": "The parent files actual-recorded-field-restoration-Fxxx.png (maxRGB<=24) and actual-recorded-material-restoration-Fxxx.png (maxRGB>24) are DIAGNOSTIC COLOUR BUCKETS ONLY. Neither threshold nor literal background equality grants empty-field or anatomical ownership. Those files MUST NOT be propagated as semantic masks or used to release any photographic fringe.",
+  "excludedFromSemanticNormalization": [
+    "actual-recorded-field-restoration-F*.png",
+    "actual-recorded-material-restoration-F*.png"
+  ],
+  "canonicalAuthority": "Use the unchanged actual-exact-original-restoration masks for every restored original photographic pixel, including dark fringes; use actual-mixed-photo-continuation masks and exact float32 source weights for mixtures. Source provenance and existing protected-source/ankle/collar guards remain authoritative. No new empty-field ownership is claimed.",
+  "rows": [
+    {
+      "frame": 37,
+      "canonicalExactSourceMask": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/actual-exact-original-restoration-F037.png",
+      "canonicalExactSourceMaskSHA256": "fb07474addba4e636ba1259c67952e92995d8b874c6b5222795f072a072d0881",
+      "canonicalMixedPhotoMask": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/actual-mixed-photo-continuation-F037.png",
+      "canonicalMixedPhotoMaskSHA256": "d7e4a0321adaa006cc412125b03fbb1fc04cf9877e8947a3134f2cb6b594f6cd"
+    },
+    {
+      "frame": 38,
+      "canonicalExactSourceMask": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/actual-exact-original-restoration-F038.png",
+      "canonicalExactSourceMaskSHA256": "ce2a9f696eff44567efd281d7a441803be80494ddb10e9116a83364853444625",
+      "canonicalMixedPhotoMask": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/actual-mixed-photo-continuation-F038.png",
+      "canonicalMixedPhotoMaskSHA256": "df059182623c85c07a80c7d1a163bfaa99a319485752b79b53d00470e8db1026"
+    },
+    {
+      "frame": 39,
+      "canonicalExactSourceMask": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/actual-exact-original-restoration-F039.png",
+      "canonicalExactSourceMaskSHA256": "ecb56f5fca78088102731fc6279293dcac27bd44405921ff4aeddf23945b5cf0",
+      "canonicalMixedPhotoMask": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/actual-mixed-photo-continuation-F039.png",
+      "canonicalMixedPhotoMaskSHA256": "0fdb2ccc70c08df922cd79800dd21a05e9ec88a1fc99a45cae3e782a9e0049d8"
+    },
+    {
+      "frame": 40,
+      "canonicalExactSourceMask": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/actual-exact-original-restoration-F040.png",
+      "canonicalExactSourceMaskSHA256": "c00775f54e1b8bb4d174d4917047fc561bd54bf03e79ca41e5a754dccc948cf5",
+      "canonicalMixedPhotoMask": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/actual-mixed-photo-continuation-F040.png",
+      "canonicalMixedPhotoMaskSHA256": "c5b2c7bea510e691970a2074d24304edf891612ec805edefc3f9d46a9ad7fa77"
+    },
+    {
+      "frame": 41,
+      "canonicalExactSourceMask": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/actual-exact-original-restoration-F041.png",
+      "canonicalExactSourceMaskSHA256": "fbcc823a45204e9f33872d9c00a49cfe3d230027bb014d1949eaa819e1ba8237",
+      "canonicalMixedPhotoMask": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/actual-mixed-photo-continuation-F041.png",
+      "canonicalMixedPhotoMaskSHA256": "24cc4163707783ecd2b486ab15da23648df6f395788c24974423fb43c3417a9a"
+    },
+    {
+      "frame": 42,
+      "canonicalExactSourceMask": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/actual-exact-original-restoration-F042.png",
+      "canonicalExactSourceMaskSHA256": "45afeadf255c014276c57136dd6515c8bf52114c1fa3bd087761312bffed07fc",
+      "canonicalMixedPhotoMask": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/actual-mixed-photo-continuation-F042.png",
+      "canonicalMixedPhotoMaskSHA256": "e11ed3004b0274d949e6a693af8f4a05fb15c9ff53959ec8731edade2367fae3"
+    },
+    {
+      "frame": 43,
+      "canonicalExactSourceMask": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/actual-exact-original-restoration-F043.png",
+      "canonicalExactSourceMaskSHA256": "509bea955fcacbf06aede90ed694a3a66bdcb6db32b5207bb391a0e27f14f635",
+      "canonicalMixedPhotoMask": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/actual-mixed-photo-continuation-F043.png",
+      "canonicalMixedPhotoMaskSHA256": "a348d6a38d4bf87d3309577d32af724f144f5081bdc8766e0df418245151f014"
+    },
+    {
+      "frame": 44,
+      "canonicalExactSourceMask": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/actual-exact-original-restoration-F044.png",
+      "canonicalExactSourceMaskSHA256": "b42a453de51cd93209b8c36c383be610b8dacdf37f48d9e35655b6d50f34adce",
+      "canonicalMixedPhotoMask": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/actual-mixed-photo-continuation-F044.png",
+      "canonicalMixedPhotoMaskSHA256": "eeff5758b345deb9c26f7468a2d3762ce141955f978826dd183c3f64621f3479"
+    },
+    {
+      "frame": 45,
+      "canonicalExactSourceMask": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/actual-exact-original-restoration-F045.png",
+      "canonicalExactSourceMaskSHA256": "2779e65b9a4989b211cda5af179486f0cd82f814504bcaeca7404fc9d1449fff",
+      "canonicalMixedPhotoMask": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/actual-mixed-photo-continuation-F045.png",
+      "canonicalMixedPhotoMaskSHA256": "ba9e1ba4497f1957bae46f9c6c1f443fc5db880c554d7e8d5d62780b5bb0a41b"
+    },
+    {
+      "frame": 46,
+      "canonicalExactSourceMask": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/actual-exact-original-restoration-F046.png",
+      "canonicalExactSourceMaskSHA256": "b59c0de768956f5b512d43c3c14e1ae6ceed5bd1e9c91487a31cbce220f4815b",
+      "canonicalMixedPhotoMask": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/actual-mixed-photo-continuation-F046.png",
+      "canonicalMixedPhotoMaskSHA256": "8f8e09aeb8bafb171b96f78a9d0bd760e1043521f4c76a78ab149549eadc67a3"
+    },
+    {
+      "frame": 47,
+      "canonicalExactSourceMask": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/actual-exact-original-restoration-F047.png",
+      "canonicalExactSourceMaskSHA256": "e66c21f465d67fd7bbdecc8f5d535074e633a2c2dd1bb34b22c3f93fb6379d09",
+      "canonicalMixedPhotoMask": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/actual-mixed-photo-continuation-F047.png",
+      "canonicalMixedPhotoMaskSHA256": "e0a5aed3e762cc54f81e0c4fb4812557e051b5887ecba647c63e9cc762cbc739"
+    }
+  ],
+  "releaseScope": "Must be bound together with the parent manifest by J01/J08 and delivery normalization. No pixel or original-mask relabelling within the frozen parent packet."
+}

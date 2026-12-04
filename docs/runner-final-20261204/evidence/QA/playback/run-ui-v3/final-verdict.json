@@ -1,0 +1,1238 @@
+{
+  "judge": "J03 independent actual-site clocks and performance",
+  "candidate": "frozen-ui-v3",
+  "uiSHA256": "37ab7afa44299d4e4fe4ebf5b5afaa5dc3a42a74890f71a88d38fb67844a79bd",
+  "receiptSHA256": "2e09f4efbe30454f94e84f9828f15a773af1d3295e78061b9cf767e599191197",
+  "sealedUTC": "2026-12-04T20:15:57.653943+00:00",
+  "strictVerdict": "FIX; rare clock/state cadence/startup guards and sampled fallback preparation still exceed targets. This is not a universal optical defect verdict.",
+  "caseCount": 9,
+  "cases": [
+    {
+      "case": "desktop-forced-A-fallback",
+      "verdict": "FIX",
+      "A": [
+        {
+          "event": "forward-gesture-intent",
+          "verdict": "FIX",
+          "checks": {
+            "completed": true,
+            "gestureToFirstResponse": true,
+            "AFullMovingDuration": true,
+            "sourceIndexDwell": false,
+            "noBacktracking": true,
+            "noElapsedTimeFrameJump": false,
+            "cameraRate": true,
+            "noEarlyWordsOrInk": true,
+            "noF200Reading": true,
+            "noNativeStarvation": true,
+            "rAFP95": true,
+            "rAFMaxGap": false,
+            "finalNative299Hold": true
+          },
+          "gestureToFirstVisibleResponseMs": 32.400000005960464,
+          "gestureToCameraFirstMovementMs": 1141.7999999970198,
+          "inputToQuestionOrHeroMs": 6028.60000000149,
+          "inputToCutLiveMs": 878.4000000059605,
+          "outroToCutReadinessHoldMs": 0.0,
+          "cameraFirstToEndpointMs": 4981.10000000149,
+          "displayedFPS": 59.90099388200021,
+          "maxIndexDwellMs": 166.69999999999982,
+          "maxActualSampleDwellMs": 174.69999999552965,
+          "rAFP95Ms": 16.700000000000728,
+          "maxRAFGapMs": 166.69999999999982
+        },
+        {
+          "event": "reverse-A-gesture-intent",
+          "verdict": "PASS",
+          "checks": {
+            "completed": true,
+            "gestureToFirstResponse": true,
+            "AFullMovingDuration": true,
+            "sourceIndexDwell": true,
+            "noBacktracking": true,
+            "noElapsedTimeFrameJump": true,
+            "cameraRate": true,
+            "noEarlyWordsOrInk": true,
+            "noF200Reading": true,
+            "noNativeStarvation": true,
+            "rAFP95": true,
+            "rAFMaxGap": true,
+            "finalNative299Hold": true
+          },
+          "gestureToFirstVisibleResponseMs": 50.100000001490116,
+          "gestureToCameraFirstMovementMs": 100.80000000447035,
+          "inputToQuestionOrHeroMs": 5055.89999999851,
+          "inputToCutLiveMs": 0.20000000298023224,
+          "outroToCutReadinessHoldMs": 0,
+          "cameraFirstToEndpointMs": 4966.39999999851,
+          "displayedFPS": -60.00212525090465,
+          "maxIndexDwellMs": 50,
+          "maxActualSampleDwellMs": 56.80000000447035,
+          "rAFP95Ms": 16.700000000000728,
+          "maxRAFGapMs": 50
+        }
+      ],
+      "B": [
+        {
+          "direction": "forward",
+          "verdict": "PASS",
+          "checks": {
+            "clickIncludesAllReadinessHold": true,
+            "startup": true,
+            "clickToEndpointDuration": true,
+            "rAFP95": true,
+            "rAFMaxGap": true,
+            "interiorDwell": true,
+            "fullHD": true,
+            "movingSourceNotStill": true,
+            "expectedForcedSource": true,
+            "nativeOrPhotographedProgressionRate": true
+          },
+          "clickToCompleteMs": 2101.89999999851,
+          "clickToChangedRafMs": 46.600000000000364,
+          "clickToChangedSampleMs": 48.599999994039536,
+          "clickToChangedMutationMs": 36.899999998509884,
+          "readyToClickMs": 117.30000000447035,
+          "rAFP95Ms": 16.80000000000109,
+          "maxRAFGapMs": 66.70000000000073,
+          "maxInteriorDwellMs": 88.70000000298023,
+          "sourceKinds": [
+            "video"
+          ],
+          "dimensions": [
+            [
+              1920,
+              1080
+            ]
+          ]
+        },
+        {
+          "direction": "reverse",
+          "verdict": "PASS",
+          "checks": {
+            "clickIncludesAllReadinessHold": true,
+            "startup": true,
+            "clickToEndpointDuration": true,
+            "rAFP95": true,
+            "rAFMaxGap": true,
+            "interiorDwell": true,
+            "fullHD": true,
+            "movingSourceNotStill": true,
+            "expectedForcedSource": true,
+            "nativeOrPhotographedProgressionRate": true
+          },
+          "clickToCompleteMs": 2094.39999999851,
+          "clickToChangedRafMs": 75.70000000149048,
+          "clickToChangedSampleMs": 78.19999999552965,
+          "clickToChangedMutationMs": 74.5,
+          "readyToClickMs": 169.0,
+          "rAFP95Ms": 16.799999999999272,
+          "maxRAFGapMs": 66.70000000000073,
+          "maxInteriorDwellMs": 83.30000000000109,
+          "sourceKinds": [
+            "video"
+          ],
+          "dimensions": [
+            [
+              1920,
+              1080
+            ]
+          ]
+        }
+      ],
+      "F200ReadingRows": 0,
+      "reset": null,
+      "browserClosed": true
+    },
+    {
+      "case": "desktop-forced-B-bank",
+      "verdict": "PASS",
+      "A": [
+        {
+          "event": "forward-gesture-intent",
+          "verdict": "PASS",
+          "checks": {
+            "completed": true,
+            "gestureToFirstResponse": true,
+            "AFullMovingDuration": true,
+            "sourceIndexDwell": true,
+            "noBacktracking": true,
+            "noElapsedTimeFrameJump": true,
+            "cameraRate": true,
+            "noEarlyWordsOrInk": true,
+            "noF200Reading": true,
+            "noNativeStarvation": true,
+            "rAFP95": true,
+            "rAFMaxGap": true,
+            "finalNative299Hold": true
+          },
+          "gestureToFirstVisibleResponseMs": 39.70000000298023,
+          "gestureToCameraFirstMovementMs": 1089.2999999970198,
+          "inputToQuestionOrHeroMs": 6024.0,
+          "inputToCutLiveMs": 878.5,
+          "outroToCutReadinessHoldMs": 0.0,
+          "cameraFirstToEndpointMs": 4995.60000000149,
+          "displayedFPS": 59.92844627618233,
+          "maxIndexDwellMs": 50.0,
+          "maxActualSampleDwellMs": 48.0,
+          "rAFP95Ms": 16.799999999999272,
+          "maxRAFGapMs": 33.30000000000109
+        }
+      ],
+      "B": [
+        {
+          "direction": "forward",
+          "verdict": "PASS",
+          "checks": {
+            "clickIncludesAllReadinessHold": true,
+            "startup": true,
+            "clickToEndpointDuration": true,
+            "rAFP95": true,
+            "rAFMaxGap": true,
+            "interiorDwell": true,
+            "fullHD": true,
+            "movingSourceNotStill": true,
+            "expectedForcedSource": true,
+            "nativeOrPhotographedProgressionRate": true
+          },
+          "clickToCompleteMs": 2068.60000000149,
+          "clickToChangedRafMs": 23.40000000298096,
+          "clickToChangedSampleMs": 39.0,
+          "clickToChangedMutationMs": 26.80000000447035,
+          "readyToClickMs": 185.0,
+          "rAFP95Ms": 16.700000000000728,
+          "maxRAFGapMs": 33.29999999999927,
+          "maxInteriorDwellMs": 33.29999999999927,
+          "sourceKinds": [
+            "frames"
+          ],
+          "dimensions": [
+            [
+              1920,
+              1080
+            ]
+          ]
+        },
+        {
+          "direction": "reverse",
+          "verdict": "PASS",
+          "checks": {
+            "clickIncludesAllReadinessHold": true,
+            "startup": true,
+            "clickToEndpointDuration": true,
+            "rAFP95": true,
+            "rAFMaxGap": true,
+            "interiorDwell": true,
+            "fullHD": true,
+            "movingSourceNotStill": true,
+            "expectedForcedSource": true,
+            "nativeOrPhotographedProgressionRate": true
+          },
+          "clickToCompleteMs": 2096.2999999970198,
+          "clickToChangedRafMs": 61.40000000148939,
+          "clickToChangedSampleMs": 61.70000000298023,
+          "clickToChangedMutationMs": 54.0,
+          "readyToClickMs": 160.0,
+          "rAFP95Ms": 16.799999999999272,
+          "maxRAFGapMs": 16.80000000000109,
+          "maxInteriorDwellMs": 17.100000001490116,
+          "sourceKinds": [
+            "frames"
+          ],
+          "dimensions": [
+            [
+              1920,
+              1080
+            ]
+          ]
+        }
+      ],
+      "F200ReadingRows": 0,
+      "reset": null,
+      "browserClosed": true
+    },
+    {
+      "case": "desktop-ordinary-early",
+      "verdict": "PASS",
+      "A": [
+        {
+          "event": "forward-gesture-intent",
+          "verdict": "PASS",
+          "checks": {
+            "completed": true,
+            "gestureToFirstResponse": true,
+            "AFullMovingDuration": true,
+            "sourceIndexDwell": true,
+            "noBacktracking": true,
+            "noElapsedTimeFrameJump": true,
+            "cameraRate": true,
+            "noEarlyWordsOrInk": true,
+            "noF200Reading": true,
+            "noNativeStarvation": true,
+            "rAFP95": true,
+            "rAFMaxGap": true,
+            "finalNative299Hold": true
+          },
+          "gestureToFirstVisibleResponseMs": 45.399999998509884,
+          "gestureToCameraFirstMovementMs": 1044.5,
+          "inputToQuestionOrHeroMs": 6013.5,
+          "inputToCutLiveMs": 890.1000000014901,
+          "outroToCutReadinessHoldMs": 0.0,
+          "cameraFirstToEndpointMs": 5046.10000000149,
+          "displayedFPS": 59.8180591577959,
+          "maxIndexDwellMs": 83.20000000000073,
+          "maxActualSampleDwellMs": 86.30000000447035,
+          "rAFP95Ms": 16.799999999999272,
+          "maxRAFGapMs": 83.20000000000073
+        }
+      ],
+      "B": [
+        {
+          "direction": "forward",
+          "verdict": "PASS",
+          "checks": {
+            "clickIncludesAllReadinessHold": true,
+            "startup": true,
+            "clickToEndpointDuration": true,
+            "rAFP95": true,
+            "rAFMaxGap": true,
+            "interiorDwell": true,
+            "fullHD": true,
+            "movingSourceNotStill": true,
+            "expectedForcedSource": true,
+            "nativeOrPhotographedProgressionRate": true
+          },
+          "clickToCompleteMs": 2098.5,
+          "clickToChangedRafMs": 63.10000000297987,
+          "clickToChangedSampleMs": 66.90000000596046,
+          "clickToChangedMutationMs": 58.30000000447035,
+          "readyToClickMs": 207.09999999403954,
+          "rAFP95Ms": 33.399999999999636,
+          "maxRAFGapMs": 33.400000000001455,
+          "maxInteriorDwellMs": 38.69999999552965,
+          "sourceKinds": [
+            "video"
+          ],
+          "dimensions": [
+            [
+              1920,
+              1080
+            ]
+          ]
+        },
+        {
+          "direction": "reverse",
+          "verdict": "PASS",
+          "checks": {
+            "clickIncludesAllReadinessHold": true,
+            "startup": true,
+            "clickToEndpointDuration": true,
+            "rAFP95": true,
+            "rAFMaxGap": true,
+            "interiorDwell": true,
+            "fullHD": true,
+            "movingSourceNotStill": true,
+            "expectedForcedSource": true,
+            "nativeOrPhotographedProgressionRate": true
+          },
+          "clickToCompleteMs": 2095.5,
+          "clickToChangedRafMs": 75.99999999851025,
+          "clickToChangedSampleMs": 89.0,
+          "clickToChangedMutationMs": 69.39999999850988,
+          "readyToClickMs": 171.80000000447035,
+          "rAFP95Ms": 33.29999999999927,
+          "maxRAFGapMs": 33.399999999999636,
+          "maxInteriorDwellMs": 39.600000001490116,
+          "sourceKinds": [
+            "video"
+          ],
+          "dimensions": [
+            [
+              1920,
+              1080
+            ]
+          ]
+        }
+      ],
+      "F200ReadingRows": 0,
+      "reset": null,
+      "browserClosed": true
+    },
+    {
+      "case": "mobile-A-stalled-F200",
+      "verdict": "FIX",
+      "A": [
+        {
+          "event": "forward-gesture-intent",
+          "verdict": "FIX",
+          "checks": {
+            "completed": true,
+            "gestureToFirstResponse": true,
+            "AFullMovingDuration": false,
+            "sourceIndexDwell": false,
+            "noBacktracking": true,
+            "noElapsedTimeFrameJump": true,
+            "cameraRate": false,
+            "noEarlyWordsOrInk": true,
+            "noF200Reading": true,
+            "noNativeStarvation": true,
+            "rAFP95": true,
+            "rAFMaxGap": true,
+            "finalNative299Hold": true
+          },
+          "gestureToFirstVisibleResponseMs": 39.0,
+          "gestureToCameraFirstMovementMs": 2565.89999999851,
+          "inputToQuestionOrHeroMs": 9029.20000000298,
+          "inputToCutLiveMs": 2173.10000000149,
+          "outroToCutReadinessHoldMs": 1289.2999999970198,
+          "cameraFirstToEndpointMs": 6649.39999999851,
+          "displayedFPS": 43.02471281071072,
+          "maxIndexDwellMs": 883.1999999999989,
+          "maxActualSampleDwellMs": 879.8000000044703,
+          "rAFP95Ms": 16.700000000000728,
+          "maxRAFGapMs": 100
+        },
+        {
+          "event": "replay-gesture-intent",
+          "verdict": "PASS",
+          "checks": {
+            "completed": true,
+            "gestureToFirstResponse": true,
+            "AFullMovingDuration": true,
+            "sourceIndexDwell": true,
+            "noBacktracking": true,
+            "noElapsedTimeFrameJump": true,
+            "cameraRate": true,
+            "noEarlyWordsOrInk": true,
+            "noF200Reading": true,
+            "noNativeStarvation": true,
+            "rAFP95": true,
+            "rAFMaxGap": true,
+            "finalNative299Hold": true
+          },
+          "gestureToFirstVisibleResponseMs": 40.399999998509884,
+          "gestureToCameraFirstMovementMs": 1637.1000000014901,
+          "inputToQuestionOrHeroMs": 6506.10000000149,
+          "inputToCutLiveMs": 1301.2000000029802,
+          "outroToCutReadinessHoldMs": 416.90000000596046,
+          "cameraFirstToEndpointMs": 4995.89999999851,
+          "displayedFPS": 60.01327245454519,
+          "maxIndexDwellMs": 83.30000000000291,
+          "maxActualSampleDwellMs": 68.10000000149012,
+          "rAFP95Ms": 16.799999999999272,
+          "maxRAFGapMs": 83.30000000000291
+        },
+        {
+          "event": "reverse-A-gesture-intent",
+          "verdict": "FIX",
+          "checks": {
+            "completed": true,
+            "gestureToFirstResponse": false,
+            "AFullMovingDuration": false,
+            "sourceIndexDwell": true,
+            "noBacktracking": true,
+            "noElapsedTimeFrameJump": true,
+            "cameraRate": true,
+            "noEarlyWordsOrInk": true,
+            "noF200Reading": true,
+            "noNativeStarvation": true,
+            "rAFP95": true,
+            "rAFMaxGap": true,
+            "finalNative299Hold": true
+          },
+          "gestureToFirstVisibleResponseMs": 120.89999999850988,
+          "gestureToCameraFirstMovementMs": 229.5,
+          "inputToQuestionOrHeroMs": 5624.30000000447,
+          "inputToCutLiveMs": 1.2000000029802322,
+          "outroToCutReadinessHoldMs": 0.0,
+          "cameraFirstToEndpointMs": 4882.10000000149,
+          "displayedFPS": -59.67161706894323,
+          "maxIndexDwellMs": 66.60000000000218,
+          "maxActualSampleDwellMs": 73.89999999850988,
+          "rAFP95Ms": 16.799999999999272,
+          "maxRAFGapMs": 66.60000000000218
+        }
+      ],
+      "B": [
+        {
+          "direction": "forward",
+          "verdict": "FIX",
+          "checks": {
+            "clickIncludesAllReadinessHold": true,
+            "startup": false,
+            "clickToEndpointDuration": true,
+            "rAFP95": true,
+            "rAFMaxGap": true,
+            "interiorDwell": true,
+            "fullHD": true,
+            "movingSourceNotStill": true,
+            "expectedForcedSource": true,
+            "nativeOrPhotographedProgressionRate": true
+          },
+          "clickToCompleteMs": 2090.2999999970198,
+          "clickToChangedRafMs": 92.70000000000073,
+          "clickToChangedSampleMs": 100.79999999701977,
+          "clickToChangedMutationMs": 73.20000000298023,
+          "readyToClickMs": 237.29999999701977,
+          "rAFP95Ms": 33.30000000000109,
+          "maxRAFGapMs": 33.400000000001455,
+          "maxInteriorDwellMs": 46.5,
+          "sourceKinds": [
+            "video"
+          ],
+          "dimensions": [
+            [
+              1920,
+              1080
+            ]
+          ]
+        },
+        {
+          "direction": "reverse",
+          "verdict": "PASS",
+          "checks": {
+            "clickIncludesAllReadinessHold": true,
+            "startup": true,
+            "clickToEndpointDuration": true,
+            "rAFP95": true,
+            "rAFMaxGap": true,
+            "interiorDwell": true,
+            "fullHD": true,
+            "movingSourceNotStill": true,
+            "expectedForcedSource": true,
+            "nativeOrPhotographedProgressionRate": true
+          },
+          "clickToCompleteMs": 2097.0,
+          "clickToChangedRafMs": 61.29999999999927,
+          "clickToChangedSampleMs": 67.5,
+          "clickToChangedMutationMs": 61.100000001490116,
+          "readyToClickMs": 157.70000000298023,
+          "rAFP95Ms": 33.39999999999782,
+          "maxRAFGapMs": 33.400000000001455,
+          "maxInteriorDwellMs": 36.0,
+          "sourceKinds": [
+            "video"
+          ],
+          "dimensions": [
+            [
+              1920,
+              1080
+            ]
+          ]
+        }
+      ],
+      "F200ReadingRows": 0,
+      "reset": {
+        "elapsedMs": 59.899999998509884,
+        "reverseRows": [],
+        "pass": true
+      },
+      "browserClosed": true
+    },
+    {
+      "case": "mobile-cold-early",
+      "verdict": "FIX",
+      "A": [
+        {
+          "event": "forward-gesture-intent",
+          "verdict": "FIX",
+          "checks": {
+            "completed": true,
+            "gestureToFirstResponse": true,
+            "AFullMovingDuration": true,
+            "sourceIndexDwell": false,
+            "noBacktracking": true,
+            "noElapsedTimeFrameJump": true,
+            "cameraRate": true,
+            "noEarlyWordsOrInk": true,
+            "noF200Reading": true,
+            "noNativeStarvation": true,
+            "rAFP95": true,
+            "rAFMaxGap": true,
+            "finalNative299Hold": true
+          },
+          "gestureToFirstVisibleResponseMs": 40.100000001490116,
+          "gestureToCameraFirstMovementMs": 9643.10000000149,
+          "inputToQuestionOrHeroMs": 14602.0,
+          "inputToCutLiveMs": 9304.39999999851,
+          "outroToCutReadinessHoldMs": 8401.19999999553,
+          "cameraFirstToEndpointMs": 5076.19999999553,
+          "displayedFPS": 59.90130309018595,
+          "maxIndexDwellMs": 66.70000000000073,
+          "maxActualSampleDwellMs": 139.10000000149012,
+          "rAFP95Ms": 16.799999999999272,
+          "maxRAFGapMs": 33.29999999999927
+        }
+      ],
+      "B": [
+        {
+          "direction": "forward",
+          "verdict": "FIX",
+          "checks": {
+            "clickIncludesAllReadinessHold": true,
+            "startup": false,
+            "clickToEndpointDuration": true,
+            "rAFP95": true,
+            "rAFMaxGap": true,
+            "interiorDwell": true,
+            "fullHD": true,
+            "movingSourceNotStill": true,
+            "expectedForcedSource": true,
+            "nativeOrPhotographedProgressionRate": true
+          },
+          "clickToCompleteMs": 2089.7999999970198,
+          "clickToChangedRafMs": 125.50000000149157,
+          "clickToChangedSampleMs": 134.10000000149012,
+          "clickToChangedMutationMs": 106.39999999850988,
+          "readyToClickMs": 134.70000000298023,
+          "rAFP95Ms": 33.400000000001455,
+          "maxRAFGapMs": 66.70000000000073,
+          "maxInteriorDwellMs": 40.600000001490116,
+          "sourceKinds": [
+            "video"
+          ],
+          "dimensions": [
+            [
+              1920,
+              1080
+            ]
+          ]
+        },
+        {
+          "direction": "reverse",
+          "verdict": "PASS",
+          "checks": {
+            "clickIncludesAllReadinessHold": true,
+            "startup": true,
+            "clickToEndpointDuration": true,
+            "rAFP95": true,
+            "rAFMaxGap": true,
+            "interiorDwell": true,
+            "fullHD": true,
+            "movingSourceNotStill": true,
+            "expectedForcedSource": true,
+            "nativeOrPhotographedProgressionRate": true
+          },
+          "clickToCompleteMs": 2095.7000000029802,
+          "clickToChangedRafMs": 76.60000000298169,
+          "clickToChangedSampleMs": 77.0,
+          "clickToChangedMutationMs": 65.30000000447035,
+          "readyToClickMs": 175.60000000149012,
+          "rAFP95Ms": 16.700000000000728,
+          "maxRAFGapMs": 16.799999999999272,
+          "maxInteriorDwellMs": 33.599999994039536,
+          "sourceKinds": [
+            "video"
+          ],
+          "dimensions": [
+            [
+              1920,
+              1080
+            ]
+          ]
+        }
+      ],
+      "F200ReadingRows": 0,
+      "reset": null,
+      "browserClosed": true
+    },
+    {
+      "case": "mobile-forced-A-fallback",
+      "verdict": "FIX",
+      "A": [
+        {
+          "event": "forward-gesture-intent",
+          "verdict": "PASS",
+          "checks": {
+            "completed": true,
+            "gestureToFirstResponse": true,
+            "AFullMovingDuration": true,
+            "sourceIndexDwell": true,
+            "noBacktracking": true,
+            "noElapsedTimeFrameJump": true,
+            "cameraRate": true,
+            "noEarlyWordsOrInk": true,
+            "noF200Reading": true,
+            "noNativeStarvation": true,
+            "rAFP95": true,
+            "rAFMaxGap": true,
+            "finalNative299Hold": true
+          },
+          "gestureToFirstVisibleResponseMs": 39.5,
+          "gestureToCameraFirstMovementMs": 1136.7999999970198,
+          "inputToQuestionOrHeroMs": 6030.89999999851,
+          "inputToCutLiveMs": 887.6000000014901,
+          "outroToCutReadinessHoldMs": 0.0,
+          "cameraFirstToEndpointMs": 4983.29999999702,
+          "displayedFPS": 59.885668258695034,
+          "maxIndexDwellMs": 66.69999999999891,
+          "maxActualSampleDwellMs": 67.29999999701977,
+          "rAFP95Ms": 16.700000000000728,
+          "maxRAFGapMs": 66.69999999999891
+        },
+        {
+          "event": "replay-gesture-intent",
+          "verdict": "FIX",
+          "checks": {
+            "completed": true,
+            "gestureToFirstResponse": true,
+            "AFullMovingDuration": false,
+            "sourceIndexDwell": false,
+            "noBacktracking": true,
+            "noElapsedTimeFrameJump": true,
+            "cameraRate": false,
+            "noEarlyWordsOrInk": true,
+            "noF200Reading": true,
+            "noNativeStarvation": true,
+            "rAFP95": true,
+            "rAFMaxGap": true,
+            "finalNative299Hold": true
+          },
+          "gestureToFirstVisibleResponseMs": 42.0,
+          "gestureToCameraFirstMovementMs": 1461.8999999985099,
+          "inputToQuestionOrHeroMs": 7254.60000000149,
+          "inputToCutLiveMs": 1152.5,
+          "outroToCutReadinessHoldMs": 268.29999999701977,
+          "cameraFirstToEndpointMs": 5883.70000000298,
+          "displayedFPS": 49.01416384510316,
+          "maxIndexDwellMs": 350,
+          "maxActualSampleDwellMs": 351.20000000298023,
+          "rAFP95Ms": 16.700000000000728,
+          "maxRAFGapMs": 66.70000000000073
+        },
+        {
+          "event": "reverse-A-gesture-intent",
+          "verdict": "FIX",
+          "checks": {
+            "completed": true,
+            "gestureToFirstResponse": true,
+            "AFullMovingDuration": true,
+            "sourceIndexDwell": true,
+            "noBacktracking": true,
+            "noElapsedTimeFrameJump": false,
+            "cameraRate": true,
+            "noEarlyWordsOrInk": true,
+            "noF200Reading": true,
+            "noNativeStarvation": true,
+            "rAFP95": true,
+            "rAFMaxGap": true,
+            "finalNative299Hold": true
+          },
+          "gestureToFirstVisibleResponseMs": 66.70000000298023,
+          "gestureToCameraFirstMovementMs": 176.5,
+          "inputToQuestionOrHeroMs": 5541.30000000447,
+          "inputToCutLiveMs": 0.30000000447034836,
+          "outroToCutReadinessHoldMs": 0.0,
+          "cameraFirstToEndpointMs": 4966.10000000149,
+          "displayedFPS": -59.71100660418878,
+          "maxIndexDwellMs": 83.29999999999927,
+          "maxActualSampleDwellMs": 84.10000000149012,
+          "rAFP95Ms": 16.799999999999272,
+          "maxRAFGapMs": 83.29999999999927
+        }
+      ],
+      "B": [
+        {
+          "direction": "forward",
+          "verdict": "PASS",
+          "checks": {
+            "clickIncludesAllReadinessHold": true,
+            "startup": true,
+            "clickToEndpointDuration": true,
+            "rAFP95": true,
+            "rAFMaxGap": true,
+            "interiorDwell": true,
+            "fullHD": true,
+            "movingSourceNotStill": true,
+            "expectedForcedSource": true,
+            "nativeOrPhotographedProgressionRate": true
+          },
+          "clickToCompleteMs": 2110.9000000059605,
+          "clickToChangedRafMs": 48.29999999999927,
+          "clickToChangedSampleMs": 58.70000000298023,
+          "clickToChangedMutationMs": 50.70000000298023,
+          "readyToClickMs": 147.89999999850988,
+          "rAFP95Ms": 16.799999999999272,
+          "maxRAFGapMs": 49.899999999999636,
+          "maxInteriorDwellMs": 82,
+          "sourceKinds": [
+            "video"
+          ],
+          "dimensions": [
+            [
+              1920,
+              1080
+            ]
+          ]
+        },
+        {
+          "direction": "reverse",
+          "verdict": "FIX",
+          "checks": {
+            "clickIncludesAllReadinessHold": true,
+            "startup": true,
+            "clickToEndpointDuration": true,
+            "rAFP95": true,
+            "rAFMaxGap": true,
+            "interiorDwell": false,
+            "fullHD": true,
+            "movingSourceNotStill": true,
+            "expectedForcedSource": true,
+            "nativeOrPhotographedProgressionRate": true
+          },
+          "clickToCompleteMs": 2094.2000000029802,
+          "clickToChangedRafMs": 75.29999999850952,
+          "clickToChangedSampleMs": 75.89999999850988,
+          "clickToChangedMutationMs": 63.899999998509884,
+          "readyToClickMs": 178.69999999552965,
+          "rAFP95Ms": 16.700000000000728,
+          "maxRAFGapMs": 99.89999999999964,
+          "maxInteriorDwellMs": 128.20000000298023,
+          "sourceKinds": [
+            "video"
+          ],
+          "dimensions": [
+            [
+              1920,
+              1080
+            ]
+          ]
+        }
+      ],
+      "F200ReadingRows": 0,
+      "reset": {
+        "elapsedMs": 46.70000000298023,
+        "reverseRows": [],
+        "pass": true
+      },
+      "browserClosed": true
+    },
+    {
+      "case": "mobile-forced-B-bank",
+      "verdict": "FIX",
+      "A": [
+        {
+          "event": "forward-gesture-intent",
+          "verdict": "PASS",
+          "checks": {
+            "completed": true,
+            "gestureToFirstResponse": true,
+            "AFullMovingDuration": true,
+            "sourceIndexDwell": true,
+            "noBacktracking": true,
+            "noElapsedTimeFrameJump": true,
+            "cameraRate": true,
+            "noEarlyWordsOrInk": true,
+            "noF200Reading": true,
+            "noNativeStarvation": true,
+            "rAFP95": true,
+            "rAFMaxGap": true,
+            "finalNative299Hold": true
+          },
+          "gestureToFirstVisibleResponseMs": 39.600000001490116,
+          "gestureToCameraFirstMovementMs": 1095.7999999970198,
+          "inputToQuestionOrHeroMs": 5922.10000000149,
+          "inputToCutLiveMs": 888.3000000044703,
+          "outroToCutReadinessHoldMs": 0.0,
+          "cameraFirstToEndpointMs": 4986.80000000447,
+          "displayedFPS": 59.95774751429124,
+          "maxIndexDwellMs": 66.60000000000036,
+          "maxActualSampleDwellMs": 68.29999999701977,
+          "rAFP95Ms": 16.799999999999272,
+          "maxRAFGapMs": 66.60000000000036
+        }
+      ],
+      "B": [
+        {
+          "direction": "forward",
+          "verdict": "PASS",
+          "checks": {
+            "clickIncludesAllReadinessHold": true,
+            "startup": true,
+            "clickToEndpointDuration": true,
+            "rAFP95": true,
+            "rAFMaxGap": true,
+            "interiorDwell": true,
+            "fullHD": true,
+            "movingSourceNotStill": true,
+            "expectedForcedSource": true,
+            "nativeOrPhotographedProgressionRate": true
+          },
+          "clickToCompleteMs": 2103.7000000029802,
+          "clickToChangedRafMs": 38.700000004469985,
+          "clickToChangedSampleMs": 39.5,
+          "clickToChangedMutationMs": 27.100000001490116,
+          "readyToClickMs": 197.79999999701977,
+          "rAFP95Ms": 16.799999999999272,
+          "maxRAFGapMs": 83.29999999999927,
+          "maxInteriorDwellMs": 83.29999999999927,
+          "sourceKinds": [
+            "frames"
+          ],
+          "dimensions": [
+            [
+              1920,
+              1080
+            ]
+          ]
+        },
+        {
+          "direction": "reverse",
+          "verdict": "FIX",
+          "checks": {
+            "clickIncludesAllReadinessHold": true,
+            "startup": true,
+            "clickToEndpointDuration": true,
+            "rAFP95": true,
+            "rAFMaxGap": true,
+            "interiorDwell": false,
+            "fullHD": true,
+            "movingSourceNotStill": true,
+            "expectedForcedSource": true,
+            "nativeOrPhotographedProgressionRate": true
+          },
+          "clickToCompleteMs": 2127.0,
+          "clickToChangedRafMs": 75.40000000596046,
+          "clickToChangedSampleMs": 75.70000000298023,
+          "clickToChangedMutationMs": 63.30000000447035,
+          "readyToClickMs": 176.19999999552965,
+          "rAFP95Ms": 16.799999999999272,
+          "maxRAFGapMs": 100.0,
+          "maxInteriorDwellMs": 101.60000000149012,
+          "sourceKinds": [
+            "frames"
+          ],
+          "dimensions": [
+            [
+              1920,
+              1080
+            ]
+          ]
+        }
+      ],
+      "F200ReadingRows": 0,
+      "reset": null,
+      "browserClosed": true
+    },
+    {
+      "case": "mobile-native-primed",
+      "verdict": "FIX",
+      "A": [
+        {
+          "event": "forward-gesture-intent",
+          "verdict": "FIX",
+          "checks": {
+            "completed": true,
+            "gestureToFirstResponse": true,
+            "AFullMovingDuration": true,
+            "sourceIndexDwell": false,
+            "noBacktracking": true,
+            "noElapsedTimeFrameJump": false,
+            "cameraRate": true,
+            "noEarlyWordsOrInk": true,
+            "noF200Reading": true,
+            "noNativeStarvation": true,
+            "rAFP95": true,
+            "rAFMaxGap": true,
+            "finalNative299Hold": true
+          },
+          "gestureToFirstVisibleResponseMs": 39.69999999552965,
+          "gestureToCameraFirstMovementMs": 1092.7000000029802,
+          "inputToQuestionOrHeroMs": 5982.10000000149,
+          "inputToCutLiveMs": 888.6000000014901,
+          "outroToCutReadinessHoldMs": 0.0,
+          "cameraFirstToEndpointMs": 5022.0,
+          "displayedFPS": 59.56150378508102,
+          "maxIndexDwellMs": 100.0,
+          "maxActualSampleDwellMs": 108.60000000149012,
+          "rAFP95Ms": 16.799999999999272,
+          "maxRAFGapMs": 100.0
+        }
+      ],
+      "B": [
+        {
+          "direction": "forward",
+          "verdict": "PASS",
+          "checks": {
+            "clickIncludesAllReadinessHold": true,
+            "startup": true,
+            "clickToEndpointDuration": true,
+            "rAFP95": true,
+            "rAFMaxGap": true,
+            "interiorDwell": true,
+            "fullHD": true,
+            "movingSourceNotStill": true,
+            "expectedForcedSource": true,
+            "nativeOrPhotographedProgressionRate": true
+          },
+          "clickToCompleteMs": 2102.7999999970198,
+          "clickToChangedRafMs": 58.29999999999927,
+          "clickToChangedSampleMs": 58.69999999552965,
+          "clickToChangedMutationMs": 48.5,
+          "readyToClickMs": 683.7000000029802,
+          "rAFP95Ms": 33.399999999999636,
+          "maxRAFGapMs": 100.0,
+          "maxInteriorDwellMs": 100.0,
+          "sourceKinds": [
+            "video"
+          ],
+          "dimensions": [
+            [
+              1920,
+              1080
+            ]
+          ]
+        },
+        {
+          "direction": "reverse",
+          "verdict": "PASS",
+          "checks": {
+            "clickIncludesAllReadinessHold": true,
+            "startup": true,
+            "clickToEndpointDuration": true,
+            "rAFP95": true,
+            "rAFMaxGap": true,
+            "interiorDwell": true,
+            "fullHD": true,
+            "movingSourceNotStill": true,
+            "expectedForcedSource": true,
+            "nativeOrPhotographedProgressionRate": true
+          },
+          "clickToCompleteMs": 2095.8000000044703,
+          "clickToChangedRafMs": 60.400000005960464,
+          "clickToChangedSampleMs": 61.900000005960464,
+          "clickToChangedMutationMs": 57.5,
+          "readyToClickMs": 678.2999999970198,
+          "rAFP95Ms": 16.799999999999272,
+          "maxRAFGapMs": 83.30000000000109,
+          "maxInteriorDwellMs": 88.39999999850988,
+          "sourceKinds": [
+            "video"
+          ],
+          "dimensions": [
+            [
+              1920,
+              1080
+            ]
+          ]
+        }
+      ],
+      "F200ReadingRows": 0,
+      "reset": null,
+      "browserClosed": true
+    },
+    {
+      "case": "mobile-ordinary-early",
+      "verdict": "FIX",
+      "A": [
+        {
+          "event": "forward-gesture-intent",
+          "verdict": "FIX",
+          "checks": {
+            "completed": true,
+            "gestureToFirstResponse": true,
+            "AFullMovingDuration": true,
+            "sourceIndexDwell": false,
+            "noBacktracking": true,
+            "noElapsedTimeFrameJump": true,
+            "cameraRate": true,
+            "noEarlyWordsOrInk": true,
+            "noF200Reading": true,
+            "noNativeStarvation": true,
+            "rAFP95": true,
+            "rAFMaxGap": false,
+            "finalNative299Hold": true
+          },
+          "gestureToFirstVisibleResponseMs": 39.80000000447035,
+          "gestureToCameraFirstMovementMs": 2656.7999999970198,
+          "inputToQuestionOrHeroMs": 7492.10000000149,
+          "inputToCutLiveMs": 2204.60000000149,
+          "outroToCutReadinessHoldMs": 1320.6000000014901,
+          "cameraFirstToEndpointMs": 5074.0,
+          "displayedFPS": 59.98957690444827,
+          "maxIndexDwellMs": 116.5,
+          "maxActualSampleDwellMs": 131.89999999850988,
+          "rAFP95Ms": 16.799999999999272,
+          "maxRAFGapMs": 116.5
+        },
+        {
+          "event": "replay-gesture-intent",
+          "verdict": "PASS",
+          "checks": {
+            "completed": true,
+            "gestureToFirstResponse": true,
+            "AFullMovingDuration": true,
+            "sourceIndexDwell": true,
+            "noBacktracking": true,
+            "noElapsedTimeFrameJump": true,
+            "cameraRate": true,
+            "noEarlyWordsOrInk": true,
+            "noF200Reading": true,
+            "noNativeStarvation": true,
+            "rAFP95": true,
+            "rAFMaxGap": true,
+            "finalNative299Hold": true
+          },
+          "gestureToFirstVisibleResponseMs": 44.0,
+          "gestureToCameraFirstMovementMs": 1654.2000000029802,
+          "inputToQuestionOrHeroMs": 6508.39999999851,
+          "inputToCutLiveMs": 1334.1000000014901,
+          "outroToCutReadinessHoldMs": 450.20000000298023,
+          "cameraFirstToEndpointMs": 4969.0999999940395,
+          "displayedFPS": 59.93553962777534,
+          "maxIndexDwellMs": 33.400000000001455,
+          "maxActualSampleDwellMs": 39.0,
+          "rAFP95Ms": 16.799999999999272,
+          "maxRAFGapMs": 33.400000000001455
+        },
+        {
+          "event": "reverse-A-gesture-intent",
+          "verdict": "PASS",
+          "checks": {
+            "completed": true,
+            "gestureToFirstResponse": true,
+            "AFullMovingDuration": true,
+            "sourceIndexDwell": true,
+            "noBacktracking": true,
+            "noElapsedTimeFrameJump": true,
+            "cameraRate": true,
+            "noEarlyWordsOrInk": true,
+            "noF200Reading": true,
+            "noNativeStarvation": true,
+            "rAFP95": true,
+            "rAFMaxGap": true,
+            "finalNative299Hold": true
+          },
+          "gestureToFirstVisibleResponseMs": 23.600000001490116,
+          "gestureToCameraFirstMovementMs": 130.29999999701977,
+          "inputToQuestionOrHeroMs": 5678.80000000447,
+          "inputToCutLiveMs": 0.10000000149011612,
+          "outroToCutReadinessHoldMs": 0.0,
+          "cameraFirstToEndpointMs": 4995.39999999851,
+          "displayedFPS": -60.0646638367208,
+          "maxIndexDwellMs": 33.5,
+          "maxActualSampleDwellMs": 56.5,
+          "rAFP95Ms": 16.799999999999272,
+          "maxRAFGapMs": 33.5
+        }
+      ],
+      "B": [
+        {
+          "direction": "forward",
+          "verdict": "PASS",
+          "checks": {
+            "clickIncludesAllReadinessHold": true,
+            "startup": true,
+            "clickToEndpointDuration": true,
+            "rAFP95": true,
+            "rAFMaxGap": true,
+            "interiorDwell": true,
+            "fullHD": true,
+            "movingSourceNotStill": true,
+            "expectedForcedSource": true,
+            "nativeOrPhotographedProgressionRate": true
+          },
+          "clickToCompleteMs": 2088.8000000044703,
+          "clickToChangedRafMs": 62.20000000000073,
+          "clickToChangedSampleMs": 80.70000000298023,
+          "clickToChangedMutationMs": 51.5,
+          "readyToClickMs": 303.5,
+          "rAFP95Ms": 33.399999999999636,
+          "maxRAFGapMs": 50.0,
+          "maxInteriorDwellMs": 50.0,
+          "sourceKinds": [
+            "video"
+          ],
+          "dimensions": [
+            [
+              1920,
+              1080
+            ]
+          ]
+        },
+        {
+          "direction": "reverse",
+          "verdict": "PASS",
+          "checks": {
+            "clickIncludesAllReadinessHold": true,
+            "startup": true,
+            "clickToEndpointDuration": true,
+            "rAFP95": true,
+            "rAFMaxGap": true,
+            "interiorDwell": true,
+            "fullHD": true,
+            "movingSourceNotStill": true,
+            "expectedForcedSource": true,
+            "nativeOrPhotographedProgressionRate": true
+          },
+          "clickToCompleteMs": 2096.9000000059605,
+          "clickToChangedRafMs": 61.600000000000364,
+          "clickToChangedSampleMs": 64.0,
+          "clickToChangedMutationMs": 59.5,
+          "readyToClickMs": 161.69999999552965,
+          "rAFP95Ms": 16.799999999999272,
+          "maxRAFGapMs": 50.0,
+          "maxInteriorDwellMs": 70.10000000149012,
+          "sourceKinds": [
+            "video"
+          ],
+          "dimensions": [
+            [
+              1920,
+              1080
+            ]
+          ]
+        }
+      ],
+      "F200ReadingRows": 0,
+      "reset": {
+        "elapsedMs": 56.100000001490116,
+        "reverseRows": [],
+        "pass": true
+      },
+      "browserClosed": true
+    }
+  ],
+  "improvements": [
+    "Desktop ordinary native and desktop forced-B complete contexts pass all measured guards.",
+    "All native A moving sequences are now near5s; cold movingA5076.2ms,no long native starvation plateau.",
+    "Cold B both directions now near2090/2096ms rather than prior4.6s/no-motion result.",
+    "Forced A reverse preparation improves markedly; desktop forced A reverse passes every measured guard.",
+    "All F200reading/ink checks and instant-top-reset checks pass."
+  ],
+  "actualRemainingProductRisks": {
+    "coldReadiness": "Cold input\u2192firstcamera movement9643.1ms,input\u2192Q14602.0ms;8401.2ms after label outro before live cut. Whole-file prebuffer wait is disclosed from originalinput,not reset.",
+    "fallbackPreparation": "Mobile forced-A replay has266.6/350ms holds at sheet boundaries; a genuine preparation miss with small snapshotcost/no longtask.",
+    "faultRobustness": "ExplicitF200nativepause recovers via same-frame fallback but holds883.2ms waiting its target sheet. No prematurewords. This induced-fault recovery is separate from ordinary native continuity.",
+    "nativeRareGuards": "Mobile native has rare100\u2013139ms snapshot/index/startup guards. ColdBstartup134.1ms (changedmutation106.4ms); fault-contextBstartup100.8ms. These remain strictFIX,but metadata alone cannot identify optical visibility or causal ownership."
+  },
+  "instrumentation": {
+    "artifact": "/workspace/eva-runner-final/QA/playback/run-ui-v3/snapshot-cost-correlations.json",
+    "snapshotP95WallMs": [
+      1.5999999940395355,
+      1.8000000044703484
+    ],
+    "qualification": "AllrAF+mutation snapshots p95about1.6\u20131.8ms,with isolated maxima56.9/65.3ms during longtasks. Wallcost includes interruption/GC and is not isolated CPUattribution. Instrumentation may contribute or amplify scheduling,so no unqualified causal app assertion or time subtraction. No baseline/control pass was added.",
+    "examples": [
+      "MobileordinaryF259116.5ms overlaps117mslongtask;nearby snapshotmax2.2ms.",
+      "ColdF297 nominal16.7ms but actualsample139.1ms overlaps133mslongtask;nearby snapshotmax2.4ms. This is callback/state continuity evidence,not proof that nativepicturefroze.",
+      "DesktopforcedA F101166.7ms overlaps173mslongtask and nearby snapshotwall65.3ms;harness contribution cannot be excluded."
+    ]
+  },
+  "workerOverlap": "Healthy native entry still queues01/02 in some cases,including desktopPASS. Mobileordinary latefailures happen~3s after worker completion. MobileprimedF7failure has no01/02requests. Eager next-sheet removal alone is not causally supported as the sole rare-gap fix.",
+  "sourceIntegrity": {
+    "twentyPublicAndDistAssetsMatched": true,
+    "relevantSourceCount": 13,
+    "workerPublicDistFrozenMatch": true,
+    "sourceUnchangedThroughoutTiming": true
+  },
+  "allBrowsersClosed": true,
+  "opticalCaptureRun": false,
+  "previousEvidenceRetained": [
+    "run-ui-v1",
+    "run-ui-v2",
+    "historicalR3startupfailure"
+  ],
+  "combinedTenJudgeAcceptance": "NOT VERIFIED",
+  "published": false
+}

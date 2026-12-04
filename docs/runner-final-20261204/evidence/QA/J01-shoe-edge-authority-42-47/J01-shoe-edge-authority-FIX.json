@@ -1,0 +1,110 @@
+{
+  "judge": "J01 independent source/anatomy reviewer",
+  "status": "FIX_BOUNDED_RECONSTRUCTED_SHOE_PHOTOGRAPHIC_EDGE_37_47",
+  "rawManifestSHA256": "727aa9ab87530045e9c9b63962c3bfaafa54f23683762d939820443039712306",
+  "currentUIMediaRebindReceiptSHA256": "0355c0579b8f4363a8db380fe31c08f5cff2d044190c179327ff9eac108b83e6",
+  "actualSourceRawNativeFramesViewed": [
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50
+  ],
+  "actualOriginalUnpacedAndActiveAndSourceAndRawAndBothEncodedDirectionsViewed": [
+    47
+  ],
+  "confirmedOpticalInterval": [
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47
+  ],
+  "controls": [
+    35,
+    36,
+    48,
+    49,
+    50
+  ],
+  "finding": "The actual recorded source has a rounded photographic upper/distal shoe ridge and soft fringe. Every raw frame37\u201347 shows a conspicuous diagonal photo/matte/texture boundary; at47 a dark/blue recorded fringe becomes nearly black. Forward and reverse native exhibit the same raw feature. No new reverse-only defect is established.",
+  "exactWitness": {
+    "frame": 47,
+    "masterXY": [
+      1408,
+      884
+    ],
+    "sourceRGB": [
+      21,
+      34,
+      61
+    ],
+    "rawRGB": [
+      0,
+      0,
+      8
+    ],
+    "sourceClippedShoeFault": 1,
+    "generatedSupport": 1,
+    "protectedSource": 0,
+    "auxiliaryOverlap": 0
+  },
+  "scopeQualification": "The broad flaggedROI is mixed ownership; merely being above the qualified source crop does not prove a pixel was protected. The demonstrated witness is dark/blue photographic fringe, not a bright-shoe-to-black anatomical tear. A broader upper-shoe source max>100/raw max<60 check found zero such witnesses. No blanket source-fault or calf release is justified.",
+  "requiredReview": "Bounded material/source-ridge continuity repair37\u201347, truthful rounded edge/AA and original ankle/calfrim retained, review all changed native frames and both36\u219237/47\u219248 handoffs against unchanged controls. No product/source edits by judge.",
+  "priorPassQualification": "Existing source/math/hash/camera facts remain valid, but prior forward-native no-new-defect optical conclusion is reopened for this exact interval. Do not treat previous source-bit equality or PSNR as anatomical proof.",
+  "evidence": [
+    {
+      "path": "/workspace/eva-runner-final/QA/J01-shoe-edge-authority-42-47/F047-source-raw-forward-reverse-native-context.png",
+      "SHA256": "2d94b4a38376f41624e7f1a9d60e3465aa06ed00465ade44ce57eaea97f25323"
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/J01-shoe-edge-authority-42-47/F047-flagged-edge-enlarged3x.png",
+      "SHA256": "67fe301e5ee4b793142d2a0b30f9a2151772c68a1a18141168345cbd6e7b0877"
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/J01-shoe-edge-authority-42-47/F047-source-raw-mask-detail-3x.png",
+      "SHA256": "635eae9d14156e9e573a8f524681bf413d1d42bde6d1bd78c59a5c236b40dac9"
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/J01-shoe-edge-authority-42-47/source-raw-F035-F038-native.png",
+      "SHA256": "50d29c1907b1d5325f739e176b7dfcf717a7f4284f3f11defe288ecd963fb96d"
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/J01-shoe-edge-authority-42-47/source-raw-F039-F042-native.png",
+      "SHA256": "912d05a0cc215e7c248eda9c7d8e7604524f09c79ef8245e5556de0662434626"
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/J01-shoe-edge-authority-42-47/source-raw-F043-F046-native.png",
+      "SHA256": "7302824094f4b3e9b962edc73bf777df275fe3d7946e2a19964263bfd24d3cb1"
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/J01-shoe-edge-authority-42-47/source-raw-F047-F050-native.png",
+      "SHA256": "bd3fde1aa39f2982d7a3a64e4f9df72afeec9491f3bf9abd9fdaab3562ff8265"
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/J01-shoe-edge-authority-42-47/bounded-authority-facts.json",
+      "SHA256": "c59535cb0845c6db4ba3839878f282f700bb6cccbdc5566b08b49efc8d5d6c48"
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/J01-shoe-edge-authority-42-47/lost-ridge-pixel-witness.json",
+      "SHA256": "5dda054b00ec2b6b82b0e1f10e6d65274d9ed8ded99a8f0abac24ae19165a929"
+    }
+  ]
+}

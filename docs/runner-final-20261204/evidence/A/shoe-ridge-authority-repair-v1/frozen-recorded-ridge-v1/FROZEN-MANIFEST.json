@@ -1,0 +1,2626 @@
+{
+  "status": "FROZEN REPAIR CANDIDATE1 \u2014 independent J01 anatomy and J08 temporal acceptance pending",
+  "createdUTC": "2026-12-04T21:06:22.405329+00:00",
+  "baseMasterManifest": "/workspace/eva-runner-final/A/candidate-v4-final/FROZEN-MASTER-MANIFEST.json",
+  "baseMasterManifestSHA256": "727aa9ab87530045e9c9b63962c3bfaafa54f23683762d939820443039712306",
+  "baseEncodingReleaseSHA256": "94e90d488e2672c0cbc2d81676e83d0eb4210c165eaee12b201b72a0b2960a72",
+  "affectedFrames": [
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47
+  ],
+  "controlFrames": [
+    36,
+    48
+  ],
+  "frames": [
+    {
+      "frame": 36,
+      "before": "/workspace/eva-runner-final/A/candidate-v4-final/F036.png",
+      "beforeFileSHA256": "b022d64b99949a8e60813860d2c80e3674bd951542bf467503c557ab59b299d6",
+      "after": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/F036.png",
+      "afterFileSHA256": "b022d64b99949a8e60813860d2c80e3674bd951542bf467503c557ab59b299d6",
+      "sourceAuthorityPath": "/workspace/eva-runner-final/A/source/F036.png",
+      "sourceAuthoritySHA256": "74fee444bad3d75069ffe47ccfb306892a79a347a3a4b91ce8cb4b2e7c41aa97",
+      "qualifiedCutExclusiveY": 992,
+      "actualChangedPixels": 0,
+      "protectedChanged": 0,
+      "recordedAnkleChanged": 0,
+      "dilatedRecordedAnkleChanged": 0,
+      "priorQualifiedCollarGapChanged": 0,
+      "priorClothContinuationChanged": 0,
+      "changedOldFaultPixels": 0,
+      "changedAdjacentGenOutsideOldFaultPixels": 0,
+      "changedAdjacentAuxOutsideOldFaultPixels": 0,
+      "outsideDeclaredMaterialWeightChanged": 0,
+      "exactRecordedRGBRestoredPixels": 0,
+      "identityControl": true,
+      "PTS": [
+        36,
+        60
+      ],
+      "afterRGBSHA256": "4058e3bed7f35a6d057034345dcfe0c85142b5f225d9970d701a2be7155e5699",
+      "beforeRGBSHA256": "4058e3bed7f35a6d057034345dcfe0c85142b5f225d9970d701a2be7155e5699",
+      "exactFloatWeightReconstructionMaxRGBError": 0,
+      "protectedSourceChangedPixels": 0,
+      "sourceAuthorityUnchanged": true,
+      "sameFrameSourcePhotographOnly": true,
+      "maskInputFiles": {
+        "protected-source-mask": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/protected-source-mask-F036.png",
+          "fileSHA256": "9656ab99041302de2be154a59e3ec04963150818fb76cb86136067f89a9923d8",
+          "pixels": 1884042
+        },
+        "generated-support-ownership": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/generated-support-ownership-F036.png",
+          "fileSHA256": "a34afd8f8454e97ef2135bbc43f55f116c69556adb858aeb9f8e42a0538d3337",
+          "pixels": 38747
+        },
+        "source-photographic-ownership": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-photographic-ownership-F036.png",
+          "fileSHA256": "732a4167343582b14d63179ac5fe3b83f7e2fdd92368434c563629cc35cdfd72",
+          "pixels": 15397
+        },
+        "source-cut-adjacent-ownership": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-cut-adjacent-ownership-F036.png",
+          "fileSHA256": "ef2eb9ae7949ad3f8506023023640a68ff5b4286728178a2c8b8558cd8e4d519",
+          "pixels": 214
+        },
+        "source-clipped-shoe-fault": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-clipped-shoe-fault-F036.png",
+          "fileSHA256": "5cee753eb1c708d73358e376c5946cbb911327071865a2eed733fc21732f2734",
+          "pixels": 27807
+        },
+        "source-left-edge-clamp-fault": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-left-edge-clamp-fault-F036.png",
+          "fileSHA256": "f5fa11e84e6c2fa6ee613b1975be27560be67e83577db5ef3dc8b94846dd8337",
+          "pixels": 0
+        },
+        "source-ankle-raster-fault": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-ankle-raster-fault-F036.png",
+          "fileSHA256": "f5fa11e84e6c2fa6ee613b1975be27560be67e83577db5ef3dc8b94846dd8337",
+          "pixels": 0
+        },
+        "source-ankle-restoration": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-ankle-restoration-F036.png",
+          "fileSHA256": "26f5583da5d6552287c964a3a8e8c8ad63038d6857a530fd49ce7acb3af12457",
+          "pixels": 4359
+        },
+        "source-background-restoration": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-background-restoration-F036.png",
+          "fileSHA256": "f5fa11e84e6c2fa6ee613b1975be27560be67e83577db5ef3dc8b94846dd8337",
+          "pixels": 0
+        },
+        "missing-source-difference": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/missing-source-difference-F036.png",
+          "fileSHA256": "ca397151ca3d11233ddeedc6c46a9fd1963cb18d6a26e08dd5d24a0f31ffb3f0",
+          "pixels": 16562
+        },
+        "known-fault-source-difference": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/known-fault-source-difference-F036.png",
+          "fileSHA256": "830b007527806f5730c54539ea79d122f6865bb5255bca6ef66c167f7b551898",
+          "pixels": 6760
+        },
+        "photographic-source-difference": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/photographic-source-difference-F036.png",
+          "fileSHA256": "cdfca3e7e4e0358189d0ac8ef34ad72deee3da547ea5a405a0cd5e62c503a827",
+          "pixels": 9737
+        },
+        "cut-adjacent-source-difference": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/cut-adjacent-source-difference-F036.png",
+          "fileSHA256": "ef2eb9ae7949ad3f8506023023640a68ff5b4286728178a2c8b8558cd8e4d519",
+          "pixels": 214
+        },
+        "source-corruption-union": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-corruption-union-F036.png",
+          "fileSHA256": "5cee753eb1c708d73358e376c5946cbb911327071865a2eed733fc21732f2734",
+          "pixels": 27807
+        },
+        "source-auxiliary-union": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-auxiliary-union-F036.png",
+          "fileSHA256": "0d1edfbac9f9c1a26037c4ace5271fabc1750bfd7cb73c07965a2841ab05333b",
+          "pixels": 15611
+        },
+        "source-owned-input": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-owned-input-F036.png",
+          "fileSHA256": "3c9324b82b0cd36db6caec590c04eda0c06eb7b1b22971f11a83aa3e69f21484",
+          "pixels": 1899653
+        }
+      },
+      "newExactRestorationMask": null,
+      "newMixedContinuationMask": null
+    },
+    {
+      "frame": 37,
+      "before": "/workspace/eva-runner-final/A/candidate-v4-final/F037.png",
+      "beforeFileSHA256": "343e35ffae31a38a1e7d66094b23e2a8d447bf1630f4a97ba62a29c3afb2dc1c",
+      "after": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/F037.png",
+      "afterFileSHA256": "f14a9ed0e9bc21f3b473c5d6a763f94a0c20a579b5cfedba01ce78e3678ce1a5",
+      "sourceAuthorityPath": "/workspace/eva-runner-final/A/source/F037.png",
+      "sourceAuthoritySHA256": "b29351755059735d0a0fea5d9b461a7387c5112c9ef9394cfda33c9e7d85cedd",
+      "qualifiedCutExclusiveY": 999,
+      "actualChangedPixels": 5521,
+      "protectedChanged": 0,
+      "recordedAnkleChanged": 0,
+      "dilatedRecordedAnkleChanged": 0,
+      "priorQualifiedCollarGapChanged": 0,
+      "priorClothContinuationChanged": 0,
+      "changedOldFaultPixels": 2759,
+      "changedAdjacentGenOutsideOldFaultPixels": 2762,
+      "changedAdjacentAuxOutsideOldFaultPixels": 2762,
+      "outsideDeclaredMaterialWeightChanged": 0,
+      "exactRecordedRGBRestoredPixels": 1061,
+      "identityControl": false,
+      "PTS": [
+        37,
+        60
+      ],
+      "afterRGBSHA256": "94a01c4c230ccf00f132d1137f44697d38de1075eaa5a996a94fa26ca13a8a79",
+      "beforeRGBSHA256": "9b716ab0b05b25245423d9b6491667d23b7105bd7d05c2051ffcb70cca4ff3b6",
+      "exactFloatWeightReconstructionMaxRGBError": 0,
+      "protectedSourceChangedPixels": 0,
+      "sourceAuthorityUnchanged": true,
+      "sameFrameSourcePhotographOnly": true,
+      "maskInputFiles": {
+        "protected-source-mask": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/protected-source-mask-F037.png",
+          "fileSHA256": "d86a8ec354ee7654ed60c5303f4c21f64400a30aef8e1ece7cb88499d7170dd9",
+          "pixels": 1894603
+        },
+        "generated-support-ownership": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/generated-support-ownership-F037.png",
+          "fileSHA256": "8e592f28ee00a3177a70368a8e8fc8e4b91fd5454b700d9642bc71c271878427",
+          "pixels": 40691
+        },
+        "source-photographic-ownership": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-photographic-ownership-F037.png",
+          "fileSHA256": "c03e6cf4b88e6be192b15b35ea1488b1b4a9433c25dd628d87fa1321fc6c335d",
+          "pixels": 18166
+        },
+        "source-cut-adjacent-ownership": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-cut-adjacent-ownership-F037.png",
+          "fileSHA256": "77698762308616b906daf18826faefeb82aec3bed980db90630e79fb1c86c3d8",
+          "pixels": 109
+        },
+        "source-clipped-shoe-fault": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-clipped-shoe-fault-F037.png",
+          "fileSHA256": "f92ad2452e9cdf25949e74bc73ec0814ad1856e49c1b8bf2c43707193388bfe4",
+          "pixels": 26855
+        },
+        "source-left-edge-clamp-fault": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-left-edge-clamp-fault-F037.png",
+          "fileSHA256": "f5fa11e84e6c2fa6ee613b1975be27560be67e83577db5ef3dc8b94846dd8337",
+          "pixels": 0
+        },
+        "source-ankle-raster-fault": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-ankle-raster-fault-F037.png",
+          "fileSHA256": "f5fa11e84e6c2fa6ee613b1975be27560be67e83577db5ef3dc8b94846dd8337",
+          "pixels": 0
+        },
+        "source-ankle-restoration": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-ankle-restoration-F037.png",
+          "fileSHA256": "4bb0aef977d93c8dbe66a40a026899d584d4d5f3efb5c2bee551221f3af3be92",
+          "pixels": 2219
+        },
+        "source-background-restoration": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-background-restoration-F037.png",
+          "fileSHA256": "f5fa11e84e6c2fa6ee613b1975be27560be67e83577db5ef3dc8b94846dd8337",
+          "pixels": 0
+        },
+        "missing-source-difference": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/missing-source-difference-F037.png",
+          "fileSHA256": "80908f3b28f8ac7e7ea6427e2d055ee142e6f5a8740cc35a556e180f7f1c3e18",
+          "pixels": 16352
+        },
+        "known-fault-source-difference": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/known-fault-source-difference-F037.png",
+          "fileSHA256": "fe738d9ef3bac2925e81a7eba3a5cee28910cec975f61772ae4ffdd42af93693",
+          "pixels": 6590
+        },
+        "photographic-source-difference": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/photographic-source-difference-F037.png",
+          "fileSHA256": "07e24d9ea4958e41101543c501e9b8bf16a41761f33866425ea91fcd5044ba78",
+          "pixels": 12043
+        },
+        "cut-adjacent-source-difference": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/cut-adjacent-source-difference-F037.png",
+          "fileSHA256": "77698762308616b906daf18826faefeb82aec3bed980db90630e79fb1c86c3d8",
+          "pixels": 109
+        },
+        "source-corruption-union": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-corruption-union-F037.png",
+          "fileSHA256": "f92ad2452e9cdf25949e74bc73ec0814ad1856e49c1b8bf2c43707193388bfe4",
+          "pixels": 26855
+        },
+        "source-auxiliary-union": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-auxiliary-union-F037.png",
+          "fileSHA256": "9abfe19a181d6e3238ef70945ef49961c737f92a21161f13ab9f4cde7a10d238",
+          "pixels": 18275
+        },
+        "source-owned-input": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-owned-input-F037.png",
+          "fileSHA256": "e9ec3539485f158168d5ed49fb5a06dd91b5263aa7a898468c0b74c8f1e19804",
+          "pixels": 1912878
+        }
+      },
+      "newExactRestorationMask": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/actual-exact-original-restoration-F037.png",
+      "newMixedContinuationMask": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/actual-mixed-photo-continuation-F037.png"
+    },
+    {
+      "frame": 38,
+      "before": "/workspace/eva-runner-final/A/candidate-v4-final/F038.png",
+      "beforeFileSHA256": "57ef6c270f71fd5ff1b8822cfd6670861fc2b2d3aefd8be58bc6acc4672bd3e5",
+      "after": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/F038.png",
+      "afterFileSHA256": "ca25b553727ee04b1064f6b8056ad3c4692bb781124241cf97c6f9cb1c565e46",
+      "sourceAuthorityPath": "/workspace/eva-runner-final/A/source/F038.png",
+      "sourceAuthoritySHA256": "2f6696fefbd9161f52f5754ff766f5e6a73b84932ee72cb56620a52b2f22158d",
+      "qualifiedCutExclusiveY": 1002,
+      "actualChangedPixels": 6205,
+      "protectedChanged": 0,
+      "recordedAnkleChanged": 0,
+      "dilatedRecordedAnkleChanged": 0,
+      "priorQualifiedCollarGapChanged": 0,
+      "priorClothContinuationChanged": 0,
+      "changedOldFaultPixels": 3044,
+      "changedAdjacentGenOutsideOldFaultPixels": 3161,
+      "changedAdjacentAuxOutsideOldFaultPixels": 3161,
+      "outsideDeclaredMaterialWeightChanged": 0,
+      "exactRecordedRGBRestoredPixels": 1401,
+      "identityControl": false,
+      "PTS": [
+        38,
+        60
+      ],
+      "afterRGBSHA256": "2aaa170934cee6ab82fb9984b1abaa6b2d129ff5f91e03abeff984af250cdc95",
+      "beforeRGBSHA256": "c19891926c8012de1ece9c454276710dcd4390c4a2bc50c28829ad6da5da20b9",
+      "exactFloatWeightReconstructionMaxRGBError": 0,
+      "protectedSourceChangedPixels": 0,
+      "sourceAuthorityUnchanged": true,
+      "sameFrameSourcePhotographOnly": true,
+      "maskInputFiles": {
+        "protected-source-mask": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/protected-source-mask-F038.png",
+          "fileSHA256": "f6f8652fbc05918924af3191f69671bdb93241669ffc9107aab2e844848d63dc",
+          "pixels": 1900184
+        },
+        "generated-support-ownership": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/generated-support-ownership-F038.png",
+          "fileSHA256": "4a812d0bfd801ecbd375d6f246b15d624303adf23aa34777e84b366cffde48ff",
+          "pixels": 42730
+        },
+        "source-photographic-ownership": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-photographic-ownership-F038.png",
+          "fileSHA256": "5756cc950b5a2a08315ca5b93ee3393dcf7bc13b60b23a51de77cd2cabbe2f60",
+          "pixels": 18302
+        },
+        "source-cut-adjacent-ownership": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-cut-adjacent-ownership-F038.png",
+          "fileSHA256": "b1d80b84b5e10770df6c719f7305e2fe88d304b87aa5ab2f3910bc5e2bbf31f1",
+          "pixels": 665
+        },
+        "source-clipped-shoe-fault": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-clipped-shoe-fault-F038.png",
+          "fileSHA256": "5918c680dc5d63bbd0e2d95b508c947d45f130e965a779da82f1fd507c1c1616",
+          "pixels": 14369
+        },
+        "source-left-edge-clamp-fault": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-left-edge-clamp-fault-F038.png",
+          "fileSHA256": "f5fa11e84e6c2fa6ee613b1975be27560be67e83577db5ef3dc8b94846dd8337",
+          "pixels": 0
+        },
+        "source-ankle-raster-fault": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-ankle-raster-fault-F038.png",
+          "fileSHA256": "f5fa11e84e6c2fa6ee613b1975be27560be67e83577db5ef3dc8b94846dd8337",
+          "pixels": 0
+        },
+        "source-ankle-restoration": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-ankle-restoration-F038.png",
+          "fileSHA256": "bb2e9e2f6a5ec1cac8804271e1ad3ad100931cc593e98709049d0e31270ad36d",
+          "pixels": 2220
+        },
+        "source-background-restoration": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-background-restoration-F038.png",
+          "fileSHA256": "f5fa11e84e6c2fa6ee613b1975be27560be67e83577db5ef3dc8b94846dd8337",
+          "pixels": 0
+        },
+        "missing-source-difference": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/missing-source-difference-F038.png",
+          "fileSHA256": "d3624f073108b25fa3cbf9c44e179e9a151546efa512e3351c79158b1aad4808",
+          "pixels": 17530
+        },
+        "known-fault-source-difference": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/known-fault-source-difference-F038.png",
+          "fileSHA256": "1cb2d353ca33164c18c65a16e53ee6d519a531a9814f73623e9bd2e265966182",
+          "pixels": 6169
+        },
+        "photographic-source-difference": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/photographic-source-difference-F038.png",
+          "fileSHA256": "ff46d16adef3b537d3e2abb3824c5de5fea384ab4fa38a9743bb8a660d0bc10a",
+          "pixels": 12163
+        },
+        "cut-adjacent-source-difference": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/cut-adjacent-source-difference-F038.png",
+          "fileSHA256": "b1d80b84b5e10770df6c719f7305e2fe88d304b87aa5ab2f3910bc5e2bbf31f1",
+          "pixels": 665
+        },
+        "source-corruption-union": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-corruption-union-F038.png",
+          "fileSHA256": "5918c680dc5d63bbd0e2d95b508c947d45f130e965a779da82f1fd507c1c1616",
+          "pixels": 14369
+        },
+        "source-auxiliary-union": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-auxiliary-union-F038.png",
+          "fileSHA256": "36d7e88e6af550fba64d41c02a8a81df2961a55dd4d82f67747f50d324c045cb",
+          "pixels": 18967
+        },
+        "source-owned-input": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-owned-input-F038.png",
+          "fileSHA256": "fed0adb5e84111b67cb848e932f0aeac68d053ccc03dc155e9246fd79dfa8a64",
+          "pixels": 1919151
+        }
+      },
+      "newExactRestorationMask": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/actual-exact-original-restoration-F038.png",
+      "newMixedContinuationMask": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/actual-mixed-photo-continuation-F038.png"
+    },
+    {
+      "frame": 39,
+      "before": "/workspace/eva-runner-final/A/candidate-v4-final/F039.png",
+      "beforeFileSHA256": "330e33329fabd18462aad80792134e885cf38a2a3d7150c491ba2d28a4f4816b",
+      "after": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/F039.png",
+      "afterFileSHA256": "3be62461cd6663e32510a1654e7e42adf116221daa28c002c0e3db54bfd14b4a",
+      "sourceAuthorityPath": "/workspace/eva-runner-final/A/source/F039.png",
+      "sourceAuthoritySHA256": "70534901c6650cda08dd36c96a70a358a539a7e32bdc5d394812e67b4ce55efb",
+      "qualifiedCutExclusiveY": 1008,
+      "actualChangedPixels": 7856,
+      "protectedChanged": 0,
+      "recordedAnkleChanged": 0,
+      "dilatedRecordedAnkleChanged": 0,
+      "priorQualifiedCollarGapChanged": 0,
+      "priorClothContinuationChanged": 0,
+      "changedOldFaultPixels": 4492,
+      "changedAdjacentGenOutsideOldFaultPixels": 3364,
+      "changedAdjacentAuxOutsideOldFaultPixels": 3364,
+      "outsideDeclaredMaterialWeightChanged": 0,
+      "exactRecordedRGBRestoredPixels": 2304,
+      "identityControl": false,
+      "PTS": [
+        39,
+        60
+      ],
+      "afterRGBSHA256": "dd35736b7f5f9622d674396bc9d8f077b48b734190b4fc26158f241faa20dc41",
+      "beforeRGBSHA256": "3cad76a62f4d28a56f99f242aa2eb27844213629c4c413dff9cbe3cfe123738e",
+      "exactFloatWeightReconstructionMaxRGBError": 0,
+      "protectedSourceChangedPixels": 0,
+      "sourceAuthorityUnchanged": true,
+      "sameFrameSourcePhotographOnly": true,
+      "maskInputFiles": {
+        "protected-source-mask": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/protected-source-mask-F039.png",
+          "fileSHA256": "a49c61a7b4ea6b58b31ea56dd2df3c0a36a0505f58a6e9e0f18e020b72502b01",
+          "pixels": 1910649
+        },
+        "generated-support-ownership": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/generated-support-ownership-F039.png",
+          "fileSHA256": "f41ca2e483c4f8d6ecb5df9404aae29abb354b2adeae0d130c2588f06a6b6f25",
+          "pixels": 44302
+        },
+        "source-photographic-ownership": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-photographic-ownership-F039.png",
+          "fileSHA256": "1b39f296c72fab8328d103a49983859d556dff6cbc40106edc9a576ef56e1c51",
+          "pixels": 17549
+        },
+        "source-cut-adjacent-ownership": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-cut-adjacent-ownership-F039.png",
+          "fileSHA256": "893ae351c87e93ce2e8947f670fa12c8506f4885d0140c1c3a5bf1e15618b814",
+          "pixels": 670
+        },
+        "source-clipped-shoe-fault": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-clipped-shoe-fault-F039.png",
+          "fileSHA256": "0db5ffd7d232a77f809df5b5f78ff30401f333f583fd43df5e9fa6851bb0c2eb",
+          "pixels": 15638
+        },
+        "source-left-edge-clamp-fault": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-left-edge-clamp-fault-F039.png",
+          "fileSHA256": "f5fa11e84e6c2fa6ee613b1975be27560be67e83577db5ef3dc8b94846dd8337",
+          "pixels": 0
+        },
+        "source-ankle-raster-fault": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-ankle-raster-fault-F039.png",
+          "fileSHA256": "f5fa11e84e6c2fa6ee613b1975be27560be67e83577db5ef3dc8b94846dd8337",
+          "pixels": 0
+        },
+        "source-ankle-restoration": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-ankle-restoration-F039.png",
+          "fileSHA256": "5b30f316c7ac5e72b76c3165e08bba8178a37b95478fbbb3fac0306ef9c959f0",
+          "pixels": 2163
+        },
+        "source-background-restoration": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-background-restoration-F039.png",
+          "fileSHA256": "f5fa11e84e6c2fa6ee613b1975be27560be67e83577db5ef3dc8b94846dd8337",
+          "pixels": 0
+        },
+        "missing-source-difference": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/missing-source-difference-F039.png",
+          "fileSHA256": "d924dce1d4236b22ba46280b82401f172bcef3775c45a9c9e2dffb3587d0ef11",
+          "pixels": 16281
+        },
+        "known-fault-source-difference": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/known-fault-source-difference-F039.png",
+          "fileSHA256": "fc6b03a86aa244a6983dce0147d42ed101e3825773f08f5f5bd75dc368c294c0",
+          "pixels": 7468
+        },
+        "photographic-source-difference": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/photographic-source-difference-F039.png",
+          "fileSHA256": "6c63f81f121d0a7d1cb708982acc6861473ac7a901692092e078ebfb69d4ea95",
+          "pixels": 12030
+        },
+        "cut-adjacent-source-difference": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/cut-adjacent-source-difference-F039.png",
+          "fileSHA256": "893ae351c87e93ce2e8947f670fa12c8506f4885d0140c1c3a5bf1e15618b814",
+          "pixels": 670
+        },
+        "source-corruption-union": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-corruption-union-F039.png",
+          "fileSHA256": "0db5ffd7d232a77f809df5b5f78ff30401f333f583fd43df5e9fa6851bb0c2eb",
+          "pixels": 15638
+        },
+        "source-auxiliary-union": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-auxiliary-union-F039.png",
+          "fileSHA256": "550ca0e03f9a49ef084c648e93542370916dc95e9e185e965f5f1782ff48649a",
+          "pixels": 18219
+        },
+        "source-owned-input": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-owned-input-F039.png",
+          "fileSHA256": "a8a41a002d05f5f81c351bbc35482a661b24b392ee0d44c32d0f2a4b6cfb190f",
+          "pixels": 1928868
+        }
+      },
+      "newExactRestorationMask": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/actual-exact-original-restoration-F039.png",
+      "newMixedContinuationMask": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/actual-mixed-photo-continuation-F039.png"
+    },
+    {
+      "frame": 40,
+      "before": "/workspace/eva-runner-final/A/candidate-v4-final/F040.png",
+      "beforeFileSHA256": "7e32a554e3a52cb803aaa0a8ad01764c9aa632657809ef10a7dd08d97cb10d44",
+      "after": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/F040.png",
+      "afterFileSHA256": "d8719980e1ae5abb13daf02658988dbc0b2bfef415680605ff36186841b9ef13",
+      "sourceAuthorityPath": "/workspace/eva-runner-final/A/source/F040.png",
+      "sourceAuthoritySHA256": "b1190b2f591bbd132dec619ca645faee89cfbc7ef0ed9fac3bde3404b3f9a041",
+      "qualifiedCutExclusiveY": 1014,
+      "actualChangedPixels": 9234,
+      "protectedChanged": 0,
+      "recordedAnkleChanged": 0,
+      "dilatedRecordedAnkleChanged": 0,
+      "priorQualifiedCollarGapChanged": 0,
+      "priorClothContinuationChanged": 0,
+      "changedOldFaultPixels": 6416,
+      "changedAdjacentGenOutsideOldFaultPixels": 2818,
+      "changedAdjacentAuxOutsideOldFaultPixels": 2818,
+      "outsideDeclaredMaterialWeightChanged": 0,
+      "exactRecordedRGBRestoredPixels": 2991,
+      "identityControl": false,
+      "PTS": [
+        40,
+        60
+      ],
+      "afterRGBSHA256": "d95c524d61e6c0f4dda4893bcf9657f4d8e4c8a50d4ffbb94fc19561aad15fab",
+      "beforeRGBSHA256": "4278250ecd540ee7b23c9adbb56a27ed0d8c363688d5c68f50010dced6126c50",
+      "exactFloatWeightReconstructionMaxRGBError": 0,
+      "protectedSourceChangedPixels": 0,
+      "sourceAuthorityUnchanged": true,
+      "sameFrameSourcePhotographOnly": true,
+      "maskInputFiles": {
+        "protected-source-mask": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/protected-source-mask-F040.png",
+          "fileSHA256": "192626e813deb7c5abe223fc89460cd374fc000c1766aad57ca576cd913f93fe",
+          "pixels": 1921114
+        },
+        "generated-support-ownership": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/generated-support-ownership-F040.png",
+          "fileSHA256": "99ef900d054f95c37558b510e5d2ff72f61c18ca32c061edcec070defc5aeb98",
+          "pixels": 45586
+        },
+        "source-photographic-ownership": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-photographic-ownership-F040.png",
+          "fileSHA256": "bfe3e24602871aeec56ff15acf227728de0f2931af18b80d3c20cb99a84652ba",
+          "pixels": 16266
+        },
+        "source-cut-adjacent-ownership": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-cut-adjacent-ownership-F040.png",
+          "fileSHA256": "78c57fe046ddab0205699ae9657875e78e3602e93ed94c0fb8339699876810a7",
+          "pixels": 437
+        },
+        "source-clipped-shoe-fault": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-clipped-shoe-fault-F040.png",
+          "fileSHA256": "fda3af211aaf2d81394dab0ce84daecd7201babaefd088da36c1f1fa44dd9641",
+          "pixels": 16738
+        },
+        "source-left-edge-clamp-fault": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-left-edge-clamp-fault-F040.png",
+          "fileSHA256": "f5fa11e84e6c2fa6ee613b1975be27560be67e83577db5ef3dc8b94846dd8337",
+          "pixels": 0
+        },
+        "source-ankle-raster-fault": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-ankle-raster-fault-F040.png",
+          "fileSHA256": "f5fa11e84e6c2fa6ee613b1975be27560be67e83577db5ef3dc8b94846dd8337",
+          "pixels": 0
+        },
+        "source-ankle-restoration": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-ankle-restoration-F040.png",
+          "fileSHA256": "57c005b19215da3e6ee1d4ccd3fb3b0f6999368f4a916ea0aa74d6a269276919",
+          "pixels": 2196
+        },
+        "source-background-restoration": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-background-restoration-F040.png",
+          "fileSHA256": "f5fa11e84e6c2fa6ee613b1975be27560be67e83577db5ef3dc8b94846dd8337",
+          "pixels": 0
+        },
+        "missing-source-difference": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/missing-source-difference-F040.png",
+          "fileSHA256": "db81682d82ce3fb75b2904315b6ebbc425d3fa9c7386acd60fe2c967badd5bd0",
+          "pixels": 14427
+        },
+        "known-fault-source-difference": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/known-fault-source-difference-F040.png",
+          "fileSHA256": "04ca04bf3cfbc8157bda7efad90de11f49740d27121d54d56759ad819cf6d5da",
+          "pixels": 9407
+        },
+        "photographic-source-difference": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/photographic-source-difference-F040.png",
+          "fileSHA256": "471e60b0df08787b3b3a9685262c3669934f5fa009fb613bfcc01efb36a62783",
+          "pixels": 11142
+        },
+        "cut-adjacent-source-difference": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/cut-adjacent-source-difference-F040.png",
+          "fileSHA256": "53e0524824a0f578b2f348e8d6b6a4ba43844368146311070417cda5ab0359be",
+          "pixels": 422
+        },
+        "source-corruption-union": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-corruption-union-F040.png",
+          "fileSHA256": "fda3af211aaf2d81394dab0ce84daecd7201babaefd088da36c1f1fa44dd9641",
+          "pixels": 16738
+        },
+        "source-auxiliary-union": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-auxiliary-union-F040.png",
+          "fileSHA256": "ee7aab806a4a7c1023d73108aa084edcf6a3aaf9480829c8693f5ea9c3fcac13",
+          "pixels": 16703
+        },
+        "source-owned-input": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-owned-input-F040.png",
+          "fileSHA256": "b75ea4d6ca2eb7a8069eb7081d7cd37127ba849a230e20edb09185d06fffee20",
+          "pixels": 1937817
+        }
+      },
+      "newExactRestorationMask": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/actual-exact-original-restoration-F040.png",
+      "newMixedContinuationMask": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/actual-mixed-photo-continuation-F040.png"
+    },
+    {
+      "frame": 41,
+      "before": "/workspace/eva-runner-final/A/candidate-v4-final/F041.png",
+      "beforeFileSHA256": "0bf9f6a9befb1cb06e9fe8bbe654d818dbec5959fd7a243a96957f94b1a07348",
+      "after": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/F041.png",
+      "afterFileSHA256": "e68c64c92df88f933bfa10e95be237f365e8e95a102e4f50fbc956411bf778d1",
+      "sourceAuthorityPath": "/workspace/eva-runner-final/A/source/F041.png",
+      "sourceAuthoritySHA256": "a22cd46739b82e6ab07ffd9976c79e49767f06df4b031575dfea55fc9de004d6",
+      "qualifiedCutExclusiveY": 1019,
+      "actualChangedPixels": 11027,
+      "protectedChanged": 0,
+      "recordedAnkleChanged": 0,
+      "dilatedRecordedAnkleChanged": 0,
+      "priorQualifiedCollarGapChanged": 0,
+      "priorClothContinuationChanged": 0,
+      "changedOldFaultPixels": 7600,
+      "changedAdjacentGenOutsideOldFaultPixels": 3427,
+      "changedAdjacentAuxOutsideOldFaultPixels": 3427,
+      "outsideDeclaredMaterialWeightChanged": 0,
+      "exactRecordedRGBRestoredPixels": 3844,
+      "identityControl": false,
+      "PTS": [
+        41,
+        60
+      ],
+      "afterRGBSHA256": "b5ba7cbf50939a8a4608dca309bd46129f915057a7f9dab3deb0d0885ee5f747",
+      "beforeRGBSHA256": "eae022fc3ec72b90f87ce7fe27d38c0d33f10c5fb1783ef5992770eb7d27b1b5",
+      "exactFloatWeightReconstructionMaxRGBError": 0,
+      "protectedSourceChangedPixels": 0,
+      "sourceAuthorityUnchanged": true,
+      "sameFrameSourcePhotographOnly": true,
+      "maskInputFiles": {
+        "protected-source-mask": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/protected-source-mask-F041.png",
+          "fileSHA256": "03538d49114e24eca00d28b27c84781e710de8cda08a53a6c909e9503b5fbc98",
+          "pixels": 1929384
+        },
+        "generated-support-ownership": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/generated-support-ownership-F041.png",
+          "fileSHA256": "0e796e30ae396512f7ca0d3e3fb33c824845c59c293fd5f02d93f4edfed08d27",
+          "pixels": 46479
+        },
+        "source-photographic-ownership": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-photographic-ownership-F041.png",
+          "fileSHA256": "16bb3bb495c6f8eb9895104b1ad1781bd7e9ff87b1e7a180315c038d802ebede",
+          "pixels": 16476
+        },
+        "source-cut-adjacent-ownership": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-cut-adjacent-ownership-F041.png",
+          "fileSHA256": "07143003b472331bf4b64ce56bfe2ac004f9dabbeb27c0583caecba0bd646074",
+          "pixels": 486
+        },
+        "source-clipped-shoe-fault": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-clipped-shoe-fault-F041.png",
+          "fileSHA256": "3f1a152783bf3f129d32816855d4036905c05a4eebe1ae73090ddf1c0e7e8bef",
+          "pixels": 17676
+        },
+        "source-left-edge-clamp-fault": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-left-edge-clamp-fault-F041.png",
+          "fileSHA256": "f5fa11e84e6c2fa6ee613b1975be27560be67e83577db5ef3dc8b94846dd8337",
+          "pixels": 0
+        },
+        "source-ankle-raster-fault": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-ankle-raster-fault-F041.png",
+          "fileSHA256": "f5fa11e84e6c2fa6ee613b1975be27560be67e83577db5ef3dc8b94846dd8337",
+          "pixels": 0
+        },
+        "source-ankle-restoration": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-ankle-restoration-F041.png",
+          "fileSHA256": "d590447186f18cfe9408112bcdee67232bfd58f27170f49e9f013d5500117d3d",
+          "pixels": 2260
+        },
+        "source-background-restoration": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-background-restoration-F041.png",
+          "fileSHA256": "f5fa11e84e6c2fa6ee613b1975be27560be67e83577db5ef3dc8b94846dd8337",
+          "pixels": 0
+        },
+        "missing-source-difference": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/missing-source-difference-F041.png",
+          "fileSHA256": "f5d0338d378bd89f5c05bff4a0f3a3a8ace2289f5583ddbe1ad466c7d89442be",
+          "pixels": 12297
+        },
+        "known-fault-source-difference": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/known-fault-source-difference-F041.png",
+          "fileSHA256": "9ff08f207f0b31625ad11e2bb6ecea19e648f805e28bd80c018ca52aab491f08",
+          "pixels": 10425
+        },
+        "photographic-source-difference": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/photographic-source-difference-F041.png",
+          "fileSHA256": "cffffcb1ce8a0362e9f25a34bb9ec705c4871071a944056dcdd87088fafb10c3",
+          "pixels": 11187
+        },
+        "cut-adjacent-source-difference": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/cut-adjacent-source-difference-F041.png",
+          "fileSHA256": "07143003b472331bf4b64ce56bfe2ac004f9dabbeb27c0583caecba0bd646074",
+          "pixels": 486
+        },
+        "source-corruption-union": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-corruption-union-F041.png",
+          "fileSHA256": "3f1a152783bf3f129d32816855d4036905c05a4eebe1ae73090ddf1c0e7e8bef",
+          "pixels": 17676
+        },
+        "source-auxiliary-union": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-auxiliary-union-F041.png",
+          "fileSHA256": "583c7d77513193936a8201573e5990ae986f683330c41f16c80948287da27f5e",
+          "pixels": 16962
+        },
+        "source-owned-input": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-owned-input-F041.png",
+          "fileSHA256": "2c03fa60a33863d43d90f552b7cac3b0b7492e7fcc7bb5dd8b6f5ed4cd2a5586",
+          "pixels": 1946346
+        }
+      },
+      "newExactRestorationMask": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/actual-exact-original-restoration-F041.png",
+      "newMixedContinuationMask": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/actual-mixed-photo-continuation-F041.png"
+    },
+    {
+      "frame": 42,
+      "before": "/workspace/eva-runner-final/A/candidate-v4-final/F042.png",
+      "beforeFileSHA256": "f5af563c0a66b7967152af4ddbe9b1419cbb3bdd7e8927e0f6949ee312cfcbd2",
+      "after": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/F042.png",
+      "afterFileSHA256": "c13f7b1c8ffa870b6f4eab9d36aa15ac1e0c75c5067404051a37f54d95f06ff1",
+      "sourceAuthorityPath": "/workspace/eva-runner-final/A/source/F042.png",
+      "sourceAuthoritySHA256": "e1a48f0bedbf42c03b7d381d0e1cc2203632b769104fb4aa61f3b6f2e7d920b4",
+      "qualifiedCutExclusiveY": 1024,
+      "actualChangedPixels": 12295,
+      "protectedChanged": 0,
+      "recordedAnkleChanged": 0,
+      "dilatedRecordedAnkleChanged": 0,
+      "priorQualifiedCollarGapChanged": 0,
+      "priorClothContinuationChanged": 0,
+      "changedOldFaultPixels": 8744,
+      "changedAdjacentGenOutsideOldFaultPixels": 3551,
+      "changedAdjacentAuxOutsideOldFaultPixels": 3551,
+      "outsideDeclaredMaterialWeightChanged": 0,
+      "exactRecordedRGBRestoredPixels": 4601,
+      "identityControl": false,
+      "PTS": [
+        42,
+        60
+      ],
+      "afterRGBSHA256": "f2adb2b4c8d86091c5ac2d41e62decea092f8486d2aaf5c4e18d5e07cc74c811",
+      "beforeRGBSHA256": "55888e01e5ead72d243f854c51e82ddef5a7fdb52ae16313af733e539e0097d9",
+      "exactFloatWeightReconstructionMaxRGBError": 0,
+      "protectedSourceChangedPixels": 0,
+      "sourceAuthorityUnchanged": true,
+      "sameFrameSourcePhotographOnly": true,
+      "maskInputFiles": {
+        "protected-source-mask": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/protected-source-mask-F042.png",
+          "fileSHA256": "ac0781eecc0cc6079f562f65a24db94cab43ddf5ba3593b07d0324bbc9b20290",
+          "pixels": 1937330
+        },
+        "generated-support-ownership": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/generated-support-ownership-F042.png",
+          "fileSHA256": "54b35ba775e8b7beb8c98b834a20e1a0a04403c2717e50f212110503f6b4ca1c",
+          "pixels": 48715
+        },
+        "source-photographic-ownership": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-photographic-ownership-F042.png",
+          "fileSHA256": "5936baab494b5a610c0e35f34d8c8fd67c7d20dc149bb78edfc68c12ff0fe476",
+          "pixels": 16812
+        },
+        "source-cut-adjacent-ownership": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-cut-adjacent-ownership-F042.png",
+          "fileSHA256": "b9562e3cb7137e135281018ddb426ee1c849a25050d046f8b7a444839b6b209f",
+          "pixels": 90
+        },
+        "source-clipped-shoe-fault": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-clipped-shoe-fault-F042.png",
+          "fileSHA256": "41a9e0135c8fda71c2a0862b99c8e0711fc53e8d63534db4760f7b6e1989a97d",
+          "pixels": 17962
+        },
+        "source-left-edge-clamp-fault": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-left-edge-clamp-fault-F042.png",
+          "fileSHA256": "f5fa11e84e6c2fa6ee613b1975be27560be67e83577db5ef3dc8b94846dd8337",
+          "pixels": 0
+        },
+        "source-ankle-raster-fault": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-ankle-raster-fault-F042.png",
+          "fileSHA256": "f5fa11e84e6c2fa6ee613b1975be27560be67e83577db5ef3dc8b94846dd8337",
+          "pixels": 0
+        },
+        "source-ankle-restoration": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-ankle-restoration-F042.png",
+          "fileSHA256": "91ccf683a453e039ab531c917531e733637e458e1c0e42d7036addacaddf65ed",
+          "pixels": 2291
+        },
+        "source-background-restoration": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-background-restoration-F042.png",
+          "fileSHA256": "f5fa11e84e6c2fa6ee613b1975be27560be67e83577db5ef3dc8b94846dd8337",
+          "pixels": 0
+        },
+        "missing-source-difference": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/missing-source-difference-F042.png",
+          "fileSHA256": "f05e746fd597b5a187c0bf259ed20e38eac8cf6758b4ed5d3bc6208310332af0",
+          "pixels": 11335
+        },
+        "known-fault-source-difference": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/known-fault-source-difference-F042.png",
+          "fileSHA256": "f9503e040561684f37655377606721452c60c1da6d705d46b70008d59b8e4c25",
+          "pixels": 11296
+        },
+        "photographic-source-difference": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/photographic-source-difference-F042.png",
+          "fileSHA256": "623a54b1aecce9a71c463d7b609ba1412cd14fb4c158c061f72dac40a85a3977",
+          "pixels": 11196
+        },
+        "cut-adjacent-source-difference": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/cut-adjacent-source-difference-F042.png",
+          "fileSHA256": "b9562e3cb7137e135281018ddb426ee1c849a25050d046f8b7a444839b6b209f",
+          "pixels": 90
+        },
+        "source-corruption-union": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-corruption-union-F042.png",
+          "fileSHA256": "41a9e0135c8fda71c2a0862b99c8e0711fc53e8d63534db4760f7b6e1989a97d",
+          "pixels": 17962
+        },
+        "source-auxiliary-union": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-auxiliary-union-F042.png",
+          "fileSHA256": "62ceaa7b6f54093b0676317bf1439a51c3412c7be3edb3a5d01035e968311ba0",
+          "pixels": 16902
+        },
+        "source-owned-input": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-owned-input-F042.png",
+          "fileSHA256": "6062074550dbe505620483815dd6dbf7ba5f771819462ecfb6332d34c1251f37",
+          "pixels": 1954232
+        }
+      },
+      "newExactRestorationMask": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/actual-exact-original-restoration-F042.png",
+      "newMixedContinuationMask": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/actual-mixed-photo-continuation-F042.png"
+    },
+    {
+      "frame": 43,
+      "before": "/workspace/eva-runner-final/A/candidate-v4-final/F043.png",
+      "beforeFileSHA256": "196abebd6a20ab647342143d4c9365f89aa36b56870f31615723dffe758e16c0",
+      "after": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/F043.png",
+      "afterFileSHA256": "8577b82571008d13beacb6c97217b885f8a587c1b83c5b2483c750b3ebf26646",
+      "sourceAuthorityPath": "/workspace/eva-runner-final/A/source/F043.png",
+      "sourceAuthoritySHA256": "3dbb43786887b4f4c26b285c7d0dbfe2c698267825872457f790ce85845d583c",
+      "qualifiedCutExclusiveY": 1028,
+      "actualChangedPixels": 13181,
+      "protectedChanged": 0,
+      "recordedAnkleChanged": 0,
+      "dilatedRecordedAnkleChanged": 0,
+      "priorQualifiedCollarGapChanged": 0,
+      "priorClothContinuationChanged": 0,
+      "changedOldFaultPixels": 9074,
+      "changedAdjacentGenOutsideOldFaultPixels": 4107,
+      "changedAdjacentAuxOutsideOldFaultPixels": 4107,
+      "outsideDeclaredMaterialWeightChanged": 0,
+      "exactRecordedRGBRestoredPixels": 5288,
+      "identityControl": false,
+      "PTS": [
+        43,
+        60
+      ],
+      "afterRGBSHA256": "68ab9270e09e65f944f000572b8a45e6d3ac004b9632ce3734482dd3547c5ee9",
+      "beforeRGBSHA256": "0e05fd39ea200d000b7ccebf79e58caa49ac26310b3957ba1bfc43e4515bdfcb",
+      "exactFloatWeightReconstructionMaxRGBError": 0,
+      "protectedSourceChangedPixels": 0,
+      "sourceAuthorityUnchanged": true,
+      "sameFrameSourcePhotographOnly": true,
+      "maskInputFiles": {
+        "protected-source-mask": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/protected-source-mask-F043.png",
+          "fileSHA256": "9c327723b4b397c42d5f597517366e6615a06fdd3033cf3afc5333bdec0f4c84",
+          "pixels": 1943644
+        },
+        "generated-support-ownership": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/generated-support-ownership-F043.png",
+          "fileSHA256": "1f314289821cec9dab068e3b9e8bfdf7a091b0af9e5910774f74390fcef6752a",
+          "pixels": 50244
+        },
+        "source-photographic-ownership": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-photographic-ownership-F043.png",
+          "fileSHA256": "32019bff644cf659daace52effaff09366a2559235c733aecd5c80a1398208df",
+          "pixels": 17981
+        },
+        "source-cut-adjacent-ownership": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-cut-adjacent-ownership-F043.png",
+          "fileSHA256": "0f553948b6a76443b6f9086b1015e3167f2fd2884fcffdce70b9b03e432a6e2d",
+          "pixels": 251
+        },
+        "source-clipped-shoe-fault": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-clipped-shoe-fault-F043.png",
+          "fileSHA256": "9e7b8852f925d9850f40801b1587e8d435cb5468ba3e515e328cdab61c6b1674",
+          "pixels": 16651
+        },
+        "source-left-edge-clamp-fault": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-left-edge-clamp-fault-F043.png",
+          "fileSHA256": "f5fa11e84e6c2fa6ee613b1975be27560be67e83577db5ef3dc8b94846dd8337",
+          "pixels": 0
+        },
+        "source-ankle-raster-fault": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-ankle-raster-fault-F043.png",
+          "fileSHA256": "f5fa11e84e6c2fa6ee613b1975be27560be67e83577db5ef3dc8b94846dd8337",
+          "pixels": 0
+        },
+        "source-ankle-restoration": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-ankle-restoration-F043.png",
+          "fileSHA256": "0b26c2b2de15fd160f4047a82136a3d0ac8f8e124195b964e8ad4124d68de031",
+          "pixels": 2449
+        },
+        "source-background-restoration": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-background-restoration-F043.png",
+          "fileSHA256": "f5fa11e84e6c2fa6ee613b1975be27560be67e83577db5ef3dc8b94846dd8337",
+          "pixels": 0
+        },
+        "missing-source-difference": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/missing-source-difference-F043.png",
+          "fileSHA256": "a500e8ebd7a3cded16e0ce5c3bb3dfcbf19df9bc6bba8b82d76f36f2eac9f901",
+          "pixels": 8973
+        },
+        "known-fault-source-difference": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/known-fault-source-difference-F043.png",
+          "fileSHA256": "8a3080ebfb541f6c47fc65b9dbca044af75dcc96232700c0afe156aec372a6b8",
+          "pixels": 11376
+        },
+        "photographic-source-difference": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/photographic-source-difference-F043.png",
+          "fileSHA256": "06e23a1ef2f77da77336c4492531f5cc5dcb1059dc5e789219c31362ef61167d",
+          "pixels": 11973
+        },
+        "cut-adjacent-source-difference": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/cut-adjacent-source-difference-F043.png",
+          "fileSHA256": "0f553948b6a76443b6f9086b1015e3167f2fd2884fcffdce70b9b03e432a6e2d",
+          "pixels": 251
+        },
+        "source-corruption-union": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-corruption-union-F043.png",
+          "fileSHA256": "9e7b8852f925d9850f40801b1587e8d435cb5468ba3e515e328cdab61c6b1674",
+          "pixels": 16651
+        },
+        "source-auxiliary-union": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-auxiliary-union-F043.png",
+          "fileSHA256": "198c8e264534dbc58d4f76eb1c5d5315686fa0f445369b385be82d0cce22a4b3",
+          "pixels": 18232
+        },
+        "source-owned-input": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-owned-input-F043.png",
+          "fileSHA256": "2ddb03a9a0ca7fbe6ac8ca860a612a7174eb3ccb1b791f27bbaa6c862b21b00b",
+          "pixels": 1961876
+        }
+      },
+      "newExactRestorationMask": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/actual-exact-original-restoration-F043.png",
+      "newMixedContinuationMask": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/actual-mixed-photo-continuation-F043.png"
+    },
+    {
+      "frame": 44,
+      "before": "/workspace/eva-runner-final/A/candidate-v4-final/F044.png",
+      "beforeFileSHA256": "e083783d653f2ea57ea13d8777ca17514c21b195cc0fc8e4a5326f63dc0b2c85",
+      "after": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/F044.png",
+      "afterFileSHA256": "d61945e18fbc98684023a108659e8b68760616bcf5cad8253f23c78de018e125",
+      "sourceAuthorityPath": "/workspace/eva-runner-final/A/source/F044.png",
+      "sourceAuthoritySHA256": "9978ebdb84f8dddf2d89f2b9711872914faf9a23da7e08a63935848bc80fcd6a",
+      "qualifiedCutExclusiveY": 1032,
+      "actualChangedPixels": 14211,
+      "protectedChanged": 0,
+      "recordedAnkleChanged": 0,
+      "dilatedRecordedAnkleChanged": 0,
+      "priorQualifiedCollarGapChanged": 0,
+      "priorClothContinuationChanged": 0,
+      "changedOldFaultPixels": 9801,
+      "changedAdjacentGenOutsideOldFaultPixels": 4410,
+      "changedAdjacentAuxOutsideOldFaultPixels": 4410,
+      "outsideDeclaredMaterialWeightChanged": 0,
+      "exactRecordedRGBRestoredPixels": 6112,
+      "identityControl": false,
+      "PTS": [
+        44,
+        60
+      ],
+      "afterRGBSHA256": "5190ad7f6e215a350fd7c62e6ceaa33a3e7e4164d666f5ccb1e573a92122e37d",
+      "beforeRGBSHA256": "7ce6e1447bb18b567ceac2dd95d278b2f181ac7ce4ba24bbb33f65d35deab3f1",
+      "exactFloatWeightReconstructionMaxRGBError": 0,
+      "protectedSourceChangedPixels": 0,
+      "sourceAuthorityUnchanged": true,
+      "sameFrameSourcePhotographOnly": true,
+      "maskInputFiles": {
+        "protected-source-mask": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/protected-source-mask-F044.png",
+          "fileSHA256": "8ff61001b9f3cb2422d63dc5f4341daa8f883789e66fed16906cddf53e6000d2",
+          "pixels": 1949393
+        },
+        "generated-support-ownership": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/generated-support-ownership-F044.png",
+          "fileSHA256": "299451ab33cce36262735dcddcd9178010d92414f7c541de1b3230c9f66d8906",
+          "pixels": 51612
+        },
+        "source-photographic-ownership": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-photographic-ownership-F044.png",
+          "fileSHA256": "0de80140b4191b8bb4578cef454d1c6ef0a1c699ebc6f2c3187c96c7909d211c",
+          "pixels": 19024
+        },
+        "source-cut-adjacent-ownership": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-cut-adjacent-ownership-F044.png",
+          "fileSHA256": "626f71b83e30d4876a2f07a95a4cf2909dc1605409b7e050b7227e12b235cd7b",
+          "pixels": 409
+        },
+        "source-clipped-shoe-fault": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-clipped-shoe-fault-F044.png",
+          "fileSHA256": "795f75fa8ddf96e50778694fb12b88749ff2882be47a20ad787ba192a3396eaf",
+          "pixels": 16443
+        },
+        "source-left-edge-clamp-fault": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-left-edge-clamp-fault-F044.png",
+          "fileSHA256": "f5fa11e84e6c2fa6ee613b1975be27560be67e83577db5ef3dc8b94846dd8337",
+          "pixels": 0
+        },
+        "source-ankle-raster-fault": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-ankle-raster-fault-F044.png",
+          "fileSHA256": "f5fa11e84e6c2fa6ee613b1975be27560be67e83577db5ef3dc8b94846dd8337",
+          "pixels": 0
+        },
+        "source-ankle-restoration": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-ankle-restoration-F044.png",
+          "fileSHA256": "09d10a5a5b7baf4219b1bc2228b06f9006d1dff7384b08c71c6b2b62136b43c3",
+          "pixels": 2671
+        },
+        "source-background-restoration": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-background-restoration-F044.png",
+          "fileSHA256": "f5fa11e84e6c2fa6ee613b1975be27560be67e83577db5ef3dc8b94846dd8337",
+          "pixels": 0
+        },
+        "missing-source-difference": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/missing-source-difference-F044.png",
+          "fileSHA256": "32af116eb40d643cb595f7d7e6f9a3a4694db41cedf4ecb3ea571ebc4e57b263",
+          "pixels": 7086
+        },
+        "known-fault-source-difference": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/known-fault-source-difference-F044.png",
+          "fileSHA256": "ce4a6dedc7f30bb018fb28dc55a330cc735693908b68fd69552a8dc3b3efa6f0",
+          "pixels": 11753
+        },
+        "photographic-source-difference": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/photographic-source-difference-F044.png",
+          "fileSHA256": "8d2ce875aaa0d71a79488bbbd28fa9b07517e23413471a83fc98cd0bb4af2743",
+          "pixels": 12895
+        },
+        "cut-adjacent-source-difference": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/cut-adjacent-source-difference-F044.png",
+          "fileSHA256": "626f71b83e30d4876a2f07a95a4cf2909dc1605409b7e050b7227e12b235cd7b",
+          "pixels": 409
+        },
+        "source-corruption-union": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-corruption-union-F044.png",
+          "fileSHA256": "795f75fa8ddf96e50778694fb12b88749ff2882be47a20ad787ba192a3396eaf",
+          "pixels": 16443
+        },
+        "source-auxiliary-union": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-auxiliary-union-F044.png",
+          "fileSHA256": "53d37c3d89fe333317e364af66aade38a1a16f8706bec9a33dcfdf40c94a97f4",
+          "pixels": 19433
+        },
+        "source-owned-input": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-owned-input-F044.png",
+          "fileSHA256": "e93544ac797d6c8824a3cee12aa1ecf49a9ac25320f2fa898760a0fa8b572c12",
+          "pixels": 1968826
+        }
+      },
+      "newExactRestorationMask": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/actual-exact-original-restoration-F044.png",
+      "newMixedContinuationMask": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/actual-mixed-photo-continuation-F044.png"
+    },
+    {
+      "frame": 45,
+      "before": "/workspace/eva-runner-final/A/candidate-v4-final/F045.png",
+      "beforeFileSHA256": "76ca86f16a0703c256ff18b1edd59f5e7469381fc84cfeb6bc9822e6acc0c975",
+      "after": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/F045.png",
+      "afterFileSHA256": "db15f52e4cfb7d8f89fa94de14e74eca20ae2d9ce83eb001bbb860e0bbc67355",
+      "sourceAuthorityPath": "/workspace/eva-runner-final/A/source/F045.png",
+      "sourceAuthoritySHA256": "6b7e519b3a8bee38b08b8134eaba44bbc45806b99a1d4e0b2d564591530d7f9d",
+      "qualifiedCutExclusiveY": 1037,
+      "actualChangedPixels": 16028,
+      "protectedChanged": 0,
+      "recordedAnkleChanged": 0,
+      "dilatedRecordedAnkleChanged": 0,
+      "priorQualifiedCollarGapChanged": 0,
+      "priorClothContinuationChanged": 0,
+      "changedOldFaultPixels": 10673,
+      "changedAdjacentGenOutsideOldFaultPixels": 5355,
+      "changedAdjacentAuxOutsideOldFaultPixels": 5355,
+      "outsideDeclaredMaterialWeightChanged": 0,
+      "exactRecordedRGBRestoredPixels": 7771,
+      "identityControl": false,
+      "PTS": [
+        45,
+        60
+      ],
+      "afterRGBSHA256": "137cb22eae4d9771a9ffc59859ecbd15e1efff9db982d5ffc5fb1823d78adb47",
+      "beforeRGBSHA256": "bb63941273399ea0f9d4d2f8fc3d764c0159618045fbb9785126ff0a39589226",
+      "exactFloatWeightReconstructionMaxRGBError": 0,
+      "protectedSourceChangedPixels": 0,
+      "sourceAuthorityUnchanged": true,
+      "sameFrameSourcePhotographOnly": true,
+      "maskInputFiles": {
+        "protected-source-mask": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/protected-source-mask-F045.png",
+          "fileSHA256": "6283d578ab1df8cf962614dda23b24f4d9cd1667b97cfedeaeec4aaacbcfdf6b",
+          "pixels": 1957457
+        },
+        "generated-support-ownership": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/generated-support-ownership-F045.png",
+          "fileSHA256": "e0a68b6c0b9877ff841f27b3c6711fbc61e16ded899019bd7e604c48935d0ac0",
+          "pixels": 52767
+        },
+        "source-photographic-ownership": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-photographic-ownership-F045.png",
+          "fileSHA256": "5ef096508a92647edeecfc73da9bcca532b670ef01f9301e388ff4791d37bbbb",
+          "pixels": 19716
+        },
+        "source-cut-adjacent-ownership": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-cut-adjacent-ownership-F045.png",
+          "fileSHA256": "c8b9be0ab5f7f09c96654a8b98047f14307a3ab92e820f59a6805ad0a138c7ed",
+          "pixels": 339
+        },
+        "source-clipped-shoe-fault": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-clipped-shoe-fault-F045.png",
+          "fileSHA256": "51396973fd59bd634c03291345497c8e495c88b2d1a0ad0ff6787842bdc846af",
+          "pixels": 16069
+        },
+        "source-left-edge-clamp-fault": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-left-edge-clamp-fault-F045.png",
+          "fileSHA256": "f5fa11e84e6c2fa6ee613b1975be27560be67e83577db5ef3dc8b94846dd8337",
+          "pixels": 0
+        },
+        "source-ankle-raster-fault": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-ankle-raster-fault-F045.png",
+          "fileSHA256": "f5fa11e84e6c2fa6ee613b1975be27560be67e83577db5ef3dc8b94846dd8337",
+          "pixels": 0
+        },
+        "source-ankle-restoration": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-ankle-restoration-F045.png",
+          "fileSHA256": "c40da392abd2ed3acf0f4cda2c3a400de97cbd301dd4ae0da0aa7207655fbb89",
+          "pixels": 2762
+        },
+        "source-background-restoration": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-background-restoration-F045.png",
+          "fileSHA256": "f5fa11e84e6c2fa6ee613b1975be27560be67e83577db5ef3dc8b94846dd8337",
+          "pixels": 0
+        },
+        "missing-source-difference": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/missing-source-difference-F045.png",
+          "fileSHA256": "cad910712f7936dc32d3ac08301a9c168b3471fd09030d9df115e67abe9603de",
+          "pixels": 5168
+        },
+        "known-fault-source-difference": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/known-fault-source-difference-F045.png",
+          "fileSHA256": "c4de5e3fb1d2aebcc8b73337fb67eadf7c565fd0d912d2f1a71cabb41c525709",
+          "pixels": 12356
+        },
+        "photographic-source-difference": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/photographic-source-difference-F045.png",
+          "fileSHA256": "39a27d14c8801f6c4165988b095762fec3254528dc34242db0594fbb5ca94d39",
+          "pixels": 13891
+        },
+        "cut-adjacent-source-difference": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/cut-adjacent-source-difference-F045.png",
+          "fileSHA256": "a8457fa4c1b482b23c19e1101965f8558b92a3d1108df37cc03ea59fb852e88b",
+          "pixels": 338
+        },
+        "source-corruption-union": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-corruption-union-F045.png",
+          "fileSHA256": "51396973fd59bd634c03291345497c8e495c88b2d1a0ad0ff6787842bdc846af",
+          "pixels": 16069
+        },
+        "source-auxiliary-union": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-auxiliary-union-F045.png",
+          "fileSHA256": "b387ce1560207742d4aefb5ad1745da564c9bcf0cb324b4b230c639dab09d8d2",
+          "pixels": 20055
+        },
+        "source-owned-input": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-owned-input-F045.png",
+          "fileSHA256": "ba60839d5f5bcc2a9af6b83742e152486bb04c17e717ea4c025949ad0a04e665",
+          "pixels": 1977512
+        }
+      },
+      "newExactRestorationMask": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/actual-exact-original-restoration-F045.png",
+      "newMixedContinuationMask": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/actual-mixed-photo-continuation-F045.png"
+    },
+    {
+      "frame": 46,
+      "before": "/workspace/eva-runner-final/A/candidate-v4-final/F046.png",
+      "beforeFileSHA256": "d1ed63a836940056ed59fe57f59ac2355888566e1298b3518729f292726ae7af",
+      "after": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/F046.png",
+      "afterFileSHA256": "7f3498c54e14cad2418844f3b4ef75f08aeea8bdaeec10c7f9fcfe89769bd21d",
+      "sourceAuthorityPath": "/workspace/eva-runner-final/A/source/F046.png",
+      "sourceAuthoritySHA256": "5866cfff3f58b50dde575f7f92eaddae0e6aa38e14dec07700970a193cd98664",
+      "qualifiedCutExclusiveY": 1041,
+      "actualChangedPixels": 17200,
+      "protectedChanged": 0,
+      "recordedAnkleChanged": 0,
+      "dilatedRecordedAnkleChanged": 0,
+      "priorQualifiedCollarGapChanged": 0,
+      "priorClothContinuationChanged": 0,
+      "changedOldFaultPixels": 11864,
+      "changedAdjacentGenOutsideOldFaultPixels": 5336,
+      "changedAdjacentAuxOutsideOldFaultPixels": 5336,
+      "outsideDeclaredMaterialWeightChanged": 0,
+      "exactRecordedRGBRestoredPixels": 8991,
+      "identityControl": false,
+      "PTS": [
+        46,
+        60
+      ],
+      "afterRGBSHA256": "25ae32654572c2c84901534154429fa479860ba358b9164a74418e45dec768f9",
+      "beforeRGBSHA256": "c8fd68f2e0e5922487b4cd517878e85d52705a4642dc0749cb546e9ea92fd8e4",
+      "exactFloatWeightReconstructionMaxRGBError": 0,
+      "protectedSourceChangedPixels": 0,
+      "sourceAuthorityUnchanged": true,
+      "sameFrameSourcePhotographOnly": true,
+      "maskInputFiles": {
+        "protected-source-mask": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/protected-source-mask-F046.png",
+          "fileSHA256": "0468e355ff6aa86ce3d9b6e53e43adbfedbabb6d21b4800235191e9635a89fc5",
+          "pixels": 1962096
+        },
+        "generated-support-ownership": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/generated-support-ownership-F046.png",
+          "fileSHA256": "9a7d081cf939ad36e5c19a027e33025bf6ab8031738a989a901cf91aa0a57cae",
+          "pixels": 54957
+        },
+        "source-photographic-ownership": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-photographic-ownership-F046.png",
+          "fileSHA256": "fc074c1ea31e5ecf0716d16b9bd38b6fa43173665de28adec5cbceb0d6f20638",
+          "pixels": 21237
+        },
+        "source-cut-adjacent-ownership": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-cut-adjacent-ownership-F046.png",
+          "fileSHA256": "a53ccad24a7e3fe46b61106ca72dbad391b2506924c8808a46311fcaed0fbb3e",
+          "pixels": 275
+        },
+        "source-clipped-shoe-fault": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-clipped-shoe-fault-F046.png",
+          "fileSHA256": "6a58d56399b6245613d06e984b4a6388d58a039344667aea09d961c5bdf53f2f",
+          "pixels": 16922
+        },
+        "source-left-edge-clamp-fault": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-left-edge-clamp-fault-F046.png",
+          "fileSHA256": "f5fa11e84e6c2fa6ee613b1975be27560be67e83577db5ef3dc8b94846dd8337",
+          "pixels": 0
+        },
+        "source-ankle-raster-fault": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-ankle-raster-fault-F046.png",
+          "fileSHA256": "f5fa11e84e6c2fa6ee613b1975be27560be67e83577db5ef3dc8b94846dd8337",
+          "pixels": 0
+        },
+        "source-ankle-restoration": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-ankle-restoration-F046.png",
+          "fileSHA256": "098466555750a23f356978d47fa8a688e6636b07e59ca4e52a7d65df4766dbb0",
+          "pixels": 2988
+        },
+        "source-background-restoration": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-background-restoration-F046.png",
+          "fileSHA256": "f5fa11e84e6c2fa6ee613b1975be27560be67e83577db5ef3dc8b94846dd8337",
+          "pixels": 0
+        },
+        "missing-source-difference": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/missing-source-difference-F046.png",
+          "fileSHA256": "c01dcbc8873c9fe63b9763d0e2961727c74b079245edbda6faaa02c1f50c6ffc",
+          "pixels": 3706
+        },
+        "known-fault-source-difference": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/known-fault-source-difference-F046.png",
+          "fileSHA256": "3367aff3403ba4d9dda43626119a13bd21b82248856bde5bf05ea2fa58f5a342",
+          "pixels": 13323
+        },
+        "photographic-source-difference": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/photographic-source-difference-F046.png",
+          "fileSHA256": "6236ee6c1265ff59eb5ffe55c54e96181c0b714cc7712f020ec0a9fc5f3f8ad2",
+          "pixels": 14186
+        },
+        "cut-adjacent-source-difference": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/cut-adjacent-source-difference-F046.png",
+          "fileSHA256": "a53ccad24a7e3fe46b61106ca72dbad391b2506924c8808a46311fcaed0fbb3e",
+          "pixels": 275
+        },
+        "source-corruption-union": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-corruption-union-F046.png",
+          "fileSHA256": "6a58d56399b6245613d06e984b4a6388d58a039344667aea09d961c5bdf53f2f",
+          "pixels": 16922
+        },
+        "source-auxiliary-union": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-auxiliary-union-F046.png",
+          "fileSHA256": "9749ac2f339f60d02c8259d1e9cb350b4e9e2ad6258a114a1dbfd8567b777d24",
+          "pixels": 21512
+        },
+        "source-owned-input": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-owned-input-F046.png",
+          "fileSHA256": "d11198d63da3b86361f02087738723c38f647dda05ced3e072a0851db9148d5a",
+          "pixels": 1983608
+        }
+      },
+      "newExactRestorationMask": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/actual-exact-original-restoration-F046.png",
+      "newMixedContinuationMask": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/actual-mixed-photo-continuation-F046.png"
+    },
+    {
+      "frame": 47,
+      "before": "/workspace/eva-runner-final/A/candidate-v4-final/F047.png",
+      "beforeFileSHA256": "1907db177fc893150ce15e45619244a7254f1f861decc6639be476b61181d2d0",
+      "after": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/F047.png",
+      "afterFileSHA256": "33b9d77d7c95cc344ffa780bf39a9f9d89e0e4c6a5cbf7e327b1be605ade781c",
+      "sourceAuthorityPath": "/workspace/eva-runner-final/A/source/F047.png",
+      "sourceAuthoritySHA256": "0eaa6b48ffaacdc84cc75cb5ba33fe415716d7f3e3c20ccad61861b97cff5490",
+      "qualifiedCutExclusiveY": 1045,
+      "actualChangedPixels": 18227,
+      "protectedChanged": 0,
+      "recordedAnkleChanged": 0,
+      "dilatedRecordedAnkleChanged": 0,
+      "priorQualifiedCollarGapChanged": 0,
+      "priorClothContinuationChanged": 0,
+      "changedOldFaultPixels": 12892,
+      "changedAdjacentGenOutsideOldFaultPixels": 5335,
+      "changedAdjacentAuxOutsideOldFaultPixels": 5335,
+      "outsideDeclaredMaterialWeightChanged": 0,
+      "exactRecordedRGBRestoredPixels": 10268,
+      "identityControl": false,
+      "PTS": [
+        47,
+        60
+      ],
+      "afterRGBSHA256": "22a53f5ca43343c4727ea194c286957e3f446486dc74cc293d57731c05c28066",
+      "beforeRGBSHA256": "203a7be688f2116aea9df68ad7d328c55f7709154e67929880e52e2cce5d2781",
+      "exactFloatWeightReconstructionMaxRGBError": 0,
+      "protectedSourceChangedPixels": 0,
+      "sourceAuthorityUnchanged": true,
+      "sameFrameSourcePhotographOnly": true,
+      "maskInputFiles": {
+        "protected-source-mask": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/protected-source-mask-F047.png",
+          "fileSHA256": "8b45e09d10b5a5cf02e29f2c9d1d30053a25c4d2740f7c2450e0656368ebb87a",
+          "pixels": 1966901
+        },
+        "generated-support-ownership": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/generated-support-ownership-F047.png",
+          "fileSHA256": "8c745e1b49c04444b6b158eaa389f347312c4240daaf02cb9929f91a24d64969",
+          "pixels": 56666
+        },
+        "source-photographic-ownership": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-photographic-ownership-F047.png",
+          "fileSHA256": "82a72e9b7a2c01ed2bdb8f22311950d7e7036bd9914632dba11544a8659213cc",
+          "pixels": 23042
+        },
+        "source-cut-adjacent-ownership": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-cut-adjacent-ownership-F047.png",
+          "fileSHA256": "9075a8c4462ce42aa29d44d6663c04ef13a5dadf4e27f1e18720c894c42a5c40",
+          "pixels": 248
+        },
+        "source-clipped-shoe-fault": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-clipped-shoe-fault-F047.png",
+          "fileSHA256": "5d3b2577a8c69fa7a9aeeace9f09f02b7a19ef9bb946cc00223fc0f6a8ea9249",
+          "pixels": 17361
+        },
+        "source-left-edge-clamp-fault": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-left-edge-clamp-fault-F047.png",
+          "fileSHA256": "f5fa11e84e6c2fa6ee613b1975be27560be67e83577db5ef3dc8b94846dd8337",
+          "pixels": 0
+        },
+        "source-ankle-raster-fault": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-ankle-raster-fault-F047.png",
+          "fileSHA256": "f5fa11e84e6c2fa6ee613b1975be27560be67e83577db5ef3dc8b94846dd8337",
+          "pixels": 0
+        },
+        "source-ankle-restoration": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-ankle-restoration-F047.png",
+          "fileSHA256": "0d4138384e247cbf671638309821b4651b8e939bfd62199e50fe657b9932237b",
+          "pixels": 3190
+        },
+        "source-background-restoration": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-background-restoration-F047.png",
+          "fileSHA256": "f5fa11e84e6c2fa6ee613b1975be27560be67e83577db5ef3dc8b94846dd8337",
+          "pixels": 0
+        },
+        "missing-source-difference": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/missing-source-difference-F047.png",
+          "fileSHA256": "aefaa2aac94d604006aabc0b54dd2295eb8a69b9d3d7c6cf350281fbaf593b35",
+          "pixels": 2784
+        },
+        "known-fault-source-difference": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/known-fault-source-difference-F047.png",
+          "fileSHA256": "fb8768f735a58e79b3d2e471f46741cdd75d3c29dfcf6cb55f308d7b87a8ee69",
+          "pixels": 13992
+        },
+        "photographic-source-difference": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/photographic-source-difference-F047.png",
+          "fileSHA256": "1085adc7de7fbc76c6a96e34c94848c47a75250466f9261b093745cda244e83f",
+          "pixels": 14356
+        },
+        "cut-adjacent-source-difference": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/cut-adjacent-source-difference-F047.png",
+          "fileSHA256": "9075a8c4462ce42aa29d44d6663c04ef13a5dadf4e27f1e18720c894c42a5c40",
+          "pixels": 248
+        },
+        "source-corruption-union": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-corruption-union-F047.png",
+          "fileSHA256": "5d3b2577a8c69fa7a9aeeace9f09f02b7a19ef9bb946cc00223fc0f6a8ea9249",
+          "pixels": 17361
+        },
+        "source-auxiliary-union": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-auxiliary-union-F047.png",
+          "fileSHA256": "e965e13e0c6967ee0ed693f517f537c6195c4e14eda9828ac95bc0a9b45f6599",
+          "pixels": 23290
+        },
+        "source-owned-input": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-owned-input-F047.png",
+          "fileSHA256": "1c4390349e4bbfb371079f8bc62f611574af76ef60c0541e56cff92b3e0c9cac",
+          "pixels": 1990191
+        }
+      },
+      "newExactRestorationMask": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/actual-exact-original-restoration-F047.png",
+      "newMixedContinuationMask": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/actual-mixed-photo-continuation-F047.png"
+    },
+    {
+      "frame": 48,
+      "before": "/workspace/eva-runner-final/A/candidate-v4-final/F048.png",
+      "beforeFileSHA256": "65d41b0348bad0e7e0b5286f8d2f39620174535737f35dc72dcb5360c8129aee",
+      "after": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/F048.png",
+      "afterFileSHA256": "65d41b0348bad0e7e0b5286f8d2f39620174535737f35dc72dcb5360c8129aee",
+      "sourceAuthorityPath": "/workspace/eva-runner-final/A/source/F048.png",
+      "sourceAuthoritySHA256": "74eb3a8e7bb14c1c9196d91e0a32c07fbca8c967fdd6e76643396a5625fdeea9",
+      "qualifiedCutExclusiveY": 1049,
+      "actualChangedPixels": 0,
+      "protectedChanged": 0,
+      "recordedAnkleChanged": 0,
+      "dilatedRecordedAnkleChanged": 0,
+      "priorQualifiedCollarGapChanged": 0,
+      "priorClothContinuationChanged": 0,
+      "changedOldFaultPixels": 0,
+      "changedAdjacentGenOutsideOldFaultPixels": 0,
+      "changedAdjacentAuxOutsideOldFaultPixels": 0,
+      "outsideDeclaredMaterialWeightChanged": 0,
+      "exactRecordedRGBRestoredPixels": 0,
+      "identityControl": true,
+      "PTS": [
+        48,
+        60
+      ],
+      "afterRGBSHA256": "c16bc42737c37d0712ae00f3479ae58e3eb4f4f745ab42a595c0a651988905be",
+      "beforeRGBSHA256": "c16bc42737c37d0712ae00f3479ae58e3eb4f4f745ab42a595c0a651988905be",
+      "exactFloatWeightReconstructionMaxRGBError": 0,
+      "protectedSourceChangedPixels": 0,
+      "sourceAuthorityUnchanged": true,
+      "sameFrameSourcePhotographOnly": true,
+      "maskInputFiles": {
+        "protected-source-mask": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/protected-source-mask-F048.png",
+          "fileSHA256": "4b141d284213b7b3482b6cd18106e3e522055d38673753071c30448dc42c0368",
+          "pixels": 1979893
+        },
+        "generated-support-ownership": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/generated-support-ownership-F048.png",
+          "fileSHA256": "87fa8471952ed7faa11a4a2a3ad6189046169a7ae8caffb2f0cadb7becb684d0",
+          "pixels": 57226
+        },
+        "source-photographic-ownership": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-photographic-ownership-F048.png",
+          "fileSHA256": "62e9999fc17bc9ddff38d385023c59e67072fffdfcc65faf556a9cb15ada1990",
+          "pixels": 34187
+        },
+        "source-cut-adjacent-ownership": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-cut-adjacent-ownership-F048.png",
+          "fileSHA256": "4d6419a768136c22f16ada19ebe7c51d34d8e01bff44d89c09766a0f8194d291",
+          "pixels": 753
+        },
+        "source-clipped-shoe-fault": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-clipped-shoe-fault-F048.png",
+          "fileSHA256": "f5fa11e84e6c2fa6ee613b1975be27560be67e83577db5ef3dc8b94846dd8337",
+          "pixels": 0
+        },
+        "source-left-edge-clamp-fault": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-left-edge-clamp-fault-F048.png",
+          "fileSHA256": "f5fa11e84e6c2fa6ee613b1975be27560be67e83577db5ef3dc8b94846dd8337",
+          "pixels": 0
+        },
+        "source-ankle-raster-fault": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-ankle-raster-fault-F048.png",
+          "fileSHA256": "f5fa11e84e6c2fa6ee613b1975be27560be67e83577db5ef3dc8b94846dd8337",
+          "pixels": 0
+        },
+        "source-ankle-restoration": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-ankle-restoration-F048.png",
+          "fileSHA256": "6e2482f316164e10d4a55eca4d0814c61cbd935e2251f7c59be3a2e5c4ddad0e",
+          "pixels": 3478
+        },
+        "source-background-restoration": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-background-restoration-F048.png",
+          "fileSHA256": "f5fa11e84e6c2fa6ee613b1975be27560be67e83577db5ef3dc8b94846dd8337",
+          "pixels": 0
+        },
+        "missing-source-difference": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/missing-source-difference-F048.png",
+          "fileSHA256": "9fcc255ad5474d17774cb6c4605924b717cf7cb17acfa406681a77a41024961c",
+          "pixels": 2148
+        },
+        "known-fault-source-difference": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/known-fault-source-difference-F048.png",
+          "fileSHA256": "f5fa11e84e6c2fa6ee613b1975be27560be67e83577db5ef3dc8b94846dd8337",
+          "pixels": 0
+        },
+        "photographic-source-difference": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/photographic-source-difference-F048.png",
+          "fileSHA256": "bd96d8e48b170ff9ed1f457d18c6cd3fd7e707641428b9ee5589ad7c70484493",
+          "pixels": 23263
+        },
+        "cut-adjacent-source-difference": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/cut-adjacent-source-difference-F048.png",
+          "fileSHA256": "4d6419a768136c22f16ada19ebe7c51d34d8e01bff44d89c09766a0f8194d291",
+          "pixels": 753
+        },
+        "source-corruption-union": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-corruption-union-F048.png",
+          "fileSHA256": "f5fa11e84e6c2fa6ee613b1975be27560be67e83577db5ef3dc8b94846dd8337",
+          "pixels": 0
+        },
+        "source-auxiliary-union": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-auxiliary-union-F048.png",
+          "fileSHA256": "b866b940a4062da84a4da400f899cdee69cc7425a70fef598f00efbb57a41812",
+          "pixels": 34940
+        },
+        "source-owned-input": {
+          "path": "/workspace/eva-runner-final/A/candidate-v4-final/source-owned-input-F048.png",
+          "fileSHA256": "bac1dac0f5dd4db75def1c81b6e624f63037577db290a22047ec7586a9c1672e",
+          "pixels": 2014833
+        }
+      },
+      "newExactRestorationMask": null,
+      "newMixedContinuationMask": null
+    }
+  ],
+  "actualAdjacentPairs": [
+    {
+      "left": 36,
+      "right": 37,
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/pair-F036-F037-native.png",
+      "fileSHA256": "5269396d5d4ce7ac9388afded018810d837e0975372ba3cf13e5a9b55a6f5f70",
+      "ROI": [
+        1080,
+        780,
+        1760,
+        1140
+      ],
+      "leftRGBSHA256": "4058e3bed7f35a6d057034345dcfe0c85142b5f225d9970d701a2be7155e5699",
+      "rightRGBSHA256": "94a01c4c230ccf00f132d1137f44697d38de1075eaa5a996a94fa26ca13a8a79",
+      "unwarpedSameMasterCoordinates": true
+    },
+    {
+      "left": 37,
+      "right": 38,
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/pair-F037-F038-native.png",
+      "fileSHA256": "0f898eea838ea11b7661a19996c318d9e07e096a1e747371c83dc6a55e3dd1e4",
+      "ROI": [
+        1080,
+        780,
+        1760,
+        1140
+      ],
+      "leftRGBSHA256": "94a01c4c230ccf00f132d1137f44697d38de1075eaa5a996a94fa26ca13a8a79",
+      "rightRGBSHA256": "2aaa170934cee6ab82fb9984b1abaa6b2d129ff5f91e03abeff984af250cdc95",
+      "unwarpedSameMasterCoordinates": true
+    },
+    {
+      "left": 38,
+      "right": 39,
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/pair-F038-F039-native.png",
+      "fileSHA256": "c3a9c64c47705a35148bf62973512756be48319615e875508d566a12bcd34cde",
+      "ROI": [
+        1080,
+        780,
+        1760,
+        1140
+      ],
+      "leftRGBSHA256": "2aaa170934cee6ab82fb9984b1abaa6b2d129ff5f91e03abeff984af250cdc95",
+      "rightRGBSHA256": "dd35736b7f5f9622d674396bc9d8f077b48b734190b4fc26158f241faa20dc41",
+      "unwarpedSameMasterCoordinates": true
+    },
+    {
+      "left": 39,
+      "right": 40,
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/pair-F039-F040-native.png",
+      "fileSHA256": "a7c9a82389f6a43db873d6d168d6a62971c22a6f9ba309242ab007e3145af94a",
+      "ROI": [
+        1080,
+        780,
+        1760,
+        1140
+      ],
+      "leftRGBSHA256": "dd35736b7f5f9622d674396bc9d8f077b48b734190b4fc26158f241faa20dc41",
+      "rightRGBSHA256": "d95c524d61e6c0f4dda4893bcf9657f4d8e4c8a50d4ffbb94fc19561aad15fab",
+      "unwarpedSameMasterCoordinates": true
+    },
+    {
+      "left": 40,
+      "right": 41,
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/pair-F040-F041-native.png",
+      "fileSHA256": "0631c11f1bac543450a5b1df426f39f5c0839ee73ce5b66016ee16269fb966dd",
+      "ROI": [
+        1080,
+        780,
+        1760,
+        1140
+      ],
+      "leftRGBSHA256": "d95c524d61e6c0f4dda4893bcf9657f4d8e4c8a50d4ffbb94fc19561aad15fab",
+      "rightRGBSHA256": "b5ba7cbf50939a8a4608dca309bd46129f915057a7f9dab3deb0d0885ee5f747",
+      "unwarpedSameMasterCoordinates": true
+    },
+    {
+      "left": 41,
+      "right": 42,
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/pair-F041-F042-native.png",
+      "fileSHA256": "ea89e6cd40d15ba57ae1fd9da7567b5378cbf93d3f70470eda607a242fd828c9",
+      "ROI": [
+        1080,
+        780,
+        1760,
+        1140
+      ],
+      "leftRGBSHA256": "b5ba7cbf50939a8a4608dca309bd46129f915057a7f9dab3deb0d0885ee5f747",
+      "rightRGBSHA256": "f2adb2b4c8d86091c5ac2d41e62decea092f8486d2aaf5c4e18d5e07cc74c811",
+      "unwarpedSameMasterCoordinates": true
+    },
+    {
+      "left": 42,
+      "right": 43,
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/pair-F042-F043-native.png",
+      "fileSHA256": "fbaf5e63ef6121a10e95f6295862242bb29bb4f9f2d90e6edaffd5638910564c",
+      "ROI": [
+        1080,
+        780,
+        1760,
+        1140
+      ],
+      "leftRGBSHA256": "f2adb2b4c8d86091c5ac2d41e62decea092f8486d2aaf5c4e18d5e07cc74c811",
+      "rightRGBSHA256": "68ab9270e09e65f944f000572b8a45e6d3ac004b9632ce3734482dd3547c5ee9",
+      "unwarpedSameMasterCoordinates": true
+    },
+    {
+      "left": 43,
+      "right": 44,
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/pair-F043-F044-native.png",
+      "fileSHA256": "70cb9ed2f13b699e49e6e139a49b0cc0a30c53da697070929449ac56da0f593d",
+      "ROI": [
+        1080,
+        780,
+        1760,
+        1140
+      ],
+      "leftRGBSHA256": "68ab9270e09e65f944f000572b8a45e6d3ac004b9632ce3734482dd3547c5ee9",
+      "rightRGBSHA256": "5190ad7f6e215a350fd7c62e6ceaa33a3e7e4164d666f5ccb1e573a92122e37d",
+      "unwarpedSameMasterCoordinates": true
+    },
+    {
+      "left": 44,
+      "right": 45,
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/pair-F044-F045-native.png",
+      "fileSHA256": "19043a22725756f7432a1502c91d607085b7e05527f5737b4777db06148a497d",
+      "ROI": [
+        1080,
+        780,
+        1760,
+        1140
+      ],
+      "leftRGBSHA256": "5190ad7f6e215a350fd7c62e6ceaa33a3e7e4164d666f5ccb1e573a92122e37d",
+      "rightRGBSHA256": "137cb22eae4d9771a9ffc59859ecbd15e1efff9db982d5ffc5fb1823d78adb47",
+      "unwarpedSameMasterCoordinates": true
+    },
+    {
+      "left": 45,
+      "right": 46,
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/pair-F045-F046-native.png",
+      "fileSHA256": "fea40c2f8953a75f7e29a992ac5c3f4a23e6f8bba39b2fece3ac06475a60fb1f",
+      "ROI": [
+        1080,
+        780,
+        1760,
+        1140
+      ],
+      "leftRGBSHA256": "137cb22eae4d9771a9ffc59859ecbd15e1efff9db982d5ffc5fb1823d78adb47",
+      "rightRGBSHA256": "25ae32654572c2c84901534154429fa479860ba358b9164a74418e45dec768f9",
+      "unwarpedSameMasterCoordinates": true
+    },
+    {
+      "left": 46,
+      "right": 47,
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/pair-F046-F047-native.png",
+      "fileSHA256": "b339fa774f423062001ab2ac91d169831c3b2b0d4a467c2e8560e3f9fc21a68c",
+      "ROI": [
+        1080,
+        780,
+        1760,
+        1140
+      ],
+      "leftRGBSHA256": "25ae32654572c2c84901534154429fa479860ba358b9164a74418e45dec768f9",
+      "rightRGBSHA256": "22a53f5ca43343c4727ea194c286957e3f446486dc74cc293d57731c05c28066",
+      "unwarpedSameMasterCoordinates": true
+    },
+    {
+      "left": 47,
+      "right": 48,
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/pair-F047-F048-native.png",
+      "fileSHA256": "d1775f1da7ea91aadbfb59802880e6ed10ff489533a733cdb5c12b618c568795",
+      "ROI": [
+        1080,
+        780,
+        1760,
+        1140
+      ],
+      "leftRGBSHA256": "22a53f5ca43343c4727ea194c286957e3f446486dc74cc293d57731c05c28066",
+      "rightRGBSHA256": "c16bc42737c37d0712ae00f3479ae58e3eb4f4f745ab42a595c0a651988905be",
+      "unwarpedSameMasterCoordinates": true
+    }
+  ],
+  "allOtherFrames": "Sparse packet: no other master/public/app file is modified. Delivery merge must copy289 unchanged base frames byte-for-byte and verify their manifest SHA256.",
+  "sourceAuthority": "Only the actual corresponding original1920x1080 photograph at master origin960,0 is used. No new donor, model, phase, warp or camera change.",
+  "qualifiedCorrection": "Recorded ridge/halo and material-side photo join across the demonstrated faulty shoe matte plus adjacent GEN/photoaux. The previously validated concave ankle-opening curve, dilated recorded ankle and prior collar repairs explicitly guard the patch.",
+  "semanticInstructions": "Do not blanket-reclassify old masks. Exact-restoration masks identify actual changed pixels equal to the original photograph; mixed-continuation masks and exact float weights expose every mixed photographic pixel. Existing protected masks remain unchanged with zero modified protected RGB. Preserve the actual new masks and source provenance at normalization.",
+  "zeroViolations": {
+    "protectedSourceChanged": 0,
+    "recordedAnkleGuardChanged": 0,
+    "priorCollarRepairChanged": 0,
+    "outsideDeclaredWeightChanged": 0,
+    "sourceFloatReconstructionMaxRGBError": 0
+  },
+  "privatePrototypeHistory": "Six private matte strategies inspected; prototypes1\u20135 withdrawn. This is the first frozen independent-judge packet, from prototype6. No old release/media was edited.",
+  "releaseScope": "NO MERGE, ENCODE OR PUBLICATION until both independent judges explicitly pass this exact manifest.",
+  "files": [
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/F036-broad-source-before-after.png",
+      "fileSHA256": "f51b92c9b62a416358f097d3f81c655f5ee0c4ba390868014ac315b453a53af6",
+      "bytes": 75513
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/F036-native-context.png",
+      "fileSHA256": "8a335055d96e30b8936047e31f80d3ca9c680e521d8eb1d95357bc6e717f652a",
+      "bytes": 64866
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/F036.png",
+      "fileSHA256": "b022d64b99949a8e60813860d2c80e3674bd951542bf467503c557ab59b299d6",
+      "bytes": 486081
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/F037-broad-source-before-after.png",
+      "fileSHA256": "68f4cf81cee688fe3242f2e089c5421789e742a693b43b8a340f016531ced61b",
+      "bytes": 84947
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/F037-native-context.png",
+      "fileSHA256": "64c1ede1d29ea871c26ca2ef2d69f72fd7743ae39650cada7a85759b1e99fe4e",
+      "bytes": 74537
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/F037.png",
+      "fileSHA256": "f14a9ed0e9bc21f3b473c5d6a763f94a0c20a579b5cfedba01ce78e3678ce1a5",
+      "bytes": 494017
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/F038-broad-source-before-after.png",
+      "fileSHA256": "db564e1dc5d51e3d0761bf02aae928dcd6a68fab5df2ca625aff13a950a81b0a",
+      "bytes": 88781
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/F038-native-context.png",
+      "fileSHA256": "cf025fc13519c2abc5cef0e10f1d8ea895252b485ce7d2676b09ec43b33eb2ab",
+      "bytes": 77623
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/F038.png",
+      "fileSHA256": "ca25b553727ee04b1064f6b8056ad3c4692bb781124241cf97c6f9cb1c565e46",
+      "bytes": 502430
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/F039-broad-source-before-after.png",
+      "fileSHA256": "fe90ae48520325687df163e8e8c6072e3dd789a0bcd21e480efed66de864777c",
+      "bytes": 92246
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/F039-native-context.png",
+      "fileSHA256": "91e37859efdc886eab556fd72bf38c9ae569ada000a9fb4ebf99905a62561696",
+      "bytes": 80518
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/F039.png",
+      "fileSHA256": "3be62461cd6663e32510a1654e7e42adf116221daa28c002c0e3db54bfd14b4a",
+      "bytes": 511479
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/F040-broad-source-before-after.png",
+      "fileSHA256": "efad568d9a0686c8a5391f2ddc7ed86a0d48aeaf199ef7a602ac22e35392ff29",
+      "bytes": 96284
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/F040-native-context.png",
+      "fileSHA256": "0bd494350920db3314c364a9be21f0eae819f427b62b802dc8a0258d9bdb53a8",
+      "bytes": 83442
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/F040.png",
+      "fileSHA256": "d8719980e1ae5abb13daf02658988dbc0b2bfef415680605ff36186841b9ef13",
+      "bytes": 522463
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/F041-broad-source-before-after.png",
+      "fileSHA256": "9d9a98820660c6d6f3dd41be7a45dad55352d21f28d393c74fed80965755b1ab",
+      "bytes": 98461
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/F041-native-context.png",
+      "fileSHA256": "f1d81dbced977e9bf743d9b3c52b71c1dc8bdc537f145bc0810f497ef480c198",
+      "bytes": 84339
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/F041.png",
+      "fileSHA256": "e68c64c92df88f933bfa10e95be237f365e8e95a102e4f50fbc956411bf778d1",
+      "bytes": 530048
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/F042-broad-source-before-after.png",
+      "fileSHA256": "f2f7a0a252e9b371279201d61d5df71b94502283c71b647046069bf2705caeaa",
+      "bytes": 100767
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/F042-native-context.png",
+      "fileSHA256": "fb4c8822faacd343c80dd9a7f25467579f5aaa269daac0135a10cacd7721f02b",
+      "bytes": 86778
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/F042.png",
+      "fileSHA256": "c13f7b1c8ffa870b6f4eab9d36aa15ac1e0c75c5067404051a37f54d95f06ff1",
+      "bytes": 537877
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/F043-broad-source-before-after.png",
+      "fileSHA256": "ec7dd0edaa50b6afdfebe97a3841a3bf682bce44f525120420ebfe546ae6f8d7",
+      "bytes": 103153
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/F043-native-context.png",
+      "fileSHA256": "cb962bdb8ff048f4ea163861477440722674e840724a0c8a510a5011d9f8cb59",
+      "bytes": 88332
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/F043.png",
+      "fileSHA256": "8577b82571008d13beacb6c97217b885f8a587c1b83c5b2483c750b3ebf26646",
+      "bytes": 542769
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/F044-broad-source-before-after.png",
+      "fileSHA256": "659769d071ed7ea60acebf40d8f138976a778298cc27e7971316e29a11a003e1",
+      "bytes": 103451
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/F044-native-context.png",
+      "fileSHA256": "ba3fa72472c5c1a4ff047be488f700077bca264f5c4cc72f88b81a735dc3e476",
+      "bytes": 87148
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/F044.png",
+      "fileSHA256": "d61945e18fbc98684023a108659e8b68760616bcf5cad8253f23c78de018e125",
+      "bytes": 546657
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/F045-broad-source-before-after.png",
+      "fileSHA256": "67d35c0a9b02a531f3986786317202ab77ef0b3afd221d6ef7cf67e518d92865",
+      "bytes": 105097
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/F045-native-context.png",
+      "fileSHA256": "37d10e287462743dc06e36132a9031591a63e078de76939f9e3aef5f7707b2cc",
+      "bytes": 87650
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/F045.png",
+      "fileSHA256": "db15f52e4cfb7d8f89fa94de14e74eca20ae2d9ce83eb001bbb860e0bbc67355",
+      "bytes": 550835
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/F046-broad-source-before-after.png",
+      "fileSHA256": "255043eede85b16575477533354668006e7236359bec1836ba8dccb073ab420a",
+      "bytes": 108177
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/F046-native-context.png",
+      "fileSHA256": "c9ab85605cad459c8aa8d32f5bd4d9438922bc41cbecae9a4f296c5d8b72782f",
+      "bytes": 88787
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/F046.png",
+      "fileSHA256": "7f3498c54e14cad2418844f3b4ef75f08aeea8bdaeec10c7f9fcfe89769bd21d",
+      "bytes": 558782
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/F047-broad-source-before-after.png",
+      "fileSHA256": "a094e0240f5add5bba11a63c7a6f78725193201470de63c346928c6b89ae55d0",
+      "bytes": 110298
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/F047-native-context.png",
+      "fileSHA256": "15a90bf1d5b61e45822d8c12a6b8858778bb720097b62c97bdff9b27ec94a841",
+      "bytes": 89707
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/F047.png",
+      "fileSHA256": "33b9d77d7c95cc344ffa780bf39a9f9d89e0e4c6a5cbf7e327b1be605ade781c",
+      "bytes": 560971
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/F048-broad-source-before-after.png",
+      "fileSHA256": "3af95942105dce540f6a2c580adb1fd65eca864c88ebe80171e8233debc8b293",
+      "bytes": 84098
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/F048-native-context.png",
+      "fileSHA256": "d77dec8db4da32c4f8c5ee3d6dd156475864d5850b2cec7a33241782a22ac9c4",
+      "bytes": 63154
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/F048.png",
+      "fileSHA256": "65d41b0348bad0e7e0b5286f8d2f39620174535737f35dc72dcb5360c8129aee",
+      "bytes": 529826
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/actual-exact-original-restoration-F037.png",
+      "fileSHA256": "fb07474addba4e636ba1259c67952e92995d8b874c6b5222795f072a072d0881",
+      "bytes": 9058
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/actual-exact-original-restoration-F038.png",
+      "fileSHA256": "ce2a9f696eff44567efd281d7a441803be80494ddb10e9116a83364853444625",
+      "bytes": 9100
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/actual-exact-original-restoration-F039.png",
+      "fileSHA256": "ecb56f5fca78088102731fc6279293dcac27bd44405921ff4aeddf23945b5cf0",
+      "bytes": 9196
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/actual-exact-original-restoration-F040.png",
+      "fileSHA256": "c00775f54e1b8bb4d174d4917047fc561bd54bf03e79ca41e5a754dccc948cf5",
+      "bytes": 9257
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/actual-exact-original-restoration-F041.png",
+      "fileSHA256": "fbcc823a45204e9f33872d9c00a49cfe3d230027bb014d1949eaa819e1ba8237",
+      "bytes": 9359
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/actual-exact-original-restoration-F042.png",
+      "fileSHA256": "45afeadf255c014276c57136dd6515c8bf52114c1fa3bd087761312bffed07fc",
+      "bytes": 9438
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/actual-exact-original-restoration-F043.png",
+      "fileSHA256": "509bea955fcacbf06aede90ed694a3a66bdcb6db32b5207bb391a0e27f14f635",
+      "bytes": 9467
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/actual-exact-original-restoration-F044.png",
+      "fileSHA256": "b42a453de51cd93209b8c36c383be610b8dacdf37f48d9e35655b6d50f34adce",
+      "bytes": 9546
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/actual-exact-original-restoration-F045.png",
+      "fileSHA256": "2779e65b9a4989b211cda5af179486f0cd82f814504bcaeca7404fc9d1449fff",
+      "bytes": 9601
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/actual-exact-original-restoration-F046.png",
+      "fileSHA256": "b59c0de768956f5b512d43c3c14e1ae6ceed5bd1e9c91487a31cbce220f4815b",
+      "bytes": 9602
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/actual-exact-original-restoration-F047.png",
+      "fileSHA256": "e66c21f465d67fd7bbdecc8f5d535074e633a2c2dd1bb34b22c3f93fb6379d09",
+      "bytes": 9642
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/actual-mixed-photo-continuation-F037.png",
+      "fileSHA256": "d7e4a0321adaa006cc412125b03fbb1fc04cf9877e8947a3134f2cb6b594f6cd",
+      "bytes": 9170
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/actual-mixed-photo-continuation-F038.png",
+      "fileSHA256": "df059182623c85c07a80c7d1a163bfaa99a319485752b79b53d00470e8db1026",
+      "bytes": 9201
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/actual-mixed-photo-continuation-F039.png",
+      "fileSHA256": "0fdb2ccc70c08df922cd79800dd21a05e9ec88a1fc99a45cae3e782a9e0049d8",
+      "bytes": 9259
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/actual-mixed-photo-continuation-F040.png",
+      "fileSHA256": "c5b2c7bea510e691970a2074d24304edf891612ec805edefc3f9d46a9ad7fa77",
+      "bytes": 9232
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/actual-mixed-photo-continuation-F041.png",
+      "fileSHA256": "24cc4163707783ecd2b486ab15da23648df6f395788c24974423fb43c3417a9a",
+      "bytes": 9296
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/actual-mixed-photo-continuation-F042.png",
+      "fileSHA256": "e11ed3004b0274d949e6a693af8f4a05fb15c9ff53959ec8731edade2367fae3",
+      "bytes": 9304
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/actual-mixed-photo-continuation-F043.png",
+      "fileSHA256": "a348d6a38d4bf87d3309577d32af724f144f5081bdc8766e0df418245151f014",
+      "bytes": 9258
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/actual-mixed-photo-continuation-F044.png",
+      "fileSHA256": "eeff5758b345deb9c26f7468a2d3762ce141955f978826dd183c3f64621f3479",
+      "bytes": 9276
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/actual-mixed-photo-continuation-F045.png",
+      "fileSHA256": "ba9e1ba4497f1957bae46f9c6c1f443fc5db880c554d7e8d5d62780b5bb0a41b",
+      "bytes": 9302
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/actual-mixed-photo-continuation-F046.png",
+      "fileSHA256": "8f8e09aeb8bafb171b96f78a9d0bd760e1043521f4c76a78ab149549eadc67a3",
+      "bytes": 9222
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/actual-mixed-photo-continuation-F047.png",
+      "fileSHA256": "e0a5aed3e762cc54f81e0c4fb4812557e051b5887ecba647c63e9cc762cbc739",
+      "bytes": 9192
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/actual-recorded-field-restoration-F037.png",
+      "fileSHA256": "028422bf6ce23fbaa1555b27d3ad4937a2f369ca5bcfbac76eac85ccd8ef230a",
+      "bytes": 8866
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/actual-recorded-field-restoration-F038.png",
+      "fileSHA256": "b112ca946929582c2964f8394ef889716202161dfb279cb2f0bd18f9e552e83c",
+      "bytes": 8864
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/actual-recorded-field-restoration-F039.png",
+      "fileSHA256": "789beca6ac40a192bb27e0f0a1a1f5a3e87fb723d54e5814b1a30d9cbf1b16f2",
+      "bytes": 8922
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/actual-recorded-field-restoration-F040.png",
+      "fileSHA256": "34b23d85b260dc45d2ab1dc0b433f9f531890a8536dd703f071f1c7d96c915df",
+      "bytes": 8983
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/actual-recorded-field-restoration-F041.png",
+      "fileSHA256": "d94a2ff1889228d6243beca20191ca6083b190e26fb4351bf6e2e1a52ec2ae92",
+      "bytes": 9111
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/actual-recorded-field-restoration-F042.png",
+      "fileSHA256": "0e79fe58ef926b2f597d37d303fe178f1b7d75f4ded299f554ce0f8310dda4d0",
+      "bytes": 9196
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/actual-recorded-field-restoration-F043.png",
+      "fileSHA256": "2bdb6c1172df3262656d7779263b69757adf829e0faaa23edc7c2ef5d1fff7d2",
+      "bytes": 9220
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/actual-recorded-field-restoration-F044.png",
+      "fileSHA256": "7f1d2a9725173fe4fff52f7dae0a26899e2104338dca42a699449dea09e942f4",
+      "bytes": 9249
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/actual-recorded-field-restoration-F045.png",
+      "fileSHA256": "0566953d77ee0744ea5bb31b8a4821628b3fd00c84e51f763603ca3c6c57f0d3",
+      "bytes": 9159
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/actual-recorded-field-restoration-F046.png",
+      "fileSHA256": "b10807129db01c057c03a28ea84b858c80a226d4776cf750137f7ce683b023ad",
+      "bytes": 9151
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/actual-recorded-field-restoration-F047.png",
+      "fileSHA256": "932bda8dc8ae03b2c2a85b60ab22f1d1506b7dcb0191baf5e00004c4c9f606fd",
+      "bytes": 9133
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/actual-recorded-material-restoration-F037.png",
+      "fileSHA256": "61bfbbae48ce385d688ea35beb7f489b47c4939a5cd9fc5824df66ae7f5c4136",
+      "bytes": 9019
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/actual-recorded-material-restoration-F038.png",
+      "fileSHA256": "44893a886536d1a40fee774f6e8889e71f4a7371d483ffd58c8f0383ef688c85",
+      "bytes": 9043
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/actual-recorded-material-restoration-F039.png",
+      "fileSHA256": "1866dc5aaccc49eb49aa18cf968b49ec335f4f4b9dae3fd266986da03103c69c",
+      "bytes": 9150
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/actual-recorded-material-restoration-F040.png",
+      "fileSHA256": "36cf51fc048efd3b311d4c89de5303989f954af896f04f028c1379a70e66dfed",
+      "bytes": 9234
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/actual-recorded-material-restoration-F041.png",
+      "fileSHA256": "04e36aa4fcc68310bdbd147ae395350af022635cf9fe85e5f3891055c4a96056",
+      "bytes": 9303
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/actual-recorded-material-restoration-F042.png",
+      "fileSHA256": "1582adf7a480c0c737e339e7f74187c68e41f543a4e4be42b05a6ef0ca290d52",
+      "bytes": 9340
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/actual-recorded-material-restoration-F043.png",
+      "fileSHA256": "f4015a82b889ee73aec82e2f5ebe1977fffe3befe3f7d555e9fb6d6d2a5b9659",
+      "bytes": 9377
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/actual-recorded-material-restoration-F044.png",
+      "fileSHA256": "c04d423006d38fb1c39f1a8786322ff33682b1eca455f33b569754ac0ba5301a",
+      "bytes": 9462
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/actual-recorded-material-restoration-F045.png",
+      "fileSHA256": "dfc815b7256ed06e493ae9cfdc431a3c0940cfa0a6215fa39f153dab54b56e2b",
+      "bytes": 9440
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/actual-recorded-material-restoration-F046.png",
+      "fileSHA256": "a147c771e79d699507764b5c3779090c3bbbba91c77b958811633b5ddfa985d5",
+      "bytes": 9478
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/actual-recorded-material-restoration-F047.png",
+      "fileSHA256": "d0648eb95be953f7ccc315548b358ae8388e7ce8a49720b897ac62bc2b4aa9b1",
+      "bytes": 9547
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/adjacent-generated-seam-F037.png",
+      "fileSHA256": "00c56428616d167f39045170eb99ef5ff644a14be7fe76df28d414157cd79db0",
+      "bytes": 9377
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/adjacent-generated-seam-F038.png",
+      "fileSHA256": "1aae0e06c5a76fd103468fba4e95a52c931c535f2192b3c99e17832fb66531e8",
+      "bytes": 9434
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/adjacent-generated-seam-F039.png",
+      "fileSHA256": "bd83be4a19e823c8439e2b2f356d39243b61c142c2dff535ce94dc6e04d0d70d",
+      "bytes": 9478
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/adjacent-generated-seam-F040.png",
+      "fileSHA256": "71641e3863625038ae8352f4543f64cd7645239fd9e351041cfa00840f2d1bc1",
+      "bytes": 9400
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/adjacent-generated-seam-F041.png",
+      "fileSHA256": "ea41da26d599323f4b305dcda4a43c989d6406be605a7234a6251611e7ed85a4",
+      "bytes": 9370
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/adjacent-generated-seam-F042.png",
+      "fileSHA256": "bf4691c6ecd87e659f19d06693623b2d7071c1274e237f185a7951076c032d87",
+      "bytes": 9313
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/adjacent-generated-seam-F043.png",
+      "fileSHA256": "fbab43154108314d3c2e92a4d7252873e8d5d0e3d69b69165af52767ca95cf46",
+      "bytes": 9367
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/adjacent-generated-seam-F044.png",
+      "fileSHA256": "3499a615239caacab02cf5d1e6cc326ab04e1af9b7afbbc6c28b6ad88d2fd0b0",
+      "bytes": 9304
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/adjacent-generated-seam-F045.png",
+      "fileSHA256": "64d191bc74d8bc87ef196caee022a5e824976981325833129d2c2096524fa550",
+      "bytes": 9273
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/adjacent-generated-seam-F046.png",
+      "fileSHA256": "a31cc58fb58c0dd7e98adb2b5fd74e4529a4760b0f6dde80dd8728153e3f697b",
+      "bytes": 9211
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/adjacent-generated-seam-F047.png",
+      "fileSHA256": "f72007677df3b62912a0319f253b6fdefa5a6a3bf316a5a9d66621bfd983b856",
+      "bytes": 9186
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/changed-mask-F037.png",
+      "fileSHA256": "434ef42db4e01633358db0f395114b04b94497004c21a0f15e45eeab6a1401b2",
+      "bytes": 9297
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/changed-mask-F038.png",
+      "fileSHA256": "16f9eacc2779b720edf1c054290800ca279adda13863748ee34abb751729604f",
+      "bytes": 9354
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/changed-mask-F039.png",
+      "fileSHA256": "3a9ee041d53d63bb3b428a824f2b6e43b7a2b5d6a19936a751ea0f0870df606c",
+      "bytes": 9480
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/changed-mask-F040.png",
+      "fileSHA256": "d7cdc914eb6382b406b7b90c13285025411486156b1af88caf17b4b2d3019afb",
+      "bytes": 9451
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/changed-mask-F041.png",
+      "fileSHA256": "da680bb229c6db5283f2eb13f2f3d379ff435b165a905ce6d1df14d7e10ed541",
+      "bytes": 9479
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/changed-mask-F042.png",
+      "fileSHA256": "65e6e40e81c9fda1a5bc6978a79b341293807a94ba1797e57681e285333f45c9",
+      "bytes": 9561
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/changed-mask-F043.png",
+      "fileSHA256": "b3d0bd272bb48498fa5f602ea097ae5008e9848b661e6693926d68dd36558e11",
+      "bytes": 9570
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/changed-mask-F044.png",
+      "fileSHA256": "41d86d52961e83eb4dfb345313801562e8bd2f3e537aafd4b15757cbe4ee1019",
+      "bytes": 9577
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/changed-mask-F045.png",
+      "fileSHA256": "e01747629a7ae91443e4d0dbbde812f66648aefd3812137b8759db952b7b9a05",
+      "bytes": 9619
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/changed-mask-F046.png",
+      "fileSHA256": "6406ebdfff94fa62218f3533fce635b20698bfcead4dff47c7108acad78aba06",
+      "bytes": 9637
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/changed-mask-F047.png",
+      "fileSHA256": "749ff9d02102b0a0ef0fe426184cc50babcdc554dc6e5f3244b5e621e1af27d7",
+      "bytes": 9737
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/exact-recorded-ridge-mask-F037.png",
+      "fileSHA256": "fbb15dcd21c817197711680ee28e2e883f86cb637b360f5a78f886e34f3ffc75",
+      "bytes": 8877
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/exact-recorded-ridge-mask-F038.png",
+      "fileSHA256": "725f90c3735670fed1ec3beeebbede0910cb2f8b324a2f7a4c78f800e3f5296f",
+      "bytes": 8886
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/exact-recorded-ridge-mask-F039.png",
+      "fileSHA256": "744faafa270dce8691c18e6f9d466a2196b5b41b5604ecdf4ddfea06ce5a6942",
+      "bytes": 8928
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/exact-recorded-ridge-mask-F040.png",
+      "fileSHA256": "bc60cd567248c90e3f31c2ab2c06dd4a56c46ed0a8533cd54602785c809eb99e",
+      "bytes": 8997
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/exact-recorded-ridge-mask-F041.png",
+      "fileSHA256": "9991350585d9ac0c207fcde40b70cb2432493f37adb7d224de1a6e6b84bd05a9",
+      "bytes": 9010
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/exact-recorded-ridge-mask-F042.png",
+      "fileSHA256": "b0e42f467f85ae2bb757e6420eb74aa971cfee9f287e34e4710dc9c583cd5d46",
+      "bytes": 9073
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/exact-recorded-ridge-mask-F043.png",
+      "fileSHA256": "5380a660b24e5eacb2fa2c383f4bf9e8117c87443a13ade03a930ecc639a36dc",
+      "bytes": 9093
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/exact-recorded-ridge-mask-F044.png",
+      "fileSHA256": "83049840ee69893beb7d3e2e29d79b54c647e8c5185cd402ac32ded4688478eb",
+      "bytes": 9121
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/exact-recorded-ridge-mask-F045.png",
+      "fileSHA256": "a2644a000f211848906400af2247b14cdf25757d8357acfebfc2051099361925",
+      "bytes": 9172
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/exact-recorded-ridge-mask-F046.png",
+      "fileSHA256": "c8f4b7a78cd95724da0f7c5abe737400df121da4a87b6cca90bdc23f93453bb7",
+      "bytes": 9239
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/exact-recorded-ridge-mask-F047.png",
+      "fileSHA256": "649a830bd95a1d2a75129234701932954a684b8d1c74bff25b0d2d2641206cc0",
+      "bytes": 9292
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/freeze_packet.py",
+      "fileSHA256": "abe614b6eb918eeb22bebc6d6232e970311f0f1936402660f09a66fee10aca46",
+      "bytes": 7857
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/mixed-photographic-continuation-F037.png",
+      "fileSHA256": "994f1a507ba63796d7639dd2796562025e2e576860467271c4c04de64cdb19ca",
+      "bytes": 9156
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/mixed-photographic-continuation-F038.png",
+      "fileSHA256": "b7cfcc557e904d8b339e2d94edbb0909de5a3abdd4347df9d275d1573b00cddc",
+      "bytes": 9171
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/mixed-photographic-continuation-F039.png",
+      "fileSHA256": "7c0a18017a5b498135ff4e7f2e29ae7c81ab913d47bceae28f4588cbdebbabcd",
+      "bytes": 9259
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/mixed-photographic-continuation-F040.png",
+      "fileSHA256": "f0f4f2a96e3637708ded4f6889a714094195b5f623e446b1ebd41b99cd305b70",
+      "bytes": 9207
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/mixed-photographic-continuation-F041.png",
+      "fileSHA256": "1fc42117d957b240e0303fdb544852656ba098a80ecc07a27ee811520111ea7c",
+      "bytes": 9187
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/mixed-photographic-continuation-F042.png",
+      "fileSHA256": "2420ab8ea4f22faa11b98990d6d1cc56e276fd3d9be5492017db62a862830eb0",
+      "bytes": 9212
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/mixed-photographic-continuation-F043.png",
+      "fileSHA256": "e02b12bca8b132ffddddf6e850493f4570a866c90a923c015cabef1e7fa8ac74",
+      "bytes": 9205
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/mixed-photographic-continuation-F044.png",
+      "fileSHA256": "58b483f9ae5d0a37081da778e1896fd831b3f5b9f6bb68e68fa1a916e52e64fc",
+      "bytes": 9189
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/mixed-photographic-continuation-F045.png",
+      "fileSHA256": "2077feec99a06af87894549a91e0f1592e15036053e205f3cb21a0e17a471268",
+      "bytes": 9234
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/mixed-photographic-continuation-F046.png",
+      "fileSHA256": "57b2a9ce973b79ecc80cfbe1a461128dad41949a210922492e936265e9cafe85",
+      "bytes": 9157
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/mixed-photographic-continuation-F047.png",
+      "fileSHA256": "234df2ed1d7b1f163d1585883ae5d9a7a62377e3e7404e4d8950c97704c17a73",
+      "bytes": 9135
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/native-context-F036-F039.png",
+      "fileSHA256": "115ea86eb159208b9587e67d67473744b73fee9d5e1a89fe4f7d9d6540a29e23",
+      "bytes": 298888
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/native-context-F040-F043.png",
+      "fileSHA256": "4fab27b62a0e850b0cfd0158ab121a37cc8fefe1317fa3c4a1843ee02d9185fc",
+      "bytes": 344667
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/native-context-F044-F047.png",
+      "fileSHA256": "f5986dfb7f5e7bfeac427b638f3f2e6ca43348d761c899df641b831ad881e928",
+      "bytes": 353789
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/native-context-F048-F048.png",
+      "fileSHA256": "d77dec8db4da32c4f8c5ee3d6dd156475864d5850b2cec7a33241782a22ac9c4",
+      "bytes": 63154
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/pair-F036-F037-native.png",
+      "fileSHA256": "5269396d5d4ce7ac9388afded018810d837e0975372ba3cf13e5a9b55a6f5f70",
+      "bytes": 303253
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/pair-F037-F038-native.png",
+      "fileSHA256": "0f898eea838ea11b7661a19996c318d9e07e096a1e747371c83dc6a55e3dd1e4",
+      "bytes": 315739
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/pair-F038-F039-native.png",
+      "fileSHA256": "c3a9c64c47705a35148bf62973512756be48319615e875508d566a12bcd34cde",
+      "bytes": 328408
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/pair-F039-F040-native.png",
+      "fileSHA256": "a7c9a82389f6a43db873d6d168d6a62971c22a6f9ba309242ab007e3145af94a",
+      "bytes": 343183
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/pair-F040-F041-native.png",
+      "fileSHA256": "0631c11f1bac543450a5b1df426f39f5c0839ee73ce5b66016ee16269fb966dd",
+      "bytes": 353921
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/pair-F041-F042-native.png",
+      "fileSHA256": "ea89e6cd40d15ba57ae1fd9da7567b5378cbf93d3f70470eda607a242fd828c9",
+      "bytes": 362468
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/pair-F042-F043-native.png",
+      "fileSHA256": "fbaf5e63ef6121a10e95f6295862242bb29bb4f9f2d90e6edaffd5638910564c",
+      "bytes": 367491
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/pair-F043-F044-native.png",
+      "fileSHA256": "70cb9ed2f13b699e49e6e139a49b0cc0a30c53da697070929449ac56da0f593d",
+      "bytes": 374560
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/pair-F044-F045-native.png",
+      "fileSHA256": "19043a22725756f7432a1502c91d607085b7e05527f5737b4777db06148a497d",
+      "bytes": 381638
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/pair-F045-F046-native.png",
+      "fileSHA256": "fea40c2f8953a75f7e29a992ac5c3f4a23e6f8bba39b2fece3ac06475a60fb1f",
+      "bytes": 391479
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/pair-F046-F047-native.png",
+      "fileSHA256": "b339fa774f423062001ab2ac91d169831c3b2b0d4a467c2e8560e3f9fc21a68c",
+      "bytes": 402786
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/pair-F047-F048-native.png",
+      "fileSHA256": "d1775f1da7ea91aadbfb59802880e6ed10ff489533a733cdb5c12b618c568795",
+      "bytes": 392476
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/photographic-contribution-F037.png",
+      "fileSHA256": "434ef42db4e01633358db0f395114b04b94497004c21a0f15e45eeab6a1401b2",
+      "bytes": 9297
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/photographic-contribution-F038.png",
+      "fileSHA256": "16f9eacc2779b720edf1c054290800ca279adda13863748ee34abb751729604f",
+      "bytes": 9354
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/photographic-contribution-F039.png",
+      "fileSHA256": "3a9ee041d53d63bb3b428a824f2b6e43b7a2b5d6a19936a751ea0f0870df606c",
+      "bytes": 9480
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/photographic-contribution-F040.png",
+      "fileSHA256": "d7cdc914eb6382b406b7b90c13285025411486156b1af88caf17b4b2d3019afb",
+      "bytes": 9451
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/photographic-contribution-F041.png",
+      "fileSHA256": "da680bb229c6db5283f2eb13f2f3d379ff435b165a905ce6d1df14d7e10ed541",
+      "bytes": 9479
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/photographic-contribution-F042.png",
+      "fileSHA256": "65e6e40e81c9fda1a5bc6978a79b341293807a94ba1797e57681e285333f45c9",
+      "bytes": 9561
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/photographic-contribution-F043.png",
+      "fileSHA256": "b3d0bd272bb48498fa5f602ea097ae5008e9848b661e6693926d68dd36558e11",
+      "bytes": 9570
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/photographic-contribution-F044.png",
+      "fileSHA256": "41d86d52961e83eb4dfb345313801562e8bd2f3e537aafd4b15757cbe4ee1019",
+      "bytes": 9577
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/photographic-contribution-F045.png",
+      "fileSHA256": "e01747629a7ae91443e4d0dbbde812f66648aefd3812137b8759db952b7b9a05",
+      "bytes": 9619
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/photographic-contribution-F046.png",
+      "fileSHA256": "6406ebdfff94fa62218f3533fce635b20698bfcead4dff47c7108acad78aba06",
+      "bytes": 9637
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/photographic-contribution-F047.png",
+      "fileSHA256": "749ff9d02102b0a0ef0fe426184cc50babcdc554dc6e5f3244b5e621e1af27d7",
+      "bytes": 9737
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/prototype-facts.json",
+      "fileSHA256": "07fac91ec961183c3dddf42008f070a3968378a1b09bf537c67e6059900ded19",
+      "bytes": 15153
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/recipe.py",
+      "fileSHA256": "8b1a9720cd6d337d9ccb5d585c21b85a4ff7daa352f082a7b55f83cadc098557",
+      "bytes": 8559
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/recorded-ridge-weight-F037.png",
+      "fileSHA256": "3df3003da576a7533834f16d68039e6f266970bd8ded7d0ec72843b2a3d2057d",
+      "bytes": 19145
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/recorded-ridge-weight-F038.png",
+      "fileSHA256": "7e0a45875d17c1d4535ee44bfeda213b54e7d682d99f612aa596ee710b8ec3d2",
+      "bytes": 19207
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/recorded-ridge-weight-F039.png",
+      "fileSHA256": "eea4aca63c96c07e3bc6df018bc519c29c59465906ac9feafdb665521b34eb24",
+      "bytes": 19350
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/recorded-ridge-weight-F040.png",
+      "fileSHA256": "82d44f6e281af5f7d140b6f4a683567a7efe13bb38ec23afc7326e61a83e790a",
+      "bytes": 19422
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/recorded-ridge-weight-F041.png",
+      "fileSHA256": "d1f2af16bfa706e47846b47bb8a436ef99561f60858c1a6ac607ba4409d7bb2e",
+      "bytes": 19843
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/recorded-ridge-weight-F042.png",
+      "fileSHA256": "61db2ac2fd90e0078e2b39754127d7eaa97d24050c8661a5e507e92de6f81aa7",
+      "bytes": 19675
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/recorded-ridge-weight-F043.png",
+      "fileSHA256": "0f7a0cca05cff0a6bec586a6719c8e41a186684a9567b7057afd3611eaccf85d",
+      "bytes": 19324
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/recorded-ridge-weight-F044.png",
+      "fileSHA256": "e7efdf9d4b9d2869db124ddb2211d57cde95ee3d678b7bcbef5e1ca4c93d1064",
+      "bytes": 19034
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/recorded-ridge-weight-F045.png",
+      "fileSHA256": "a498ed143dd46d51416da68da23b1009f61ebc0c97f9ba60511fb71648c6492c",
+      "bytes": 18834
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/recorded-ridge-weight-F046.png",
+      "fileSHA256": "c458576786035fdb7aaf1ef39b52ac8934b0322acb1a044d034d444dd91604f3",
+      "bytes": 18666
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/recorded-ridge-weight-F047.png",
+      "fileSHA256": "41f6478c9531541c4cf52938fbb7bae73cc9778fda2d40e49cdba88ee5ddbf9d",
+      "bytes": 18767
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/recorded-ridge-weight-exact-F037.npz",
+      "fileSHA256": "efd816a139a2d334b5b17751eb493754507b3c7b569676fe83b528a59987d1de",
+      "bytes": 2813
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/recorded-ridge-weight-exact-F038.npz",
+      "fileSHA256": "52faed095003ea9ee5d4c2fec38c6971a83e103d838719056f67dcd46952cdfe",
+      "bytes": 2844
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/recorded-ridge-weight-exact-F039.npz",
+      "fileSHA256": "021d661de5289f7eb78084ccac6c98d1a923c9bd93575136f6f4dc953129106a",
+      "bytes": 3296
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/recorded-ridge-weight-exact-F040.npz",
+      "fileSHA256": "e466df065db2c62d61e33fbbf846406611c87169ef0745064a79c59e8e75add7",
+      "bytes": 3267
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/recorded-ridge-weight-exact-F041.npz",
+      "fileSHA256": "503f18adbdd9e7318da3bda548ace08dd979d403b1de8fcde90f402a564c7668",
+      "bytes": 4153
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/recorded-ridge-weight-exact-F042.npz",
+      "fileSHA256": "a4d7d7185956adda3b57d82fc0321548897a8d4c5048ec42637c0082635ed718",
+      "bytes": 3672
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/recorded-ridge-weight-exact-F043.npz",
+      "fileSHA256": "9a8f49e238ca7b55548dd00f0e364ada0f235ee9604ecb2b6c3236b2489c2278",
+      "bytes": 3140
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/recorded-ridge-weight-exact-F044.npz",
+      "fileSHA256": "a405e7c6c41e707296d2d7d5463cc120400ee3b06687aada066b00ccba3106af",
+      "bytes": 2566
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/recorded-ridge-weight-exact-F045.npz",
+      "fileSHA256": "70510eb8e25c9e8c643a27c96d434979e103d52d0f9a41d3ea1eb4603f340b2c",
+      "bytes": 2233
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/recorded-ridge-weight-exact-F046.npz",
+      "fileSHA256": "5a4825875835514158425d9c3891d9e1179c2ce2fde5c312a09188606d658c45",
+      "bytes": 1907
+    },
+    {
+      "path": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/recorded-ridge-weight-exact-F047.npz",
+      "fileSHA256": "f973b9fd8517ae6923bc9f3cbe8408f1f1004516427398860689f27e969ce0ec",
+      "bytes": 1995
+    }
+  ]
+}

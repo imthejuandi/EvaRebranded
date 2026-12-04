@@ -1,4 +1,29 @@
 {
+  "current_runner_repair": {
+    "date": "2026-12-04",
+    "status": "UI7_FROZEN_NINE_SCOPED_REVIEWS_PASS_FINAL_TIMING_PUBLICATION_PENDING",
+    "checkout": "/workspace/eva-runner-final/site",
+    "working_branch": "review/runner-final-20261204",
+    "canonical_repository": "https://github.com/imthejuandi/EvaRebranded",
+    "canonical_branch": "main",
+    "uiSHA256": "6d003f54ebac41fdd91ac96269cddc83cff292d53f9e8eda61c07b8ed2303c84",
+    "frozen_receipt": "QA/frozen-ui-v7.json",
+    "frozen_receipt_sha256": "511575346b8e2d9a143528511d6328fe4b95271165c0b44cd6f66cf37e57f6a5",
+    "tests": {
+      "logic": 42,
+      "typescript": "PASS",
+      "build": "PASS"
+    },
+    "raw_master": "V5",
+    "native_delivery": "V5",
+    "combined_ten_judge_acceptance": false,
+    "timing": "Final nine-case collection complete; canonical analysis/possible separately declared controls pending. Do not claim all strict tests pass.",
+    "publication": "Pending; root will add actual UI commit/version/deployment/live receipts. Last published Site baseline96.",
+    "preserved_lower_page_source": "fada0496dd1a206e3d862ca5d6364558661a1da7",
+    "content_revision": "Alex review v9",
+    "review_index": "docs/runner-final-20261204/REVIEW_INDEX.json",
+    "handoff": "docs/runner-final-20261204/MANAGER_HANDOFF.md"
+  },
   "latest_unified_landing": {
     "date": "2026-12-03",
     "native_review_version": 96,
@@ -36,7 +61,8 @@
       "previous_qa": "docs/runner-straight-zoom-qa.json",
       "limits": "Initialpreroll≤50ms, occasional33msnative dwell, coalescedscreencast, no physicaliPhone/color or100%perfection proof."
     },
-    "runner_mobile_finish_qa": "docs/runner-responsive-portrait-qa.json"
+    "runner_mobile_finish_qa": "docs/runner-responsive-portrait-qa.json",
+    "record_kind": "LAST_KNOWN_PUBLISHED_V96_BASELINE_NOT_CURRENT_UI7_WORKTREE"
   },
   "latest_runner_aperture_publication": {
     "date": "2026-12-03",
@@ -54,12 +80,12 @@
     "test": "scripts/browser-qa/runner-aperture.cjs"
   },
   "schema_version": 1,
-  "title": "EVA current landing refinement session handoff",
-  "prepared_date": "2026-11-24",
-  "handoff_status": "NATIVE70_UNCHANGED_EXPLANATION_RENDERED_PREVIEW_READY_FOR_OWNER",
-  "immediate_instruction": "Native 70 is published. At the owner’s request, the independent hs-CRP example is 2.9 mg/L; Lab’s reference range is strict <3 mg/L, sourced to The Valley Hospital’s published catalog. The AHA lower relative-risk category remains <1 mg/L. Both use one 0–5 scale: lab cutoff60%, lower cutoff20%, sample58%. The recommendation footer and obsolete >2 review directive are removed. Preserve the slim two-row dotted plots,28px height,14px rings,4px cores, existing glass and typography. The nearby lab cutoff extends above and below the marker without moving either position. Eight native EN/ES profiles, four text/graphic contrast profiles and no-JavaScript checks pass. Agent checks are not actual owner acceptance. Other chapters, dashboard data, hero, prices, runner and media remain unchanged. evahealth.es cutover stays on hold. Latest owner request is a visible explanation and durable review workflow; The owner requested a visual preview and independent judgment: exact paragraph is implemented only on preview/normal-explanation-20261124, source39485db042574a40d2a2f814e3b1e466ab2fa7be. See docs/normal-explanation-preview-qa.json and rendered screenshots. Do not apply the new paragraph to main or publish it before further owner direction. Follow docs/AGENT_REVIEW_WORKFLOW.md for every change.",
+  "title": "EVA current UI7 runner review and publication handoff",
+  "prepared_date": "2026-12-04",
+  "handoff_status": "UI7_FROZEN_NINE_SCOPED_REVIEWS_PASS_FINAL_TIMING_PUBLICATION_PENDING",
+  "immediate_instruction": "Continue from current_runner_repair and docs/runner-final-20261204/MANAGER_HANDOFF.md. UI7 is built and nine bounded visual/source/control scopes pass; final J03 analysis and publication remain pending. Preserve all Alexv9/lower-page/business work. Complete already-authorised routine verification/source publication without repeated confirmation; do not claim deployment without actual native receipts. Native70 and earlier proposal directions below are historical.",
   "source_of_truth": {
-    "checkout": "/workspace/eva-playback-review",
+    "checkout": "/workspace/eva-runner-final/site",
     "default_branch": "main",
     "project_id": "appgprj_6ae2409926cc819180f1453af398551d",
     "site_origin": "https://eva-content-review.jdlagop.chatgpt.site",
@@ -67,9 +93,9 @@
     "review_home_spanish": "https://eva-content-review.jdlagop.chatgpt.site/es",
     "hosting_manifest": ".openai/hosting.json",
     "static_output": "dist/client",
-    "git_origin": "https://git.chatgpt-team.site/23bcfb00-d093-4d4f-a48c-b0d30b476d46/appgprj_6ae2409926cc819180f1453af398551d.git",
+    "git_origin": "https://github.com/imthejuandi/EvaRebranded.git",
     "historical_github": "https://github.com/imthejuandi/EvaRebranded",
-    "github_status": "Canonical consolidated rebrand workspace. Native70 UI 58bac762100a18c440b38429dee95f4663194e2d synchronized to GitHub and Site source; later documentation-only commits do not redeploy UI.",
+    "github_status": "Canonical GitHub main; current UI7 review worktree is not yet recorded as a published commit. Record exact pushed/deployed SHAs separately.",
     "historical_site": "https://eva-system-04.jdlagop.chatgpt.site",
     "historical_provenance_file": "docs/migration-source.json",
     "historical_file_caution": "This file describes the earlier migration. The current hosting manifest and live Site receipts govern deployment identity.",
@@ -82,11 +108,13 @@
       "docs/existing-landing-copy-plan.json",
       "docs/existing-landing-adaptation-design.json"
     ],
-    "guide_precedence": "The guides are the staged adaptation baseline. Later approved source and release decisions supersede older plan wording; do not restart the original five-part proposal.",
+    "guide_precedence": "Current source, AGENTS.md and current_runner_repair/runner-final-20261204 records supersede historical Native70 and earlier isolated proposals. Preserve completed lower-page Alexv9 work and do not restart the rejected generic proposal.",
     "audience_at_release": "public",
     "canonical_github": "https://github.com/imthejuandi/EvaRebranded",
     "canonical_github_branch": "main",
-    "launch_handoff": "docs/LAUNCH_HANDOFF.md"
+    "launch_handoff": "docs/LAUNCH_HANDOFF.md",
+    "working_branch": "review/runner-final-20261204",
+    "runner_review_index": "docs/runner-final-20261204/REVIEW_INDEX.json"
   },
   "releases": {
     "previous_verified_ui_release": {
@@ -1874,13 +1902,11 @@
     }
   ],
   "next_session_start": [
-    "Read AGENTS.md, this handoff and docs/SESSION_COORDINATION.json; inspect current source/native Site state and preserve dirty work.",
-    "Current native70 UI 58bac762100a18c440b38429dee95f4663194e2d. Read docs/range-example-edit-brief.md and docs/range-graphic-qa.json. Preserve2.9/<3/<1 exact common-scale coordinates; the separate new explanation remains a proposal until owner review.",
-    "All planned landing content and final actual browser QA are complete. Follow specific user feedback; do not restart completed chapters or treat older static-only QA reports as current open work.",
-    "For new changes, use relevant checks from scripts/browser-qa/README.md. Installed Playwright/system Chromium works even when interactive CUA fails. Verify the actual current native Site version; the review query does not pin a release.",
-    "Keep the version 36 order, version 37 free-first closing, version 38 non-overlay review shortcut and corrected first-kit entry copy. Preserve all clinical/commercial qualifications, exact founder quote, accepted media/motion and meaningful numbers.",
-    "Routine relevant edits/checks/commits/pushes/review-site publication remain authorized. Real production cutover, purchases, health-data mutation or external messages need separate scope.",
-    "Preserve the actual installed Hanken 400/600 faces and shared proof-system.css. Keep mobile evidence-before-CTA focus order, quiet optional marker controls and final glass contrast; do not restore unavailable font weights or broad text-washing inner glows."
+    "Read current_runner_repair, AGENTS.md, runner-final-20261204/MANAGER_HANDOFF.md and REVIEW_INDEX.json; preserve dirty work.",
+    "Finish final J03 analysis/any explicitly declared controls and index actual final reviewer receipts; no combined strict pass is currently claimed.",
+    "Preserve all business, clinical, dashboard and lower-page Alexv9 facts; only the bounded runner repairs are in scope.",
+    "Routine relevant checks/commits/source pushes/existing-preview publication remain authorised; follow active runtime gates and keep customer-domain/real-flow cutover on hold.",
+    "Publish only the exact checked source/build; verify both hosts EN/ES and record deployed UI receipts separately from later docs-only commits."
   ],
   "engineering_workflow": {
     "runtime": "Node 24; Vinext/React static export. This new environment had no checkout/dependencies; current source was cloned from the existing Site remote and npm ci completed from the unchanged lockfile.",
@@ -1960,7 +1986,7 @@
       "/workspace",
       "/tmp"
     ],
-    "network": "Restricted agent sandbox; inherited Cloud proxy and current runtime policy still govern actual requests.",
+    "network": "Inspect the active environment/runtime policy. Historical proxy/sandbox observations below are not current grants.",
     "startup_policy_observed": {
       "http_policy": "unrestricted",
       "vpn_configured": false,
@@ -1975,14 +2001,15 @@
     ],
     "secrets": "Never persist credential values, signed upload URLs, bypass bearer tokens or runtime secrets. Credentials from a previous session expire; request fresh native credentials when needed.",
     "processes": "PTY/session IDs and browser/server handles are transient. Inspect live state instead of reusing old process handles.",
-    "paid_media": "Do not assume the old Higgsfield balance or approve new spending from this handoff. Reuse accepted media unless the user explicitly scopes another generation."
+    "paid_media": "Do not assume the old Higgsfield balance or approve new spending from this handoff. Reuse accepted media unless the user explicitly scopes another generation.",
+    "routine_task_authorization": "The existing runner fix, relevant checks, commits, source push and publication to the existing redesign previews are already authorised. Do not add repeated conversational approval requests. Runtime gates still govern actual operations."
   },
   "original_content_reference": {
     "current_original_domain": "https://evahealth.es",
     "archive": "lib/site-content/original-content.json",
     "availability": "Original public domain was inaccessible through the reader during the latest review; the local complete archive was used. Historical marketing claims need evidence before reuse."
   },
-  "new_session_prompt": "Continue EVA in /workspace/eva-playback-review. Read AGENTS.md, docs/SESSION_HANDOFF.json, docs/AGENT_REVIEW_WORKFLOW.md and docs/normal-explanation-preview-qa.json. Native 70 is published. At the owner’s request, the independent hs-CRP example is 2.9 mg/L; Lab’s reference range is strict <3 mg/L, sourced to The Valley Hospital’s published catalog. The AHA lower relative-risk category remains <1 mg/L. Both use one 0–5 scale: lab cutoff60%, lower cutoff20%, sample58%. The recommendation footer and obsolete >2 review directive are removed. Preserve the slim two-row dotted plots,28px height,14px rings,4px cores, existing glass and typography. The nearby lab cutoff extends above and below the marker without moving either position. Eight native EN/ES profiles, four text/graphic contrast profiles and no-JavaScript checks pass. Agent checks are not actual owner acceptance. Other chapters, dashboard data, hero, prices, runner and media remain unchanged. evahealth.es cutover stays on hold. Latest owner request is a visible explanation and durable review workflow; The owner requested a visual preview and independent judgment: exact paragraph is implemented only on preview/normal-explanation-20261124, source39485db042574a40d2a2f814e3b1e466ab2fa7be. See docs/normal-explanation-preview-qa.json and rendered screenshots. Do not apply the new paragraph to main or publish it before further owner direction. Follow docs/AGENT_REVIEW_WORKFLOW.md for every change.",
+  "new_session_prompt": "Continue EVA from the actual GitHub repository root (this Cloud checkout: /workspace/eva-runner-final/site). Read current_runner_repair, AGENTS.md and docs/runner-final-20261204/MANAGER_HANDOFF.md/REVIEW_INDEX.json. Current UI7 fingerprint 6d003f54ebac41fdd91ac96269cddc83cff292d53f9e8eda61c07b8ed2303c84 is built, with nine bounded visual/source/control scopes passing; final J03 timing analysis and publication are pending. Preserve the two specific runner fixes and all Alexv9/lower-page/business source. Do not reset to Native70, restart old proposals or ask again for already-authorised routine fixes/checks/commit/push/existing-preview publication. Active platform gates remain; customer-domain/DNS/real account/upload/purchase cutover is on hold. Record actual final native receipts and never infer publication from Git alone.",
   "coordination": {
     "note": "docs/SESSION_COORDINATION.json",
     "delivery": "Shared repository; direct messaging into the separate Codex chat is unavailable.",
@@ -1991,12 +2018,12 @@
     "next_content_section": "#volver-a-la-vida"
   },
   "active_continuation": {
-    "thread_id": "6af4821e-7ab0-8191-a284-1767aa9110e7",
-    "date": "2026-11-24",
-    "user_direction": "Show the explanation visually and obtain a fresh independent judgment against the saved criteria.",
-    "synchronized_main_commit": "58bac762100a18c440b38429dee95f4663194e2d",
-    "live_version": 70,
-    "status": "Native70 remains live; isolated explanation preview rendered in nine profiles. New independent judge: ready to show, no critical failure or required revision. Preview is not applied to main or published."
+    "date": "2026-12-04",
+    "status": "UI7_FROZEN_NINE_SCOPED_REVIEWS_PASS_FINAL_TIMING_PUBLICATION_PENDING",
+    "scope": "Two bounded runner repairs plus regressions found by actual frame review; all other current landing work preserved.",
+    "current_ui_sha256": "6d003f54ebac41fdd91ac96269cddc83cff292d53f9e8eda61c07b8ed2303c84",
+    "public_version_claim": null,
+    "current_record": "docs/runner-final-20261204/MANAGER_HANDOFF.md"
   },
   "content_refinement_completion": {
     "status": "All planned content and review-site browser QA complete",
@@ -2702,5 +2729,71 @@
     "preview_commit": "39485db042574a40d2a2f814e3b1e466ab2fa7be",
     "independent_judge": "docs/normal-explanation-preview/independent-judge.md",
     "judge_recommendation": "ready to show"
-  }
+  },
+  "historical_mobile_hero_publication_v80": {
+    "date": "2026-12-02",
+    "version": 80,
+    "status": "succeeded",
+    "site_commit": "d2fddab2a12930a04642721cb24a7b5befb5959a",
+    "deployment_id": "appgdep_6b109a26e910819187cc2b203c4b8048",
+    "github_commit": "475e1b25225206950d866b9fe38bccb42eb4abd7",
+    "url": "https://eva-content-review.jdlagop.chatgpt.site/en",
+    "scope": "Mobile opening hero actions in app/hero-kit.css. The animated layout places the action row 8px above chapter controls. The reduced-motion layout anchors the actions above the safe area.",
+    "verification": "TypeScript and production build passed. Chromium viewport checks covered 393x714 EN, 320x568 ES, 430x932 EN, 375x667 ES reduced motion and 1440x900 EN. Both link centers hit their targets in every case. Phone hardware was not tested."
+  },
+  "historical_current_fields_before_runner_ui7": {
+    "handoff_status": "NATIVE70_UNCHANGED_EXPLANATION_RENDERED_PREVIEW_READY_FOR_OWNER",
+    "immediate_instruction": "Native 70 is published. At the owner’s request, the independent hs-CRP example is 2.9 mg/L; Lab’s reference range is strict <3 mg/L, sourced to The Valley Hospital’s published catalog. The AHA lower relative-risk category remains <1 mg/L. Both use one 0–5 scale: lab cutoff60%, lower cutoff20%, sample58%. The recommendation footer and obsolete >2 review directive are removed. Preserve the slim two-row dotted plots,28px height,14px rings,4px cores, existing glass and typography. The nearby lab cutoff extends above and below the marker without moving either position. Eight native EN/ES profiles, four text/graphic contrast profiles and no-JavaScript checks pass. Agent checks are not actual owner acceptance. Other chapters, dashboard data, hero, prices, runner and media remain unchanged. evahealth.es cutover stays on hold. Latest owner request is a visible explanation and durable review workflow; The owner requested a visual preview and independent judgment: exact paragraph is implemented only on preview/normal-explanation-20261124, source39485db042574a40d2a2f814e3b1e466ab2fa7be. See docs/normal-explanation-preview-qa.json and rendered screenshots. Do not apply the new paragraph to main or publish it before further owner direction. Follow docs/AGENT_REVIEW_WORKFLOW.md for every change.",
+    "source_of_truth": {
+      "checkout": "/workspace/eva-runner-final/site",
+      "default_branch": "main",
+      "project_id": "appgprj_6ae2409926cc819180f1453af398551d",
+      "site_origin": "https://eva-content-review.jdlagop.chatgpt.site",
+      "review_home_english": "https://eva-content-review.jdlagop.chatgpt.site/en",
+      "review_home_spanish": "https://eva-content-review.jdlagop.chatgpt.site/es",
+      "hosting_manifest": ".openai/hosting.json",
+      "static_output": "dist/client",
+      "git_origin": "https://github.com/imthejuandi/EvaRebranded.git",
+      "historical_github": "https://github.com/imthejuandi/EvaRebranded",
+      "github_status": "Canonical GitHub main; current UI7 review worktree is not yet recorded as a published commit. Record exact pushed/deployed SHAs separately.",
+      "historical_site": "https://eva-system-04.jdlagop.chatgpt.site",
+      "historical_provenance_file": "docs/migration-source.json",
+      "historical_file_caution": "This file describes the earlier migration. The current hosting manifest and live Site receipts govern deployment identity.",
+      "strategy_page": {
+        "page_id": "page_d64d0b8a48cc819193984e035ebdca7d",
+        "url": "https://chatgpt.com/space/page_d64d0b8a48cc819193984e035ebdca7d"
+      },
+      "implementation_guides": [
+        "docs/existing-landing-adaptation-plan.json",
+        "docs/existing-landing-copy-plan.json",
+        "docs/existing-landing-adaptation-design.json"
+      ],
+      "guide_precedence": "Current source, AGENTS.md and current_runner_repair/runner-final-20261204 records supersede historical Native70 and earlier isolated proposals. Preserve completed lower-page Alexv9 work and do not restart the rejected generic proposal.",
+      "audience_at_release": "public",
+      "canonical_github": "https://github.com/imthejuandi/EvaRebranded",
+      "canonical_github_branch": "main",
+      "launch_handoff": "docs/LAUNCH_HANDOFF.md",
+      "working_branch": "review/runner-final-20261204",
+      "runner_review_index": "docs/runner-final-20261204/REVIEW_INDEX.json"
+    },
+    "next_session_start": [
+      "Read AGENTS.md, this handoff and docs/SESSION_COORDINATION.json; inspect current source/native Site state and preserve dirty work.",
+      "Current native70 UI 58bac762100a18c440b38429dee95f4663194e2d. Read docs/range-example-edit-brief.md and docs/range-graphic-qa.json. Preserve2.9/<3/<1 exact common-scale coordinates; the separate new explanation remains a proposal until owner review.",
+      "All planned landing content and final actual browser QA are complete. Follow specific user feedback; do not restart completed chapters or treat older static-only QA reports as current open work.",
+      "For new changes, use relevant checks from scripts/browser-qa/README.md. Installed Playwright/system Chromium works even when interactive CUA fails. Verify the actual current native Site version; the review query does not pin a release.",
+      "Keep the version 36 order, version 37 free-first closing, version 38 non-overlay review shortcut and corrected first-kit entry copy. Preserve all clinical/commercial qualifications, exact founder quote, accepted media/motion and meaningful numbers.",
+      "Routine relevant edits/checks/commits/pushes/review-site publication remain authorized. Real production cutover, purchases, health-data mutation or external messages need separate scope.",
+      "Preserve the actual installed Hanken 400/600 faces and shared proof-system.css. Keep mobile evidence-before-CTA focus order, quiet optional marker controls and final glass contrast; do not restore unavailable font weights or broad text-washing inner glows."
+    ],
+    "new_session_prompt": "Continue EVA in /workspace/eva-playback-review. Read AGENTS.md, docs/SESSION_HANDOFF.json, docs/AGENT_REVIEW_WORKFLOW.md and docs/normal-explanation-preview-qa.json. Native 70 is published. At the owner’s request, the independent hs-CRP example is 2.9 mg/L; Lab’s reference range is strict <3 mg/L, sourced to The Valley Hospital’s published catalog. The AHA lower relative-risk category remains <1 mg/L. Both use one 0–5 scale: lab cutoff60%, lower cutoff20%, sample58%. The recommendation footer and obsolete >2 review directive are removed. Preserve the slim two-row dotted plots,28px height,14px rings,4px cores, existing glass and typography. The nearby lab cutoff extends above and below the marker without moving either position. Eight native EN/ES profiles, four text/graphic contrast profiles and no-JavaScript checks pass. Agent checks are not actual owner acceptance. Other chapters, dashboard data, hero, prices, runner and media remain unchanged. evahealth.es cutover stays on hold. Latest owner request is a visible explanation and durable review workflow; The owner requested a visual preview and independent judgment: exact paragraph is implemented only on preview/normal-explanation-20261124, source39485db042574a40d2a2f814e3b1e466ab2fa7be. See docs/normal-explanation-preview-qa.json and rendered screenshots. Do not apply the new paragraph to main or publish it before further owner direction. Follow docs/AGENT_REVIEW_WORKFLOW.md for every change.",
+    "active_continuation": {
+      "thread_id": "6af4821e-7ab0-8191-a284-1767aa9110e7",
+      "date": "2026-11-24",
+      "user_direction": "Show the explanation visually and obtain a fresh independent judgment against the saved criteria.",
+      "synchronized_main_commit": "58bac762100a18c440b38429dee95f4663194e2d",
+      "live_version": 70,
+      "status": "Native70 remains live; isolated explanation preview rendered in nine profiles. New independent judge: ready to show, no critical failure or required revision. Preview is not applied to main or published."
+    }
+  },
+  "updated_utc": "2026-12-04T21:53:21.401507+00:00"
 }

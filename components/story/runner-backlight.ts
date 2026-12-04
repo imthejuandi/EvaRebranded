@@ -1,4 +1,5 @@
 import {RUNNER_CAMERA_PLAYBACK_RATE} from './runner-trigger-player';
+import {createRunnerLightingKeyframes} from './runner-lighting-keyframes';
 
 // Both directions were exported from the same 148-frame, 60 Hz lighting shot.
 const FRAMES = 148;
@@ -19,13 +20,86 @@ export function createRunnerBacklight(
     video.playbackRate = RUNNER_CAMERA_PLAYBACK_RATE;
   }
   const ctx = canvas.getContext('2d', {alpha: false});
+  const hdFrames=format==='desktop' && ctx ? createRunnerLightingKeyframes(canvas,ctx) : undefined;
   const cellWidth = format === 'desktop' ? 640 : 366;
   const cellHeight = format === 'desktop' ? 360 : 405;
   const cache = new Map<number, HTMLImageElement>();
   let direction: Direction | undefined, source: Source = 'video', serial = 0;
   let lastDrawn = -1, drawnFrom: Source | undefined, presented = -1, callback = 0;
   let lastMovement = 0, awaitingSheet = -1, sheetSince = 0, starting = false;
+  let movedSinceChoice=false;
+  let disposed=false;
+  const primed=new WeakSet<HTMLVideoElement>();
+  const priming=new Map<HTMLVideoElement,()=>void>();
   const currentVideo = () => direction === 'reverse' ? backward : forward;
+
+  function cancelPriming() {
+    for (const stop of priming.values()) stop();
+    priming.clear();
+  }
+
+  function primeVideo(video:HTMLVideoElement) {
+    if (disposed || priming.has(video) || typeof video.requestVideoFrameCallback!=='function') return;
+    if (direction && source==='video' && video===currentVideo() && !video.paused && !video.ended) return;
+    if (primed.has(video) && video.paused && !video.seeking && video.currentTime<.002) return;
+    const token=serial;
+    let done=false, began=false, returning=false, zeroPresented=false, frameCallback=0, timer=0;
+    const valid=()=>!done && !disposed && token===serial;
+    function clean() {
+      if (frameCallback) video.cancelVideoFrameCallback?.(frameCallback);
+      frameCallback=0;clearTimeout(timer);
+      video.removeEventListener('loadeddata',begin);
+      video.removeEventListener('seeked',settle);
+      video.removeEventListener('error',stop);
+      priming.delete(video);
+    }
+    function stop() {
+      if (done) return;
+      done=true;clean();
+      if (began && !video.paused) video.pause();
+    }
+    function capture(_:number, metadata:VideoFrameCallbackMetadata) {
+      frameCallback=0;
+      if (!valid()) return;
+      video.pause();
+      if (metadata.mediaTime<.5/60 && video.currentTime<.002) {
+        zeroPresented=true;settle();
+        return;
+      }
+      if (returning) {stop();return;}
+      returning=true;
+      frameCallback=video.requestVideoFrameCallback(capture);
+      try {video.currentTime=0;} catch {stop();}
+    }
+    function settle() {
+      if (!valid() || video.seeking) return;
+      if (!began) {begin();return;}
+      if (!zeroPresented || video.currentTime>=.002) return;
+      primed.add(video);done=true;clean();
+      canvas.dispatchEvent(new Event('eva-backlight-ready'));
+    }
+    function begin() {
+      if (!valid() || began || video.error || video.readyState<2 || video.seeking) return;
+      began=true;timer=window.setTimeout(stop,400);
+      frameCallback=video.requestVideoFrameCallback(capture);
+      if (video.currentTime>.001 || video.ended) {
+        returning=true;
+        try {video.pause();video.currentTime=0;} catch {stop();}
+      } else void video.play().catch(stop);
+    }
+    priming.set(video,stop);
+    video.addEventListener('loadeddata',begin);
+    video.addEventListener('seeked',settle);
+    video.addEventListener('error',stop);
+    begin();
+  }
+
+  function isReady(reverse=false) {
+    const video=reverse?backward:forward;
+    const nativeReady=!video.error && !video.seeking && video.readyState>=2 &&
+      (typeof video.requestVideoFrameCallback!=='function' || (primed.has(video) && video.currentTime<.002));
+    return !!hdFrames?.ready || nativeReady;
+  }
 
   function sheet(index: number) {
     let image = cache.get(index);
@@ -41,6 +115,7 @@ export function createRunnerBacklight(
   }
 
   function pause() {
+    cancelPriming();
     const video = currentVideo();
     if (callback) video.cancelVideoFrameCallback?.(callback);
     callback = 0;
@@ -55,6 +130,7 @@ export function createRunnerBacklight(
     const video = currentVideo();
     if (starting || !video.paused || video.ended || video.seeking) return;
     const token = serial;
+    primed.delete(video);
     starting = true;
     if (typeof video.requestVideoFrameCallback === 'function' && !callback) {
       const capture = (_: number, frame: VideoFrameCallbackMetadata) => {
@@ -77,14 +153,18 @@ export function createRunnerBacklight(
     pause();
     direction=next;
     presented=-1;
+    movedSinceChoice=false;
     lastMovement=performance.now();
     awaitingSheet=-1;
     const video=currentVideo();
     const atStart=next==='forward' ? from<.001 : from>.999;
-    source=atStart && !video.error && video.readyState>=2 ? 'video' : 'frames';
+    const proven=primed.has(video) && !video.seeking && video.currentTime<.002;
+    const preparedFallback=!!hdFrames?.ready && !proven && typeof video.requestVideoFrameCallback==='function';
+    source=atStart && !video.error && !!video.getAttribute('src') && !preparedFallback ? 'video' : 'frames';
     if (source==='video') {
       try { if (video.currentTime>.001 || video.ended) video.currentTime=0; }
       catch {source='frames';}
+      if (proven && source==='video') presented=0;
       if (source==='video') startNative();
     }
   }
@@ -96,6 +176,7 @@ export function createRunnerBacklight(
     canvas.dataset.backlightSource=kind;
     canvas.dataset.backlightDirection=direction;
     canvas.hidden=false;
+    if(direction==='reverse'?frame<LAST:frame>0)movedSinceChoice=true;
   }
 
   function drawImage(img: HTMLVideoElement | HTMLImageElement, frame:number, kind:Source) {
@@ -113,6 +194,14 @@ export function createRunnerBacklight(
     if (direction!==nextDirection) choose(nextDirection,from);
     const now=performance.now();
     const video=currentVideo();
+    // A gesture may arrive before a cold native source becomes decodable.
+    // Until a fallback has actually moved, its original matching endpoint is
+    // still visible: adopt the newly ready native film instead of timing out
+    // to a still while that film sits paused with usable pixels.
+    const atStart=reverse?from>.999:from<.001;
+    if(source!=='video'&&!movedSinceChoice&&atStart&&!video.error&&video.readyState>=2&&!video.seeking){
+      source='video';presented=-1;lastMovement=now;startNative();
+    }
     if (source==='video') {
       if (video.ended) {
         if (!reverse && final.complete && final.naturalWidth) drawImage(final,LAST,'video');
@@ -142,25 +231,44 @@ export function createRunnerBacklight(
     if (source==='frames' && ctx) {
       next = reverse ? Math.max(next, from - MAX_SAMPLED_STEP) : Math.min(next, from + MAX_SAMPLED_STEP);
       const frame = Math.max(0, Math.min(LAST, Math.round(next * LAST)));
-      const index=Math.floor(frame/30), neighbor=index+(reverse?-1:1);
-      const image=sheet(index);
-      if (neighbor>=0 && neighbor<=Math.floor(LAST/30)) sheet(neighbor);
-      for (const key of cache.keys()) if (key!==index && key!==neighbor) cache.delete(key);
-      if (image.complete && image.naturalWidth) {
-        if (frame!==lastDrawn || drawnFrom!=='frames' || canvas.hidden) {
-          if (canvas.width!==cellWidth || canvas.height!==cellHeight) {canvas.width=cellWidth;canvas.height=cellHeight;}
-          const cell=frame%30;
-          ctx.drawImage(image,cell%6*cellWidth,Math.floor(cell/6)*cellHeight,cellWidth,cellHeight,0,0,cellWidth,cellHeight);
-          stamp(frame,'frames');
+      if (hdFrames) {
+        // A has already ended whenever the B transport needs a frame.
+        hdFrames.prefetch();
+        hdFrames.warm();
+        const retained=frame===lastDrawn && drawnFrom==='frames' && !canvas.hidden;
+        if (retained || hdFrames.draw(frame)) {
+          if (!retained) stamp(frame,'frames');
+          awaitingSheet=-1;
+          if (!reverse && next===1 && final.complete && final.naturalWidth) drawImage(final,LAST,'frames');
+          return next;
         }
-        awaitingSheet=-1;
-        if (!reverse && next===1 && final.complete && final.naturalWidth) drawImage(final,LAST,'frames');
-        return next;
+        if (awaitingSheet!==-2) {awaitingSheet=-2;sheetSince=now;}
+        if (!hdFrames.failed && now-sheetSince<2500) return from;
+        source='still';
+      } else {
+        const index=Math.floor(frame/30), neighbor=index+(reverse?-1:1);
+        const image=sheet(index);
+        if (neighbor>=0 && neighbor<=Math.floor(LAST/30)) sheet(neighbor);
+        for (const key of cache.keys()) if (key!==index && key!==neighbor) cache.delete(key);
+        if (image.complete && image.naturalWidth) {
+          if (frame!==lastDrawn || drawnFrom!=='frames' || canvas.hidden) {
+            if (canvas.width!==cellWidth || canvas.height!==cellHeight) {canvas.width=cellWidth;canvas.height=cellHeight;}
+            const cell=frame%30;
+            ctx.drawImage(image,cell%6*cellWidth,Math.floor(cell/6)*cellHeight,cellWidth,cellHeight,0,0,cellWidth,cellHeight);
+            stamp(frame,'frames');
+          }
+          awaitingSheet=-1;
+          if (!reverse && next===1 && final.complete && final.naturalWidth) drawImage(final,LAST,'frames');
+          return next;
+        }
+        if (awaitingSheet!==index) {awaitingSheet=index;sheetSince=now;}
+        if (!image.complete && now-sheetSince<2500) return from;
+        source='still';
       }
-      if (awaitingSheet!==index) {awaitingSheet=index;sheetSince=now;}
-      if (!image.complete && now-sheetSince<2500) return from;
-      source='still';
     }
+    // This image is only a final failure recovery. A healthy native hold or
+    // prepared photographic bank already owns its exact final pixels.
+    if(source==='still'&&!final.getAttribute('src')&&final.dataset.runnerEndpoint)final.src=final.dataset.runnerEndpoint;
     // Failed media must still permit reading the evidence and returning.
     if (!reverse && next===1 && final.complete && final.naturalWidth) drawImage(final,LAST,'still');
     return next;
@@ -173,5 +281,12 @@ export function createRunnerBacklight(
     drawnFrom=undefined;
     canvas.hidden=true;
   }
-  return {advance, pause, reset, warm: () => sheet(0), dispose() {reset();cache.clear();}};
+  return {advance, pause, reset, prefetch:()=>hdFrames?.prefetch(), isReady,
+    prime(reverse=false) {
+      const video=reverse?backward:forward;
+      if(video.error){hdFrames?.prefetch();hdFrames?.warm();}
+      primeVideo(video);
+    },
+    warm:()=>hdFrames ? hdFrames.warm() : sheet(0),
+    dispose() {disposed=true;reset();hdFrames?.dispose();cache.clear();}};
 }

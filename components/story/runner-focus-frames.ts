@@ -1,27 +1,55 @@
 import {RUNNER_APPROACH_LAST_FRAME} from './runner-approach-clock.ts';
 import {runnerRegistrationOverlay,type RunnerRegistrationMask} from './runner-registration-mask.ts';
+import supportLayout from './runner-support-layout.json' with {type:'json'};
+import supportBounds from './runner-support-bounds.json' with {type:'json'};
 
 // These are the same 300 frames as the 60 Hz mobile camera shot. A compact
 // set of sheets keeps the focus pull available when inline video cannot play.
 const LAST_FRAME = RUNNER_APPROACH_LAST_FRAME, PER_SHEET = 30, COLUMNS = 6;
+const LAST_SHEET=Math.floor(LAST_FRAME/PER_SHEET);
 
 type Frame = ImageBitmap | HTMLCanvasElement;
-type Cells = {frames: Frame[]; ready: boolean; failed: boolean; disposed: boolean};
+type Offset = {x:number; y:number};
+type DecodedCells = {frames: ImageBitmap[]; offsets?: Offset[]};
+type Cells = {frames: Frame[]; offsets: Offset[]; ready: boolean; failed: boolean; disposed: boolean; compact: boolean; offsetX: number};
 
-export function createRunnerFocusFrames(canvas: HTMLCanvasElement, format: 'mobile' | 'desktop' = 'mobile', registration?:()=>RunnerRegistrationMask|undefined) {
-  const WIDTH = format === 'mobile' ? 366 : 640, HEIGHT = format === 'mobile' ? 405 : 360;
+export function createRunnerFocusFrames(canvas: HTMLCanvasElement, format: 'mobile' | 'desktop' = 'mobile', registration?:()=>RunnerRegistrationMask|undefined, extended = false) {
+  const WIDTH = extended ? supportLayout.cellWidth : format === 'mobile' ? 366 : 640, HEIGHT = extended ? supportLayout.cellHeight : format === 'mobile' ? 405 : 360;
   const context = canvas.getContext('2d', {alpha: false});
   const cache = new Map<number, Cells>();
-  let drawn = -1, alive = true, presented = false;
+  let drawn = -1, drawnField = '', alive = true, presented = false;
+  const currentField=()=>registration?.()?.field??'rgb('+supportLayout.field.join(' ')+')';
   let worker: Worker | undefined, requestId = 0;
+  let preparation = Promise.resolve();
   let overlay:HTMLCanvasElement|null=null,overlayKey='';
   const registered=(weight:number)=>{
     const mask=registration?.();if(!mask||!context||weight<=0)return;
     const key=JSON.stringify(mask);
-    if(key!==overlayKey){overlay=runnerRegistrationOverlay(WIDTH,HEIGHT,mask);overlayKey=key;}
+    if(key!==overlayKey){
+      if(extended){
+        // The photographed 1920x1080 plane keeps its original coordinates
+        // inside the extended source and its reduced-raster cells.
+        // Keep the old registration in its original pixel coordinate system.
+        const ratio=supportLayout.sourceWidth/supportLayout.cellWidth;
+        const original=runnerRegistrationOverlay(supportLayout.originalWidth/ratio,supportLayout.originalHeight/ratio,mask);
+        overlay=document.createElement('canvas');overlay.width=WIDTH;overlay.height=HEIGHT;
+        const padded=overlay.getContext('2d');
+        if(padded){
+          padded.fillStyle=mask.field;padded.fillRect(0,0,WIDTH,HEIGHT);
+          if(original){
+            // Preserve the original overlay's transparent runner aperture.
+            // Source-over cannot clear the opaque extended field beneath it.
+            const left=supportLayout.sourceLeft/ratio;
+            padded.clearRect(left,0,original.width,original.height);
+            padded.drawImage(original,left,0);
+          }
+        }
+      }else overlay=runnerRegistrationOverlay(WIDTH,HEIGHT,mask);
+      overlayKey=key;
+    }
     if(overlay){context.globalAlpha=weight;context.drawImage(overlay,0,0);context.globalAlpha=1;}
   };
-  const requests = new Map<number, {resolve(frames: ImageBitmap[]): void; reject(error: Error): void; timeout: ReturnType<typeof setTimeout>}>();
+  const requests = new Map<number, {resolve(cells: DecodedCells): void; reject(error: Error): void; timeout: ReturnType<typeof setTimeout>}>();
   canvas.width = WIDTH;
   canvas.height = HEIGHT;
 
@@ -35,40 +63,51 @@ export function createRunnerFocusFrames(canvas: HTMLCanvasElement, format: 'mobi
   };
   if (typeof Worker !== 'undefined') {
     try {
-      worker = new Worker('/art/runner-scroll/frame-decoder.js', {name: 'eva-runner-focus-frames'});
+      worker = new Worker('/art/runner-scroll/frame-decoder.js'+(extended?'?version=20261204-alpha-roi':''), {name: 'eva-runner-focus-frames'});
       worker.onerror = event => {event.preventDefault();stopWorker();};
-      worker.onmessage = (event: MessageEvent<{id: number; frames?: ImageBitmap[]; error?: string}>) => {
-        const {id, frames, error} = event.data;
+      worker.onmessage = (event: MessageEvent<{id: number; frames?: ImageBitmap[]; offsets?: Offset[]; error?: string}>) => {
+        const {id, frames, offsets, error} = event.data;
         const request = requests.get(id);
         if (!request) {frames?.forEach(frame => frame.close());return;}
         requests.delete(id);clearTimeout(request.timeout);
-        if (frames && !error) request.resolve(frames);
+        if (frames && !error) request.resolve({frames,offsets});
         else {frames?.forEach(frame => frame.close());request.reject(new Error(error ?? 'Missing decoded frames'));}
       };
     } catch {stopWorker();}
   }
-  const decodeInWorker = (path: string, count: number) => new Promise<ImageBitmap[]>((resolve, reject) => {
+  const decodeInWorker = (path: string, count: number, width = WIDTH, height = HEIGHT, bounds?:number[][]) => new Promise<DecodedCells>((resolve, reject) => {
     if (!worker) {reject(new Error('Use main decoder'));return;}
     const id = ++requestId;
     const timeout = setTimeout(() => {requests.delete(id);reject(new Error('Frame decode timed out'));}, 3600);
     requests.set(id, {resolve, reject, timeout});
-    try {worker.postMessage({id, path, count, width: WIDTH, height: HEIGHT});}
+    try {worker.postMessage({id, path, count, width, height, ...(extended?{alpha:true,trim:true,...(bounds?{bounds}:{})}:{})});}
     catch {requests.delete(id);clearTimeout(timeout);reject(new Error('Frame worker transfer unavailable'));}
   });
 
   const disposeCells = (cells: Cells) => {
     cells.disposed = true;
-    cells.frames.forEach(frame => {if ('close' in frame) frame.close();});
-    cells.frames = [];
+    cells.frames.forEach(frame => {if ('close' in frame) frame.close();else {frame.width=1;frame.height=1;}});
+    cells.frames = [];cells.offsets=[];
   };
   const load = (path: string, count: number, ready?: () => void, mayPrime = true): Cells => {
-    const cells: Cells = {frames: [], ready: false, failed: false, disposed: false};
-    const source = '/art/runner-scroll/focus-reframed-' + format + '/' + path + '.webp';
-    void (async () => {
-      let prepared: ImageBitmap[] | undefined;
-      try {prepared = await decodeInWorker(source, count);} catch {/* Retain compatibility without workers. */}
-      if (!alive || cells.disposed) {prepared?.forEach(frame => frame.close());return;}
-      if (prepared) cells.frames = prepared;
+    // The blurred entry/release needs only the original photographed area.
+    // Keeping those cells compact avoids retaining 60 mostly empty tall rasters.
+    const compact=extended&&path.startsWith('native-');
+    const ratio=supportLayout.sourceWidth/supportLayout.cellWidth;
+    const sourceWidth=compact?supportLayout.originalWidth/ratio:WIDTH;
+    const sourceHeight=compact?supportLayout.originalHeight/ratio:HEIGHT;
+    const cells: Cells = {frames: [], offsets: [], ready: false, failed: false, disposed: false, compact, offsetX:compact?supportLayout.sourceLeft/ratio:0};
+    const source = extended
+      ? supportLayout.assetBase + 'focus-complete-desktop/' + path + '.webp'
+      : '/art/runner-scroll/focus-reframed-' + format + '/' + path + '.webp';
+    const bounds=extended&&!compact&&supportBounds.version===1&&supportBounds.columns===COLUMNS&&sourceWidth===supportBounds.cellWidth&&sourceHeight===supportBounds.cellHeight
+      ? (supportBounds.sheets as Record<string,number[][]>)[path]:undefined;
+    const prepare = async () => {
+      if (!alive || cells.disposed) return;
+      let prepared: DecodedCells | undefined;
+      try {prepared = await decodeInWorker(source, count,sourceWidth,sourceHeight,bounds);} catch {/* Retain compatibility without workers. */}
+      if (!alive || cells.disposed) {prepared?.frames.forEach(frame => frame.close());return;}
+      if (prepared) {cells.frames = prepared.frames;cells.offsets=prepared.offsets??[];}
       else {
         let decoded: ImageBitmap | HTMLImageElement;
         try {
@@ -88,19 +127,19 @@ export function createRunnerFocusFrames(canvas: HTMLCanvasElement, format: 'mobi
         try {
           for (let cell = 0; cell < count; cell++) {
             if (!alive || cells.disposed) return;
-            const x = cell % COLUMNS * WIDTH, y = Math.floor(cell / COLUMNS) * HEIGHT;
+            const x = cell % COLUMNS * sourceWidth, y = Math.floor(cell / COLUMNS) * sourceHeight;
             let frame: Frame;
             try {
               if (typeof createImageBitmap !== 'function' || decoded instanceof HTMLImageElement) throw new Error('Use raster cells');
-              frame = await createImageBitmap(decoded, x, y, WIDTH, HEIGHT);
+              frame = await createImageBitmap(decoded, x, y, sourceWidth, sourceHeight);
             } catch {
               // Older WebKit still gets a small raster source, never the full
               // compressed sheet on the critical presentation path.
               frame = document.createElement('canvas');
-              frame.width = WIDTH;frame.height = HEIGHT;
-              const raster = frame.getContext('2d', {alpha: false, willReadFrequently: true});
+              frame.width = sourceWidth;frame.height = sourceHeight;
+              const raster = frame.getContext('2d', {alpha: extended, willReadFrequently: true});
               if (!raster) throw new Error('No frame raster');
-              raster.drawImage(decoded, x, y, WIDTH, HEIGHT, 0, 0, WIDTH, HEIGHT);
+              raster.drawImage(decoded, x, y, sourceWidth, sourceHeight, 0, 0, sourceWidth, sourceHeight);
             }
             if (!alive || cells.disposed) {if ('close' in frame) frame.close();return;}
             cells.frames.push(frame);
@@ -114,25 +153,40 @@ export function createRunnerFocusFrames(canvas: HTMLCanvasElement, format: 'mobi
       if (context && !presented && mayPrime) {
         // Warm one already-decoded cell, only before the first presentation.
         // Never batch raster uploads or read pixels during the moving shot.
-        context.drawImage(cells.frames[0], 0, 0);
+        paint(cells,0);
         try {
           context.getImageData(0, 0, 1, 1);
         } catch {/* Frame rendering does not require pixel readback. */}
-        const entry = cache.get(0)?.frames[0];
-        if (entry) {context.drawImage(entry, 0, 0);drawn = 0;}
+        const entry = cache.get(0);
+        if (entry?.frames[0]) {paint(entry,0);drawn = 0;}
         else drawn = -1;
       }
       ready?.();
-    })().catch(() => {cells.failed = true;});
+    };
+    if(extended){
+      // Larger support sheets must not retain four simultaneous decoder
+      // surfaces during entry. Native playback remains the primary path.
+      const task=preparation.then(prepare);
+      preparation=task.catch(()=>{cells.failed=true;});
+    }else void prepare().catch(() => {cells.failed = true;});
     return cells;
   };
-  const draw = (cells: Cells, cell: number) => {
-    if (!context || !cells.ready) return false;
+  const paint = (cells: Cells, cell: number) => {
+    if (!context) return false;
     const frame = cells.frames[cell];
     if (!frame) return false;
-    context.drawImage(frame, 0, 0);
+    if(extended){
+      // Offline alpha preserves exact native ink without a lossy WebP tint.
+      // Fill before every paint, including hidden preparation and gate cells.
+      drawnField=currentField();
+      context.fillStyle=drawnField;
+      context.fillRect(0,0,WIDTH,HEIGHT);
+    }
+    const offset=cells.offsets[cell];
+    context.drawImage(frame, cells.offsetX+(offset?.x??0), offset?.y??0);
     return true;
   };
+  const draw = (cells: Cells, cell: number) => cells.ready && paint(cells,cell);
   const get = (index: number, mayPrime = true) => {
     let sheet = cache.get(index);
     if (!sheet) {
@@ -146,7 +200,9 @@ export function createRunnerFocusFrames(canvas: HTMLCanvasElement, format: 'mobi
   const gates = load('native-preroll', 33);
   const release = load('native-release', 27);
   const entry = get(0);
-  get(1);
+  // An actual sampled shot prepares its next sheet from render(). A healthy
+  // native shot needs only registered entry pixels and no second tall atlas.
+  if(!extended)get(1);
 
   function render(progress: number, reverse: boolean) {
     if (!context) return 'unavailable' as const;
@@ -154,15 +210,24 @@ export function createRunnerFocusFrames(canvas: HTMLCanvasElement, format: 'mobi
     const index = Math.floor(frame / PER_SHEET);
     const sheet = get(index);
     const next = index + (reverse ? -1 : 1);
-    if (drawn !== frame) {
+    const ahead=extended?next+(reverse?-1:1):-1;
+    const keepTail=extended&&!reverse&&index>=LAST_SHEET-2;
+    if (drawn !== frame || (extended && drawnField!==currentField())) {
       if (!draw(sheet, frame % PER_SHEET)) return sheet.failed ? 'unavailable' as const : 'loading' as const;
       drawn = frame;
     }
     if (next >= 0 && next <= Math.floor(LAST_FRAME / PER_SHEET)) get(next);
+    // One large sheet can take longer than its half-second on screen. Only
+    // actual sampled playback gets a second lookahead; native playback never
+    // pays this preparation or keeps these raster cells resident.
+    if (ahead >= 0 && ahead <= Math.floor(LAST_FRAME / PER_SHEET)) get(ahead);
     // A pending target must not evict the sheet still on screen. The source
     // clock may request an earlier cell there on its next paint while waiting.
     // Keep the prepared entry sheet for a new gesture after a top reset.
-    for (const [key, cells] of cache) if (key !== 0 && key !== index && key !== next) {disposeCells(cells);cache.delete(key);}
+    // At the endpoint keep the final three sheets already prepared by forward
+    // playback. Dropping07/08 here only to decode them again on reverse wastes
+    // its entire first lookahead interval without reducing the normal bound.
+    for (const [key, cells] of cache) if (key !== 0 && key !== index && key !== next && key !== ahead && !(keepTail&&key>=LAST_SHEET-2)) {disposeCells(cells);cache.delete(key);}
     canvas.dataset.focusFrame = String(frame);
     canvas.dataset.focusSource = 'camera';
     presented = true;
@@ -175,10 +240,13 @@ export function createRunnerFocusFrames(canvas: HTMLCanvasElement, format: 'mobi
     warm(progress: number, reverse = false) {
       const frame = Math.min(LAST_FRAME, Math.max(0, Math.round(progress * LAST_FRAME)));
       const index = Math.floor(frame / PER_SHEET), next = index + (reverse ? -1 : 1);
+      const ahead=extended?next+(reverse?-1:1):-1;
+      const keepTail=extended&&!reverse&&index>=LAST_SHEET-2;
       get(index,false);
       if (next >= 0 && next <= Math.floor(LAST_FRAME / PER_SHEET)) get(next,false);
+      if (ahead >= 0 && ahead <= Math.floor(LAST_FRAME / PER_SHEET)) get(ahead,false);
       const visible = drawn >= 0 ? Math.floor(drawn / PER_SHEET) : -1;
-      for (const [key, cells] of cache) if (key !== 0 && key !== index && key !== next && key !== visible) {
+      for (const [key, cells] of cache) if (key !== 0 && key !== index && key !== next && key !== ahead && key !== visible && !(keepTail&&key>=LAST_SHEET-2)) {
         disposeCells(cells);cache.delete(key);
       }
     },

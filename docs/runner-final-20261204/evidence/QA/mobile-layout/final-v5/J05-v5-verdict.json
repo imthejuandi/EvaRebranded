@@ -1,0 +1,398 @@
+{
+  "judge": "J05",
+  "scope": "Independent mobile optical/composition and text layout; no playback timing certification",
+  "candidate": "frozen-ui-v5",
+  "uiSHA256": "ee20c64e2c3f27cbee1b51a1834689c60e2f1e3b19b237a1f15555eb41fb9072",
+  "frozenReceiptSHA256": "94bbdf15f22a1bfe4368a34018ca266a380b6e5f6839eaf886754dded04c7d79",
+  "verdict": "FIX",
+  "scopedPasses": [
+    "Seven EN/ES mobile profile geometry rebound by exact unchanged CSS/Arc/camera/reading-clock fingerprints",
+    "Single proportional A source plane: video,entry,hold and readingboundary rects match",
+    "Question/evidence runner camera pose unchanged; both text blocks bottom14px in DPR1 emulation",
+    "No runner reading-region text overflow; all ONS contexts, disease-specific denominator and source lines legible",
+    "Computed V4 reading boundary/ink opacity0 before words; finalV5 actual forward state trace confirms0 beforeF255",
+    "V5 native and forced-A F0\u20139 release brightness restored after original-window clearRect repair",
+    "Final native and forced-A Q/E screenshots show coherent photographed silhouette and rounded fullHD Bbacklight"
+  ],
+  "failure": {
+    "kind": "Actual rendered forced-A reverse-to-original hero blank",
+    "firstVisibleReference": {
+      "frame": 915,
+      "localTimeMs": 23846.86,
+      "cut": "live",
+      "arcShow": 1,
+      "focusHidden": false
+    },
+    "firstBlank": {
+      "frame": 916,
+      "localTimeMs": 23863.52,
+      "cut": "original",
+      "arcShow": 1,
+      "focusHidden": true
+    },
+    "stillBlank": {
+      "frame": 980,
+      "localTimeMs": 25013.48,
+      "cut": "original",
+      "arcShow": 1
+    },
+    "causeEvidence": "Original hero media remains ready4 and plays; stale opaque Arc surface stays visible while failedA has no image. Arc becomes0 only at later hero phase.",
+    "literalImages": [
+      "/workspace/eva-runner-final/QA/playback/optical-ui-v5/mobile-forced-A/frames/000916.jpg",
+      "/workspace/eva-runner-final/QA/playback/optical-ui-v5/mobile-forced-A/frames/000920.jpg"
+    ],
+    "contactPages": [
+      "contacts/mobile-forced-A/handoff-all-retained/10.jpg",
+      "contacts/mobile-forced-A/handoff-all-retained/11.jpg",
+      "contacts/mobile-forced-A/handoff-all-retained/12.jpg"
+    ],
+    "requiredRepair": "Hide outgoing Arc atomically when original hero is selected; capture affected native/forced return again. Preserve source/camera/copy."
+  },
+  "V4toV5Changed": [
+    "components/story/runner-focus-frames.ts",
+    "public/art/runner-scroll/frame-decoder.js",
+    "scripts/test-runner-support-frames.mjs"
+  ],
+  "V4toV5Added": [
+    "components/story/runner-support-bounds.json"
+  ],
+  "geometryCases": [
+    {
+      "name": "en-320x520",
+      "receipt": "/workspace/eva-runner-final/QA/mobile-layout/run-ui-v4/en-320x520/receipt.json",
+      "sha256": "49a3ed11121f752d7589376a71bee232781851e954d6bc5e9b6b45f710625451",
+      "QEvidencePoseExact": true,
+      "QBottomGap": 14,
+      "EBottomGap": 14,
+      "horizontalOverflow": false,
+      "literalAPlaneComparisons": 80,
+      "APlaneFailures": [],
+      "computedPrewordProbes": 9,
+      "computedEarlyReadingFaults": 0,
+      "B": {
+        "width": 1920,
+        "height": 1080,
+        "source": "video",
+        "frame": "147"
+      },
+      "flowStates": [
+        "hero",
+        "question",
+        "evidence",
+        "question-return",
+        "hero-return",
+        "top-reset"
+      ],
+      "browserClosed": true,
+      "rawFirstCaseAuditCorrection": "SeparateBcanvaswasincorrectlyincludedasA; rawrecordandcorrected-audit.json preserved"
+    },
+    {
+      "name": "en-393x724",
+      "receipt": "/workspace/eva-runner-final/QA/mobile-layout/run-ui-v4-remaining/en-393x724/receipt.json",
+      "sha256": "edeeb7242db9dffa66ac207b87f0a7fd14c29f92fe92dec8b414c0209e6ebf37",
+      "QEvidencePoseExact": true,
+      "QBottomGap": 14,
+      "EBottomGap": 14,
+      "horizontalOverflow": false,
+      "literalAPlaneComparisons": 80,
+      "APlaneFailures": [],
+      "computedPrewordProbes": 9,
+      "computedEarlyReadingFaults": 0,
+      "B": {
+        "width": 1920,
+        "height": 1080,
+        "source": "video",
+        "frame": "147"
+      },
+      "flowStates": [
+        "hero",
+        "question",
+        "evidence",
+        "question-return",
+        "hero-return",
+        "top-reset"
+      ],
+      "browserClosed": true,
+      "rawFirstCaseAuditCorrection": null
+    },
+    {
+      "name": "en-430x932",
+      "receipt": "/workspace/eva-runner-final/QA/mobile-layout/run-ui-v4-remaining/en-430x932/receipt.json",
+      "sha256": "aa3bcb0f131f04df247864b5b13e565fbcde0cf7ffbadf19586c257e25b62f68",
+      "QEvidencePoseExact": true,
+      "QBottomGap": 14,
+      "EBottomGap": 14,
+      "horizontalOverflow": false,
+      "literalAPlaneComparisons": 80,
+      "APlaneFailures": [],
+      "computedPrewordProbes": 9,
+      "computedEarlyReadingFaults": 0,
+      "B": {
+        "width": 1920,
+        "height": 1080,
+        "source": "video",
+        "frame": "147"
+      },
+      "flowStates": [
+        "hero",
+        "question",
+        "evidence",
+        "question-return",
+        "hero-return",
+        "top-reset"
+      ],
+      "browserClosed": true,
+      "rawFirstCaseAuditCorrection": null
+    },
+    {
+      "name": "es-320x520",
+      "receipt": "/workspace/eva-runner-final/QA/mobile-layout/run-ui-v4-remaining/es-320x520/receipt.json",
+      "sha256": "fe9296ecc213531ab03174e4a76d730191db0996ddad66563119e9638c409752",
+      "QEvidencePoseExact": true,
+      "QBottomGap": 14,
+      "EBottomGap": 14,
+      "horizontalOverflow": false,
+      "literalAPlaneComparisons": 80,
+      "APlaneFailures": [],
+      "computedPrewordProbes": 9,
+      "computedEarlyReadingFaults": 0,
+      "B": {
+        "width": 1920,
+        "height": 1080,
+        "source": "video",
+        "frame": "147"
+      },
+      "flowStates": [
+        "hero",
+        "question",
+        "evidence",
+        "question-return",
+        "hero-return",
+        "top-reset"
+      ],
+      "browserClosed": true,
+      "rawFirstCaseAuditCorrection": null
+    },
+    {
+      "name": "es-393x724",
+      "receipt": "/workspace/eva-runner-final/QA/mobile-layout/run-ui-v4-remaining/es-393x724/receipt.json",
+      "sha256": "a2c6c2935718c0f38b361da4dfa3c57f17c0e42b53c55e8eb0e06d5d9a9cd599",
+      "QEvidencePoseExact": true,
+      "QBottomGap": 14,
+      "EBottomGap": 14,
+      "horizontalOverflow": false,
+      "literalAPlaneComparisons": 80,
+      "APlaneFailures": [],
+      "computedPrewordProbes": 9,
+      "computedEarlyReadingFaults": 0,
+      "B": {
+        "width": 1920,
+        "height": 1080,
+        "source": "video",
+        "frame": "147"
+      },
+      "flowStates": [
+        "hero",
+        "question",
+        "evidence",
+        "question-return",
+        "hero-return",
+        "top-reset"
+      ],
+      "browserClosed": true,
+      "rawFirstCaseAuditCorrection": null
+    },
+    {
+      "name": "es-393x844-optical",
+      "receipt": "/workspace/eva-runner-final/QA/mobile-layout/run-ui-v4-remaining/es-393x844-optical/receipt.json",
+      "sha256": "e19ae01c6efb51e2f0be24efb6ee72b3db5bab4f4082eace721a3cad88a4b2e3",
+      "QEvidencePoseExact": true,
+      "QBottomGap": 14,
+      "EBottomGap": 14,
+      "horizontalOverflow": false,
+      "literalAPlaneComparisons": 80,
+      "APlaneFailures": [],
+      "computedPrewordProbes": 9,
+      "computedEarlyReadingFaults": 0,
+      "B": {
+        "width": 1920,
+        "height": 1080,
+        "source": "video",
+        "frame": "147"
+      },
+      "flowStates": [
+        "hero",
+        "question",
+        "evidence",
+        "question-return",
+        "hero-return",
+        "top-reset"
+      ],
+      "browserClosed": true,
+      "rawFirstCaseAuditCorrection": null
+    },
+    {
+      "name": "es-430x932",
+      "receipt": "/workspace/eva-runner-final/QA/mobile-layout/run-ui-v4-remaining/es-430x932/receipt.json",
+      "sha256": "4ad3169f3c41cc40b44de8a9b31bcd0796263352b3363a1819c890bf3237b876",
+      "QEvidencePoseExact": true,
+      "QBottomGap": 14,
+      "EBottomGap": 14,
+      "horizontalOverflow": false,
+      "literalAPlaneComparisons": 80,
+      "APlaneFailures": [],
+      "computedPrewordProbes": 9,
+      "computedEarlyReadingFaults": 0,
+      "B": {
+        "width": 1920,
+        "height": 1080,
+        "source": "video",
+        "frame": "147"
+      },
+      "flowStates": [
+        "hero",
+        "question",
+        "evidence",
+        "question-return",
+        "hero-return",
+        "top-reset"
+      ],
+      "browserClosed": true,
+      "rawFirstCaseAuditCorrection": null
+    }
+  ],
+  "opticalEvidence": [
+    {
+      "name": "mobile",
+      "receipt": "/workspace/eva-runner-final/QA/playback/optical-ui-v5/mobile/receipt.json",
+      "sha256": "68fd240657427c4e7d6e58170eff1fe6ac116cdc1e7f6a65b5b600a609e015ab",
+      "capturedFrames": 1088,
+      "forwardPrewordRows": 271,
+      "earlyTextOrInkRows": 0,
+      "movingCadence": {
+        "A-forward-preword": {
+          "frames": 260,
+          "spanMs": 4333.16015625,
+          "averageFPS": 59.77161947878326,
+          "maxGapMs": 33.3310546875
+        },
+        "A-forward-tail": {
+          "frames": 44,
+          "spanMs": 733.304931640625,
+          "averageFPS": 58.63863468611344,
+          "maxGapMs": 33.331298828125
+        },
+        "B-forward": {
+          "frames": 96,
+          "spanMs": 1933.25634765625,
+          "averageFPS": 49.13988779355186,
+          "maxGapMs": 33.3330078125
+        },
+        "B-reverse": {
+          "frames": 110,
+          "spanMs": 1999.921142578125,
+          "averageFPS": 54.5021489494764,
+          "maxGapMs": 33.3330078125
+        },
+        "A-reverse": {
+          "frames": 277,
+          "spanMs": 4883.137939453125,
+          "averageFPS": 56.521032873159,
+          "maxGapMs": 266.655029296875
+        }
+      },
+      "browserClosed": true
+    },
+    {
+      "name": "desktop",
+      "receipt": "/workspace/eva-runner-final/QA/playback/optical-ui-v5/desktop/receipt.json",
+      "sha256": "01d4252323fec8aed32cbf23b1f2f6612f857022a02f1f93786e5e8d0e7a3838",
+      "capturedFrames": 877,
+      "forwardPrewordRows": 258,
+      "earlyTextOrInkRows": 0,
+      "movingCadence": {
+        "A-forward-preword": {
+          "frames": 248,
+          "spanMs": 4299.8291015625,
+          "averageFPS": 57.444143514969824,
+          "maxGapMs": 83.330078125
+        },
+        "A-forward-tail": {
+          "frames": 33,
+          "spanMs": 699.97216796875,
+          "averageFPS": 45.71610338859734,
+          "maxGapMs": 33.3330078125
+        },
+        "B-forward": {
+          "frames": 85,
+          "spanMs": 1916.590087890625,
+          "averageFPS": 43.82783806027576,
+          "maxGapMs": 49.998779296875
+        },
+        "B-reverse": {
+          "frames": 91,
+          "spanMs": 1999.9189453125,
+          "averageFPS": 45.001823804382695,
+          "maxGapMs": 49.9990234375
+        },
+        "A-reverse": {
+          "frames": 249,
+          "spanMs": 4899.803955078125,
+          "averageFPS": 50.614269932774434,
+          "maxGapMs": 83.330078125
+        }
+      },
+      "browserClosed": true
+    },
+    {
+      "name": "mobile-forced-A",
+      "receipt": "/workspace/eva-runner-final/QA/playback/optical-ui-v5/mobile-forced-A/receipt.json",
+      "sha256": "f5346b4c42d10765777485f6f789dcb32851cc972060ab02ce9e6c8a5937a34e",
+      "capturedFrames": 1059,
+      "forwardPrewordRows": 264,
+      "earlyTextOrInkRows": 0,
+      "movingCadence": {
+        "A-forward-preword": {
+          "frames": 244,
+          "spanMs": 4449.82177734375,
+          "averageFPS": 54.60892866254409,
+          "maxGapMs": 233.323974609375
+        },
+        "A-forward-tail": {
+          "frames": 39,
+          "spanMs": 716.63818359375,
+          "averageFPS": 53.02536324458753,
+          "maxGapMs": 83.328857421875
+        },
+        "B-forward": {
+          "frames": 102,
+          "spanMs": 1966.587890625,
+          "averageFPS": 51.35798937920911,
+          "maxGapMs": 83.329833984375
+        },
+        "B-reverse": {
+          "frames": 110,
+          "spanMs": 1999.920166015625,
+          "averageFPS": 54.50217556291614,
+          "maxGapMs": 83.330078125
+        },
+        "A-reverse": {
+          "frames": 274,
+          "spanMs": 4933.135986328125,
+          "averageFPS": 55.34005159326689,
+          "maxGapMs": 266.656005859375
+        }
+      },
+      "browserClosed": true
+    }
+  ],
+  "limits": [
+    "CSS safearea behavior preserved; emulation safearea0 does not certify physicalSafari bars/notches",
+    "All 20 runtime assets unchanged from V4; source/codec detail review belongs to independent media judges",
+    "Captured moving-phase averages\u226510fps do not certify every hardware display frame or waive separately retained temporal gaps",
+    "Tiny320\u00d7520 hero LDL/hsCRP label overlap is unchanged baseline, outside these two repair targets; no universal mobile aesthetic perfection claimed",
+    "OriginalV3splitfailure/V4darkaperture/firstV4QABselectorfalseflag records retained"
+  ],
+  "applicationEditsByJudge": false,
+  "allOwnBrowsersClosed": true
+}

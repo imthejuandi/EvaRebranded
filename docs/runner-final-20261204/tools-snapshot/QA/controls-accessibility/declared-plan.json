@@ -1,0 +1,17 @@
+{
+  "judge": "J09 independent controls, reduced motion and accessibility",
+  "status": "PREPARED; actual browser has not run",
+  "candidate": "/workspace/eva-runner-final/site; require exact frozen receipt",
+  "grant": "EVA_J09_GO=1 and EVA_PLAYBACK_RECEIPT path from root",
+  "execution": "Serial headless Chromium contexts only after root grants the coherent-candidate slot. No product edits or deployment. Block non-read network operations; no uploads, account or payment flows.",
+  "cases": [
+    {"name":"en-keyboard", "locale":"en", "viewport":[1366,768], "mode":"keyboard", "checks":["Keyboard starts approach", "Question step focusable and labelled See the data", "Space on actual button advances B without scrolling page", "Evidence links enter accessibility tree while inactive question is aria-hidden", "Enter on actual button returns to question", "Tab reaches Skip animation", "Enter on skip moves focus to static report anchor", "No decorative focus targets or horizontal overflow"]},
+    {"name":"es-keyboard", "locale":"es", "viewport":[1366,768], "mode":"keyboard", "checks":["Same native controls using Ver datos, Volver a la pregunta and Saltar animación", "Source links remain ordinary anchors and inactive evidence is inert", "Skip focus/static-content behavior"]},
+    {"name":"en-skip-during-approach", "locale":"en", "viewport":[1366,768], "mode":"early-skip", "checks":["Skip remains usable while step is aria-disabled during moving A", "Real keyboard activation reaches static report and focus target"]},
+    {"name":"en-reduced-mobile", "locale":"en", "viewport":[393,844], "mode":"reduced", "checks":["Calm hero rendered", "No cinematic runner arc after hydration", "Static question, both clinical facts and sources available", "Normal tab focus and scroll continuation", "No horizontal overflow"]},
+    {"name":"es-reduced-desktop", "locale":"es", "viewport":[1440,900], "mode":"reduced", "checks":["Spanish calm/static content and controls accessible", "No cinematic runner arc", "No horizontal overflow"]},
+    {"name":"en-forced-colors", "locale":"en", "viewport":[1366,768], "mode":"forced-colors", "checks":["Existing forced-color gate excludes cinematic arc", "Static reading and ordinary scroll continuation remain available"]}
+  ],
+  "sharedEvidence": "Reuse J03 exact frozen native/fallback reverse, replay, top-jump and stalled-decoder traces; do not duplicate that timing matrix.",
+  "limits": "Viewport/reduced-motion/forced-color emulation is not a physical iPhone, Safari or screen-reader device test. Source consistency is not actual optical or playback acceptance."
+}

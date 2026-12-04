@@ -1,0 +1,132 @@
+{
+  "judge": "J08 independent temporal motion",
+  "sealedUTC": "2026-12-04T21:50:50.324079+00:00",
+  "status": "PASS_SCOPED_FINAL_NATIVE_V5_FORWARD300_REVERSE300_TEMPORAL_CONTENT",
+  "uiSHA256": "6d003f54ebac41fdd91ac96269cddc83cff292d53f9e8eda61c07b8ed2303c84",
+  "uiReceiptSHA256": "511575346b8e2d9a143528511d6328fe4b95271165c0b44cd6f66cf37e57f6a5",
+  "aggregateSHA256": "fce3f174c7280ebdb5941076015026fb4e85f80d6beeb55f49a8de8ca615dce2",
+  "rawManifestSHA256": "62b67feb2ec2cdbb3e446185205755301ed20842e6c64ad1b884389b033bd770",
+  "actualQueue": "/workspace/eva-runner-final/QA/temporal-motion/native-final-v5-delta/queue.json",
+  "actualQueueSHA256": "11140735518a9874fe2381f361fe31426414cb160337541c5ee2c6c841553f69",
+  "scope": {
+    "actualNewFullRasterDecodedAndComparedToApprovedRaw": 47,
+    "forwardFreshClosedInterval": {
+      "sourceFrames": [
+        32,
+        48
+      ],
+      "frames": 17,
+      "pairs": 16
+    },
+    "reverseFreshClosedInterval": {
+      "sourceFramesInPlaybackOrder": [
+        64,
+        35
+      ],
+      "frames": 30,
+      "pairs": 29,
+      "unchangedInteriorSource59Included": true
+    },
+    "actualChangedNativeRows": {
+      "forward": 15,
+      "reverse": 27
+    },
+    "exactPriorDecodedNativeRGBReuse": {
+      "forward": 285,
+      "reverse": 273,
+      "total": 558,
+      "fiveUnchangedControlsAlsoFreshlyDecoded": true
+    },
+    "combinedCoverage": {
+      "forwardFrames": 300,
+      "reverseFrames": 300,
+      "forwardPairs": 299,
+      "reversePairs": 299,
+      "freshPairs": 45,
+      "exactPriorPairReuse": 553
+    },
+    "all600ActualPNGHashesVerifiedBeforeAndAfter": true,
+    "all600SourceIndexAnd60HzPTSBindingsVerified": true,
+    "all43ListedContactArtifactsActuallyRead": true,
+    "actualNativePixelCrops": "Every 47-frame interval shoe crop at fixed master ROI (1080,780,1760,1140), every 450px face crop, all full-figure contacts, all 45 adjacent-difference panels, and 11 explicit native page-boundary pair panels were literally viewed. No fitted registration."
+  },
+  "findings": [
+    "The previously introduced diagonal shoe-ridge wedge is absent across source37\u201347 in both new encoded directions; rounded photographic ridge, calf connection, texture and halo remain continuous.",
+    "All 16 fresh forward and 29 reverse adjacent pairs, including both unchanged interval controls and source59 interior, show no new hard slot, duplicated toe, floating shoe, contour flash, pose jump or frozen/reversed phase.",
+    "The mild source-ridge contrast difference at36\u219237 previously disclosed in raw review remains visible as photographic material contrast, without a demonstrated abrupt focus, geometry, exposure or halo pop in the ordered native interval.",
+    "Full source order and original 60Hz source PTS remain 0..299 forward and299..0 reverse. Protected C(i) camera is byte-identical. Native content supplies no new acceleration, wiggle or rightward exit.",
+    "Final forward299 decoded RGB is exactly the runtime hold PNG, retaining the already approved endpoint without resized or recolored hold jump."
+  ],
+  "metrics": {
+    "minimumForegroundPSNR47ToApprovedRaw": 38.29028836914379,
+    "maximumForegroundMAE47ToApprovedRaw": 2.3624499099297824
+  },
+  "actualViewedArtifacts": {
+    "/workspace/eva-runner-final/QA/temporal-motion/native-final-v5-delta/forward-native-shoe-page00.png": "a71f3ddc3cf986117d9cc88d58c27907276f9576682ada84cb990349aa0515df",
+    "/workspace/eva-runner-final/QA/temporal-motion/native-final-v5-delta/forward-native-shoe-page01.png": "839bd72fed70a9f523704683553452e087b2201dfda9dce7f7b7c9b39b5d35b0",
+    "/workspace/eva-runner-final/QA/temporal-motion/native-final-v5-delta/forward-native-shoe-page02.png": "45faeff2e913306119f329985da88d30eba6e51b63e1c6716c896e3456ff44d6",
+    "/workspace/eva-runner-final/QA/temporal-motion/native-final-v5-delta/forward-native-shoe-page03.png": "cc5c8ebed50798e51248d0ff5997b7095846c9cad9b84320b803bf335e1e684b",
+    "/workspace/eva-runner-final/QA/temporal-motion/native-final-v5-delta/forward-native-shoe-page04.png": "0990400ddc1d13b60b67c552313c2515af44f830af699c1bf49a42bcfdc48a5a",
+    "/workspace/eva-runner-final/QA/temporal-motion/native-final-v5-delta/forward-native-page-bridge-S035-S036.png": "32ec550449876f6c4080ce098209493a0811e3f87e0ad1888314390c84c7b7b7",
+    "/workspace/eva-runner-final/QA/temporal-motion/native-final-v5-delta/forward-native-page-bridge-S039-S040.png": "c219d0a2de9c195040f7bb23802a842bb8edf8ea15c8229c161bb752f43da3bf",
+    "/workspace/eva-runner-final/QA/temporal-motion/native-final-v5-delta/forward-native-page-bridge-S043-S044.png": "8d514dcbafc2773b6079077ed7276693c048c642fa6dda50c9d62dc2529db8db",
+    "/workspace/eva-runner-final/QA/temporal-motion/native-final-v5-delta/forward-native-page-bridge-S047-S048.png": "2186fce0ec24d697c6b78345681e2cfce0340a9dff30527f56329a46d22ea1da",
+    "/workspace/eva-runner-final/QA/temporal-motion/native-final-v5-delta/forward-native-face-page00.png": "8c3964ace2d419456290b072928cfe681a17f49d19676786ead105e3278ac181",
+    "/workspace/eva-runner-final/QA/temporal-motion/native-final-v5-delta/forward-native-face-page01.png": "407b448388e1113097f0c90543f2cc5eb6fc4d61e95d5c02149235fc1be47168",
+    "/workspace/eva-runner-final/QA/temporal-motion/native-final-v5-delta/forward-native-face-page02.png": "a5e1b6bb92b1d49b272a077c2407ac148970f22b1cd2a77c909c2d1e38eab00d",
+    "/workspace/eva-runner-final/QA/temporal-motion/native-final-v5-delta/forward-native-face-page03.png": "3fa221d564b37f1220eddfa402bfd8eb77f701bbcc8645f25de0f6048535249f",
+    "/workspace/eva-runner-final/QA/temporal-motion/native-final-v5-delta/forward-native-face-page04.png": "3a3e9ec399f29acff9b62c69c649ef9eee7f44b9b680ca64f4f07e5197dc74fe",
+    "/workspace/eva-runner-final/QA/temporal-motion/native-final-v5-delta/forward/all-frames-00.png": "7168c3df1f9b9d4e5716038838be1c3b0578c5f357ebf855e1122d3c10c82229",
+    "/workspace/eva-runner-final/QA/temporal-motion/native-final-v5-delta/forward/all-adjacent-differences-00.png": "f82ceafb5a7aeda9e02a3d30cb17f45dbbbeae0d5bb31bbee3935a0255a20849",
+    "/workspace/eva-runner-final/QA/temporal-motion/native-final-v5-delta/reverse-native-shoe-page00.png": "a8420020324689f6c3749b1951fd78a80433b8cca4a90d2d00ebab005eb21486",
+    "/workspace/eva-runner-final/QA/temporal-motion/native-final-v5-delta/reverse-native-shoe-page01.png": "c4af84444a5a6558aafd38a8f4aa2c774cdbc4d2ac0f877567d66783791a0fec",
+    "/workspace/eva-runner-final/QA/temporal-motion/native-final-v5-delta/reverse-native-shoe-page02.png": "5ae82fba590c61e00707c89d5ba5988993958c6619074b78054c32e20b0b8d21",
+    "/workspace/eva-runner-final/QA/temporal-motion/native-final-v5-delta/reverse-native-shoe-page03.png": "fbdaf82647270d32d901581e4aea824632aea41852dd3cbed865b47bf0800012",
+    "/workspace/eva-runner-final/QA/temporal-motion/native-final-v5-delta/reverse-native-shoe-page04.png": "0c99675b1249330426ee56d9528da01c7492639122424fe1dc518db084f3cce0",
+    "/workspace/eva-runner-final/QA/temporal-motion/native-final-v5-delta/reverse-native-shoe-page05.png": "1d7ace2d8ee1d3934a67ee114456899c1b8aadd5d474b737c71b361422fc42a8",
+    "/workspace/eva-runner-final/QA/temporal-motion/native-final-v5-delta/reverse-native-shoe-page06.png": "4a4fed78c4b4fd77c53eb5a63a35f5bd06355746a8fd109c8da81f2120861a26",
+    "/workspace/eva-runner-final/QA/temporal-motion/native-final-v5-delta/reverse-native-shoe-page07.png": "befe7b8ec571cde542a8dc05bbeb96e352919db6ba55e83979a48fc9c1f833ab",
+    "/workspace/eva-runner-final/QA/temporal-motion/native-final-v5-delta/reverse-native-page-bridge-S061-S060.png": "8af82cb7a13fc778d8abeed77259e300222bacd42b0ab0657c2f385c79ed7b90",
+    "/workspace/eva-runner-final/QA/temporal-motion/native-final-v5-delta/reverse-native-page-bridge-S057-S056.png": "fe711040e7d85cd5def8ba93c3ada9e2b77057afd3989b67283f92da1b893e67",
+    "/workspace/eva-runner-final/QA/temporal-motion/native-final-v5-delta/reverse-native-page-bridge-S053-S052.png": "4c3972c79e0ee6d58a4eeb24c43061874e70537e699a439bb913a00646b4d55a",
+    "/workspace/eva-runner-final/QA/temporal-motion/native-final-v5-delta/reverse-native-page-bridge-S049-S048.png": "aba738d1b6b4224d984dbf55c3c88bb4fb286e2cd88a751f3046cfed7b4f5b5b",
+    "/workspace/eva-runner-final/QA/temporal-motion/native-final-v5-delta/reverse-native-page-bridge-S045-S044.png": "d4706e30a480406e47e1b02bebb4a0796707eec8340376a1f7a029351803ca06",
+    "/workspace/eva-runner-final/QA/temporal-motion/native-final-v5-delta/reverse-native-page-bridge-S041-S040.png": "623b652503902bf284492e26720776f48f0b6bb64ce1b31ebca1dcd08ae1b749",
+    "/workspace/eva-runner-final/QA/temporal-motion/native-final-v5-delta/reverse-native-page-bridge-S037-S036.png": "2bd50e32d6e5bf26f6a37ce1494752078b5d6a3c253f02778a4ec852529b1aa4",
+    "/workspace/eva-runner-final/QA/temporal-motion/native-final-v5-delta/reverse-native-face-page00.png": "8438bacabb2e06077b15002a4e61c1bfea6df63135ca805b1f3a81780d612026",
+    "/workspace/eva-runner-final/QA/temporal-motion/native-final-v5-delta/reverse-native-face-page01.png": "447b7b572bf89cfb8606aa86872027617ab7655f6ba116ac810c92616188e8ec",
+    "/workspace/eva-runner-final/QA/temporal-motion/native-final-v5-delta/reverse-native-face-page02.png": "93d34171111997a6b8847456422ae1ba77a7c674a6c7771fd8ed48f7e04407d3",
+    "/workspace/eva-runner-final/QA/temporal-motion/native-final-v5-delta/reverse-native-face-page03.png": "fddd8083522947e1193f7a4502608eeda57eda7caa527cf934a545619d51d5f9",
+    "/workspace/eva-runner-final/QA/temporal-motion/native-final-v5-delta/reverse-native-face-page04.png": "2ddd180bc2b6166a186d92dd521705c1f38df98dafc8a0baee38d35bea00b1c1",
+    "/workspace/eva-runner-final/QA/temporal-motion/native-final-v5-delta/reverse-native-face-page05.png": "fc635cf006dd9bbc2cdb31394eceeb65b86ae1de7b1cea2108c0a61166587ccd",
+    "/workspace/eva-runner-final/QA/temporal-motion/native-final-v5-delta/reverse-native-face-page06.png": "e4f27cfe0955ad27a60587ba53fc70b05d509c17879d289acfe308192e6cd545",
+    "/workspace/eva-runner-final/QA/temporal-motion/native-final-v5-delta/reverse-native-face-page07.png": "7a78897f203cb39925d5d3a37e34bf6d84b75211b23715b43e8d51460f8bd5e1",
+    "/workspace/eva-runner-final/QA/temporal-motion/native-final-v5-delta/reverse/all-frames-00.png": "583621a12ba912ffdcfa4be98227470f2bd17daf3b2d2a32b52770b39ad0f879",
+    "/workspace/eva-runner-final/QA/temporal-motion/native-final-v5-delta/reverse/all-frames-01.png": "0c8dcfa3c3c351b7bb552bbfd4969429a4248e23782d667345f7758002d44607",
+    "/workspace/eva-runner-final/QA/temporal-motion/native-final-v5-delta/reverse/all-adjacent-differences-00.png": "4f2f4943088b12922750fd3f81d5bad7f3c29c1eda55777c97d875a6ba2b9adc",
+    "/workspace/eva-runner-final/QA/temporal-motion/native-final-v5-delta/reverse/all-adjacent-differences-01.png": "887b390f47a30a7b261ed74860559243a1345234f6c1e611ef2757a72738dfe2"
+  },
+  "inputSHA256": {
+    "/workspace/eva-runner-final/A-surfaces/FULL-NATIVE-VERIFICATION-final-v5.json": "fce3f174c7280ebdb5941076015026fb4e85f80d6beeb55f49a8de8ca615dce2",
+    "/workspace/eva-runner-final/A/candidate-v5-final/FROZEN-MASTER-MANIFEST.json": "62b67feb2ec2cdbb3e446185205755301ed20842e6c64ad1b884389b033bd770",
+    "/workspace/eva-runner-final/site/components/story/runner-camera-data.json": "4c616fb2e81873a9a7d5b510aad50ed738b40f63d1f7853b41feb5049eb2405a",
+    "/workspace/eva-runner-final/QA/J01-native-full-final-v4/all300-forward-independent-facts.json": "0f7673155c8a432bce3c7a7caa36c7de59129a35e1ac640fe1c9613c1d6c6f22",
+    "/workspace/eva-runner-final/QA/temporal-motion/combined-raw300-v5/J08-combined-raw300-v5-verdict.json": "110d66c271b8f6cb15b62bf1cc8f742d4b318dc69ab0a5925aebe05626d5e600",
+    "/workspace/eva-runner-final/A-surfaces/native-full-final-v5-forward/full-native-verification.json": "b18613d607f1ae5fa3cc4bcfc81facc012875c714142af9d350217c5fbd28309",
+    "/workspace/eva-runner-final/A-surfaces/native-full-final-v4-forward/full-native-verification.json": "5b5d7b2649e1597c32f6ef82026260a1d4acfd64e86e6d94246b379cb3a56faf",
+    "/workspace/eva-runner-final/A-surfaces/native-full-final-v5-forward/capture.json": "32452e6c25defa9b49ef7e8f04198f6ebb07b29cb27ce9564ee9c72fbcc34605",
+    "/workspace/eva-runner-final/A-surfaces/delivery-final-v5/approach-complete-60-desktop.mp4": "d0e40003ef68042aabb63f31379e68e52443888cbfbcf7fb5822bc8aeb1780ea",
+    "/workspace/eva-runner-final/A-surfaces/native-full-final-v5-reverse/full-native-verification.json": "80455ed947dd1079d619f70ad4d29bd367b73dc8efb0c37977312ca89fbd8c2c",
+    "/workspace/eva-runner-final/A-surfaces/native-full-final-v4-reverse/full-native-verification.json": "b0ec6e97b6d5bef9a9d02be1646e695c1e4fe979294ac9d3924e61b5af420d77",
+    "/workspace/eva-runner-final/A-surfaces/native-full-final-v5-reverse/capture.json": "025a423f87d43ebedf2d175c0b48b724ecb99129f3286feef78cffef05fd26e5",
+    "/workspace/eva-runner-final/A-surfaces/delivery-final-v5/approach-complete-reverse-60-desktop.mp4": "6d05bcddecb2f849165091d74b31f302e65cd2bd3b040ad97e01699e9be1cc65",
+    "/workspace/eva-runner-final/A-surfaces/delivery-final-v5/approach-complete-hold-60-desktop.png": "d216e125580874a23399710f7131807945fdd9d85e798655e5d50cc7902a25a0"
+  },
+  "qualifications": [
+    "This is actual paused native Chrome image-content and temporal-neighbor inspection, not an uncontended real-time playback performance or physical iOS certification.",
+    "Unchanged native images reuse prior actual decoded/full-sequence optical evidence solely through exact actual PNG/RGB identity; 42 changed native frames plus 558 exact images cover600 unique frames. Five controls are also newly decoded.",
+    "Late missing legs remain a qualified photographic reconstruction; this verdict does not claim recovery of unrecorded original leg truth.",
+    "Whole-app optical return is separately sealed; final real-time cadence belongs to J03 timing and physical-device behavior remains finite-test qualified."
+  ],
+  "workersBrowsersEncodersRunning": false
+}

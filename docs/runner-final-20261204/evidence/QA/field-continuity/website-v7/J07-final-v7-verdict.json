@@ -1,0 +1,595 @@
+{
+  "judge": "J07 independent fields/boundaries/holds",
+  "status": "PASS_FINAL_V7_SCOPED_FIELDS_BOUNDARIES_HOLDS_AND_LITERAL_RETURN",
+  "UTC": "2026-12-04T21:42:33.481670+00:00",
+  "uiSHA256": "6d003f54ebac41fdd91ac96269cddc83cff292d53f9e8eda61c07b8ed2303c84",
+  "frozenUIReceipt": "/workspace/eva-runner-final/QA/frozen-ui-v7.json",
+  "frozenUIReceiptSHA256": "511575346b8e2d9a143528511d6328fe4b95271165c0b44cd6f66cf37e57f6a5",
+  "actualFrozenReceiptHashMatches": true,
+  "sourceIdentityChecks": [
+    {
+      "path": "/workspace/eva-runner-final/site/components/story/RunnerScrollArc.tsx",
+      "hashMatchesFrozen": true
+    },
+    {
+      "path": "/workspace/eva-runner-final/site/components/story/runner-backlight.ts",
+      "hashMatchesFrozen": true
+    },
+    {
+      "path": "/workspace/eva-runner-final/site/components/story/runner-lighting-keyframes.ts",
+      "hashMatchesFrozen": true
+    },
+    {
+      "path": "/workspace/eva-runner-final/site/components/story/runner-focus-frames.ts",
+      "hashMatchesFrozen": true
+    },
+    {
+      "path": "/workspace/eva-runner-final/site/components/story/runner-trigger-player.ts",
+      "hashMatchesFrozen": true
+    },
+    {
+      "path": "/workspace/eva-runner-final/site/components/story/runner-support-layout.json",
+      "hashMatchesFrozen": true
+    },
+    {
+      "path": "/workspace/eva-runner-final/site/components/story/runner-scroll-arc.css",
+      "hashMatchesFrozen": true
+    },
+    {
+      "path": "/workspace/eva-runner-final/site/components/story/runner-camera-data.json",
+      "hashMatchesFrozen": true
+    },
+    {
+      "path": "/workspace/eva-runner-final/site/components/story/runner-camera.ts",
+      "hashMatchesFrozen": true
+    },
+    {
+      "path": "/workspace/eva-runner-final/site/components/story/runner-reading-clock.ts",
+      "hashMatchesFrozen": true
+    },
+    {
+      "path": "/workspace/eva-runner-final/site/components/story/ScrollStory.tsx",
+      "hashMatchesFrozen": true
+    },
+    {
+      "path": "/workspace/eva-runner-final/site/components/story/runner-approach-clock.ts",
+      "hashMatchesFrozen": true
+    },
+    {
+      "path": "/workspace/eva-runner-final/site/components/story/use-runner-video-source.ts",
+      "hashMatchesFrozen": true
+    },
+    {
+      "path": "/workspace/eva-runner-final/site/components/story/runner-support-bounds.json",
+      "hashMatchesFrozen": true
+    }
+  ],
+  "allCheckedSourceIdentitiesExact": true,
+  "currentNativeFieldRebinding": [
+    {
+      "direction": "forward",
+      "manifest": "/workspace/eva-runner-final/A-surfaces/native-full-final-v5-forward/full-native-verification.json",
+      "sha256": "b18613d607f1ae5fa3cc4bcfc81facc012875c714142af9d350217c5fbd28309",
+      "movieSHA256": "d0e40003ef68042aabb63f31379e68e52443888cbfbcf7fb5822bc8aeb1780ea",
+      "frameCount": 300,
+      "declaredAll300FieldsCanonical": true,
+      "endpointHoldExact": true,
+      "scope": "Shared current actual-Chrome full-frame verification manifest; J07 independently streamed prior version and reuses literal unchanged-frame and held-frame identities, with the current changed interval independently judged byJ01/J08."
+    },
+    {
+      "direction": "reverse",
+      "manifest": "/workspace/eva-runner-final/A-surfaces/native-full-final-v5-reverse/full-native-verification.json",
+      "sha256": "80455ed947dd1079d619f70ad4d29bd367b73dc8efb0c37977312ca89fbd8c2c",
+      "movieSHA256": "6d05bcddecb2f849165091d74b31f302e65cd2bd3b040ad97e01699e9be1cc65",
+      "frameCount": 300,
+      "declaredAll300FieldsCanonical": true,
+      "endpointHoldExact": null,
+      "scope": "Shared current actual-Chrome full-frame verification manifest; J07 independently streamed prior version and reuses literal unchanged-frame and held-frame identities, with the current changed interval independently judged byJ01/J08."
+    }
+  ],
+  "currentForwardJ01DeltaVerdict": {
+    "path": "/workspace/eva-runner-final/QA/J01-native-full-final-v5/J01-final-v5-forward-native300-verdict.json",
+    "sha256": "49304a00d5c1f3b35c55b64b1c3cbdcacf00c578333078279a23944a3f796301",
+    "scope": "All300 new forward PNG hashes validated byJ01,285literal unchangedPNG/RGB identities and17fresh changed/control views; no claim that J07 independently re-decoded allnew4Krasterframes."
+  },
+  "nativeHistoricalReport": "/workspace/eva-runner-final/QA/field-continuity/final-native-v4/J07-native-verdict.json",
+  "criteria": [
+    {
+      "id": "J07-01",
+      "test": "Independent preword runner and text/shade layers",
+      "result": "PASS",
+      "evidence": "Actual native phone/desktop and forced-Aphone tail sheets show unobstructed runner before reading. 716initial preword sampled rows have first/ink0; shade appears with actual words."
+    },
+    {
+      "id": "J07-02",
+      "test": "Early hero/preroll/release field and luminance continuity",
+      "result": "PASS",
+      "evidence": "Every retained selected V7 early-gate images inspected in all three contexts. Prior V4 F0\u20138 near-black registration dip is absent; no visible hard background rectangle introduced."
+    },
+    {
+      "id": "J07-03",
+      "test": "Native/fallback fields preserve support without black flattening",
+      "result": "PASS",
+      "evidence": "Actual lossless forced-A F60/F150/F240 native-derived canvases/index show full photographic support with first/ink0 and fieldrgb9/14/15. F299 is also captured. ROI worker all300 parity is supporting shared evidence, not the sole optical proof."
+    },
+    {
+      "id": "J07-04",
+      "test": "Approach-to-held F299 and Q\u2192B0 pose/field continuity",
+      "result": "PASS",
+      "evidence": "Native-scale A299\u2192B0 alignment independently reviewed earlier; final F299/hold/B0 are literal unchanged pixels/hashes. V7 actual phone/desktop/fallback Q\u2192B flows show no extra pose/size jump, new crop edge or field flash."
+    },
+    {
+      "id": "J07-05",
+      "test": "Photographic B and rounded halo remain coherent through E and reverse",
+      "result": "PASS",
+      "evidence": "Bv4 files exact unchanged and previously all148 fields/geometry judged; actual V7 Q\u2192B\u2192E\u2192Q sheets retain same photographic face, rounded halo and correct reading layout."
+    },
+    {
+      "id": "J07-06",
+      "test": "Returned-question field, pose and pixels",
+      "result": "PASS",
+      "evidence": "Question and returned-question screenshots are entirely RGBidentical in all three V7 contexts (0MAE/zero changed pixels)."
+    },
+    {
+      "id": "J07-07",
+      "test": "Original hero visible when A releases, including forced fallback",
+      "result": "PASS",
+      "evidence": "Retained V5 failure closed by actual V7 cut-boundary and ordered postcut screenshots. All three literal arcShow0 assertions pass; original runner stays visible and changes stride. Real coverage nativephone2.497s, desktop0.994s, forcedAphone0.949s; no padded time."
+    }
+  ],
+  "criteriaPassed": 7,
+  "criteriaFailed": 0,
+  "cases": [
+    {
+      "case": "mobile",
+      "actualImages": 1094,
+      "prewordRows": 248,
+      "prewordViolations": 0,
+      "questionReturnRGBExact": true,
+      "questionReturnMAE": 0.0,
+      "movingCaptureCadence": {
+        "A-forward-preword": {
+          "frames": 256,
+          "spanMs": 4249.8291015625,
+          "averageFPS": 60.00241278084482,
+          "maxGapMs": 16.667236328125
+        },
+        "A-forward-tail": {
+          "frames": 45,
+          "spanMs": 733.304931640625,
+          "averageFPS": 60.002323864860266,
+          "maxGapMs": 16.667236328125
+        },
+        "B-forward": {
+          "frames": 96,
+          "spanMs": 1916.5908203125,
+          "averageFPS": 49.567178864245136,
+          "maxGapMs": 33.3330078125
+        },
+        "B-reverse": {
+          "frames": 116,
+          "spanMs": 1983.25390625,
+          "averageFPS": 57.985515438840444,
+          "maxGapMs": 33.33203125
+        },
+        "A-reverse": {
+          "frames": 244,
+          "spanMs": 4799.80908203125,
+          "averageFPS": 50.627013668044455,
+          "maxGapMs": 266.655029296875
+        }
+      },
+      "checkpoints": [],
+      "browserClosed": true
+    },
+    {
+      "case": "desktop",
+      "actualImages": 863,
+      "prewordRows": 227,
+      "prewordViolations": 0,
+      "questionReturnRGBExact": true,
+      "questionReturnMAE": 0.0,
+      "movingCaptureCadence": {
+        "A-forward-preword": {
+          "frames": 238,
+          "spanMs": 4349.826904296875,
+          "averageFPS": 54.484926691194325,
+          "maxGapMs": 66.6640625
+        },
+        "A-forward-tail": {
+          "frames": 37,
+          "spanMs": 783.30224609375,
+          "averageFPS": 45.95927074067309,
+          "maxGapMs": 33.332763671875
+        },
+        "B-forward": {
+          "frames": 76,
+          "spanMs": 1949.921875,
+          "averageFPS": 38.46307945029849,
+          "maxGapMs": 49.9990234375
+        },
+        "B-reverse": {
+          "frames": 94,
+          "spanMs": 2016.5849609375,
+          "averageFPS": 46.11757094368331,
+          "maxGapMs": 33.3330078125
+        },
+        "A-reverse": {
+          "frames": 257,
+          "spanMs": 4866.47216796875,
+          "averageFPS": 52.60484210410137,
+          "maxGapMs": 49.9990234375
+        }
+      },
+      "checkpoints": [],
+      "browserClosed": true
+    },
+    {
+      "case": "mobile-forced-A",
+      "actualImages": 917,
+      "prewordRows": 241,
+      "prewordViolations": 0,
+      "questionReturnRGBExact": true,
+      "questionReturnMAE": 0.0,
+      "movingCaptureCadence": {
+        "A-forward-preword": {
+          "frames": 249,
+          "spanMs": 4216.498046875,
+          "averageFPS": 58.81658125842174,
+          "maxGapMs": 66.6650390625
+        },
+        "A-forward-tail": {
+          "frames": 43,
+          "spanMs": 716.637939453125,
+          "averageFPS": 58.60700039416097,
+          "maxGapMs": 33.3330078125
+        },
+        "B-forward": {
+          "frames": 106,
+          "spanMs": 1966.587158203125,
+          "averageFPS": 53.391989041532604,
+          "maxGapMs": 116.662109375
+        },
+        "B-reverse": {
+          "frames": 110,
+          "spanMs": 1983.25390625,
+          "averageFPS": 54.96018419855312,
+          "maxGapMs": 83.330078125
+        },
+        "A-reverse": {
+          "frames": 275,
+          "spanMs": 4883.13720703125,
+          "averageFPS": 56.11146858733894,
+          "maxGapMs": 266.655029296875
+        }
+      },
+      "checkpoints": [
+        {
+          "frame": 60,
+          "t": 5238.80000000447,
+          "readbackEnd": 5245.10000000149,
+          "width": 960,
+          "height": 1024,
+          "focus": {
+            "focusSource": "camera",
+            "focusGate": "2",
+            "focusOffset": "8",
+            "focusFrame": "60"
+          },
+          "cameraFrame": "60",
+          "cut": "live",
+          "phase": "approach",
+          "ink": "0.0000",
+          "first": "0.0000",
+          "second": "0.0000",
+          "field": "rgb(9 14 15)",
+          "background": "rgba(0, 0, 0, 0)",
+          "pose": [
+            "1500.4444px",
+            "844.0000px",
+            "0.0000px",
+            "0.0000px",
+            "-200.5770px",
+            "127.1671px",
+            "0.5986688"
+          ],
+          "file": "forced-A-F060.png"
+        },
+        {
+          "frame": 150,
+          "t": 6737.5,
+          "readbackEnd": 6748.80000000447,
+          "width": 960,
+          "height": 1024,
+          "focus": {
+            "focusSource": "camera",
+            "focusGate": "2",
+            "focusOffset": "8",
+            "focusFrame": "150"
+          },
+          "cameraFrame": "150",
+          "cut": "live",
+          "phase": "approach",
+          "ink": "0.0000",
+          "first": "0.0000",
+          "second": "0.0000",
+          "field": "rgb(9 14 15)",
+          "background": "rgba(0, 0, 0, 0)",
+          "pose": [
+            "1500.4444px",
+            "844.0000px",
+            "0.0000px",
+            "0.0000px",
+            "-101.2447px",
+            "98.9142px",
+            "0.5828059"
+          ],
+          "file": "forced-A-F150.png"
+        },
+        {
+          "frame": 240,
+          "t": 8236.5,
+          "readbackEnd": 8252.89999999851,
+          "width": 960,
+          "height": 1024,
+          "focus": {
+            "focusSource": "camera",
+            "focusGate": "2",
+            "focusOffset": "8",
+            "focusFrame": "240"
+          },
+          "cameraFrame": "240",
+          "cut": "live",
+          "phase": "approach",
+          "ink": "0.0000",
+          "first": "0.0000",
+          "second": "0.0000",
+          "field": "rgb(9 14 15)",
+          "background": "rgba(0, 0, 0, 0)",
+          "pose": [
+            "1500.4444px",
+            "844.0000px",
+            "0.0000px",
+            "0.0000px",
+            "-68.3950px",
+            "6.5794px",
+            "0.6949891"
+          ],
+          "file": "forced-A-F240.png"
+        },
+        {
+          "frame": 299,
+          "t": 9218.30000000447,
+          "readbackEnd": 9230.80000000447,
+          "width": 960,
+          "height": 1024,
+          "focus": {
+            "focusSource": "camera",
+            "focusGate": "2",
+            "focusOffset": "8",
+            "focusFrame": "299"
+          },
+          "cameraFrame": "299",
+          "cut": "live",
+          "phase": "approach",
+          "ink": "1.0000",
+          "first": "1.0000",
+          "second": "1.0000",
+          "field": "rgb(9 14 15)",
+          "background": "rgba(0, 0, 0, 0)",
+          "pose": [
+            "1500.4444px",
+            "844.0000px",
+            "0.0000px",
+            "0.0000px",
+            "-63.3106px",
+            "-5.0455px",
+            "0.6999138"
+          ],
+          "file": "forced-A-F299.png"
+        }
+      ],
+      "browserClosed": true
+    }
+  ],
+  "allSmallActualCompositeFactsPass": true,
+  "viewedActualFlowAndGateSheets": [
+    {
+      "path": "/workspace/eva-runner-final/QA/playback/optical-ui-v7/contacts/mobile/flow-10fps/05.jpg",
+      "sha256": "2dd2599fcc0751dbf89a65b900935d746156e95411cf16a45f4cc752c945c6ee",
+      "purpose": "actual held/question, reading shade arrival and B forward/reverse field/pose continuity"
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/playback/optical-ui-v7/contacts/mobile/flow-10fps/06.jpg",
+      "sha256": "8f7f37b204eac351b01890308312a47b1fa7373dd48c4c37090273dd4497d33a",
+      "purpose": "actual held/question, reading shade arrival and B forward/reverse field/pose continuity"
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/playback/optical-ui-v7/contacts/mobile/flow-10fps/07.jpg",
+      "sha256": "6c9e04810ae73fc75d4056c6ac8b0b81d2756a721c43e45318d83352f74c6b50",
+      "purpose": "actual held/question, reading shade arrival and B forward/reverse field/pose continuity"
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/playback/optical-ui-v7/contacts/mobile/flow-10fps/08.jpg",
+      "sha256": "1345372eadc1da343fcb66bdaa5e942aa2185bfadc6520db546390958f81746d",
+      "purpose": "actual held/question, reading shade arrival and B forward/reverse field/pose continuity"
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/playback/optical-ui-v7/contacts/desktop/flow-10fps/05.jpg",
+      "sha256": "cb2aa45b36f7963d4e584c59ea164edad9bcdfb4d2a3767cb5fd6275d7867d9c",
+      "purpose": "actual held/question, reading shade arrival and B forward/reverse field/pose continuity"
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/playback/optical-ui-v7/contacts/desktop/flow-10fps/06.jpg",
+      "sha256": "b5ce1ff787d4b19e216884975b2451601c66314cf83d44a6f35129e070df51bc",
+      "purpose": "actual held/question, reading shade arrival and B forward/reverse field/pose continuity"
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/playback/optical-ui-v7/contacts/desktop/flow-10fps/07.jpg",
+      "sha256": "706d5e284914b233d04b0b0e352c4b175f02f0ec7459e5d4339b936e7856692c",
+      "purpose": "actual held/question, reading shade arrival and B forward/reverse field/pose continuity"
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/playback/optical-ui-v7/contacts/desktop/flow-10fps/08.jpg",
+      "sha256": "326c6ee03364f2e7adb8c02c965ec132af8fe22267699e6fe686e0f9f7e387a5",
+      "purpose": "actual held/question, reading shade arrival and B forward/reverse field/pose continuity"
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/playback/optical-ui-v7/contacts/mobile-forced-A/flow-10fps/04.jpg",
+      "sha256": "4e552f1f9ff3f0547294cfe0b2f08368ecd41f688ff0c59ea4e837e23ad04f12",
+      "purpose": "actual held/question, reading shade arrival and B forward/reverse field/pose continuity"
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/playback/optical-ui-v7/contacts/mobile-forced-A/flow-10fps/05.jpg",
+      "sha256": "c0cedd70c6dbefe4c675094f904a9dc51a3c648b170d15a0c9deeaefcb44a9a8",
+      "purpose": "actual held/question, reading shade arrival and B forward/reverse field/pose continuity"
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/playback/optical-ui-v7/contacts/mobile-forced-A/flow-10fps/06.jpg",
+      "sha256": "5ac74606ccfec4ebab79dd4ae75d81f61c3f0353a59e71dddc2419bbbd3c7a63",
+      "purpose": "actual held/question, reading shade arrival and B forward/reverse field/pose continuity"
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/playback/optical-ui-v7/contacts/mobile-forced-A/flow-10fps/07.jpg",
+      "sha256": "785200d1be87eb374f90548af48d236fea89451fdf4548dbc60607832dfa3ac7",
+      "purpose": "actual held/question, reading shade arrival and B forward/reverse field/pose continuity"
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/playback/optical-ui-v7/contacts/mobile/handoff-all-retained/09.jpg",
+      "sha256": "36f4a28c3e744b1df5830bd67b2131247b8dfa0f96e656e34dfd9e0799589c99",
+      "purpose": "every retained early-gate image; no near-black registration dip"
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/playback/optical-ui-v7/contacts/mobile/handoff-all-retained/10.jpg",
+      "sha256": "74a026713ebe9b0aa63be6375ec6a443e818fbc45820a7f2807b3f161bf69b39",
+      "purpose": "every retained early-gate image; no near-black registration dip"
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/playback/optical-ui-v7/contacts/desktop/handoff-all-retained/06.jpg",
+      "sha256": "120c280856354771ced900c3a60886404941ebe5f90344d790195e6426e4dfd9",
+      "purpose": "every retained early-gate image; no near-black registration dip"
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/playback/optical-ui-v7/contacts/desktop/handoff-all-retained/07.jpg",
+      "sha256": "ec75c71ba221d13ee1e20ca2d69a1126f6afcb640712010267d3cd3b98c89bf2",
+      "purpose": "every retained early-gate image; no near-black registration dip"
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/playback/optical-ui-v7/contacts/mobile-forced-A/handoff-all-retained/04.jpg",
+      "sha256": "425181a21e23264b8c227fea2cfac56c2a061cb03f32591c340b2af6442a2d63",
+      "purpose": "every retained early-gate image; no near-black registration dip"
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/playback/optical-ui-v7/contacts/mobile-forced-A/handoff-all-retained/05.jpg",
+      "sha256": "f17c48f6de470cc971a143230dffeb8890d4e06445cafb21716830090d73d1fc",
+      "purpose": "every retained early-gate image; no near-black registration dip"
+    }
+  ],
+  "returnRepairActualEvidence": [
+    {
+      "context": "mobile",
+      "actualPostcutCoverageMs": 2496.8742187470198,
+      "literalArcReleaseAssertion": {
+        "verdict": "PASS",
+        "cutExitMs": 23920.20000000298,
+        "firstArcShow": 0,
+        "postCutSamples": 97,
+        "staleHeldArcSamples": [],
+        "nativeCallbackCount": 87,
+        "nativePresentedDelta": 93,
+        "qualification": "Literal style/cut assertion only; original screenshots remain the actual visibility/motion proof. Native counters alone do not prove the held arc has released."
+      },
+      "actualViewedSheets": [
+        {
+          "path": "/workspace/eva-runner-final/QA/playback/optical-ui-v7/return-contacts/mobile/cut-every-retained/02.jpg",
+          "sha256": "6073de4167c778b96b290d4106e56bbcf50405f44f973a2da9a7284f2eafff8b"
+        },
+        {
+          "path": "/workspace/eva-runner-final/QA/playback/optical-ui-v7/return-contacts/mobile/postcut-actual-10fps/01.jpg",
+          "sha256": "6e056381a8fd484a32892a0e55a227ecd1e222c068bdd1e5d6021a653740c290"
+        },
+        {
+          "path": "/workspace/eva-runner-final/QA/playback/optical-ui-v7/return-contacts/mobile/postcut-actual-10fps/02.jpg",
+          "sha256": "f5f447e169430313a310f3b4c3b22b732f59fc6b3e617ffb2096e5cb91927e72"
+        }
+      ]
+    },
+    {
+      "context": "desktop",
+      "actualPostcutCoverageMs": 994.0479492172599,
+      "literalArcReleaseAssertion": {
+        "verdict": "PASS",
+        "cutExitMs": 24142.10000000149,
+        "firstArcShow": 0,
+        "postCutSamples": 38,
+        "staleHeldArcSamples": [],
+        "nativeCallbackCount": 32,
+        "nativePresentedDelta": 37,
+        "qualification": "Literal style/cut assertion only; original screenshots remain the actual visibility/motion proof. Native counters alone do not prove the held arc has released."
+      },
+      "actualViewedSheets": [
+        {
+          "path": "/workspace/eva-runner-final/QA/playback/optical-ui-v7/return-contacts/desktop/cut-every-retained/02.jpg",
+          "sha256": "9ecd4ee2d2c4a7cd3c41db70a529ac23c2659294cf744f57c7464d851bafa6e9"
+        },
+        {
+          "path": "/workspace/eva-runner-final/QA/playback/optical-ui-v7/return-contacts/desktop/postcut-actual-10fps/01.jpg",
+          "sha256": "1e438d35627fb2cf1451c31049151f2a73c1f0a853479be3b35bcc293ebc159c"
+        },
+        {
+          "path": "/workspace/eva-runner-final/QA/playback/optical-ui-v7/return-contacts/desktop/postcut-actual-10fps/02.jpg",
+          "sha256": "0d7e007298630b5168800918b8be64d43755a50f5c1e37f2a882c1b5a9cb17ad"
+        }
+      ]
+    },
+    {
+      "context": "mobile-forced-A",
+      "actualPostcutCoverageMs": 949.2049804702401,
+      "literalArcReleaseAssertion": {
+        "verdict": "PASS",
+        "cutExitMs": 21900.89999999851,
+        "firstArcShow": 0,
+        "postCutSamples": 59,
+        "staleHeldArcSamples": [],
+        "nativeCallbackCount": 52,
+        "nativePresentedDelta": 56,
+        "qualification": "Literal style/cut assertion only; original screenshots remain the actual visibility/motion proof. Native counters alone do not prove the held arc has released."
+      },
+      "actualViewedSheets": [
+        {
+          "path": "/workspace/eva-runner-final/QA/playback/optical-ui-v7/return-contacts/mobile-forced-A/cut-every-retained/02.jpg",
+          "sha256": "10a8adad2dab0c2815805148345c89748e7cd71720a0501ae225f4c5e8ac0c05"
+        },
+        {
+          "path": "/workspace/eva-runner-final/QA/playback/optical-ui-v7/return-contacts/mobile-forced-A/postcut-actual-10fps/01.jpg",
+          "sha256": "fcf9438818735d66029a83119a72532710d3205e073a6d11ffb45b531827b98c"
+        },
+        {
+          "path": "/workspace/eva-runner-final/QA/playback/optical-ui-v7/return-contacts/mobile-forced-A/postcut-actual-10fps/02.jpg",
+          "sha256": "5be53aca378ca8f188ccbd009cc9df14ae77c6cf342501c29ffc7c2cf4af15f0"
+        }
+      ]
+    }
+  ],
+  "returnManifestSHA256": "60e33a9115bddb96f46e4892a223dfef56073c29722bc2aa7b627eea18e2a555",
+  "actualOriginalImagesPreserved": 2874,
+  "resolvedFindings": [
+    {
+      "id": "V4-F0-8-DARK-DIP",
+      "status": "CLOSED on V7 retained actual-gate pixels"
+    },
+    {
+      "id": "V5-FORCED-A-REVERSE-HERO-OCCLUDED",
+      "status": "CLOSED on V7 literal cut/arc state plus original-runner pixels in real postcut sequence"
+    }
+  ],
+  "limits": [
+    "Review scope is sampled actual website fields/boundaries/holds and literal return visibility; no universal100%physical-device or all-timing claim.",
+    "Actual JPEG94 images and nearest-rAF association have their documented precision limits. Final flow sheets select retained actual screenshots per100msbucket; no interpolation. Critical cut sheets retain every selected original image.",
+    "Final source content is inherited only by literal unchanged hashes plus current independent J01/J08 delta checks. Native-field declarations are from current fullactual-Chrome manifests, not inferred from the older movie SHA.",
+    "Optical moving-phase capture gaps remain explicit in cases: nativephoneA reverse up to266.7ms and forcedA A reverse up to266.7ms; screenshots alone cannot establish real-time performance during uncaptured instants.",
+    "Forced-A real postcut record ends after0.949s; it is not fabricated or claimed to cover the nativephone2.497s interval.",
+    "No new browser, encode or heavy scan launched byJ07 for final review."
+  ],
+  "allJ07JobsStopped": true
+}

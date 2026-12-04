@@ -4,7 +4,7 @@ import {useEffect, useState} from 'react';
 
 /** Safari seeks and loops short films through byte ranges. Some hosts return
  * the complete MP4 to the first probe. Reuse those bytes in a seekable Blob. */
-export function useRunnerVideoSource(path: string | undefined) {
+export function useRunnerVideoSource(path: string | undefined, wholeFile = false) {
   const [resolved, setResolved] = useState<{path: string; url: string}>();
   useEffect(() => {
     if (!path) return;
@@ -15,9 +15,10 @@ export function useRunnerVideoSource(path: string | undefined) {
       let url = source;
       try {
         const response = await fetch(source, {
-          headers: {Range: 'bytes=0-1'},
+          ...(wholeFile ? {cache:'force-cache' as const, priority:'low' as const} : {headers: {Range: 'bytes=0-1'}}),
           signal: controller.signal,
         });
+        if(wholeFile&&!response.ok)throw new Error('Runner film unavailable');
         if (response.status === 200) {
           const body = await response.blob();
           if (controller.signal.aborted) return;
@@ -37,6 +38,6 @@ export function useRunnerVideoSource(path: string | undefined) {
       setResolved(undefined);
       if (localUrl) URL.revokeObjectURL(localUrl);
     };
-  }, [path]);
+  }, [path, wholeFile]);
   return resolved?.path === path ? resolved?.url : undefined;
 }

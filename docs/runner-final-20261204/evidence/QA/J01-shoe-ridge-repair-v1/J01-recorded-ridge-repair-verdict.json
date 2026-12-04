@@ -1,0 +1,141 @@
+{
+  "judge": "J01 independent source/anatomy reviewer",
+  "status": "PASS_BOUNDED_RECORDED_RIDGE_RAW_SOURCE_ANATOMY",
+  "packetManifest": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/FROZEN-MANIFEST.json",
+  "packetManifestSHA256": "14cf060bc55fd8780b2788b760650c11cca82707a6908844fe6cad5d53b66a1a",
+  "ownershipAddendum": "/workspace/eva-runner-final/A/shoe-ridge-authority-repair-v1/recorded-source-ownership-addendum-v1.json",
+  "ownershipAddendumSHA256": "8f4b4c3803f3be302521b6e3d7a8b70134885a7a8bfd8712c88784306da0a9fa",
+  "oldRawMasterSHA256": "727aa9ab87530045e9c9b63962c3bfaafa54f23683762d939820443039712306",
+  "mechanicalEvidence": "/workspace/eva-runner-final/QA/J01-shoe-ridge-repair-v1/all13-independent-facts.json",
+  "mechanicalEvidenceSHA256": "9ebd4ef7f02dd9fbacbfd2ad5095e0ec6ea0fe1fa68928fa4c6d4cd3ca67aa04",
+  "literalFileSHA256Checks": 438,
+  "all13ExistingInputMaskRecordsEqualCanonicalBase": true,
+  "actualNativeFramesOpticallyViewed": [
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48
+  ],
+  "actualNativePairsOpticallyViewed": [
+    [
+      36,
+      37
+    ],
+    [
+      37,
+      38
+    ],
+    [
+      38,
+      39
+    ],
+    [
+      39,
+      40
+    ],
+    [
+      40,
+      41
+    ],
+    [
+      41,
+      42
+    ],
+    [
+      42,
+      43
+    ],
+    [
+      43,
+      44
+    ],
+    [
+      44,
+      45
+    ],
+    [
+      45,
+      46
+    ],
+    [
+      46,
+      47
+    ],
+    [
+      47,
+      48
+    ]
+  ],
+  "actualChangedFrames": [
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47
+  ],
+  "controls36and48ByteExact": true,
+  "sourceFloatReconstructionMaxRGBError": 0,
+  "protectedSourceChangedPixels": 0,
+  "recordedAnkleAnd5pxGuardChangedPixels": 0,
+  "priorQualifiedCollarAndClothContinuationChangedPixels": 0,
+  "outsideDeclaredWeightChangedPixels": 0,
+  "photographicFinding": "The formerly hard diagonal ridge/matte/texture boundary is removed in every affected frame. The actual recorded rounded ridge and AA/fringe are restored, with a continuous photographic handoff to the existing complete distal shoe. Every inspected frame retains one coherent trainer, the original visible collar and calf attachment. No new chopped toe, black wedge, duplicate trainer, floor reflection or static calf defect was established in this bounded packet.",
+  "ownershipFinding": "Every changed pixel reconstructs exactly as the declared float32 blend of corresponding original source frame and unchanged prior raw RGB. Actual exact-original masks partition all changed pixels equal to source, including dark photographic fringes; mixed masks partition the remaining changed blends. The old protected/source-ankle/prior collar masks remain unchanged. The patch can cross old shoe-fault and adjacent GEN/photoaux only on the guarded cloth side; no blanket fault release.",
+  "diagnosticMasksExcluded": "As explicitly bound by the addendum, lowRGB field/material colour buckets MUST NOT enter normalization or authorize empty-field ownership. 4,680 of5,030 lowRGB samples are nonliteral field. Only actual exact-original/mixed masks and weights/source provenance are canonical.",
+  "handoffQualification": "Every12 native pair was read, including36\u219237 and47\u219248. A mild pale-ridge contrast difference at36\u219237 was observed, without a demonstrated hard geometry/attachment step; cadence/real-time motion approval remains J08/application scope.",
+  "releaseLimits": [
+    "This is a sparse raw13frame source/static anatomy approval, not a 300frame merged-master, encoded-native, browser/performance, physical-device or publication approval.",
+    "Other289frames must be verified byte-identical to the accepted base during merge.",
+    "Final normalized ownership must preserve exact-original/mixed photographic semantics and all guarded source pixels; no threshold-derived field release.",
+    "Prior bounded FIX remains historical; this exact packet/addendum resolves its static optical finding only."
+  ],
+  "actualViews": [
+    {
+      "path": "/workspace/eva-runner-final/QA/J01-shoe-ridge-repair-v1/all13-independent-native-00.png",
+      "fileSHA256": "3cf7d385ecb9f34e45f2acf8a2b0d822b4527e30256342b7d22e9b12b57239cd"
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/J01-shoe-ridge-repair-v1/all13-independent-native-04.png",
+      "fileSHA256": "ab44d0e450eea66d32712d30bd76bb063f9336ba511abeeae321fa810df46eff"
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/J01-shoe-ridge-repair-v1/all13-independent-native-08.png",
+      "fileSHA256": "4ae410ffee840edcbdbed0059803e8a097a613120836826b37cb13ca70a2e3dc"
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/J01-shoe-ridge-repair-v1/all13-independent-native-12.png",
+      "fileSHA256": "4cc5ed735da3c0ecf426b8456ec40d98d1d9bf8569d4e6b3070c120dada74389"
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/J01-shoe-ridge-repair-v1/actual12-pair-native-036.png",
+      "fileSHA256": "3eb2bda4d3f6ef810032e6177d93398e956661ace7ba2d83c76c4d87f4ce7323"
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/J01-shoe-ridge-repair-v1/actual12-pair-native-039.png",
+      "fileSHA256": "90324176a4c3953eebfe9e23db61fa8ba9dacd778c37617051100197b424b66e"
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/J01-shoe-ridge-repair-v1/actual12-pair-native-042.png",
+      "fileSHA256": "696ce0b5235440d9f2644a765717b258faa98e9c9150c5aee08c2b541a4abbf3"
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/J01-shoe-ridge-repair-v1/actual12-pair-native-045.png",
+      "fileSHA256": "914ea0922be64a496b25fac633c8bc7bb73414bca0648f14a0b348d2e9307c58"
+    }
+  ]
+}

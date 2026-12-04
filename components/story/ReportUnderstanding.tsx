@@ -28,7 +28,7 @@ export function ReportUnderstanding({calm, cinematic = false, fallbackAnchor = f
     {fallbackAnchor&&<div id="runner-motion-static" className="runner-motion-static-anchor" tabIndex={-1}/>}
     {!cinematic && <picture className="report-runner-portrait" aria-hidden="true">
       <source media="(max-width: 720px)" srcSet="/art/runner-scroll/approach-hold-60-mobile.png"/>
-      <img src="/art/runner-scroll/approach-hold-60-desktop.png" width="1920" height="1080" alt=""/>
+      <img src="/art/runner-scroll/approach-hold-60-desktop.png" width="1920" height="1080" alt="" loading="lazy"/>
     </picture>}
     <div className="report-poster">
       {!cinematic && <>

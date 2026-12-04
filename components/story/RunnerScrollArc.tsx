@@ -1,6 +1,6 @@
 'use client';
 
-import {useEffect, useRef, useState} from 'react';
+import {useEffect, useRef, useState,type CSSProperties} from 'react';
 import {useSiteLanguage} from '@/components/site/SiteLanguage';
 import {reportUnderstanding} from '@/lib/site-content/report-understanding';
 import {RUNNER_APPROACH_LAST_FRAME} from './runner-approach-clock';
@@ -12,6 +12,7 @@ import {createRunnerBacklight} from './runner-backlight';
 import {signalTravelMs} from './runner-signal-clock';
 import {HERO_ENTRANCE_RATE} from '@/lib/story-scroll-timing';
 import {signalStart} from '@/lib/runner-signals';
+import supportLayout from './runner-support-layout.json' with {type:'json'};
 import {scrollArcSample, scrollArcTrack} from './runner-scroll-clock';
 import {createRunnerVideoScrubber} from './runner-video-scrubber';
 import {createRunnerTriggerPlayer, RUNNER_APPROACH_PLAYBACK_RATE, type RunnerTriggerState} from './runner-trigger-player';
@@ -56,16 +57,19 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
   const [format, setFormat] = useState<'desktop' | 'mobile' | null>(null);
   const file = (name: string, extension = 'webp') => format ? `${base}/${name}-${format}.${extension}` : undefined;
   const [returnFormat,setReturnFormat] = useState<string|null>(null);
+  const [lightingFormat,setLightingFormat] = useState<string|null>(null);
+  const [lightingReturnFormat,setLightingReturnFormat] = useState<string|null>(null);
+  const [needsApproachPlate,setNeedsApproachPlate] = useState(false);
   const cameraFile=(name:string,extension='mp4')=>format?`${base}/${name}-desktop.${extension}`:undefined;
-  const approachPath=mode!=='scroll'?(mode==='trigger'?cameraFile('approach-reframed-60'):file('approach','mp4')):undefined;
+  const approachPath=mode!=='scroll'?(mode==='trigger'?cameraFile('final-20261204/approach-complete-60'):file('approach','mp4')):undefined;
   const lightPath=mode==='legacy'?file('light','mp4'):undefined;
   const returnPath=(name:string)=>mode==='trigger'&&returnFormat===format
-    ? cameraFile(name.replace('approach-unpaced','approach-reframed').replace('light-','light-reframed-')) : undefined;
+    ? cameraFile(name.replace('approach-unpaced','final-20261204/approach-complete').replace('light-','final-20261204/light-photographic-')) : undefined;
   const mobileTrigger = mode === 'trigger' && format === 'mobile';
-  // A whole-file 200 response to a byte-range probe delays the first frame on
-  // the review host. Let mobile's native player stream its forward-only shot.
-  const rangedApproachSrc=useRunnerVideoSource(mobileTrigger ? undefined : approachPath);
-  const approachSrc=mobileTrigger ? approachPath : rangedApproachSrc;
+  // The lens move begins only after its whole native film is local. This keeps
+  // a cold connection from starving the moving camera and avoids relying on
+  // mobile Safari honouring preload="auto" for a paused secondary video.
+  const approachSrc=useRunnerVideoSource(approachPath,mode==='trigger');
   const lightSrc=useRunnerVideoSource(lightPath);
   const returnASrc=useRunnerVideoSource(returnPath('approach-unpaced-reverse-60'));
   useEffect(() => {
@@ -84,11 +88,13 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
     const inputSurface=root.parentElement??stage;
     let registrationMask:RunnerRegistrationMask|undefined;
     let cameraPresentedProgress=0;
-    const cameraFrames = mode === 'trigger' && focusFrames.current ? createRunnerFocusFrames(focusFrames.current,'desktop',()=>registrationMask) : null;
+    const cameraFrames = mode === 'trigger' && focusFrames.current ? createRunnerFocusFrames(focusFrames.current,'desktop',()=>registrationMask,true) : null;
     const mobileFocus = format === 'mobile' ? cameraFrames : null;
     const backlight = mode==='trigger' && litPortrait.current && forwardLight.current && reverseLight.current && litEndpoint.current
       ? createRunnerBacklight(litPortrait.current,forwardLight.current,reverseLight.current,litEndpoint.current,'desktop') : undefined;
     let warmedBacklight=false;
+    let prefetchedBacklight=false;
+    let preparedLighting=false, preparedLightingReturn=false;
     const visual = el.querySelector<HTMLElement>('.runner-arc-visual');
     let staticTransfer = false;
     const gateFrames = [3,111,207];
@@ -115,6 +121,45 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
     const matched = (time: number) => matchPhases.some(t => Math.abs(time-t) <= 1.15/24);
     const poseFrames = new Set([3,4,111,112,207,208]);
     const nativeRun=stage.querySelector<HTMLVideoElement>('[data-tracked-runner] video');
+    const fullyBuffered=(video:HTMLVideoElement|null)=>{
+      if(!video||video.error||!Number.isFinite(video.duration)||video.duration<=0)return false;
+      // These URLs are created only after the complete successful response
+      // has become a Blob. Safari may still report a partial decoder range.
+      if(video.readyState>=2&&video.currentSrc.startsWith('blob:'))return true;
+      const ranges=video.buffered;
+      for(let index=0;index<ranges.length;index++){
+        if(ranges.start(index)<1/60&&ranges.end(index)>=video.duration-1/60)return true;
+      }
+      return false;
+    };
+    const prefetchLightingWhenSafe=()=>{
+      if(!backlight)return;
+      // Prepare the next native shot before the reading gesture. The primary
+      // film owns the connection until it is completely buffered; hidden hold
+      // images, return tracks and the fallback bank must not compete with it.
+      const afterApproach=nativeState.phase==='question'||nativeState.phase==='backlight'||nativeState.phase==='evidence';
+      const ready=afterApproach||
+        (fullyBuffered(approach)&&(nativeState.phase==='approach'||
+          (nativeState.phase==='hero'&&fullyBuffered(nativeRun))));
+      if(!ready)return;
+      if(!preparedLighting){preparedLighting=true;setLightingFormat(format);}
+      const forward=forwardLight.current, backward=reverseLight.current;
+      if(forward&&fullyBuffered(forward)&&!preparedLightingReturn){
+        preparedLightingReturn=true;setLightingReturnFormat(format);
+        if(backward)backward.preload='auto';
+      }
+      const failed=Boolean(forward?.error||backward?.error);
+      const lightingBuffered=fullyBuffered(forward)&&fullyBuffered(backward);
+      if(!prefetchedBacklight&&failed){
+        prefetchedBacklight=true;backlight.prefetch();
+      }
+      // The large return film is useful only after the next visible shot has
+      // its bytes. It is not a prerequisite for the first question or B move.
+      if(afterApproach&&(lightingBuffered||(failed&&backlight.isReady()))){
+        setReturnFormat(format);
+        if(reverseA.current)reverseA.current.preload='auto';
+      }
+    };
     const restoreStride = () => {
       if(nativeRun&&nativeRun.playbackRate!==RUNNER_APPROACH_PLAYBACK_RATE)nativeRun.playbackRate=RUNNER_APPROACH_PLAYBACK_RATE;
     };
@@ -168,7 +213,6 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
       const present=(_:number,meta:VideoFrameCallbackMetadata)=>{
         if(cut && !nativeState.sampled && (nativeState.direction==='reverse')===reversing && (nativeState.phase==='hero'||nativeState.phase==='approach')){
           const time = reversing ? Math.max(0,video.duration-1/60-meta.mediaTime) : meta.mediaTime;
-          cameraFrames?.warm(Math.min(1,time/(RUNNER_APPROACH_LAST_FRAME/60)),reversing);
           paintCameraAt(time/(RUNNER_APPROACH_LAST_FRAME/60),!reversing);
         }
         callback=video.requestVideoFrameCallback(present);
@@ -226,6 +270,19 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
     const setCut = (on: boolean, at = .26, time?: number) => {
       if (cut===on) return;
       cut=on;
+      if(mode==='trigger'&&!on){
+        // The return lead can leave update() before its normal paint. Release
+        // this opaque surface with the cut so it cannot hide the running hero.
+        el.style.setProperty('--arc-show','0');
+        el.dataset.paintedCut='false';
+      }
+      if(on && mode==='trigger' && !entryPresented){
+        // A failed native decoder still has the same authored field as its
+        // already-prepared alpha frame bank. Do not retain the hero's ink.
+        field='rgb('+supportLayout.field.join(' ')+')';
+        stage.style.setProperty('--runner-field',field);
+        if(registrationMask)registrationMask.field=field;
+      }
       restoreStride();
       // ResizeObserver keeps this geometry current. Rebuilding the aperture
       // and reading layout here can stall the exact stride handoff on WebKit.
@@ -292,6 +349,12 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
         if(!waitingSince)waitingSince=now;
         const wait=now-waitingSince;
         primeEntry();
+        // A cold connection must not begin a five-second lens move whose
+        // source bitrate exceeds its delivery rate. Keep the existing hero
+        // running while its labels leave; only the fully buffered native shot
+        // may claim that moving surface. A real media error still uses the
+        // prepared photographic fallback, and Skip remains available.
+        if(!approach.error&&!fullyBuffered(approach))return;
         const frameStatus=cameraFrames?.status() ?? 'unavailable';
         if (frameStatus==='loading' && wait<3600) return;
         if(frameStatus!=='ready' && (!entryPresented||approach.seeking||approach.error)){
@@ -488,6 +551,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
     const update = () => {
       raf = 0;
       if (document.hidden) return;
+      prefetchLightingWhenSafe();
       const offset=scrollY-layout.top;
       const onStage=offset<layout.span&&offset>-innerHeight;
       const rawP=position();
@@ -721,6 +785,8 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
         if (backlight && (state.phase==='question' || state.phase==='hero') &&
           (nativeState.phase==='backlight' || nativeState.phase==='evidence')) backlight.reset();
         if(state.phase==='question'&&nativeState.phase!=='question'){
+          // Prime native lighting only after the actual A decoder has held.
+          backlight?.prime();
           questionAt=performance.now();
           // A lighting return restores the already-read question. The first
           // arrival waits for this genuinely presented endpoint before reading.
@@ -737,6 +803,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
         }
         if(state.phase==='question'&&nativeState.phase==='approach')retainEndpoint(Boolean(nativeState.sampled));
         nativeState=state;
+        prefetchLightingWhenSafe();
         if (state.phase === 'approach') el.dataset.approachSource = state.sampled ? 'frames' : 'video';
         if (cameraFrames) {
           if (state.phase === 'approach') {
@@ -757,10 +824,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
         if(state.phase==='approach')paintCameraAt(state.progress,state.direction!=='reverse');
         if(state.phase==='question'||state.phase==='backlight'||state.phase==='evidence')paintCameraAt(1,false);
         if(state.phase==='hero'){readingAt=0;paintCameraAt(0,false);}
-        // Secondary HD decoders start during the reading hold, outside the lens move.
-        if(state.phase==='question')setReturnFormat(format);
-        if(state.phase==='question'&&reverseA.current)reverseA.current.preload='auto';
-        if(state.phase==='evidence'&&reverseLight.current)reverseLight.current.preload='auto';
+        // Return tracks are prepared by the buffered native-lighting scheduler.
         const button=controls.current?.querySelector<HTMLButtonElement>('[data-motion-step]');
         if(button){
           const next=state.phase==='question', previous=state.phase==='evidence';
@@ -927,13 +991,19 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
     el.dataset.arcLightStillReady='false';
     still?.addEventListener('load',readyStill);
     if(still?.complete)readyStill();
-    const errorA = () => {missedA = true; el.dataset.arcApproachReady = 'false';};
+    const errorA = () => {missedA = true; setNeedsApproachPlate(true);el.dataset.arcApproachReady = 'false';};
     const errorB = () => {missedB = true; el.dataset.arcLightReady = 'false';};
     evidence.inert = true;
     el.dataset.arcApproachReady = 'false';
     el.dataset.arcLightReady = 'false';
     el.dataset.arcCut='original';
     approach.addEventListener('loadeddata', readyA);
+    approach.addEventListener('progress',schedule);
+    nativeRun?.addEventListener('progress',schedule);
+    forwardLight.current?.addEventListener('progress',schedule);
+    forwardLight.current?.addEventListener('error',schedule);
+    reverseLight.current?.addEventListener('progress',schedule);
+    reverseLight.current?.addEventListener('error',schedule);
     light?.addEventListener('loadeddata', readyB);
     approach.addEventListener('error', errorA);
     light?.addEventListener('error', errorB);
@@ -989,6 +1059,12 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
       window.removeEventListener('pageshow', schedule);
       document.removeEventListener('visibilitychange', schedule);
       approach.removeEventListener('loadeddata', readyA);
+      approach.removeEventListener('progress',schedule);
+      nativeRun?.removeEventListener('progress',schedule);
+      forwardLight.current?.removeEventListener('progress',schedule);
+      forwardLight.current?.removeEventListener('error',schedule);
+      reverseLight.current?.removeEventListener('progress',schedule);
+      reverseLight.current?.removeEventListener('error',schedule);
       light?.removeEventListener('loadeddata', readyB);
       still?.removeEventListener('load',readyStill);
       approach.removeEventListener('error', errorA);
@@ -999,21 +1075,22 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
   }, [format, mode, onBypass, locale]);
 
 
-  return <><div className="runner-arc" ref={layer} data-arc-beat="hero" data-arc-mode={mode}>
+  return <><div className="runner-arc" ref={layer} data-arc-beat="hero" data-arc-mode={mode} data-runner-refinement={mode==='trigger'?'final-20261204':undefined} style={mode==='trigger'?{'--runner-a-width':supportLayout.sourceWidth,'--runner-a-height':supportLayout.sourceHeight,'--runner-a-left':supportLayout.sourceLeft} as CSSProperties:undefined}>
     <div className="runner-arc-visual" aria-hidden="true">
       <div className="runner-arc-approach">
-        {mode==='trigger'?<canvas className="runner-arc-entry" ref={entryPlate}/>:<img alt="" src={file('entry')}/>}
-        <video ref={a} data-runner-source={approachPath} src={approachSrc} preload="auto" muted playsInline disablePictureInPicture disableRemotePlayback/>
-        {mode==='trigger'&&<video className="runner-arc-approach-return" ref={reverseA} data-runner-source={returnPath('approach-unpaced-reverse-60')} src={returnASrc} preload="metadata" muted playsInline disablePictureInPicture disableRemotePlayback/>}
-        {mode==='trigger' && <canvas hidden className="runner-arc-entry runner-arc-focus-frames" ref={focusFrames} style={{zIndex:2}}/>}
-        {mode==='trigger'&&<canvas className="runner-arc-entry runner-held-approach" ref={approachHold}/>}
-        <img className="runner-arc-settle" alt="" src={mode==='trigger'?cameraFile('approach-reframed-hold-60','png'):file('portrait')}/>
+        {mode==='trigger'?<canvas className="runner-arc-entry runner-arc-a-surface" ref={entryPlate}/>:<img alt="" src={file('entry')}/>}
+        <video className={mode==='trigger'?'runner-arc-a-surface':undefined} ref={a} data-runner-source={approachPath} src={approachSrc} preload="auto" muted playsInline disablePictureInPicture disableRemotePlayback/>
+        {mode==='trigger'&&<video className="runner-arc-approach-return runner-arc-a-surface" ref={reverseA} data-runner-source={returnPath('approach-unpaced-reverse-60')} src={returnASrc} preload="metadata" muted playsInline disablePictureInPicture disableRemotePlayback/>}
+        {mode==='trigger' && <canvas hidden className="runner-arc-entry runner-arc-focus-frames runner-arc-a-surface" ref={focusFrames} style={{zIndex:2}}/>}
+        {mode==='trigger'&&<canvas className="runner-arc-entry runner-held-approach runner-arc-a-surface" ref={approachHold}/>}
+        <img className={'runner-arc-settle'+(mode==='trigger'?' runner-arc-a-surface':'')} alt="" src={mode==='trigger'?(needsApproachPlate?cameraFile('final-20261204/approach-complete-hold-60','png'):undefined):file('portrait')}/>
+        {mode==='trigger' && <div className="runner-arc-reading-boundary" aria-hidden="true"/>}
         {mode==='trigger' && <canvas ref={litPortrait} hidden className="runner-arc-entry runner-arc-lit-portrait"/>}
       </div>
       {mode==='trigger' && <div className="runner-light-decoders" aria-hidden="true">
-        <video ref={forwardLight} data-light-track="forward" src={returnPath('light-60')} preload="auto" muted playsInline disablePictureInPicture disableRemotePlayback/>
-        <video ref={reverseLight} data-light-track="reverse" src={returnPath('light-reverse-60')} preload="none" muted playsInline disablePictureInPicture disableRemotePlayback/>
-        <img ref={litEndpoint} alt="" src={returnFormat===format?cameraFile('backlight-reframed-60','png'):undefined}/>
+        <video ref={forwardLight} data-light-track="forward" src={lightingFormat===format?cameraFile('final-20261204/light-photographic-60'):undefined} preload="auto" muted playsInline disablePictureInPicture disableRemotePlayback/>
+        <video ref={reverseLight} data-light-track="reverse" src={lightingReturnFormat===format?cameraFile('final-20261204/light-photographic-reverse-60'):undefined} preload="auto" muted playsInline disablePictureInPicture disableRemotePlayback/>
+        <img ref={litEndpoint} alt="" data-runner-endpoint={cameraFile('final-20261204/backlight-photographic-60','png')}/>
       </div>}
       {mode!=='trigger' && <div className="runner-arc-backlight">
         <img alt="" src={file('portrait')}/>

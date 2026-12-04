@@ -1,0 +1,55 @@
+{
+  "judge": "J06",
+  "status": "PREPARED; browser execution awaits root coherent-freeze and serial slot",
+  "profiles": [
+    [
+      1366,
+      768
+    ],
+    [
+      1920,
+      1080
+    ],
+    [
+      768,
+      1024
+    ],
+    [
+      700,
+      900
+    ],
+    [
+      701,
+      900
+    ],
+    [
+      720,
+      900
+    ],
+    [
+      721,
+      900
+    ]
+  ],
+  "locales": [
+    "en",
+    "es"
+  ],
+  "caseCount": 14,
+  "script": "QA/desktop-layout/probe.cjs",
+  "runGuard": [
+    "EVA_DESKTOP_LAYOUT_GO=1",
+    "EVA_PLAYBACK_RECEIPT=<absolute frozen receipt path>"
+  ],
+  "defaultOrigin": "http://127.0.0.1:4318",
+  "actualEvidence": [
+    "hero/question/evidence/question-return PNGs and computed geometry",
+    "A and B surface source dimensions and exact shared plane/pose",
+    "preword sampled computed boundary and reading-ink opacity",
+    "readable full clinical denominator and source access, scrolling only when needed",
+    "desktop51.7% side-copy and horizontal gradient; mobile<=720 behavior isolated",
+    "no horizontal overflow, changed source aspect ratio or broken controls",
+    "reuse J03>=10fps1440x900 full optical collection for transition continuity"
+  ],
+  "scopeLimits": "Optical/layout runs are separate from timing. Chromium viewport emulation does not certify physical Mac/iPad performance."
+}

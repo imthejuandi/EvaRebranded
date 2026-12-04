@@ -1,0 +1,175 @@
+{
+  "judge": "J04 independent final V5 source scope, legacy default regression and media binding",
+  "created_utc": "2026-12-04T20:35:20.193521+00:00",
+  "frozenUI": "/workspace/eva-runner-final/QA/frozen-ui-v5.json",
+  "frozenUIReceiptSHA256": "94bbdf15f22a1bfe4368a34018ca266a380b6e5f6839eaf886754dded04c7d79",
+  "uiSHA256": "ee20c64e2c3f27cbee1b51a1834689c60e2f1e3b19b237a1f15555eb41fb9072",
+  "verdict": "PASS_J04_FINAL_UI_V5_SOURCE_SCOPE",
+  "checks": {
+    "frozenReceiptSHAexact": true,
+    "actualUIFingerprintExact": true,
+    "all1104LiteralUIRowsExact": true,
+    "all20RuntimeAssetsExact": true,
+    "all20MediaUnchangedSinceV1": true,
+    "A16DeliveryIdentity": true,
+    "B4J02v4Identity": true,
+    "finalAMasterBinding": true,
+    "all1071UnaffectedProtectedFilesExact": true,
+    "exactSixAuthorisedProtectedExceptions": true,
+    "exactElevenReviewedUIPathDeltasSinceV1": true,
+    "inlineENESCopyUnchanged": true,
+    "typeDeclarationsUnchanged": true,
+    "newPathsInScope": true,
+    "ReportUnderstandingLazyOnly": true,
+    "wholeFileOptinTriggerOnly": true,
+    "entryLeadBoundedThreeSourceFrames": true,
+    "fourLegacyDefaultCasesEqual": true,
+    "threeActualWorkerDefaultCasesEqual": true,
+    "threeActualHookDefaultCasesEqualAndWholeOptin": true,
+    "exactFiveBoundedChangesSinceV3": true,
+    "all300BoundsSchemaIntegerAndInCell": true,
+    "boundsOnlyOptionalExtendedNoncompactBranch": true,
+    "transparentRegistrationApertureClearedBeforeDraw": true,
+    "AOnlyClampRelease": true,
+    "hookAndTriggerUnchangedSinceV3": true
+  },
+  "passedChecks": 26,
+  "totalChecks": 26,
+  "protectedAccounting": {
+    "originalGuardEntries": 1077,
+    "unaffectedLiteralExact": 1071,
+    "explicitlyReviewedExceptions": {
+      "components/story/ReportUnderstanding.tsx": "Only loading=lazy added to existing noncinematic/static portrait; layout/copy unchanged.",
+      "components/story/runner-trigger-player.ts": "Entry-only native handoff due clock with1x increments and atmost3sourceframe lead; suspended time excluded. No camera/source/rate changes.",
+      "components/story/use-runner-video-source.ts": "Optional wholeFile=false parameter; trigger optin force-cache Blob download; existing range-probe defaults operationally equal.",
+      "public/art/runner-scroll/frame-decoder.js": "Optional alpha=false/trim=false cropped transfer with exact offsets; default raster/protocol lifecycle operationally equal.",
+      "scripts/test-runner-trigger-player.mjs": "Regression coverage for due native entry handoff, bounded lead, suspended time and distant pose exclusion.",
+      "AGENTS.md": "Explicit documentation-only Alexv9/other-session reconciliation; reviewed against unchanged current clinical source in J04v1. No UI/claim edit."
+    },
+    "rawGuardFindingPreserved": "QA/scope/J04-final-source-scope-v5.json",
+    "reason": "The old guard intentionally flags every new mutable path; this final independent review records exact parent-authorised loading-only exceptions rather than silently claiming1077unchangedbytes."
+  },
+  "reviewedDeltaPathsSinceV1": {
+    "components/story/ReportUnderstanding.tsx": "Only loading=lazy added to existing noncinematic/static portrait; layout/copy unchanged.",
+    "components/story/RunnerScrollArc.tsx": "Whole-file primary prebuffer for trigger only; readiness/loading scheduler, deferred hold/reverse assets, native-only healthy A and error-only B bank delivery.",
+    "components/story/runner-backlight.ts": "Delivery/prime/error fallback/newly-ready-native upgrade; source rate and frame identities remain unchanged.",
+    "components/story/runner-focus-frames.ts": "Optional extended alpha/crop cells, compact gates and bounded actual sampled lookahead/tail retention; legacy defaults operationally equal.",
+    "components/story/runner-trigger-player.ts": "Entry-only native handoff due clock with1x increments and atmost3sourceframe lead; suspended time excluded. No camera/source/rate changes.",
+    "components/story/use-runner-video-source.ts": "Optional wholeFile=false parameter; trigger optin force-cache Blob download; existing range-probe defaults operationally equal.",
+    "public/art/runner-scroll/frame-decoder.js": "Optional alpha=false/trim=false cropped transfer with exact offsets; default raster/protocol lifecycle operationally equal.",
+    "scripts/test-runner-support-frames.mjs": "Optional alpha/crop/lifecycle/lookahead regression checks.",
+    "scripts/test-runner-trigger-player.mjs": "Regression coverage for due native entry handoff, bounded lead, suspended time and distant pose exclusion.",
+    "components/story/runner-scroll-arc.css": "A-specific child max-width:none/max-height:none releases actual CSS clamp; no camera/typography or Bcanvas change.",
+    "components/story/runner-support-bounds.json": "Explicitly authorised300-cell exact alpha bounds metadata for optin worker ROI; no image bytes or default caller change."
+  },
+  "A16_assetChecks": [
+    {
+      "path": "public/art/runner-scroll/final-20261204/approach-complete-60-desktop.mp4",
+      "pass": true
+    },
+    {
+      "path": "public/art/runner-scroll/final-20261204/approach-complete-reverse-60-desktop.mp4",
+      "pass": true
+    },
+    {
+      "path": "public/art/runner-scroll/final-20261204/approach-complete-hold-60-desktop.png",
+      "pass": true
+    },
+    {
+      "path": "public/art/runner-scroll/final-20261204/reading-boundary.png",
+      "pass": true
+    },
+    {
+      "path": "public/art/runner-scroll/final-20261204/focus-complete-desktop/00.webp",
+      "pass": true
+    },
+    {
+      "path": "public/art/runner-scroll/final-20261204/focus-complete-desktop/01.webp",
+      "pass": true
+    },
+    {
+      "path": "public/art/runner-scroll/final-20261204/focus-complete-desktop/02.webp",
+      "pass": true
+    },
+    {
+      "path": "public/art/runner-scroll/final-20261204/focus-complete-desktop/03.webp",
+      "pass": true
+    },
+    {
+      "path": "public/art/runner-scroll/final-20261204/focus-complete-desktop/04.webp",
+      "pass": true
+    },
+    {
+      "path": "public/art/runner-scroll/final-20261204/focus-complete-desktop/05.webp",
+      "pass": true
+    },
+    {
+      "path": "public/art/runner-scroll/final-20261204/focus-complete-desktop/06.webp",
+      "pass": true
+    },
+    {
+      "path": "public/art/runner-scroll/final-20261204/focus-complete-desktop/07.webp",
+      "pass": true
+    },
+    {
+      "path": "public/art/runner-scroll/final-20261204/focus-complete-desktop/08.webp",
+      "pass": true
+    },
+    {
+      "path": "public/art/runner-scroll/final-20261204/focus-complete-desktop/09.webp",
+      "pass": true
+    },
+    {
+      "path": "public/art/runner-scroll/final-20261204/focus-complete-desktop/native-preroll.webp",
+      "pass": true
+    },
+    {
+      "path": "public/art/runner-scroll/final-20261204/focus-complete-desktop/native-release.webp",
+      "pass": true
+    }
+  ],
+  "B4_assetChecks": [
+    {
+      "path": "light-photographic-60-desktop.mp4",
+      "pass": true
+    },
+    {
+      "path": "light-photographic-reverse-60-desktop.mp4",
+      "pass": true
+    },
+    {
+      "path": "backlight-photographic-60-desktop.png",
+      "pass": true
+    },
+    {
+      "path": "lighting-hd.pack",
+      "pass": true
+    }
+  ],
+  "legacyReport": "QA/scope/J04-final-legacy-v5.json",
+  "workerDefaultsReport": "QA/J04-final-ui-v2/worker-default-equivalence.json",
+  "hookDefaultsReport": "QA/J04-final-ui-v3/hook-default-equivalence.json",
+  "sourceBehaviorReview": [
+    "All20 photographic/native/cache/hold runtime assets remain exactV1 bytes; previous raw/photo audits remain separately bound. No raw image redo.",
+    "Camera data/formula, caption position/type, allclinical/pricing/copy libraries, original media and other landing sections remain byte-identical. The A child-only CSS releases intrinsic max-width/max-height clamping without changing its authored projection.",
+    "Native-entry change is bounded to the sampled-to-native handoff and accumulates actual1x source due time atmost3frames ahead, clearing on stop; no new gait/camera retime. Actual runtime cadence remains J03 responsibility.",
+    "The source-hook optin downloads one complete triggerA into a Blob before cut; old singleargument range behavior/URL release/error paths match baseline in three executable default cases.",
+    "Healthy nativeA does not warm distant atlases; compactentry plus samefootprint sampled lookahead/tail retains fallback handling. Four default focus/registration operational cases match baseline.",
+    "Worker alpha+crop API is optin; both omitted and explicitfalse default protocols/draw/resource operations and fetcherror behavior match baseline.",
+    "Bnative loading is sequenced after primary readiness. Priming stays atQ; error/actualfallback bank preparation avoids unrelated healthy bitmap work. No sourceframe/rate/media changes.",
+    "Static ReportUnderstanding portrait receives only loading=lazy; all JSX/copy otherwise exact.",
+    "Reading boundary and sibling ink still use reading.first opacity; mobile bottom/safearea and desktop51.7percent copy remain unchanged. This source contract does not replace rendered shade testing."
+  ],
+  "notApplicableLenses": {
+    "marketingCopy": "No new visible wording. Exact protected libraries/inline literals verified.",
+    "medicalEvidence": "No changed claim/dataset/source. Historical clinicaltruth not reapproved here.",
+    "translation": "No translation strings changed.",
+    "wholeProductUsability": "Protected section bytes; no claimed new user research."
+  },
+  "limits": [
+    "Source, byte-binding and deterministic default API checks only; no native playback, responsive aesthetics, physicaliPhone performance or universalperfection verdict.",
+    "Timing/rendered whole-frame source and overlay tests belong to separate exactV5 browser reviewers.",
+    "No product/media edits, browser sessions, encoding, remote commit/push or credential access by this judge. The300-frame realbrowser RGBA/field/offset parity proof was supplied by the owning task and is not misrepresented as this source-only judge\u2019s independent pixel capture."
+  ],
+  "failedChecks": []
+}

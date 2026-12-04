@@ -1,0 +1,19 @@
+{
+  "status": "PREPARED; no final V5/V6 timing browser run",
+  "reasonForNewCandidateReview": "Proven extended-registration dark dip corrected, exact ROI preparation path verified without pixel differences, and literal optical review exposed a stale arc-visibility overlay on return; original V1–V3 strict failures and cap reached remain retained. New run is tied to a new frozen candidate,not repeated until lucky PASS.",
+  "matrix": "Same exact nine serial cases from declared-plan.json; normal/en hydration trigger; no screenshot/readback/layout snapshots during timing; input locator geometry only for real click.",
+  "readiness": "Original trusted gesture/click clocks include all holds. Also retain input-to-camera,input-to-Q and post-outro-to-cut waits; prebuffer completion never resets clocks.",
+  "newCounters": "At native rVFC callbacks,record getVideoPlaybackQuality total/dropped/corrupted frames plus cumulative presentedFrames,expectedDisplayTime,callbackNow,source index and mediaTime. Record deltas for each actual visible A/B transport and gaps; sourceFPS60 at B1.2x intentionally exceeds60Hz display cadence,so not every148source frame can be displayed on60Hz.",
+  "interpretation": "Continuing cumulative compositor submissions during a callback gap supports callback/state delay; unchanged submissions with growing native drop counters supports missed native presentations. Neither proves physical screen pixels. Packet-to-decoded processingDuration is not per-frame CPU cost. Keep all observed strict guard failures without subtracting time.",
+  "literalReturnGuard": "After actual live-to-original return cut,the held arc opacity must release atomically or within one observed frame; running native underneath an opaque held arc remains a product failure,even if native counters advance.",
+  "sourceGuards": "14relevant source files including support bounds and whole-file hook,worker public/dist,20unchanged media assets,and exact frozen UI receipt before/after.",
+  "minimalControlIfNeeded": {
+    "status": "DECLARED ONLY; no automatic run or root grant",
+    "trigger": "Only if strict metadata/cadence guard fails after the final full matrix; root reviews exact causes and grants a separate control slot.",
+    "fixedContexts": ["mobile-ordinary-early393x724", "desktop-ordinary-early1440x900", "mobile-cold-early8Mbps100ms", "mobile-forced-A-fallback393x724"],
+    "bound": "At most these four fixed contexts,once each on the same immutable UI. No selection/repetition untilPASS,no broad newmatrix.",
+    "minimalInstrumentation": "Trusted input timestamps,button readiness,independent native rVFC+cumulative quality counters,and one lightweight rAF scalar state read. No full mutation snapshots,buffered-range/pose arrays,worker/bitmap instrumentation or capture. Identical user actions and original latency origins.",
+    "outcome": "A comparison of instrumentation sensitivity,not replacement acceptance. Preserve both full/control raw failures. If optical/motion/source conclusions still cannot be supported,report NOT VERIFIED or FIX rather than claiming100percent."
+  },
+  "publication": false
+}

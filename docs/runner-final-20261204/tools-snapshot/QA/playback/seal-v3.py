@@ -1,0 +1,35 @@
+import json,datetime
+from pathlib import Path
+R=Path('/workspace/eva-runner-final/QA/playback/run-ui-v3');load=lambda p:json.loads(Path(p).read_text());write=lambda p,d:Path(p).write_text(json.dumps(d,indent=2)+'\n')
+reports=[load(f)for f in sorted(R.glob('*/analysis.json'))];pre=load(R/'preflight.json');run=load(R/'run-receipt.json');cost=load(R/'snapshot-cost-correlations.json');cases=[]
+for r in reports:
+ aa=[{k:a[k]for k in ['event','verdict','checks','gestureToFirstVisibleResponseMs','gestureToCameraFirstMovementMs','inputToQuestionOrHeroMs','inputToCutLiveMs','outroToCutReadinessHoldMs','cameraFirstToEndpointMs','displayedFPS','maxIndexDwellMs','maxActualSampleDwellMs','rAFP95Ms','maxRAFGapMs']}for a in r['approaches']]
+ bb=[{k:b[k]for k in ['direction','verdict','checks','clickToCompleteMs','clickToChangedRafMs','clickToChangedSampleMs','clickToChangedMutationMs','readyToClickMs','rAFP95Ms','maxRAFGapMs','maxInteriorDwellMs','sourceKinds','dimensions']}for b in r['lighting']]
+ cases.append({'case':r['case'],'verdict':r['verdict'],'A':aa,'B':bb,'F200ReadingRows':sum(len(a['F200Reading'])for a in r['approaches']),'reset':r['reset'],'browserClosed':r['browserClosed']})
+result={'judge':'J03 independent actual-site clocks and performance','candidate':'frozen-ui-v3','uiSHA256':pre['uiSHA256'],'receiptSHA256':pre['receiptSHA256'],'sealedUTC':datetime.datetime.now(datetime.timezone.utc).isoformat(),'strictVerdict':'FIX; rare clock/state cadence/startup guards and sampled fallback preparation still exceed targets. This is not a universal optical defect verdict.','caseCount':9,'cases':cases,
+ 'improvements':['Desktop ordinary native and desktop forced-B complete contexts pass all measured guards.','All native A moving sequences are now near5s; cold movingA5076.2ms,no long native starvation plateau.','Cold B both directions now near2090/2096ms rather than prior4.6s/no-motion result.','Forced A reverse preparation improves markedly; desktop forced A reverse passes every measured guard.','All F200reading/ink checks and instant-top-reset checks pass.'],
+ 'actualRemainingProductRisks':{'coldReadiness':'Cold input→firstcamera movement9643.1ms,input→Q14602.0ms;8401.2ms after label outro before live cut. Whole-file prebuffer wait is disclosed from originalinput,not reset.','fallbackPreparation':'Mobile forced-A replay has266.6/350ms holds at sheet boundaries; a genuine preparation miss with small snapshotcost/no longtask.','faultRobustness':'ExplicitF200nativepause recovers via same-frame fallback but holds883.2ms waiting its target sheet. No prematurewords. This induced-fault recovery is separate from ordinary native continuity.','nativeRareGuards':'Mobile native has rare100–139ms snapshot/index/startup guards. ColdBstartup134.1ms (changedmutation106.4ms); fault-contextBstartup100.8ms. These remain strictFIX,but metadata alone cannot identify optical visibility or causal ownership.'},
+ 'instrumentation':{'artifact':str(R/'snapshot-cost-correlations.json'),'snapshotP95WallMs':[min(c['snapshotWallCostP95Ms']for c in cost['cases']),max(c['snapshotWallCostP95Ms']for c in cost['cases'])],'qualification':'AllrAF+mutation snapshots p95about1.6–1.8ms,with isolated maxima56.9/65.3ms during longtasks. Wallcost includes interruption/GC and is not isolated CPUattribution. Instrumentation may contribute or amplify scheduling,so no unqualified causal app assertion or time subtraction. No baseline/control pass was added.','examples':['MobileordinaryF259116.5ms overlaps117mslongtask;nearby snapshotmax2.2ms.','ColdF297 nominal16.7ms but actualsample139.1ms overlaps133mslongtask;nearby snapshotmax2.4ms. This is callback/state continuity evidence,not proof that nativepicturefroze.','DesktopforcedA F101166.7ms overlaps173mslongtask and nearby snapshotwall65.3ms;harness contribution cannot be excluded.']},
+ 'workerOverlap':'Healthy native entry still queues01/02 in some cases,including desktopPASS. Mobileordinary latefailures happen~3s after worker completion. MobileprimedF7failure has no01/02requests. Eager next-sheet removal alone is not causally supported as the sole rare-gap fix.',
+ 'sourceIntegrity':{'twentyPublicAndDistAssetsMatched':len(pre['assets'])==20 and all(a['publicMatches']and a['distMatches']for a in pre['assets']),'relevantSourceCount':len(pre['sourceSHA256']),'workerPublicDistFrozenMatch':len(set(pre['workerIdentity'].values()))==1,'sourceUnchangedThroughoutTiming':run['sourceUnchanged']},
+ 'allBrowsersClosed':run['allBrowsersClosed'],'opticalCaptureRun':False,'previousEvidenceRetained':['run-ui-v1','run-ui-v2','historicalR3startupfailure'],'combinedTenJudgeAcceptance':'NOT VERIFIED','published':False}
+write(R/'final-verdict.json',result)
+(R/'final-verdict.md').write_text('''# J03 frozen UI v3 — strict FIX, optical review pending
+
+All nine serial timing contexts completed once without page or harness errors. All browsers are closed. No optical capture has run.
+
+V3 resolves the major transport symptoms: native A moves for roughly five seconds,including5.076s in the cold case; both cold B directions now finish near2.09s. Desktop ordinary native and desktop forced-B pass their complete measured guards. Every F200 reading and instant-top-reset check passes.
+
+The cold improvement has an explicit cost: first camera movement starts9.643s after the original input; Q arrives14.602s after input. The post-outro wait before the live cut is8.401s. These waits have not been removed from the clock.
+
+Strict failures remain. Sampled fallback replay misses sheet deadlines by266–351ms. The deliberate F200 decoder pause waits883ms for fallback pixels without showing words. Some native timing/state samples or B startups cross100ms,and the cold B startup is134.1ms. All remain recorded failures; they are not automatically proof of visible native-picture freezing.
+
+Snapshot instrumentation needs qualification: across rAF and mutation snapshots,p95 wall time is1.6–1.8ms. Isolated calls reach57–65ms within long tasks,so instrumentation contribution cannot be excluded. Conversely,clear preparation waits have nearby snapshot cost around2ms and no overlapping long task. The cost/callback/worker correlations are saved in `snapshot-cost-correlations.json`; no time is subtracted and no lucky repeat is used.
+
+Native entry still queues some unnecessary neighboring sheets,but saved traces do not prove this causes all rare gaps: a passing desktop case does the same,and one primed failure has no such requests. Prioritize actual optical review of the two user-visible defects before further product changes based only on rare Cloud scheduling samples.
+
+All20 assets,13 relevant source files and the worker matched preflight; source stayed unchanged throughout timing. This is scoped timing evidence. Complete ten-judge acceptance and publication remain pending.
+
+Machine receipt: `final-verdict.json`.
+''')
+print(json.dumps({'report':str(R/'final-verdict.json'),'strictVerdict':result['strictVerdict'],'sources':result['sourceIntegrity'],'closed':result['allBrowsersClosed']},indent=2))

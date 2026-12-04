@@ -55,6 +55,10 @@ export function createRunnerTriggerPlayer(
   let stagnant = 0, previousTime = 0, pendingReverseFrame = false, sampling = false;
   let waitingForSheet = 0, fadingToStill = false;
   let enteringOnFrames = false, entryHeld = false, entrySeekAt = -Infinity;
+  // The hidden entry decoder is allowed the same three-frame lead as its
+  // catch-up seek. Its due time must keep moving if the next atlas is late,
+  // without allowing a distant decoded pose to jump the displayed camera.
+  let entryDueProgress = 0;
   let presentedTime = -1, entryCallback = 0, presentationSerial = 0, seenPresentation = 0;
   let callbackTrack: Track | undefined, nativeEnded = false;
   let pendingFrames: {track: Track; from: number; forced: boolean; waiting: number} | undefined;
@@ -112,6 +116,7 @@ export function createRunnerTriggerPlayer(
     active = undefined;
     sampling = false;
     enteringOnFrames = entryHeld = false;
+    entryDueProgress = 0;
     presentedTime = -1;
     presentationSerial = seenPresentation = 0;
     nativeEnded = false;
@@ -209,6 +214,7 @@ export function createRunnerTriggerPlayer(
       // clock on decoded cells while the HD decoder starts behind them.
       enteringOnFrames = sampling = true;
       const progress = Math.min(1, (entry?.elapsedMs ?? 0) * RUNNER_APPROACH_PLAYBACK_RATE / (RUNNER_APPROACH_LAST_FRAME / 60 * 1000));
+      entryDueProgress = progress;
       previousClock = entry?.now ?? performance.now();
       frameFallback(progress, false);
       tell('approach', progress);
@@ -301,10 +307,16 @@ export function createRunnerTriggerPlayer(
       const next = Math.max(0, Math.min(1, state.progress + (reverse ? -increment : increment)));
       const currentFrame = Math.round(state.progress * RUNNER_APPROACH_LAST_FRAME), nextFrame = Math.round(next * RUNNER_APPROACH_LAST_FRAME);
       const decodedFrame = Math.round(presentedTime * 60);
-      if (enteringOnFrames && !fadingToStill && decodedFrame > Math.max(8, currentFrame) && decodedFrame <= nextFrame && !approach.seeking) {
+      if (enteringOnFrames) entryDueProgress = Math.min(
+        state.progress + 3 / RUNNER_APPROACH_LAST_FRAME,
+        Math.max(entryDueProgress, state.progress) + increment,
+      );
+      const entryDueFrame = Math.max(nextFrame, Math.floor(entryDueProgress * RUNNER_APPROACH_LAST_FRAME + 1e-6));
+      if (enteringOnFrames && !fadingToStill && decodedFrame > Math.max(8, currentFrame) && decodedFrame <= entryDueFrame && !approach.seeking) {
         // Native may have presented one of the source frames crossed by this
-        // refresh. Claim it before asking for an unready fallback sheet; it
-        // advances the displayed pose without skipping ahead of the clock.
+        // refresh or its bounded entry lead. Claim it when genuinely due,
+        // before asking for an unready sheet. A late atlas must not keep an
+        // already-decoded matching pose parked behind the last visible cell.
         enteringOnFrames = sampling = entryHeld = false;
         previousTime = presentedTime;
         seenPresentation = presentationSerial;

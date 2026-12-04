@@ -1,0 +1,798 @@
+{
+  "judge": "J09 independent controls and accessibility",
+  "status": "SCOPED PASS \u2014 unchanged functional dependency rebind",
+  "UTC": "2026-12-04T21:45:20.731965+00:00",
+  "uiSHA256": "6d003f54ebac41fdd91ac96269cddc83cff292d53f9e8eda61c07b8ed2303c84",
+  "frozenReceipt": "/workspace/eva-runner-final/QA/frozen-ui-v7.json",
+  "frozenReceiptSHA256": "511575346b8e2d9a143528511d6328fe4b95271165c0b44cd6f66cf37e57f6a5",
+  "candidateUIFileCount": 1104,
+  "candidateAssetCount": 20,
+  "priorActualBrowserVerdict": {
+    "path": "/workspace/eva-runner-final/QA/controls-accessibility/final-v6/J09-final-v6-functional-verdict.json",
+    "sha256": "6239ad7d667ea8290758d6bdb22549c70db00225fad09c6ffe91fb53de58a1c4",
+    "uiSHA256": "9e6118ed6f3dd9b04fd021a397c1eb563bcb9a6ec6895619aa556b8c485f2c57",
+    "contexts": 6,
+    "checks": 50,
+    "passed": 50,
+    "allBrowsersClosed": true
+  },
+  "dependencyChecks": [
+    {
+      "path": "components/story/RunnerScrollArc.tsx",
+      "sha256": "5353c2ef026af71f0ad53da82815fd288c29130b3a425c16f2e6aadb57dfef68",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "components/story/runner-scroll-arc.css",
+      "sha256": "a1fa092119862ab07027285caa5d0f57da51dfe415c9c8997cc56cb5e7ab25cd",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "components/story/ScrollStory.tsx",
+      "sha256": "55291442f43574cc632a7ce5f853512b85bbe9cb4f750673444da882a4a82d4f",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "components/story/ReportUnderstanding.tsx",
+      "sha256": "96665f625339b9358878a8129db19bad3d4ac3aa01cceae74c95c1f60c5ebc19",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "components/story/runner-trigger-player.ts",
+      "sha256": "0f8800a579dda2fbe3e3f3146312c7ab06b78b57c39f0afec4646687ec86eae7",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "components/story/runner-reading-clock.ts",
+      "sha256": "ba89cce4df43ba420aa17d6ec95c63cae15edc63cd7ab7d0c029d06360353176",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "components/story/runner-approach-clock.ts",
+      "sha256": "ed3626d6f4fcd1f77b00c21d568d35ee99d783f65f4a317a575eaaad7392f635",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "components/story/runner-camera.ts",
+      "sha256": "2bb94b2551ce9738a083e4c377a41c46bc51c255cb7f947dec658a711317bdf3",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "components/story/runner-camera-data.json",
+      "sha256": "4c616fb2e81873a9a7d5b510aad50ed738b40f63d1f7853b41feb5049eb2405a",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "components/story/runner-signal-clock.ts",
+      "sha256": "6f8b2fb3fd914ec9cee855a74280e2639b5b3fefadadbfafa8e003602da097c9",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "components/story/runner-video-scrubber.ts",
+      "sha256": "c6783ba3f7742ef1c88f7e299299c3feb8c84e83d4f56a6391b36d8a5dfa0656",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "components/story/use-runner-video-source.ts",
+      "sha256": "6a2cca65f837b26c1eb926161f6af3fbad23b04cfce7313a2e1ee7aef81d7df2",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "components/story/runner-backlight.ts",
+      "sha256": "52632a2e54a211be404bc48e278b0eaec2c3ed9144862840850250dc10dbdcf9",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "components/story/runner-lighting-keyframes.ts",
+      "sha256": "30d919ba7e0dcdcb6dea37786074dd42258bc750a39883a1438bb1e60e4d1691",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "components/story/runner-focus-frames.ts",
+      "sha256": "3e878462c082b5d1d6893e24cf37a1aaf203927cdbe2d2f8f8367c79d7138a2a",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "components/story/runner-support-layout.json",
+      "sha256": "1b4c22b53ec066acdf3739fc3cda61fc9ff4c8c2318b51da6a136fde70f4f121",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "public/art/runner-scroll/frame-decoder.js",
+      "sha256": "92ffce251b5bc1d6e9ec2119b4a0e1c04ce5ddb315c00775764eca8067a612d8",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/(english)/en/about/page.tsx",
+      "sha256": "f1a81828d46756f9ab84fb492225ae5f1492281b98350a5a4f2a529248cf7917",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/(english)/en/blog/page.tsx",
+      "sha256": "b4ce5018eb78a1e25470d3ce6344994a2ac138046584f62cce2355e12a9300a4",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/(english)/en/callback/page.tsx",
+      "sha256": "2857934eb9cccf6e4a22b8b57ceb646f4d226195ca07ef278dff4fa72ce388e3",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/(english)/en/contact/page.tsx",
+      "sha256": "e45cf76ecf1f1c16badcdae8c66fabe5e8620aaeb6defd146277e5881be7f477",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/(english)/en/forgot-password/page.tsx",
+      "sha256": "9793d05e1e0900dd920f949b4e784b3af9cdd08a84a5cf5d4e3786b8a03c1c15",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/(english)/en/how-it-works/page.tsx",
+      "sha256": "3f07cad23a61f47520b26b7dae50330e9eb6174d5c7ec5a0d2d2cf37e3ae9277",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/(english)/en/legal/cookies/page.tsx",
+      "sha256": "7536f022c943b12260305bd12e289aa01b8cf6417860c245f014cd11e89e3dce",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/(english)/en/legal/privacy/page.tsx",
+      "sha256": "4d41b0f099b31f7f485f3b4822b863e5e469d7370970bea1da374f4246e2e543",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/(english)/en/legal/terms/page.tsx",
+      "sha256": "fa8df06f6d7be4ccc8fe634e754f91687942f4dce6b9d7ccda1ef20dc0242eb1",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/(english)/en/login/page.tsx",
+      "sha256": "6da9160c49fc6a86a87ef22bb19efe30b9e1698f9c52d289ddac250142beb519",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/(english)/en/metodologia/completa/page.tsx",
+      "sha256": "75534c4801df3eb3be1b3c62e9f1c7f17fa6444d47195ad0801438953c030e88",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/(english)/en/metodologia/page.tsx",
+      "sha256": "7e74fdb93b642e9d6e9f83b4e0d75c3d9d7668bdc95a1e97630daeac2c49d9a7",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/(english)/en/page.tsx",
+      "sha256": "9b871bdf1e214bc95a3d7592f8f664fee64e2b0f14187b2693a45b88913f4ff4",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/(english)/en/pricing/page.tsx",
+      "sha256": "72938706f02bab9d2a16bf9cade2ae9ac98e62cfebe0adfb8a17f4754c9c4067",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/(english)/en/reset-password/page.tsx",
+      "sha256": "a02910cdf101e2cef8d38815ac502cc9e4edc94b90b7d1d2af4c986d770ea88a",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/(english)/en/review/original/[family]/page.tsx",
+      "sha256": "434d44eedc22fc0a3f06fb25885cecff6cef2f69222faf4945a84b547a3e9964",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/(english)/en/review/page.tsx",
+      "sha256": "69d24b4068b8e08ccee30ebb61af438c83671ee3088e6115d5595584189faba8",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/(english)/en/review/tasso-black/page.tsx",
+      "sha256": "f2965416e512ab6a597aa130e13d1daf7c1fc5a03fc434c8e4af89347fcbd829",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/(english)/en/review/tasso-options/page.tsx",
+      "sha256": "6c2bb81ae57673ed529ae025ee864e53c1a1e7b003a086948a706cb8c91c2fe0",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/(english)/en/review/tasso-scroll/page.tsx",
+      "sha256": "edb990d7431f2b0c75802462162bcf24bd1186f5f671fb0f97b46ec81e33fcde",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/(english)/en/science/page.tsx",
+      "sha256": "bbf08215da77d724ddd3e96d2620359293685a4ae64d85fa774f85ba93fd8d60",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/(english)/en/signup/page.tsx",
+      "sha256": "2d2bedc7f296ca4e2c21c3e6823f198e2bb200c61351be04c1c3ce6d99b577a2",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/(english)/en/upload/page.tsx",
+      "sha256": "22367c66a42bfc4b0ed7b3b6248f148c0f4e2d44f7730b4d43c81a3319b5dc89",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/(english)/layout.tsx",
+      "sha256": "5bada9e6a3dcc37297521584b5288a736a88921ad58f05349ebdde955713bf54",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/(spanish)/es/about/page.tsx",
+      "sha256": "5d47b858d2995bfd2c3add1b9a37a11e54c78ab6539b8ed3d2a55153c99e1619",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/(spanish)/es/admin/page.tsx",
+      "sha256": "67022e1dd6b332e992ad5b8cd1c84d95d77497f773224176ac8bfa67fb65586d",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/(spanish)/es/beta/page.tsx",
+      "sha256": "054fd2ae68df6b2975a3f87ce53452278ac1f969d01839deb1c8e325db1d91e9",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/(spanish)/es/biomarker/[key]/page.tsx",
+      "sha256": "79ab14736f09ab2ef65e29b174bb7632fc7a7fa502f93b1232d2ac4a4ad8d808",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/(spanish)/es/blog/page.tsx",
+      "sha256": "69fa6201e3009df43bcd7677f5ff5081b51fd0c61008f5e5b482ba18ca32cbc7",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/(spanish)/es/book/page.tsx",
+      "sha256": "b0b1723f0b09be795dea3df9d14f8b1b742d6143757d2a2f8b8ef6e932a1469d",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/(spanish)/es/callback/page.tsx",
+      "sha256": "060ec62f273a5f2c7bf7dd23e201935a7feedf5ffdfa9c3256dc717765eef6a3",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/(spanish)/es/checkout-resume/page.tsx",
+      "sha256": "6556694f206a6608a1a27124138e047b328f4a64b63ebee7803163d9aa35bdf7",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/(spanish)/es/checkout/resume/page.tsx",
+      "sha256": "e48948f8c691bd306e62433d5a872781b985d56c62621d5bf97fee31e7e6b252",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/(spanish)/es/contact/page.tsx",
+      "sha256": "519f680a990cbb2feb8c6f06f103628a134cd582adf0117c7b780daf2a3040f5",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/(spanish)/es/dashboard/page.tsx",
+      "sha256": "971f06a209654c8a3b221fb771ae30da4c5243d3f2972f3d86776ec34ae6f5dd",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/(spanish)/es/error.tsx",
+      "sha256": "95a5d2a5b5fe9a89c8ce32ac81b27463e4cc84fa8c813add7bf203f13e753d44",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/(spanish)/es/eva-ai/page.tsx",
+      "sha256": "6cf83efbf9ebf9d20a1e0531dc95d94a7f83e3cd31a3c527e0db9c1cdb7d56f5",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/(spanish)/es/forgot-password/page.tsx",
+      "sha256": "5d284740a87bd3ec9f9d5739078824265b36aaff894a41ed16ccafa04894f4b4",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/(spanish)/es/how-it-works/page.tsx",
+      "sha256": "e6e190589003428f6580d99615b7182c4a9cc08b13634ba3fa7d6c38bbd4720c",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/(spanish)/es/labs/demo-junio/context/page.tsx",
+      "sha256": "87fcb87b66344ae9af24b41f93f4e596033a99e1f3e54ae8a485e41e3068114b",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/(spanish)/es/labs/demo-junio/page.tsx",
+      "sha256": "711462f325e157c90363ec7ca5e78b8bbaca39b81970a29efd479afdfed987bc",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/(spanish)/es/labs/demo-marzo/context/page.tsx",
+      "sha256": "b30418e182db4990861be0a1abd51c293f625c964420c1fa1b3973b58f98b643",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/(spanish)/es/labs/demo-marzo/page.tsx",
+      "sha256": "58bcd2df8f79ed5df9d99cd61dab503d70904a5e43dd94ae4ad79580008360f4",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/(spanish)/es/labs/demo-upload/context/page.tsx",
+      "sha256": "5e047cee4bcf363480a7061887a18810e8bc51db3f0cf00b0ccad5154d6ef7d6",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/(spanish)/es/labs/demo-upload/page.tsx",
+      "sha256": "546e36dc4faa254f19cc991fe08b6d1a99967bb917e0516eed3175b7b72df58a",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/(spanish)/es/labs/manage/page.tsx",
+      "sha256": "f52de1df69ba6c1df3e9ca89c2476eafaf2dfefaf6e9164a0afc6bf5c3ff2f0d",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/(spanish)/es/labs/page.tsx",
+      "sha256": "9be660e611806cb0abeb5859e110fb44243f7f1786df16db8abb32772c40dc1c",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/(spanish)/es/layout.tsx",
+      "sha256": "072120469f06863d6a294fa482fbdcf836998e1e7a574c23c1b53c26a430d7e9",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/(spanish)/es/legal/cookies/page.tsx",
+      "sha256": "826acec8f892bcbcb506abeaadf3d2673dcb255cd20aa5efb06a750cfb01bbac",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/(spanish)/es/legal/privacy/page.tsx",
+      "sha256": "9dcf01b588626df3d3401f6ab0728092963c8519e80f7f408afc2fb8948561e4",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/(spanish)/es/legal/terms/page.tsx",
+      "sha256": "27708d43835c2220769bc2441e36ccd80868f654a422d30a84925606cca6a227",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/(spanish)/es/login/page.tsx",
+      "sha256": "e22851232c5f6e43302424005ed99559b95074a5da24a73b02ef9920fdb96d27",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/(spanish)/es/metodologia/completa/page.tsx",
+      "sha256": "f8548c47c51bd1bcecbe7d6af1f13ba0deaa7d48da65a7fe5a8995d18f1d4513",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/(spanish)/es/metodologia/page.tsx",
+      "sha256": "53e6a59e246785177fa8efdc38cf3efd4cb594d086dc185a63c336b4a41821a2",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/(spanish)/es/onboarding/page.tsx",
+      "sha256": "45fa61853b9f0be3ae42a6bfe3cd16fda3f8a916bb8a4ce37d883dc93b800e91",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/(spanish)/es/page.tsx",
+      "sha256": "d69ad8b9f2e624b19c9d40b838e0ccd308dfed3a24ca106e2eafdfafda117a51",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/(spanish)/es/pricing/page.tsx",
+      "sha256": "c994121c9c19158f4b979bf1029794176ef32a83ed57d1a832108ea2b06aa248",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/(spanish)/es/privacy/deletion/page.tsx",
+      "sha256": "f23bd7748ec81fc10da0fa8140c7d934cad8b1535d38b20810b528796ba594a1",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/(spanish)/es/profile/page.tsx",
+      "sha256": "d43b94f2f66f7b203075295df37687e30ac792e7bb3eb58f7b9d91ce358127e5",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/(spanish)/es/reset-password/page.tsx",
+      "sha256": "1a116ce767e57f8c9c0e2a203e5d4ec3d74bc3e9d00bae2d64dfbef0a6a361ad",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/(spanish)/es/review/original/[family]/page.tsx",
+      "sha256": "7a261ee6ac6b16826ca69ac065204d5ff8fb03c857e4ea4b7d5838fc51761436",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/(spanish)/es/review/page.tsx",
+      "sha256": "69d24b4068b8e08ccee30ebb61af438c83671ee3088e6115d5595584189faba8",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/(spanish)/es/review/tasso-black/page.tsx",
+      "sha256": "67a40df77e65c766af8f6d55ee1a65def38f7569a69520fac8b452e946e20a1e",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/(spanish)/es/review/tasso-options/page.tsx",
+      "sha256": "5c1621436bbf21554881eb186442c9dd0c8ce6cba9aec890070b2f2723e2160f",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/(spanish)/es/review/tasso-scroll/page.tsx",
+      "sha256": "c608d1cdaea9b6538b8d8a04d25651741c81c3ca9afbd8a4071e9aa553b5a49f",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/(spanish)/es/science/page.tsx",
+      "sha256": "d6d8911dc96df1bb4ef7e7ec44dfbcaa3350220a8e59a9c2a05b43243b00ee49",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/(spanish)/es/signup/page.tsx",
+      "sha256": "7e1c3c009f677e1b88cb6c288a6508ae947a66bbc87f8ee618c67ebf1297dd2c",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/(spanish)/es/upload/page.tsx",
+      "sha256": "8fb8612d1e146f902d42e3a6ae67d13ff7c0321de94c2a5a985fc35b11ccbeb3",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/(spanish)/history/page.tsx",
+      "sha256": "9478972c11546d418e5733241d0fa5cb2fdcee700d3d820636fb9ec50aa5af05",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/(spanish)/layout.tsx",
+      "sha256": "62ee07c7c60767632d428b63e01d7c32739da6a974835c23aaa52fb2969fbd25",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/(spanish)/not-found.tsx",
+      "sha256": "3c7af64714b8c57d324f17ce05d14b7fe5cc2284d66d35c1e2e71bf66670a080",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/(spanish)/page.tsx",
+      "sha256": "e877d0652cb07e9ac9a454f01eebfcc77c073d7cb23ce723310c9c07e3546fe7",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/(spanish)/system/page.tsx",
+      "sha256": "458180ebf68f9fe10b37a33fad33ae8843f2ba55215b97fb917639d06677a533",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/access-preview.css",
+      "sha256": "57c3a6200bab11fd2c3f02cc3f6c78036d026c4624fbada2c7254d904521540b",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/app-preview.css",
+      "sha256": "b8badf1f18aa0baaf2a34db384a3943195fb7c407013205ed91d29add265b191",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/biomarker-glass.css",
+      "sha256": "b70daddc1baf899eb501b27433ef063f49a0daf0b5e84ba7f9ebe81996abadcf",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/content-parity.css",
+      "sha256": "2b00d4109cacf3ebb1b7bf889411c962651fa429df9461d73187ab9d2bc303af",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/document-preview.css",
+      "sha256": "3bcfb6c7e2fe442411d93fa8cdbc2283fdb16f9572e185eaf4159238d017c5af",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/editorial-preview.css",
+      "sha256": "4b501b0eed0be1ef5aaf338eb52c537e1967ab1069d2637dbde27228a0bc504b",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/frost-navigation.css",
+      "sha256": "363d5c7ace03a03c16204964b56914c5a53257cfe5f2201a806f9f41c87ab11f",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/globals.css",
+      "sha256": "01dd3995f521a3a88aa2c00751c96417d53e23d80da53da429a6c03946c41e21",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/hero-entrance.css",
+      "sha256": "2c1784e89d4ee64fec151ecda4c3b4948e451aca7d2ccf2918d2a564ef4fd16a",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/hero-kit.css",
+      "sha256": "a7ed5bf09524463cf5cfa13f7935071ab55c6fc73eb47c19d61dc154db797601",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/kinetic-navigation.css",
+      "sha256": "ddbd2618a24781145c6d58696acc2677bdb5877ff73aad7858b1fcae013716b2",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/landing-closing.css",
+      "sha256": "23d12d96e2447e372c03fab99693161b01efbab84ddb1b643f13b1bea73d769c",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/landing-content.css",
+      "sha256": "db53dd36a180c513b7ff398afd63d54e3af72962a25da721d69e968fd5af96ec",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/method-graphs.css",
+      "sha256": "01242c7ddf8ce125781dd2923173a3fa593719cecfc6ab3ed4cc48af16e742b2",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/method-journey.css",
+      "sha256": "7295f2b6e509f3341fea4b777e742ed4c2d62b4f4e5e3e8d349e3c7e8b3ec49d",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/onboarding-preview.css",
+      "sha256": "cfd5d3e9fb750bbbee2bd88e39f402f00015e457474b8d65c005bb2a97c1b7d8",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/operations-preview.css",
+      "sha256": "5bfe1ce40fc9a967a1739ce6af850cf8b5154ca6c2b2858b3e3bff7472056b79",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/signal-autoplay.css",
+      "sha256": "6fbd9f685cb3c506163be5e2e0f7bc865a3dc0265f112e7d4529719a6126fe10",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/site-language.css",
+      "sha256": "56cbd6efb3eb7d84f1812c42a544c112e4bc7f99a4ecfd88772c0cf51d72e1fa",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "app/site-preview.css",
+      "sha256": "d59b77061961afa00cd99e1bd31257b0dd24eb0bfaec4ef2a96e8176bb3b04b9",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "lib/site-content/alex-story-copy.ts",
+      "sha256": "a8c9664054befa51144dabeb1b4d5b7083c30fa33febc5902271cd0126df676c",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "lib/site-content/biological-age-copy.ts",
+      "sha256": "b9c18174ab92b12c1254d000649174428b9a762f4a9793c8c3020efdf7e557cf",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "lib/site-content/closing-copy.ts",
+      "sha256": "3b30752084b9a1f3eb578fdd9196f5e18fc41d7b82f1ed6761fba234ade00bd4",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "lib/site-content/health-story-copy.ts",
+      "sha256": "95d48250e143e256a99555f544f17ce9f2acc9dfeadbece51d48077a6f4e70e8",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "lib/site-content/kit-insight-copy.ts",
+      "sha256": "3b3ec14d2115b79c82c463d7db9ae3ebec995ae16e17729ac1515943b8307fa0",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "lib/site-content/life-passage-copy.ts",
+      "sha256": "68491c668ee3d3e968f3c9eca0c7cfdcadf696108b3c752bb6d8ceda1f7f037f",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "lib/site-content/lifestyle-copy.ts",
+      "sha256": "7e5220d781ea83a46255424c2b1b671292fb8b3466abc02cc4f2e887715dc2a4",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "lib/site-content/range-proof-copy.ts",
+      "sha256": "2fbcbe164bc9eaea4b2329f43e4585ac7badc277deb217493bdd4e4e9a611429",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "lib/site-content/report-understanding.ts",
+      "sha256": "95e7c12864550cd2ad76251d8b5d2e19586b5138affaa8437e78b6dc08430e81",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "lib/site-content/result-explanation-copy.ts",
+      "sha256": "ecd0dec3e717b697ef3bf7f6fe0e69ecc58c0ab2ab9430b83618b460889cd7e3",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "lib/site-content/signal-story-copy.ts",
+      "sha256": "6de006c3c2327207530e4e20c4092a813db56c7478e8945fa63cd5707b4d0a11",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "lib/site-content/starter-subscription.ts",
+      "sha256": "ef85b5bafe50d3f1a486aa27c23071930adb8e3ba6773533810c8a02a506a0ad",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "lib/site-content/tasso-home-copy.ts",
+      "sha256": "580bea1f58ee732b636353bcfbc3d055afb46abfe39746c4d5d97368516dda0b",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "lib/site-content/trend-story-copy.ts",
+      "sha256": "ca264967cdc75cc7fc272b444b51b13a8d225febd4f4309684e3df562d6239da",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    },
+    {
+      "path": "lib/site-content/upload-allowance.ts",
+      "sha256": "eda2fbe3762398e2b25093d2283d22dedbf305b093fc6bb812715fd9cda35231",
+      "V6equalsV7": true,
+      "actualEqualsV7": true
+    }
+  ],
+  "dependencyCount": 125,
+  "frozenDelta": [
+    "components/story/runner-support-bounds.json",
+    "public/art/runner-scroll/final-20261204/approach-complete-60-desktop.mp4",
+    "public/art/runner-scroll/final-20261204/approach-complete-reverse-60-desktop.mp4",
+    "public/art/runner-scroll/final-20261204/focus-complete-desktop/01.webp"
+  ],
+  "deltaScope": "One rendering-only support-bounds lookup and three A image/video delivery assets. Control markup, keyboard handling, focus, labels, media preference gates, static reading, CSS and fallback APIs are byte-identical. Changed art pixels/performance are not approved by this functional rebind.",
+  "boundsInterface": {
+    "version": 1,
+    "cellWidth": 960,
+    "cellHeight": 1024,
+    "columns": 6,
+    "actualSHA256": "c05ad395678da36599409315f8eacd5a725e8493a9b09bf89f5b55cdf6c80049"
+  },
+  "freshBrowserRun": false,
+  "reasonNoRepeat": "The six real V6 functional contexts remain valid for identical functional dependencies; this is an explicit source dependency rebind, not a fabricated V7 browser run.",
+  "returnVisibility": "No new A reverse-to-hero or top-reset test claimed. J05/J07 independently cover the actual V7 return overlay; J09 retains only its real B-to-question/Skip focus evidence.",
+  "productEdits": false,
+  "allOwnedBrowsersClosed": true,
+  "activeJobs": 0,
+  "limits": [
+    "Actual Chromium emulation, not physical iPhone/Safari or a physical screen reader.",
+    "Functional controls and accessibility only. No timing, source-anatomy, whole-art or universal-perfection verdict.",
+    "Original failures and recheck evidence remain immutable.",
+    "No upload, account, purchase or mutating network operation attempted."
+  ]
+}

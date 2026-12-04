@@ -1,0 +1,106 @@
+{
+  "judge": "J09 independent controls and accessibility",
+  "status": "SCOPED PASS",
+  "UTC": "2026-12-04T20:54:03.964751+00:00",
+  "uiSHA256": "9e6118ed6f3dd9b04fd021a397c1eb563bcb9a6ec6895619aa556b8c485f2c57",
+  "frozenReceipt": "/workspace/eva-runner-final/QA/frozen-ui-v6.json",
+  "frozenReceiptSHA256": "491815b0c473ae88c7bb368924767c41f622adcb05bf2be1ce714d1ad0f1a64c",
+  "sourceFilesVerified": 1104,
+  "publicAndBuildAssetsVerified": 20,
+  "sourceUnchangedBeforeAfter": true,
+  "cases": [
+    {
+      "name": "en-keyboard",
+      "status": "PASS",
+      "checks": 14,
+      "passed": 14,
+      "path": "/workspace/eva-runner-final/QA/controls-accessibility/final-v6-keyboard-focus-recheck/en-keyboard/result.json",
+      "sha256": "8813f10df5ad8d336bcf1dac2452c07c716ab29e2aa6f74f645b3c456387c82b",
+      "browserClosed": true,
+      "mutationsBlocked": [],
+      "pageErrors": []
+    },
+    {
+      "name": "es-keyboard",
+      "status": "PASS",
+      "checks": 14,
+      "passed": 14,
+      "path": "/workspace/eva-runner-final/QA/controls-accessibility/final-v6-keyboard-focus-recheck/es-keyboard/result.json",
+      "sha256": "7b18242a698d723641da1822c0a1951a0a4b625820f4c8530894cda8f8964b62",
+      "browserClosed": true,
+      "mutationsBlocked": [],
+      "pageErrors": []
+    },
+    {
+      "name": "en-skip-during-approach",
+      "status": "PASS",
+      "checks": 5,
+      "passed": 5,
+      "path": "/workspace/eva-runner-final/QA/controls-accessibility/final-v6/en-skip-during-approach/result.json",
+      "sha256": "b2a4c587470eb7e9768f46a0973ab06ac08a8c798dd43dd734d977207c961685",
+      "browserClosed": true,
+      "mutationsBlocked": [],
+      "pageErrors": []
+    },
+    {
+      "name": "en-reduced-mobile",
+      "status": "PASS",
+      "checks": 6,
+      "passed": 6,
+      "path": "/workspace/eva-runner-final/QA/controls-accessibility/final-v6/en-reduced-mobile/result.json",
+      "sha256": "383fbea5819627c4f424f398d9c2fb4766b37ca0cd74dc06e3c85ec077628fe1",
+      "browserClosed": true,
+      "mutationsBlocked": [],
+      "pageErrors": []
+    },
+    {
+      "name": "es-reduced-desktop",
+      "status": "PASS",
+      "checks": 6,
+      "passed": 6,
+      "path": "/workspace/eva-runner-final/QA/controls-accessibility/final-v6/es-reduced-desktop/result.json",
+      "sha256": "062c2218083df2dd54b6a7df560e2399c394421c091e7533acbe40e73a51dc74",
+      "browserClosed": true,
+      "mutationsBlocked": [],
+      "pageErrors": []
+    },
+    {
+      "name": "en-forced-colors",
+      "status": "PASS",
+      "checks": 5,
+      "passed": 5,
+      "path": "/workspace/eva-runner-final/QA/controls-accessibility/final-v6/en-forced-colors/result.json",
+      "sha256": "01dc7b552a57d022651c8783ced697e384a529f5f489d34be0c8314b13cc4f8d",
+      "browserClosed": true,
+      "mutationsBlocked": [],
+      "pageErrors": []
+    }
+  ],
+  "totalChecks": 50,
+  "allBrowsersClosed": true,
+  "activeJobs": 0,
+  "reviewedScreenshots": [
+    "/workspace/eva-runner-final/QA/controls-accessibility/final-v6/en-forced-colors/static-report.png",
+    "/workspace/eva-runner-final/QA/controls-accessibility/final-v6/en-reduced-mobile/static-report.png"
+  ],
+  "harnessCorrection": {
+    "retainedOriginalMatrix": "/workspace/eva-runner-final/QA/controls-accessibility/final-v6/run-receipt.json",
+    "retainedOriginalStatus": "FIX: EN/ES property-only video.tabIndex assertion; all actual keyboard controls already passed",
+    "cause": "HTMLVideoElement exposes intrinsic tabIndex=0 with no explicit tabindex or controls. That property alone does not establish focusability. No product file was changed.",
+    "correctedEvidence": "/workspace/eva-runner-final/QA/controls-accessibility/final-v6-keyboard-focus-recheck/run-receipt.json",
+    "actualFocusResult": "All four decorative video elements in EN/ES had controls=false, no explicit tabindex, aria-hidden ancestors, and video.focus() did not move focus. Actual Tab from the step reached Skip directly.",
+    "correctionDisclosed": true
+  },
+  "coverage": {
+    "normal": "EN/ES real PageDown starts A, Space on actual step button advances B without scrolling, Enter reverses B, step/Skip Tab order, source links active only with visible evidence, question hidden from AT when inactive, decorative media excluded, real Skip focuses static report.",
+    "earlySkip": "EN real keyboard Skip remains reachable and works during moving A while the step is aria-disabled.",
+    "staticModes": "EN mobile and ES desktop reduced motion render calm/static facts; EN forced colors excludes cinematic arc and retains readable question/facts/source links with ordinary focus/continuation.",
+    "returnVisibility": "J09 observes B-to-question and Skip; it does not exercise A reverse-to-hero or system top-reset. Atomic setCut(false) visibility needs J03/J05 evidence."
+  },
+  "limits": [
+    "Actual Chromium emulation, not physical iPhone/Safari or a physical screen reader.",
+    "Functional controls and accessibility only. No timing, source-anatomy, whole-art or universal-perfection verdict.",
+    "Original failures and recheck evidence remain immutable.",
+    "No upload, account, purchase or mutating network operation attempted."
+  ]
+}
