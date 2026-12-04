@@ -1,6 +1,6 @@
 # EVA runner — consolidated acceptance checklist
 
-**Final candidate reviewed locally; live publication pending.** This is the accumulated runner specification. Current UI fingerprint is `2d914e26be083ae7782c62e3d03b07ad8f275307be9a9df66c10e519c6800e7c`. Fresh rendered checks and exact-identity preservation are distinguished below; no universal or physical-device performance guarantee is implied.
+**Published and verified on both live hosts.** This is the accumulated runner specification. Current UI fingerprint is `2d914e26be083ae7782c62e3d03b07ad8f275307be9a9df66c10e519c6800e7c`. Fresh rendered checks and exact-identity preservation are distinguished below; no universal or physical-device performance guarantee is implied.
 
 Baseline before this correction: runtime `376eac6c285669851995d435da9c0523af698743`, documentation `13b7dd2630ea439b50426fd9fcb34861506c6217`, UI fingerprint `abf7940b4329500d413d24cd95f742b70c4aca17ae2e769dca42522cc4931dfe`. The latest owner instruction adds backlight parity after Skip; it does not authorise undoing the accepted photography, camera, copy, layout or scroll recovery.
 
@@ -53,6 +53,19 @@ The latest previous runtime record is [scroll recovery RELEASE.json](runner-scro
 - Application changes: ReportUnderstanding.tsx and report-understanding.css only. All 20 approved media assets,normal renderer,camera,clocks,copy and later sections are exact-identity preserved.
 - Fresh tests:43 logic tests;TypeScript/build;4 normal EN/ES phone/desktop flows(68assertions),4 actual Skip views,6 decoded static/reduced-motion sizes,4 injected-failure states,and software WebKit slow-retry.
 - Actual viewport images are authoritative. Await decode andpaint; source/box checks alone do not prove visible image pixels.
-- [Evidence,visual examples and publication receipt](runner-backlight-parity-20261204/RELEASE.json). Live provider/route checks are pending until the native deployment succeeds.
+- [Evidence,visual examples and publication receipt](runner-backlight-parity-20261204/RELEASE.json). Vercel and public review Site99 both succeeded and passed final live EN/ES checks.
 - Normal source/frame audits are retained by exact identity,not misrepresented as fresh600-frame scans. Physicaliphone/Mac smoothness and universal stress timing remain unverified.
 - This checklist is the future runner release gate in AGENTS.md; update affected rows against the actual candidate, including Skip and recovery.
+
+
+## Published result
+
+The Skip/static portrait now uses the same immutable HD photographic backlit endpoint as the animated evidence. No normal animation, media, camera, clock, copy, price, citation, dashboard, Tasso or lower-page content changed.
+
+Runtime source: `fe88fe8f68846534eb0231c9a753e3944f0ea476`. Vercel production `dpl_qHfr2ekm9SYJhbLZotLHxr88wdCR` is READY; public Site99 deployment `appgdep_6b13494692f081918448e9e93196ea25` succeeded. Later receipt-only GitHEAD is distinct from this reviewed UI.
+
+Fresh local checks cover four normal/control/reverse/replay/top/natural-exit flows (68 assertions), four actual Skip views, six static/reduced-motion sizes, four injected-failure states and WebKit slow retry. Both live hosts then passed four actual Skip paths plus reduced motion. A same-context EN→ES check also passed. All jobs/browsers were closed.
+
+Raw pixel comparisons prove that six EN/ES portrait pairs are identical within the image crop, including the complete bright halo. An earlier visual interpretation of blank Spanish portraits was retracted; no such app defect was found. Normal source/frame audits are retained by exact identity, not claimed as new frame-by-frame work. Physical iPhone/Mac timing remains unverified.
+
+The 25-item matrix above is the ongoing acceptance list, enforced by AGENTS.md. Keep its distinction between fresh rendered evidence and preserved, hash-verified behavior.

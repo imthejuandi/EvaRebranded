@@ -1,0 +1,116 @@
+{
+  "createdUTC": "2026-12-04T23:15:23.852020+00:00",
+  "verdict": "PASS_LIVE_VERCEL_BOUNDED_SKIP_AND_REDUCED_MOTION_STATIC_PARITY",
+  "host": "https://eva-rebranded.vercel.app",
+  "publishedSource": "fe88fe8f68846534eb0231c9a753e3944f0ea476",
+  "deploymentReportedByLead": "dpl_qHfr2ekm9SYJhbLZotLHxr88wdCR",
+  "uiFingerprintPrefixReportedByLead": "2d914e26",
+  "reports": [
+    "live-vercel-skip.json",
+    "live-vercel-settled-skip.json",
+    "live-vercel-calm.json"
+  ],
+  "profiles": [
+    {
+      "locale": "en",
+      "mobile": false,
+      "pass": true,
+      "source": "https://eva-rebranded.vercel.app/art/runner-scroll/final-20261204/backlight-photographic-60-desktop.png",
+      "marker": "photographic-backlight",
+      "naturalDimensions": [
+        1920,
+        1080
+      ],
+      "projectedAspect": 1.7777799568542851,
+      "focus": "runner-motion-static",
+      "scrollBefore": 3054,
+      "scrollAfter": 3234,
+      "openingBottomAfter": -156,
+      "pageErrors": []
+    },
+    {
+      "locale": "es",
+      "mobile": false,
+      "pass": true,
+      "source": "https://eva-rebranded.vercel.app/art/runner-scroll/final-20261204/backlight-photographic-60-desktop.png",
+      "marker": "photographic-backlight",
+      "naturalDimensions": [
+        1920,
+        1080
+      ],
+      "projectedAspect": 1.7777799568542851,
+      "focus": "runner-motion-static",
+      "scrollBefore": 3054,
+      "scrollAfter": 3234,
+      "openingBottomAfter": -156,
+      "pageErrors": []
+    },
+    {
+      "locale": "en",
+      "mobile": true,
+      "pass": true,
+      "source": "https://eva-rebranded.vercel.app/art/runner-scroll/final-20261204/backlight-photographic-60-desktop.png",
+      "marker": "photographic-backlight",
+      "naturalDimensions": [
+        1920,
+        1080
+      ],
+      "projectedAspect": 1.7778349190023142,
+      "focus": "runner-motion-static",
+      "scrollBefore": 3065,
+      "scrollAfter": 3271,
+      "openingBottomAfter": -181.96875,
+      "pageErrors": []
+    },
+    {
+      "locale": "es",
+      "mobile": true,
+      "pass": true,
+      "source": "https://eva-rebranded.vercel.app/art/runner-scroll/final-20261204/backlight-photographic-60-desktop.png",
+      "marker": "photographic-backlight",
+      "naturalDimensions": [
+        1920,
+        1080
+      ],
+      "projectedAspect": 1.7778349190023142,
+      "focus": "runner-motion-static",
+      "scrollBefore": 3065,
+      "scrollAfter": 3262,
+      "openingBottomAfter": -172.96875,
+      "pageErrors": []
+    }
+  ],
+  "literalVisualReview": "All four authoritative final actual-Skip viewport PNGs inspected. Rounded white/lilac halo visibly present behind original photographic face/hair/neck/shoulder; no distortion, double outline or hard rectangular light wall; EN/ES text readable. ES393 reduced-motion viewport also literally inspected and matches approved photo/halo.",
+  "authoritativeViewportImages": [
+    {
+      "path": "live-vercel-skip-desktop-en.png",
+      "sha256": "f4ca8a2fdee5ac781fd21ff47d0ccfb148b0be3b90e0d823334028405a31094f"
+    },
+    {
+      "path": "live-vercel-skip-mobile-en.png",
+      "sha256": "c6ec84256c2f6b12a376a6a213de6971f40ceaa4d31c3e029931f8862dec881e"
+    },
+    {
+      "path": "live-vercel-settled-skip-desktop-es.png",
+      "sha256": "09d91f37e99722491a40ed20d18b48d98c84f118593667ff8f9269225bf3f843"
+    },
+    {
+      "path": "live-vercel-settled-skip-mobile-es.png",
+      "sha256": "7d595c9d1c8eddd844ba9c0bc38173bf03a7ca6ebe72dd9ec497203d404be3a5"
+    },
+    {
+      "path": "live-vercel-calm-393-es.png",
+      "sha256": "f6da986c916b5478000dfcc66ab293ad17efc87a6047a04867f4f974464b4544"
+    }
+  ],
+  "captureQualification": "Earlier ES blank-image/paint-gap claim explicitly RETRACTED. Saved original ES PNG portrait crops are exactly pixel-identical to correctly visible EN crops. The repeated-image tool display was misread; no browser/app paint gap was established. Extra fresh-browser settled ES captures also pass. See PORTRAIT_PIXEL_DIAGNOSTIC.json. This remains a settled visual/function check, not a first-paint latency benchmark.",
+  "scope": "Live Linux Chromium; desktop1440×900/mobile393×844; actual desktop click and trusted CDP touch tap with2px drift; all post-Skip wheel/touch gestures advance the native page beyond opening. One ES393 reduced-motion shared-static case. No 68-case motion-suite repetition.",
+  "limits": [
+    "Not physical iPhone/Safari/Mac certification or universal strict timing.",
+    "Only settled static photo parity, target focus and normal scrolling checked live in this follow-up.",
+    "Review Site live verification remains pending its deployment notice."
+  ],
+  "safety": "All non-GET/HEAD/OPTIONS network requests blocked; no customer account/upload/payment/domain actions.",
+  "cleanup": "All owned browsers closed; command sessions complete.",
+  "diagnostic": "PORTRAIT_PIXEL_DIAGNOSTIC.json"
+}

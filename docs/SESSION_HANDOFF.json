@@ -166,8 +166,8 @@
   "schema_version": 1,
   "title": "EVA current UI7 runner review and publication handoff",
   "prepared_date": "2026-12-04",
-  "handoff_status": "PUBLISHED_AND_LIVE_VERIFIED_SCROLL_TRAP_CORRECTION",
-  "immediate_instruction": "Latest runtime is scroll-trap correction376eac6 / UIabf7940b, live on Vercelmain and reviewSite98. Read current_scroll_recovery and docs/runner-scroll-recovery-20261204.md first. Earlier UI7 readiness/exit conclusions are superseded after the owner reproduced a real blockage. All20 HD media,acceptedcamera/copy/CSS/lowerpage remain preserved. Never trap page gestures while a decoder waits; retain bounded fallback,slow-play retry,Skip tap exemption and complete opening exit. Routine scoped work/publication already owner-authorised; customerdomain/DNS/realflow cutover remainsheld.",
+  "handoff_status": "PUBLISHED_VERIFIED_BACKLIGHT_PARITY_AND_25_POINT_CHECKLIST",
+  "immediate_instruction": "Latest runtime fe88fe8 / UI2d914e26 is published on Vercelmain and publicSite99. Read current_backlight_parity and the25-point docs/runner-acceptance-checklist-20261204.md first. Skip/calm/failure/reduced-motion now share the approved HD backlit Bendpoint and responsive crop. All20 media and normal renderer/camera/clocks/copy/lowerpage remain identical to scroll-recovery baseline. Keep the master acceptance gate across every branch; preserve current_scroll_recovery rules. Routine scoped work/publication already owner-authorised; customerdomain/DNS/realflow cutover remainsheld.",
   "source_of_truth": {
     "checkout": "/workspace/eva-runner-final/site",
     "default_branch": "main",
@@ -179,7 +179,7 @@
     "static_output": "dist/client",
     "git_origin": "https://github.com/imthejuandi/EvaRebranded.git",
     "historical_github": "https://github.com/imthejuandi/EvaRebranded",
-    "github_status": "Latest reviewed runtime376eac6, UIabf7940b; Vercelmain/Site98 live verified. Subsequent HEAD may contain receipt-only documentation.",
+    "github_status": "Latest reviewed runtimefe88fe8/UI2d914e26; Vercelmain/Site99 and live EN/ES Skip/calm verified. Later GitHEAD may be receipt-only documentation.",
     "historical_site": "https://eva-system-04.jdlagop.chatgpt.site",
     "historical_provenance_file": "docs/migration-source.json",
     "historical_file_caution": "This file describes the earlier migration. The current hosting manifest and live Site receipts govern deployment identity.",
@@ -3028,7 +3028,7 @@
   },
   "current_backlight_parity": {
     "UTC": "2026-12-04T23:11:07.543279+00:00",
-    "status": "LOCAL_FINAL_VERIFIED_PUBLICATION_PENDING",
+    "status": "PUBLISHED_VERIFIED_BACKLIGHT_PARITY_AND_25_POINT_CHECKLIST",
     "baselineCommit": "13b7dd2630ea439b50426fd9fcb34861506c6217",
     "uiSHA256": "2d914e26be083ae7782c62e3d03b07ad8f275307be9a9df66c10e519c6800e7c",
     "changedApplicationFiles": [
@@ -3058,11 +3058,6 @@
         "path": "QA/frozen-ui-backlight-parity.json",
         "bytes": 201810,
         "sha256": "bb19db192637f2c4c141d0600a3229f88ee3656e5c9332b6281d740ec0cd0ccd"
-      },
-      {
-        "path": "QA/opening-checklist-independent/INDEPENDENT_FINAL_VERDICT.json",
-        "bytes": 11252,
-        "sha256": "7c3d58ab71cceb32cbfaff4599f2861d11169ef61c7545591baf75c690e8ed0b"
       },
       {
         "path": "QA/opening-checklist-independent/final-local-corrected-flow.json",
@@ -3108,6 +3103,31 @@
         "path": "QA/opening-checklist-independent/final-webkit-slow-retry.json",
         "bytes": 28006,
         "sha256": "d28ccab4476970d4b8a10f7fd56849b3055724eb937a4d05afd3b2e72c83d26d"
+      },
+      {
+        "path": "QA/opening-checklist-independent/INDEPENDENT_FINAL_VERDICT.json",
+        "bytes": 11675,
+        "sha256": "3a8b46a21774fec4865599a1ff39ec1077f65591192906eb9fdcd65ea52268d6"
+      },
+      {
+        "path": "QA/opening-checklist-independent/LIVE_VERCEL_VERDICT.json",
+        "bytes": 4903,
+        "sha256": "2b5f6f0800545a5358757f249b3751a564a282a2e7b1f701b70f685544c6f3d4"
+      },
+      {
+        "path": "QA/opening-checklist-independent/LIVE_SITE_VERDICT.json",
+        "bytes": 5658,
+        "sha256": "f6e7b42db9f7372135f9c9903eb851823cc2b7cfbcc2229b3f0ad45ad8764725"
+      },
+      {
+        "path": "QA/opening-checklist-independent/PORTRAIT_PIXEL_DIAGNOSTIC.json",
+        "bytes": 3948,
+        "sha256": "c513fd062003039b82c7b61a3ee74b59fae57f6ec59060f1768e194c8b5ed0e3"
+      },
+      {
+        "path": "QA/opening-checklist-independent/LIVE_SITE_SAME_CONTEXT.json",
+        "bytes": 19615,
+        "sha256": "a7fa46a99dd26a5627a430d5d429a6c92d9241aaab9361e49d2d7500ca01ea90"
       }
     ],
     "visualExamples": [
@@ -3117,18 +3137,40 @@
       "skip-phone-es.png"
     ],
     "verificationLimits": [
-      "LinuxChromiumtouch/viewportandWebKitengineare notphysicaliPhone/Macperformancecertification",
-      "Unchanged448authoredframes+nativeauditsreusepriorapprovedevidencethroughexact20mediahashes;notclaimedasnewframegeneration/scan",
-      "Initialpremature600msreplaywaitandpredecodeEScaptures/elementcaptureswereQAartifacts;actualstate/decode/paintguardsandviewportcapturesarefinalauthority",
-      "Universalstrictstressperformanceisnotclaimed"
+      "Software browser/viewport evidence is not physical iPhone/Mac or universal frame-time certification.",
+      "All20 original media and normal renderer/camera/clocks/copy remain byte-identical; prior source-frame/native audits reused only through exact identity.",
+      "A premature replay harness wait and element/full-section capture artifacts were corrected without app changes.",
+      "The separate allegation of blank ES portrait/paint delay was explicitly retracted after raw-pixel identity and fresh views. Sealed reports and pixel diagnostic supersede that interpretation."
     ],
     "checklist": "../runner-acceptance-checklist-20261204.md",
     "publication": {
-      "state": "PENDING",
-      "VercelEnglish": "https://eva-rebranded.vercel.app/en",
-      "VercelSpanish": "https://eva-rebranded.vercel.app/es",
-      "reviewEnglish": "https://eva-content-review.jdlagop.chatgpt.site/en",
-      "reviewSpanish": "https://eva-content-review.jdlagop.chatgpt.site/es"
+      "sourceCommit": "fe88fe8f68846534eb0231c9a753e3944f0ea476",
+      "vercel": {
+        "state": "READY",
+        "deploymentId": "dpl_qHfr2ekm9SYJhbLZotLHxr88wdCR",
+        "english": "https://eva-rebranded.vercel.app/en",
+        "spanish": "https://eva-rebranded.vercel.app/es",
+        "liveVerdict": "QA/opening-checklist-independent/LIVE_VERCEL_VERDICT.json"
+      },
+      "sites": {
+        "state": "succeeded",
+        "version": 99,
+        "versionId": "appgprj_6ae2409926cc819180f1453af398551d~appgver_821ade1084b88191b48618f20c759239",
+        "deploymentId": "appgdep_6b13494692f081918448e9e93196ea25",
+        "publishedUTC": "2026-12-04T23:14:29.026165+00:00",
+        "english": "https://eva-content-review.jdlagop.chatgpt.site/en",
+        "spanish": "https://eva-content-review.jdlagop.chatgpt.site/es",
+        "liveVerdict": "QA/opening-checklist-independent/LIVE_SITE_VERDICT.json"
+      },
+      "documentationOnlyFollowup": "Later GitHEAD may contain final receipt-only changes; reviewed application/media remain sourcefe88fe8/UI2d914e26."
+    },
+    "sourceCommit": "fe88fe8f68846534eb0231c9a753e3944f0ea476",
+    "updatedUTC": "2026-12-04T23:20:16.478222+00:00",
+    "liveEvidenceSummary": {
+      "bothHosts": "Four actual Skip states each (EN/ES phone/desktop) + Spanish reduced-motion, with decoded visible B image/focus/normal scroll checks",
+      "SiteSameContext": "ENtoES desktop/mobile, cache reuse, hit-tests and next-page scrolling PASS",
+      "pixelIdentity": "Six EN/ES portrait-crop pairs have identical raw-pixel hashes and visible bright halo. No missing-image defect was found.",
+      "allOwnedBrowsersClosed": true
     }
   },
   "runner_acceptance_checklist": "docs/runner-acceptance-checklist-20261204.md"

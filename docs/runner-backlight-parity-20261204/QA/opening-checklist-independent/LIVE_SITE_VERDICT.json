@@ -1,0 +1,123 @@
+{
+  "createdUTC": "2026-12-04T23:18:57.034926+00:00",
+  "verdict": "PASS_LIVE_SITE99_BOUNDED_SKIP_AND_REDUCED_MOTION_STATIC_PARITY",
+  "host": "https://eva-content-review.jdlagop.chatgpt.site",
+  "publishedSource": "fe88fe8f68846534eb0231c9a753e3944f0ea476",
+  "uiFingerprintPrefix": "2d914e26",
+  "versionReportedByLead": "appgprj_6ae2409926cc819180f1453af398551d~appgver_821ade1084b88191b48618f20c759239",
+  "deploymentReportedByLead": "appgdep_6b13494692f081918448e9e93196ea25",
+  "reports": [
+    "live-site-skip.json",
+    "live-site-isolated-desktop-skip.json",
+    "live-site-isolated-mobile-skip.json",
+    "live-site-calm.json",
+    "PORTRAIT_PIXEL_DIAGNOSTIC.json"
+  ],
+  "profiles": [
+    {
+      "locale": "en",
+      "mobile": false,
+      "pass": true,
+      "source": "https://eva-content-review.jdlagop.chatgpt.site/art/runner-scroll/final-20261204/backlight-photographic-60-desktop.png",
+      "marker": "photographic-backlight",
+      "naturalDimensions": [
+        1920,
+        1080
+      ],
+      "projectedAspect": 1.7777799568542851,
+      "focus": "runner-motion-static",
+      "scrollBefore": 3054,
+      "scrollAfter": 3234,
+      "openingBottomAfter": -156,
+      "pageErrors": []
+    },
+    {
+      "locale": "es",
+      "mobile": false,
+      "pass": true,
+      "source": "https://eva-content-review.jdlagop.chatgpt.site/art/runner-scroll/final-20261204/backlight-photographic-60-desktop.png",
+      "marker": "photographic-backlight",
+      "naturalDimensions": [
+        1920,
+        1080
+      ],
+      "projectedAspect": 1.7777799568542851,
+      "focus": "runner-motion-static",
+      "scrollBefore": 3054,
+      "scrollAfter": 3234,
+      "openingBottomAfter": -156,
+      "pageErrors": []
+    },
+    {
+      "locale": "en",
+      "mobile": true,
+      "pass": true,
+      "source": "https://eva-content-review.jdlagop.chatgpt.site/art/runner-scroll/final-20261204/backlight-photographic-60-desktop.png",
+      "marker": "photographic-backlight",
+      "naturalDimensions": [
+        1920,
+        1080
+      ],
+      "projectedAspect": 1.7778349190023142,
+      "focus": "runner-motion-static",
+      "scrollBefore": 3065,
+      "scrollAfter": 3272,
+      "openingBottomAfter": -182.96875,
+      "pageErrors": []
+    },
+    {
+      "locale": "es",
+      "mobile": true,
+      "pass": true,
+      "source": "https://eva-content-review.jdlagop.chatgpt.site/art/runner-scroll/final-20261204/backlight-photographic-60-desktop.png",
+      "marker": "photographic-backlight",
+      "naturalDimensions": [
+        1920,
+        1080
+      ],
+      "projectedAspect": 1.7778349190023142,
+      "focus": "runner-motion-static",
+      "scrollBefore": 3065,
+      "scrollAfter": 3271,
+      "openingBottomAfter": -181.96875,
+      "pageErrors": []
+    }
+  ],
+  "literalVisualReview": "Four actual Skip profiles show approved photographic face/hair/neck/shoulder proportions and rounded white/lilac halo, with readable EN/ES text. Isolated ES fresh-browser captures viewed singly confirm the original photographic portrait. ES393 reduced-motion viewport also visibly passes.",
+  "authoritativeViewportImages": [
+    {
+      "path": "live-site-skip-desktop-en.png",
+      "sha256": "d3baea4b653a9256ee80d8fc062761445ac657bca1eb0af0def52fe0851035a7"
+    },
+    {
+      "path": "live-site-skip-mobile-en.png",
+      "sha256": "4a1c2786b5955b9995eee52da40cd5bd27e3e6e89b2e2f6c4a6b88183c7a3dfa"
+    },
+    {
+      "path": "live-site-isolated-desktop-skip-desktop-es.png",
+      "sha256": "09d91f37e99722491a40ed20d18b48d98c84f118593667ff8f9269225bf3f843"
+    },
+    {
+      "path": "live-site-isolated-mobile-skip-mobile-es.png",
+      "sha256": "7d595c9d1c8eddd844ba9c0bc38173bf03a7ca6ebe72dd9ec497203d404be3a5"
+    },
+    {
+      "path": "live-site-calm-393-es.png",
+      "sha256": "f6da986c916b5478000dfcc66ab293ad17efc87a6047a04867f4f974464b4544"
+    }
+  ],
+  "captureGuard": "Image complete/naturalWidth1920; await img.decode(), two rAFs,1s settled wait for actual Skip captures. No first-paint latency claim.",
+  "correction": "Earlier apparent blank ES portrait interpretation RETRACTED. The saved original ES PNG portrait crops are exactly identical to visible EN crops. This was an interpretation error from repeated-image tool display, not a proven app/browser paint defect. See raw pixel hashes in PORTRAIT_PIXEL_DIAGNOSTIC.json.",
+  "scope": "Live Linux Chromium; desktop1440×900/mobile393×844; actual desktop click and trusted CDP touch tap with2px drift; all post-Skip wheel/touch gestures advance native page past entire opening. One ES393 reduced-motion shared-static case.",
+  "limits": [
+    "Not physical-device certification or universal strict timing.",
+    "Full prior normal/control/reverse/replay suite was checked on exact compiled candidate; this follow-up deliberately verifies only the newly published static paths and natural post-Skip scrolling."
+  ],
+  "safety": "All non-GET/HEAD/OPTIONS network requests blocked; no customer account/upload/payment/domain actions.",
+  "cleanup": "All owned live Site/browser jobs complete and all browsers closed; no active independent command sessions.",
+  "sameContextControl": {
+    "verdict": "PASS",
+    "report": "LIVE_SITE_SAME_CONTEXT.json",
+    "description": "Already-active final finite control completed: same context/page EN→actual Skip→gotoES→actual Skip, desktop+mobile. CDP Fetch blocks mutations and HTTP cache explicitly enabled. Actual cache-hit events observed, DOM hit-test/ancestor computed styles saved, ES native scrolling continues. Both EN/ES displayed portrait crops are exactly pixel-identical. No forced repaint or app edits."
+  }
+}

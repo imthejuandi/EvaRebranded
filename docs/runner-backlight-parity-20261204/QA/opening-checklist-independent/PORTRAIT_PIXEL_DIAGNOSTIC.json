@@ -1,0 +1,107 @@
+{
+  "createdUTC": "2026-12-04T23:18:57.032690+00:00",
+  "verdict": "PASS_SAVED_PNGS_HAVE_COMPLETE_IDENTICAL_PORTRAIT_PIXELS",
+  "correction": "The earlier claim that ES PNG portraits were blank or had a paint-readiness gap is explicitly RETRACTED. It was an interpretation error from the repeated-image tool display. Saved ES PNGs contain exactly the same photographic portrait and halo pixels as the correctly visible EN PNGs. No browser/app blank-paint or timing defect was established.",
+  "method": "Pillow RGB comparison of entire displayed portrait area, with SHA256 of uncompressed RGB crop bytes; no image alteration. A single-image view of isolated live Site ES desktop/mobile also visibly shows the approved photographic portrait and rounded halo.",
+  "pairs": [
+    {
+      "en": "final-local-skip-desktop-en.png",
+      "es": "final-local-skip-desktop-es.png",
+      "cropXYXY": [
+        0,
+        24,
+        720,
+        820
+      ],
+      "pixelCount": 573120,
+      "exactPixelIdentity": true,
+      "enCropSHA256": "9330408d90d534c50ca3a91aac82d379021930b86671f5cc06f7134437582db1",
+      "esCropSHA256": "9330408d90d534c50ca3a91aac82d379021930b86671f5cc06f7134437582db1",
+      "brightHaloPixelsEN": 104818,
+      "brightHaloPixelsES": 104818
+    },
+    {
+      "en": "final-local-skip-mobile-en.png",
+      "es": "final-local-skip-mobile-es.png",
+      "cropXYXY": [
+        0,
+        25,
+        393,
+        327
+      ],
+      "pixelCount": 118686,
+      "exactPixelIdentity": true,
+      "enCropSHA256": "c8332a91db0ce7b458c7d1c93ae89b5dfc2ac9e2868157002a938b23c2711512",
+      "esCropSHA256": "c8332a91db0ce7b458c7d1c93ae89b5dfc2ac9e2868157002a938b23c2711512",
+      "brightHaloPixelsEN": 14857,
+      "brightHaloPixelsES": 14857
+    },
+    {
+      "en": "live-vercel-skip-desktop-en.png",
+      "es": "live-vercel-skip-desktop-es.png",
+      "cropXYXY": [
+        0,
+        24,
+        720,
+        820
+      ],
+      "pixelCount": 573120,
+      "exactPixelIdentity": true,
+      "enCropSHA256": "9330408d90d534c50ca3a91aac82d379021930b86671f5cc06f7134437582db1",
+      "esCropSHA256": "9330408d90d534c50ca3a91aac82d379021930b86671f5cc06f7134437582db1",
+      "brightHaloPixelsEN": 104818,
+      "brightHaloPixelsES": 104818
+    },
+    {
+      "en": "live-vercel-skip-mobile-en.png",
+      "es": "live-vercel-skip-mobile-es.png",
+      "cropXYXY": [
+        0,
+        25,
+        393,
+        327
+      ],
+      "pixelCount": 118686,
+      "exactPixelIdentity": true,
+      "enCropSHA256": "c8332a91db0ce7b458c7d1c93ae89b5dfc2ac9e2868157002a938b23c2711512",
+      "esCropSHA256": "c8332a91db0ce7b458c7d1c93ae89b5dfc2ac9e2868157002a938b23c2711512",
+      "brightHaloPixelsEN": 14857,
+      "brightHaloPixelsES": 14857
+    },
+    {
+      "en": "live-site-skip-desktop-en.png",
+      "es": "live-site-skip-desktop-es.png",
+      "cropXYXY": [
+        0,
+        24,
+        720,
+        820
+      ],
+      "pixelCount": 573120,
+      "exactPixelIdentity": true,
+      "enCropSHA256": "9330408d90d534c50ca3a91aac82d379021930b86671f5cc06f7134437582db1",
+      "esCropSHA256": "9330408d90d534c50ca3a91aac82d379021930b86671f5cc06f7134437582db1",
+      "brightHaloPixelsEN": 104818,
+      "brightHaloPixelsES": 104818
+    },
+    {
+      "en": "live-site-skip-mobile-en.png",
+      "es": "live-site-skip-mobile-es.png",
+      "cropXYXY": [
+        0,
+        25,
+        393,
+        327
+      ],
+      "pixelCount": 118686,
+      "exactPixelIdentity": true,
+      "enCropSHA256": "c8332a91db0ce7b458c7d1c93ae89b5dfc2ac9e2868157002a938b23c2711512",
+      "esCropSHA256": "c8332a91db0ce7b458c7d1c93ae89b5dfc2ac9e2868157002a938b23c2711512",
+      "brightHaloPixelsEN": 14857,
+      "brightHaloPixelsES": 14857
+    }
+  ],
+  "scope": "Local final candidate, live Vercel and live Site; desktop1440×900/mobile393×844; all6 EN/ES portrait crops exactly identical.",
+  "originalImagesPreserved": true,
+  "applicationChanged": false
+}

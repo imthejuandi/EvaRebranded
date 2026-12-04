@@ -233,6 +233,10 @@
     {
       "path": "final-webkit-slow-retry-static.png",
       "sha256": "95c5a339e2184375e1b03260451b1c45e429d5e58e6e1bf62cd7e7d7fbea8261"
+    },
+    {
+      "path": "PORTRAIT_PIXEL_DIAGNOSTIC.json",
+      "sha256": "c513fd062003039b82c7b61a3ee74b59fae57f6ec59060f1768e194c8b5ed0e3"
     }
   ],
   "preservedEarlierEvidence": [
@@ -254,7 +258,7 @@
     },
     {
       "path": "final-local-skip-desktop-es.png / final-local-skip-mobile-es.png",
-      "meaning": "Initial500ms ES captures lacked painted portrait despite correct source/box. Fresh decode+2rAF captures replace their visual authority. Both ES images were complete/naturalWidth1920 before readiness wait, which added45/64ms. No app defect inferred from those prematurely captured images."
+      "meaning": "Earlier supposed ES blank-image/paint-readiness finding RETRACTED: original saved ES portrait crops are exactly pixel-identical to EN. Both original and extra decoded captures are valid; no app repaint defect was established. See PORTRAIT_PIXEL_DIAGNOSTIC.json."
     }
   ],
   "limits": [
@@ -266,5 +270,10 @@
     "Live Vercel/Sites deployment and GitHub source publication verification remain root-owned final gates."
   ],
   "networkSafety": "All non-GET/HEAD/OPTIONS network requests blocked in these independent browser harnesses. No accounts/uploads/payments/domain changes.",
-  "cleanup": "Every owned browser closed; stopped first harness and its owned browser process tree; all independent browser command sessions complete."
+  "cleanup": "Every owned browser closed; stopped first harness and its owned browser process tree; all independent browser command sessions complete.",
+  "correction": {
+    "retracted": "Earlier ES blank portrait / headless paint-gap interpretation",
+    "finding": "Saved PNG portrait pixels are exactly identical EN/ES for local/Vercel/Site across all6 profile pairs. No paint gap was established.",
+    "evidence": "PORTRAIT_PIXEL_DIAGNOSTIC.json"
+  }
 }
