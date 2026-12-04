@@ -1,0 +1,364 @@
+{
+  "schemaVersion": 1,
+  "createdUTC": "2026-12-04T21:17:29.248392+00:00",
+  "status": "EXACT_QA_SOURCE_SNAPSHOT_NOT_FINAL_RUN_OR_PORTABILITY_CERTIFICATION",
+  "sourceWorkspaceRoot": "/workspace/eva-runner-final",
+  "destinationRelativeRoot": "docs/runner-final-20261204/tools-snapshot",
+  "sourceBytesPreserved": true,
+  "credentialPatternScan": "No literal known-key/private-key/tokenised-URL/embedded-basic-auth patterns found; variable-based hidden-stdin credential handling in sites-git.mjs retained without credential values.",
+  "excluded": [
+    "Raw traces and logs",
+    "Token-bearing tool results",
+    "The 3,024 captured images and large media caches",
+    "Dependencies and model weights",
+    "App source/media changes"
+  ],
+  "browserRunsByThisTask": 0,
+  "portabilityRunByThisTask": false,
+  "files": [
+    {
+      "originalWorkspaceRelativePath": "QA/playback/probe.cjs",
+      "snapshotRelativePath": "tools-snapshot/QA/playback/probe.cjs",
+      "bytes": 21393,
+      "originalSHA256": "3e398e4466724ef40b8642d5bdb1117af8873b3c37b919484dadeaf8317bf345",
+      "snapshotSHA256": "3e398e4466724ef40b8642d5bdb1117af8873b3c37b919484dadeaf8317bf345",
+      "sourceUnchangedDuringCopy": true,
+      "syntaxValidation": "node --check PASS; no code executed",
+      "absoluteEnvironmentPaths": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright",
+        "/usr/bin/chromium",
+        "/workspace/eva-runner-final"
+      ],
+      "relativeRequires": [],
+      "executionQualification": "Exact current source snapshot. Final repaired-media run not certified by copying or syntax checks; consult immutable run/verdict receipts for actual execution binding."
+    },
+    {
+      "originalWorkspaceRelativePath": "QA/playback/analyze.py",
+      "snapshotRelativePath": "tools-snapshot/QA/playback/analyze.py",
+      "bytes": 23823,
+      "originalSHA256": "ac2a2f858adfbae9b7762c5fc15424816f95de15a5f7285817d4e08633393c22",
+      "snapshotSHA256": "ac2a2f858adfbae9b7762c5fc15424816f95de15a5f7285817d4e08633393c22",
+      "sourceUnchangedDuringCopy": true,
+      "syntaxValidation": "Python AST parse PASS; no imports/code executed",
+      "absoluteEnvironmentPaths": [
+        "/workspace/eva-runner-final/QA/playback/run-01"
+      ],
+      "relativeRequires": [],
+      "executionQualification": "Exact current source snapshot. Final repaired-media run not certified by copying or syntax checks; consult immutable run/verdict receipts for actual execution binding."
+    },
+    {
+      "originalWorkspaceRelativePath": "QA/playback/capture-optical.cjs",
+      "snapshotRelativePath": "tools-snapshot/QA/playback/capture-optical.cjs",
+      "bytes": 10857,
+      "originalSHA256": "05432b6ef579ab6e66450c83c6a98deeecafe70b274c4c6a93c4be21a4834168",
+      "snapshotSHA256": "05432b6ef579ab6e66450c83c6a98deeecafe70b274c4c6a93c4be21a4834168",
+      "sourceUnchangedDuringCopy": true,
+      "syntaxValidation": "node --check PASS; no code executed",
+      "absoluteEnvironmentPaths": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright",
+        "/usr/bin/chromium",
+        "/workspace/eva-runner-final/QA/playback"
+      ],
+      "relativeRequires": [
+        "./probe.cjs"
+      ],
+      "executionQualification": "Exact current source snapshot. Final repaired-media run not certified by copying or syntax checks; consult immutable run/verdict receipts for actual execution binding."
+    },
+    {
+      "originalWorkspaceRelativePath": "QA/playback/build-optical-contacts.py",
+      "snapshotRelativePath": "tools-snapshot/QA/playback/build-optical-contacts.py",
+      "bytes": 8001,
+      "originalSHA256": "86b5a2a1d16bcf2247bbb98286e80e2d85d93bcc36368d045893f78dbd79ffc6",
+      "snapshotSHA256": "86b5a2a1d16bcf2247bbb98286e80e2d85d93bcc36368d045893f78dbd79ffc6",
+      "sourceUnchangedDuringCopy": true,
+      "syntaxValidation": "Python AST parse PASS; no imports/code executed",
+      "absoluteEnvironmentPaths": [
+        "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+        "/workspace/eva-runner-final/QA/playback/optical-ui-v5"
+      ],
+      "relativeRequires": [],
+      "executionQualification": "Exact current source snapshot. Final repaired-media run not certified by copying or syntax checks; consult immutable run/verdict receipts for actual execution binding."
+    },
+    {
+      "originalWorkspaceRelativePath": "QA/playback/seal-v1.py",
+      "snapshotRelativePath": "tools-snapshot/QA/playback/seal-v1.py",
+      "bytes": 8442,
+      "originalSHA256": "dd69d592a0d0e28c573c48f304a3868f0cccf8880e417fe2dc24a812fa30318a",
+      "snapshotSHA256": "dd69d592a0d0e28c573c48f304a3868f0cccf8880e417fe2dc24a812fa30318a",
+      "sourceUnchangedDuringCopy": true,
+      "syntaxValidation": "Python AST parse PASS; no imports/code executed",
+      "absoluteEnvironmentPaths": [
+        "/workspace/eva-runner-final/QA/playback/run-ui-v1"
+      ],
+      "relativeRequires": [],
+      "executionQualification": "Exact current source snapshot. Final repaired-media run not certified by copying or syntax checks; consult immutable run/verdict receipts for actual execution binding."
+    },
+    {
+      "originalWorkspaceRelativePath": "QA/playback/seal-v2.py",
+      "snapshotRelativePath": "tools-snapshot/QA/playback/seal-v2.py",
+      "bytes": 7857,
+      "originalSHA256": "7c5e8658b73506a47be025fda2d326c62ec7a1641ec0d2a8b75c1176374602ca",
+      "snapshotSHA256": "7c5e8658b73506a47be025fda2d326c62ec7a1641ec0d2a8b75c1176374602ca",
+      "sourceUnchangedDuringCopy": true,
+      "syntaxValidation": "Python AST parse PASS; no imports/code executed",
+      "absoluteEnvironmentPaths": [
+        "/workspace/eva-runner-final/QA/playback/run-ui-v2"
+      ],
+      "relativeRequires": [],
+      "executionQualification": "Exact current source snapshot. Final repaired-media run not certified by copying or syntax checks; consult immutable run/verdict receipts for actual execution binding."
+    },
+    {
+      "originalWorkspaceRelativePath": "QA/playback/seal-v3.py",
+      "snapshotRelativePath": "tools-snapshot/QA/playback/seal-v3.py",
+      "bytes": 7076,
+      "originalSHA256": "6661e1172f4924478223d0dab93ffbeacd07c914f1e68d4fa8c95efd17d4d81b",
+      "snapshotSHA256": "6661e1172f4924478223d0dab93ffbeacd07c914f1e68d4fa8c95efd17d4d81b",
+      "sourceUnchangedDuringCopy": true,
+      "syntaxValidation": "Python AST parse PASS; no imports/code executed",
+      "absoluteEnvironmentPaths": [
+        "/workspace/eva-runner-final/QA/playback/run-ui-v3"
+      ],
+      "relativeRequires": [],
+      "executionQualification": "Exact current source snapshot. Final repaired-media run not certified by copying or syntax checks; consult immutable run/verdict receipts for actual execution binding."
+    },
+    {
+      "originalWorkspaceRelativePath": "QA/playback/declared-plan.json",
+      "snapshotRelativePath": "tools-snapshot/QA/playback/declared-plan.json",
+      "bytes": 5771,
+      "originalSHA256": "68895aacb4b41611a4443f23c0be5d4cc4a1cb94a30702f27abf30640b7125a2",
+      "snapshotSHA256": "68895aacb4b41611a4443f23c0be5d4cc4a1cb94a30702f27abf30640b7125a2",
+      "sourceUnchangedDuringCopy": true,
+      "syntaxValidation": "JSON parse PASS",
+      "absoluteEnvironmentPaths": [
+        "/workspace/eva-runner-final/site"
+      ],
+      "relativeRequires": [],
+      "executionQualification": "Exact current source snapshot. Final repaired-media run not certified by copying or syntax checks; consult immutable run/verdict receipts for actual execution binding."
+    },
+    {
+      "originalWorkspaceRelativePath": "QA/playback/final-timing-plan.json",
+      "snapshotRelativePath": "tools-snapshot/QA/playback/final-timing-plan.json",
+      "bytes": 3133,
+      "originalSHA256": "12834c75df9e739fd0c54e4feccbc2db72700a5280b17e64c549b8029dfabeb6",
+      "snapshotSHA256": "12834c75df9e739fd0c54e4feccbc2db72700a5280b17e64c549b8029dfabeb6",
+      "sourceUnchangedDuringCopy": true,
+      "syntaxValidation": "JSON parse PASS",
+      "absoluteEnvironmentPaths": [],
+      "relativeRequires": [],
+      "executionQualification": "Exact current source snapshot. Final repaired-media run not certified by copying or syntax checks; consult immutable run/verdict receipts for actual execution binding."
+    },
+    {
+      "originalWorkspaceRelativePath": "QA/playback/HANDOFF.md",
+      "snapshotRelativePath": "tools-snapshot/QA/playback/HANDOFF.md",
+      "bytes": 6093,
+      "originalSHA256": "8b8eb260649c86b6f093b5db135ea3b73dc995045ddb51130a41379d5c1f9466",
+      "snapshotSHA256": "8b8eb260649c86b6f093b5db135ea3b73dc995045ddb51130a41379d5c1f9466",
+      "sourceUnchangedDuringCopy": true,
+      "syntaxValidation": "not executable text",
+      "absoluteEnvironmentPaths": [
+        "/workspace/eva-runner-final/QA/playback/analyze.py",
+        "/workspace/eva-runner-final/QA/playback/capture-optical.cjs",
+        "/workspace/eva-runner-final/QA/playback/optical-run-01",
+        "/workspace/eva-runner-final/QA/playback/probe.cjs",
+        "/workspace/eva-runner-final/QA/playback/run-01"
+      ],
+      "relativeRequires": [],
+      "executionQualification": "Exact current source snapshot. Final repaired-media run not certified by copying or syntax checks; consult immutable run/verdict receipts for actual execution binding."
+    },
+    {
+      "originalWorkspaceRelativePath": "QA/mobile-layout/probe.cjs",
+      "snapshotRelativePath": "tools-snapshot/QA/mobile-layout/probe.cjs",
+      "bytes": 16152,
+      "originalSHA256": "80ecba3100a9d76cce32b92770259a05c6d90e46ea6ef4d82fd1c12199238963",
+      "snapshotSHA256": "80ecba3100a9d76cce32b92770259a05c6d90e46ea6ef4d82fd1c12199238963",
+      "sourceUnchangedDuringCopy": true,
+      "syntaxValidation": "node --check PASS; no code executed",
+      "absoluteEnvironmentPaths": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright",
+        "/usr/bin/chromium",
+        "/workspace/eva-runner-final/QA/mobile-layout/run-01",
+        "/workspace/eva-runner-final/site"
+      ],
+      "relativeRequires": [
+        "../playback/probe.cjs"
+      ],
+      "executionQualification": "Exact current source snapshot. Final repaired-media run not certified by copying or syntax checks; consult immutable run/verdict receipts for actual execution binding."
+    },
+    {
+      "originalWorkspaceRelativePath": "QA/mobile-layout/diagnose-a-size.cjs",
+      "snapshotRelativePath": "tools-snapshot/QA/mobile-layout/diagnose-a-size.cjs",
+      "bytes": 2754,
+      "originalSHA256": "9aaaa77108c5e0b98616731fdc249a99c075c1b31979849a88f999b672682910",
+      "snapshotSHA256": "9aaaa77108c5e0b98616731fdc249a99c075c1b31979849a88f999b672682910",
+      "sourceUnchangedDuringCopy": true,
+      "syntaxValidation": "node --check PASS; no code executed",
+      "absoluteEnvironmentPaths": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright",
+        "/usr/bin/chromium"
+      ],
+      "relativeRequires": [],
+      "executionQualification": "Exact current source snapshot. Final repaired-media run not certified by copying or syntax checks; consult immutable run/verdict receipts for actual execution binding."
+    },
+    {
+      "originalWorkspaceRelativePath": "QA/mobile-layout/declared-plan.json",
+      "snapshotRelativePath": "tools-snapshot/QA/mobile-layout/declared-plan.json",
+      "bytes": 2257,
+      "originalSHA256": "6c2f28b712002bc451bbd79166b9c4181452c0ce8fda98a98d16a5a3582cdbf1",
+      "snapshotSHA256": "6c2f28b712002bc451bbd79166b9c4181452c0ce8fda98a98d16a5a3582cdbf1",
+      "sourceUnchangedDuringCopy": true,
+      "syntaxValidation": "JSON parse PASS",
+      "absoluteEnvironmentPaths": [],
+      "relativeRequires": [],
+      "executionQualification": "Exact current source snapshot. Final repaired-media run not certified by copying or syntax checks; consult immutable run/verdict receipts for actual execution binding."
+    },
+    {
+      "originalWorkspaceRelativePath": "QA/mobile-layout/HANDOFF.md",
+      "snapshotRelativePath": "tools-snapshot/QA/mobile-layout/HANDOFF.md",
+      "bytes": 972,
+      "originalSHA256": "42632fe8a924246e963b7f45ab012bb27ccecb7c9c70b68610879b9e76d28d30",
+      "snapshotSHA256": "42632fe8a924246e963b7f45ab012bb27ccecb7c9c70b68610879b9e76d28d30",
+      "sourceUnchangedDuringCopy": true,
+      "syntaxValidation": "not executable text",
+      "absoluteEnvironmentPaths": [],
+      "relativeRequires": [],
+      "executionQualification": "Exact current source snapshot. Final repaired-media run not certified by copying or syntax checks; consult immutable run/verdict receipts for actual execution binding."
+    },
+    {
+      "originalWorkspaceRelativePath": "QA/desktop-layout/probe.cjs",
+      "snapshotRelativePath": "tools-snapshot/QA/desktop-layout/probe.cjs",
+      "bytes": 10521,
+      "originalSHA256": "9ea13b963c5c8eba3376e57682b9fe5f6d5305039caec88c2fc036654e2d3c50",
+      "snapshotSHA256": "9ea13b963c5c8eba3376e57682b9fe5f6d5305039caec88c2fc036654e2d3c50",
+      "sourceUnchangedDuringCopy": true,
+      "syntaxValidation": "node --check PASS; no code executed",
+      "absoluteEnvironmentPaths": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright",
+        "/usr/bin/chromium",
+        "/workspace/eva-runner-final/QA/desktop-layout/run-01",
+        "/workspace/eva-runner-final/site"
+      ],
+      "relativeRequires": [
+        "../playback/probe.cjs"
+      ],
+      "executionQualification": "Exact current source snapshot. Final repaired-media run not certified by copying or syntax checks; consult immutable run/verdict receipts for actual execution binding."
+    },
+    {
+      "originalWorkspaceRelativePath": "QA/desktop-layout/analyze-final.py",
+      "snapshotRelativePath": "tools-snapshot/QA/desktop-layout/analyze-final.py",
+      "bytes": 3945,
+      "originalSHA256": "273c63c97d9dc812db4faf02d78177c3fc3479d209bc3cd6a30caae0a54d6e5d",
+      "snapshotSHA256": "273c63c97d9dc812db4faf02d78177c3fc3479d209bc3cd6a30caae0a54d6e5d",
+      "sourceUnchangedDuringCopy": true,
+      "syntaxValidation": "Python AST parse PASS; no imports/code executed",
+      "absoluteEnvironmentPaths": [],
+      "relativeRequires": [],
+      "executionQualification": "Exact current source snapshot. Final repaired-media run not certified by copying or syntax checks; consult immutable run/verdict receipts for actual execution binding."
+    },
+    {
+      "originalWorkspaceRelativePath": "QA/desktop-layout/declared-plan.json",
+      "snapshotRelativePath": "tools-snapshot/QA/desktop-layout/declared-plan.json",
+      "bytes": 1333,
+      "originalSHA256": "2a7871cc125f89849a653e0dff0017a2b7701d615951d2b12fe2af3f9c6f05c6",
+      "snapshotSHA256": "2a7871cc125f89849a653e0dff0017a2b7701d615951d2b12fe2af3f9c6f05c6",
+      "sourceUnchangedDuringCopy": true,
+      "syntaxValidation": "JSON parse PASS",
+      "absoluteEnvironmentPaths": [],
+      "relativeRequires": [],
+      "executionQualification": "Exact current source snapshot. Final repaired-media run not certified by copying or syntax checks; consult immutable run/verdict receipts for actual execution binding."
+    },
+    {
+      "originalWorkspaceRelativePath": "QA/controls-accessibility/probe.cjs",
+      "snapshotRelativePath": "tools-snapshot/QA/controls-accessibility/probe.cjs",
+      "bytes": 14009,
+      "originalSHA256": "f57543a34a903b92e0139f43502bdd8535c349bcb7cf8b5991c0af122b9cb5b6",
+      "snapshotSHA256": "f57543a34a903b92e0139f43502bdd8535c349bcb7cf8b5991c0af122b9cb5b6",
+      "sourceUnchangedDuringCopy": true,
+      "syntaxValidation": "node --check PASS; no code executed",
+      "absoluteEnvironmentPaths": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright",
+        "/usr/bin/chromium",
+        "/workspace/eva-runner-final/site"
+      ],
+      "relativeRequires": [],
+      "executionQualification": "Exact current source snapshot. Final repaired-media run not certified by copying or syntax checks; consult immutable run/verdict receipts for actual execution binding."
+    },
+    {
+      "originalWorkspaceRelativePath": "QA/controls-accessibility/source-check.cjs",
+      "snapshotRelativePath": "tools-snapshot/QA/controls-accessibility/source-check.cjs",
+      "bytes": 4690,
+      "originalSHA256": "9e9d92804e2ecbd7562ba4f31c18ed81d02a14190ffda155b7bdbcbd5507b755",
+      "snapshotSHA256": "9e9d92804e2ecbd7562ba4f31c18ed81d02a14190ffda155b7bdbcbd5507b755",
+      "sourceUnchangedDuringCopy": true,
+      "syntaxValidation": "node --check PASS; no code executed",
+      "absoluteEnvironmentPaths": [
+        "/workspace/eva-runner-final/site"
+      ],
+      "relativeRequires": [],
+      "executionQualification": "Exact current source snapshot. Final repaired-media run not certified by copying or syntax checks; consult immutable run/verdict receipts for actual execution binding."
+    },
+    {
+      "originalWorkspaceRelativePath": "QA/controls-accessibility/declared-plan.json",
+      "snapshotRelativePath": "tools-snapshot/QA/controls-accessibility/declared-plan.json",
+      "bytes": 2614,
+      "originalSHA256": "e8392d6dcb3b4c85a33c61ddc6991cb61882fc38d582d4d8850d8c9a540b2dd7",
+      "snapshotSHA256": "e8392d6dcb3b4c85a33c61ddc6991cb61882fc38d582d4d8850d8c9a540b2dd7",
+      "sourceUnchangedDuringCopy": true,
+      "syntaxValidation": "JSON parse PASS",
+      "absoluteEnvironmentPaths": [
+        "/workspace/eva-runner-final/site"
+      ],
+      "relativeRequires": [],
+      "executionQualification": "Exact current source snapshot. Final repaired-media run not certified by copying or syntax checks; consult immutable run/verdict receipts for actual execution binding."
+    },
+    {
+      "originalWorkspaceRelativePath": "QA/controls-accessibility/HANDOFF.md",
+      "snapshotRelativePath": "tools-snapshot/QA/controls-accessibility/HANDOFF.md",
+      "bytes": 1665,
+      "originalSHA256": "1fcd5f2e07b12a380f8c27db70017250e99ae716fa09a80325c5bbd064917013",
+      "snapshotSHA256": "1fcd5f2e07b12a380f8c27db70017250e99ae716fa09a80325c5bbd064917013",
+      "sourceUnchangedDuringCopy": true,
+      "syntaxValidation": "not executable text",
+      "absoluteEnvironmentPaths": [
+        "/workspace/eva-runner-final/QA/controls-accessibility/probe.cjs"
+      ],
+      "relativeRequires": [],
+      "executionQualification": "Exact current source snapshot. Final repaired-media run not certified by copying or syntax checks; consult immutable run/verdict receipts for actual execution binding."
+    },
+    {
+      "originalWorkspaceRelativePath": "tools/freeze-ui-candidate.py",
+      "snapshotRelativePath": "tools-snapshot/tools/freeze-ui-candidate.py",
+      "bytes": 2930,
+      "originalSHA256": "a9701bbe9fda1d652431db42d765d404722aae07c2f554736d6688a34ea8e9b6",
+      "snapshotSHA256": "a9701bbe9fda1d652431db42d765d404722aae07c2f554736d6688a34ea8e9b6",
+      "sourceUnchangedDuringCopy": true,
+      "syntaxValidation": "Python AST parse PASS; no imports/code executed",
+      "absoluteEnvironmentPaths": [],
+      "relativeRequires": [],
+      "executionQualification": "Exact current source snapshot. Final repaired-media run not certified by copying or syntax checks; consult immutable run/verdict receipts for actual execution binding."
+    },
+    {
+      "originalWorkspaceRelativePath": "tools/serve-static-qa.py",
+      "snapshotRelativePath": "tools-snapshot/tools/serve-static-qa.py",
+      "bytes": 3174,
+      "originalSHA256": "38505d0737ac032bfaa9481ef352fb4341539947c208b08b23984dfb4d435dfc",
+      "snapshotSHA256": "38505d0737ac032bfaa9481ef352fb4341539947c208b08b23984dfb4d435dfc",
+      "sourceUnchangedDuringCopy": true,
+      "syntaxValidation": "Python AST parse PASS; no imports/code executed",
+      "absoluteEnvironmentPaths": [],
+      "relativeRequires": [],
+      "executionQualification": "Exact current source snapshot. Final repaired-media run not certified by copying or syntax checks; consult immutable run/verdict receipts for actual execution binding."
+    },
+    {
+      "originalWorkspaceRelativePath": "tools/sites-git.mjs",
+      "snapshotRelativePath": "tools-snapshot/tools/sites-git.mjs",
+      "bytes": 1688,
+      "originalSHA256": "ed7d91815cb6aabfedbaef74966585b771125bfc7fdbea8c69461c39de456155",
+      "snapshotSHA256": "ed7d91815cb6aabfedbaef74966585b771125bfc7fdbea8c69461c39de456155",
+      "sourceUnchangedDuringCopy": true,
+      "syntaxValidation": "node --check PASS; no code executed",
+      "absoluteEnvironmentPaths": [],
+      "relativeRequires": [],
+      "executionQualification": "Exact current source snapshot. Final repaired-media run not certified by copying or syntax checks; consult immutable run/verdict receipts for actual execution binding."
+    }
+  ]
+}

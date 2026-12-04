@@ -1,0 +1,63 @@
+{
+  "judge": "J05 final live mobile",
+  "verdict": "PASS within live visual/control smoke scope",
+  "UI": "6d003f54ebac41fdd91ac96269cddc83cff292d53f9e8eda61c07b8ed2303c84",
+  "sourceCommit": "6aaee8b1c83fe2f4c7249c3d1e76db293a4eec65",
+  "contexts": 4,
+  "languages": [
+    "en",
+    "es"
+  ],
+  "hosts": [
+    {
+      "origin": "https://eva-rebranded.vercel.app",
+      "verdict": "PASS",
+      "path": "/workspace/eva-runner-final/QA/live-v7-mobile/vercel-main/LIVE-mobile-deployment-verdict.json",
+      "sha256": "ab4002295306e10eb28d2af4a2f6e3a44d74db561b718da061aeca5d598cec61",
+      "passed": 28,
+      "total": 28,
+      "prewordRows": 511,
+      "earlyFaults": 0,
+      "deployment": {
+        "provider": "Vercel",
+        "id": "dpl_DGLaKzmtVQhySFeFjFCDJ3oGi1X3",
+        "commit": "6aaee8b1c83fe2f4c7249c3d1e76db293a4eec65",
+        "readinessVerifiedBy": "root; actual live phone routes checked byJ05"
+      },
+      "scopedVerdict": {
+        "path": "/workspace/eva-runner-final/QA/live-v7-mobile/vercel-main/LIVE-mobile-verdict.json",
+        "sha256": "7c2ba7fe00f3a6db17e00fb4ef811860c23cc49570270e6c4c6b889c2dff9102"
+      }
+    },
+    {
+      "origin": "https://eva-content-review.jdlagop.chatgpt.site",
+      "verdict": "PASS",
+      "path": "/workspace/eva-runner-final/QA/live-v7-mobile/review-site-v97-final/LIVE-mobile-deployment-verdict.json",
+      "sha256": "8d377ba52bcc771a0a512f6dc12b765d84de72c24d62715dc494f66c616b9795",
+      "passed": 28,
+      "total": 28,
+      "prewordRows": 529,
+      "earlyFaults": 0,
+      "deployment": {
+        "provider": "Sites",
+        "version": 97,
+        "id": "appgdep_6b1339e1b7c881918b709eb725394225",
+        "versionId": "appgprj_6ae2409926cc819180f1453af398551d~appgver_84507d98d3b08191aeac9d24e0fd8346",
+        "commit": "6aaee8b1c83fe2f4c7249c3d1e76db293a4eec65",
+        "readinessVerifiedBy": "root22:08:52UTC; actual live phone routes checked byJ05",
+        "priorAttempt": "appgdep_6b1337e77eb081919098ee0be0e3e10a failed separately; no claim thatversion98published"
+      },
+      "scopedVerdict": {
+        "path": "/workspace/eva-runner-final/QA/live-v7-mobile/review-site-v97-final/LIVE-mobile-verdict.json",
+        "sha256": "aa9941c1ef1941a10f7dd33ce67c5c4b7a3ccdf2f0a954830a461e4c6a4316b5"
+      }
+    }
+  ],
+  "passedChecks": 56,
+  "totalChecks": 56,
+  "PNGImagesIndividuallyReviewed": 40,
+  "allBrowsersClosed": true,
+  "noSourceOrDeploymentChangesByJudge": true,
+  "noFurtherJobsRunning": true,
+  "limits": "DPR1 phone emulation393x844. No physicalSafari/everydisplayframe/stricttiming certification. Original strict5/9timing result and fallbackmicrostresswarnings retained; live smoke does not supersede it."
+}

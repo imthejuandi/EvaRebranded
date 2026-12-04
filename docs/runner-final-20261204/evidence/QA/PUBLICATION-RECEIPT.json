@@ -1,0 +1,125 @@
+{
+  "UTC": "2026-12-04T22:11:55.690967+00:00",
+  "uiSHA256": "6d003f54ebac41fdd91ac96269cddc83cff292d53f9e8eda61c07b8ed2303c84",
+  "reviewedSourceC1": "8ee54ff2e7390e8e662ac86b73b7395df643e00e",
+  "deployedSourceC2": "6aaee8b1c83fe2f4c7249c3d1e76db293a4eec65",
+  "sourceHistoryMergePreservesReviewedTree": true,
+  "vercel": {
+    "status": "READY",
+    "deploymentId": "dpl_DGLaKzmtVQhySFeFjFCDJ3oGi1X3",
+    "english": "https://eva-rebranded.vercel.app/en",
+    "spanish": "https://eva-rebranded.vercel.app/es",
+    "liveAssetWorkerHashes": 21,
+    "byteIdentity": "PASS",
+    "httpRoutesAndRange": "PASS",
+    "phoneENES": "PASS28/28 declared checks",
+    "desktopENES": "PASS44/44 declared checks"
+  },
+  "sites": {
+    "status": "succeeded",
+    "projectId": "appgprj_6ae2409926cc819180f1453af398551d",
+    "sourceCommit": "6aaee8b1c83fe2f4c7249c3d1e76db293a4eec65",
+    "failedVersion97": "appgprj_6ae2409926cc819180f1453af398551d~appgver_84507d98d3b08191aeac9d24e0fd8346",
+    "failedDeployment97": "appgdep_6b1337e77eb081919098ee0be0e3e10a",
+    "earlierPackagingFailures": [
+      "Complete archive exceeded256MiB input",
+      "Remote build97 exceeded256MiB input",
+      "First trimmed local archive exceeded256MiB expanded size"
+    ],
+    "finalPackage": "QA/live/site-final-package.json",
+    "version": 97,
+    "versionId": "appgprj_6ae2409926cc819180f1453af398551d~appgver_84507d98d3b08191aeac9d24e0fd8346",
+    "deploymentId": "appgdep_6b1339e1b7c881918b709eb725394225",
+    "english": "https://eva-content-review.jdlagop.chatgpt.site/en",
+    "spanish": "https://eva-content-review.jdlagop.chatgpt.site/es",
+    "publishedUTC": "2026-12-04T22:08:52.603815+00:00",
+    "liveAssetWorkerIdentity": "PASS21/21",
+    "phoneENES": "PASS28/28",
+    "desktopENES": "PASS44/44",
+    "versionQualification": "Save deduplicated unchanged source C2 and reused version97 with the corrected archive. A new successful deployment replaces the earlier failed attempt. No version98 was created.",
+    "rangeQualification": "Static host returns HTTP200 full correct movie for Range rather than206partial; original optional strict Range failure retained, actual playback/controls pass."
+  },
+  "evidence": [
+    {
+      "path": "QA/live/vercel-asset-identity.json",
+      "sha256": "f0929e72a894979f0ee63fd3b7e771ee136a292fc3c1f7d5e6660afddc8a66f4",
+      "bytes": 9470,
+      "copiedByteIdentical": true
+    },
+    {
+      "path": "QA/live/site-final-package.json",
+      "sha256": "08fc28fdc0f2b516801b089a9c6d885f24b3fa8959346caf8c9f3578631c6d6e",
+      "bytes": 6001,
+      "copiedByteIdentical": true
+    },
+    {
+      "path": "QA/live/site-exclusion-proof.json",
+      "sha256": "93f648003ad1e45fae67318347d9f240fadfc20bb9bfea635dc7451456817caa",
+      "bytes": 973,
+      "copiedByteIdentical": true
+    },
+    {
+      "path": "QA/live-v7-mobile/vercel-main/LIVE-mobile-verdict.json",
+      "sha256": "7c2ba7fe00f3a6db17e00fb4ef811860c23cc49570270e6c4c6b889c2dff9102",
+      "bytes": 6035,
+      "copiedByteIdentical": true
+    },
+    {
+      "path": "QA/desktop-layout/live-vercel/J06-live-verdict.json",
+      "sha256": "f847a33d1983c6e450fc6b3fc94d6f5d8692d853596f860759b50b832c6a49ab",
+      "bytes": 7399,
+      "copiedByteIdentical": true
+    }
+  ],
+  "allTenIndependentReviewsComplete": true,
+  "nineVisualSourceLayoutFunctionalScopes": "PASS within declared scopes",
+  "J03NormalRequestedFixDelivery": "SUPPORTED with declared cold/stress limits",
+  "strictGlobalTimingPass": false,
+  "knownLimits": [
+    "Forced desktopA preparation hold166.7ms nominal180.9ms actual; approach5.617s",
+    "DesktopforcedB nativeA112.1ms actualgap",
+    "Injectedoutagecontrol reverse124.7ms actualgap",
+    "Cold8Mbps100msRTT cache-disabled camera9.598s,question14.439s; hero remains running duringprepare",
+    "PhysicaliPhoneSafari not certified"
+  ],
+  "reviewLoopHistory": "Original3complete timing rounds reached cap; later owner instruction authorised continuing. Final9case run and4amendedminimal controls ran once each; old failures retained.",
+  "customerDomainOrDNSOrRealFlowCutover": false,
+  "status": "Two requested visual fixes published and live-verified on both hosts; qualified performance limits remain",
+  "package": {
+    "bytes": 255826603,
+    "expandedFileBytes": 264680554,
+    "expandedTarBytes": 265431040,
+    "sha256": "497843fd81a3a9c41036eae3cc4284b8b56f74cf55223430e584cf25b3dd091f",
+    "fileCount": 933,
+    "excludedOnlyUnreferencedOldExperiments": [
+      "dist/client/art/runner-scroll/approach-paced-60-desktop.mp4",
+      "dist/client/art/runner-scroll/approach-paced-60-mobile.mp4",
+      "dist/client/art/runner-scroll/approach-reframed-60-desktop.mp4",
+      "dist/client/art/runner-scroll/approach-reframed-reverse-60-desktop.mp4",
+      "dist/client/art/runner-scroll/light-reframed-60-desktop.mp4",
+      "dist/client/art/runner-scroll/light-reframed-reverse-60-desktop.mp4",
+      "dist/client/art/tasso-home-video/process-1x-v1.mp4",
+      "dist/client/art/tasso-home-video/process-black-v1.mp4"
+    ],
+    "allHistoricalArchiveDownloadsIncluded": true,
+    "sourceAndCurrentApplicationUnchanged": true
+  },
+  "liveFinal": {
+    "phoneChecksPassed": 56,
+    "phoneChecksTotal": 56,
+    "desktopChecksPassed": 88,
+    "desktopChecksTotal": 88,
+    "languages": [
+      "en",
+      "es"
+    ],
+    "hosts": [
+      "Vercelmain",
+      "ExistingpublicreviewSite"
+    ],
+    "pageErrors": 0,
+    "desktopQuestionEvidenceReturnPNGIdentityAcrossHosts": true,
+    "physicalDeviceCertified": false
+  },
+  "documentationOnlyFollowup": "Git HEAD after this receipt is committed records the follow-up. Deployed UI commit remains C2; do not self-embed the containing documentation commit SHA."
+}

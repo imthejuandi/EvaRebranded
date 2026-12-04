@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdUTC": "2026-12-04T21:17:29.248392+00:00",
-  "status": "EXACT_QA_SOURCE_SNAPSHOT_NOT_FINAL_RUN_OR_PORTABILITY_CERTIFICATION",
+  "status": "EXACT_FINAL_QA_SOURCE_SNAPSHOT_WITH_EXPLICIT_EXECUTION_BINDINGS_NOT_PORTABILITY_CERTIFICATION",
   "sourceWorkspaceRoot": "/workspace/eva-runner-final",
   "destinationRelativeRoot": "docs/runner-final-20261204/tools-snapshot",
   "sourceBytesPreserved": true,
@@ -19,9 +19,9 @@
     {
       "originalWorkspaceRelativePath": "QA/playback/probe.cjs",
       "snapshotRelativePath": "tools-snapshot/QA/playback/probe.cjs",
-      "bytes": 21393,
-      "originalSHA256": "3e398e4466724ef40b8642d5bdb1117af8873b3c37b919484dadeaf8317bf345",
-      "snapshotSHA256": "3e398e4466724ef40b8642d5bdb1117af8873b3c37b919484dadeaf8317bf345",
+      "bytes": 22091,
+      "originalSHA256": "436f55d88d726e35e7131c2f8d027babcc26db686015b68310fd7d7992f3b7d9",
+      "snapshotSHA256": "436f55d88d726e35e7131c2f8d027babcc26db686015b68310fd7d7992f3b7d9",
       "sourceUnchangedDuringCopy": true,
       "syntaxValidation": "node --check PASS; no code executed",
       "absoluteEnvironmentPaths": [
@@ -29,8 +29,10 @@
         "/usr/bin/chromium",
         "/workspace/eva-runner-final"
       ],
-      "relativeRequires": [],
-      "executionQualification": "Exact current source snapshot. Final repaired-media run not certified by copying or syntax checks; consult immutable run/verdict receipts for actual execution binding."
+      "relativeRequires": [
+        "./minimal-install.cjs"
+      ],
+      "executionQualification": "Exact final workspace source; final receipt hash binding applies only where explicitly recorded. Syntax/copying do not establish portability or a fresh run."
     },
     {
       "originalWorkspaceRelativePath": "QA/playback/analyze.py",
@@ -44,14 +46,14 @@
         "/workspace/eva-runner-final/QA/playback/run-01"
       ],
       "relativeRequires": [],
-      "executionQualification": "Exact current source snapshot. Final repaired-media run not certified by copying or syntax checks; consult immutable run/verdict receipts for actual execution binding."
+      "executionQualification": "Exact final workspace source; final receipt hash binding applies only where explicitly recorded. Syntax/copying do not establish portability or a fresh run."
     },
     {
       "originalWorkspaceRelativePath": "QA/playback/capture-optical.cjs",
       "snapshotRelativePath": "tools-snapshot/QA/playback/capture-optical.cjs",
-      "bytes": 10857,
-      "originalSHA256": "05432b6ef579ab6e66450c83c6a98deeecafe70b274c4c6a93c4be21a4834168",
-      "snapshotSHA256": "05432b6ef579ab6e66450c83c6a98deeecafe70b274c4c6a93c4be21a4834168",
+      "bytes": 12144,
+      "originalSHA256": "15996402c4059ded8ca892830ce38006aa9a464899255215c3b0453062059d78",
+      "snapshotSHA256": "15996402c4059ded8ca892830ce38006aa9a464899255215c3b0453062059d78",
       "sourceUnchangedDuringCopy": true,
       "syntaxValidation": "node --check PASS; no code executed",
       "absoluteEnvironmentPaths": [
@@ -62,14 +64,14 @@
       "relativeRequires": [
         "./probe.cjs"
       ],
-      "executionQualification": "Exact current source snapshot. Final repaired-media run not certified by copying or syntax checks; consult immutable run/verdict receipts for actual execution binding."
+      "executionQualification": "Exact final workspace source; final receipt hash binding applies only where explicitly recorded. Syntax/copying do not establish portability or a fresh run."
     },
     {
       "originalWorkspaceRelativePath": "QA/playback/build-optical-contacts.py",
       "snapshotRelativePath": "tools-snapshot/QA/playback/build-optical-contacts.py",
-      "bytes": 8001,
-      "originalSHA256": "86b5a2a1d16bcf2247bbb98286e80e2d85d93bcc36368d045893f78dbd79ffc6",
-      "snapshotSHA256": "86b5a2a1d16bcf2247bbb98286e80e2d85d93bcc36368d045893f78dbd79ffc6",
+      "bytes": 8193,
+      "originalSHA256": "db21b4bc086da8471dcf07d4e432a2f49f6c3968e0ec5aaea46cb4ae89011fd4",
+      "snapshotSHA256": "db21b4bc086da8471dcf07d4e432a2f49f6c3968e0ec5aaea46cb4ae89011fd4",
       "sourceUnchangedDuringCopy": true,
       "syntaxValidation": "Python AST parse PASS; no imports/code executed",
       "absoluteEnvironmentPaths": [
@@ -77,7 +79,7 @@
         "/workspace/eva-runner-final/QA/playback/optical-ui-v5"
       ],
       "relativeRequires": [],
-      "executionQualification": "Exact current source snapshot. Final repaired-media run not certified by copying or syntax checks; consult immutable run/verdict receipts for actual execution binding."
+      "executionQualification": "Exact final workspace source; final receipt hash binding applies only where explicitly recorded. Syntax/copying do not establish portability or a fresh run."
     },
     {
       "originalWorkspaceRelativePath": "QA/playback/seal-v1.py",
@@ -91,7 +93,7 @@
         "/workspace/eva-runner-final/QA/playback/run-ui-v1"
       ],
       "relativeRequires": [],
-      "executionQualification": "Exact current source snapshot. Final repaired-media run not certified by copying or syntax checks; consult immutable run/verdict receipts for actual execution binding."
+      "executionQualification": "Exact final workspace source; final receipt hash binding applies only where explicitly recorded. Syntax/copying do not establish portability or a fresh run."
     },
     {
       "originalWorkspaceRelativePath": "QA/playback/seal-v2.py",
@@ -105,7 +107,7 @@
         "/workspace/eva-runner-final/QA/playback/run-ui-v2"
       ],
       "relativeRequires": [],
-      "executionQualification": "Exact current source snapshot. Final repaired-media run not certified by copying or syntax checks; consult immutable run/verdict receipts for actual execution binding."
+      "executionQualification": "Exact final workspace source; final receipt hash binding applies only where explicitly recorded. Syntax/copying do not establish portability or a fresh run."
     },
     {
       "originalWorkspaceRelativePath": "QA/playback/seal-v3.py",
@@ -119,7 +121,7 @@
         "/workspace/eva-runner-final/QA/playback/run-ui-v3"
       ],
       "relativeRequires": [],
-      "executionQualification": "Exact current source snapshot. Final repaired-media run not certified by copying or syntax checks; consult immutable run/verdict receipts for actual execution binding."
+      "executionQualification": "Exact final workspace source; final receipt hash binding applies only where explicitly recorded. Syntax/copying do not establish portability or a fresh run."
     },
     {
       "originalWorkspaceRelativePath": "QA/playback/declared-plan.json",
@@ -133,7 +135,7 @@
         "/workspace/eva-runner-final/site"
       ],
       "relativeRequires": [],
-      "executionQualification": "Exact current source snapshot. Final repaired-media run not certified by copying or syntax checks; consult immutable run/verdict receipts for actual execution binding."
+      "executionQualification": "Exact final workspace source; final receipt hash binding applies only where explicitly recorded. Syntax/copying do not establish portability or a fresh run."
     },
     {
       "originalWorkspaceRelativePath": "QA/playback/final-timing-plan.json",
@@ -145,7 +147,7 @@
       "syntaxValidation": "JSON parse PASS",
       "absoluteEnvironmentPaths": [],
       "relativeRequires": [],
-      "executionQualification": "Exact current source snapshot. Final repaired-media run not certified by copying or syntax checks; consult immutable run/verdict receipts for actual execution binding."
+      "executionQualification": "Exact final workspace source; final receipt hash binding applies only where explicitly recorded. Syntax/copying do not establish portability or a fresh run."
     },
     {
       "originalWorkspaceRelativePath": "QA/playback/HANDOFF.md",
@@ -154,7 +156,7 @@
       "originalSHA256": "8b8eb260649c86b6f093b5db135ea3b73dc995045ddb51130a41379d5c1f9466",
       "snapshotSHA256": "8b8eb260649c86b6f093b5db135ea3b73dc995045ddb51130a41379d5c1f9466",
       "sourceUnchangedDuringCopy": true,
-      "syntaxValidation": "not executable text",
+      "syntaxValidation": "Byte and SHA-256 comparison only",
       "absoluteEnvironmentPaths": [
         "/workspace/eva-runner-final/QA/playback/analyze.py",
         "/workspace/eva-runner-final/QA/playback/capture-optical.cjs",
@@ -163,7 +165,7 @@
         "/workspace/eva-runner-final/QA/playback/run-01"
       ],
       "relativeRequires": [],
-      "executionQualification": "Exact current source snapshot. Final repaired-media run not certified by copying or syntax checks; consult immutable run/verdict receipts for actual execution binding."
+      "executionQualification": "Exact final workspace source; final receipt hash binding applies only where explicitly recorded. Syntax/copying do not establish portability or a fresh run."
     },
     {
       "originalWorkspaceRelativePath": "QA/mobile-layout/probe.cjs",
@@ -182,7 +184,7 @@
       "relativeRequires": [
         "../playback/probe.cjs"
       ],
-      "executionQualification": "Exact current source snapshot. Final repaired-media run not certified by copying or syntax checks; consult immutable run/verdict receipts for actual execution binding."
+      "executionQualification": "Exact final workspace source; final receipt hash binding applies only where explicitly recorded. Syntax/copying do not establish portability or a fresh run."
     },
     {
       "originalWorkspaceRelativePath": "QA/mobile-layout/diagnose-a-size.cjs",
@@ -197,7 +199,7 @@
         "/usr/bin/chromium"
       ],
       "relativeRequires": [],
-      "executionQualification": "Exact current source snapshot. Final repaired-media run not certified by copying or syntax checks; consult immutable run/verdict receipts for actual execution binding."
+      "executionQualification": "Exact final workspace source; final receipt hash binding applies only where explicitly recorded. Syntax/copying do not establish portability or a fresh run."
     },
     {
       "originalWorkspaceRelativePath": "QA/mobile-layout/declared-plan.json",
@@ -209,7 +211,7 @@
       "syntaxValidation": "JSON parse PASS",
       "absoluteEnvironmentPaths": [],
       "relativeRequires": [],
-      "executionQualification": "Exact current source snapshot. Final repaired-media run not certified by copying or syntax checks; consult immutable run/verdict receipts for actual execution binding."
+      "executionQualification": "Exact final workspace source; final receipt hash binding applies only where explicitly recorded. Syntax/copying do not establish portability or a fresh run."
     },
     {
       "originalWorkspaceRelativePath": "QA/mobile-layout/HANDOFF.md",
@@ -218,10 +220,10 @@
       "originalSHA256": "42632fe8a924246e963b7f45ab012bb27ccecb7c9c70b68610879b9e76d28d30",
       "snapshotSHA256": "42632fe8a924246e963b7f45ab012bb27ccecb7c9c70b68610879b9e76d28d30",
       "sourceUnchangedDuringCopy": true,
-      "syntaxValidation": "not executable text",
+      "syntaxValidation": "Byte and SHA-256 comparison only",
       "absoluteEnvironmentPaths": [],
       "relativeRequires": [],
-      "executionQualification": "Exact current source snapshot. Final repaired-media run not certified by copying or syntax checks; consult immutable run/verdict receipts for actual execution binding."
+      "executionQualification": "Exact final workspace source; final receipt hash binding applies only where explicitly recorded. Syntax/copying do not establish portability or a fresh run."
     },
     {
       "originalWorkspaceRelativePath": "QA/desktop-layout/probe.cjs",
@@ -240,7 +242,7 @@
       "relativeRequires": [
         "../playback/probe.cjs"
       ],
-      "executionQualification": "Exact current source snapshot. Final repaired-media run not certified by copying or syntax checks; consult immutable run/verdict receipts for actual execution binding."
+      "executionQualification": "Exact final workspace source; final receipt hash binding applies only where explicitly recorded. Syntax/copying do not establish portability or a fresh run."
     },
     {
       "originalWorkspaceRelativePath": "QA/desktop-layout/analyze-final.py",
@@ -252,7 +254,7 @@
       "syntaxValidation": "Python AST parse PASS; no imports/code executed",
       "absoluteEnvironmentPaths": [],
       "relativeRequires": [],
-      "executionQualification": "Exact current source snapshot. Final repaired-media run not certified by copying or syntax checks; consult immutable run/verdict receipts for actual execution binding."
+      "executionQualification": "Exact final workspace source; final receipt hash binding applies only where explicitly recorded. Syntax/copying do not establish portability or a fresh run."
     },
     {
       "originalWorkspaceRelativePath": "QA/desktop-layout/declared-plan.json",
@@ -264,7 +266,7 @@
       "syntaxValidation": "JSON parse PASS",
       "absoluteEnvironmentPaths": [],
       "relativeRequires": [],
-      "executionQualification": "Exact current source snapshot. Final repaired-media run not certified by copying or syntax checks; consult immutable run/verdict receipts for actual execution binding."
+      "executionQualification": "Exact final workspace source; final receipt hash binding applies only where explicitly recorded. Syntax/copying do not establish portability or a fresh run."
     },
     {
       "originalWorkspaceRelativePath": "QA/controls-accessibility/probe.cjs",
@@ -280,7 +282,7 @@
         "/workspace/eva-runner-final/site"
       ],
       "relativeRequires": [],
-      "executionQualification": "Exact current source snapshot. Final repaired-media run not certified by copying or syntax checks; consult immutable run/verdict receipts for actual execution binding."
+      "executionQualification": "Exact final workspace source; final receipt hash binding applies only where explicitly recorded. Syntax/copying do not establish portability or a fresh run."
     },
     {
       "originalWorkspaceRelativePath": "QA/controls-accessibility/source-check.cjs",
@@ -294,7 +296,7 @@
         "/workspace/eva-runner-final/site"
       ],
       "relativeRequires": [],
-      "executionQualification": "Exact current source snapshot. Final repaired-media run not certified by copying or syntax checks; consult immutable run/verdict receipts for actual execution binding."
+      "executionQualification": "Exact final workspace source; final receipt hash binding applies only where explicitly recorded. Syntax/copying do not establish portability or a fresh run."
     },
     {
       "originalWorkspaceRelativePath": "QA/controls-accessibility/declared-plan.json",
@@ -308,7 +310,7 @@
         "/workspace/eva-runner-final/site"
       ],
       "relativeRequires": [],
-      "executionQualification": "Exact current source snapshot. Final repaired-media run not certified by copying or syntax checks; consult immutable run/verdict receipts for actual execution binding."
+      "executionQualification": "Exact final workspace source; final receipt hash binding applies only where explicitly recorded. Syntax/copying do not establish portability or a fresh run."
     },
     {
       "originalWorkspaceRelativePath": "QA/controls-accessibility/HANDOFF.md",
@@ -317,12 +319,12 @@
       "originalSHA256": "1fcd5f2e07b12a380f8c27db70017250e99ae716fa09a80325c5bbd064917013",
       "snapshotSHA256": "1fcd5f2e07b12a380f8c27db70017250e99ae716fa09a80325c5bbd064917013",
       "sourceUnchangedDuringCopy": true,
-      "syntaxValidation": "not executable text",
+      "syntaxValidation": "Byte and SHA-256 comparison only",
       "absoluteEnvironmentPaths": [
         "/workspace/eva-runner-final/QA/controls-accessibility/probe.cjs"
       ],
       "relativeRequires": [],
-      "executionQualification": "Exact current source snapshot. Final repaired-media run not certified by copying or syntax checks; consult immutable run/verdict receipts for actual execution binding."
+      "executionQualification": "Exact final workspace source; final receipt hash binding applies only where explicitly recorded. Syntax/copying do not establish portability or a fresh run."
     },
     {
       "originalWorkspaceRelativePath": "tools/freeze-ui-candidate.py",
@@ -334,7 +336,7 @@
       "syntaxValidation": "Python AST parse PASS; no imports/code executed",
       "absoluteEnvironmentPaths": [],
       "relativeRequires": [],
-      "executionQualification": "Exact current source snapshot. Final repaired-media run not certified by copying or syntax checks; consult immutable run/verdict receipts for actual execution binding."
+      "executionQualification": "Exact final workspace source; final receipt hash binding applies only where explicitly recorded. Syntax/copying do not establish portability or a fresh run."
     },
     {
       "originalWorkspaceRelativePath": "tools/serve-static-qa.py",
@@ -346,7 +348,7 @@
       "syntaxValidation": "Python AST parse PASS; no imports/code executed",
       "absoluteEnvironmentPaths": [],
       "relativeRequires": [],
-      "executionQualification": "Exact current source snapshot. Final repaired-media run not certified by copying or syntax checks; consult immutable run/verdict receipts for actual execution binding."
+      "executionQualification": "Exact final workspace source; final receipt hash binding applies only where explicitly recorded. Syntax/copying do not establish portability or a fresh run."
     },
     {
       "originalWorkspaceRelativePath": "tools/sites-git.mjs",
@@ -358,7 +360,74 @@
       "syntaxValidation": "node --check PASS; no code executed",
       "absoluteEnvironmentPaths": [],
       "relativeRequires": [],
-      "executionQualification": "Exact current source snapshot. Final repaired-media run not certified by copying or syntax checks; consult immutable run/verdict receipts for actual execution binding."
+      "executionQualification": "Exact final workspace source; final receipt hash binding applies only where explicitly recorded. Syntax/copying do not establish portability or a fresh run."
+    },
+    {
+      "originalWorkspaceRelativePath": "QA/playback/minimal-install.cjs",
+      "snapshotRelativePath": "tools-snapshot/QA/playback/minimal-install.cjs",
+      "bytes": 6996,
+      "originalSHA256": "1f00fda86d34d662f95fd72ea2c50207f3491c07319b7c1ffec02378dacb76cb",
+      "snapshotSHA256": "1f00fda86d34d662f95fd72ea2c50207f3491c07319b7c1ffec02378dacb76cb",
+      "sourceUnchangedDuringCopy": true,
+      "syntaxValidation": "node --check PASS; no code executed",
+      "absoluteEnvironmentPaths": [],
+      "relativeRequires": [],
+      "executionQualification": "Exact final workspace source; final receipt hash binding applies only where explicitly recorded. Syntax/copying do not establish portability or a fresh run."
+    },
+    {
+      "originalWorkspaceRelativePath": "QA/playback/seal-final-v7.py",
+      "snapshotRelativePath": "tools-snapshot/QA/playback/seal-final-v7.py",
+      "bytes": 11802,
+      "originalSHA256": "494129b7a5fc4b99bff563a18ef3bce7e9edd7d302513c4b79f0b8d59f368a2e",
+      "snapshotSHA256": "494129b7a5fc4b99bff563a18ef3bce7e9edd7d302513c4b79f0b8d59f368a2e",
+      "sourceUnchangedDuringCopy": true,
+      "syntaxValidation": "Python AST parse PASS; no imports/code executed",
+      "absoluteEnvironmentPaths": [
+        "/workspace/eva-runner-final/QA/playback"
+      ],
+      "relativeRequires": [],
+      "executionQualification": "Exact final workspace source; final receipt hash binding applies only where explicitly recorded. Syntax/copying do not establish portability or a fresh run."
+    },
+    {
+      "originalWorkspaceRelativePath": "QA/playback/build-return-contacts.py",
+      "snapshotRelativePath": "tools-snapshot/QA/playback/build-return-contacts.py",
+      "bytes": 3070,
+      "originalSHA256": "7eb23b471de03dcade5c660217ef9c010123591d9f85ca9c36e51b4f0cf0b63f",
+      "snapshotSHA256": "7eb23b471de03dcade5c660217ef9c010123591d9f85ca9c36e51b4f0cf0b63f",
+      "sourceUnchangedDuringCopy": true,
+      "syntaxValidation": "Python AST parse PASS; no imports/code executed",
+      "absoluteEnvironmentPaths": [
+        "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+        "/workspace/eva-runner-final/QA/playback/optical-ui-v7"
+      ],
+      "relativeRequires": [],
+      "executionQualification": "Exact final workspace source; final receipt hash binding applies only where explicitly recorded. Syntax/copying do not establish portability or a fresh run."
+    },
+    {
+      "originalWorkspaceRelativePath": "QA/playback/minimal-control-amendment.json",
+      "snapshotRelativePath": "tools-snapshot/QA/playback/minimal-control-amendment.json",
+      "bytes": 1254,
+      "originalSHA256": "fa42148aa40d6123ba583dff9d201482f4bdcec7a6e831f224cc245a89e5872b",
+      "snapshotSHA256": "fa42148aa40d6123ba583dff9d201482f4bdcec7a6e831f224cc245a89e5872b",
+      "sourceUnchangedDuringCopy": true,
+      "syntaxValidation": "JSON parse PASS",
+      "absoluteEnvironmentPaths": [],
+      "relativeRequires": [],
+      "executionQualification": "Exact final workspace source; final receipt hash binding applies only where explicitly recorded. Syntax/copying do not establish portability or a fresh run."
     }
-  ]
+  ],
+  "updatedUTC": "2026-12-04T22:03:54.090662+00:00",
+  "executionBindings": {
+    "minimalProbe": {
+      "path": "QA/playback/probe.cjs",
+      "receipt": "QA/playback/run-ui-v7-minimal/final-control-comparison.json",
+      "expectedSHA256": "436f55d88d726e35e7131c2f8d027babcc26db686015b68310fd7d7992f3b7d9",
+      "snapshotMatches": true
+    },
+    "minimalInstall": {
+      "path": "QA/playback/minimal-install.cjs",
+      "expectedSHA256": "1f00fda86d34d662f95fd72ea2c50207f3491c07319b7c1ffec02378dacb76cb",
+      "snapshotMatches": true
+    }
+  }
 }

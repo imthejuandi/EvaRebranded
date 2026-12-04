@@ -1,0 +1,116 @@
+{
+  "status": "All10independentreviewscomplete:9boundedscopesPASS;J03qualifieddeliverysupported,strictglobaltimingFIX",
+  "owner_latest_cap": "Continue until success today; old 3-loop stop superseded",
+  "policy": "Producer cannot judge own output. All final reports fingerprint the same candidate. Source/raster scope passes do not imply unmeasured app timing or physical-device performance.",
+  "judges": [
+    {
+      "id": "J01",
+      "scope": "Source integrity and reconstructed anatomy",
+      "agent": "judge_body_repair",
+      "status": "PASS within independent declared scope",
+      "report": "QA/J01-native-full-final-v5/J01-final-v5-forward-native300-verdict.json",
+      "sha256": "49304a00d5c1f3b35c55b64b1c3cbdcacf00c578333078279a23944a3f796301",
+      "reportedVerdict": "PASS_FINAL_V5_ENCODED_FORWARD300_SOURCE_ANATOMY_AND_NATIVE_FIDELITY",
+      "limitsRetained": true
+    },
+    {
+      "id": "J02",
+      "scope": "Photographic HD silhouette and lighting",
+      "agent": "judge_photographic_hd_final",
+      "status": "PASS within independent declared scope",
+      "report": "QA/HD/J02-final/J02-frozen-ui-v7-final-rebind.json",
+      "sha256": "a709e8928d14deef481a9d45f33729d0c158751dede048b5d924a27e0f015085",
+      "reportedVerdict": "PASS \u2014 final bounded B4 photographic HD/source rebind and captured V7 Q/E finish",
+      "limitsRetained": true
+    },
+    {
+      "id": "J03",
+      "scope": "Playback clocks, real input latency and recovery",
+      "agent": "judge_playback98",
+      "status": "QUALIFIED delivery supported; strict global timing FIX",
+      "report": "QA/playback/final-j03-verdict.json",
+      "sha256": "9e61f9395a6886f7f2abd38f59cd5fc50f2c37da2a62eb6fa9ef7ef3cd6648aa",
+      "qualifiedVerdict": "Support delivery of the two requested visual fixes on this unchanged reviewed candidate, with the retained performance limitations explicitly recorded. Do not describe this as a universal 100% timing pass or frame-perfect guarantee across physical devices.",
+      "limitsRetained": true,
+      "fullMatrixContextPasses": 5,
+      "fullMatrixContexts": 9,
+      "amendedMinimalControls": 4,
+      "minimalControlsRunOnceEach": true
+    },
+    {
+      "id": "J04",
+      "scope": "Protected source, bilingual content and baseline scope",
+      "agent": "judge_scope_final",
+      "status": "PASS within independent declared scope",
+      "report": "QA/J04-final-ui-v7/J04-final-ui-v7-verdict.json",
+      "sha256": "cbadefaf3b5e9629774b2bdf2d90f465cefa055693a17ffe081091f501e5c094",
+      "reportedVerdict": "PASS_J04_FINAL_UI_V7_SOURCE_SCOPE",
+      "limitsRetained": true
+    },
+    {
+      "id": "J05",
+      "scope": "Mobile composition and independent reading backdrop",
+      "agent": "judge_mobile_layout",
+      "status": "PASS within independent declared scope",
+      "report": "QA/mobile-layout/final-v7/J05-v7-final-verdict.json",
+      "sha256": "7f0f1aa03d9f59b27ae7810d2c35a530e98b968907f7f7e854b1c998892ca70f",
+      "reportedVerdict": "PASS within declared mobile optical/layout scope",
+      "limitsRetained": true
+    },
+    {
+      "id": "J06",
+      "scope": "Desktop and tablet composition and responsive isolation",
+      "agent": "judge_desktop_layout",
+      "status": "PASS within independent declared scope",
+      "report": "QA/desktop-layout/final-v7/J06-v7-final-verdict.json",
+      "sha256": "5b1480e26560a1395e82673bcad28f309cebaf02aa201b7086dba8f0701d6a71",
+      "reportedVerdict": "PASS",
+      "limitsRetained": true
+    },
+    {
+      "id": "J07",
+      "scope": "Frame boundaries, fields and video-to-hold continuity",
+      "agent": "judge_field_continuity",
+      "status": "PASS within independent declared scope",
+      "report": "QA/field-continuity/website-v7/J07-final-v7-verdict.json",
+      "sha256": "aaaae26e73f9e0d60f538a61f6cc5c51dc89f1926b66569f5d3000519e413260",
+      "reportedVerdict": "PASS_FINAL_V7_SCOPED_FIELDS_BOUNDARIES_HOLDS_AND_LITERAL_RETURN",
+      "limitsRetained": true
+    },
+    {
+      "id": "J08",
+      "scope": "Gait, registration and straight constant-cadence camera",
+      "agent": "judge_temporal_motion",
+      "status": "PASS within independent declared scope",
+      "report": "QA/temporal-motion/native-final-v5-delta/J08-final-ui-v7-return-optical-verdict.json",
+      "sha256": "ce57bbadf2d58d842a04fe6c3c6a800139070a4bd19a3eb5cb08de1955888437",
+      "reportedVerdict": "PASS_SCOPED_FINAL_UI_V7_THREE_CONTEXT_RETURN_OPTICAL_AND_MOBILE_FIRST_GATE",
+      "limitsRetained": true
+    },
+    {
+      "id": "J09",
+      "scope": "Controls, reduced-motion and accessible continuation",
+      "agent": "judge_controls_accessibility",
+      "status": "PASS within independent declared scope",
+      "report": "QA/controls-accessibility/final-v7/J09-final-v7-functional-rebind.json",
+      "sha256": "b8040d5b12ab306cda55575d183880650cf61b85b990ba5e5b4e0166968dc24f",
+      "reportedVerdict": "SCOPED PASS \u2014 unchanged functional dependency rebind",
+      "limitsRetained": true
+    },
+    {
+      "id": "J10",
+      "scope": "Creative direction and whole-story visual continuity",
+      "agent": "judge_creative_continuity",
+      "status": "PASS within independent declared scope",
+      "report": "QA/creative-continuity/J10-ui-v7-final-creative-verdict.json",
+      "sha256": "7da12b2c31c07b35c009589b410a73d5aac1ece21956bf10f64242da92a7cade",
+      "reportedVerdict": "PASS \u2014 nine bounded visual criteria",
+      "limitsRetained": true
+    }
+  ],
+  "updatedUTC": "2026-12-04T22:08:17.102174+00:00",
+  "uiSHA256": "6d003f54ebac41fdd91ac96269cddc83cff292d53f9e8eda61c07b8ed2303c84",
+  "frozenReceiptSHA256": "511575346b8e2d9a143528511d6328fe4b95271165c0b44cd6f66cf37e57f6a5",
+  "combinedStrictAcceptance": false,
+  "requestedTwoFixesSupportedForDelivery": true
+}

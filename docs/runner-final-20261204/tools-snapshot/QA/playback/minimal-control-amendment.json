@@ -1,0 +1,18 @@
+{
+  "declaredBeforeRun": true,
+  "UTC": "2026-12-04T21:55:17.140780+00:00",
+  "rootApproval": "Exactly the four actual failing IDs once each; unchangedUI7; causal comparison,not erasure of nine-case failures.",
+  "reason": "Replace already-passing duplicate native controls with directly corresponding failedcontexts; instrumentation cost and late-state reads are plausible confounders.",
+  "orderedCaseIDs": [
+    "desktop-forced-A-fallback",
+    "desktop-forced-B-bank",
+    "mobile-forced-B-bank",
+    "mobile-A-stalled-F200"
+  ],
+  "unchanged": "Real actions,inputorigins,readinessholds,normal thresholds,outagecontract,qualitycounters,source/mediafingerprint.",
+  "removed": "Full root/light mutation snapshots,pose/buffer arrays,worker/fetch/bitmap/play-pause-call logging.",
+  "retained": "Light scalar rAF,only changed-source scalar timestamps,real click/readiness/mediaevents,rVFCqualitycounters,longtasks,no screenshots/readbacks.",
+  "bounded": "One pass per four IDs; no repeats untilPASS and no source changes. Separate root exclusive grant still required.",
+  "harnessSHA256": "436f55d88d726e35e7131c2f8d027babcc26db686015b68310fd7d7992f3b7d9",
+  "minimalInstallSHA256": "1f00fda86d34d662f95fd72ea2c50207f3491c07319b7c1ffec02378dacb76cb"
+}

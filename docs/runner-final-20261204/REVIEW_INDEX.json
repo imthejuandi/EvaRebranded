@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "createdUTC": "2026-12-04T20:59:27.730585+00:00",
-  "status": "DRAFT_UI7_NINE_SCOPED_REVIEWS_PASS_FINAL_TIMING_AND_PUBLICATION_PENDING",
-  "publishedByThisContinuation": false,
+  "status": "TWO_REQUESTED_VISUAL_FIXES_PUBLISHED_BOTH_HOSTS_LIVE_EN_ES_PASS_QUALIFIED_J03_STRICT_TIMING_FIX",
+  "publishedByThisContinuation": true,
   "combinedTenJudgeAcceptance": false,
   "workspaceRoot": "/workspace/eva-runner-final",
   "repository": "https://github.com/imthejuandi/EvaRebranded",
   "repositoryRootAtPreparation": "/workspace/eva-runner-final/site",
   "availability": "Current final lightweight reports and losslessly compressed fingerprint/raw metadata are preserved under evidence/; prior drafts remain under evidence/history. Raw images, traces and large caches remain workspace-only. Tool snapshots preserve source bytes but do not certify portability.",
-  "precedence": "UI7 is the current frozen candidate. Raw V5 ridge correction and actual native delivery are closed by current scoped reports. V5 stale-return findings are historical and closed by fresh final UI7 native/forced-A images. Final J03 strict timing/causal analysis and publication remain pending.",
+  "precedence": "Current UI7/C2 publication and final live receipts govern. Earlier Site97 failed attempt and anticipated98 labels are historical; actual successful deployment reused version97. Nine bounded scopes pass, J03 supports the requested fixes/normal paths while strict global timing remains FIX.",
   "currentBuiltCandidate": {
-    "name": "UI7 / raw master V5 / native delivery V5 — not a published Site version",
+    "name": "UI7 / raw master V5 / native delivery V5 \u2014 source C2; deployment status recorded separately",
     "uiSHA256": "6d003f54ebac41fdd91ac96269cddc83cff292d53f9e8eda61c07b8ed2303c84",
     "uiFileCount": 1104,
     "assetCount": 20,
@@ -145,7 +145,11 @@
         0
       ]
     },
-    "qualification": "Nine bounded visual/source/control scopes pass. Final strict timing and combined release/publication are not yet certified."
+    "qualification": "Nine bounded visual/source/control scopes pass. Final strict timing and combined release/publication are not yet certified.",
+    "reviewedSourceCommit": "8ee54ff2e7390e8e662ac86b73b7395df643e00e",
+    "sameReviewedTreeHistoryMergeCommit": "6aaee8b1c83fe2f4c7249c3d1e76db293a4eec65",
+    "publishedSourceCommit": "6aaee8b1c83fe2f4c7249c3d1e76db293a4eec65",
+    "laterDocumentationOnlyFollowup": "Git HEAD after this receipt is committed records the follow-up. Deployed UI commit remains C2; do not self-embed the containing documentation commit SHA."
   },
   "reviewers": [
     {
@@ -198,7 +202,7 @@
         "preservedSHA256": "a709e8928d14deef481a9d45f33729d0c158751dede048b5d924a27e0f015085"
       },
       "qualification": "Unchanged B4 source plus actual final phone/desktop Q/E photographic finish. This is bounded scoped acceptance, not universal physical-device or deployment certification.",
-      "reportedStatus": "PASS — final bounded B4 photographic HD/source rebind and captured V7 Q/E finish",
+      "reportedStatus": "PASS \u2014 final bounded B4 photographic HD/source rebind and captured V7 Q/E finish",
       "historicalEvidence": [
         {
           "workspaceRelativePath": "QA/HD/J02-final/J02-frozen-ui-v5-rebind.json",
@@ -215,22 +219,64 @@
     {
       "id": "J03",
       "scope": "Playback clocks, real input latency and recovery",
-      "effectiveStatus": "FINAL_UI7_NINE_CONTEXT_COLLECTION_COMPLETE_CANONICAL_TIMING_ANALYSIS_PENDING",
+      "effectiveStatus": "QUALIFIED_REQUESTED_FIXES_AND_NORMAL_PATHS_PASS_STRICT_GLOBAL_TIMING_FIX",
       "releaseApproved": false,
       "evidence": {
-        "workspaceRelativePath": "QA/playback/run-ui-v3/final-verdict.json",
-        "bytes": 43085,
-        "sha256": "cc1114c396f4ddfd21377dde317a83bd4a5605a4611c35b44b4822e603310379",
-        "scope": "Playback clocks, real input latency and recovery",
-        "effectiveStatus": "FINAL_CORRECTED_CANDIDATE_RUN_PENDING",
-        "preservedRelativePath": "evidence/QA/playback/run-ui-v3/final-verdict.json"
+        "workspaceRelativePath": "QA/playback/final-j03-verdict.json",
+        "bytes": 5847,
+        "sha256": "9e61f9395a6886f7f2abd38f59cd5fc50f2c37da2a62eb6fa9ef7ef3cd6648aa",
+        "scope": "Sealed final J03 qualified result, original strict failures or separately declared once-only control; no universal timing pass",
+        "preservedRelativePath": "evidence/QA/playback/final-j03-verdict.json",
+        "preservedEncoding": "identity",
+        "preservedSHA256": "9e61f9395a6886f7f2abd38f59cd5fc50f2c37da2a62eb6fa9ef7ef3cd6648aa"
       },
-      "qualification": "Root reports five complete contexts pass and deliberate-outage recovery contract passes. Forced-B cadence diagnostics and desktop forced-A first-response/jump remain under causal analysis. No final J03/combined strict pass; any minimal controls require a separate declared slot.",
-      "uiSHA256": "37ab7afa44299d4e4fe4ebf5b5afaa5dc3a42a74890f71a88d38fb67844a79bd",
-      "receiptSHA256": "2e09f4efbe30454f94e84f9828f15a773af1d3295e78061b9cf767e599191197",
-      "candidate": "frozen-ui-v3",
+      "qualification": "Support delivery of the two requested visual fixes on this unchanged reviewed candidate, with the retained performance limitations explicitly recorded. Do not describe this as a universal 100% timing pass or frame-perfect guarantee across physical devices.",
+      "uiSHA256": "6d003f54ebac41fdd91ac96269cddc83cff292d53f9e8eda61c07b8ed2303c84",
+      "receiptSHA256": "511575346b8e2d9a143528511d6328fe4b95271165c0b44cd6f66cf37e57f6a5",
+      "candidate": "frozen-ui-v7",
       "caseCount": 9,
-      "reportedStatus": "FIX; rare clock/state cadence/startup guards and sampled fallback preparation still exceed targets. This is not a universal optical defect verdict."
+      "reportedStatus": "FIX \u2014 not every normal/stress sample satisfies every strict timing guard",
+      "historicalEvidence": [
+        {
+          "workspaceRelativePath": "QA/playback/run-ui-v3/final-verdict.json",
+          "bytes": 43085,
+          "sha256": "cc1114c396f4ddfd21377dde317a83bd4a5605a4611c35b44b4822e603310379",
+          "scope": "Playback clocks, real input latency and recovery",
+          "effectiveStatus": "FINAL_CORRECTED_CANDIDATE_RUN_PENDING",
+          "preservedRelativePath": "evidence/QA/playback/run-ui-v3/final-verdict.json"
+        }
+      ],
+      "finalTimingSummary": {
+        "strictPassContexts": 5,
+        "totalFullContexts": 9,
+        "minimalControls": 4,
+        "eachMinimalControlExecutedOnce": true,
+        "allEightBTransportsPass": true,
+        "originalFullRunFailuresRetained": true,
+        "remainingWarnings": [
+          {
+            "case": "desktop-forced-A-fallback",
+            "detail": "First response 32.8 ms; moving A 5616.6 ms, nominal/actual source hold 166.7/180.9 ms; below target average rate. No acceleration jump. Reverse and both B directions PASS."
+          },
+          {
+            "case": "desktop-forced-B-bank",
+            "detail": "Native A moving 5011.3 ms; nominal/actual source/rAF gap 116.7/112.1 ms. Both B directions PASS."
+          },
+          {
+            "case": "mobile-A-stalled-F200",
+            "detail": "Intentional outage contract PASS, replay PASS; reverse nominal/actual gap 133.4/124.7 ms. Both B directions PASS."
+          }
+        ],
+        "coldLoading": {
+          "policy": "8 Mbps,100 ms RTT,cache disabled; no readiness-wait timestamp reset",
+          "gestureResponseMs": 39.79999999701977,
+          "inputToCameraFirstMovementMs": 9598.20000000298,
+          "inputToQuestionMs": 14439.29999999702,
+          "postOutroReadinessHoldMs": 8342.20000000298,
+          "movingMovieDurationMs": 4995.0,
+          "qualification": "PASS covers uninterrupted motion after prepared entry, not instant cold entry. About 9.60 s to camera and 14.44 s to question were actually observed; buffered hero/controls respond meanwhile."
+        }
+      }
     },
     {
       "id": "J04",
@@ -409,7 +455,7 @@
       "qualification": "Actual six V6 contexts/50 checks retained through 125 identical final functional dependencies; no fabricated V7 browser rerun. This is bounded scoped acceptance, not universal physical-device or deployment certification.",
       "uiSHA256": "6d003f54ebac41fdd91ac96269cddc83cff292d53f9e8eda61c07b8ed2303c84",
       "frozenReceiptSHA256": "511575346b8e2d9a143528511d6328fe4b95271165c0b44cd6f66cf37e57f6a5",
-      "reportedStatus": "SCOPED PASS — unchanged functional dependency rebind",
+      "reportedStatus": "SCOPED PASS \u2014 unchanged functional dependency rebind",
       "historicalEvidence": [
         {
           "workspaceRelativePath": "QA/controls-accessibility/final-v6/J09-final-v6-functional-verdict.json",
@@ -436,7 +482,7 @@
         "preservedSHA256": "7da12b2c31c07b35c009589b410a73d5aac1ece21956bf10f64242da92a7cade"
       },
       "qualification": "All nine bounded visual criteria, including actual final native and forced-A return closure. This is bounded scoped acceptance, not universal physical-device or deployment certification.",
-      "reportedStatus": "PASS — nine bounded visual criteria",
+      "reportedStatus": "PASS \u2014 nine bounded visual criteria",
       "historicalEvidence": [
         {
           "workspaceRelativePath": "QA/creative-continuity/J10-ui-v5-creative-verdict.json",
@@ -535,7 +581,7 @@
       "workspaceRelativePath": "A/candidate-v4-final/FROZEN-MASTER-MANIFEST.json",
       "bytes": 2092927,
       "sha256": "727aa9ab87530045e9c9b63962c3bfaafa54f23683762d939820443039712306",
-      "scope": "Historical raw V4 manifest; optical gate reopened for F37–47"
+      "scope": "Historical raw V4 manifest; optical gate reopened for F37\u201347"
     },
     {
       "workspaceRelativePath": "A/candidate-v4-final/ENCODING-RELEASE-MANIFEST.json",
@@ -560,6 +606,111 @@
       "bytes": 99909,
       "sha256": "fbce3129d7b36ef4e2ed5a5713797dd06da9593d5d834bc4e2aac30c1d27b51f",
       "scope": "Accepted B4 native source manifest; photographic B scope unchanged"
+    },
+    {
+      "workspaceRelativePath": "QA/PUBLICATION-RECEIPT.json",
+      "preservedRelativePath": "evidence/QA/PUBLICATION-RECEIPT.json",
+      "bytes": 5728,
+      "sha256": "bab3e2f047738f42eede986be75d9648926269d6f45973b35be8027ae70c5f6c",
+      "scope": "Actual final publication/live evidence with its stated limits"
+    },
+    {
+      "workspaceRelativePath": "QA/JUDGE-MATRIX.json",
+      "preservedRelativePath": "evidence/QA/JUDGE-MATRIX.json",
+      "bytes": 5803,
+      "sha256": "a825fb774349ed4e76f067112741804fae1ed014e88f010b8af468c97ddb07c1",
+      "scope": "Actual final publication/live evidence with its stated limits"
+    },
+    {
+      "workspaceRelativePath": "QA/live/vercel-asset-identity.json",
+      "preservedRelativePath": "evidence/QA/live/vercel-asset-identity.json",
+      "bytes": 9470,
+      "sha256": "f0929e72a894979f0ee63fd3b7e771ee136a292fc3c1f7d5e6660afddc8a66f4",
+      "scope": "Actual final publication/live evidence with its stated limits"
+    },
+    {
+      "workspaceRelativePath": "QA/live/site-asset-identity.json",
+      "preservedRelativePath": "evidence/QA/live/site-asset-identity.json",
+      "bytes": 9810,
+      "sha256": "92507c405d1b3bb7932ea031aebef6e212a800d1d3d40deddef43839d413d6c5",
+      "scope": "Actual final publication/live evidence with its stated limits"
+    },
+    {
+      "workspaceRelativePath": "QA/live/site-asset-identity-qualified.json",
+      "preservedRelativePath": "evidence/QA/live/site-asset-identity-qualified.json",
+      "bytes": 1002,
+      "sha256": "8bda0e9056817ceba4af59c0b2baef1850853ac66c5c56d5d1e8c76179361d8f",
+      "scope": "Actual final publication/live evidence with its stated limits"
+    },
+    {
+      "workspaceRelativePath": "QA/live/site-final-package.json",
+      "preservedRelativePath": "evidence/QA/live/site-final-package.json",
+      "bytes": 6001,
+      "sha256": "08fc28fdc0f2b516801b089a9c6d885f24b3fa8959346caf8c9f3578631c6d6e",
+      "scope": "Actual final publication/live evidence with its stated limits"
+    },
+    {
+      "workspaceRelativePath": "QA/live/site-exclusion-proof.json",
+      "preservedRelativePath": "evidence/QA/live/site-exclusion-proof.json",
+      "bytes": 973,
+      "sha256": "93f648003ad1e45fae67318347d9f240fadfc20bb9bfea635dc7451456817caa",
+      "scope": "Actual final publication/live evidence with its stated limits"
+    },
+    {
+      "workspaceRelativePath": "QA/live-v7-mobile/LIVE-mobile-final.json",
+      "preservedRelativePath": "evidence/QA/live-v7-mobile/LIVE-mobile-final.json",
+      "bytes": 2708,
+      "sha256": "00156a39ff7947fc124692477d76f7d524f64365c62392d32ca5989d4c19bdc4",
+      "scope": "Actual final publication/live evidence with its stated limits"
+    },
+    {
+      "workspaceRelativePath": "QA/live-v7-mobile/vercel-main/LIVE-mobile-verdict.json",
+      "preservedRelativePath": "evidence/QA/live-v7-mobile/vercel-main/LIVE-mobile-verdict.json",
+      "bytes": 6035,
+      "sha256": "7c2ba7fe00f3a6db17e00fb4ef811860c23cc49570270e6c4c6b889c2dff9102",
+      "scope": "Actual final publication/live evidence with its stated limits"
+    },
+    {
+      "workspaceRelativePath": "QA/live-v7-mobile/vercel-main/LIVE-mobile-deployment-verdict.json",
+      "preservedRelativePath": "evidence/QA/live-v7-mobile/vercel-main/LIVE-mobile-deployment-verdict.json",
+      "bytes": 6262,
+      "sha256": "ab4002295306e10eb28d2af4a2f6e3a44d74db561b718da061aeca5d598cec61",
+      "scope": "Actual final publication/live evidence with its stated limits"
+    },
+    {
+      "workspaceRelativePath": "QA/live-v7-mobile/review-site-v97-final/LIVE-mobile-verdict.json",
+      "preservedRelativePath": "evidence/QA/live-v7-mobile/review-site-v97-final/LIVE-mobile-verdict.json",
+      "bytes": 6200,
+      "sha256": "aa9941c1ef1941a10f7dd33ce67c5c4b7a3ccdf2f0a954830a461e4c6a4316b5",
+      "scope": "Actual final publication/live evidence with its stated limits"
+    },
+    {
+      "workspaceRelativePath": "QA/live-v7-mobile/review-site-v97-final/LIVE-mobile-deployment-verdict.json",
+      "preservedRelativePath": "evidence/QA/live-v7-mobile/review-site-v97-final/LIVE-mobile-deployment-verdict.json",
+      "bytes": 6681,
+      "sha256": "8d377ba52bcc771a0a512f6dc12b765d84de72c24d62715dc494f66c616b9795",
+      "scope": "Actual final publication/live evidence with its stated limits"
+    },
+    {
+      "workspaceRelativePath": "QA/desktop-layout/J06-live-publication-final.json",
+      "preservedRelativePath": "evidence/QA/desktop-layout/J06-live-publication-final.json",
+      "bytes": 3567,
+      "sha256": "50a7c0115bfd0ce1fdc128e939c09a449ae552bf27d4e373ce16500b1f8079f7",
+      "scope": "Actual final publication/live evidence with its stated limits"
+    },
+    {
+      "workspaceRelativePath": "QA/desktop-layout/live-vercel/J06-live-verdict.json",
+      "preservedRelativePath": "evidence/QA/desktop-layout/live-vercel/J06-live-verdict.json",
+      "bytes": 7399,
+      "sha256": "f847a33d1983c6e450fc6b3fc94d6f5d8692d853596f860759b50b832c6a49ab",
+      "scope": "Actual final publication/live evidence with its stated limits"
+    },
+    {
+      "workspaceRelativePath": "QA/desktop-layout/live-site-v97/J06-live-verdict.json",
+      "preservedRelativePath": "evidence/QA/desktop-layout/live-site-v97/J06-live-verdict.json",
+      "bytes": 7476,
+      "sha256": "ff75132646d0d77b6c71afc627d97c92b79f2ed9584864c2571824ce500e3711",
+      "scope": "Actual final publication/live evidence with its stated limits"
     }
   ],
   "reviewHistory": {
@@ -569,13 +720,14 @@
     "rawFailuresRetained": true,
     "faultContract": "Deliberate F200 outage is judged for no acceleration/reset/early reading, actual recovery and usable controls. Retain all original latency/dwell/duration measurements; normal contexts retain their thresholds.",
     "notCertified": [
-      "Universal perfection",
-      "Physical iPhone/Safari behavior",
-      "Final strict J03 timing acceptance",
-      "Combined ten-reviewer release acceptance",
-      "Publication/live validation"
+      "Universal100percentperfection",
+      "PhysicaliPhoneSafari",
+      "StrictglobalJ03timingacceptance",
+      "Combinedtenreviewerspassingallstrictperformancetests"
     ],
-    "finalUI7NineContextCollection": "Complete; canonical report/causal diagnosis pending. Preserve all original measurements and prior failures."
+    "finalUI7NineContextCollection": "Complete once; five of nine strict whole-context passes; final J03 verdict and four once-only causal controls sealed",
+    "fullNineContextMatricesIncludingFinal": 4,
+    "amendedMinimalControlsRunOnceEach": 4
   },
   "preservedBaseline": {
     "reviewBranchParent": "d8a93cc162c4d08a8c8f7ae58c267263a0c2fcd9",
@@ -604,33 +756,149 @@
     "mobileCopyBottomPx": 14,
     "desktopCopyBoundaryPercent": 51.7,
     "priorCorrectedFamilies": [
-      "9–60",
-      "113–126",
-      "143–147",
-      "165–170",
-      "206–214",
-      "261–299"
+      "9\u201360",
+      "113\u2013126",
+      "143\u2013147",
+      "165\u2013170",
+      "206\u2013214",
+      "261\u2013299"
     ],
-    "currentNarrowException": "Photo/matte/source-ridge continuity F37–47; controls36/48 and all12 adjacent pairs required."
+    "currentNarrowException": "Photo/matte/source-ridge continuity F37\u201347; controls36/48 and all12 adjacent pairs required."
   },
   "publicationSnapshots": {
-    "newPublicationPending": true,
-    "existingSiteVersion": 96,
-    "siteProjectId": "appgprj_6ae2409926cc819180f1453af398551d",
-    "siteAudience": "public",
-    "siteEnglish": "https://eva-content-review.jdlagop.chatgpt.site/en",
-    "siteSpanish": "https://eva-content-review.jdlagop.chatgpt.site/es",
-    "vercelProjectName": "eva-rebranded",
-    "vercelEnglish": "https://eva-rebranded.vercel.app/en",
-    "vercelSpanish": "https://eva-rebranded.vercel.app/es",
-    "githubMainRecorded": "475e1b25225206950d866b9fe38bccb42eb4abd7",
-    "siteSourceFetchedUTC": "2026-12-04T20:18Z",
-    "siteSourceRecorded": "9395d3c37a388d488e606bd35dc362667225b82a",
-    "localGitHeadAtPreparation": "d8a93cc162c4d08a8c8f7ae58c267263a0c2fcd9",
-    "localOriginMainTrackingRefExists": false,
-    "nodeVersionRequired": "24.x",
-    "recordedVercelProjectDefault": "26.x",
-    "rule": "Fresh-read both remote heads, reconcile any new work, preserve both histories and reviewed tree, push exact source before saving/deploying matching output. Record deployed UI commit separately from later docs-only commits. No customer-domain/DNS/real-flow cutover."
+    "current": {
+      "observedUTC": "2026-12-04T22:11:55.690967+00:00",
+      "reviewedSourceCommitC1": "8ee54ff2e7390e8e662ac86b73b7395df643e00e",
+      "deployedSourceCommitC2": "6aaee8b1c83fe2f4c7249c3d1e76db293a4eec65",
+      "githubMainAtUIRelease": "6aaee8b1c83fe2f4c7249c3d1e76db293a4eec65",
+      "sitesMainAtUIRelease": "6aaee8b1c83fe2f4c7249c3d1e76db293a4eec65",
+      "vercel": {
+        "status": "READY",
+        "deploymentId": "dpl_DGLaKzmtVQhySFeFjFCDJ3oGi1X3",
+        "english": "https://eva-rebranded.vercel.app/en",
+        "spanish": "https://eva-rebranded.vercel.app/es",
+        "liveAssetWorkerHashes": 21,
+        "byteIdentity": "PASS",
+        "httpRoutesAndRange": "PASS",
+        "phoneENES": "PASS28/28 declared checks",
+        "desktopENES": "PASS44/44 declared checks"
+      },
+      "sites": {
+        "status": "succeeded",
+        "projectId": "appgprj_6ae2409926cc819180f1453af398551d",
+        "sourceCommit": "6aaee8b1c83fe2f4c7249c3d1e76db293a4eec65",
+        "failedVersion97": "appgprj_6ae2409926cc819180f1453af398551d~appgver_84507d98d3b08191aeac9d24e0fd8346",
+        "failedDeployment97": "appgdep_6b1337e77eb081919098ee0be0e3e10a",
+        "earlierPackagingFailures": [
+          "Complete archive exceeded256MiB input",
+          "Remote build97 exceeded256MiB input",
+          "First trimmed local archive exceeded256MiB expanded size"
+        ],
+        "finalPackage": "QA/live/site-final-package.json",
+        "version": 97,
+        "versionId": "appgprj_6ae2409926cc819180f1453af398551d~appgver_84507d98d3b08191aeac9d24e0fd8346",
+        "deploymentId": "appgdep_6b1339e1b7c881918b709eb725394225",
+        "english": "https://eva-content-review.jdlagop.chatgpt.site/en",
+        "spanish": "https://eva-content-review.jdlagop.chatgpt.site/es",
+        "publishedUTC": "2026-12-04T22:08:52.603815+00:00",
+        "liveAssetWorkerIdentity": "PASS21/21",
+        "phoneENES": "PASS28/28",
+        "desktopENES": "PASS44/44",
+        "versionQualification": "Save deduplicated unchanged source C2 and reused version97 with the corrected archive. A new successful deployment replaces the earlier failed attempt. No version98 was created.",
+        "rangeQualification": "Static host returns HTTP200 full correct movie for Range rather than206partial; original optional strict Range failure retained, actual playback/controls pass."
+      },
+      "siteOnlyPackage": {
+        "bytes": 255826603,
+        "expandedFileBytes": 264680554,
+        "expandedTarBytes": 265431040,
+        "sha256": "497843fd81a3a9c41036eae3cc4284b8b56f74cf55223430e584cf25b3dd091f",
+        "fileCount": 933,
+        "excludedOnlyUnreferencedOldExperiments": [
+          "dist/client/art/runner-scroll/approach-paced-60-desktop.mp4",
+          "dist/client/art/runner-scroll/approach-paced-60-mobile.mp4",
+          "dist/client/art/runner-scroll/approach-reframed-60-desktop.mp4",
+          "dist/client/art/runner-scroll/approach-reframed-reverse-60-desktop.mp4",
+          "dist/client/art/runner-scroll/light-reframed-60-desktop.mp4",
+          "dist/client/art/runner-scroll/light-reframed-reverse-60-desktop.mp4",
+          "dist/client/art/tasso-home-video/process-1x-v1.mp4",
+          "dist/client/art/tasso-home-video/process-black-v1.mp4"
+        ],
+        "allHistoricalArchiveDownloadsIncluded": true,
+        "sourceAndCurrentApplicationUnchanged": true
+      },
+      "liveENESValidation": {
+        "phoneChecksPassed": 56,
+        "phoneChecksTotal": 56,
+        "desktopChecksPassed": 88,
+        "desktopChecksTotal": 88,
+        "languages": [
+          "en",
+          "es"
+        ],
+        "hosts": [
+          "Vercelmain",
+          "ExistingpublicreviewSite"
+        ],
+        "pageErrors": 0,
+        "desktopQuestionEvidenceReturnPNGIdentityAcrossHosts": true,
+        "physicalDeviceCertified": false
+      },
+      "laterDocumentationOnlyCommit": "Git HEAD after this receipt is committed records the follow-up. Deployed UI commit remains C2; do not self-embed the containing documentation commit SHA.",
+      "customerDomainDNSRealFlowCutover": false,
+      "authoritativeReceipt": "evidence/QA/PUBLICATION-RECEIPT.json"
+    },
+    "historicalBeforeFinal": {
+      "newPublicationPending": true,
+      "existingSiteVersion": 96,
+      "siteProjectId": "appgprj_6ae2409926cc819180f1453af398551d",
+      "siteAudience": "public",
+      "siteEnglish": "https://eva-content-review.jdlagop.chatgpt.site/en",
+      "siteSpanish": "https://eva-content-review.jdlagop.chatgpt.site/es",
+      "vercelProjectName": "eva-rebranded",
+      "vercelEnglish": "https://eva-rebranded.vercel.app/en",
+      "vercelSpanish": "https://eva-rebranded.vercel.app/es",
+      "githubMainRecorded": "6aaee8b1c83fe2f4c7249c3d1e76db293a4eec65",
+      "siteSourceFetchedUTC": "2026-12-04T20:18Z",
+      "siteSourceRecorded": "6aaee8b1c83fe2f4c7249c3d1e76db293a4eec65",
+      "localGitHeadAtPreparation": "d8a93cc162c4d08a8c8f7ae58c267263a0c2fcd9",
+      "localOriginMainTrackingRefExists": false,
+      "nodeVersionRequired": "24.x",
+      "recordedVercelProjectDefault": "26.x",
+      "rule": "Fresh-read both remote heads, reconcile any new work, preserve both histories and reviewed tree, push exact source before saving/deploying matching output. Record deployed UI commit separately from later docs-only commits. No customer-domain/DNS/real-flow cutover.",
+      "historicalBeforeQualifiedDelivery": {
+        "newPublicationPending": true,
+        "existingSiteVersion": 96,
+        "siteProjectId": "appgprj_6ae2409926cc819180f1453af398551d",
+        "siteAudience": "public",
+        "siteEnglish": "https://eva-content-review.jdlagop.chatgpt.site/en",
+        "siteSpanish": "https://eva-content-review.jdlagop.chatgpt.site/es",
+        "vercelProjectName": "eva-rebranded",
+        "vercelEnglish": "https://eva-rebranded.vercel.app/en",
+        "vercelSpanish": "https://eva-rebranded.vercel.app/es",
+        "githubMainRecorded": "475e1b25225206950d866b9fe38bccb42eb4abd7",
+        "siteSourceFetchedUTC": "2026-12-04T20:18Z",
+        "siteSourceRecorded": "9395d3c37a388d488e606bd35dc362667225b82a",
+        "localGitHeadAtPreparation": "d8a93cc162c4d08a8c8f7ae58c267263a0c2fcd9",
+        "localOriginMainTrackingRefExists": false,
+        "nodeVersionRequired": "24.x",
+        "recordedVercelProjectDefault": "26.x",
+        "rule": "Fresh-read both remote heads, reconcile any new work, preserve both histories and reviewed tree, push exact source before saving/deploying matching output. Record deployed UI commit separately from later docs-only commits. No customer-domain/DNS/real-flow cutover."
+      },
+      "reviewedSourceCommit": "8ee54ff2e7390e8e662ac86b73b7395df643e00e",
+      "deployedSourceCommit": "6aaee8b1c83fe2f4c7249c3d1e76db293a4eec65",
+      "vercelDeploymentId": "dpl_DGLaKzmtVQhySFeFjFCDJ3oGi1X3",
+      "vercelStatus": "READY",
+      "siteVersion": 97,
+      "siteVersionId": "appgprj_6ae2409926cc819180f1453af398551d~appgver_84507d98d3b08191aeac9d24e0fd8346",
+      "siteDeploymentId": "appgdep_6b1337e77eb081919098ee0be0e3e10a",
+      "siteStatus": "VERSION97_FAILED_2026-12-04T22:01:47Z_VERSION98_PACKAGE_PENDING",
+      "liveValidationPending": true,
+      "observationRelativePath": "evidence/publication-observation-qualified.json",
+      "nextSiteVersion": 98,
+      "nextSiteVersionId": null,
+      "nextSiteDeploymentId": null,
+      "qualification": "Vercel is READY. Site 97 failed; do not infer version 98 saved/deployed until root records actual IDs."
+    }
   },
   "pendingFinalArtifacts": {
     "ridgeRepairPacket": {
@@ -687,24 +955,66 @@
       "sha256": "aaaae26e73f9e0d60f538a61f6cc5c51dc89f1926b66569f5d3000519e413260",
       "scope": "Actual final native/forced-A return closure"
     },
-    "finalNineContextTiming": null,
-    "combinedTenJudgeMatrix": null,
-    "reviewedSourceCommit": null,
-    "pushedSiteSourceCommit": null,
-    "siteSavedVersionId": null,
-    "siteDeploymentId": null,
-    "vercelDeploymentId": null,
-    "liveENESValidation": null,
-    "laterDocumentationOnlyCommit": null,
+    "finalNineContextTiming": {
+      "workspaceRelativePath": "QA/playback/final-j03-verdict.json",
+      "bytes": 5847,
+      "sha256": "9e61f9395a6886f7f2abd38f59cd5fc50f2c37da2a62eb6fa9ef7ef3cd6648aa",
+      "scope": "Sealed final J03 qualified result, original strict failures or separately declared once-only control; no universal timing pass",
+      "preservedRelativePath": "evidence/QA/playback/final-j03-verdict.json",
+      "preservedEncoding": "identity",
+      "preservedSHA256": "9e61f9395a6886f7f2abd38f59cd5fc50f2c37da2a62eb6fa9ef7ef3cd6648aa"
+    },
+    "combinedTenJudgeMatrix": {
+      "workspaceRelativePath": "QA/JUDGE-MATRIX.json",
+      "preservedRelativePath": "evidence/QA/JUDGE-MATRIX.json",
+      "bytes": 5803,
+      "sha256": "a825fb774349ed4e76f067112741804fae1ed014e88f010b8af468c97ddb07c1",
+      "scope": "Actual final publication/live evidence with its stated limits"
+    },
+    "reviewedSourceCommit": "8ee54ff2e7390e8e662ac86b73b7395df643e00e",
+    "pushedSiteSourceCommit": "6aaee8b1c83fe2f4c7249c3d1e76db293a4eec65",
+    "siteSavedVersionId": "appgprj_6ae2409926cc819180f1453af398551d~appgver_84507d98d3b08191aeac9d24e0fd8346",
+    "siteDeploymentId": "appgdep_6b1339e1b7c881918b709eb725394225",
+    "vercelDeploymentId": "dpl_DGLaKzmtVQhySFeFjFCDJ3oGi1X3",
+    "liveENESValidation": {
+      "phoneChecksPassed": 56,
+      "phoneChecksTotal": 56,
+      "desktopChecksPassed": 88,
+      "desktopChecksTotal": 88,
+      "languages": [
+        "en",
+        "es"
+      ],
+      "hosts": [
+        "Vercelmain",
+        "ExistingpublicreviewSite"
+      ],
+      "pageErrors": 0,
+      "desktopQuestionEvidenceReturnPNGIdentityAcrossHosts": true,
+      "physicalDeviceCertified": false
+    },
+    "laterDocumentationOnlyCommit": "Git HEAD after this receipt is committed records the follow-up. Deployed UI commit remains C2; do not self-embed the containing documentation commit SHA.",
     "ridgeOwnershipAddendum": {
       "workspaceRelativePath": "A/shoe-ridge-authority-repair-v1/recorded-source-ownership-addendum-v1.json",
       "bytes": 10935,
       "sha256": "8f4b4c3803f3be302521b6e3d7a8b70134885a7a8bfd8712c88784306da0a9fa",
       "scope": "Approved sparse recorded-ridge raw correction and canonical ownership; not merged/native/browser approval",
       "preservedRelativePath": "evidence/A/shoe-ridge-authority-repair-v1/recorded-source-ownership-addendum-v1.json"
-    }
+    },
+    "siteTerminalBuildReceipt": {
+      "workspaceRelativePath": "QA/PUBLICATION-RECEIPT.json",
+      "preservedRelativePath": "evidence/QA/PUBLICATION-RECEIPT.json",
+      "bytes": 5728,
+      "sha256": "bab3e2f047738f42eede986be75d9648926269d6f45973b35be8027ae70c5f6c",
+      "scope": "Actual final publication/live evidence with its stated limits"
+    },
+    "failedSite97VersionId": "appgprj_6ae2409926cc819180f1453af398551d~appgver_84507d98d3b08191aeac9d24e0fd8346",
+    "failedSite97DeploymentId": "appgdep_6b1337e77eb081919098ee0be0e3e10a",
+    "nextSiteVersion": null,
+    "finalSiteVersion": 97,
+    "allPublicationStepsComplete": true
   },
-  "updatedUTC": "2026-12-04T21:53:21.401507+00:00",
+  "updatedUTC": "2026-12-04T22:11:55.690967+00:00",
   "sourceRebuild": {
     "status": "MERGED_RAW_V5_AND_NATIVE_DELIVERY_COMPLETED_SCOPED_SOURCE_REVIEWS_PASS",
     "rawDeltaFrames": [
@@ -737,14 +1047,27 @@
   },
   "qaToolSnapshot": {
     "manifestRelativePath": "tools-snapshot/SNAPSHOT_MANIFEST.json",
-    "sha256": "30c2a334d4798e7b9fec19a3ac425c87ad5b20a86fc1361f131fd9376dd651de",
-    "files": 24,
-    "sourceBytes": 171150,
+    "sha256": "708e3c13d2baec5c290a3a7eae71d652b126cb776da4ce49c75574b62a8fc377",
+    "files": 28,
+    "sourceBytes": 196449,
     "sourceBytesPreserved": true,
     "syntaxChecksOnly": true,
     "portabilityRun": false,
     "browserRunsByDocumentationTask": 0,
-    "qualification": "Current exact source snapshots include prepared final timing changes, not all source revisions are proven as-executed by old receipts. Absolute Cloud paths need adaptation in a separate working copy; see tools-snapshot/README.md."
+    "qualification": "Final exact source snapshots; probe and minimal installer explicitly match the final control preflight hashes. Other execution claims require their actual receipts. Copy task used syntax/byte checks only and launched no browser. Absolute paths need adaptation in a separate working copy.",
+    "executionBindings": {
+      "minimalProbe": {
+        "path": "QA/playback/probe.cjs",
+        "receipt": "QA/playback/run-ui-v7-minimal/final-control-comparison.json",
+        "expectedSHA256": "436f55d88d726e35e7131c2f8d027babcc26db686015b68310fd7d7992f3b7d9",
+        "snapshotMatches": true
+      },
+      "minimalInstall": {
+        "path": "QA/playback/minimal-install.cjs",
+        "expectedSHA256": "1f00fda86d34d662f95fd72ea2c50207f3491c07319b7c1ffec02378dacb76cb",
+        "snapshotMatches": true
+      }
+    }
   },
   "preservedEvidenceSnapshot": {
     "files": 14,
@@ -822,5 +1145,81 @@
       "sha256": "f0da51354a8548605550a6609be6c81b4250911c0d18afa23367ebcacb4637c8",
       "bytes": 19710
     }
-  ]
+  ],
+  "qualifiedTimingEvidence": [
+    {
+      "workspaceRelativePath": "QA/playback/final-j03-verdict.json",
+      "bytes": 5847,
+      "sha256": "9e61f9395a6886f7f2abd38f59cd5fc50f2c37da2a62eb6fa9ef7ef3cd6648aa",
+      "scope": "Sealed final J03 qualified result, original strict failures or separately declared once-only control; no universal timing pass",
+      "preservedRelativePath": "evidence/QA/playback/final-j03-verdict.json",
+      "preservedEncoding": "identity",
+      "preservedSHA256": "9e61f9395a6886f7f2abd38f59cd5fc50f2c37da2a62eb6fa9ef7ef3cd6648aa"
+    },
+    {
+      "workspaceRelativePath": "QA/playback/final-j03-verdict.md",
+      "bytes": 3179,
+      "sha256": "e15c73a57457dc07d419fe46d1f0b85f7ce83ce857ba66bd5b49bae8edab1616",
+      "scope": "Sealed final J03 qualified result, original strict failures or separately declared once-only control; no universal timing pass",
+      "preservedRelativePath": "evidence/QA/playback/final-j03-verdict.md",
+      "preservedEncoding": "identity",
+      "preservedSHA256": "e15c73a57457dc07d419fe46d1f0b85f7ce83ce857ba66bd5b49bae8edab1616"
+    },
+    {
+      "workspaceRelativePath": "QA/playback/run-ui-v7/nine-context-report.json",
+      "bytes": 30465,
+      "sha256": "1705bad9814c1c8dfcc5a559b526c277ac9e858d3b4deb913285451a0946f344",
+      "scope": "Sealed final J03 qualified result, original strict failures or separately declared once-only control; no universal timing pass",
+      "preservedRelativePath": "evidence/QA/playback/run-ui-v7/nine-context-report.json",
+      "preservedEncoding": "identity",
+      "preservedSHA256": "1705bad9814c1c8dfcc5a559b526c277ac9e858d3b4deb913285451a0946f344"
+    },
+    {
+      "workspaceRelativePath": "QA/playback/run-ui-v7/failure-correlations.json",
+      "bytes": 102494,
+      "sha256": "904dd32c180b911acd946d4ccf5a724ec50ec29b09fbae4dcab5e9a87a8ffc1f",
+      "scope": "Sealed final J03 qualified result, original strict failures or separately declared once-only control; no universal timing pass",
+      "preservedRelativePath": "evidence/QA/playback/run-ui-v7/failure-correlations.json",
+      "preservedEncoding": "identity",
+      "preservedSHA256": "904dd32c180b911acd946d4ccf5a724ec50ec29b09fbae4dcab5e9a87a8ffc1f"
+    },
+    {
+      "workspaceRelativePath": "QA/playback/run-ui-v7/actual-clock-diagnostics.json",
+      "bytes": 1453,
+      "sha256": "a680688db3be663fc7910edc22c7498f936c89ecd5fc175b1a96e3199b6b10f6",
+      "scope": "Sealed final J03 qualified result, original strict failures or separately declared once-only control; no universal timing pass",
+      "preservedRelativePath": "evidence/QA/playback/run-ui-v7/actual-clock-diagnostics.json",
+      "preservedEncoding": "identity",
+      "preservedSHA256": "a680688db3be663fc7910edc22c7498f936c89ecd5fc175b1a96e3199b6b10f6"
+    },
+    {
+      "workspaceRelativePath": "QA/playback/run-ui-v7-minimal/final-control-comparison.json",
+      "bytes": 46660,
+      "sha256": "a4869b1da74d24e3cb5b447167917d63b334a9b2db06683e1ca648f6b67f0767",
+      "scope": "Sealed final J03 qualified result, original strict failures or separately declared once-only control; no universal timing pass",
+      "preservedRelativePath": "evidence/QA/playback/run-ui-v7-minimal/final-control-comparison.json",
+      "preservedEncoding": "identity",
+      "preservedSHA256": "a4869b1da74d24e3cb5b447167917d63b334a9b2db06683e1ca648f6b67f0767"
+    },
+    {
+      "workspaceRelativePath": "QA/playback/run-ui-v7-minimal/final-control-comparison.md",
+      "bytes": 3190,
+      "sha256": "6151ccf4b2ab3edbf4214e3f26dee66595e2103490bc60140c309ff7929bc30d",
+      "scope": "Sealed final J03 qualified result, original strict failures or separately declared once-only control; no universal timing pass",
+      "preservedRelativePath": "evidence/QA/playback/run-ui-v7-minimal/final-control-comparison.md",
+      "preservedEncoding": "identity",
+      "preservedSHA256": "6151ccf4b2ab3edbf4214e3f26dee66595e2103490bc60140c309ff7929bc30d"
+    },
+    {
+      "workspaceRelativePath": "QA/playback/minimal-control-amendment.json",
+      "bytes": 1254,
+      "sha256": "fa42148aa40d6123ba583dff9d201482f4bdcec7a6e831f224cc245a89e5872b",
+      "scope": "Sealed final J03 qualified result, original strict failures or separately declared once-only control; no universal timing pass",
+      "preservedRelativePath": "evidence/QA/playback/minimal-control-amendment.json",
+      "preservedEncoding": "identity",
+      "preservedSHA256": "fa42148aa40d6123ba583dff9d201482f4bdcec7a6e831f224cc245a89e5872b"
+    }
+  ],
+  "allTenIndependentReviewsComplete": true,
+  "requestedFixDeliverySupported": true
 }

@@ -1,0 +1,3226 @@
+[
+  {
+    "case": "desktop-forced-A-fallback",
+    "A": [
+      {
+        "event": "forward-gesture-intent",
+        "checks": {
+          "completed": true,
+          "gestureToFirstResponse": false,
+          "AFullMovingDuration": true,
+          "sourceIndexDwell": true,
+          "noBacktracking": true,
+          "noElapsedTimeFrameJump": false,
+          "cameraRate": true,
+          "noEarlyWordsOrInk": true,
+          "noF200Reading": true,
+          "noNativeStarvation": true,
+          "rAFP95": true,
+          "rAFMaxGap": true,
+          "finalNative299Hold": true
+        },
+        "actualInput": {
+          "t": 3267.7999999970198,
+          "event": "wheel",
+          "deltaY": 32
+        },
+        "gestureToFirstVisibleResponseMs": 139.39999999850988,
+        "gestureToCameraFirstMovementMs": 1129.1000000014901,
+        "cameraFirstToEndpointMs": 4964.39999999851,
+        "jumps": [
+          {
+            "from": 66,
+            "to": 71,
+            "dt": 9.0,
+            "allowance": 4
+          }
+        ],
+        "holds": [],
+        "nativePresentation": {
+          "role": "a",
+          "samples": 0,
+          "counterSamples": 0,
+          "presentedFrameDelta": null,
+          "qualityDelta": null,
+          "callbackGapsOver100ms": [],
+          "qualification": "rVFC counts submitted compositor frames,not physicalpanel pixels. B source148at1.2x gives72sourcefps on typically60Hz display;fewer148compositor frames alone is not corruption. Counters do not erase strict guard failures."
+        },
+        "responseSamples": [
+          {
+            "t": 3249.2,
+            "sampleNow": 3251.1999999955297,
+            "snapshotCostMs": 0.6000000014901161,
+            "heroForeground": "1",
+            "signals": [
+              "1",
+              "1",
+              "1"
+            ],
+            "cameraFrame": 0,
+            "phase": "hero",
+            "cut": "original"
+          },
+          {
+            "t": 3265.9,
+            "sampleNow": 3270.6999999955297,
+            "snapshotCostMs": 0.30000000447034836,
+            "heroForeground": "1",
+            "signals": [
+              "1",
+              "1",
+              "1"
+            ],
+            "cameraFrame": 0,
+            "phase": "hero",
+            "cut": "original"
+          },
+          {
+            "t": 3282.6,
+            "sampleNow": 3308.5,
+            "snapshotCostMs": 25.600000001490116,
+            "heroForeground": "0.9999680349296324",
+            "signals": [
+              "1",
+              "1",
+              "1"
+            ],
+            "cameraFrame": 0,
+            "phase": "hero",
+            "cut": "original"
+          },
+          {
+            "t": 3399.3,
+            "sampleNow": 3407.1999999955297,
+            "snapshotCostMs": 1.5,
+            "heroForeground": "0.9822587635710861",
+            "signals": [
+              "1",
+              "1",
+              "1"
+            ],
+            "cameraFrame": 0,
+            "phase": "hero",
+            "cut": "original"
+          },
+          {
+            "t": 3415.9,
+            "sampleNow": 3422.5,
+            "snapshotCostMs": 0.6999999955296516,
+            "heroForeground": "0.9280610941914545",
+            "signals": [
+              "1",
+              "1",
+              "1"
+            ],
+            "cameraFrame": 0,
+            "phase": "hero",
+            "cut": "original"
+          },
+          {
+            "t": 3432.6,
+            "sampleNow": 3433.6999999955297,
+            "snapshotCostMs": 0.6000000014901161,
+            "heroForeground": "0.9136706359043387",
+            "signals": [
+              "1",
+              "1",
+              "1"
+            ],
+            "cameraFrame": 0,
+            "phase": "hero",
+            "cut": "original"
+          },
+          {
+            "t": 3449.2,
+            "sampleNow": 3452.5,
+            "snapshotCostMs": 0.7999999970197678,
+            "heroForeground": "0.9017274366482934",
+            "signals": [
+              "1",
+              "1",
+              "1"
+            ],
+            "cameraFrame": 0,
+            "phase": "hero",
+            "cut": "original"
+          },
+          {
+            "t": 3465.9,
+            "sampleNow": 3468.1999999955297,
+            "snapshotCostMs": 0.7000000029802322,
+            "heroForeground": "0.8800458272010584",
+            "signals": [
+              "1",
+              "1",
+              "1"
+            ],
+            "cameraFrame": 0,
+            "phase": "hero",
+            "cut": "original"
+          },
+          {
+            "t": 3482.6,
+            "sampleNow": 3484.2999999970198,
+            "snapshotCostMs": 0.7000000029802322,
+            "heroForeground": "0.860986139741065",
+            "signals": [
+              "1",
+              "1",
+              "1"
+            ],
+            "cameraFrame": 0,
+            "phase": "hero",
+            "cut": "original"
+          },
+          {
+            "t": 3499.3,
+            "sampleNow": 3501.10000000149,
+            "snapshotCostMs": 0.8999999985098839,
+            "heroForeground": "0.8402083775513378",
+            "signals": [
+              "1",
+              "1",
+              "1"
+            ],
+            "cameraFrame": 0,
+            "phase": "hero",
+            "cut": "original"
+          },
+          {
+            "t": 3515.9,
+            "sampleNow": 3517.60000000149,
+            "snapshotCostMs": 0.6999999955296516,
+            "heroForeground": "0.8172744836615587",
+            "signals": [
+              "1",
+              "1",
+              "0.999232"
+            ],
+            "cameraFrame": 0,
+            "phase": "hero",
+            "cut": "original"
+          }
+        ],
+        "responseLongTasks": [
+          {
+            "t": 3285.89999999851,
+            "duration": 110
+          }
+        ],
+        "counterWindowNotes": []
+      }
+    ],
+    "B": [
+      {
+        "direction": "forward",
+        "checks": {
+          "clickIncludesAllReadinessHold": true,
+          "startup": true,
+          "clickToEndpointDuration": true,
+          "rAFP95": true,
+          "rAFMaxGap": true,
+          "interiorDwell": false,
+          "fullHD": true,
+          "movingSourceNotStill": true,
+          "expectedForcedSource": true,
+          "nativeOrPhotographedProgressionRate": true
+        },
+        "click": 9447.5,
+        "complete": 11560.5,
+        "clickToChangedRafMs": 68.10000000000036,
+        "clickToChangedSampleMs": 69.39999999850988,
+        "clickToChangedMutationMs": 57.100000001490116,
+        "maxInteriorDwellMs": 106.20000000298023,
+        "nativePresentation": {
+          "role": "forward",
+          "samples": 76,
+          "counterSamples": 76,
+          "presentedFrameDelta": 118,
+          "qualityDelta": {
+            "totalVideoFrames": 140,
+            "droppedVideoFrames": 64,
+            "corruptedVideoFrames": 0
+          },
+          "callbackGapsOver100ms": [
+            {
+              "fromSource": 10,
+              "toSource": 16,
+              "callbackGapMs": 105.79999999701977,
+              "nominalCallbackGapMs": 100.0,
+              "presentedFrameDelta": 3,
+              "droppedFrameDelta": 4,
+              "callbackLateAgainstExpectedMs": -6.500000001489752,
+              "classification": "Multiple compositor submissions occurred between retained callbacks;callback delivery/state timing is not proof of a frozen native picture."
+            }
+          ],
+          "qualification": "rVFC counts submitted compositor frames,not physicalpanel pixels. B source148at1.2x gives72sourcefps on typically60Hz display;fewer148compositor frames alone is not corruption. Counters do not erase strict guard failures."
+        },
+        "groupsOver100": [
+          {
+            "value": 8,
+            "start": 9582.3,
+            "startNow": 9586.79999999702,
+            "last": 9582.3,
+            "lastNow": 9586.79999999702,
+            "samples": 1,
+            "sources": [
+              "video"
+            ],
+            "end": 9682.3,
+            "endNow": 9693,
+            "closedByObservedChange": true,
+            "dwellMs": 100.0,
+            "sampleDwellMs": 106.20000000298023
+          }
+        ],
+        "longTasks": [
+          {
+            "t": 9586.39999999851,
+            "duration": 105
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "case": "desktop-forced-B-bank",
+    "A": [
+      {
+        "event": "forward-gesture-intent",
+        "checks": {
+          "completed": true,
+          "gestureToFirstResponse": true,
+          "AFullMovingDuration": true,
+          "sourceIndexDwell": false,
+          "noBacktracking": true,
+          "noElapsedTimeFrameJump": true,
+          "cameraRate": true,
+          "noEarlyWordsOrInk": true,
+          "noF200Reading": true,
+          "noNativeStarvation": true,
+          "rAFP95": true,
+          "rAFMaxGap": false,
+          "finalNative299Hold": true
+        },
+        "actualInput": {
+          "t": 3621.60000000149,
+          "event": "wheel",
+          "deltaY": 32
+        },
+        "gestureToFirstVisibleResponseMs": 39.899999998509884,
+        "gestureToCameraFirstMovementMs": 1060.7000000029802,
+        "cameraFirstToEndpointMs": 5033.89999999851,
+        "jumps": [],
+        "holds": [
+          {
+            "value": 264,
+            "start": 9030.5,
+            "startNow": 9046,
+            "last": 9030.5,
+            "lastNow": 9046,
+            "samples": 1,
+            "sources": [
+              "video"
+            ],
+            "end": 9130.6,
+            "endNow": 9140.70000000298,
+            "closedByObservedChange": true,
+            "dwellMs": 100.10000000000036,
+            "sampleDwellMs": 94.70000000298023
+          }
+        ],
+        "nativePresentation": {
+          "role": "a",
+          "samples": 250,
+          "counterSamples": 250,
+          "presentedFrameDelta": 296,
+          "qualityDelta": {
+            "totalVideoFrames": 294,
+            "droppedVideoFrames": 17,
+            "corruptedVideoFrames": 0
+          },
+          "callbackGapsOver100ms": [
+            {
+              "fromSource": 264,
+              "toSource": 270,
+              "callbackGapMs": 94.60000000149012,
+              "nominalCallbackGapMs": 100.10000000000036,
+              "presentedFrameDelta": 6,
+              "droppedFrameDelta": 3,
+              "callbackLateAgainstExpectedMs": -6.700000000000728,
+              "classification": "Multiple compositor submissions occurred between retained callbacks;callback delivery/state timing is not proof of a frozen native picture."
+            }
+          ],
+          "qualification": "rVFC counts submitted compositor frames,not physicalpanel pixels. B source148at1.2x gives72sourcefps on typically60Hz display;fewer148compositor frames alone is not corruption. Counters do not erase strict guard failures."
+        },
+        "counterWindowNotes": [
+          {
+            "frame": 264,
+            "longTasks": [
+              {
+                "t": 9043.89999999851,
+                "duration": 94
+              }
+            ],
+            "callbacks": [
+              {
+                "t": 8997.2,
+                "callbackNow": 9008.70000000298,
+                "role": "a",
+                "frame": 261,
+                "mediaTime": 4.35,
+                "presentedFrames": 260,
+                "expectedDisplayTime": 8997.2,
+                "processingDuration": 0.0691,
+                "videoQuality": {
+                  "totalVideoFrames": 268,
+                  "droppedVideoFrames": 11,
+                  "corruptedVideoFrames": 0,
+                  "creationTime": 9008.70000000298
+                }
+              },
+              {
+                "t": 9013.9,
+                "callbackNow": 9031.70000000298,
+                "role": "a",
+                "frame": 262,
+                "mediaTime": 4.366667,
+                "presentedFrames": 261,
+                "expectedDisplayTime": 9013.9,
+                "processingDuration": 0.0666,
+                "videoQuality": {
+                  "totalVideoFrames": 269,
+                  "droppedVideoFrames": 12,
+                  "corruptedVideoFrames": 0,
+                  "creationTime": 9031.70000000298
+                }
+              },
+              {
+                "t": 9030.5,
+                "callbackNow": 9045.89999999851,
+                "role": "a",
+                "frame": 264,
+                "mediaTime": 4.4,
+                "presentedFrames": 263,
+                "expectedDisplayTime": 9047.2,
+                "processingDuration": 0.0692,
+                "videoQuality": {
+                  "totalVideoFrames": 270,
+                  "droppedVideoFrames": 12,
+                  "corruptedVideoFrames": 0,
+                  "creationTime": 9045.89999999851
+                }
+              },
+              {
+                "t": 9130.6,
+                "callbackNow": 9140.5,
+                "role": "a",
+                "frame": 270,
+                "mediaTime": 4.5,
+                "presentedFrames": 269,
+                "expectedDisplayTime": 9147.2,
+                "processingDuration": 0.0723,
+                "videoQuality": {
+                  "totalVideoFrames": 276,
+                  "droppedVideoFrames": 15,
+                  "corruptedVideoFrames": 0,
+                  "creationTime": 9140.5
+                }
+              },
+              {
+                "t": 9163.8,
+                "callbackNow": 9170.70000000298,
+                "role": "a",
+                "frame": 271,
+                "mediaTime": 4.516667,
+                "presentedFrames": 270,
+                "expectedDisplayTime": 9163.9,
+                "processingDuration": 0.0595,
+                "videoQuality": {
+                  "totalVideoFrames": 278,
+                  "droppedVideoFrames": 15,
+                  "corruptedVideoFrames": 0,
+                  "creationTime": 9170.70000000298
+                }
+              }
+            ],
+            "snapshots": [
+              {
+                "t": 8997.2,
+                "now": 9008.79999999702,
+                "cost": 0.10000000149011612,
+                "frame": 261,
+                "focus": {
+                  "hidden": true,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "9"
+                }
+              },
+              {
+                "t": 9013.9,
+                "now": 9032,
+                "cost": 0,
+                "frame": 262,
+                "focus": {
+                  "hidden": true,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "9"
+                }
+              },
+              {
+                "t": 9030.5,
+                "now": 9046,
+                "cost": 0.20000000298023224,
+                "frame": 264,
+                "focus": {
+                  "hidden": true,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "9"
+                }
+              },
+              {
+                "t": 9130.6,
+                "now": 9140.70000000298,
+                "cost": 0.09999999403953552,
+                "frame": 270,
+                "focus": {
+                  "hidden": true,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "9"
+                }
+              },
+              {
+                "t": 9147.2,
+                "now": 9152.60000000149,
+                "cost": 0.19999999552965164,
+                "frame": 270,
+                "focus": {
+                  "hidden": true,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "9"
+                }
+              },
+              {
+                "t": 9163.8,
+                "now": 9170.79999999702,
+                "cost": 0,
+                "frame": 271,
+                "focus": {
+                  "hidden": true,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "9"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "B": []
+  },
+  {
+    "case": "mobile-forced-B-bank",
+    "A": [
+      {
+        "event": "forward-gesture-intent",
+        "checks": {
+          "completed": true,
+          "gestureToFirstResponse": true,
+          "AFullMovingDuration": true,
+          "sourceIndexDwell": false,
+          "noBacktracking": true,
+          "noElapsedTimeFrameJump": true,
+          "cameraRate": true,
+          "noEarlyWordsOrInk": true,
+          "noF200Reading": true,
+          "noNativeStarvation": true,
+          "rAFP95": true,
+          "rAFMaxGap": false,
+          "finalNative299Hold": true
+        },
+        "actualInput": {
+          "t": 3616.39999999851,
+          "event": "touchmove",
+          "y": 474
+        },
+        "gestureToFirstVisibleResponseMs": 39.399999998509884,
+        "gestureToCameraFirstMovementMs": 2709.1999999955297,
+        "cameraFirstToEndpointMs": 5090.10000000149,
+        "jumps": [],
+        "holds": [
+          {
+            "value": 31,
+            "start": 6649,
+            "startNow": 6731.79999999702,
+            "last": 6649,
+            "lastNow": 6731.79999999702,
+            "samples": 1,
+            "sources": [
+              "frames"
+            ],
+            "end": 6749.1,
+            "endNow": 6761.19999999553,
+            "closedByObservedChange": true,
+            "dwellMs": 100.10000000000036,
+            "sampleDwellMs": 29.399999998509884
+          }
+        ],
+        "nativePresentation": {
+          "role": "a",
+          "samples": 247,
+          "counterSamples": 247,
+          "presentedFrameDelta": 285,
+          "qualityDelta": {
+            "totalVideoFrames": 335,
+            "droppedVideoFrames": 5,
+            "corruptedVideoFrames": 0
+          },
+          "callbackGapsOver100ms": [
+            {
+              "fromSource": 18,
+              "toSource": 21,
+              "callbackGapMs": 119.0,
+              "nominalCallbackGapMs": 116.70000000000073,
+              "presentedFrameDelta": 1,
+              "droppedFrameDelta": 0,
+              "callbackLateAgainstExpectedMs": 8.299999997019768,
+              "classification": "Counters do not show additional compositor submissions in this interval;correlate drops/media waiting rather than assuming callback-only delay."
+            },
+            {
+              "fromSource": 25,
+              "toSource": 33,
+              "callbackGapMs": 160.5,
+              "nominalCallbackGapMs": 150.10000000000036,
+              "presentedFrameDelta": 2,
+              "droppedFrameDelta": 0,
+              "callbackLateAgainstExpectedMs": -4.699999999999818,
+              "classification": "Multiple compositor submissions occurred between retained callbacks;callback delivery/state timing is not proof of a frozen native picture."
+            }
+          ],
+          "qualification": "rVFC counts submitted compositor frames,not physicalpanel pixels. B source148at1.2x gives72sourcefps on typically60Hz display;fewer148compositor frames alone is not corruption. Counters do not erase strict guard failures."
+        },
+        "counterWindowNotes": [
+          {
+            "frame": 31,
+            "longTasks": [
+              {
+                "t": 6636.89999999851,
+                "duration": 63
+              },
+              {
+                "t": 6774.39999999851,
+                "duration": 97
+              }
+            ],
+            "callbacks": [
+              {
+                "t": 6599,
+                "callbackNow": 6600.5,
+                "role": "a",
+                "frame": 25,
+                "mediaTime": 0.416667,
+                "presentedFrames": 19,
+                "expectedDisplayTime": 6615.7,
+                "processingDuration": 0.0204,
+                "videoQuality": {
+                  "totalVideoFrames": 65,
+                  "droppedVideoFrames": 4,
+                  "corruptedVideoFrames": 0,
+                  "creationTime": 6600.5
+                }
+              },
+              {
+                "t": 6749.1,
+                "callbackNow": 6761,
+                "role": "a",
+                "frame": 33,
+                "mediaTime": 0.55,
+                "presentedFrames": 21,
+                "expectedDisplayTime": 6765.7,
+                "processingDuration": 0.1139,
+                "videoQuality": {
+                  "totalVideoFrames": 77,
+                  "droppedVideoFrames": 4,
+                  "corruptedVideoFrames": 0,
+                  "creationTime": 6761
+                }
+              },
+              {
+                "t": 6765.7,
+                "callbackNow": 6777.0999999940395,
+                "role": "a",
+                "frame": 34,
+                "mediaTime": 0.566667,
+                "presentedFrames": 22,
+                "expectedDisplayTime": 6782.4,
+                "processingDuration": 0.111,
+                "videoQuality": {
+                  "totalVideoFrames": 79,
+                  "droppedVideoFrames": 4,
+                  "corruptedVideoFrames": 0,
+                  "creationTime": 6777.0999999940395
+                }
+              }
+            ],
+            "snapshots": [
+              {
+                "t": 6599,
+                "now": 6600.5999999940395,
+                "cost": 0.20000000298023224,
+                "frame": 28,
+                "focus": {
+                  "hidden": false,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "0",
+                  "focusOffset": "8",
+                  "focusFrame": "28"
+                }
+              },
+              {
+                "t": 6615.7,
+                "now": 6616,
+                "cost": 0.19999999552965164,
+                "frame": 29,
+                "focus": {
+                  "hidden": false,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "0",
+                  "focusOffset": "8",
+                  "focusFrame": "29"
+                }
+              },
+              {
+                "t": 6632.3,
+                "now": 6637,
+                "cost": 0.29999999701976776,
+                "frame": 30,
+                "focus": {
+                  "hidden": false,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "0",
+                  "focusOffset": "8",
+                  "focusFrame": "30"
+                }
+              },
+              {
+                "t": 6649,
+                "now": 6731.79999999702,
+                "cost": 3.5,
+                "frame": 31,
+                "focus": {
+                  "hidden": false,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "0",
+                  "focusOffset": "8",
+                  "focusFrame": "31"
+                }
+              },
+              {
+                "t": 6749.1,
+                "now": 6761.19999999553,
+                "cost": 0.30000000447034836,
+                "frame": 32,
+                "focus": {
+                  "hidden": false,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "0",
+                  "focusOffset": "8",
+                  "focusFrame": "32"
+                }
+              },
+              {
+                "t": 6765.7,
+                "now": 6777.29999999702,
+                "cost": 0,
+                "frame": 34,
+                "focus": {
+                  "hidden": true,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "0",
+                  "focusOffset": "8",
+                  "focusFrame": "32"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "B": []
+  },
+  {
+    "case": "mobile-A-stalled-F200",
+    "A": [
+      {
+        "event": "forward-gesture-intent",
+        "checks": {
+          "completed": true,
+          "gestureToFirstResponse": true,
+          "AFullMovingDuration": false,
+          "sourceIndexDwell": false,
+          "noBacktracking": true,
+          "noElapsedTimeFrameJump": false,
+          "cameraRate": false,
+          "noEarlyWordsOrInk": true,
+          "noF200Reading": true,
+          "noNativeStarvation": true,
+          "rAFP95": true,
+          "rAFMaxGap": true,
+          "finalNative299Hold": true
+        },
+        "actualInput": {
+          "t": 3552.60000000149,
+          "event": "touchmove",
+          "y": 474
+        },
+        "gestureToFirstVisibleResponseMs": 40.19999999552965,
+        "gestureToCameraFirstMovementMs": 1117.6000000014901,
+        "cameraFirstToEndpointMs": 6631.0,
+        "jumps": [
+          {
+            "from": 27,
+            "to": 33,
+            "dt": 17.0,
+            "allowance": 5
+          }
+        ],
+        "holds": [
+          {
+            "value": 26,
+            "start": 4935.3,
+            "startNow": 4937,
+            "last": 4935.3,
+            "lastNow": 4937,
+            "samples": 1,
+            "sources": [
+              "frames"
+            ],
+            "end": 5018.5,
+            "endNow": 5037.60000000149,
+            "closedByObservedChange": true,
+            "dwellMs": 83.19999999999982,
+            "sampleDwellMs": 100.60000000149012
+          },
+          {
+            "value": 200,
+            "start": 7835.1,
+            "startNow": 7838.5,
+            "last": 8468.4,
+            "lastNow": 8471.79999999702,
+            "samples": 39,
+            "sources": [
+              "video",
+              "frames"
+            ],
+            "end": 8485.1,
+            "endNow": 8487.89999999851,
+            "closedByObservedChange": true,
+            "dwellMs": 650.0,
+            "sampleDwellMs": 649.3999999985099
+          },
+          {
+            "value": 209,
+            "start": 8618.4,
+            "startNow": 8620.79999999702,
+            "last": 9368.4,
+            "lastNow": 9368.79999999702,
+            "samples": 46,
+            "sources": [
+              "frames"
+            ],
+            "end": 9385,
+            "endNow": 9385.39999999851,
+            "closedByObservedChange": true,
+            "dwellMs": 766.6000000000004,
+            "sampleDwellMs": 764.6000000014901
+          },
+          {
+            "value": 269,
+            "start": 10435,
+            "startNow": 10435.60000000149,
+            "last": 10651.7,
+            "lastNow": 10654.20000000298,
+            "samples": 14,
+            "sources": [
+              "frames"
+            ],
+            "end": 10668.3,
+            "endNow": 10668.79999999702,
+            "closedByObservedChange": true,
+            "dwellMs": 233.29999999999927,
+            "sampleDwellMs": 233.19999999552965
+          }
+        ],
+        "nativePresentation": {
+          "role": "a",
+          "samples": 183,
+          "counterSamples": 183,
+          "presentedFrameDelta": 199,
+          "qualityDelta": {
+            "totalVideoFrames": 199,
+            "droppedVideoFrames": 5,
+            "corruptedVideoFrames": 0
+          },
+          "callbackGapsOver100ms": [
+            {
+              "fromSource": 25,
+              "toSource": 31,
+              "callbackGapMs": 118,
+              "nominalCallbackGapMs": 99.89999999999964,
+              "presentedFrameDelta": 6,
+              "droppedFrameDelta": 3,
+              "callbackLateAgainstExpectedMs": 1.800000000000182,
+              "classification": "Multiple compositor submissions occurred between retained callbacks;callback delivery/state timing is not proof of a frozen native picture."
+            }
+          ],
+          "qualification": "rVFC counts submitted compositor frames,not physicalpanel pixels. B source148at1.2x gives72sourcefps on typically60Hz display;fewer148compositor frames alone is not corruption. Counters do not erase strict guard failures."
+        },
+        "counterWindowNotes": [
+          {
+            "frame": 26,
+            "longTasks": [
+              {
+                "t": 4935.89999999851,
+                "duration": 100
+              }
+            ],
+            "callbacks": [
+              {
+                "t": 4885.2,
+                "callbackNow": 4885.89999999851,
+                "role": "a",
+                "frame": 23,
+                "mediaTime": 0.383333,
+                "presentedFrames": 24,
+                "expectedDisplayTime": 4901.9,
+                "processingDuration": 0.0667,
+                "videoQuality": {
+                  "totalVideoFrames": 28,
+                  "droppedVideoFrames": 0,
+                  "corruptedVideoFrames": 0,
+                  "creationTime": 4885.89999999851
+                }
+              },
+              {
+                "t": 4918.6,
+                "callbackNow": 4919,
+                "role": "a",
+                "frame": 25,
+                "mediaTime": 0.416667,
+                "presentedFrames": 26,
+                "expectedDisplayTime": 4935.2,
+                "processingDuration": 0.0667,
+                "videoQuality": {
+                  "totalVideoFrames": 29,
+                  "droppedVideoFrames": 0,
+                  "corruptedVideoFrames": 0,
+                  "creationTime": 4919
+                }
+              },
+              {
+                "t": 5018.5,
+                "callbackNow": 5037,
+                "role": "a",
+                "frame": 31,
+                "mediaTime": 0.516667,
+                "presentedFrames": 32,
+                "expectedDisplayTime": 5035.2,
+                "processingDuration": 0.0679,
+                "videoQuality": {
+                  "totalVideoFrames": 36,
+                  "droppedVideoFrames": 3,
+                  "corruptedVideoFrames": 0,
+                  "creationTime": 5037
+                }
+              },
+              {
+                "t": 5051.9,
+                "callbackNow": 5054.60000000149,
+                "role": "a",
+                "frame": 33,
+                "mediaTime": 0.55,
+                "presentedFrames": 34,
+                "expectedDisplayTime": 5051.9,
+                "processingDuration": 0.112,
+                "videoQuality": {
+                  "totalVideoFrames": 39,
+                  "droppedVideoFrames": 4,
+                  "corruptedVideoFrames": 0,
+                  "creationTime": 5054.60000000149
+                }
+              }
+            ],
+            "snapshots": [
+              {
+                "t": 4885.2,
+                "now": 4886.10000000149,
+                "cost": 0.29999999701976776,
+                "frame": 23,
+                "focus": {
+                  "hidden": false,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "23"
+                }
+              },
+              {
+                "t": 4901.9,
+                "now": 4902.5,
+                "cost": 0.10000000149011612,
+                "frame": 24,
+                "focus": {
+                  "hidden": false,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "24"
+                }
+              },
+              {
+                "t": 4918.6,
+                "now": 4919.10000000149,
+                "cost": 0.19999999552965164,
+                "frame": 25,
+                "focus": {
+                  "hidden": false,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "25"
+                }
+              },
+              {
+                "t": 4935.3,
+                "now": 4937,
+                "cost": 0.7000000029802322,
+                "frame": 26,
+                "focus": {
+                  "hidden": false,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "26"
+                }
+              },
+              {
+                "t": 5018.5,
+                "now": 5037.60000000149,
+                "cost": 0.29999999701976776,
+                "frame": 27,
+                "focus": {
+                  "hidden": false,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "27"
+                }
+              },
+              {
+                "t": 5051.9,
+                "now": 5054.60000000149,
+                "cost": 0,
+                "frame": 33,
+                "focus": {
+                  "hidden": true,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "27"
+                }
+              }
+            ]
+          },
+          {
+            "frame": 200,
+            "longTasks": [],
+            "callbacks": [
+              {
+                "t": 7785.1,
+                "callbackNow": 7786.60000000149,
+                "role": "a",
+                "frame": 197,
+                "mediaTime": 3.283333,
+                "presentedFrames": 198,
+                "expectedDisplayTime": 7801.7,
+                "processingDuration": 0.0666,
+                "videoQuality": {
+                  "totalVideoFrames": 202,
+                  "droppedVideoFrames": 5,
+                  "corruptedVideoFrames": 0,
+                  "creationTime": 7786.60000000149
+                }
+              },
+              {
+                "t": 7801.8,
+                "callbackNow": 7804.29999999702,
+                "role": "a",
+                "frame": 198,
+                "mediaTime": 3.3,
+                "presentedFrames": 199,
+                "expectedDisplayTime": 7818.4,
+                "processingDuration": 0.0666,
+                "videoQuality": {
+                  "totalVideoFrames": 203,
+                  "droppedVideoFrames": 5,
+                  "corruptedVideoFrames": 0,
+                  "creationTime": 7804.29999999702
+                }
+              },
+              {
+                "t": 7835.1,
+                "callbackNow": 7838,
+                "role": "a",
+                "frame": 200,
+                "mediaTime": 3.333333,
+                "presentedFrames": 201,
+                "expectedDisplayTime": 7851.8,
+                "processingDuration": 0.0667,
+                "videoQuality": {
+                  "totalVideoFrames": 205,
+                  "droppedVideoFrames": 5,
+                  "corruptedVideoFrames": 0,
+                  "creationTime": 7838
+                }
+              }
+            ],
+            "snapshots": [
+              {
+                "t": 7785.1,
+                "now": 7786.70000000298,
+                "cost": 0.09999999403953552,
+                "frame": 197,
+                "focus": {
+                  "hidden": true,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "27"
+                }
+              },
+              {
+                "t": 7801.8,
+                "now": 7804.39999999851,
+                "cost": 0.10000000149011612,
+                "frame": 198,
+                "focus": {
+                  "hidden": true,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "27"
+                }
+              },
+              {
+                "t": 7818.4,
+                "now": 7818.89999999851,
+                "cost": 0,
+                "frame": 198,
+                "focus": {
+                  "hidden": true,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "27"
+                }
+              },
+              {
+                "t": 7835.1,
+                "now": 7838.5,
+                "cost": 0.10000000149011612,
+                "frame": 200,
+                "focus": {
+                  "hidden": true,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "27"
+                }
+              },
+              {
+                "t": 7851.7,
+                "now": 7852.39999999851,
+                "cost": 0.10000000149011612,
+                "frame": 200,
+                "focus": {
+                  "hidden": true,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "27"
+                }
+              },
+              {
+                "t": 7868.5,
+                "now": 7868.89999999851,
+                "cost": 0,
+                "frame": 200,
+                "focus": {
+                  "hidden": true,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "27"
+                }
+              },
+              {
+                "t": 7885.1,
+                "now": 7885.60000000149,
+                "cost": 0.19999999552965164,
+                "frame": 200,
+                "focus": {
+                  "hidden": true,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "27"
+                }
+              },
+              {
+                "t": 7901.7,
+                "now": 7902.29999999702,
+                "cost": 0.20000000298023224,
+                "frame": 200,
+                "focus": {
+                  "hidden": true,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "27"
+                }
+              },
+              {
+                "t": 7918.4,
+                "now": 7918.89999999851,
+                "cost": 0.10000000149011612,
+                "frame": 200,
+                "focus": {
+                  "hidden": true,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "27"
+                }
+              },
+              {
+                "t": 7935.1,
+                "now": 7935.5,
+                "cost": 0.20000000298023224,
+                "frame": 200,
+                "focus": {
+                  "hidden": true,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "27"
+                }
+              },
+              {
+                "t": 7951.8,
+                "now": 7952.79999999702,
+                "cost": 0.20000000298023224,
+                "frame": 200,
+                "focus": {
+                  "hidden": true,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "27"
+                }
+              },
+              {
+                "t": 7968.4,
+                "now": 7969,
+                "cost": 0.20000000298023224,
+                "frame": 200,
+                "focus": {
+                  "hidden": true,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "27"
+                }
+              },
+              {
+                "t": 7985.1,
+                "now": 7985.60000000149,
+                "cost": 0.19999999552965164,
+                "frame": 200,
+                "focus": {
+                  "hidden": true,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "27"
+                }
+              },
+              {
+                "t": 8001.8,
+                "now": 8002.39999999851,
+                "cost": 0,
+                "frame": 200,
+                "focus": {
+                  "hidden": true,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "27"
+                }
+              },
+              {
+                "t": 8018.5,
+                "now": 8019,
+                "cost": 0.10000000149011612,
+                "frame": 200,
+                "focus": {
+                  "hidden": true,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "27"
+                }
+              },
+              {
+                "t": 8035.1,
+                "now": 8035.5,
+                "cost": 0.10000000149011612,
+                "frame": 200,
+                "focus": {
+                  "hidden": true,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "27"
+                }
+              },
+              {
+                "t": 8051.7,
+                "now": 8052.20000000298,
+                "cost": 0,
+                "frame": 200,
+                "focus": {
+                  "hidden": true,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "27"
+                }
+              },
+              {
+                "t": 8068.4,
+                "now": 8068.89999999851,
+                "cost": 0,
+                "frame": 200,
+                "focus": {
+                  "hidden": true,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "27"
+                }
+              },
+              {
+                "t": 8085.1,
+                "now": 8085.5,
+                "cost": 0.10000000149011612,
+                "frame": 200,
+                "focus": {
+                  "hidden": true,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "27"
+                }
+              },
+              {
+                "t": 8101.8,
+                "now": 8102.29999999702,
+                "cost": 0.10000000149011612,
+                "frame": 200,
+                "focus": {
+                  "hidden": true,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "27"
+                }
+              },
+              {
+                "t": 8118.4,
+                "now": 8118.79999999702,
+                "cost": 0.20000000298023224,
+                "frame": 200,
+                "focus": {
+                  "hidden": true,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "27"
+                }
+              },
+              {
+                "t": 8135.1,
+                "now": 8135.5,
+                "cost": 0.20000000298023224,
+                "frame": 200,
+                "focus": {
+                  "hidden": true,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "27"
+                }
+              },
+              {
+                "t": 8151.7,
+                "now": 8152.20000000298,
+                "cost": 0.19999999552965164,
+                "frame": 200,
+                "focus": {
+                  "hidden": true,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "27"
+                }
+              },
+              {
+                "t": 8168.5,
+                "now": 8168.79999999702,
+                "cost": 0.10000000149011612,
+                "frame": 200,
+                "focus": {
+                  "hidden": true,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "27"
+                }
+              },
+              {
+                "t": 8185.1,
+                "now": 8185.5,
+                "cost": 0.20000000298023224,
+                "frame": 200,
+                "focus": {
+                  "hidden": true,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "27"
+                }
+              },
+              {
+                "t": 8201.8,
+                "now": 8202.10000000149,
+                "cost": 0.10000000149011612,
+                "frame": 200,
+                "focus": {
+                  "hidden": true,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "27"
+                }
+              },
+              {
+                "t": 8218.4,
+                "now": 8218.89999999851,
+                "cost": 0.10000000149011612,
+                "frame": 200,
+                "focus": {
+                  "hidden": true,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "27"
+                }
+              },
+              {
+                "t": 8235.1,
+                "now": 8235.5,
+                "cost": 0.10000000149011612,
+                "frame": 200,
+                "focus": {
+                  "hidden": true,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "27"
+                }
+              },
+              {
+                "t": 8251.7,
+                "now": 8252.29999999702,
+                "cost": 0.10000000149011612,
+                "frame": 200,
+                "focus": {
+                  "hidden": true,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "27"
+                }
+              },
+              {
+                "t": 8268.4,
+                "now": 8268.89999999851,
+                "cost": 0.20000000298023224,
+                "frame": 200,
+                "focus": {
+                  "hidden": true,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "27"
+                }
+              },
+              {
+                "t": 8285,
+                "now": 8285.60000000149,
+                "cost": 0.29999999701976776,
+                "frame": 200,
+                "focus": {
+                  "hidden": true,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "27"
+                }
+              },
+              {
+                "t": 8301.8,
+                "now": 8302.60000000149,
+                "cost": 0.19999999552965164,
+                "frame": 200,
+                "focus": {
+                  "hidden": true,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "27"
+                }
+              },
+              {
+                "t": 8318.4,
+                "now": 8319,
+                "cost": 0.29999999701976776,
+                "frame": 200,
+                "focus": {
+                  "hidden": true,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "27"
+                }
+              },
+              {
+                "t": 8335.1,
+                "now": 8335.70000000298,
+                "cost": 0.19999999552965164,
+                "frame": 200,
+                "focus": {
+                  "hidden": true,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "27"
+                }
+              },
+              {
+                "t": 8351.8,
+                "now": 8352.29999999702,
+                "cost": 0.30000000447034836,
+                "frame": 200,
+                "focus": {
+                  "hidden": true,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "27"
+                }
+              },
+              {
+                "t": 8368.4,
+                "now": 8369,
+                "cost": 0.20000000298023224,
+                "frame": 200,
+                "focus": {
+                  "hidden": true,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "27"
+                }
+              },
+              {
+                "t": 8385.1,
+                "now": 8385.79999999702,
+                "cost": 0.10000000149011612,
+                "frame": 200,
+                "focus": {
+                  "hidden": true,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "27"
+                }
+              },
+              {
+                "t": 8401.7,
+                "now": 8402.5,
+                "cost": 0.10000000149011612,
+                "frame": 200,
+                "focus": {
+                  "hidden": true,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "27"
+                }
+              },
+              {
+                "t": 8418.4,
+                "now": 8419,
+                "cost": 0.20000000298023224,
+                "frame": 200,
+                "focus": {
+                  "hidden": true,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "27"
+                }
+              },
+              {
+                "t": 8435,
+                "now": 8435.70000000298,
+                "cost": 0.09999999403953552,
+                "frame": 200,
+                "focus": {
+                  "hidden": true,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "27"
+                }
+              },
+              {
+                "t": 8451.8,
+                "now": 8456.79999999702,
+                "cost": 0.10000000149011612,
+                "frame": 200,
+                "focus": {
+                  "hidden": true,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "27"
+                }
+              },
+              {
+                "t": 8468.4,
+                "now": 8471.79999999702,
+                "cost": 1,
+                "frame": 200,
+                "focus": {
+                  "hidden": false,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "200"
+                }
+              },
+              {
+                "t": 8485.1,
+                "now": 8487.89999999851,
+                "cost": 0,
+                "frame": 201,
+                "focus": {
+                  "hidden": false,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "201"
+                }
+              },
+              {
+                "t": 8501.8,
+                "now": 8514.5,
+                "cost": 0.29999999701976776,
+                "frame": 202,
+                "focus": {
+                  "hidden": false,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "202"
+                }
+              },
+              {
+                "t": 8518.4,
+                "now": 8523.29999999702,
+                "cost": 0.10000000149011612,
+                "frame": 203,
+                "focus": {
+                  "hidden": false,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "203"
+                }
+              }
+            ]
+          },
+          {
+            "frame": 209,
+            "longTasks": [],
+            "callbacks": [],
+            "snapshots": [
+              {
+                "t": 8568.4,
+                "now": 8568.89999999851,
+                "cost": 0.10000000149011612,
+                "frame": 206,
+                "focus": {
+                  "hidden": false,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "206"
+                }
+              },
+              {
+                "t": 8585.1,
+                "now": 8585.5,
+                "cost": 0.20000000298023224,
+                "frame": 207,
+                "focus": {
+                  "hidden": false,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "207"
+                }
+              },
+              {
+                "t": 8601.7,
+                "now": 8602.39999999851,
+                "cost": 0,
+                "frame": 208,
+                "focus": {
+                  "hidden": false,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "208"
+                }
+              },
+              {
+                "t": 8618.4,
+                "now": 8620.79999999702,
+                "cost": 0.30000000447034836,
+                "frame": 209,
+                "focus": {
+                  "hidden": false,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "209"
+                }
+              },
+              {
+                "t": 8635.1,
+                "now": 8635.5,
+                "cost": 0.20000000298023224,
+                "frame": 209,
+                "focus": {
+                  "hidden": false,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "209"
+                }
+              },
+              {
+                "t": 8651.8,
+                "now": 8652.20000000298,
+                "cost": 0.19999999552965164,
+                "frame": 209,
+                "focus": {
+                  "hidden": false,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "209"
+                }
+              },
+              {
+                "t": 8668.4,
+                "now": 8668.79999999702,
+                "cost": 0.20000000298023224,
+                "frame": 209,
+                "focus": {
+                  "hidden": false,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "209"
+                }
+              },
+              {
+                "t": 8685,
+                "now": 8685.5,
+                "cost": 0.20000000298023224,
+                "frame": 209,
+                "focus": {
+                  "hidden": false,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "209"
+                }
+              },
+              {
+                "t": 8701.7,
+                "now": 8702.29999999702,
+                "cost": 0.10000000149011612,
+                "frame": 209,
+                "focus": {
+                  "hidden": false,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "209"
+                }
+              },
+              {
+                "t": 8718.4,
+                "now": 8719,
+                "cost": 0.10000000149011612,
+                "frame": 209,
+                "focus": {
+                  "hidden": false,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "209"
+                }
+              },
+              {
+                "t": 8735,
+                "now": 8735.5,
+                "cost": 0.10000000149011612,
+                "frame": 209,
+                "focus": {
+                  "hidden": false,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "209"
+                }
+              },
+              {
+                "t": 8751.7,
+                "now": 8752.10000000149,
+                "cost": 0.19999999552965164,
+                "frame": 209,
+                "focus": {
+                  "hidden": false,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "209"
+                }
+              },
+              {
+                "t": 8768.4,
+                "now": 8768.79999999702,
+                "cost": 0.10000000149011612,
+                "frame": 209,
+                "focus": {
+                  "hidden": false,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "209"
+                }
+              },
+              {
+                "t": 8785,
+                "now": 8785.5,
+                "cost": 0.10000000149011612,
+                "frame": 209,
+                "focus": {
+                  "hidden": false,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "209"
+                }
+              },
+              {
+                "t": 8801.7,
+                "now": 8802.20000000298,
+                "cost": 0.09999999403953552,
+                "frame": 209,
+                "focus": {
+                  "hidden": false,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "209"
+                }
+              },
+              {
+                "t": 8818.4,
+                "now": 8818.79999999702,
+                "cost": 0.10000000149011612,
+                "frame": 209,
+                "focus": {
+                  "hidden": false,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "209"
+                }
+              },
+              {
+                "t": 8835,
+                "now": 8835.60000000149,
+                "cost": 0.10000000149011612,
+                "frame": 209,
+                "focus": {
+                  "hidden": false,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "209"
+                }
+              },
+              {
+                "t": 8851.8,
+                "now": 8852.10000000149,
+                "cost": 0.10000000149011612,
+                "frame": 209,
+                "focus": {
+                  "hidden": false,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "209"
+                }
+              },
+              {
+                "t": 8868.4,
+                "now": 8868.89999999851,
+                "cost": 0.10000000149011612,
+                "frame": 209,
+                "focus": {
+                  "hidden": false,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "209"
+                }
+              },
+              {
+                "t": 8885,
+                "now": 8885.5,
+                "cost": 0.20000000298023224,
+                "frame": 209,
+                "focus": {
+                  "hidden": false,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "209"
+                }
+              },
+              {
+                "t": 8901.7,
+                "now": 8902.29999999702,
+                "cost": 0.10000000149011612,
+                "frame": 209,
+                "focus": {
+                  "hidden": false,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "209"
+                }
+              },
+              {
+                "t": 8918.4,
+                "now": 8918.89999999851,
+                "cost": 0.20000000298023224,
+                "frame": 209,
+                "focus": {
+                  "hidden": false,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "209"
+                }
+              },
+              {
+                "t": 8935.1,
+                "now": 8935.5,
+                "cost": 0.29999999701976776,
+                "frame": 209,
+                "focus": {
+                  "hidden": false,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "209"
+                }
+              },
+              {
+                "t": 8951.8,
+                "now": 8952.29999999702,
+                "cost": 0.10000000149011612,
+                "frame": 209,
+                "focus": {
+                  "hidden": false,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "209"
+                }
+              },
+              {
+                "t": 8968.4,
+                "now": 8969,
+                "cost": 0.20000000298023224,
+                "frame": 209,
+                "focus": {
+                  "hidden": false,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "209"
+                }
+              },
+              {
+                "t": 8985,
+                "now": 8985.70000000298,
+                "cost": 0.19999999552965164,
+                "frame": 209,
+                "focus": {
+                  "hidden": false,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "209"
+                }
+              },
+              {
+                "t": 9001.7,
+                "now": 9002.10000000149,
+                "cost": 0.10000000149011612,
+                "frame": 209,
+                "focus": {
+                  "hidden": false,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "209"
+                }
+              },
+              {
+                "t": 9018.4,
+                "now": 9018.79999999702,
+                "cost": 0.30000000447034836,
+                "frame": 209,
+                "focus": {
+                  "hidden": false,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "209"
+                }
+              },
+              {
+                "t": 9035,
+                "now": 9035.60000000149,
+                "cost": 0.19999999552965164,
+                "frame": 209,
+                "focus": {
+                  "hidden": false,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "209"
+                }
+              },
+              {
+                "t": 9051.8,
+                "now": 9052.29999999702,
+                "cost": 0.20000000298023224,
+                "frame": 209,
+                "focus": {
+                  "hidden": false,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "209"
+                }
+              },
+              {
+                "t": 9068.4,
+                "now": 9069.20000000298,
+                "cost": 0.29999999701976776,
+                "frame": 209,
+                "focus": {
+                  "hidden": false,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "209"
+                }
+              },
+              {
+                "t": 9085.1,
+                "now": 9085.70000000298,
+                "cost": 0.19999999552965164,
+                "frame": 209,
+                "focus": {
+                  "hidden": false,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "209"
+                }
+              },
+              {
+                "t": 9101.7,
+                "now": 9102.29999999702,
+                "cost": 0.20000000298023224,
+                "frame": 209,
+                "focus": {
+                  "hidden": false,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "209"
+                }
+              },
+              {
+                "t": 9118.4,
+                "now": 9119,
+                "cost": 0.20000000298023224,
+                "frame": 209,
+                "focus": {
+                  "hidden": false,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "209"
+                }
+              },
+              {
+                "t": 9135.1,
+                "now": 9135.5,
+                "cost": 0.20000000298023224,
+                "frame": 209,
+                "focus": {
+                  "hidden": false,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "209"
+                }
+              },
+              {
+                "t": 9151.7,
+                "now": 9152.10000000149,
+                "cost": 0.19999999552965164,
+                "frame": 209,
+                "focus": {
+                  "hidden": false,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "209"
+                }
+              },
+              {
+                "t": 9168.4,
+                "now": 9168.89999999851,
+                "cost": 0.10000000149011612,
+                "frame": 209,
+                "focus": {
+                  "hidden": false,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "209"
+                }
+              },
+              {
+                "t": 9185,
+                "now": 9185.5,
+                "cost": 0.10000000149011612,
+                "frame": 209,
+                "focus": {
+                  "hidden": false,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "209"
+                }
+              },
+              {
+                "t": 9201.7,
+                "now": 9202.29999999702,
+                "cost": 0.10000000149011612,
+                "frame": 209,
+                "focus": {
+                  "hidden": false,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "209"
+                }
+              },
+              {
+                "t": 9218.4,
+                "now": 9218.70000000298,
+                "cost": 0.19999999552965164,
+                "frame": 209,
+                "focus": {
+                  "hidden": false,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "209"
+                }
+              },
+              {
+                "t": 9235.1,
+                "now": 9235.5,
+                "cost": 0,
+                "frame": 209,
+                "focus": {
+                  "hidden": false,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "209"
+                }
+              },
+              {
+                "t": 9251.7,
+                "now": 9252.29999999702,
+                "cost": 0.10000000149011612,
+                "frame": 209,
+                "focus": {
+                  "hidden": false,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "209"
+                }
+              },
+              {
+                "t": 9268.4,
+                "now": 9268.79999999702,
+                "cost": 0.20000000298023224,
+                "frame": 209,
+                "focus": {
+                  "hidden": false,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "209"
+                }
+              },
+              {
+                "t": 9285.1,
+                "now": 9285.60000000149,
+                "cost": 0.19999999552965164,
+                "frame": 209,
+                "focus": {
+                  "hidden": false,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "209"
+                }
+              },
+              {
+                "t": 9301.8,
+                "now": 9302.20000000298,
+                "cost": 0.09999999403953552,
+                "frame": 209,
+                "focus": {
+                  "hidden": false,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "209"
+                }
+              },
+              {
+                "t": 9318.4,
+                "now": 9318.89999999851,
+                "cost": 0.10000000149011612,
+                "frame": 209,
+                "focus": {
+                  "hidden": false,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "209"
+                }
+              },
+              {
+                "t": 9335.1,
+                "now": 9335.70000000298,
+                "cost": 0.19999999552965164,
+                "frame": 209,
+                "focus": {
+                  "hidden": false,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "209"
+                }
+              },
+              {
+                "t": 9351.7,
+                "now": 9352.29999999702,
+                "cost": 0.30000000447034836,
+                "frame": 209,
+                "focus": {
+                  "hidden": false,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "209"
+                }
+              },
+              {
+                "t": 9368.4,
+                "now": 9368.79999999702,
+                "cost": 0.30000000447034836,
+                "frame": 209,
+                "focus": {
+                  "hidden": false,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "209"
+                }
+              },
+              {
+                "t": 9385,
+                "now": 9385.39999999851,
+                "cost": 0.20000000298023224,
+                "frame": 210,
+                "focus": {
+                  "hidden": false,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "210"
+                }
+              },
+              {
+                "t": 9401.8,
+                "now": 9402.10000000149,
+                "cost": 0.29999999701976776,
+                "frame": 211,
+                "focus": {
+                  "hidden": false,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "211"
+                }
+              },
+              {
+                "t": 9418.4,
+                "now": 9418.89999999851,
+                "cost": 0.10000000149011612,
+                "frame": 212,
+                "focus": {
+                  "hidden": false,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "212"
+                }
+              }
+            ]
+          },
+          {
+            "frame": 269,
+            "longTasks": [],
+            "callbacks": [],
+            "snapshots": [
+              {
+                "t": 10385,
+                "now": 10385.70000000298,
+                "cost": 0.19999999552965164,
+                "frame": 266,
+                "focus": {
+                  "hidden": false,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "266"
+                }
+              },
+              {
+                "t": 10401.7,
+                "now": 10402.20000000298,
+                "cost": 0.19999999552965164,
+                "frame": 267,
+                "focus": {
+                  "hidden": false,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "267"
+                }
+              },
+              {
+                "t": 10418.4,
+                "now": 10419,
+                "cost": 0.30000000447034836,
+                "frame": 268,
+                "focus": {
+                  "hidden": false,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "268"
+                }
+              },
+              {
+                "t": 10435,
+                "now": 10435.60000000149,
+                "cost": 0.10000000149011612,
+                "frame": 269,
+                "focus": {
+                  "hidden": false,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "269"
+                }
+              },
+              {
+                "t": 10451.7,
+                "now": 10452.20000000298,
+                "cost": 0.19999999552965164,
+                "frame": 269,
+                "focus": {
+                  "hidden": false,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "269"
+                }
+              },
+              {
+                "t": 10468.3,
+                "now": 10468.89999999851,
+                "cost": 0.10000000149011612,
+                "frame": 269,
+                "focus": {
+                  "hidden": false,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "269"
+                }
+              },
+              {
+                "t": 10485,
+                "now": 10485.60000000149,
+                "cost": 0.3999999985098839,
+                "frame": 269,
+                "focus": {
+                  "hidden": false,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "269"
+                }
+              },
+              {
+                "t": 10501.7,
+                "now": 10502.20000000298,
+                "cost": 0.29999999701976776,
+                "frame": 269,
+                "focus": {
+                  "hidden": false,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "269"
+                }
+              },
+              {
+                "t": 10518.4,
+                "now": 10518.89999999851,
+                "cost": 0.20000000298023224,
+                "frame": 269,
+                "focus": {
+                  "hidden": false,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "269"
+                }
+              },
+              {
+                "t": 10535,
+                "now": 10535.60000000149,
+                "cost": 0.29999999701976776,
+                "frame": 269,
+                "focus": {
+                  "hidden": false,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "269"
+                }
+              },
+              {
+                "t": 10551.7,
+                "now": 10552.29999999702,
+                "cost": 0.20000000298023224,
+                "frame": 269,
+                "focus": {
+                  "hidden": false,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "269"
+                }
+              },
+              {
+                "t": 10568.4,
+                "now": 10568.79999999702,
+                "cost": 0.20000000298023224,
+                "frame": 269,
+                "focus": {
+                  "hidden": false,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "269"
+                }
+              },
+              {
+                "t": 10585,
+                "now": 10585.39999999851,
+                "cost": 0.20000000298023224,
+                "frame": 269,
+                "focus": {
+                  "hidden": false,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "269"
+                }
+              },
+              {
+                "t": 10601.7,
+                "now": 10602.10000000149,
+                "cost": 0.19999999552965164,
+                "frame": 269,
+                "focus": {
+                  "hidden": false,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "269"
+                }
+              },
+              {
+                "t": 10618.3,
+                "now": 10618.89999999851,
+                "cost": 0.10000000149011612,
+                "frame": 269,
+                "focus": {
+                  "hidden": false,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "269"
+                }
+              },
+              {
+                "t": 10635,
+                "now": 10635.39999999851,
+                "cost": 0.20000000298023224,
+                "frame": 269,
+                "focus": {
+                  "hidden": false,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "269"
+                }
+              },
+              {
+                "t": 10651.7,
+                "now": 10654.20000000298,
+                "cost": 0.19999999552965164,
+                "frame": 269,
+                "focus": {
+                  "hidden": false,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "269"
+                }
+              },
+              {
+                "t": 10668.3,
+                "now": 10668.79999999702,
+                "cost": 0.10000000149011612,
+                "frame": 270,
+                "focus": {
+                  "hidden": false,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "270"
+                }
+              },
+              {
+                "t": 10685,
+                "now": 10685.5,
+                "cost": 0.10000000149011612,
+                "frame": 271,
+                "focus": {
+                  "hidden": false,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "271"
+                }
+              },
+              {
+                "t": 10701.7,
+                "now": 10702.20000000298,
+                "cost": 0,
+                "frame": 272,
+                "focus": {
+                  "hidden": false,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "2",
+                  "focusOffset": "8",
+                  "focusFrame": "272"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "event": "replay-gesture-intent",
+        "checks": {
+          "completed": true,
+          "gestureToFirstResponse": true,
+          "AFullMovingDuration": true,
+          "sourceIndexDwell": false,
+          "noBacktracking": true,
+          "noElapsedTimeFrameJump": false,
+          "cameraRate": true,
+          "noEarlyWordsOrInk": true,
+          "noF200Reading": true,
+          "noNativeStarvation": true,
+          "rAFP95": true,
+          "rAFMaxGap": true,
+          "finalNative299Hold": true
+        },
+        "actualInput": {
+          "t": 16135.5,
+          "event": "touchmove",
+          "y": 474
+        },
+        "gestureToFirstVisibleResponseMs": 40.0,
+        "gestureToCameraFirstMovementMs": 1436.6000000014901,
+        "cameraFirstToEndpointMs": 5055.0,
+        "jumps": [
+          {
+            "from": 122,
+            "to": 129,
+            "dt": 35.899999998509884,
+            "allowance": 6
+          }
+        ],
+        "holds": [
+          {
+            "value": 249,
+            "start": 21567.9,
+            "startNow": 21576.89999999851,
+            "last": 21567.9,
+            "lastNow": 21576.89999999851,
+            "samples": 1,
+            "sources": [
+              "video"
+            ],
+            "end": 21667.9,
+            "endNow": 21687.10000000149,
+            "closedByObservedChange": true,
+            "dwellMs": 100.0,
+            "sampleDwellMs": 110.20000000298023
+          }
+        ],
+        "nativePresentation": {
+          "role": "a",
+          "samples": 235,
+          "counterSamples": 235,
+          "presentedFrameDelta": 279,
+          "qualityDelta": {
+            "totalVideoFrames": 335,
+            "droppedVideoFrames": 10,
+            "corruptedVideoFrames": 0
+          },
+          "callbackGapsOver100ms": [
+            {
+              "fromSource": 249,
+              "toSource": 253,
+              "callbackGapMs": 110.5,
+              "nominalCallbackGapMs": 100.0,
+              "presentedFrameDelta": 4,
+              "droppedFrameDelta": 2,
+              "callbackLateAgainstExpectedMs": 2.199999997021223,
+              "classification": "Multiple compositor submissions occurred between retained callbacks;callback delivery/state timing is not proof of a frozen native picture."
+            }
+          ],
+          "qualification": "rVFC counts submitted compositor frames,not physicalpanel pixels. B source148at1.2x gives72sourcefps on typically60Hz display;fewer148compositor frames alone is not corruption. Counters do not erase strict guard failures."
+        },
+        "counterWindowNotes": [
+          {
+            "frame": 249,
+            "longTasks": [
+              {
+                "t": 21573.79999999702,
+                "duration": 108
+              }
+            ],
+            "callbacks": [
+              {
+                "t": 21517.9,
+                "callbackNow": 21522,
+                "role": "a",
+                "frame": 246,
+                "mediaTime": 4.1,
+                "presentedFrames": 430,
+                "expectedDisplayTime": 21534.6,
+                "processingDuration": 0.0667,
+                "videoQuality": {
+                  "totalVideoFrames": 499,
+                  "droppedVideoFrames": 14,
+                  "corruptedVideoFrames": 0,
+                  "creationTime": 21522
+                }
+              },
+              {
+                "t": 21534.6,
+                "callbackNow": 21558.5,
+                "role": "a",
+                "frame": 247,
+                "mediaTime": 4.116667,
+                "presentedFrames": 431,
+                "expectedDisplayTime": 21551.2,
+                "processingDuration": 0.0666,
+                "videoQuality": {
+                  "totalVideoFrames": 500,
+                  "droppedVideoFrames": 14,
+                  "corruptedVideoFrames": 0,
+                  "creationTime": 21558.5
+                }
+              },
+              {
+                "t": 21567.9,
+                "callbackNow": 21576.29999999702,
+                "role": "a",
+                "frame": 249,
+                "mediaTime": 4.15,
+                "presentedFrames": 433,
+                "expectedDisplayTime": 21584.6,
+                "processingDuration": 0.0667,
+                "videoQuality": {
+                  "totalVideoFrames": 502,
+                  "droppedVideoFrames": 14,
+                  "corruptedVideoFrames": 0,
+                  "creationTime": 21576.29999999702
+                }
+              },
+              {
+                "t": 21667.9,
+                "callbackNow": 21686.79999999702,
+                "role": "a",
+                "frame": 253,
+                "mediaTime": 4.216667,
+                "presentedFrames": 437,
+                "expectedDisplayTime": 21684.6,
+                "processingDuration": 0.0684,
+                "videoQuality": {
+                  "totalVideoFrames": 506,
+                  "droppedVideoFrames": 16,
+                  "corruptedVideoFrames": 0,
+                  "creationTime": 21686.79999999702
+                }
+              },
+              {
+                "t": 21684.5,
+                "callbackNow": 21698,
+                "role": "a",
+                "frame": 254,
+                "mediaTime": 4.233333,
+                "presentedFrames": 438,
+                "expectedDisplayTime": 21701.3,
+                "processingDuration": 0.0774,
+                "videoQuality": {
+                  "totalVideoFrames": 507,
+                  "droppedVideoFrames": 16,
+                  "corruptedVideoFrames": 0,
+                  "creationTime": 21698
+                }
+              },
+              {
+                "t": 21701.2,
+                "callbackNow": 21707.5,
+                "role": "a",
+                "frame": 255,
+                "mediaTime": 4.25,
+                "presentedFrames": 439,
+                "expectedDisplayTime": 21717.9,
+                "processingDuration": 0.071,
+                "videoQuality": {
+                  "totalVideoFrames": 508,
+                  "droppedVideoFrames": 16,
+                  "corruptedVideoFrames": 0,
+                  "creationTime": 21707.5
+                }
+              }
+            ],
+            "snapshots": [
+              {
+                "t": 21517.9,
+                "now": 21522.10000000149,
+                "cost": 0.10000000149011612,
+                "frame": 246,
+                "focus": {
+                  "hidden": true,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "0",
+                  "focusOffset": "8",
+                  "focusFrame": "33"
+                }
+              },
+              {
+                "t": 21534.6,
+                "now": 21559.10000000149,
+                "cost": 0.19999999552965164,
+                "frame": 247,
+                "focus": {
+                  "hidden": true,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "0",
+                  "focusOffset": "8",
+                  "focusFrame": "33"
+                }
+              },
+              {
+                "t": 21567.9,
+                "now": 21576.89999999851,
+                "cost": 0.5,
+                "frame": 249,
+                "focus": {
+                  "hidden": true,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "0",
+                  "focusOffset": "8",
+                  "focusFrame": "33"
+                }
+              },
+              {
+                "t": 21667.9,
+                "now": 21687.10000000149,
+                "cost": 0.10000000149011612,
+                "frame": 253,
+                "focus": {
+                  "hidden": true,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "0",
+                  "focusOffset": "8",
+                  "focusFrame": "33"
+                }
+              },
+              {
+                "t": 21684.5,
+                "now": 21698.10000000149,
+                "cost": 0.10000000149011612,
+                "frame": 254,
+                "focus": {
+                  "hidden": true,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "0",
+                  "focusOffset": "8",
+                  "focusFrame": "33"
+                }
+              },
+              {
+                "t": 21701.2,
+                "now": 21707.5,
+                "cost": 0.20000000298023224,
+                "frame": 255,
+                "focus": {
+                  "hidden": true,
+                  "width": 960,
+                  "height": 1024,
+                  "focusSource": "camera",
+                  "focusGate": "0",
+                  "focusOffset": "8",
+                  "focusFrame": "33"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "B": [
+      {
+        "direction": "forward",
+        "checks": {
+          "clickIncludesAllReadinessHold": true,
+          "startup": false,
+          "clickToEndpointDuration": true,
+          "rAFP95": true,
+          "rAFMaxGap": true,
+          "interiorDwell": true,
+          "fullHD": true,
+          "movingSourceNotStill": true,
+          "expectedForcedSource": true,
+          "nativeOrPhotographedProgressionRate": true
+        },
+        "click": 11315.79999999702,
+        "complete": 13412.20000000298,
+        "clickToChangedRafMs": 102.5000000029795,
+        "clickToChangedSampleMs": 112.5,
+        "clickToChangedMutationMs": 85.90000000596046,
+        "maxInteriorDwellMs": 39.70000000298023,
+        "nativePresentation": {
+          "role": "forward",
+          "samples": 84,
+          "counterSamples": 84,
+          "presentedFrameDelta": 119,
+          "qualityDelta": {
+            "totalVideoFrames": 140,
+            "droppedVideoFrames": 60,
+            "corruptedVideoFrames": 0
+          },
+          "callbackGapsOver100ms": [],
+          "qualification": "rVFC counts submitted compositor frames,not physicalpanel pixels. B source148at1.2x gives72sourcefps on typically60Hz display;fewer148compositor frames alone is not corruption. Counters do not erase strict guard failures."
+        },
+        "groupsOver100": [],
+        "longTasks": []
+      }
+    ]
+  }
+]

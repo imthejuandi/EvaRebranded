@@ -1,0 +1,165 @@
+{
+  "judge": "J06",
+  "UTC": "2026-12-04T22:10:22.432897+00:00",
+  "host": "https://eva-content-review.jdlagop.chatgpt.site",
+  "verdict": "PASS",
+  "caseCount": 2,
+  "caseChecks": 44,
+  "passedChecks": 44,
+  "cases": [
+    {
+      "locale": "en",
+      "url": "https://eva-content-review.jdlagop.chatgpt.site/en",
+      "receipt": "/workspace/eva-runner-final/QA/desktop-layout/live-site-v97/en/receipt.json",
+      "receiptSHA256": "edd4d7be5aba323f6a45bef5cd4fb5a00d23ec1c890d7df62ae786b648207591",
+      "checks": {
+        "HTTP200": true,
+        "noPageOrHarnessError": true,
+        "allSixActualStates": true,
+        "screenshotsComplete": true,
+        "ownedBrowsersClosed": true,
+        "hydratedFinalMarker": true,
+        "finalASource": true,
+        "newBSource": true,
+        "nativeASupportHD": true,
+        "BFullHD": true,
+        "nativeF299Held": true,
+        "B147Displayed": true,
+        "noPrewordInkOrBoundary": true,
+        "firstActualMovingFrameUnshaded": true,
+        "identicalQuestionEvidenceReturnCamera": true,
+        "copyStartsAt517Percent": true,
+        "noHorizontalOverflow": true,
+        "fontsReady": true,
+        "evidenceAndSourcesFit": true,
+        "actualGenuineReverseRestoresUncoveredHero": true,
+        "heroControlsPreserved": true,
+        "skipFocusesStaticAnchor": true
+      },
+      "pass": true,
+      "failed": [],
+      "prewordSampleCount": 17,
+      "screenshots": [
+        {
+          "label": "hero",
+          "path": "/workspace/eva-runner-final/QA/desktop-layout/live-site-v97/en/hero.png",
+          "sha256": "440a3067711f88683c897fa441fa317f9a70dc032aeac705f441e9be7c201df1"
+        },
+        {
+          "label": "first-moving",
+          "path": "/workspace/eva-runner-final/QA/desktop-layout/live-site-v97/en/first-moving.png",
+          "sha256": "406c0ac8f5b6e0989539ad82a097766b1fd9ed9132a39b218988ff548c35c382"
+        },
+        {
+          "label": "question",
+          "path": "/workspace/eva-runner-final/QA/desktop-layout/live-site-v97/en/question.png",
+          "sha256": "335859e108ef398ffab4ca918d0109a58d50483e821c57a3ca9075c21ef2c1e6"
+        },
+        {
+          "label": "evidence",
+          "path": "/workspace/eva-runner-final/QA/desktop-layout/live-site-v97/en/evidence.png",
+          "sha256": "5d082d389b564065de8f6b14b45099f1b4cadad3a45976fe949e9a116d43a99f"
+        },
+        {
+          "label": "question-return",
+          "path": "/workspace/eva-runner-final/QA/desktop-layout/live-site-v97/en/question-return.png",
+          "sha256": "335859e108ef398ffab4ca918d0109a58d50483e821c57a3ca9075c21ef2c1e6"
+        },
+        {
+          "label": "hero-return",
+          "path": "/workspace/eva-runner-final/QA/desktop-layout/live-site-v97/en/hero-return.png",
+          "sha256": "e442927e28ec005ad30acfef158749ba90d1123377fdb403c6b96b387d005b38"
+        },
+        {
+          "label": "skip",
+          "path": "/workspace/eva-runner-final/QA/desktop-layout/live-site-v97/en/skip.png",
+          "sha256": "a8dac88d4449638f1f0e7011d2fce2dffa71eb7db33cd8b8d22f47a1e61be403"
+        }
+      ],
+      "blockedMutationCount": 0,
+      "qualification": "Actual public Chromium desktop viewport; concurrent separate mobile smoke allowed. Screenshots/layout/controls only, no physical Mac or performance certification. No account/upload/purchase action."
+    },
+    {
+      "locale": "es",
+      "url": "https://eva-content-review.jdlagop.chatgpt.site/es",
+      "receipt": "/workspace/eva-runner-final/QA/desktop-layout/live-site-v97/es/receipt.json",
+      "receiptSHA256": "4ace5541d94fbaf92beae5741bddd47b8f376e89fe97e1caca5b7ee7b301b874",
+      "checks": {
+        "HTTP200": true,
+        "noPageOrHarnessError": true,
+        "allSixActualStates": true,
+        "screenshotsComplete": true,
+        "ownedBrowsersClosed": true,
+        "hydratedFinalMarker": true,
+        "finalASource": true,
+        "newBSource": true,
+        "nativeASupportHD": true,
+        "BFullHD": true,
+        "nativeF299Held": true,
+        "B147Displayed": true,
+        "noPrewordInkOrBoundary": true,
+        "firstActualMovingFrameUnshaded": true,
+        "identicalQuestionEvidenceReturnCamera": true,
+        "copyStartsAt517Percent": true,
+        "noHorizontalOverflow": true,
+        "fontsReady": true,
+        "evidenceAndSourcesFit": true,
+        "actualGenuineReverseRestoresUncoveredHero": true,
+        "heroControlsPreserved": true,
+        "skipFocusesStaticAnchor": true
+      },
+      "pass": true,
+      "failed": [],
+      "prewordSampleCount": 17,
+      "screenshots": [
+        {
+          "label": "hero",
+          "path": "/workspace/eva-runner-final/QA/desktop-layout/live-site-v97/es/hero.png",
+          "sha256": "3ea36b3b0d4598489a3f4025706c8efcc9c689ed0d9e3023f1b3c70320b6e11e"
+        },
+        {
+          "label": "first-moving",
+          "path": "/workspace/eva-runner-final/QA/desktop-layout/live-site-v97/es/first-moving.png",
+          "sha256": "4d9aee8a9b0d788470caa76383f5cbd1e321e944d4b6c96cc2806df683cc42d1"
+        },
+        {
+          "label": "question",
+          "path": "/workspace/eva-runner-final/QA/desktop-layout/live-site-v97/es/question.png",
+          "sha256": "bd6dfa59bacbef1f6db0894e9eda29da46edbef62253ad805bd00756bde94d43"
+        },
+        {
+          "label": "evidence",
+          "path": "/workspace/eva-runner-final/QA/desktop-layout/live-site-v97/es/evidence.png",
+          "sha256": "141c7062e135fdc5826d5b9bde56c6fef4e2e7c1c7a61336f598996e63b0e2ab"
+        },
+        {
+          "label": "question-return",
+          "path": "/workspace/eva-runner-final/QA/desktop-layout/live-site-v97/es/question-return.png",
+          "sha256": "bd6dfa59bacbef1f6db0894e9eda29da46edbef62253ad805bd00756bde94d43"
+        },
+        {
+          "label": "hero-return",
+          "path": "/workspace/eva-runner-final/QA/desktop-layout/live-site-v97/es/hero-return.png",
+          "sha256": "5f8fd920874e27ff13ee732041963f46880c2077c89c2bd9029b043e84b0407f"
+        },
+        {
+          "label": "skip",
+          "path": "/workspace/eva-runner-final/QA/desktop-layout/live-site-v97/es/skip.png",
+          "sha256": "b504f246a73daec9479b99adbde769bdafe37a06482689a1f3bff9d6af9b0b38"
+        }
+      ],
+      "blockedMutationCount": 0,
+      "qualification": "Actual public Chromium desktop viewport; concurrent separate mobile smoke allowed. Screenshots/layout/controls only, no physical Mac or performance certification. No account/upload/purchase action."
+    }
+  ],
+  "visualReview": "Actual first-moving, question, evidence, returned hero and Skip PNGs read independently in both languages. Photographic face and rounded halo, clean forward support, readable context/denominator/source hierarchy retained. Question-return identity also verified by fixed camera data.",
+  "frozenUI": "6d003f54ebac41fdd91ac96269cddc83cff292d53f9e8eda61c07b8ed2303c84",
+  "deployedUICommit": "6aaee8b1c83fe2f4c7249c3d1e76db293a4eec65",
+  "limits": [
+    "Actual public Chromium1440x900 viewport smoke, not physical Mac/iPad/iPhone Safari certification.",
+    "Not a performance benchmark: separate concurrent mobile smoke was allowed.",
+    "No new14-profile responsive matrix or source-frame anatomy audit; those are retained by independent source/dependency evidence.",
+    "Only GET/HEAD/OPTIONS requests and local motion controls; no account,upload,purchase or customer-domain cutover."
+  ],
+  "allBrowsersClosed": true
+}

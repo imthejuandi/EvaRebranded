@@ -1,11 +1,11 @@
-import json,math,hashlib
+import json,math,hashlib,os
 from pathlib import Path
 from bisect import bisect_right
 from PIL import Image,ImageDraw,ImageFont,ImageOps
-R=Path('/workspace/eva-runner-final/QA/playback/optical-ui-v5');OUT=R/'contacts';OUT.mkdir(exist_ok=True)
+R=Path(os.environ.get('EVA_OPTICAL_OUT','/workspace/eva-runner-final/QA/playback/optical-ui-v5'));OUT=R/'contacts';OUT.mkdir(exist_ok=True)
 try:font=ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf',14);small=ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf',12)
 except:font=small=ImageFont.load_default()
-manifest={'sourceRoot':str(R),'method':'Ordered actual retained screenshots. Full-flow uses first actual image per100ms bucket; absent buckets remain absent. Gate sheets include every retained selected handoff image without temporal downsampling. No interpolated,duplicated or fabricated frames. NativeJPEG94 originals and exact losslessPNG checkpoints remain untouched. State associations are estimated from nearest prior sample,not independent exact raster proof.','contexts':[],'originalImages':[]}
+manifest={'sourceRoot':str(R),'method':'Ordered actual retained screenshots. Full-flow uses first actual image per100ms bucket; absent buckets remain absent. Gate sheets include every retained selected handoff image without temporal downsampling. No interpolated,duplicated or fabricated frames. NativeJPEG94 originals and exact losslessPNG checkpoints remain untouched. State associations are estimated from nearest prior sample,not independent exact raster proof.','contexts':[],'originalImages':[],'frozenIdentity':json.loads((R/'preflight.json').read_text())}
 
 def sheets(case,tag,items,thumb,columns=4,rows=4):
  folder=OUT/case/tag;folder.mkdir(parents=True,exist_ok=True);tilew,tileh=thumb;caption=54;title=55;capacity=columns*rows;exports=[]
@@ -41,7 +41,7 @@ for case in ['mobile','desktop','mobile-forced-A']:
   near=inEpoch and any(abs(t-c)<=200 for c in cutTimes)
   if early or near:gates.append(item)
  thumb=(288,180)if case=='desktop'else(196,421)
- context={'name':case,'receipt':str(R/case/'receipt.json'),'fullFlowCount':len(images),'tenFPSActualSelectedCount':len(flow),'allRetainedGateCount':len(gates),'movingCadence':d['movingCadence'],'flowSheets':sheets(case,'flow-10fps',flow,thumb),'gateSheets':sheets(case,'handoff-all-retained',gates,thumb),'flowIndex':[{'index':x['index'],'file':str(R/case/x['file']),'localTimeMs':x['localTimeMs'],'reviewState':x['reviewState']}for x in flow],'gateIndex':[{'index':x['index'],'file':str(R/case/x['file']),'localTimeMs':x['localTimeMs'],'reviewState':x['reviewState']}for x in gates],'losslessCheckpoints':[]}
+ context={'name':case,'receipt':str(R/case/'receipt.json'),'fullFlowCount':len(images),'tenFPSActualSelectedCount':len(flow),'allRetainedGateCount':len(gates),'movingCadence':d['movingCadence'],'returnOverlayAssertion':d.get('returnOverlayAssertion'),'flowSheets':sheets(case,'flow-10fps',flow,thumb),'gateSheets':sheets(case,'handoff-all-retained',gates,thumb),'flowIndex':[{'index':x['index'],'file':str(R/case/x['file']),'localTimeMs':x['localTimeMs'],'reviewState':x['reviewState']}for x in flow],'gateIndex':[{'index':x['index'],'file':str(R/case/x['file']),'localTimeMs':x['localTimeMs'],'reviewState':x['reviewState']}for x in gates],'losslessCheckpoints':[]}
  for checkpoint in d.get('losslessCanvasCheckpoints',[]):context['losslessCheckpoints'].append({**checkpoint,'file':str(R/case/checkpoint['file'])})
  manifest['contexts'].append(context)
  print(json.dumps({'context':case,'fullFrames':len(images),'tenFPSActual':len(flow),'gateFrames':len(gates),'flowSheets':len(context['flowSheets']),'gateSheets':len(context['gateSheets']),'checkpoints':len(context['losslessCheckpoints'])}))
@@ -54,9 +54,9 @@ for i,x in enumerate(forced['losslessCheckpoints']):
  with Image.open(x['file'])as source:im=ImageOps.contain(source.convert('RGB'),(480,512),Image.Resampling.LANCZOS)
  px=i%2*480;py=i//2*564;page.paste(im,(px,py));draw.text((px+6,py+514),f"F{x['frame']} | ink={x['ink']} | {x['field']}",font=font,fill=(244,237,221));draw.text((px+6,py+536),Path(x['file']).name,font=small,fill=(175,190,190))
 page.save(checkpointRoot/'index.png');(checkpointRoot/'index.json').write_text(json.dumps({'checkpoints':forced['losslessCheckpoints'],'missing':[],'originalPNGsUntouched':True},indent=2)+'\n')
-(OUT/'README.md').write_text('''# Actual V5 optical evidence
+(OUT/'README.md').write_text(f'''# Actual {R.name} optical evidence
 
-All3,024 original delivered screenshots and their timestamps are preserved and checksummed in manifest.json. Flow sheets select the first actual screenshot in each100ms bucket; empty buckets are not filled. Handoff sheets retain every selected early forward/reverse gate screenshot without downsampling. Labels identify actual image index,time,logical source state and capture gap.
+All{manifest['originalImageCount']:,} original delivered screenshots and their timestamps are preserved and checksummed in manifest.json. Flow sheets select the first actual screenshot in each100ms bucket; empty buckets are not filled. Handoff sheets retain every selected early forward/reverse gate screenshot without downsampling. Labels identify actual image index,time,logical source state and capture gap.
 
 Native screenshots are JPEG94 compositor captures. Exact forced-A canvas checkpointsF60,F150,F240,F299 are separate lossless PNGs with field,ink and pose metadata. These correctness readbacks occurred only during the forced optical context,never timing. Static hold intervals may produce no new paint and are represented by PNG endpoints. Larger moving capture gaps remain in the receipts and must not be interpreted as proof of perfection or automatically blamed on the product.
 

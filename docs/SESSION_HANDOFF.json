@@ -1,7 +1,7 @@
 {
   "current_runner_repair": {
     "date": "2026-12-04",
-    "status": "UI7_FROZEN_NINE_SCOPED_REVIEWS_PASS_FINAL_TIMING_PUBLICATION_PENDING",
+    "status": "Published both hosts; live EN/ES phone56/56 and desktop88/88 checks pass within declared scope; strict J03 global timing FIX remains",
     "checkout": "/workspace/eva-runner-final/site",
     "working_branch": "review/runner-final-20261204",
     "canonical_repository": "https://github.com/imthejuandi/EvaRebranded",
@@ -17,12 +17,96 @@
     "raw_master": "V5",
     "native_delivery": "V5",
     "combined_ten_judge_acceptance": false,
-    "timing": "Final nine-case collection complete; canonical analysis/possible separately declared controls pending. Do not claim all strict tests pass.",
-    "publication": "Pending; root will add actual UI commit/version/deployment/live receipts. Last published Site baseline96.",
+    "timing": "Sealed J03 supports the two requested fixes and all observed normal native/cold paths. Full run 5/9 strict; four controls once each, eight B transports PASS; strict global timing remains FIX. Exact stress/cold limits in REVIEW_INDEX.",
+    "publication": {
+      "observedUTC": "2026-12-04T22:11:55.690967+00:00",
+      "reviewedSourceCommitC1": "8ee54ff2e7390e8e662ac86b73b7395df643e00e",
+      "deployedSourceCommitC2": "6aaee8b1c83fe2f4c7249c3d1e76db293a4eec65",
+      "githubMainAtUIRelease": "6aaee8b1c83fe2f4c7249c3d1e76db293a4eec65",
+      "sitesMainAtUIRelease": "6aaee8b1c83fe2f4c7249c3d1e76db293a4eec65",
+      "vercel": {
+        "status": "READY",
+        "deploymentId": "dpl_DGLaKzmtVQhySFeFjFCDJ3oGi1X3",
+        "english": "https://eva-rebranded.vercel.app/en",
+        "spanish": "https://eva-rebranded.vercel.app/es",
+        "liveAssetWorkerHashes": 21,
+        "byteIdentity": "PASS",
+        "httpRoutesAndRange": "PASS",
+        "phoneENES": "PASS28/28 declared checks",
+        "desktopENES": "PASS44/44 declared checks"
+      },
+      "sites": {
+        "status": "succeeded",
+        "projectId": "appgprj_6ae2409926cc819180f1453af398551d",
+        "sourceCommit": "6aaee8b1c83fe2f4c7249c3d1e76db293a4eec65",
+        "failedVersion97": "appgprj_6ae2409926cc819180f1453af398551d~appgver_84507d98d3b08191aeac9d24e0fd8346",
+        "failedDeployment97": "appgdep_6b1337e77eb081919098ee0be0e3e10a",
+        "earlierPackagingFailures": [
+          "Complete archive exceeded256MiB input",
+          "Remote build97 exceeded256MiB input",
+          "First trimmed local archive exceeded256MiB expanded size"
+        ],
+        "finalPackage": "QA/live/site-final-package.json",
+        "version": 97,
+        "versionId": "appgprj_6ae2409926cc819180f1453af398551d~appgver_84507d98d3b08191aeac9d24e0fd8346",
+        "deploymentId": "appgdep_6b1339e1b7c881918b709eb725394225",
+        "english": "https://eva-content-review.jdlagop.chatgpt.site/en",
+        "spanish": "https://eva-content-review.jdlagop.chatgpt.site/es",
+        "publishedUTC": "2026-12-04T22:08:52.603815+00:00",
+        "liveAssetWorkerIdentity": "PASS21/21",
+        "phoneENES": "PASS28/28",
+        "desktopENES": "PASS44/44",
+        "versionQualification": "Save deduplicated unchanged source C2 and reused version97 with the corrected archive. A new successful deployment replaces the earlier failed attempt. No version98 was created.",
+        "rangeQualification": "Static host returns HTTP200 full correct movie for Range rather than206partial; original optional strict Range failure retained, actual playback/controls pass."
+      },
+      "siteOnlyPackage": {
+        "bytes": 255826603,
+        "expandedFileBytes": 264680554,
+        "expandedTarBytes": 265431040,
+        "sha256": "497843fd81a3a9c41036eae3cc4284b8b56f74cf55223430e584cf25b3dd091f",
+        "fileCount": 933,
+        "excludedOnlyUnreferencedOldExperiments": [
+          "dist/client/art/runner-scroll/approach-paced-60-desktop.mp4",
+          "dist/client/art/runner-scroll/approach-paced-60-mobile.mp4",
+          "dist/client/art/runner-scroll/approach-reframed-60-desktop.mp4",
+          "dist/client/art/runner-scroll/approach-reframed-reverse-60-desktop.mp4",
+          "dist/client/art/runner-scroll/light-reframed-60-desktop.mp4",
+          "dist/client/art/runner-scroll/light-reframed-reverse-60-desktop.mp4",
+          "dist/client/art/tasso-home-video/process-1x-v1.mp4",
+          "dist/client/art/tasso-home-video/process-black-v1.mp4"
+        ],
+        "allHistoricalArchiveDownloadsIncluded": true,
+        "sourceAndCurrentApplicationUnchanged": true
+      },
+      "liveENESValidation": {
+        "phoneChecksPassed": 56,
+        "phoneChecksTotal": 56,
+        "desktopChecksPassed": 88,
+        "desktopChecksTotal": 88,
+        "languages": [
+          "en",
+          "es"
+        ],
+        "hosts": [
+          "Vercelmain",
+          "ExistingpublicreviewSite"
+        ],
+        "pageErrors": 0,
+        "desktopQuestionEvidenceReturnPNGIdentityAcrossHosts": true,
+        "physicalDeviceCertified": false
+      },
+      "laterDocumentationOnlyCommit": "Git HEAD after this receipt is committed records the follow-up. Deployed UI commit remains C2; do not self-embed the containing documentation commit SHA.",
+      "customerDomainDNSRealFlowCutover": false,
+      "authoritativeReceipt": "evidence/QA/PUBLICATION-RECEIPT.json"
+    },
     "preserved_lower_page_source": "fada0496dd1a206e3d862ca5d6364558661a1da7",
     "content_revision": "Alex review v9",
     "review_index": "docs/runner-final-20261204/REVIEW_INDEX.json",
-    "handoff": "docs/runner-final-20261204/MANAGER_HANDOFF.md"
+    "handoff": "docs/runner-final-20261204/MANAGER_HANDOFF.md",
+    "reviewed_source_commit": "8ee54ff2e7390e8e662ac86b73b7395df643e00e",
+    "deployed_source_commit": "6aaee8b1c83fe2f4c7249c3d1e76db293a4eec65",
+    "all_ten_independent_reviews_complete": true,
+    "strict_global_timing_pass": false
   },
   "latest_unified_landing": {
     "date": "2026-12-03",
@@ -82,8 +166,8 @@
   "schema_version": 1,
   "title": "EVA current UI7 runner review and publication handoff",
   "prepared_date": "2026-12-04",
-  "handoff_status": "UI7_FROZEN_NINE_SCOPED_REVIEWS_PASS_FINAL_TIMING_PUBLICATION_PENDING",
-  "immediate_instruction": "Continue from current_runner_repair and docs/runner-final-20261204/MANAGER_HANDOFF.md. UI7 is built and nine bounded visual/source/control scopes pass; final J03 analysis and publication remain pending. Preserve all Alexv9/lower-page/business work. Complete already-authorised routine verification/source publication without repeated confirmation; do not claim deployment without actual native receipts. Native70 and earlier proposal directions below are historical.",
+  "handoff_status": "PUBLISHED_VERIFIED_TWO_VISUAL_FIXES_WITH_DECLARED_COLD_AND_STRESS_LIMITS",
+  "immediate_instruction": "The two requested runner fixes are live on Vercel main and existing public review Site97, source C2/UI7. Read current_runner_repair and docs/runner-final-20261204/MANAGER_HANDOFF.md first. Preserve all unified Alexv9/lower-page/business work. Allten reviews complete with qualified J03 loading/stress limits; do not claim100percent strict tests or physical-device perfection. Existing scoped work and routine GitHub/Sites/Vercel publication remain owner-authorised; obey current runtime approval gates. Customerdomain/DNS/realflow cutover remains on hold.",
   "source_of_truth": {
     "checkout": "/workspace/eva-runner-final/site",
     "default_branch": "main",
@@ -95,7 +179,7 @@
     "static_output": "dist/client",
     "git_origin": "https://github.com/imthejuandi/EvaRebranded.git",
     "historical_github": "https://github.com/imthejuandi/EvaRebranded",
-    "github_status": "Canonical GitHub main; current UI7 review worktree is not yet recorded as a published commit. Record exact pushed/deployed SHAs separately.",
+    "github_status": "C2 reviewed UI published both hosts; GitHEAD may contain the later docs-only receipt commit.",
     "historical_site": "https://eva-system-04.jdlagop.chatgpt.site",
     "historical_provenance_file": "docs/migration-source.json",
     "historical_file_caution": "This file describes the earlier migration. The current hosting manifest and live Site receipts govern deployment identity.",
@@ -1902,11 +1986,12 @@
     }
   ],
   "next_session_start": [
-    "Read current_runner_repair, AGENTS.md, runner-final-20261204/MANAGER_HANDOFF.md and REVIEW_INDEX.json; preserve dirty work.",
-    "Finish final J03 analysis/any explicitly declared controls and index actual final reviewer receipts; no combined strict pass is currently claimed.",
-    "Preserve all business, clinical, dashboard and lower-page Alexv9 facts; only the bounded runner repairs are in scope.",
-    "Routine relevant checks/commits/source pushes/existing-preview publication remain authorised; follow active runtime gates and keep customer-domain/real-flow cutover on hold.",
-    "Publish only the exact checked source/build; verify both hosts EN/ES and record deployed UI receipts separately from later docs-only commits."
+    "Read AGENTS.md and current_runner_repair; then MANAGER_HANDOFF.md,REVIEW_INDEX.json and finalJ03verdict.",
+    "Inspect gitstatus and bothremoteheads; preserve dirty/concurrent changes.",
+    "Use C2/UI7 as publishedvisualbaseline; later docs-onlyHEAD doesnotmeananotheranimationversion.",
+    "Keep EN/ES copy,Alexv9dashboard/lowerpage,clinicalfacts,prices and accepted clocks/framing.",
+    "Known remaining performance work is cold whole-file readiness and forcedfallback scheduling; no universal100percentclaim. Do not restart oldgenericredesign proposals.",
+    "Routine scoped implementation/checks/sourcepush and existingpreviewpublication already authorised; ask only for genuinely missing decisions or actualruntimegates. Customerdomain/DNS/realintegration remainsheld."
   ],
   "engineering_workflow": {
     "runtime": "Node 24; Vinext/React static export. This new environment had no checkout/dependencies; current source was cloned from the existing Site remote and npm ci completed from the unchanged lockfile.",
@@ -2009,7 +2094,7 @@
     "archive": "lib/site-content/original-content.json",
     "availability": "Original public domain was inaccessible through the reader during the latest review; the local complete archive was used. Historical marketing claims need evidence before reuse."
   },
-  "new_session_prompt": "Continue EVA from the actual GitHub repository root (this Cloud checkout: /workspace/eva-runner-final/site). Read current_runner_repair, AGENTS.md and docs/runner-final-20261204/MANAGER_HANDOFF.md/REVIEW_INDEX.json. Current UI7 fingerprint 6d003f54ebac41fdd91ac96269cddc83cff292d53f9e8eda61c07b8ed2303c84 is built, with nine bounded visual/source/control scopes passing; final J03 timing analysis and publication are pending. Preserve the two specific runner fixes and all Alexv9/lower-page/business source. Do not reset to Native70, restart old proposals or ask again for already-authorised routine fixes/checks/commit/push/existing-preview publication. Active platform gates remain; customer-domain/DNS/real account/upload/purchase cutover is on hold. Record actual final native receipts and never infer publication from Git alone.",
+  "new_session_prompt": "The two requested runner fixes are live on Vercel main and existing public review Site97, source C2/UI7. Read current_runner_repair and docs/runner-final-20261204/MANAGER_HANDOFF.md first. Preserve all unified Alexv9/lower-page/business work. Allten reviews complete with qualified J03 loading/stress limits; do not claim100percent strict tests or physical-device perfection. Existing scoped work and routine GitHub/Sites/Vercel publication remain owner-authorised; obey current runtime approval gates. Customerdomain/DNS/realflow cutover remains on hold.",
   "coordination": {
     "note": "docs/SESSION_COORDINATION.json",
     "delivery": "Shared repository; direct messaging into the separate Codex chat is unavailable.",
@@ -2019,11 +2104,12 @@
   },
   "active_continuation": {
     "date": "2026-12-04",
-    "status": "UI7_FROZEN_NINE_SCOPED_REVIEWS_PASS_FINAL_TIMING_PUBLICATION_PENDING",
+    "status": "QUALIFIED_DELIVERY_UI7_NINE_BOUNDED_SCOPES_PASS_J03_STRICT_TIMING_FIX",
     "scope": "Two bounded runner repairs plus regressions found by actual frame review; all other current landing work preserved.",
     "current_ui_sha256": "6d003f54ebac41fdd91ac96269cddc83cff292d53f9e8eda61c07b8ed2303c84",
-    "public_version_claim": null,
-    "current_record": "docs/runner-final-20261204/MANAGER_HANDOFF.md"
+    "public_version_claim": "Vercel READY; Site 97 FAILED input limit; Site-only version 98 preparation pending",
+    "current_record": "docs/runner-final-20261204/MANAGER_HANDOFF.md",
+    "deployed_source_commit": "6aaee8b1c83fe2f4c7249c3d1e76db293a4eec65"
   },
   "content_refinement_completion": {
     "status": "All planned content and review-site browser QA complete",
@@ -2795,5 +2881,6 @@
       "status": "Native70 remains live; isolated explanation preview rendered in nine profiles. New independent judge: ready to show, no critical failure or required revision. Preview is not applied to main or published."
     }
   },
-  "updated_utc": "2026-12-04T21:53:21.401507+00:00"
+  "updated_utc": "2026-12-04T21:53:21.401507+00:00",
+  "current_release_precedence": "Current runner repair/publication fields supersede older Native70 and isolated-proposal directives. Historical release facts and business/content decisions remain preserved."
 }

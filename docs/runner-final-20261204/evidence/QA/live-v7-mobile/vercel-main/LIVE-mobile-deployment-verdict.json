@@ -1,0 +1,148 @@
+{
+  "judge": "J05 live mobile smoke",
+  "UTC": "2026-12-04T22:05:06.684634+00:00",
+  "verdict": "PASS",
+  "origin": "https://eva-rebranded.vercel.app",
+  "UI": "6d003f54ebac41fdd91ac96269cddc83cff292d53f9e8eda61c07b8ed2303c84",
+  "frozenReceiptSHA256": "511575346b8e2d9a143528511d6328fe4b95271165c0b44cd6f66cf37e57f6a5",
+  "viewport": {
+    "width": 393,
+    "height": 844,
+    "DPR": 1,
+    "touch": true
+  },
+  "cases": [
+    {
+      "locale": "en",
+      "url": "https://eva-rebranded.vercel.app/en",
+      "verdict": "PASS",
+      "checks": {
+        "actual hydrated trigger marker": true,
+        "final A source dimensions and native rate": true,
+        "final B HD pixels": true,
+        "actual preword screenshots have zero ink beforeF255": true,
+        "forward trace has no early reading text or ink": true,
+        "Q/E camera poses identical": true,
+        "Q/E reading bottom gaps14px": true,
+        "no horizontal overflow": true,
+        "next/back and touch reverse completed": true,
+        "Skip focuses static reading": true,
+        "instant top return selects original hero": true,
+        "no browser errors or network mutation attempts": true,
+        "actual images independently reviewed": true,
+        "owned browser closed": true
+      },
+      "passed": 14,
+      "total": 14,
+      "rawReceipt": "/workspace/eva-runner-final/QA/live-v7-mobile/vercel-main/en/receipt.json",
+      "rawReceiptSHA256": "c9b3322974f717ab699455d9dff1adc0dc3cca15610f416f92b2df86e3441474",
+      "earlyCapturedFrameWindows": [
+        {
+          "target": 60,
+          "before": 60,
+          "after": 70,
+          "file": "/workspace/eva-runner-final/QA/live-v7-mobile/vercel-main/en/early-60.png"
+        },
+        {
+          "target": 180,
+          "before": 182,
+          "after": 200,
+          "file": "/workspace/eva-runner-final/QA/live-v7-mobile/vercel-main/en/early-180.png"
+        },
+        {
+          "target": 230,
+          "before": 230,
+          "after": 239,
+          "file": "/workspace/eva-runner-final/QA/live-v7-mobile/vercel-main/en/early-230.png"
+        }
+      ],
+      "liveForwardPrewordRows": 258,
+      "earlyTextOrInkFaults": 0,
+      "bottomGap": {
+        "question": 14,
+        "evidence": 14
+      },
+      "QEvidenceImages": [
+        "/workspace/eva-runner-final/QA/live-v7-mobile/vercel-main/en/question.png",
+        "/workspace/eva-runner-final/QA/live-v7-mobile/vercel-main/en/evidence.png"
+      ],
+      "manualFinding": "Uncut runner visible before words; independent reading backdrop arrives with words. Final held portrait is proportional and photographic; rounded B halo and readable context/source text preserved. Reverse hero, static Skip reading and top-reset screenshots inspected.",
+      "browserClosed": true
+    },
+    {
+      "locale": "es",
+      "url": "https://eva-rebranded.vercel.app/es",
+      "verdict": "PASS",
+      "checks": {
+        "actual hydrated trigger marker": true,
+        "final A source dimensions and native rate": true,
+        "final B HD pixels": true,
+        "actual preword screenshots have zero ink beforeF255": true,
+        "forward trace has no early reading text or ink": true,
+        "Q/E camera poses identical": true,
+        "Q/E reading bottom gaps14px": true,
+        "no horizontal overflow": true,
+        "next/back and touch reverse completed": true,
+        "Skip focuses static reading": true,
+        "instant top return selects original hero": true,
+        "no browser errors or network mutation attempts": true,
+        "actual images independently reviewed": true,
+        "owned browser closed": true
+      },
+      "passed": 14,
+      "total": 14,
+      "rawReceipt": "/workspace/eva-runner-final/QA/live-v7-mobile/vercel-main/es/receipt.json",
+      "rawReceiptSHA256": "4be435c1aaa4d97964e15555f9cc52586c50c0eb1fca5008bb63fed899e8f403",
+      "earlyCapturedFrameWindows": [
+        {
+          "target": 60,
+          "before": 60,
+          "after": 65,
+          "file": "/workspace/eva-runner-final/QA/live-v7-mobile/vercel-main/es/early-60.png"
+        },
+        {
+          "target": 180,
+          "before": 181,
+          "after": 187,
+          "file": "/workspace/eva-runner-final/QA/live-v7-mobile/vercel-main/es/early-180.png"
+        },
+        {
+          "target": 230,
+          "before": 230,
+          "after": 238,
+          "file": "/workspace/eva-runner-final/QA/live-v7-mobile/vercel-main/es/early-230.png"
+        }
+      ],
+      "liveForwardPrewordRows": 253,
+      "earlyTextOrInkFaults": 0,
+      "bottomGap": {
+        "question": 14,
+        "evidence": 14
+      },
+      "QEvidenceImages": [
+        "/workspace/eva-runner-final/QA/live-v7-mobile/vercel-main/es/question.png",
+        "/workspace/eva-runner-final/QA/live-v7-mobile/vercel-main/es/evidence.png"
+      ],
+      "manualFinding": "Uncut runner visible before words; independent reading backdrop arrives with words. Final held portrait is proportional and photographic; rounded B halo and readable context/source text preserved. Reverse hero, static Skip reading and top-reset screenshots inspected.",
+      "browserClosed": true
+    }
+  ],
+  "totalChecks": 28,
+  "passedChecks": 28,
+  "sourceAndDeploymentEdits": false,
+  "customerFlowsOpened": false,
+  "networkPolicy": "Only GET/HEAD/OPTIONS permitted; fetch mutations and beacons blocked. No attempted mutation observed.",
+  "qualification": [
+    "Actual live EN and ES headless Chromium phone emulation, one context each; not physical iPhone/Safari certification.",
+    "Screenshot collection intentionally adds overhead. No new strict timing or60fps/perfect-every-hardware-frame claim.",
+    "Original strict timing matrix5/9 and its remaining forced-fallback microstress warnings remain separately disclosed; this smoke does not override it.",
+    "Root independently verifies deployed source commit, all20 runtime asset hashes and worker/route identity. This report records actual live visual/control behavior."
+  ],
+  "allBrowsersClosed": true,
+  "deployment": {
+    "provider": "Vercel",
+    "id": "dpl_DGLaKzmtVQhySFeFjFCDJ3oGi1X3",
+    "commit": "6aaee8b1c83fe2f4c7249c3d1e76db293a4eec65",
+    "readinessVerifiedBy": "root; actual live phone routes checked byJ05"
+  }
+}

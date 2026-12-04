@@ -1,0 +1,35 @@
+{
+  "method": "Derived from existing immutable samples only. No numeric threshold relaxed. First observed source-state changes differ from later rAF read times; neither independently gives optical presentation time.",
+  "desktopForcedA": {
+    "actualInputMs": 3267.8,
+    "firstSignificantRafResponseMs": 3407.2,
+    "responseMs": 139.4,
+    "initialSmallerChangeMs": 3308.5,
+    "initialForeground": "0.999968",
+    "firstF66MutationMs": 5405.5,
+    "firstF71MutationMs": 5500.6,
+    "sourceStateLifetimeMs": 95.1,
+    "lateF66RafReadMs": 5495.2,
+    "F71RafReadMs": 5504.2,
+    "lateReadDeltaMs": 9,
+    "F66ObserverWallCostMs": 58.6,
+    "mainTask": [
+      5400.2,
+      94
+    ],
+    "qualification": "The5frame state change spans95.1ms when first changes are used,so raw late-read9ms does not demonstrate visual acceleration. Raw strict jump remains retained."
+  },
+  "forcedBNominalHolds": {
+    "desktop": {
+      "nominalMs": 100.1,
+      "actualReadMs": 94.7,
+      "nativeCompositorSubmissionsBetweenCallbacks": 6
+    },
+    "mobile": {
+      "nominalMs": 100.1,
+      "actualReadMs": 29.4,
+      "qualification": "LaterAcallbacks during sampledentry also have longer gaps;keep all rawcounter evidence."
+    }
+  },
+  "BDecoderCounters": "B is a hidden native decoder feeding the visible canvas. Its getVideoPlaybackQuality dropped counts are not directly the visible canvas dropped-frame rate;1.2xsource also exceeds60Hz display cadence."
+}

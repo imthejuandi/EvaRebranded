@@ -1,0 +1,86 @@
+{
+  "judge": "J06",
+  "UTC": "2026-12-04T22:10:46.130777+00:00",
+  "verdict": "PASS",
+  "scope": "Bounded actual public desktop smoke on both deployed redesign hosts, EN/ES1440x900.",
+  "frozenUI": "6d003f54ebac41fdd91ac96269cddc83cff292d53f9e8eda61c07b8ed2303c84",
+  "deployedUICommit": "6aaee8b1c83fe2f4c7249c3d1e76db293a4eec65",
+  "publicationAuthorityReportedByRoot": {
+    "vercelDeployment": "dpl_DGLaKzmtVQhySFeFjFCDJ3oGi1X3",
+    "siteVersion": 97,
+    "siteVersionID": "appgprj_6ae2409926cc819180f1453af398551d~appgver_84507d98d3b08191aeac9d24e0fd8346",
+    "siteSucceededDeployment": "appgdep_6b1339e1b7c881918b709eb725394225",
+    "siteHistoricalFailedAttempt": "appgdep_6b1337e77eb081919098ee0be0e3e10a",
+    "note": "Deployment IDs supplied by root native publication receipts; this judge independently exercised the current public routes, not version query pins."
+  },
+  "liveReports": [
+    {
+      "path": "/workspace/eva-runner-final/QA/desktop-layout/live-vercel/J06-live-verdict.json",
+      "sha256": "f847a33d1983c6e450fc6b3fc94d6f5d8692d853596f860759b50b832c6a49ab",
+      "verdict": "PASS",
+      "checks": 44
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/desktop-layout/live-site-v97/J06-live-verdict.json",
+      "sha256": "ff75132646d0d77b6c71afc627d97c92b79f2ed9584864c2571824ce500e3711",
+      "verdict": "PASS",
+      "checks": 44
+    }
+  ],
+  "caseCount": 4,
+  "checksPassed": 88,
+  "checkCount": 88,
+  "actualScreenshots": 28,
+  "questionEvidenceCrossHostPNGComparison": [
+    {
+      "locale": "en",
+      "state": "question",
+      "vercelSHA256": "335859e108ef398ffab4ca918d0109a58d50483e821c57a3ca9075c21ef2c1e6",
+      "siteSHA256": "335859e108ef398ffab4ca918d0109a58d50483e821c57a3ca9075c21ef2c1e6",
+      "fullPNGExactAcrossHosts": true
+    },
+    {
+      "locale": "en",
+      "state": "evidence",
+      "vercelSHA256": "5d082d389b564065de8f6b14b45099f1b4cadad3a45976fe949e9a116d43a99f",
+      "siteSHA256": "5d082d389b564065de8f6b14b45099f1b4cadad3a45976fe949e9a116d43a99f",
+      "fullPNGExactAcrossHosts": true
+    },
+    {
+      "locale": "en",
+      "state": "question-return",
+      "vercelSHA256": "335859e108ef398ffab4ca918d0109a58d50483e821c57a3ca9075c21ef2c1e6",
+      "siteSHA256": "335859e108ef398ffab4ca918d0109a58d50483e821c57a3ca9075c21ef2c1e6",
+      "fullPNGExactAcrossHosts": true
+    },
+    {
+      "locale": "es",
+      "state": "question",
+      "vercelSHA256": "bd6dfa59bacbef1f6db0894e9eda29da46edbef62253ad805bd00756bde94d43",
+      "siteSHA256": "bd6dfa59bacbef1f6db0894e9eda29da46edbef62253ad805bd00756bde94d43",
+      "fullPNGExactAcrossHosts": true
+    },
+    {
+      "locale": "es",
+      "state": "evidence",
+      "vercelSHA256": "141c7062e135fdc5826d5b9bde56c6fef4e2e7c1c7a61336f598996e63b0e2ab",
+      "siteSHA256": "141c7062e135fdc5826d5b9bde56c6fef4e2e7c1c7a61336f598996e63b0e2ab",
+      "fullPNGExactAcrossHosts": true
+    },
+    {
+      "locale": "es",
+      "state": "question-return",
+      "vercelSHA256": "bd6dfa59bacbef1f6db0894e9eda29da46edbef62253ad805bd00756bde94d43",
+      "siteSHA256": "bd6dfa59bacbef1f6db0894e9eda29da46edbef62253ad805bd00756bde94d43",
+      "fullPNGExactAcrossHosts": true
+    }
+  ],
+  "allFourCasesNoPageOrHarnessErrors": true,
+  "allOwnedBrowsersClosed": true,
+  "notCertified": [
+    "Physical Mac/iPhone/iPadSafari performance",
+    "New every-frame source audit or repeated14profile matrix",
+    "Performance timing while concurrent live smoke runs",
+    "Customer account/upload/purchase/backend integration or customer-domain cutover"
+  ]
+}

@@ -1,0 +1,1212 @@
+{
+  "sealedUTC": "2026-12-04T22:01:12.780352+00:00",
+  "candidate": "frozen-ui-v7",
+  "uiSHA256": "6d003f54ebac41fdd91ac96269cddc83cff292d53f9e8eda61c07b8ed2303c84",
+  "receiptSHA256": "511575346b8e2d9a143528511d6328fe4b95271165c0b44cd6f66cf37e57f6a5",
+  "design": "Exactly four approved failed IDs, once each, unchanged application; minimal instrumentation is a causal comparison, not replacement of the nine-context evidence.",
+  "amendment": "/workspace/eva-runner-final/QA/playback/minimal-control-amendment.json",
+  "amendmentSHA256": "fa42148aa40d6123ba583dff9d201482f4bdcec7a6e831f224cc245a89e5872b",
+  "preflight": {
+    "receipt": "/workspace/eva-runner-final/QA/frozen-ui-v7.json",
+    "receiptSHA256": "511575346b8e2d9a143528511d6328fe4b95271165c0b44cd6f66cf37e57f6a5",
+    "sourceSHA256": {
+      "RunnerScrollArc.tsx": "5353c2ef026af71f0ad53da82815fd288c29130b3a425c16f2e6aadb57dfef68",
+      "runner-backlight.ts": "52632a2e54a211be404bc48e278b0eaec2c3ed9144862840850250dc10dbdcf9",
+      "runner-lighting-keyframes.ts": "30d919ba7e0dcdcb6dea37786074dd42258bc750a39883a1438bb1e60e4d1691",
+      "runner-focus-frames.ts": "3e878462c082b5d1d6893e24cf37a1aaf203927cdbe2d2f8f8367c79d7138a2a",
+      "runner-trigger-player.ts": "0f8800a579dda2fbe3e3f3146312c7ab06b78b57c39f0afec4646687ec86eae7",
+      "runner-support-layout.json": "1b4c22b53ec066acdf3739fc3cda61fc9ff4c8c2318b51da6a136fde70f4f121",
+      "runner-scroll-arc.css": "a1fa092119862ab07027285caa5d0f57da51dfe415c9c8997cc56cb5e7ab25cd",
+      "runner-camera-data.json": "4c616fb2e81873a9a7d5b510aad50ed738b40f63d1f7853b41feb5049eb2405a",
+      "runner-camera.ts": "2bb94b2551ce9738a083e4c377a41c46bc51c255cb7f947dec658a711317bdf3",
+      "runner-reading-clock.ts": "ba89cce4df43ba420aa17d6ec95c63cae15edc63cd7ab7d0c029d06360353176",
+      "ScrollStory.tsx": "55291442f43574cc632a7ce5f853512b85bbe9cb4f750673444da882a4a82d4f",
+      "runner-approach-clock.ts": "ed3626d6f4fcd1f77b00c21d568d35ee99d783f65f4a317a575eaaad7392f635",
+      "use-runner-video-source.ts": "6a2cca65f837b26c1eb926161f6af3fbad23b04cfce7313a2e1ee7aef81d7df2",
+      "runner-support-bounds.json": "c05ad395678da36599409315f8eacd5a725e8493a9b09bf89f5b55cdf6c80049"
+    },
+    "instrumentationMode": "minimal-causal-control",
+    "harnessSHA256": "436f55d88d726e35e7131c2f8d027babcc26db686015b68310fd7d7992f3b7d9",
+    "minimalInstallSHA256": "1f00fda86d34d662f95fd72ea2c50207f3491c07319b7c1ffec02378dacb76cb",
+    "uiSHA256": "6d003f54ebac41fdd91ac96269cddc83cff292d53f9e8eda61c07b8ed2303c84",
+    "assets": [
+      {
+        "path": "public/art/runner-scroll/final-20261204/approach-complete-60-desktop.mp4",
+        "sha256": "d0e40003ef68042aabb63f31379e68e52443888cbfbcf7fb5822bc8aeb1780ea",
+        "bytes": 8289585,
+        "publicMatches": true,
+        "distMatches": true
+      },
+      {
+        "path": "public/art/runner-scroll/final-20261204/approach-complete-hold-60-desktop.png",
+        "sha256": "d216e125580874a23399710f7131807945fdd9d85e798655e5d50cc7902a25a0",
+        "bytes": 2456748,
+        "publicMatches": true,
+        "distMatches": true
+      },
+      {
+        "path": "public/art/runner-scroll/final-20261204/approach-complete-reverse-60-desktop.mp4",
+        "sha256": "6d05bcddecb2f849165091d74b31f302e65cd2bd3b040ad97e01699e9be1cc65",
+        "bytes": 9097635,
+        "publicMatches": true,
+        "distMatches": true
+      },
+      {
+        "path": "public/art/runner-scroll/final-20261204/backlight-photographic-60-desktop.png",
+        "sha256": "08011867d5ccbce9a3a52b9a468747af168a70ce584ef5a12652c06e70345145",
+        "bytes": 867144,
+        "publicMatches": true,
+        "distMatches": true
+      },
+      {
+        "path": "public/art/runner-scroll/final-20261204/focus-complete-desktop/00.webp",
+        "sha256": "1938a36432d416477da861395218e52440c27755f3d336cd42b4b3246a55ae5b",
+        "bytes": 200294,
+        "publicMatches": true,
+        "distMatches": true
+      },
+      {
+        "path": "public/art/runner-scroll/final-20261204/focus-complete-desktop/01.webp",
+        "sha256": "707472ee16925eb5e70b786207320578eb3df805a4d113d8c9af91d873394257",
+        "bytes": 347006,
+        "publicMatches": true,
+        "distMatches": true
+      },
+      {
+        "path": "public/art/runner-scroll/final-20261204/focus-complete-desktop/02.webp",
+        "sha256": "f58bb8690d5d64028aeaf9171b8dd3b39a2af26bfdfe0544f18dfc2fcfc3bbba",
+        "bytes": 477244,
+        "publicMatches": true,
+        "distMatches": true
+      },
+      {
+        "path": "public/art/runner-scroll/final-20261204/focus-complete-desktop/03.webp",
+        "sha256": "920999793d2e94b0edaabeb89e5e1031a02e2e8b6095a03dd296fffd45b122c5",
+        "bytes": 583480,
+        "publicMatches": true,
+        "distMatches": true
+      },
+      {
+        "path": "public/art/runner-scroll/final-20261204/focus-complete-desktop/04.webp",
+        "sha256": "cda125ac5520e4eccba3d2651e29f4b2f6d6af8c6ba6d32ac9734bbea253057a",
+        "bytes": 810672,
+        "publicMatches": true,
+        "distMatches": true
+      },
+      {
+        "path": "public/art/runner-scroll/final-20261204/focus-complete-desktop/05.webp",
+        "sha256": "0778158dd56359f954154522f492bdb76c50679757737b7297fc25128e9141bc",
+        "bytes": 847154,
+        "publicMatches": true,
+        "distMatches": true
+      },
+      {
+        "path": "public/art/runner-scroll/final-20261204/focus-complete-desktop/06.webp",
+        "sha256": "3068a764013273759e0294d060e66acf70690c2a286d002bdb07d8651a7507a2",
+        "bytes": 1034140,
+        "publicMatches": true,
+        "distMatches": true
+      },
+      {
+        "path": "public/art/runner-scroll/final-20261204/focus-complete-desktop/07.webp",
+        "sha256": "2f1873e0fa492507e65d848a64796bf8288d277f9b5a75149c0f765b876e6214",
+        "bytes": 1200086,
+        "publicMatches": true,
+        "distMatches": true
+      },
+      {
+        "path": "public/art/runner-scroll/final-20261204/focus-complete-desktop/08.webp",
+        "sha256": "e85b4e8c6b0ae2c9ff43cc309afaa7c8778ca76e4f426dbd927ed16e638ec22b",
+        "bytes": 1205596,
+        "publicMatches": true,
+        "distMatches": true
+      },
+      {
+        "path": "public/art/runner-scroll/final-20261204/focus-complete-desktop/09.webp",
+        "sha256": "d6e4e438ac07dbd87a55fda564895bc4dcd9a8d91b3bdbe8186d12386bc2f361",
+        "bytes": 1119300,
+        "publicMatches": true,
+        "distMatches": true
+      },
+      {
+        "path": "public/art/runner-scroll/final-20261204/focus-complete-desktop/native-preroll.webp",
+        "sha256": "b34df96f9ead91ae77ed205d6b5376415a92d9794679db74dca48cb513ab969f",
+        "bytes": 182022,
+        "publicMatches": true,
+        "distMatches": true
+      },
+      {
+        "path": "public/art/runner-scroll/final-20261204/focus-complete-desktop/native-release.webp",
+        "sha256": "b498a54cbe80131e2addc296bcb903519de2f326b9de47b7d2caa3254f8c6c9a",
+        "bytes": 729672,
+        "publicMatches": true,
+        "distMatches": true
+      },
+      {
+        "path": "public/art/runner-scroll/final-20261204/light-photographic-60-desktop.mp4",
+        "sha256": "e06f8cf61307026d20c25e21557c0825cc502c25df234285f3b082ec53bd0a38",
+        "bytes": 1360458,
+        "publicMatches": true,
+        "distMatches": true
+      },
+      {
+        "path": "public/art/runner-scroll/final-20261204/light-photographic-reverse-60-desktop.mp4",
+        "sha256": "827511ff68c30fce41d7edcae832c6600d55a8cbae4de903d8c905af47f376fa",
+        "bytes": 1441146,
+        "publicMatches": true,
+        "distMatches": true
+      },
+      {
+        "path": "public/art/runner-scroll/final-20261204/lighting-hd.pack",
+        "sha256": "f36151e554e43046fafd305c4d47a18ad0eb056556e892138e1afd8169205995",
+        "bytes": 2752385,
+        "publicMatches": true,
+        "distMatches": true
+      },
+      {
+        "path": "public/art/runner-scroll/final-20261204/reading-boundary.png",
+        "sha256": "17bda81a8bbcfdc09f1fc8ab8dc5e521c25add3963499e8034a6e6bc1f657fba",
+        "bytes": 46899,
+        "publicMatches": true,
+        "distMatches": true
+      }
+    ],
+    "workerIdentity": {
+      "publicSHA256": "92ffce251b5bc1d6e9ec2119b4a0e1c04ce5ddb315c00775764eca8067a612d8",
+      "distSHA256": "92ffce251b5bc1d6e9ec2119b4a0e1c04ce5ddb315c00775764eca8067a612d8",
+      "frozenSHA256": "92ffce251b5bc1d6e9ec2119b4a0e1c04ce5ddb315c00775764eca8067a612d8"
+    },
+    "origin": "http://127.0.0.1:4318",
+    "date": "2026-12-04T21:56:10.283Z"
+  },
+  "runReceipt": {
+    "cases": [
+      {
+        "name": "desktop-forced-A-fallback",
+        "error": null,
+        "path": "/workspace/eva-runner-final/QA/playback/run-ui-v7-minimal/desktop-forced-A-fallback",
+        "browserClosed": true
+      },
+      {
+        "name": "desktop-forced-B-bank",
+        "error": null,
+        "path": "/workspace/eva-runner-final/QA/playback/run-ui-v7-minimal/desktop-forced-B-bank",
+        "browserClosed": true
+      },
+      {
+        "name": "mobile-forced-B-bank",
+        "error": null,
+        "path": "/workspace/eva-runner-final/QA/playback/run-ui-v7-minimal/mobile-forced-B-bank",
+        "browserClosed": true
+      },
+      {
+        "name": "mobile-A-stalled-F200",
+        "error": null,
+        "path": "/workspace/eva-runner-final/QA/playback/run-ui-v7-minimal/mobile-A-stalled-F200",
+        "browserClosed": true
+      }
+    ],
+    "finished": "2026-12-04T21:57:31.845Z",
+    "allBrowsersClosed": true,
+    "sourceUnchanged": true,
+    "before": {
+      "RunnerScrollArc.tsx": "5353c2ef026af71f0ad53da82815fd288c29130b3a425c16f2e6aadb57dfef68",
+      "runner-backlight.ts": "52632a2e54a211be404bc48e278b0eaec2c3ed9144862840850250dc10dbdcf9",
+      "runner-lighting-keyframes.ts": "30d919ba7e0dcdcb6dea37786074dd42258bc750a39883a1438bb1e60e4d1691",
+      "runner-focus-frames.ts": "3e878462c082b5d1d6893e24cf37a1aaf203927cdbe2d2f8f8367c79d7138a2a",
+      "runner-trigger-player.ts": "0f8800a579dda2fbe3e3f3146312c7ab06b78b57c39f0afec4646687ec86eae7",
+      "runner-support-layout.json": "1b4c22b53ec066acdf3739fc3cda61fc9ff4c8c2318b51da6a136fde70f4f121",
+      "runner-scroll-arc.css": "a1fa092119862ab07027285caa5d0f57da51dfe415c9c8997cc56cb5e7ab25cd",
+      "runner-camera-data.json": "4c616fb2e81873a9a7d5b510aad50ed738b40f63d1f7853b41feb5049eb2405a",
+      "runner-camera.ts": "2bb94b2551ce9738a083e4c377a41c46bc51c255cb7f947dec658a711317bdf3",
+      "runner-reading-clock.ts": "ba89cce4df43ba420aa17d6ec95c63cae15edc63cd7ab7d0c029d06360353176",
+      "ScrollStory.tsx": "55291442f43574cc632a7ce5f853512b85bbe9cb4f750673444da882a4a82d4f",
+      "runner-approach-clock.ts": "ed3626d6f4fcd1f77b00c21d568d35ee99d783f65f4a317a575eaaad7392f635",
+      "use-runner-video-source.ts": "6a2cca65f837b26c1eb926161f6af3fbad23b04cfce7313a2e1ee7aef81d7df2",
+      "runner-support-bounds.json": "c05ad395678da36599409315f8eacd5a725e8493a9b09bf89f5b55cdf6c80049"
+    },
+    "after": {
+      "RunnerScrollArc.tsx": "5353c2ef026af71f0ad53da82815fd288c29130b3a425c16f2e6aadb57dfef68",
+      "runner-backlight.ts": "52632a2e54a211be404bc48e278b0eaec2c3ed9144862840850250dc10dbdcf9",
+      "runner-lighting-keyframes.ts": "30d919ba7e0dcdcb6dea37786074dd42258bc750a39883a1438bb1e60e4d1691",
+      "runner-focus-frames.ts": "3e878462c082b5d1d6893e24cf37a1aaf203927cdbe2d2f8f8367c79d7138a2a",
+      "runner-trigger-player.ts": "0f8800a579dda2fbe3e3f3146312c7ab06b78b57c39f0afec4646687ec86eae7",
+      "runner-support-layout.json": "1b4c22b53ec066acdf3739fc3cda61fc9ff4c8c2318b51da6a136fde70f4f121",
+      "runner-scroll-arc.css": "a1fa092119862ab07027285caa5d0f57da51dfe415c9c8997cc56cb5e7ab25cd",
+      "runner-camera-data.json": "4c616fb2e81873a9a7d5b510aad50ed738b40f63d1f7853b41feb5049eb2405a",
+      "runner-camera.ts": "2bb94b2551ce9738a083e4c377a41c46bc51c255cb7f947dec658a711317bdf3",
+      "runner-reading-clock.ts": "ba89cce4df43ba420aa17d6ec95c63cae15edc63cd7ab7d0c029d06360353176",
+      "ScrollStory.tsx": "55291442f43574cc632a7ce5f853512b85bbe9cb4f750673444da882a4a82d4f",
+      "runner-approach-clock.ts": "ed3626d6f4fcd1f77b00c21d568d35ee99d783f65f4a317a575eaaad7392f635",
+      "use-runner-video-source.ts": "6a2cca65f837b26c1eb926161f6af3fbad23b04cfce7313a2e1ee7aef81d7df2",
+      "runner-support-bounds.json": "c05ad395678da36599409315f8eacd5a725e8493a9b09bf89f5b55cdf6c80049"
+    },
+    "combinedAcceptance": "NOT VERIFIED; independent timing only"
+  },
+  "controls": [
+    {
+      "case": "desktop-forced-A-fallback",
+      "full": {
+        "case": "desktop-forced-A-fallback",
+        "strictVerdict": "FIX",
+        "failures": [
+          "A clock/source-index/reading or declared fault-contract guards",
+          "B first-use/startup/delivery/movement guards"
+        ],
+        "snapshotCostMs": {
+          "p95": 0.6000000014901161,
+          "max": 25.600000001490116
+        },
+        "A": [
+          {
+            "event": "forward-gesture-intent",
+            "strictVerdict": "FIX",
+            "failedChecks": [
+              "gestureToFirstResponse",
+              "noElapsedTimeFrameJump"
+            ],
+            "gestureToFirstResponseMs": 139.39999999850988,
+            "inputToCameraFirstMovementMs": 1129.1000000014901,
+            "inputToQuestionOrHeroMs": 6037.0,
+            "readinessHoldAfterOutroMs": 0.0,
+            "movingDurationMs": 4964.39999999851,
+            "maxNominalIndexDwellMs": 83.30000000000018,
+            "maxActualSampleDwellMs": 94.59999999403954,
+            "rAFP95Ms": 16.799999999999272,
+            "maxRAFGapMs": 83.30000000000018,
+            "faultContract": null,
+            "retainedLongHolds": []
+          },
+          {
+            "event": "reverse-A-gesture-intent",
+            "strictVerdict": "PASS",
+            "failedChecks": [],
+            "gestureToFirstResponseMs": 52.0,
+            "inputToCameraFirstMovementMs": 100.79999999701977,
+            "inputToQuestionOrHeroMs": 5065.5,
+            "readinessHoldAfterOutroMs": 0.0,
+            "movingDurationMs": 4964.4000000059605,
+            "maxNominalIndexDwellMs": 66.70000000000073,
+            "maxActualSampleDwellMs": 56.20000000298023,
+            "rAFP95Ms": 16.700000000000728,
+            "maxRAFGapMs": 66.70000000000073,
+            "faultContract": null,
+            "retainedLongHolds": []
+          }
+        ],
+        "B": [
+          {
+            "direction": "forward",
+            "strictVerdict": "FIX",
+            "failedChecks": [
+              "interiorDwell"
+            ],
+            "startupMs": 69.39999999850988,
+            "firstMutationMs": 57.100000001490116,
+            "clickToCompleteMs": 2113.0,
+            "maximumInteriorDwellMs": 106.20000000298023
+          },
+          {
+            "direction": "reverse",
+            "strictVerdict": "PASS",
+            "failedChecks": [],
+            "startupMs": 78.59999999403954,
+            "firstMutationMs": 65.29999999701977,
+            "clickToCompleteMs": 2097.39999999851,
+            "maximumInteriorDwellMs": 40.20000000298023
+          }
+        ],
+        "staleReturnOverlayRowCount": 0,
+        "reset": null,
+        "browserClosed": true,
+        "pageErrors": [],
+        "harnessError": null
+      },
+      "minimal": {
+        "case": "desktop-forced-A-fallback",
+        "strictVerdict": "FIX",
+        "failures": [
+          "A clock/source-index/reading or declared fault-contract guards"
+        ],
+        "snapshotCostMs": {
+          "p95": 0.19999999552965164,
+          "max": 1.3999999985098839
+        },
+        "A": [
+          {
+            "event": "forward-gesture-intent",
+            "strictVerdict": "FIX",
+            "failedChecks": [
+              "AFullMovingDuration",
+              "sourceIndexDwell",
+              "cameraRate"
+            ],
+            "gestureToFirstResponseMs": 32.79999999701977,
+            "inputToCameraFirstMovementMs": 1123.5,
+            "inputToQuestionOrHeroMs": 6670.10000000149,
+            "readinessHoldAfterOutroMs": 0.0,
+            "movingDurationMs": 5616.60000000149,
+            "maxNominalIndexDwellMs": 166.69999999999982,
+            "maxActualSampleDwellMs": 180.90000000596046,
+            "rAFP95Ms": 16.700000000000728,
+            "maxRAFGapMs": 66.70000000000073,
+            "faultContract": null,
+            "retainedLongHolds": [
+              {
+                "value": 29,
+                "start": 5189.3,
+                "startNow": 5189.70000000298,
+                "last": 5339.3,
+                "lastNow": 5339.70000000298,
+                "samples": 10,
+                "sources": [
+                  "frames"
+                ],
+                "end": 5356,
+                "endNow": 5356.39999999851,
+                "closedByObservedChange": true,
+                "dwellMs": 166.69999999999982,
+                "sampleDwellMs": 166.69999999552965
+              },
+              {
+                "value": 149,
+                "start": 7439.2,
+                "startNow": 7439.79999999702,
+                "last": 7589.2,
+                "lastNow": 7615.70000000298,
+                "samples": 10,
+                "sources": [
+                  "frames"
+                ],
+                "end": 7605.8,
+                "endNow": 7620.70000000298,
+                "closedByObservedChange": true,
+                "dwellMs": 166.60000000000036,
+                "sampleDwellMs": 180.90000000596046
+              },
+              {
+                "value": 239,
+                "start": 9089.1,
+                "startNow": 9089.60000000149,
+                "last": 9205.8,
+                "lastNow": 9206.79999999702,
+                "samples": 8,
+                "sources": [
+                  "frames"
+                ],
+                "end": 9222.5,
+                "endNow": 9222.89999999851,
+                "closedByObservedChange": true,
+                "dwellMs": 133.39999999999964,
+                "sampleDwellMs": 133.29999999701977
+              },
+              {
+                "value": 269,
+                "start": 9705.7,
+                "startNow": 9709.79999999702,
+                "last": 9839.1,
+                "lastNow": 9845.10000000149,
+                "samples": 9,
+                "sources": [
+                  "frames"
+                ],
+                "end": 9855.8,
+                "endNow": 9856.20000000298,
+                "closedByObservedChange": true,
+                "dwellMs": 150.09999999999854,
+                "sampleDwellMs": 146.40000000596046
+              }
+            ]
+          },
+          {
+            "event": "reverse-A-gesture-intent",
+            "strictVerdict": "PASS",
+            "failedChecks": [],
+            "gestureToFirstResponseMs": 50.19999999552965,
+            "inputToCameraFirstMovementMs": 93.0,
+            "inputToQuestionOrHeroMs": 5062.19999999553,
+            "readinessHoldAfterOutroMs": 0.0,
+            "movingDurationMs": 4966.4000000059605,
+            "maxNominalIndexDwellMs": 33.400000000001455,
+            "maxActualSampleDwellMs": 31.100000001490116,
+            "rAFP95Ms": 16.799999999999272,
+            "maxRAFGapMs": 33.400000000001455,
+            "faultContract": null,
+            "retainedLongHolds": []
+          }
+        ],
+        "B": [
+          {
+            "direction": "forward",
+            "strictVerdict": "PASS",
+            "failedChecks": [],
+            "startupMs": 71.5,
+            "firstMutationMs": 58.80000000447035,
+            "clickToCompleteMs": 2085.8000000044703,
+            "maximumInteriorDwellMs": 49.899999999999636
+          },
+          {
+            "direction": "reverse",
+            "strictVerdict": "PASS",
+            "failedChecks": [],
+            "startupMs": 77.80000000447035,
+            "firstMutationMs": 66.39999999850988,
+            "clickToCompleteMs": 2095.60000000149,
+            "maximumInteriorDwellMs": 36.30000000447035
+          }
+        ],
+        "staleReturnOverlayRowCount": 0,
+        "reset": null,
+        "browserClosed": true,
+        "pageErrors": [],
+        "harnessError": null
+      }
+    },
+    {
+      "case": "desktop-forced-B-bank",
+      "full": {
+        "case": "desktop-forced-B-bank",
+        "strictVerdict": "FIX",
+        "failures": [
+          "A clock/source-index/reading or declared fault-contract guards"
+        ],
+        "snapshotCostMs": {
+          "p95": 0.7999999970197678,
+          "max": 13.700000002980232
+        },
+        "A": [
+          {
+            "event": "forward-gesture-intent",
+            "strictVerdict": "FIX",
+            "failedChecks": [
+              "sourceIndexDwell",
+              "rAFMaxGap"
+            ],
+            "gestureToFirstResponseMs": 39.899999998509884,
+            "inputToCameraFirstMovementMs": 1060.7000000029802,
+            "inputToQuestionOrHeroMs": 6028.79999999702,
+            "readinessHoldAfterOutroMs": 0.0,
+            "movingDurationMs": 5033.89999999851,
+            "maxNominalIndexDwellMs": 100.10000000000036,
+            "maxActualSampleDwellMs": 94.70000000298023,
+            "rAFP95Ms": 16.800000000000182,
+            "maxRAFGapMs": 100.10000000000036,
+            "faultContract": null,
+            "retainedLongHolds": [
+              {
+                "value": 264,
+                "start": 9030.5,
+                "startNow": 9046,
+                "last": 9030.5,
+                "lastNow": 9046,
+                "samples": 1,
+                "sources": [
+                  "video"
+                ],
+                "end": 9130.6,
+                "endNow": 9140.70000000298,
+                "closedByObservedChange": true,
+                "dwellMs": 100.10000000000036,
+                "sampleDwellMs": 94.70000000298023
+              }
+            ]
+          }
+        ],
+        "B": [
+          {
+            "direction": "forward",
+            "strictVerdict": "PASS",
+            "failedChecks": [],
+            "startupMs": 39.600000001490116,
+            "firstMutationMs": 27.899999998509884,
+            "clickToCompleteMs": 2079.10000000149,
+            "maximumInteriorDwellMs": 70.0
+          },
+          {
+            "direction": "reverse",
+            "strictVerdict": "PASS",
+            "failedChecks": [],
+            "startupMs": 59.70000000298023,
+            "firstMutationMs": 45.100000001490116,
+            "clickToCompleteMs": 2094.0,
+            "maximumInteriorDwellMs": 17.30000000447035
+          }
+        ],
+        "staleReturnOverlayRowCount": 0,
+        "reset": null,
+        "browserClosed": true,
+        "pageErrors": [],
+        "harnessError": null
+      },
+      "minimal": {
+        "case": "desktop-forced-B-bank",
+        "strictVerdict": "FIX",
+        "failures": [
+          "A clock/source-index/reading or declared fault-contract guards"
+        ],
+        "snapshotCostMs": {
+          "p95": 0.19999999552965164,
+          "max": 0.7000000029802322
+        },
+        "A": [
+          {
+            "event": "forward-gesture-intent",
+            "strictVerdict": "FIX",
+            "failedChecks": [
+              "sourceIndexDwell",
+              "rAFMaxGap"
+            ],
+            "gestureToFirstResponseMs": 29.0,
+            "inputToCameraFirstMovementMs": 1028.3000000044703,
+            "inputToQuestionOrHeroMs": 5959.0,
+            "readinessHoldAfterOutroMs": 0.0,
+            "movingDurationMs": 5011.29999999702,
+            "maxNominalIndexDwellMs": 116.69999999999891,
+            "maxActualSampleDwellMs": 112.10000000149012,
+            "rAFP95Ms": 16.799999999999272,
+            "maxRAFGapMs": 116.69999999999891,
+            "faultContract": null,
+            "retainedLongHolds": [
+              {
+                "value": 264,
+                "start": 8754.2,
+                "startNow": 8767.10000000149,
+                "last": 8754.2,
+                "lastNow": 8767.10000000149,
+                "samples": 1,
+                "sources": [
+                  "video"
+                ],
+                "end": 8870.9,
+                "endNow": 8879.20000000298,
+                "closedByObservedChange": true,
+                "dwellMs": 116.69999999999891,
+                "sampleDwellMs": 112.10000000149012
+              }
+            ]
+          }
+        ],
+        "B": [
+          {
+            "direction": "forward",
+            "strictVerdict": "PASS",
+            "failedChecks": [],
+            "startupMs": 50.5,
+            "firstMutationMs": 35.19999999552965,
+            "clickToCompleteMs": 2071.5,
+            "maximumInteriorDwellMs": 21.69999999552965
+          },
+          {
+            "direction": "reverse",
+            "strictVerdict": "PASS",
+            "failedChecks": [],
+            "startupMs": 76.70000000298023,
+            "firstMutationMs": 70.30000000447035,
+            "clickToCompleteMs": 2087.7000000029802,
+            "maximumInteriorDwellMs": 19.600000001490116
+          }
+        ],
+        "staleReturnOverlayRowCount": 0,
+        "reset": null,
+        "browserClosed": true,
+        "pageErrors": [],
+        "harnessError": null
+      }
+    },
+    {
+      "case": "mobile-forced-B-bank",
+      "full": {
+        "case": "mobile-forced-B-bank",
+        "strictVerdict": "FIX",
+        "failures": [
+          "A clock/source-index/reading or declared fault-contract guards"
+        ],
+        "snapshotCostMs": {
+          "p95": 0.6999999955296516,
+          "max": 13.100000001490116
+        },
+        "A": [
+          {
+            "event": "forward-gesture-intent",
+            "strictVerdict": "FIX",
+            "failedChecks": [
+              "sourceIndexDwell",
+              "rAFMaxGap"
+            ],
+            "gestureToFirstResponseMs": 39.399999998509884,
+            "inputToCameraFirstMovementMs": 2709.1999999955297,
+            "inputToQuestionOrHeroMs": 7635.89999999851,
+            "readinessHoldAfterOutroMs": 1449.7000000029802,
+            "movingDurationMs": 5090.10000000149,
+            "maxNominalIndexDwellMs": 100.10000000000036,
+            "maxActualSampleDwellMs": 97.89999999850988,
+            "rAFP95Ms": 16.799999999999272,
+            "maxRAFGapMs": 100.10000000000036,
+            "faultContract": null,
+            "retainedLongHolds": [
+              {
+                "value": 31,
+                "start": 6649,
+                "startNow": 6731.79999999702,
+                "last": 6649,
+                "lastNow": 6731.79999999702,
+                "samples": 1,
+                "sources": [
+                  "frames"
+                ],
+                "end": 6749.1,
+                "endNow": 6761.19999999553,
+                "closedByObservedChange": true,
+                "dwellMs": 100.10000000000036,
+                "sampleDwellMs": 29.399999998509884
+              }
+            ]
+          }
+        ],
+        "B": [
+          {
+            "direction": "forward",
+            "strictVerdict": "PASS",
+            "failedChecks": [],
+            "startupMs": 31.5,
+            "firstMutationMs": 21.600000001490116,
+            "clickToCompleteMs": 2074.7000000029802,
+            "maximumInteriorDwellMs": 66.70000000000073
+          },
+          {
+            "direction": "reverse",
+            "strictVerdict": "PASS",
+            "failedChecks": [],
+            "startupMs": 60.899999998509884,
+            "firstMutationMs": 44.70000000298023,
+            "clickToCompleteMs": 2095.3000000044703,
+            "maximumInteriorDwellMs": 21.100000001490116
+          }
+        ],
+        "staleReturnOverlayRowCount": 0,
+        "reset": null,
+        "browserClosed": true,
+        "pageErrors": [],
+        "harnessError": null
+      },
+      "minimal": {
+        "case": "mobile-forced-B-bank",
+        "strictVerdict": "PASS",
+        "failures": [],
+        "snapshotCostMs": {
+          "p95": 0.19999999552965164,
+          "max": 2.100000001490116
+        },
+        "A": [
+          {
+            "event": "forward-gesture-intent",
+            "strictVerdict": "PASS",
+            "failedChecks": [],
+            "gestureToFirstResponseMs": 39.600000001490116,
+            "inputToCameraFirstMovementMs": 1128.8999999985099,
+            "inputToQuestionOrHeroMs": 5928.10000000149,
+            "readinessHoldAfterOutroMs": 32.399999998509884,
+            "movingDurationMs": 4963.0,
+            "maxNominalIndexDwellMs": 83.30000000000018,
+            "maxActualSampleDwellMs": 89.0,
+            "rAFP95Ms": 16.800000000000182,
+            "maxRAFGapMs": 83.30000000000018,
+            "faultContract": null,
+            "retainedLongHolds": []
+          }
+        ],
+        "B": [
+          {
+            "direction": "forward",
+            "strictVerdict": "PASS",
+            "failedChecks": [],
+            "startupMs": 36.0,
+            "firstMutationMs": 22.600000001490116,
+            "clickToCompleteMs": 2068.5,
+            "maximumInteriorDwellMs": 33.29999999999927
+          },
+          {
+            "direction": "reverse",
+            "strictVerdict": "PASS",
+            "failedChecks": [],
+            "startupMs": 77.60000000149012,
+            "firstMutationMs": 70.0,
+            "clickToCompleteMs": 2094.89999999851,
+            "maximumInteriorDwellMs": 23.200000002980232
+          }
+        ],
+        "staleReturnOverlayRowCount": 0,
+        "reset": null,
+        "browserClosed": true,
+        "pageErrors": [],
+        "harnessError": null
+      }
+    },
+    {
+      "case": "mobile-A-stalled-F200",
+      "full": {
+        "case": "mobile-A-stalled-F200",
+        "strictVerdict": "FIX",
+        "failures": [
+          "A clock/source-index/reading or declared fault-contract guards",
+          "B first-use/startup/delivery/movement guards"
+        ],
+        "snapshotCostMs": {
+          "p95": 0.6000000014901161,
+          "max": 17.899999998509884
+        },
+        "A": [
+          {
+            "event": "forward-gesture-intent",
+            "strictVerdict": "FIX",
+            "failedChecks": [
+              "AFullMovingDuration",
+              "sourceIndexDwell",
+              "noElapsedTimeFrameJump",
+              "cameraRate"
+            ],
+            "gestureToFirstResponseMs": 40.19999999552965,
+            "inputToCameraFirstMovementMs": 1117.6000000014901,
+            "inputToQuestionOrHeroMs": 7609.69999999553,
+            "readinessHoldAfterOutroMs": 0.0,
+            "movingDurationMs": 6631.0,
+            "maxNominalIndexDwellMs": 766.6000000000004,
+            "maxActualSampleDwellMs": 764.6000000014901,
+            "rAFP95Ms": 16.799999999999272,
+            "maxRAFGapMs": 83.19999999999982,
+            "faultContract": {
+              "verdict": "PASS",
+              "checks": {
+                "faultActuallyInjected": true,
+                "sameFrameFallback": true,
+                "recoveredBeforeSuppressionReleased": true,
+                "noProgressReset": true,
+                "noRecoveryAcceleration": true,
+                "noEarlyReading": true,
+                "arrivesAtUsableQuestion": true,
+                "bothControlsComplete": true
+              },
+              "faultSourceFrame": 200,
+              "faultStartMs": 7838.10000000149,
+              "sameFrameFallbackDelayMs": 633.6999999955297,
+              "firstRecoveredMovementDelayMs": 649.7999999970198,
+              "recoveredSourceFPS": 37.524509007178644,
+              "sourceResets": [],
+              "recoveryStepViolations": [],
+              "preFaultNormalContinuityHolds": [
+                {
+                  "value": 26,
+                  "start": 4935.3,
+                  "startNow": 4937,
+                  "last": 4935.3,
+                  "lastNow": 4937,
+                  "samples": 1,
+                  "sources": [
+                    "frames"
+                  ],
+                  "end": 5018.5,
+                  "endNow": 5037.60000000149,
+                  "closedByObservedChange": true,
+                  "dwellMs": 83.19999999999982,
+                  "sampleDwellMs": 100.60000000149012
+                }
+              ],
+              "preFaultInputResponseWithin100ms": true,
+              "preFaultNormalVerdict": "FIX",
+              "strictTimingVerdictRetained": "FIX",
+              "rawMovingDurationMs": 6631.0,
+              "rawMaximumIndexDwellMs": 766.6000000000004,
+              "qualification": "Intentional native outage is not expected to preserve uninterrupted5s timing. All delays remain disclosed. Normal pre-fault issues,replay/reverse,and Bcontrols retain original thresholds; no delay is subtracted or converted into a normal-path pass."
+            },
+            "retainedLongHolds": [
+              {
+                "value": 26,
+                "start": 4935.3,
+                "startNow": 4937,
+                "last": 4935.3,
+                "lastNow": 4937,
+                "samples": 1,
+                "sources": [
+                  "frames"
+                ],
+                "end": 5018.5,
+                "endNow": 5037.60000000149,
+                "closedByObservedChange": true,
+                "dwellMs": 83.19999999999982,
+                "sampleDwellMs": 100.60000000149012
+              },
+              {
+                "value": 200,
+                "start": 7835.1,
+                "startNow": 7838.5,
+                "last": 8468.4,
+                "lastNow": 8471.79999999702,
+                "samples": 39,
+                "sources": [
+                  "video",
+                  "frames"
+                ],
+                "end": 8485.1,
+                "endNow": 8487.89999999851,
+                "closedByObservedChange": true,
+                "dwellMs": 650.0,
+                "sampleDwellMs": 649.3999999985099
+              },
+              {
+                "value": 209,
+                "start": 8618.4,
+                "startNow": 8620.79999999702,
+                "last": 9368.4,
+                "lastNow": 9368.79999999702,
+                "samples": 46,
+                "sources": [
+                  "frames"
+                ],
+                "end": 9385,
+                "endNow": 9385.39999999851,
+                "closedByObservedChange": true,
+                "dwellMs": 766.6000000000004,
+                "sampleDwellMs": 764.6000000014901
+              },
+              {
+                "value": 269,
+                "start": 10435,
+                "startNow": 10435.60000000149,
+                "last": 10651.7,
+                "lastNow": 10654.20000000298,
+                "samples": 14,
+                "sources": [
+                  "frames"
+                ],
+                "end": 10668.3,
+                "endNow": 10668.79999999702,
+                "closedByObservedChange": true,
+                "dwellMs": 233.29999999999927,
+                "sampleDwellMs": 233.19999999552965
+              }
+            ]
+          },
+          {
+            "event": "replay-gesture-intent",
+            "strictVerdict": "FIX",
+            "failedChecks": [
+              "sourceIndexDwell",
+              "noElapsedTimeFrameJump"
+            ],
+            "gestureToFirstResponseMs": 40.0,
+            "inputToCameraFirstMovementMs": 1436.6000000014901,
+            "inputToQuestionOrHeroMs": 6346.29999999702,
+            "readinessHoldAfterOutroMs": 200.59999999403954,
+            "movingDurationMs": 5055.0,
+            "maxNominalIndexDwellMs": 100.0,
+            "maxActualSampleDwellMs": 110.20000000298023,
+            "rAFP95Ms": 16.799999999999272,
+            "maxRAFGapMs": 100.0,
+            "faultContract": null,
+            "retainedLongHolds": [
+              {
+                "value": 249,
+                "start": 21567.9,
+                "startNow": 21576.89999999851,
+                "last": 21567.9,
+                "lastNow": 21576.89999999851,
+                "samples": 1,
+                "sources": [
+                  "video"
+                ],
+                "end": 21667.9,
+                "endNow": 21687.10000000149,
+                "closedByObservedChange": true,
+                "dwellMs": 100.0,
+                "sampleDwellMs": 110.20000000298023
+              }
+            ]
+          },
+          {
+            "event": "reverse-A-gesture-intent",
+            "strictVerdict": "PASS",
+            "failedChecks": [],
+            "gestureToFirstResponseMs": 40.70000000298023,
+            "inputToCameraFirstMovementMs": 143.20000000298023,
+            "inputToQuestionOrHeroMs": 5377.70000000298,
+            "readinessHoldAfterOutroMs": 0.0,
+            "movingDurationMs": 4929.5,
+            "maxNominalIndexDwellMs": 50.0,
+            "maxActualSampleDwellMs": 63.100000001490116,
+            "rAFP95Ms": 16.799999999999272,
+            "maxRAFGapMs": 50.0,
+            "faultContract": null,
+            "retainedLongHolds": []
+          }
+        ],
+        "B": [
+          {
+            "direction": "forward",
+            "strictVerdict": "FIX",
+            "failedChecks": [
+              "startup"
+            ],
+            "startupMs": 112.5,
+            "firstMutationMs": 85.90000000596046,
+            "clickToCompleteMs": 2096.4000000059605,
+            "maximumInteriorDwellMs": 39.70000000298023
+          },
+          {
+            "direction": "reverse",
+            "strictVerdict": "PASS",
+            "failedChecks": [],
+            "startupMs": 61.899999998509884,
+            "firstMutationMs": 52.100000001490116,
+            "clickToCompleteMs": 2096.60000000149,
+            "maximumInteriorDwellMs": 35.600000001490116
+          }
+        ],
+        "staleReturnOverlayRowCount": 0,
+        "reset": {
+          "elapsedMs": 58.399999998509884,
+          "reverseRows": [],
+          "pass": true
+        },
+        "browserClosed": true,
+        "pageErrors": [],
+        "harnessError": null
+      },
+      "minimal": {
+        "case": "mobile-A-stalled-F200",
+        "strictVerdict": "FIX",
+        "failures": [
+          "A clock/source-index/reading or declared fault-contract guards"
+        ],
+        "snapshotCostMs": {
+          "p95": 0.19999999552965164,
+          "max": 1.3999999985098839
+        },
+        "A": [
+          {
+            "event": "forward-gesture-intent",
+            "strictVerdict": "FIX",
+            "failedChecks": [
+              "AFullMovingDuration",
+              "sourceIndexDwell",
+              "cameraRate"
+            ],
+            "gestureToFirstResponseMs": 39.70000000298023,
+            "inputToCameraFirstMovementMs": 1161.2999999970198,
+            "inputToQuestionOrHeroMs": 7608.60000000149,
+            "readinessHoldAfterOutroMs": 0,
+            "movingDurationMs": 6565.20000000298,
+            "maxNominalIndexDwellMs": 466.60000000000036,
+            "maxActualSampleDwellMs": 466.69999999552965,
+            "rAFP95Ms": 16.799999999999272,
+            "maxRAFGapMs": 33.29999999999927,
+            "faultContract": {
+              "verdict": "PASS",
+              "checks": {
+                "faultActuallyInjected": true,
+                "sameFrameFallback": true,
+                "recoveredBeforeSuppressionReleased": true,
+                "noProgressReset": true,
+                "noRecoveryAcceleration": true,
+                "noEarlyReading": true,
+                "arrivesAtUsableQuestion": true,
+                "bothControlsComplete": true
+              },
+              "faultSourceFrame": 200,
+              "faultStartMs": 7522.80000000447,
+              "sameFrameFallbackDelayMs": 446.19999999552965,
+              "firstRecoveredMovementDelayMs": 463.1000000014901,
+              "recoveredSourceFPS": 34.46709194636141,
+              "sourceResets": [],
+              "recoveryStepViolations": [],
+              "preFaultNormalContinuityHolds": [],
+              "preFaultInputResponseWithin100ms": true,
+              "preFaultNormalVerdict": "PASS",
+              "strictTimingVerdictRetained": "FIX",
+              "rawMovingDurationMs": 6565.20000000298,
+              "rawMaximumIndexDwellMs": 466.60000000000036,
+              "qualification": "Intentional native outage is not expected to preserve uninterrupted5s timing. All delays remain disclosed. Normal pre-fault issues,replay/reverse,and Bcontrols retain original thresholds; no delay is subtracted or converted into a normal-path pass."
+            },
+            "retainedLongHolds": [
+              {
+                "value": 200,
+                "start": 7518.5,
+                "startNow": 7523.10000000149,
+                "last": 7968.5,
+                "lastNow": 7969,
+                "samples": 28,
+                "sources": [
+                  "video",
+                  "frames"
+                ],
+                "end": 7985.1,
+                "endNow": 7985.9000000059605,
+                "closedByObservedChange": true,
+                "dwellMs": 466.60000000000036,
+                "sampleDwellMs": 462.80000000447035
+              },
+              {
+                "value": 209,
+                "start": 8118.6,
+                "startNow": 8118.9000000059605,
+                "last": 8568.5,
+                "lastNow": 8568.90000000596,
+                "samples": 28,
+                "sources": [
+                  "frames"
+                ],
+                "end": 8585.2,
+                "endNow": 8585.60000000149,
+                "closedByObservedChange": true,
+                "dwellMs": 466.60000000000036,
+                "sampleDwellMs": 466.69999999552965
+              },
+              {
+                "value": 239,
+                "start": 9068.5,
+                "startNow": 9069.10000000149,
+                "last": 9335.1,
+                "lastNow": 9337.80000000447,
+                "samples": 17,
+                "sources": [
+                  "frames"
+                ],
+                "end": 9351.8,
+                "endNow": 9354.90000000596,
+                "closedByObservedChange": true,
+                "dwellMs": 283.2999999999993,
+                "sampleDwellMs": 285.80000000447035
+              },
+              {
+                "value": 269,
+                "start": 9835.2,
+                "startNow": 9837.10000000149,
+                "last": 10268.4,
+                "lastNow": 10269,
+                "samples": 27,
+                "sources": [
+                  "frames"
+                ],
+                "end": 10285.1,
+                "endNow": 10285.60000000149,
+                "closedByObservedChange": true,
+                "dwellMs": 449.89999999999964,
+                "sampleDwellMs": 448.5
+              }
+            ]
+          },
+          {
+            "event": "replay-gesture-intent",
+            "strictVerdict": "PASS",
+            "failedChecks": [],
+            "gestureToFirstResponseMs": 44.79999999701977,
+            "inputToCameraFirstMovementMs": 1426.3999999985099,
+            "inputToQuestionOrHeroMs": 6316.19999999553,
+            "readinessHoldAfterOutroMs": 216.79999999701977,
+            "movingDurationMs": 5005,
+            "maxNominalIndexDwellMs": 33.400000000001455,
+            "maxActualSampleDwellMs": 54.899999998509884,
+            "rAFP95Ms": 16.700000000000728,
+            "maxRAFGapMs": 33.400000000001455,
+            "faultContract": null,
+            "retainedLongHolds": []
+          },
+          {
+            "event": "reverse-A-gesture-intent",
+            "strictVerdict": "FIX",
+            "failedChecks": [
+              "sourceIndexDwell",
+              "rAFMaxGap"
+            ],
+            "gestureToFirstResponseMs": 25.200000002980232,
+            "inputToCameraFirstMovementMs": 140.10000000149012,
+            "inputToQuestionOrHeroMs": 5395.30000000447,
+            "readinessHoldAfterOutroMs": 0.0,
+            "movingDurationMs": 4945.29999999702,
+            "maxNominalIndexDwellMs": 133.39999999999782,
+            "maxActualSampleDwellMs": 124.69999999552965,
+            "rAFP95Ms": 16.799999999999272,
+            "maxRAFGapMs": 133.39999999999782,
+            "faultContract": null,
+            "retainedLongHolds": [
+              {
+                "value": 295,
+                "start": 22267.9,
+                "startNow": 22285.40000000596,
+                "last": 22267.9,
+                "lastNow": 22285.40000000596,
+                "samples": 1,
+                "sources": [
+                  "video"
+                ],
+                "end": 22401.3,
+                "endNow": 22410.10000000149,
+                "closedByObservedChange": true,
+                "dwellMs": 133.39999999999782,
+                "sampleDwellMs": 124.69999999552965
+              },
+              {
+                "value": 288,
+                "start": 22401.3,
+                "startNow": 22410.10000000149,
+                "last": 22401.3,
+                "lastNow": 22410.10000000149,
+                "samples": 1,
+                "sources": [
+                  "video"
+                ],
+                "end": 22501.3,
+                "endNow": 22515.70000000298,
+                "closedByObservedChange": true,
+                "dwellMs": 100.0,
+                "sampleDwellMs": 105.60000000149012
+              }
+            ]
+          }
+        ],
+        "B": [
+          {
+            "direction": "forward",
+            "strictVerdict": "PASS",
+            "failedChecks": [],
+            "startupMs": 94.19999999552965,
+            "firstMutationMs": 60.0,
+            "clickToCompleteMs": 2081.0999999940395,
+            "maximumInteriorDwellMs": 50.100000001490116
+          },
+          {
+            "direction": "reverse",
+            "strictVerdict": "PASS",
+            "failedChecks": [],
+            "startupMs": 78.60000000149012,
+            "firstMutationMs": 74.30000000447035,
+            "clickToCompleteMs": 2112.5,
+            "maximumInteriorDwellMs": 37.399999998509884
+          }
+        ],
+        "staleReturnOverlayRowCount": 0,
+        "reset": {
+          "elapsedMs": 58.600000001490116,
+          "reverseRows": [],
+          "pass": true
+        },
+        "browserClosed": true,
+        "pageErrors": [],
+        "harnessError": null
+      }
+    }
+  ],
+  "conclusion": {
+    "allEightMinimalBTransports": "PASS",
+    "mobileForcedBBankMinimal": "PASS",
+    "remainingStrictMinimalCases": [
+      "desktop-forced-A-fallback",
+      "desktop-forced-B-bank",
+      "mobile-A-stalled-F200"
+    ],
+    "interpretation": "Lower collector cost and disappearing late-read jump/startup flags demonstrate measurement sensitivity. Remaining preparation/scheduling gaps under the lean collector prevent attributing all prior warnings to instrumentation. No source change or further repeat was made.",
+    "strictGlobalVerdict": "FIX",
+    "originalNineContextStrictVerdict": "FIX",
+    "outageContractBothRuns": "PASS",
+    "physicalDisplayGuarantee": false
+  }
+}

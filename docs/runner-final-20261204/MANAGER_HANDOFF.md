@@ -1,8 +1,9 @@
 # EVA runner repair — current UI7 handoff
 
-**Draft current state: source/visual/control scopes pass; final timing and publication
-remain pending.** Updated 2026-12-04T21:53:21.401507+00:00. This record supersedes earlier Native 70/private
-proposal/current-checkout directives for this task; those remain historical.
+**Qualified delivery: the two requested fixes and observed normal paths are
+supported. Nine other bounded scopes pass; J03 strict global timing remains FIX.**
+Updated 2026-12-04T22:11:55.690967+00:00. Both hosts are published and live-verified on source C2. Earlier Native70/proposal directives
+remain historical. No universal frame-perfect guarantee is claimed.
 
 ## Current identity
 
@@ -15,7 +16,7 @@ proposal/current-checkout directives for this task; those remain historical.
   delivery `167aa809...`, full 600-readback proof `fce3f174...`. Full hashes, current
   20-asset identity and preserved metadata are in [REVIEW_INDEX.json](REVIEW_INDEX.json).
 - Node 24; 42 runner logic tests, TypeScript and production build pass. This is
-  not a saved Site version, Git publication or deployment receipt.
+  a UI identity, separate from the actual C2 publication receipts below.
 
 ## Work completed and evidence scope
 
@@ -36,13 +37,20 @@ both pass and are indexed from their actual files. Prior source/visual
 failures remain history, not current release blockers once their exact final scope
 has passed. Do not mislabel reused evidence as a fresh browser run.
 
-J03's final nine-case collection is complete, with all browsers closed. Canonical
-causal analysis is pending; five full contexts pass and the intentional F200 outage
-contract passes, while forced-B cadence and desktop forced-A response/jump findings
-remain under review. Root may grant separately declared minimal controls. Preserve
-all original timestamps, durations and failures; never reset cold waits at buffer
-completion or turn source/callback metadata into a claim of observed pixels. No
-combined ten-reviewer/100% or physical iPhone/Safari certification is claimed.
+J03 is sealed: the two requested fixes and all observed normal native phone,
+desktop and cold paths are supported; **strict global timing remains FIX**. The
+full nine-context run has five strict passes. Four predeclared minimal controls
+ran once each on unchanged UI7, with all eight B transports passing. Original
+full-run failures remain intact. Observer p95 fell to 0.1–0.2 ms and desktop
+forced-A response improved from 139.4 to 32.8 ms; this does not erase actual holds.
+Remaining stress warnings include desktop forced-A A duration 5.617 s and nominal
+preparation dwell 166.7 ms; native A actual gap 112.1 ms in desktop forced-B; and
+reverse actual gap 124.7 ms in the deliberate outage control. Its declared outage
+recovery/replay contract passes. At 8 Mbps/100 ms RTT with cache disabled, camera
+movement began at 9.598 s and the question at 14.439 s; prepared motion passed,
+not instant cold entry. A five-frame acceleration in 9 ms was not established:
+actual state mutation interval was 95.1 ms and the full observer cost 58.6 ms.
+No universal 100%, physical-device certification or all-ten strict pass is claimed.
 
 Three original complete timing matrices reached the old cap. The owner's later
 instruction to keep trying until success today authorised the continued targeted
@@ -100,30 +108,25 @@ encodes, scanners or other browsers. Close every owned browser after each slot;
 retain original images and qualify capture gaps. Wait for hydrated final trigger
 mode; initial SSR can still carry legacy markup.
 
-Finish J03 analysis/any separately declared minimal-instrumentation controls and
-reconcile all ten scopes on this exact candidate before release. Root owns the
-final review matrix, current outer status and publication. Small current verdicts
-and losslessly compressed metadata are preserved under `evidence/`; older drafts
-are under `evidence/history/`. Raw images/traces/caches remain workspace-only and
-are not replaced by the index. Preserve final receipts/recovery location before
-changing environments; absent evidence is unavailable, not a new pass.
+J03 analysis and four separately declared controls are complete. Root owns the
+final qualified review matrix and publication/live receipts. Small sealed verdicts,
+strict failures, amendment and causal comparisons are under `evidence/`; original
+raw images/traces/caches remain workspace-only. Preserve them before changing
+environments; absent evidence is unavailable, not a new pass.
 
-Last known published Site is version 96, public, project
-`appgprj_6ae2409926cc819180f1453af398551d`; reuse it. Existing routes are
-`https://eva-content-review.jdlagop.chatgpt.site/en` and `/es`, and the Vercel redesign
-`https://eva-rebranded.vercel.app/en` and `/es`. No new publication is claimed here.
-Recorded GitHub main 475e1b25225206950d866b9fe38bccb42eb4abd7 and Site source
-9395d3c37a388d488e606bd35dc362667225b82a are snapshots: fresh-read both heads, inspect
-remotes and reconcile new work. The reviewed history-join plan preserves both
-parents and the checked tree/GitHub Node 24 configuration; never blindly apply ours
-to new material differences or force-push. This checkout has no origin/main
-tracking ref at the earlier check, so do not assume it exists.
+## Final publication and continuation identity
 
-Commit/push the exact reviewed source to GitHub main and Site source. Package only
-`.openai/hosting.json` plus matching `dist/client`, save the exact pushed Site SHA
-and deploy the returned version. Preserve public audience, reuse uncertain request
-IDs and poll nonterminal deployments. Check for an automatic Vercel build of the
-exact SHA before creating another; if manual, use existing eva-rebranded with Node 24
-(recorded project default 26). Verify both hosts' EN/ES hydrated UI, current resource
-hashes/MIME and phone/desktop flow. Root must record deployed UI commit, saved
-version/deployment IDs and live checks separately from later docs-only commits.
+Both public hosts are live and verified on source C2 `6aaee8b1c83fe2f4c7249c3d1e76db293a4eec65`:
+
+- Vercel: https://eva-rebranded.vercel.app/en and /es; deployment `dpl_DGLaKzmtVQhySFeFjFCDJ3oGi1X3`, READY.
+- Review Site: https://eva-content-review.jdlagop.chatgpt.site/en and /es; version97 `appgprj_6ae2409926cc819180f1453af398551d~appgver_84507d98d3b08191aeac9d24e0fd8346`, successful deployment `appgdep_6b1339e1b7c881918b709eb725394225` at22:08:52UTC.
+- Actual final phone checks:56/56; desktop checks:88/88 across both hosts/EN/ES. All owned browser jobs closed. Current media and worker21/21 hashes match each host. Desktop Q/E/return PNGs match across hosts. Physical iPhone/Safari is not certified.
+- Sites returns200/full correct movie for Range rather than206partial. The optional strict Range failure remains in its original report; actual live playback passed.
+
+The initial full package and remote-build attempt exceeded256MiB; the first trimmed package also exceeded the expanded limit. The final package is255,826,603compressed bytes,264,680,554file bytes and265,431,040expanded TAR bytes. It omits only8 unreferenced old experiment movies after797source/compiledtext reference checks. All current20runner assets, legacy defaults and historical ZIP downloads remain present. Every source file and all Vercel assets remain unchanged. See `evidence/QA/live/site-final-package.json`. The save operation reused the same C2/version97 with its corrected archive; anticipated version98 was never created. The failed earlier deployment stays in history.
+
+C1 is `8ee54ff2e7390e8e662ac86b73b7395df643e00e`; C2 merges existing Site history with exactly the same reviewed tree. GitHEAD after this receipt is committed records a **documentation-only follow-up**; do not confuse it with the deployed UI commit. `evidence/QA/PUBLICATION-RECEIPT.json` and `REVIEW_INDEX.json` are the final publication/live index.
+
+All ten independent reviews completed: nine bounded scopes pass and J03 supports delivery of the two fixes and observed normal paths. **Strict global timing remains FIX** with the cold and stress limitations described above and in the sealed final J03 report. The original three timing rounds reached the old cap; later owner instructions authorised continued targeted repairs, a final nine-context matrix and four once-only diagnostic controls. No100percent universal or all-ten strict-test pass is claimed.
+
+A new session should preserve this published baseline, the unified Alexv9/lower page, clinical facts, prices, copy, fonts and accepted clocks. Routine scoped work and existing-preview publication are already owner-authorised; that does not transfer credentials or override active runtime approval gates. Customerdomain/DNS/realaccount/upload/purchase cutover remains held.

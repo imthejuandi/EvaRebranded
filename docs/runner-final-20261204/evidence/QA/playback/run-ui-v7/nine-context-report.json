@@ -1,0 +1,814 @@
+{
+  "candidate": "frozen-ui-v7",
+  "uiSHA256": "6d003f54ebac41fdd91ac96269cddc83cff292d53f9e8eda61c07b8ed2303c84",
+  "receiptSHA256": "511575346b8e2d9a143528511d6328fe4b95271165c0b44cd6f66cf37e57f6a5",
+  "status": "Immutable full nine-context result before minimal controls",
+  "strictVerdict": "FIX",
+  "caseCount": 9,
+  "caseResults": [
+    {
+      "case": "desktop-forced-A-fallback",
+      "verdict": "FIX",
+      "failures": [
+        "A clock/source-index/reading or declared fault-contract guards",
+        "B first-use/startup/delivery/movement guards"
+      ],
+      "A": [
+        {
+          "event": "forward-gesture-intent",
+          "strictVerdict": "FIX",
+          "failedChecks": [
+            "gestureToFirstResponse",
+            "noElapsedTimeFrameJump"
+          ],
+          "gestureResponseMs": 139.39999999850988,
+          "inputToCameraMs": 1129.1000000014901,
+          "inputToQuestionOrHeroMs": 6037.0,
+          "postOutroWaitMs": 0.0,
+          "movingDurationMs": 4964.39999999851,
+          "maxIndexDwellMs": 83.30000000000018,
+          "maxActualSampleDwellMs": 94.59999999403954,
+          "faultContract": null
+        },
+        {
+          "event": "reverse-A-gesture-intent",
+          "strictVerdict": "PASS",
+          "failedChecks": [],
+          "gestureResponseMs": 52.0,
+          "inputToCameraMs": 100.79999999701977,
+          "inputToQuestionOrHeroMs": 5065.5,
+          "postOutroWaitMs": 0.0,
+          "movingDurationMs": 4964.4000000059605,
+          "maxIndexDwellMs": 66.70000000000073,
+          "maxActualSampleDwellMs": 56.20000000298023,
+          "faultContract": null
+        }
+      ],
+      "B": [
+        {
+          "direction": "forward",
+          "verdict": "FIX",
+          "failedChecks": [
+            "interiorDwell"
+          ],
+          "startupMs": 69.39999999850988,
+          "firstMutationMs": 57.100000001490116,
+          "clickToEndMs": 2113.0,
+          "maxDwellMs": 106.20000000298023,
+          "presentation": {
+            "role": "forward",
+            "samples": 76,
+            "counterSamples": 76,
+            "presentedFrameDelta": 118,
+            "qualityDelta": {
+              "totalVideoFrames": 140,
+              "droppedVideoFrames": 64,
+              "corruptedVideoFrames": 0
+            },
+            "callbackGapsOver100ms": [
+              {
+                "fromSource": 10,
+                "toSource": 16,
+                "callbackGapMs": 105.79999999701977,
+                "nominalCallbackGapMs": 100.0,
+                "presentedFrameDelta": 3,
+                "droppedFrameDelta": 4,
+                "callbackLateAgainstExpectedMs": -6.500000001489752,
+                "classification": "Multiple compositor submissions occurred between retained callbacks;callback delivery/state timing is not proof of a frozen native picture."
+              }
+            ],
+            "qualification": "rVFC counts submitted compositor frames,not physicalpanel pixels. B source148at1.2x gives72sourcefps on typically60Hz display;fewer148compositor frames alone is not corruption. Counters do not erase strict guard failures."
+          }
+        },
+        {
+          "direction": "reverse",
+          "verdict": "PASS",
+          "failedChecks": [],
+          "startupMs": 78.59999999403954,
+          "firstMutationMs": 65.29999999701977,
+          "clickToEndMs": 2097.39999999851,
+          "maxDwellMs": 40.20000000298023,
+          "presentation": {
+            "role": "reverse",
+            "samples": 63,
+            "counterSamples": 63,
+            "presentedFrameDelta": 120,
+            "qualityDelta": {
+              "totalVideoFrames": 140,
+              "droppedVideoFrames": 81,
+              "corruptedVideoFrames": 0
+            },
+            "callbackGapsOver100ms": [],
+            "qualification": "rVFC counts submitted compositor frames,not physicalpanel pixels. B source148at1.2x gives72sourcefps on typically60Hz display;fewer148compositor frames alone is not corruption. Counters do not erase strict guard failures."
+          }
+        }
+      ],
+      "staleReturnRows": 0,
+      "F200ReadingRows": 0,
+      "reset": null
+    },
+    {
+      "case": "desktop-forced-B-bank",
+      "verdict": "FIX",
+      "failures": [
+        "A clock/source-index/reading or declared fault-contract guards"
+      ],
+      "A": [
+        {
+          "event": "forward-gesture-intent",
+          "strictVerdict": "FIX",
+          "failedChecks": [
+            "sourceIndexDwell",
+            "rAFMaxGap"
+          ],
+          "gestureResponseMs": 39.899999998509884,
+          "inputToCameraMs": 1060.7000000029802,
+          "inputToQuestionOrHeroMs": 6028.79999999702,
+          "postOutroWaitMs": 0.0,
+          "movingDurationMs": 5033.89999999851,
+          "maxIndexDwellMs": 100.10000000000036,
+          "maxActualSampleDwellMs": 94.70000000298023,
+          "faultContract": null
+        }
+      ],
+      "B": [
+        {
+          "direction": "forward",
+          "verdict": "PASS",
+          "failedChecks": [],
+          "startupMs": 39.600000001490116,
+          "firstMutationMs": 27.899999998509884,
+          "clickToEndMs": 2079.10000000149,
+          "maxDwellMs": 70.0,
+          "presentation": {
+            "role": "forward",
+            "samples": 0,
+            "counterSamples": 0,
+            "presentedFrameDelta": null,
+            "qualityDelta": null,
+            "callbackGapsOver100ms": [],
+            "qualification": "rVFC counts submitted compositor frames,not physicalpanel pixels. B source148at1.2x gives72sourcefps on typically60Hz display;fewer148compositor frames alone is not corruption. Counters do not erase strict guard failures."
+          }
+        },
+        {
+          "direction": "reverse",
+          "verdict": "PASS",
+          "failedChecks": [],
+          "startupMs": 59.70000000298023,
+          "firstMutationMs": 45.100000001490116,
+          "clickToEndMs": 2094.0,
+          "maxDwellMs": 17.30000000447035,
+          "presentation": {
+            "role": "reverse",
+            "samples": 0,
+            "counterSamples": 0,
+            "presentedFrameDelta": null,
+            "qualityDelta": null,
+            "callbackGapsOver100ms": [],
+            "qualification": "rVFC counts submitted compositor frames,not physicalpanel pixels. B source148at1.2x gives72sourcefps on typically60Hz display;fewer148compositor frames alone is not corruption. Counters do not erase strict guard failures."
+          }
+        }
+      ],
+      "staleReturnRows": 0,
+      "F200ReadingRows": 0,
+      "reset": null
+    },
+    {
+      "case": "desktop-ordinary-early",
+      "verdict": "PASS",
+      "failures": [],
+      "A": [
+        {
+          "event": "forward-gesture-intent",
+          "strictVerdict": "PASS",
+          "failedChecks": [],
+          "gestureResponseMs": 41.399999998509884,
+          "inputToCameraMs": 2578.10000000149,
+          "inputToQuestionOrHeroMs": 7530.0,
+          "postOutroWaitMs": 1386.1000000014901,
+          "movingDurationMs": 5049.79999999702,
+          "maxIndexDwellMs": 66.69999999999891,
+          "maxActualSampleDwellMs": 57.899999998509884,
+          "faultContract": null
+        }
+      ],
+      "B": [
+        {
+          "direction": "forward",
+          "verdict": "PASS",
+          "failedChecks": [],
+          "startupMs": 65.89999999850988,
+          "firstMutationMs": 51.399999998509884,
+          "clickToEndMs": 2090.6999999955297,
+          "maxDwellMs": 86.29999999701977,
+          "presentation": {
+            "role": "forward",
+            "samples": 84,
+            "counterSamples": 84,
+            "presentedFrameDelta": 120,
+            "qualityDelta": {
+              "totalVideoFrames": 142,
+              "droppedVideoFrames": 61,
+              "corruptedVideoFrames": 0
+            },
+            "callbackGapsOver100ms": [],
+            "qualification": "rVFC counts submitted compositor frames,not physicalpanel pixels. B source148at1.2x gives72sourcefps on typically60Hz display;fewer148compositor frames alone is not corruption. Counters do not erase strict guard failures."
+          }
+        },
+        {
+          "direction": "reverse",
+          "verdict": "PASS",
+          "failedChecks": [],
+          "startupMs": 91.10000000149012,
+          "firstMutationMs": 86.30000000447035,
+          "clickToEndMs": 2095.4000000059605,
+          "maxDwellMs": 37.19999999552965,
+          "presentation": {
+            "role": "reverse",
+            "samples": 68,
+            "counterSamples": 68,
+            "presentedFrameDelta": 120,
+            "qualityDelta": {
+              "totalVideoFrames": 142,
+              "droppedVideoFrames": 75,
+              "corruptedVideoFrames": 0
+            },
+            "callbackGapsOver100ms": [],
+            "qualification": "rVFC counts submitted compositor frames,not physicalpanel pixels. B source148at1.2x gives72sourcefps on typically60Hz display;fewer148compositor frames alone is not corruption. Counters do not erase strict guard failures."
+          }
+        }
+      ],
+      "staleReturnRows": 0,
+      "F200ReadingRows": 0,
+      "reset": null
+    },
+    {
+      "case": "mobile-A-stalled-F200",
+      "verdict": "FIX",
+      "failures": [
+        "A clock/source-index/reading or declared fault-contract guards",
+        "B first-use/startup/delivery/movement guards"
+      ],
+      "A": [
+        {
+          "event": "forward-gesture-intent",
+          "strictVerdict": "FIX",
+          "failedChecks": [
+            "AFullMovingDuration",
+            "sourceIndexDwell",
+            "noElapsedTimeFrameJump",
+            "cameraRate"
+          ],
+          "gestureResponseMs": 40.19999999552965,
+          "inputToCameraMs": 1117.6000000014901,
+          "inputToQuestionOrHeroMs": 7609.69999999553,
+          "postOutroWaitMs": 0.0,
+          "movingDurationMs": 6631.0,
+          "maxIndexDwellMs": 766.6000000000004,
+          "maxActualSampleDwellMs": 764.6000000014901,
+          "faultContract": {
+            "verdict": "PASS",
+            "checks": {
+              "faultActuallyInjected": true,
+              "sameFrameFallback": true,
+              "recoveredBeforeSuppressionReleased": true,
+              "noProgressReset": true,
+              "noRecoveryAcceleration": true,
+              "noEarlyReading": true,
+              "arrivesAtUsableQuestion": true,
+              "bothControlsComplete": true
+            },
+            "faultSourceFrame": 200,
+            "faultStartMs": 7838.10000000149,
+            "sameFrameFallbackDelayMs": 633.6999999955297,
+            "firstRecoveredMovementDelayMs": 649.7999999970198,
+            "recoveredSourceFPS": 37.524509007178644,
+            "sourceResets": [],
+            "recoveryStepViolations": [],
+            "preFaultNormalContinuityHolds": [
+              {
+                "value": 26,
+                "start": 4935.3,
+                "startNow": 4937,
+                "last": 4935.3,
+                "lastNow": 4937,
+                "samples": 1,
+                "sources": [
+                  "frames"
+                ],
+                "end": 5018.5,
+                "endNow": 5037.60000000149,
+                "closedByObservedChange": true,
+                "dwellMs": 83.19999999999982,
+                "sampleDwellMs": 100.60000000149012
+              }
+            ],
+            "preFaultInputResponseWithin100ms": true,
+            "preFaultNormalVerdict": "FIX",
+            "strictTimingVerdictRetained": "FIX",
+            "rawMovingDurationMs": 6631.0,
+            "rawMaximumIndexDwellMs": 766.6000000000004,
+            "qualification": "Intentional native outage is not expected to preserve uninterrupted5s timing. All delays remain disclosed. Normal pre-fault issues,replay/reverse,and Bcontrols retain original thresholds; no delay is subtracted or converted into a normal-path pass."
+          }
+        },
+        {
+          "event": "replay-gesture-intent",
+          "strictVerdict": "FIX",
+          "failedChecks": [
+            "sourceIndexDwell",
+            "noElapsedTimeFrameJump"
+          ],
+          "gestureResponseMs": 40.0,
+          "inputToCameraMs": 1436.6000000014901,
+          "inputToQuestionOrHeroMs": 6346.29999999702,
+          "postOutroWaitMs": 200.59999999403954,
+          "movingDurationMs": 5055.0,
+          "maxIndexDwellMs": 100.0,
+          "maxActualSampleDwellMs": 110.20000000298023,
+          "faultContract": null
+        },
+        {
+          "event": "reverse-A-gesture-intent",
+          "strictVerdict": "PASS",
+          "failedChecks": [],
+          "gestureResponseMs": 40.70000000298023,
+          "inputToCameraMs": 143.20000000298023,
+          "inputToQuestionOrHeroMs": 5377.70000000298,
+          "postOutroWaitMs": 0.0,
+          "movingDurationMs": 4929.5,
+          "maxIndexDwellMs": 50.0,
+          "maxActualSampleDwellMs": 63.100000001490116,
+          "faultContract": null
+        }
+      ],
+      "B": [
+        {
+          "direction": "forward",
+          "verdict": "FIX",
+          "failedChecks": [
+            "startup"
+          ],
+          "startupMs": 112.5,
+          "firstMutationMs": 85.90000000596046,
+          "clickToEndMs": 2096.4000000059605,
+          "maxDwellMs": 39.70000000298023,
+          "presentation": {
+            "role": "forward",
+            "samples": 84,
+            "counterSamples": 84,
+            "presentedFrameDelta": 119,
+            "qualityDelta": {
+              "totalVideoFrames": 140,
+              "droppedVideoFrames": 60,
+              "corruptedVideoFrames": 0
+            },
+            "callbackGapsOver100ms": [],
+            "qualification": "rVFC counts submitted compositor frames,not physicalpanel pixels. B source148at1.2x gives72sourcefps on typically60Hz display;fewer148compositor frames alone is not corruption. Counters do not erase strict guard failures."
+          }
+        },
+        {
+          "direction": "reverse",
+          "verdict": "PASS",
+          "failedChecks": [],
+          "startupMs": 61.899999998509884,
+          "firstMutationMs": 52.100000001490116,
+          "clickToEndMs": 2096.60000000149,
+          "maxDwellMs": 35.600000001490116,
+          "presentation": {
+            "role": "reverse",
+            "samples": 68,
+            "counterSamples": 68,
+            "presentedFrameDelta": 121,
+            "qualityDelta": {
+              "totalVideoFrames": 141,
+              "droppedVideoFrames": 76,
+              "corruptedVideoFrames": 0
+            },
+            "callbackGapsOver100ms": [],
+            "qualification": "rVFC counts submitted compositor frames,not physicalpanel pixels. B source148at1.2x gives72sourcefps on typically60Hz display;fewer148compositor frames alone is not corruption. Counters do not erase strict guard failures."
+          }
+        }
+      ],
+      "staleReturnRows": 0,
+      "F200ReadingRows": 0,
+      "reset": {
+        "elapsedMs": 58.399999998509884,
+        "reverseRows": [],
+        "pass": true
+      }
+    },
+    {
+      "case": "mobile-cold-early",
+      "verdict": "PASS",
+      "failures": [],
+      "A": [
+        {
+          "event": "forward-gesture-intent",
+          "strictVerdict": "PASS",
+          "failedChecks": [],
+          "gestureResponseMs": 39.79999999701977,
+          "inputToCameraMs": 9598.20000000298,
+          "inputToQuestionOrHeroMs": 14439.29999999702,
+          "postOutroWaitMs": 8342.20000000298,
+          "movingDurationMs": 4995.0,
+          "maxIndexDwellMs": 50.0,
+          "maxActualSampleDwellMs": 63.0,
+          "faultContract": null
+        }
+      ],
+      "B": [
+        {
+          "direction": "forward",
+          "verdict": "PASS",
+          "failedChecks": [],
+          "startupMs": 63.20000000298023,
+          "firstMutationMs": 51.899999998509884,
+          "clickToEndMs": 2127.0,
+          "maxDwellMs": 66.59999999999854,
+          "presentation": {
+            "role": "forward",
+            "samples": 82,
+            "counterSamples": 82,
+            "presentedFrameDelta": 120,
+            "qualityDelta": {
+              "totalVideoFrames": 140,
+              "droppedVideoFrames": 61,
+              "corruptedVideoFrames": 0
+            },
+            "callbackGapsOver100ms": [],
+            "qualification": "rVFC counts submitted compositor frames,not physicalpanel pixels. B source148at1.2x gives72sourcefps on typically60Hz display;fewer148compositor frames alone is not corruption. Counters do not erase strict guard failures."
+          }
+        },
+        {
+          "direction": "reverse",
+          "verdict": "PASS",
+          "failedChecks": [],
+          "startupMs": 77.60000000149012,
+          "firstMutationMs": 64.60000000149012,
+          "clickToEndMs": 2096.2000000029802,
+          "maxDwellMs": 50.0,
+          "presentation": {
+            "role": "reverse",
+            "samples": 78,
+            "counterSamples": 78,
+            "presentedFrameDelta": 120,
+            "qualityDelta": {
+              "totalVideoFrames": 141,
+              "droppedVideoFrames": 67,
+              "corruptedVideoFrames": 0
+            },
+            "callbackGapsOver100ms": [],
+            "qualification": "rVFC counts submitted compositor frames,not physicalpanel pixels. B source148at1.2x gives72sourcefps on typically60Hz display;fewer148compositor frames alone is not corruption. Counters do not erase strict guard failures."
+          }
+        }
+      ],
+      "staleReturnRows": 0,
+      "F200ReadingRows": 0,
+      "reset": null
+    },
+    {
+      "case": "mobile-forced-A-fallback",
+      "verdict": "PASS",
+      "failures": [],
+      "A": [
+        {
+          "event": "forward-gesture-intent",
+          "strictVerdict": "PASS",
+          "failedChecks": [],
+          "gestureResponseMs": 39.70000000298023,
+          "inputToCameraMs": 1124,
+          "inputToQuestionOrHeroMs": 5974.10000000149,
+          "postOutroWaitMs": 0.0,
+          "movingDurationMs": 4965.69999999553,
+          "maxIndexDwellMs": 33.399999999999636,
+          "maxActualSampleDwellMs": 47.100000001490116,
+          "faultContract": null
+        },
+        {
+          "event": "replay-gesture-intent",
+          "strictVerdict": "PASS",
+          "failedChecks": [],
+          "gestureResponseMs": 39.29999999701977,
+          "inputToCameraMs": 1470.1000000014901,
+          "inputToQuestionOrHeroMs": 6289.10000000149,
+          "postOutroWaitMs": 233.79999999701977,
+          "movingDurationMs": 4966.19999999553,
+          "maxIndexDwellMs": 50,
+          "maxActualSampleDwellMs": 45.79999999701977,
+          "faultContract": null
+        },
+        {
+          "event": "reverse-A-gesture-intent",
+          "strictVerdict": "PASS",
+          "failedChecks": [],
+          "gestureResponseMs": 55.79999999701977,
+          "inputToCameraMs": 164.69999999552965,
+          "inputToQuestionOrHeroMs": 5455.89999999851,
+          "postOutroWaitMs": 0.0,
+          "movingDurationMs": 4960.5,
+          "maxIndexDwellMs": 16.80000000000291,
+          "maxActualSampleDwellMs": 27.600000001490116,
+          "faultContract": null
+        }
+      ],
+      "B": [
+        {
+          "direction": "forward",
+          "verdict": "PASS",
+          "failedChecks": [],
+          "startupMs": 80.89999999850988,
+          "firstMutationMs": 61.899999998509884,
+          "clickToEndMs": 2085.0,
+          "maxDwellMs": 49.900000000001455,
+          "presentation": {
+            "role": "forward",
+            "samples": 91,
+            "counterSamples": 91,
+            "presentedFrameDelta": 122,
+            "qualityDelta": {
+              "totalVideoFrames": 144,
+              "droppedVideoFrames": 56,
+              "corruptedVideoFrames": 0
+            },
+            "callbackGapsOver100ms": [],
+            "qualification": "rVFC counts submitted compositor frames,not physicalpanel pixels. B source148at1.2x gives72sourcefps on typically60Hz display;fewer148compositor frames alone is not corruption. Counters do not erase strict guard failures."
+          }
+        },
+        {
+          "direction": "reverse",
+          "verdict": "PASS",
+          "failedChecks": [],
+          "startupMs": 78.5,
+          "firstMutationMs": 65.5,
+          "clickToEndMs": 2096.6999999955297,
+          "maxDwellMs": 89.89999999850988,
+          "presentation": {
+            "role": "reverse",
+            "samples": 71,
+            "counterSamples": 71,
+            "presentedFrameDelta": 120,
+            "qualityDelta": {
+              "totalVideoFrames": 140,
+              "droppedVideoFrames": 72,
+              "corruptedVideoFrames": 0
+            },
+            "callbackGapsOver100ms": [],
+            "qualification": "rVFC counts submitted compositor frames,not physicalpanel pixels. B source148at1.2x gives72sourcefps on typically60Hz display;fewer148compositor frames alone is not corruption. Counters do not erase strict guard failures."
+          }
+        }
+      ],
+      "staleReturnRows": 0,
+      "F200ReadingRows": 0,
+      "reset": {
+        "elapsedMs": 26.299999997019768,
+        "reverseRows": [],
+        "pass": true
+      }
+    },
+    {
+      "case": "mobile-forced-B-bank",
+      "verdict": "FIX",
+      "failures": [
+        "A clock/source-index/reading or declared fault-contract guards"
+      ],
+      "A": [
+        {
+          "event": "forward-gesture-intent",
+          "strictVerdict": "FIX",
+          "failedChecks": [
+            "sourceIndexDwell",
+            "rAFMaxGap"
+          ],
+          "gestureResponseMs": 39.399999998509884,
+          "inputToCameraMs": 2709.1999999955297,
+          "inputToQuestionOrHeroMs": 7635.89999999851,
+          "postOutroWaitMs": 1449.7000000029802,
+          "movingDurationMs": 5090.10000000149,
+          "maxIndexDwellMs": 100.10000000000036,
+          "maxActualSampleDwellMs": 97.89999999850988,
+          "faultContract": null
+        }
+      ],
+      "B": [
+        {
+          "direction": "forward",
+          "verdict": "PASS",
+          "failedChecks": [],
+          "startupMs": 31.5,
+          "firstMutationMs": 21.600000001490116,
+          "clickToEndMs": 2074.7000000029802,
+          "maxDwellMs": 66.70000000000073,
+          "presentation": {
+            "role": "forward",
+            "samples": 0,
+            "counterSamples": 0,
+            "presentedFrameDelta": null,
+            "qualityDelta": null,
+            "callbackGapsOver100ms": [],
+            "qualification": "rVFC counts submitted compositor frames,not physicalpanel pixels. B source148at1.2x gives72sourcefps on typically60Hz display;fewer148compositor frames alone is not corruption. Counters do not erase strict guard failures."
+          }
+        },
+        {
+          "direction": "reverse",
+          "verdict": "PASS",
+          "failedChecks": [],
+          "startupMs": 60.899999998509884,
+          "firstMutationMs": 44.70000000298023,
+          "clickToEndMs": 2095.3000000044703,
+          "maxDwellMs": 21.100000001490116,
+          "presentation": {
+            "role": "reverse",
+            "samples": 0,
+            "counterSamples": 0,
+            "presentedFrameDelta": null,
+            "qualityDelta": null,
+            "callbackGapsOver100ms": [],
+            "qualification": "rVFC counts submitted compositor frames,not physicalpanel pixels. B source148at1.2x gives72sourcefps on typically60Hz display;fewer148compositor frames alone is not corruption. Counters do not erase strict guard failures."
+          }
+        }
+      ],
+      "staleReturnRows": 0,
+      "F200ReadingRows": 0,
+      "reset": null
+    },
+    {
+      "case": "mobile-native-primed",
+      "verdict": "PASS",
+      "failures": [],
+      "A": [
+        {
+          "event": "forward-gesture-intent",
+          "strictVerdict": "PASS",
+          "failedChecks": [],
+          "gestureResponseMs": 39.70000000298023,
+          "inputToCameraMs": 2622.2999999970198,
+          "inputToQuestionOrHeroMs": 7458.9000000059605,
+          "postOutroWaitMs": 1389.0,
+          "movingDurationMs": 4984.79999999702,
+          "maxIndexDwellMs": 50.100000000000364,
+          "maxActualSampleDwellMs": 51.599999994039536,
+          "faultContract": null
+        }
+      ],
+      "B": [
+        {
+          "direction": "forward",
+          "verdict": "PASS",
+          "failedChecks": [],
+          "startupMs": 72.80000000447035,
+          "firstMutationMs": 63.900000005960464,
+          "clickToEndMs": 2097.7000000029802,
+          "maxDwellMs": 60.100000001490116,
+          "presentation": {
+            "role": "forward",
+            "samples": 77,
+            "counterSamples": 77,
+            "presentedFrameDelta": 120,
+            "qualityDelta": {
+              "totalVideoFrames": 140,
+              "droppedVideoFrames": 65,
+              "corruptedVideoFrames": 0
+            },
+            "callbackGapsOver100ms": [],
+            "qualification": "rVFC counts submitted compositor frames,not physicalpanel pixels. B source148at1.2x gives72sourcefps on typically60Hz display;fewer148compositor frames alone is not corruption. Counters do not erase strict guard failures."
+          }
+        },
+        {
+          "direction": "reverse",
+          "verdict": "PASS",
+          "failedChecks": [],
+          "startupMs": 79.0,
+          "firstMutationMs": 74.30000000447035,
+          "clickToEndMs": 2095.2000000029802,
+          "maxDwellMs": 38.900000005960464,
+          "presentation": {
+            "role": "reverse",
+            "samples": 80,
+            "counterSamples": 80,
+            "presentedFrameDelta": 121,
+            "qualityDelta": {
+              "totalVideoFrames": 142,
+              "droppedVideoFrames": 68,
+              "corruptedVideoFrames": 0
+            },
+            "callbackGapsOver100ms": [],
+            "qualification": "rVFC counts submitted compositor frames,not physicalpanel pixels. B source148at1.2x gives72sourcefps on typically60Hz display;fewer148compositor frames alone is not corruption. Counters do not erase strict guard failures."
+          }
+        }
+      ],
+      "staleReturnRows": 0,
+      "F200ReadingRows": 0,
+      "reset": null
+    },
+    {
+      "case": "mobile-ordinary-early",
+      "verdict": "PASS",
+      "failures": [],
+      "A": [
+        {
+          "event": "forward-gesture-intent",
+          "strictVerdict": "PASS",
+          "failedChecks": [],
+          "gestureResponseMs": 58.600000001490116,
+          "inputToCameraMs": 1123.2000000029802,
+          "inputToQuestionOrHeroMs": 5970.60000000149,
+          "postOutroWaitMs": 0.0,
+          "movingDurationMs": 5044.79999999702,
+          "maxIndexDwellMs": 66.69999999999982,
+          "maxActualSampleDwellMs": 72.5,
+          "faultContract": null
+        },
+        {
+          "event": "replay-gesture-intent",
+          "strictVerdict": "PASS",
+          "failedChecks": [],
+          "gestureResponseMs": 40.0,
+          "inputToCameraMs": 1464.5,
+          "inputToQuestionOrHeroMs": 6297.5,
+          "postOutroWaitMs": 216.89999999850988,
+          "movingDurationMs": 4982.79999999702,
+          "maxIndexDwellMs": 49.900000000001455,
+          "maxActualSampleDwellMs": 60.80000000447035,
+          "faultContract": null
+        },
+        {
+          "event": "reverse-A-gesture-intent",
+          "strictVerdict": "PASS",
+          "failedChecks": [],
+          "gestureResponseMs": 54.20000000298023,
+          "inputToCameraMs": 172.10000000149012,
+          "inputToQuestionOrHeroMs": 5393.10000000149,
+          "postOutroWaitMs": 0.0,
+          "movingDurationMs": 4916.89999999851,
+          "maxIndexDwellMs": 50.0,
+          "maxActualSampleDwellMs": 45.79999999701977,
+          "faultContract": null
+        }
+      ],
+      "B": [
+        {
+          "direction": "forward",
+          "verdict": "PASS",
+          "failedChecks": [],
+          "startupMs": 89.29999999701977,
+          "firstMutationMs": 62.29999999701977,
+          "clickToEndMs": 2092.5,
+          "maxDwellMs": 52.69999999552965,
+          "presentation": {
+            "role": "forward",
+            "samples": 75,
+            "counterSamples": 75,
+            "presentedFrameDelta": 120,
+            "qualityDelta": {
+              "totalVideoFrames": 140,
+              "droppedVideoFrames": 69,
+              "corruptedVideoFrames": 0
+            },
+            "callbackGapsOver100ms": [],
+            "qualification": "rVFC counts submitted compositor frames,not physicalpanel pixels. B source148at1.2x gives72sourcefps on typically60Hz display;fewer148compositor frames alone is not corruption. Counters do not erase strict guard failures."
+          }
+        },
+        {
+          "direction": "reverse",
+          "verdict": "PASS",
+          "failedChecks": [],
+          "startupMs": 61.70000000298023,
+          "firstMutationMs": 51.400000005960464,
+          "clickToEndMs": 2094.5,
+          "maxDwellMs": 36.79999999701977,
+          "presentation": {
+            "role": "reverse",
+            "samples": 93,
+            "counterSamples": 93,
+            "presentedFrameDelta": 121,
+            "qualityDelta": {
+              "totalVideoFrames": 142,
+              "droppedVideoFrames": 53,
+              "corruptedVideoFrames": 0
+            },
+            "callbackGapsOver100ms": [],
+            "qualification": "rVFC counts submitted compositor frames,not physicalpanel pixels. B source148at1.2x gives72sourcefps on typically60Hz display;fewer148compositor frames alone is not corruption. Counters do not erase strict guard failures."
+          }
+        }
+      ],
+      "staleReturnRows": 0,
+      "F200ReadingRows": 0,
+      "reset": {
+        "elapsedMs": 46.5,
+        "reverseRows": [],
+        "pass": true
+      }
+    }
+  ],
+  "sourceGuards": {
+    "assets": 20,
+    "sources": 14,
+    "workerMatched": true,
+    "unchangedThroughoutRun": true
+  },
+  "allBrowsersClosed": true,
+  "published": false,
+  "controlRun": false,
+  "clockDiagnostics": "/workspace/eva-runner-final/QA/playback/run-ui-v7/actual-clock-diagnostics.json",
+  "qualifiedScope": "Normal native mobile/primed/desktop,cold,andphoneforcedAinitial/replay/reverse PASS. Four strictmetadata/sampling contexts remainFIX. The intentional outage contract PASS with649.8msrecovery,no acceleration/reset/earlyreading andusablecontrols; unrelated pre-fault/replay/B flags retained. Actualopticalrequestedfixes independently PASS; no fabricated100percent strict timingclaim."
+}

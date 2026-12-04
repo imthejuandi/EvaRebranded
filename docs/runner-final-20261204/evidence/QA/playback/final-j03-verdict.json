@@ -1,0 +1,101 @@
+{
+  "judge": "J03 independent playback/clock/performance",
+  "sealedUTC": "2026-12-04T22:01:12.839561+00:00",
+  "candidate": "frozen-ui-v7",
+  "uiSHA256": "6d003f54ebac41fdd91ac96269cddc83cff292d53f9e8eda61c07b8ed2303c84",
+  "receiptSHA256": "511575346b8e2d9a143528511d6328fe4b95271165c0b44cd6f66cf37e57f6a5",
+  "requestedTwoFixesScope": "PASS, with final actual-pixel HD/shading/geometry authority supplied by independent optical/source judges; J03 confirms preword gates, rates, endpoint/return semantics and normal measured playback.",
+  "normalNativePhoneDesktopAndColdScope": "PASS in declared final whole-site contexts",
+  "functionalOutageRecoveryScope": "PASS under declared injected-outage contract; raw latency retained",
+  "strictGlobalTimingVerdict": "FIX \u2014 not every normal/stress sample satisfies every strict timing guard",
+  "recommendation": "Support delivery of the two requested visual fixes on this unchanged reviewed candidate, with the retained performance limitations explicitly recorded. Do not describe this as a universal 100% timing pass or frame-perfect guarantee across physical devices.",
+  "fullNine": {
+    "count": 9,
+    "strictPassCases": [
+      "desktop-ordinary-early",
+      "mobile-cold-early",
+      "mobile-forced-A-fallback",
+      "mobile-native-primed",
+      "mobile-ordinary-early"
+    ],
+    "strictFixCases": [
+      "desktop-forced-A-fallback",
+      "desktop-forced-B-bank",
+      "mobile-A-stalled-F200",
+      "mobile-forced-B-bank"
+    ],
+    "allOwnedBrowsersClosed": true,
+    "sourceUnchanged": true
+  },
+  "minimalControls": {
+    "count": 4,
+    "eachExecutedOnce": true,
+    "sameFrozenSourceAndAssets": true,
+    "allOwnedBrowsersClosed": true,
+    "sourceUnchanged": true,
+    "allEightBTransportsPass": true,
+    "strictGlobalVerdict": "FIX"
+  },
+  "remainingMinimalStrictWarnings": [
+    {
+      "case": "desktop-forced-A-fallback",
+      "detail": "First response 32.8 ms; moving A 5616.6 ms, nominal/actual source hold 166.7/180.9 ms; below target average rate. No acceleration jump. Reverse and both B directions PASS."
+    },
+    {
+      "case": "desktop-forced-B-bank",
+      "detail": "Native A moving 5011.3 ms; nominal/actual source/rAF gap 116.7/112.1 ms. Both B directions PASS."
+    },
+    {
+      "case": "mobile-A-stalled-F200",
+      "detail": "Intentional outage contract PASS, replay PASS; reverse nominal/actual gap 133.4/124.7 ms. Both B directions PASS."
+    }
+  ],
+  "observedColdLoading": {
+    "policy": "8 Mbps,100 ms RTT,cache disabled; no readiness-wait timestamp reset",
+    "gestureResponseMs": 39.79999999701977,
+    "inputToCameraFirstMovementMs": 9598.20000000298,
+    "inputToQuestionMs": 14439.29999999702,
+    "postOutroReadinessHoldMs": 8342.20000000298,
+    "movingMovieDurationMs": 4995.0,
+    "qualification": "PASS covers uninterrupted motion after prepared entry, not instant cold entry. About 9.60 s to camera and 14.44 s to question were actually observed; buffered hero/controls respond meanwhile."
+  },
+  "causalFindings": {
+    "desktopForcedAFullCollector": "F66 first state 5405.5 ms, observer cost 58.6 ms, F71 first state 5500.6 ms: state interval 95.1 ms versus late rAF-read interval 9 ms. A true five-frame picture acceleration in 9 ms is not established; original strict flag is retained.",
+    "minimalControl": "Snapshot p95 reduced to 0.1\u20130.2 ms. Desktop forced-A response 139.4\u219232.8 ms and late-read jump flag absent. All eight B transports pass. Real/intermittent preparation or scheduling holds remain, so no blanket instrumentation exoneration.",
+    "nativeCounterLimits": "rVFC presentedFrames measures compositor submissions, not physical panel pixels; a callback gap with continuing submissions does not prove native picture freeze. Hidden B decoder quality/dropped counts are not the visible canvas drop rate. processingDuration is pipelined decode latency, not per-frame CPU time."
+  },
+  "preservedEvidence": [
+    {
+      "path": "/workspace/eva-runner-final/QA/playback/run-ui-v7/nine-context-report.json",
+      "sha256": "1705bad9814c1c8dfcc5a559b526c277ac9e858d3b4deb913285451a0946f344"
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/playback/run-ui-v7/failure-correlations.json",
+      "sha256": "904dd32c180b911acd946d4ccf5a724ec50ec29b09fbae4dcab5e9a87a8ffc1f"
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/playback/run-ui-v7/actual-clock-diagnostics.json",
+      "sha256": "a680688db3be663fc7910edc22c7498f936c89ecd5fc175b1a96e3199b6b10f6"
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/playback/run-ui-v7-minimal/final-control-comparison.json",
+      "sha256": "a4869b1da74d24e3cb5b447167917d63b334a9b2db06683e1ca648f6b67f0767"
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/playback/optical-ui-v7/summary.json",
+      "sha256": "405f5f5acf5848b3b80b1e34e3a1310fc256433f86859e5a46e66e41bbb3927c"
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/playback/optical-ui-v7/contacts/manifest.json",
+      "sha256": "8b1385d7e7eb31a58037164ff3a044a12561735993760eeb937861d03ef06501"
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/playback/optical-ui-v7/return-contacts/manifest.json",
+      "sha256": "60e33a9115bddb96f46e4892a223dfef56073c29722bc2aa7b627eea18e2a555"
+    }
+  ],
+  "historicalResultsPreserved": "Prior R1/R2/R3 and full UI1/UI2/UI3/UI7 strict failures remain recorded. Three initial UI timing rounds reached their cap; final source/optical defects justified UI7 review, and the approved four-control comparison was run once. No repeat-until-pass or additional app change followed controls.",
+  "ownership": "No application edits, publication or paid generation by J03. Root decides release. All J03 browsers are closed.",
+  "combinedTenJudgeUniversalAcceptance": "NOT CLAIMED",
+  "publishedByThisJudge": false
+}

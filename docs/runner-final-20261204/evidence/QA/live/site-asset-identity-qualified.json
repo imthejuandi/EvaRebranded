@@ -1,0 +1,19 @@
+{
+  "UTC": "2026-12-04T22:09:56.505410+00:00",
+  "originalStrictReport": "QA/live/site-asset-identity.json",
+  "originalSHA256": "92507c405d1b3bb7932ea031aebef6e212a800d1d3d40deddef43839d413d6c5",
+  "assetAndWorkerIdentityPass": true,
+  "assetChecks": 21,
+  "englishSpanishHTTPPass": true,
+  "originalRangeGuardPass": false,
+  "rangeObserved": [
+    {
+      "url": "https://eva-content-review.jdlagop.chatgpt.site/art/runner-scroll/final-20261204/approach-complete-60-desktop.mp4",
+      "status": 200,
+      "contentRange": null,
+      "bytes": 8289585,
+      "pass": false
+    }
+  ],
+  "qualification": "Sites static hosting returns200/full correct movie rather than206/partial for Range. The original optional strict range failure is retained. This does not change the verified21/21 actual asset/worker bytes or route200 results. Range support is not a requested visual fix; full live mobile/desktop playback is independently checked. Do not claim Sites supports byte ranges or global100percent."
+}

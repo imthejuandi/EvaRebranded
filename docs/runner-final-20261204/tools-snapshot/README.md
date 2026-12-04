@@ -5,12 +5,13 @@ These are byte-identical copies of the workspace tools at the time recorded in
 preserved, including the optical/mobile/desktop probes' imports of the playback
 probe. No app, media, test behavior or credential value was changed or copied.
 
-This is a **source snapshot, not final-run or portability certification**. The
-current playback probe/analyzer include prepared final counters, source guards and
-the outage contract that have not yet been run on the corrected delivery. Earlier
-V1–V3 timing and V5 optical/layout executions remain the actual execution evidence.
-Do not infer that every current script revision is exactly the historical revision
-used for those runs unless a run receipt explicitly binds its source hash.
+This is a **source snapshot, not portability certification**. The current final
+playback probe and minimal installer match the hashes bound by the four final
+controls on unchanged UI7. The final nine-context report and sealed J03 verdict
+record the actual result: requested fixes and observed normal paths are supported,
+while strict global timing remains FIX. Other source revisions must be bound to
+their own run receipts; copying does not turn historical runs into fresh runs.
+Previous differing snapshots are retained under `evidence/history/`.
 
 The copy task performed Node syntax checks, Python AST parsing, JSON parsing and
 byte/SHA-256 comparisons only. It did not import/run these programs, launch a
@@ -89,6 +90,6 @@ as a variable, never a stored literal. Obtain fresh credentials from the native
 tool, honour the returned authentication mode, and never write credential values
 into this snapshot, logs, shell arguments or handoffs.
 
-Final acceptance still needs actual corrected-media runs and all ten independent
-scopes on the same candidate. Syntax, copying and a new Git commit cannot supply
-those missing results.
+Nine bounded reviewer scopes pass on UI7; J03 sealed qualified support with strict
+global timing FIX. No universal ten-judge or physical-device guarantee is claimed.
+Syntax, copying, publication and a new Git commit cannot erase those limitations.

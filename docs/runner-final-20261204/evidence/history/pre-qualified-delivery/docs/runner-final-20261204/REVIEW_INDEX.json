@@ -1,0 +1,826 @@
+{
+  "schemaVersion": 1,
+  "createdUTC": "2026-12-04T20:59:27.730585+00:00",
+  "status": "DRAFT_UI7_NINE_SCOPED_REVIEWS_PASS_FINAL_TIMING_AND_PUBLICATION_PENDING",
+  "publishedByThisContinuation": false,
+  "combinedTenJudgeAcceptance": false,
+  "workspaceRoot": "/workspace/eva-runner-final",
+  "repository": "https://github.com/imthejuandi/EvaRebranded",
+  "repositoryRootAtPreparation": "/workspace/eva-runner-final/site",
+  "availability": "Current final lightweight reports and losslessly compressed fingerprint/raw metadata are preserved under evidence/; prior drafts remain under evidence/history. Raw images, traces and large caches remain workspace-only. Tool snapshots preserve source bytes but do not certify portability.",
+  "precedence": "UI7 is the current frozen candidate. Raw V5 ridge correction and actual native delivery are closed by current scoped reports. V5 stale-return findings are historical and closed by fresh final UI7 native/forced-A images. Final J03 strict timing/causal analysis and publication remain pending.",
+  "currentBuiltCandidate": {
+    "name": "UI7 / raw master V5 / native delivery V5 — not a published Site version",
+    "uiSHA256": "6d003f54ebac41fdd91ac96269cddc83cff292d53f9e8eda61c07b8ed2303c84",
+    "uiFileCount": 1104,
+    "assetCount": 20,
+    "gitParent": "d8a93cc162c4d08a8c8f7ae58c267263a0c2fcd9",
+    "receipt": {
+      "workspaceRelativePath": "QA/frozen-ui-v7.json",
+      "bytes": 201810,
+      "sha256": "511575346b8e2d9a143528511d6328fe4b95271165c0b44cd6f66cf37e57f6a5",
+      "scope": "Final current application/media fingerprint; not publication approval",
+      "preservedRelativePath": "evidence/QA/frozen-ui-v7.json.gz",
+      "preservedEncoding": "gzip",
+      "preservedSHA256": "39542771e912e56d514c36a262fb5b60615a2b29dad29b033a926865efdc31a2"
+    },
+    "tests": {
+      "runnerLogicPassed": 42,
+      "runnerLogicFailed": 0,
+      "typescript": "PASS",
+      "productionBuild": "PASS"
+    },
+    "assets": [
+      {
+        "path": "public/art/runner-scroll/final-20261204/approach-complete-60-desktop.mp4",
+        "bytes": 8289585,
+        "sha256": "d0e40003ef68042aabb63f31379e68e52443888cbfbcf7fb5822bc8aeb1780ea"
+      },
+      {
+        "path": "public/art/runner-scroll/final-20261204/approach-complete-hold-60-desktop.png",
+        "bytes": 2456748,
+        "sha256": "d216e125580874a23399710f7131807945fdd9d85e798655e5d50cc7902a25a0"
+      },
+      {
+        "path": "public/art/runner-scroll/final-20261204/approach-complete-reverse-60-desktop.mp4",
+        "bytes": 9097635,
+        "sha256": "6d05bcddecb2f849165091d74b31f302e65cd2bd3b040ad97e01699e9be1cc65"
+      },
+      {
+        "path": "public/art/runner-scroll/final-20261204/backlight-photographic-60-desktop.png",
+        "bytes": 867144,
+        "sha256": "08011867d5ccbce9a3a52b9a468747af168a70ce584ef5a12652c06e70345145"
+      },
+      {
+        "path": "public/art/runner-scroll/final-20261204/focus-complete-desktop/00.webp",
+        "bytes": 200294,
+        "sha256": "1938a36432d416477da861395218e52440c27755f3d336cd42b4b3246a55ae5b"
+      },
+      {
+        "path": "public/art/runner-scroll/final-20261204/focus-complete-desktop/01.webp",
+        "bytes": 347006,
+        "sha256": "707472ee16925eb5e70b786207320578eb3df805a4d113d8c9af91d873394257"
+      },
+      {
+        "path": "public/art/runner-scroll/final-20261204/focus-complete-desktop/02.webp",
+        "bytes": 477244,
+        "sha256": "f58bb8690d5d64028aeaf9171b8dd3b39a2af26bfdfe0544f18dfc2fcfc3bbba"
+      },
+      {
+        "path": "public/art/runner-scroll/final-20261204/focus-complete-desktop/03.webp",
+        "bytes": 583480,
+        "sha256": "920999793d2e94b0edaabeb89e5e1031a02e2e8b6095a03dd296fffd45b122c5"
+      },
+      {
+        "path": "public/art/runner-scroll/final-20261204/focus-complete-desktop/04.webp",
+        "bytes": 810672,
+        "sha256": "cda125ac5520e4eccba3d2651e29f4b2f6d6af8c6ba6d32ac9734bbea253057a"
+      },
+      {
+        "path": "public/art/runner-scroll/final-20261204/focus-complete-desktop/05.webp",
+        "bytes": 847154,
+        "sha256": "0778158dd56359f954154522f492bdb76c50679757737b7297fc25128e9141bc"
+      },
+      {
+        "path": "public/art/runner-scroll/final-20261204/focus-complete-desktop/06.webp",
+        "bytes": 1034140,
+        "sha256": "3068a764013273759e0294d060e66acf70690c2a286d002bdb07d8651a7507a2"
+      },
+      {
+        "path": "public/art/runner-scroll/final-20261204/focus-complete-desktop/07.webp",
+        "bytes": 1200086,
+        "sha256": "2f1873e0fa492507e65d848a64796bf8288d277f9b5a75149c0f765b876e6214"
+      },
+      {
+        "path": "public/art/runner-scroll/final-20261204/focus-complete-desktop/08.webp",
+        "bytes": 1205596,
+        "sha256": "e85b4e8c6b0ae2c9ff43cc309afaa7c8778ca76e4f426dbd927ed16e638ec22b"
+      },
+      {
+        "path": "public/art/runner-scroll/final-20261204/focus-complete-desktop/09.webp",
+        "bytes": 1119300,
+        "sha256": "d6e4e438ac07dbd87a55fda564895bc4dcd9a8d91b3bdbe8186d12386bc2f361"
+      },
+      {
+        "path": "public/art/runner-scroll/final-20261204/focus-complete-desktop/native-preroll.webp",
+        "bytes": 182022,
+        "sha256": "b34df96f9ead91ae77ed205d6b5376415a92d9794679db74dca48cb513ab969f"
+      },
+      {
+        "path": "public/art/runner-scroll/final-20261204/focus-complete-desktop/native-release.webp",
+        "bytes": 729672,
+        "sha256": "b498a54cbe80131e2addc296bcb903519de2f326b9de47b7d2caa3254f8c6c9a"
+      },
+      {
+        "path": "public/art/runner-scroll/final-20261204/light-photographic-60-desktop.mp4",
+        "bytes": 1360458,
+        "sha256": "e06f8cf61307026d20c25e21557c0825cc502c25df234285f3b082ec53bd0a38"
+      },
+      {
+        "path": "public/art/runner-scroll/final-20261204/light-photographic-reverse-60-desktop.mp4",
+        "bytes": 1441146,
+        "sha256": "827511ff68c30fce41d7edcae832c6600d55a8cbae4de903d8c905af47f376fa"
+      },
+      {
+        "path": "public/art/runner-scroll/final-20261204/lighting-hd.pack",
+        "bytes": 2752385,
+        "sha256": "f36151e554e43046fafd305c4d47a18ad0eb056556e892138e1afd8169205995"
+      },
+      {
+        "path": "public/art/runner-scroll/final-20261204/reading-boundary.png",
+        "bytes": 46899,
+        "sha256": "17bda81a8bbcfdc09f1fc8ab8dc5e521c25add3963499e8034a6e6bc1f657fba"
+      }
+    ],
+    "sourceFootage": {
+      "path": "/workspace/eva-recovery/A/approach-unpaced-60-desktop.mp4",
+      "width": 1920,
+      "height": 1080,
+      "frames": 300,
+      "fps": 60,
+      "masterWidth": 2880,
+      "masterHeight": 3072,
+      "originalOrigin": [
+        960,
+        0
+      ]
+    },
+    "qualification": "Nine bounded visual/source/control scopes pass. Final strict timing and combined release/publication are not yet certified."
+  },
+  "reviewers": [
+    {
+      "id": "J01",
+      "scope": "Source integrity, reconstructed anatomy and source authority",
+      "effectiveStatus": "PASS_FINAL_FORWARD_SOURCE_NATIVE",
+      "releaseApproved": false,
+      "evidence": {
+        "workspaceRelativePath": "QA/J01-native-full-final-v5/J01-final-v5-forward-native300-verdict.json",
+        "bytes": 8421,
+        "sha256": "49304a00d5c1f3b35c55b64b1c3cbdcacf00c578333078279a23944a3f796301",
+        "scope": "Independent forward native/source fidelity; 285 unchanged native images rebound by exact identity and changed frames/neighbors freshly reviewed.",
+        "preservedRelativePath": "evidence/QA/J01-native-full-final-v5/J01-final-v5-forward-native300-verdict.json",
+        "preservedEncoding": "identity",
+        "preservedSHA256": "49304a00d5c1f3b35c55b64b1c3cbdcacf00c578333078279a23944a3f796301"
+      },
+      "qualification": "Independent forward native/source fidelity; 285 unchanged native images rebound by exact identity and changed frames/neighbors freshly reviewed. This is bounded scoped acceptance, not universal physical-device or deployment certification.",
+      "reportedStatus": "PASS_FINAL_V5_ENCODED_FORWARD300_SOURCE_ANATOMY_AND_NATIVE_FIDELITY",
+      "historicalReopenedFinding": {
+        "workspaceRelativePath": "QA/J01-shoe-edge-authority-42-47/J01-shoe-edge-authority-FIX.json",
+        "bytes": 4241,
+        "sha256": "87cb0250b29c2ddbc90a5789fd98e9fcdea61b359428497610c5a2bc0e1819a6",
+        "scope": "Source integrity, reconstructed anatomy and source authority",
+        "effectiveStatus": "REOPENED_F37_47",
+        "preservedRelativePath": "evidence/QA/J01-shoe-edge-authority-42-47/J01-shoe-edge-authority-FIX.json"
+      },
+      "historicalEvidence": [
+        {
+          "workspaceRelativePath": "QA/J01-shoe-ridge-repair-v1/J01-recorded-ridge-repair-verdict.json",
+          "bytes": 5732,
+          "sha256": "caeca466dc70f05f2d599dc6f39836e976a9845d49cc4872b43c11217422204b",
+          "scope": "Source integrity, reconstructed anatomy and source authority"
+        }
+      ],
+      "uiSHA256": "6d003f54ebac41fdd91ac96269cddc83cff292d53f9e8eda61c07b8ed2303c84",
+      "frozenReceiptSHA256": "511575346b8e2d9a143528511d6328fe4b95271165c0b44cd6f66cf37e57f6a5"
+    },
+    {
+      "id": "J02",
+      "scope": "Photographic HD silhouette and lighting",
+      "effectiveStatus": "PASS_SCOPED_PHOTOGRAPHIC_HD",
+      "releaseApproved": false,
+      "evidence": {
+        "workspaceRelativePath": "QA/HD/J02-final/J02-frozen-ui-v7-final-rebind.json",
+        "bytes": 8166,
+        "sha256": "a709e8928d14deef481a9d45f33729d0c158751dede048b5d924a27e0f015085",
+        "scope": "Unchanged B4 source plus actual final phone/desktop Q/E photographic finish.",
+        "preservedRelativePath": "evidence/QA/HD/J02-final/J02-frozen-ui-v7-final-rebind.json",
+        "preservedEncoding": "identity",
+        "preservedSHA256": "a709e8928d14deef481a9d45f33729d0c158751dede048b5d924a27e0f015085"
+      },
+      "qualification": "Unchanged B4 source plus actual final phone/desktop Q/E photographic finish. This is bounded scoped acceptance, not universal physical-device or deployment certification.",
+      "reportedStatus": "PASS — final bounded B4 photographic HD/source rebind and captured V7 Q/E finish",
+      "historicalEvidence": [
+        {
+          "workspaceRelativePath": "QA/HD/J02-final/J02-frozen-ui-v5-rebind.json",
+          "bytes": 10853,
+          "sha256": "f2b73d37c3cc20f159169c5ba5294efc172d17120afd7e577cc871aff1753a21",
+          "scope": "Photographic HD silhouette and lighting",
+          "effectiveStatus": "SCOPED_PASS_FINAL_REBIND_PENDING",
+          "preservedRelativePath": "evidence/QA/HD/J02-final/J02-frozen-ui-v5-rebind.json"
+        }
+      ],
+      "uiSHA256": "6d003f54ebac41fdd91ac96269cddc83cff292d53f9e8eda61c07b8ed2303c84",
+      "frozenReceiptSHA256": "511575346b8e2d9a143528511d6328fe4b95271165c0b44cd6f66cf37e57f6a5"
+    },
+    {
+      "id": "J03",
+      "scope": "Playback clocks, real input latency and recovery",
+      "effectiveStatus": "FINAL_UI7_NINE_CONTEXT_COLLECTION_COMPLETE_CANONICAL_TIMING_ANALYSIS_PENDING",
+      "releaseApproved": false,
+      "evidence": {
+        "workspaceRelativePath": "QA/playback/run-ui-v3/final-verdict.json",
+        "bytes": 43085,
+        "sha256": "cc1114c396f4ddfd21377dde317a83bd4a5605a4611c35b44b4822e603310379",
+        "scope": "Playback clocks, real input latency and recovery",
+        "effectiveStatus": "FINAL_CORRECTED_CANDIDATE_RUN_PENDING",
+        "preservedRelativePath": "evidence/QA/playback/run-ui-v3/final-verdict.json"
+      },
+      "qualification": "Root reports five complete contexts pass and deliberate-outage recovery contract passes. Forced-B cadence diagnostics and desktop forced-A first-response/jump remain under causal analysis. No final J03/combined strict pass; any minimal controls require a separate declared slot.",
+      "uiSHA256": "37ab7afa44299d4e4fe4ebf5b5afaa5dc3a42a74890f71a88d38fb67844a79bd",
+      "receiptSHA256": "2e09f4efbe30454f94e84f9828f15a773af1d3295e78061b9cf767e599191197",
+      "candidate": "frozen-ui-v3",
+      "caseCount": 9,
+      "reportedStatus": "FIX; rare clock/state cadence/startup guards and sampled fallback preparation still exceed targets. This is not a universal optical defect verdict."
+    },
+    {
+      "id": "J04",
+      "scope": "Protected source, bilingual content and baseline scope",
+      "effectiveStatus": "PASS_SOURCE_LEGACY_27_OF_27",
+      "releaseApproved": false,
+      "evidence": {
+        "workspaceRelativePath": "QA/J04-final-ui-v7/J04-final-ui-v7-verdict.json",
+        "bytes": 11372,
+        "sha256": "cbadefaf3b5e9629774b2bdf2d90f465cefa055693a17ffe081091f501e5c094",
+        "scope": "Final source/legacy review, exact frozen source/media identities; not timing or publication.",
+        "preservedRelativePath": "evidence/QA/J04-final-ui-v7/J04-final-ui-v7-verdict.json",
+        "preservedEncoding": "identity",
+        "preservedSHA256": "cbadefaf3b5e9629774b2bdf2d90f465cefa055693a17ffe081091f501e5c094"
+      },
+      "qualification": "Final source/legacy review, exact frozen source/media identities; not timing or publication. This is bounded scoped acceptance, not universal physical-device or deployment certification.",
+      "uiSHA256": "6d003f54ebac41fdd91ac96269cddc83cff292d53f9e8eda61c07b8ed2303c84",
+      "reportedStatus": "PASS_J04_FINAL_UI_V7_SOURCE_SCOPE",
+      "historicalEvidence": [
+        {
+          "workspaceRelativePath": "QA/J04-final-ui-v5/J04-final-ui-v5-verdict.json",
+          "bytes": 10190,
+          "sha256": "a44c9b28ec3c3fe266d33329a6064920add7d7ebc943dd0f7f51779552d3991f",
+          "scope": "Protected source, bilingual content and baseline scope",
+          "effectiveStatus": "SCOPED_V5_PASS_FINAL_REBIND_PENDING",
+          "preservedRelativePath": "evidence/QA/J04-final-ui-v5/J04-final-ui-v5-verdict.json"
+        }
+      ],
+      "frozenReceiptSHA256": "511575346b8e2d9a143528511d6328fe4b95271165c0b44cd6f66cf37e57f6a5"
+    },
+    {
+      "id": "J05",
+      "scope": "Mobile composition and independent reading backdrop",
+      "effectiveStatus": "PASS_MOBILE_SCOPE_14_OF_14",
+      "releaseApproved": false,
+      "evidence": {
+        "workspaceRelativePath": "QA/mobile-layout/final-v7/J05-v7-final-verdict.json",
+        "bytes": 16041,
+        "sha256": "7f0f1aa03d9f59b27ae7810d2c35a530e98b968907f7f7e854b1c998892ca70f",
+        "scope": "Seven-profile geometry explicitly rebound plus fresh final optical, preword shade and literal return review.",
+        "preservedRelativePath": "evidence/QA/mobile-layout/final-v7/J05-v7-final-verdict.json",
+        "preservedEncoding": "identity",
+        "preservedSHA256": "7f0f1aa03d9f59b27ae7810d2c35a530e98b968907f7f7e854b1c998892ca70f"
+      },
+      "qualification": "Seven-profile geometry explicitly rebound plus fresh final optical, preword shade and literal return review. This is bounded scoped acceptance, not universal physical-device or deployment certification.",
+      "uiSHA256": "6d003f54ebac41fdd91ac96269cddc83cff292d53f9e8eda61c07b8ed2303c84",
+      "frozenReceiptSHA256": "511575346b8e2d9a143528511d6328fe4b95271165c0b44cd6f66cf37e57f6a5",
+      "reportedStatus": "PASS within declared mobile optical/layout scope",
+      "historicalEvidence": [
+        {
+          "workspaceRelativePath": "QA/mobile-layout/final-v5/J05-v5-verdict.json",
+          "bytes": 13172,
+          "sha256": "b6cf55d8f7213f2d9b7615a382c16c374c24c07e4881a77df3407c24b474c8d6",
+          "scope": "Mobile composition and independent reading backdrop",
+          "effectiveStatus": "GEOMETRY_PASS_RETURN_RECHECK_PENDING",
+          "preservedRelativePath": "evidence/QA/mobile-layout/final-v5/J05-v5-verdict.json"
+        }
+      ]
+    },
+    {
+      "id": "J06",
+      "scope": "Desktop/tablet composition and responsive isolation",
+      "effectiveStatus": "PASS_DESKTOP_SCOPE_13_OF_13",
+      "releaseApproved": false,
+      "evidence": {
+        "workspaceRelativePath": "QA/desktop-layout/final-v7/J06-v7-final-verdict.json",
+        "bytes": 16559,
+        "sha256": "5b1480e26560a1395e82673bcad28f309cebaf02aa201b7086dba8f0701d6a71",
+        "scope": "14-profile endpoint geometry retained by exact dependency rebind plus fresh actual final desktop flow/return.",
+        "preservedRelativePath": "evidence/QA/desktop-layout/final-v7/J06-v7-final-verdict.json",
+        "preservedEncoding": "identity",
+        "preservedSHA256": "5b1480e26560a1395e82673bcad28f309cebaf02aa201b7086dba8f0701d6a71"
+      },
+      "qualification": "14-profile endpoint geometry retained by exact dependency rebind plus fresh actual final desktop flow/return. This is bounded scoped acceptance, not universal physical-device or deployment certification.",
+      "uiSHA256": "6d003f54ebac41fdd91ac96269cddc83cff292d53f9e8eda61c07b8ed2303c84",
+      "frozenReceiptSHA256": "511575346b8e2d9a143528511d6328fe4b95271165c0b44cd6f66cf37e57f6a5",
+      "reportedStatus": "PASS",
+      "historicalEvidence": [
+        {
+          "workspaceRelativePath": "QA/desktop-layout/final-v5/J06-v5-verdict.json",
+          "bytes": 5196,
+          "sha256": "b9d62b63f7e5a95b237ee90118be4c68f33c0c606e786ed0ddcfeb8efe37077d",
+          "scope": "Desktop/tablet composition and responsive isolation",
+          "effectiveStatus": "SCOPED_LAYOUT_PASS_FINAL_REBIND_PENDING",
+          "preservedRelativePath": "evidence/QA/desktop-layout/final-v5/J06-v5-verdict.json"
+        }
+      ]
+    },
+    {
+      "id": "J07",
+      "scope": "Fields, source boundaries and held-frame continuity",
+      "effectiveStatus": "PASS_FIELD_BOUNDARY_HOLD_RETURN_7_OF_7",
+      "releaseApproved": false,
+      "evidence": {
+        "workspaceRelativePath": "QA/field-continuity/website-v7/J07-final-v7-verdict.json",
+        "bytes": 24960,
+        "sha256": "aaaae26e73f9e0d60f538a61f6cc5c51dc89f1926b66569f5d3000519e413260",
+        "scope": "Final fields, source boundaries, hold and literal native/forced-A hero return.",
+        "preservedRelativePath": "evidence/QA/field-continuity/website-v7/J07-final-v7-verdict.json",
+        "preservedEncoding": "identity",
+        "preservedSHA256": "aaaae26e73f9e0d60f538a61f6cc5c51dc89f1926b66569f5d3000519e413260"
+      },
+      "qualification": "Final fields, source boundaries, hold and literal native/forced-A hero return. This is bounded scoped acceptance, not universal physical-device or deployment certification.",
+      "uiSHA256": "6d003f54ebac41fdd91ac96269cddc83cff292d53f9e8eda61c07b8ed2303c84",
+      "frozenReceiptSHA256": "511575346b8e2d9a143528511d6328fe4b95271165c0b44cd6f66cf37e57f6a5",
+      "reportedStatus": "PASS_FINAL_V7_SCOPED_FIELDS_BOUNDARIES_HOLDS_AND_LITERAL_RETURN",
+      "historicalEvidence": [
+        {
+          "workspaceRelativePath": "QA/field-continuity/website-v5/J07-v5-verdict.json",
+          "bytes": 8924,
+          "sha256": "d4e2612678c70dbfb9251d86f9a97e836533c4009a5a95ac97a9761ad12b6d8b",
+          "scope": "Fields, source boundaries and held-frame continuity",
+          "effectiveStatus": "FORWARD_SCOPES_PASS_RETURN_RECHECK_PENDING",
+          "preservedRelativePath": "evidence/QA/field-continuity/website-v5/J07-v5-verdict.json"
+        }
+      ]
+    },
+    {
+      "id": "J08",
+      "scope": "Temporal motion, source order and adjacent pairs",
+      "effectiveStatus": "PASS_NATIVE_TEMPORAL_AND_FINAL_OPTICAL",
+      "releaseApproved": false,
+      "evidence": {
+        "workspaceRelativePath": "QA/temporal-motion/native-final-v5-delta/J08-final-native-v5-temporal-verdict.json",
+        "bytes": 14053,
+        "sha256": "fed329f58b535e7e73c9fa95027416c9b79127c092d91f44429b3ea91c37e5ba",
+        "scope": "Final encoded native temporal/source integration; separate companion final UI7 return optical report.",
+        "preservedRelativePath": "evidence/QA/temporal-motion/native-final-v5-delta/J08-final-native-v5-temporal-verdict.json",
+        "preservedEncoding": "identity",
+        "preservedSHA256": "fed329f58b535e7e73c9fa95027416c9b79127c092d91f44429b3ea91c37e5ba"
+      },
+      "qualification": "Final encoded native temporal/source integration; separate companion final UI7 return optical report. This is bounded scoped acceptance, not universal physical-device or deployment certification.",
+      "reportedStatus": "PASS_SCOPED_FINAL_NATIVE_V5_FORWARD300_REVERSE300_TEMPORAL_CONTENT",
+      "historicalReopenedFinding": {
+        "workspaceRelativePath": "QA/temporal-motion/reverse-native-final-v4/J08-raw-native-reopened-ridge.json",
+        "bytes": 20350,
+        "sha256": "6336b058032d226248f676a752cb1b717ea2318a8f79c5f9078ad20d21c1a499",
+        "scope": "Temporal motion, source order and adjacent pairs",
+        "effectiveStatus": "RAW_NATIVE_RIDGE_GATE_REOPENED",
+        "preservedRelativePath": "evidence/QA/temporal-motion/reverse-native-final-v4/J08-raw-native-reopened-ridge.json"
+      },
+      "historicalEvidence": [
+        {
+          "workspaceRelativePath": "QA/temporal-motion/ridge-repair-v1/J08-recorded-ridge-repair-verdict.json",
+          "bytes": 16083,
+          "sha256": "38f5306f96fd9c9bb678de773e4ce0ec4a02bce77c81cd8a737b7cb0bcd86b5e",
+          "scope": "Temporal motion, source order and adjacent pairs"
+        }
+      ],
+      "uiSHA256": "6d003f54ebac41fdd91ac96269cddc83cff292d53f9e8eda61c07b8ed2303c84",
+      "frozenReceiptSHA256": "511575346b8e2d9a143528511d6328fe4b95271165c0b44cd6f66cf37e57f6a5",
+      "companionEvidence": {
+        "workspaceRelativePath": "QA/temporal-motion/native-final-v5-delta/J08-final-ui-v7-return-optical-verdict.json",
+        "bytes": 8510,
+        "sha256": "ce57bbadf2d58d842a04fe6c3c6a800139070a4bd19a3eb5cb08de1955888437",
+        "scope": "Final UI7 literal return optical temporal closure",
+        "preservedRelativePath": "evidence/QA/temporal-motion/native-final-v5-delta/J08-final-ui-v7-return-optical-verdict.json",
+        "preservedEncoding": "identity",
+        "preservedSHA256": "ce57bbadf2d58d842a04fe6c3c6a800139070a4bd19a3eb5cb08de1955888437"
+      }
+    },
+    {
+      "id": "J09",
+      "scope": "Controls, reduced motion and accessible continuation",
+      "effectiveStatus": "PASS_SCOPED_FUNCTIONAL_REBIND",
+      "releaseApproved": false,
+      "evidence": {
+        "workspaceRelativePath": "QA/controls-accessibility/final-v7/J09-final-v7-functional-rebind.json",
+        "bytes": 28179,
+        "sha256": "b8040d5b12ab306cda55575d183880650cf61b85b990ba5e5b4e0166968dc24f",
+        "scope": "Actual six V6 contexts/50 checks retained through 125 identical final functional dependencies; no fabricated V7 browser rerun.",
+        "preservedRelativePath": "evidence/QA/controls-accessibility/final-v7/J09-final-v7-functional-rebind.json",
+        "preservedEncoding": "identity",
+        "preservedSHA256": "b8040d5b12ab306cda55575d183880650cf61b85b990ba5e5b4e0166968dc24f"
+      },
+      "qualification": "Actual six V6 contexts/50 checks retained through 125 identical final functional dependencies; no fabricated V7 browser rerun. This is bounded scoped acceptance, not universal physical-device or deployment certification.",
+      "uiSHA256": "6d003f54ebac41fdd91ac96269cddc83cff292d53f9e8eda61c07b8ed2303c84",
+      "frozenReceiptSHA256": "511575346b8e2d9a143528511d6328fe4b95271165c0b44cd6f66cf37e57f6a5",
+      "reportedStatus": "SCOPED PASS — unchanged functional dependency rebind",
+      "historicalEvidence": [
+        {
+          "workspaceRelativePath": "QA/controls-accessibility/final-v6/J09-final-v6-functional-verdict.json",
+          "bytes": 5198,
+          "sha256": "6239ad7d667ea8290758d6bdb22549c70db00225fad09c6ffe91fb53de58a1c4",
+          "scope": "Controls, reduced motion and accessible continuation",
+          "effectiveStatus": "SCOPED_V6_FUNCTIONAL_PASS_FINAL_MEDIA_REBIND_PENDING",
+          "preservedRelativePath": "evidence/QA/controls-accessibility/final-v6/J09-final-v6-functional-verdict.json"
+        }
+      ]
+    },
+    {
+      "id": "J10",
+      "scope": "Creative direction and complete visual continuity",
+      "effectiveStatus": "PASS_VISUAL_9_OF_9",
+      "releaseApproved": false,
+      "evidence": {
+        "workspaceRelativePath": "QA/creative-continuity/J10-ui-v7-final-creative-verdict.json",
+        "bytes": 7920,
+        "sha256": "7da12b2c31c07b35c009589b410a73d5aac1ece21956bf10f64242da92a7cade",
+        "scope": "All nine bounded visual criteria, including actual final native and forced-A return closure.",
+        "preservedRelativePath": "evidence/QA/creative-continuity/J10-ui-v7-final-creative-verdict.json",
+        "preservedEncoding": "identity",
+        "preservedSHA256": "7da12b2c31c07b35c009589b410a73d5aac1ece21956bf10f64242da92a7cade"
+      },
+      "qualification": "All nine bounded visual criteria, including actual final native and forced-A return closure. This is bounded scoped acceptance, not universal physical-device or deployment certification.",
+      "reportedStatus": "PASS — nine bounded visual criteria",
+      "historicalEvidence": [
+        {
+          "workspaceRelativePath": "QA/creative-continuity/J10-ui-v5-creative-verdict.json",
+          "bytes": 6160,
+          "sha256": "160a2fc792d34df50f43f34ffa7faa89d877e601b5a9b5c582e2eb82046977aa",
+          "scope": "Creative direction and complete visual continuity",
+          "effectiveStatus": "EIGHT_OF_NINE_PASS_RETURN_RECHECK_PENDING",
+          "preservedRelativePath": "evidence/QA/creative-continuity/J10-ui-v5-creative-verdict.json"
+        }
+      ],
+      "uiSHA256": "6d003f54ebac41fdd91ac96269cddc83cff292d53f9e8eda61c07b8ed2303c84",
+      "frozenReceiptSHA256": "511575346b8e2d9a143528511d6328fe4b95271165c0b44cd6f66cf37e57f6a5"
+    }
+  ],
+  "supportingEvidence": [
+    {
+      "workspaceRelativePath": "QA/source-tests-v6.log",
+      "bytes": 4591,
+      "sha256": "b27127f6cab53574f52af50fb360a42a637f70150edb2c499aa374ed60e5a2ed",
+      "scope": "V6 runner logic: 42 passed, 0 failed"
+    },
+    {
+      "workspaceRelativePath": "QA/typescript-v6.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "scope": "V6 TypeScript: empty successful output; parent build command exited 0"
+    },
+    {
+      "workspaceRelativePath": "QA/final-build-v6.log",
+      "bytes": 4449,
+      "sha256": "d35ce59000a5cbaf617f93e075aba5d3a24c037ed29bfa67af27d15cb91905b7",
+      "scope": "V6 production build successful; separate from source/media acceptance"
+    },
+    {
+      "workspaceRelativePath": "QA/frozen-ui-v5.json",
+      "bytes": 201813,
+      "sha256": "94bbdf15f22a1bfe4368a34018ca266a380b6e5f6839eaf886754dded04c7d79",
+      "scope": "Historical V5 complete UI/media fingerprint"
+    },
+    {
+      "workspaceRelativePath": "QA/frame-cache/ROI-INTEGRATION-RECEIPT.json",
+      "bytes": 1586,
+      "sha256": "e48ed364720b79eb2f3b4c4c4e39cb78b99f6eb5161a3372cf9c29849c777c04",
+      "scope": "Exact ROI worker integration and isolated 300-frame RGBA/field/offset parity"
+    },
+    {
+      "workspaceRelativePath": "QA/frame-cache/benchmark-roi-results.json",
+      "bytes": 14658,
+      "sha256": "126b6696334d94a1f185ff2fd2990fb5b0b1bd8447065b23a28f4a35fbdc75ef",
+      "scope": "Isolated worker fidelity/throughput measurements, not app cadence"
+    },
+    {
+      "workspaceRelativePath": "QA/playback/optical-ui-v5/summary.json",
+      "bytes": 6263,
+      "sha256": "289dc24f009ad292fd4498e4788a106a8aee5160df74ff7bd0e75f59fae3879b",
+      "scope": "3,024 actual delivered V5 compositor images across three contexts; no timing claim"
+    },
+    {
+      "workspaceRelativePath": "QA/playback/optical-ui-v5/contacts/manifest.json",
+      "bytes": 2022446,
+      "sha256": "cbee327cc181ce11915427ecd0dcd24f8de6df6eceacbf36d3140476d40b0497",
+      "scope": "Checksummed and timestamped original image/contact-sheet index"
+    },
+    {
+      "workspaceRelativePath": "QA/playback/optical-ui-v5/return-overlay-finding.json",
+      "bytes": 1164,
+      "sha256": "7453bb5cc97f402be7c839494b54beb7ad00d68783c4e8521f2571896eb85226",
+      "scope": "Actual native frozen-pose/forced-A blank stale-overlay finding"
+    },
+    {
+      "workspaceRelativePath": "QA/playback/final-timing-plan.json",
+      "bytes": 3133,
+      "sha256": "12834c75df9e739fd0c54e4feccbc2db72700a5280b17e64c549b8029dfabeb6",
+      "scope": "Prepared final nine-case matrix and separate outage recovery contract; not executed on corrected media"
+    },
+    {
+      "workspaceRelativePath": "QA/playback/run-ui-v1/final-verdict.json",
+      "bytes": 39057,
+      "sha256": "c2685734dba77ef05291532cc9a9891df0bce555670209fd2fdc0344c4d38336",
+      "scope": "Preserved first nine-case timing report"
+    },
+    {
+      "workspaceRelativePath": "QA/playback/run-ui-v2/final-verdict.json",
+      "bytes": 38547,
+      "sha256": "efd96c2d69ca3d6ad6b6a29563b142b753c2806a58bca7a8064809380ac31706",
+      "scope": "Preserved second nine-case timing report"
+    },
+    {
+      "workspaceRelativePath": "QA/playback/run-ui-v3/final-verdict.json",
+      "bytes": 43085,
+      "sha256": "cc1114c396f4ddfd21377dde317a83bd4a5605a4611c35b44b4822e603310379",
+      "scope": "Preserved third nine-case timing report and qualified strict failures",
+      "preservedRelativePath": "evidence/QA/playback/run-ui-v3/final-verdict.json"
+    },
+    {
+      "workspaceRelativePath": "A/candidate-v4-final/FROZEN-MASTER-MANIFEST.json",
+      "bytes": 2092927,
+      "sha256": "727aa9ab87530045e9c9b63962c3bfaafa54f23683762d939820443039712306",
+      "scope": "Historical raw V4 manifest; optical gate reopened for F37–47"
+    },
+    {
+      "workspaceRelativePath": "A/candidate-v4-final/ENCODING-RELEASE-MANIFEST.json",
+      "bytes": 2094385,
+      "sha256": "94e90d488e2672c0cbc2d81676e83d0eb4210c165eaee12b201b72a0b2960a72",
+      "scope": "Historical V4 encoding-only approval; not a current release waiver"
+    },
+    {
+      "workspaceRelativePath": "A-surfaces/delivery-final-v4/DELIVERY-MANIFEST.json",
+      "bytes": 10736,
+      "sha256": "1430e0d28d9d519aab4625cf3be269b8ca023d71de8eca50f7332c50215ddb83",
+      "scope": "Historical 16-asset A delivery; subsequent ridge repair/rebuild pending"
+    },
+    {
+      "workspaceRelativePath": "A-surfaces/FULL-NATIVE-VERIFICATION-final-v4.json",
+      "bytes": 4604,
+      "sha256": "97557c4357967f3331f6f9799f2bf7f54adda1d26bab290dffa62a0622906a7b",
+      "scope": "600 actual full-native A forward/reverse readbacks, now qualified by ridge finding"
+    },
+    {
+      "workspaceRelativePath": "B-native/FROZEN-native-manifest-v4.json",
+      "bytes": 99909,
+      "sha256": "fbce3129d7b36ef4e2ed5a5713797dd06da9593d5d834bc4e2aac30c1d27b51f",
+      "scope": "Accepted B4 native source manifest; photographic B scope unchanged"
+    }
+  ],
+  "reviewHistory": {
+    "completeNineContextTimingRoundsRun": 3,
+    "originalThreeRoundLimitReached": true,
+    "latestOwnerDirection": "Keep trying until successful and finish today; continued targeted work is recorded transparently.",
+    "rawFailuresRetained": true,
+    "faultContract": "Deliberate F200 outage is judged for no acceleration/reset/early reading, actual recovery and usable controls. Retain all original latency/dwell/duration measurements; normal contexts retain their thresholds.",
+    "notCertified": [
+      "Universal perfection",
+      "Physical iPhone/Safari behavior",
+      "Final strict J03 timing acceptance",
+      "Combined ten-reviewer release acceptance",
+      "Publication/live validation"
+    ],
+    "finalUI7NineContextCollection": "Complete; canonical report/causal diagnosis pending. Preserve all original measurements and prior failures."
+  },
+  "preservedBaseline": {
+    "reviewBranchParent": "d8a93cc162c4d08a8c8f7ae58c267263a0c2fcd9",
+    "lowerPageSource": "fada0496dd1a206e3d862ca5d6364558661a1da7",
+    "contentRevision": "Alex review v9",
+    "A": {
+      "frames": 300,
+      "fps": 60,
+      "playbackRate": 1,
+      "gates": [
+        3,
+        111,
+        207
+      ],
+      "wordStartActualFrame": 255,
+      "healthyHoldActualFrame": 299,
+      "cameraRampMs": 350
+    },
+    "B": {
+      "frames": 148,
+      "fps": 60,
+      "width": 1920,
+      "height": 1080,
+      "playbackRate": 1.2
+    },
+    "mobileCopyBottomPx": 14,
+    "desktopCopyBoundaryPercent": 51.7,
+    "priorCorrectedFamilies": [
+      "9–60",
+      "113–126",
+      "143–147",
+      "165–170",
+      "206–214",
+      "261–299"
+    ],
+    "currentNarrowException": "Photo/matte/source-ridge continuity F37–47; controls36/48 and all12 adjacent pairs required."
+  },
+  "publicationSnapshots": {
+    "newPublicationPending": true,
+    "existingSiteVersion": 96,
+    "siteProjectId": "appgprj_6ae2409926cc819180f1453af398551d",
+    "siteAudience": "public",
+    "siteEnglish": "https://eva-content-review.jdlagop.chatgpt.site/en",
+    "siteSpanish": "https://eva-content-review.jdlagop.chatgpt.site/es",
+    "vercelProjectName": "eva-rebranded",
+    "vercelEnglish": "https://eva-rebranded.vercel.app/en",
+    "vercelSpanish": "https://eva-rebranded.vercel.app/es",
+    "githubMainRecorded": "475e1b25225206950d866b9fe38bccb42eb4abd7",
+    "siteSourceFetchedUTC": "2026-12-04T20:18Z",
+    "siteSourceRecorded": "9395d3c37a388d488e606bd35dc362667225b82a",
+    "localGitHeadAtPreparation": "d8a93cc162c4d08a8c8f7ae58c267263a0c2fcd9",
+    "localOriginMainTrackingRefExists": false,
+    "nodeVersionRequired": "24.x",
+    "recordedVercelProjectDefault": "26.x",
+    "rule": "Fresh-read both remote heads, reconcile any new work, preserve both histories and reviewed tree, push exact source before saving/deploying matching output. Record deployed UI commit separately from later docs-only commits. No customer-domain/DNS/real-flow cutover."
+  },
+  "pendingFinalArtifacts": {
+    "ridgeRepairPacket": {
+      "workspaceRelativePath": "A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/FROZEN-MANIFEST.json",
+      "bytes": 136185,
+      "sha256": "14cf060bc55fd8780b2788b760650c11cca82707a6908844fe6cad5d53b66a1a",
+      "scope": "Approved sparse recorded-ridge raw correction and canonical ownership; not merged/native/browser approval",
+      "preservedRelativePath": "evidence/A/shoe-ridge-authority-repair-v1/frozen-recorded-ridge-v1/FROZEN-MANIFEST.json"
+    },
+    "J01RidgeRepairApproval": {
+      "workspaceRelativePath": "QA/J01-shoe-ridge-repair-v1/J01-recorded-ridge-repair-verdict.json",
+      "bytes": 5732,
+      "sha256": "caeca466dc70f05f2d599dc6f39836e976a9845d49cc4872b43c11217422204b",
+      "scope": "Approved sparse recorded-ridge raw correction and canonical ownership; not merged/native/browser approval",
+      "preservedRelativePath": "evidence/QA/J01-shoe-ridge-repair-v1/J01-recorded-ridge-repair-verdict.json"
+    },
+    "J08RidgeRepairApproval": {
+      "workspaceRelativePath": "QA/temporal-motion/ridge-repair-v1/J08-recorded-ridge-repair-verdict.json",
+      "bytes": 16083,
+      "sha256": "38f5306f96fd9c9bb678de773e4ce0ec4a02bce77c81cd8a737b7cb0bcd86b5e",
+      "scope": "Approved sparse recorded-ridge raw correction and canonical ownership; not merged/native/browser approval",
+      "preservedRelativePath": "evidence/QA/temporal-motion/ridge-repair-v1/J08-recorded-ridge-repair-verdict.json"
+    },
+    "immutableMasterV5": {
+      "workspaceRelativePath": "A/candidate-v5-final/FROZEN-MASTER-MANIFEST.json",
+      "bytes": 2154684,
+      "sha256": "62b67feb2ec2cdbb3e446185205755301ed20842e6c64ad1b884389b033bd770",
+      "scope": "Raw V5 audit identity; use separate encoding release for its authorization",
+      "preservedRelativePath": "evidence/A/candidate-v5-final/FROZEN-MASTER-MANIFEST.json.gz",
+      "preservedEncoding": "gzip",
+      "preservedSHA256": "df7931775fc0cca3ae18d5ce45037be2eb0569c7043e04cbb256a180bce8b27b"
+    },
+    "nativeDeliveryAfterRidgeRepair": {
+      "workspaceRelativePath": "A-surfaces/delivery-final-v5/DELIVERY-MANIFEST.json",
+      "bytes": 16501,
+      "sha256": "167aa809c8050db36db13bb5833c86b2e3a84f4b7a66b715cc5c90b88de6c1d7",
+      "scope": "Completed native A16 delivery; app/timing approval separate",
+      "preservedRelativePath": "evidence/A-surfaces/delivery-final-v5/DELIVERY-MANIFEST.json",
+      "preservedEncoding": "identity",
+      "preservedSHA256": "167aa809c8050db36db13bb5833c86b2e3a84f4b7a66b715cc5c90b88de6c1d7"
+    },
+    "nextFrozenUI": {
+      "workspaceRelativePath": "QA/frozen-ui-v7.json",
+      "bytes": 201810,
+      "sha256": "511575346b8e2d9a143528511d6328fe4b95271165c0b44cd6f66cf37e57f6a5",
+      "scope": "Final current application/media fingerprint; not publication approval",
+      "preservedRelativePath": "evidence/QA/frozen-ui-v7.json.gz",
+      "preservedEncoding": "gzip",
+      "preservedSHA256": "39542771e912e56d514c36a262fb5b60615a2b29dad29b033a926865efdc31a2"
+    },
+    "actualReturnOpticalRecheck": {
+      "workspaceRelativePath": "QA/field-continuity/website-v7/J07-final-v7-verdict.json",
+      "bytes": 24960,
+      "sha256": "aaaae26e73f9e0d60f538a61f6cc5c51dc89f1926b66569f5d3000519e413260",
+      "scope": "Actual final native/forced-A return closure"
+    },
+    "finalNineContextTiming": null,
+    "combinedTenJudgeMatrix": null,
+    "reviewedSourceCommit": null,
+    "pushedSiteSourceCommit": null,
+    "siteSavedVersionId": null,
+    "siteDeploymentId": null,
+    "vercelDeploymentId": null,
+    "liveENESValidation": null,
+    "laterDocumentationOnlyCommit": null,
+    "ridgeOwnershipAddendum": {
+      "workspaceRelativePath": "A/shoe-ridge-authority-repair-v1/recorded-source-ownership-addendum-v1.json",
+      "bytes": 10935,
+      "sha256": "8f4b4c3803f3be302521b6e3d7a8b70134885a7a8bfd8712c88784306da0a9fa",
+      "scope": "Approved sparse recorded-ridge raw correction and canonical ownership; not merged/native/browser approval",
+      "preservedRelativePath": "evidence/A/shoe-ridge-authority-repair-v1/recorded-source-ownership-addendum-v1.json"
+    }
+  },
+  "updatedUTC": "2026-12-04T21:53:21.401507+00:00",
+  "sourceRebuild": {
+    "status": "MERGED_RAW_V5_AND_NATIVE_DELIVERY_COMPLETED_SCOPED_SOURCE_REVIEWS_PASS",
+    "rawDeltaFrames": [
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47
+    ],
+    "unchangedRawFrameCount": 289,
+    "runtimeChangedFiles": [
+      "approach-complete-60-desktop.mp4",
+      "approach-complete-reverse-60-desktop.mp4",
+      "focus-complete-desktop/01.webp"
+    ],
+    "unchangedAAssetCount": 13,
+    "B4Unchanged": true,
+    "fullNativeReadbacks": 600,
+    "ownershipQualification": "Low-RGB field/material buckets are diagnostic only; canonical exact-original/mixed-photo masks, exact float32 source weights and protected guards remain authoritative.",
+    "rawAuditSHA256": "62b67feb2ec2cdbb3e446185205755301ed20842e6c64ad1b884389b033bd770",
+    "encodingReleaseSHA256": "f35c220599a1e628da1d0e5404d10f6ce4d861435810157a75cdc1b791d8b767",
+    "deliverySHA256": "167aa809c8050db36db13bb5833c86b2e3a84f4b7a66b715cc5c90b88de6c1d7",
+    "fullNativeSHA256": "fce3f174c7280ebdb5941076015026fb4e85f80d6beeb55f49a8de8ca615dce2"
+  },
+  "qaToolSnapshot": {
+    "manifestRelativePath": "tools-snapshot/SNAPSHOT_MANIFEST.json",
+    "sha256": "30c2a334d4798e7b9fec19a3ac425c87ad5b20a86fc1361f131fd9376dd651de",
+    "files": 24,
+    "sourceBytes": 171150,
+    "sourceBytesPreserved": true,
+    "syntaxChecksOnly": true,
+    "portabilityRun": false,
+    "browserRunsByDocumentationTask": 0,
+    "qualification": "Current exact source snapshots include prepared final timing changes, not all source revisions are proven as-executed by old receipts. Absolute Cloud paths need adaptation in a separate working copy; see tools-snapshot/README.md."
+  },
+  "preservedEvidenceSnapshot": {
+    "files": 14,
+    "bytes": 296304,
+    "credentialPatternScan": "No known literal key/private-key/tokenised-URL/embedded-basic-auth patterns found",
+    "rawImagesCopied": 0,
+    "rawTracesOrLogsCopied": 0
+  },
+  "finalMediaEvidence": [
+    {
+      "workspaceRelativePath": "A/candidate-v5-final/FROZEN-MASTER-MANIFEST.json",
+      "bytes": 2154684,
+      "sha256": "62b67feb2ec2cdbb3e446185205755301ed20842e6c64ad1b884389b033bd770",
+      "scope": "Raw V5 audit identity; use separate encoding release for its authorization",
+      "preservedRelativePath": "evidence/A/candidate-v5-final/FROZEN-MASTER-MANIFEST.json.gz",
+      "preservedEncoding": "gzip",
+      "preservedSHA256": "df7931775fc0cca3ae18d5ce45037be2eb0569c7043e04cbb256a180bce8b27b"
+    },
+    {
+      "workspaceRelativePath": "A/candidate-v5-final/ENCODING-RELEASE-MANIFEST.json",
+      "bytes": 2155988,
+      "sha256": "f35c220599a1e628da1d0e5404d10f6ce4d861435810157a75cdc1b791d8b767",
+      "scope": "Root-authorized encoding-only raw V5 release",
+      "preservedRelativePath": "evidence/A/candidate-v5-final/ENCODING-RELEASE-MANIFEST.json.gz",
+      "preservedEncoding": "gzip",
+      "preservedSHA256": "ff762034e29af21be3a8e45ad672ac26277d54b20836d8adfa381e75864430b1"
+    },
+    {
+      "workspaceRelativePath": "A-surfaces/delivery-final-v5/DELIVERY-MANIFEST.json",
+      "bytes": 16501,
+      "sha256": "167aa809c8050db36db13bb5833c86b2e3a84f4b7a66b715cc5c90b88de6c1d7",
+      "scope": "Completed native A16 delivery; app/timing approval separate",
+      "preservedRelativePath": "evidence/A-surfaces/delivery-final-v5/DELIVERY-MANIFEST.json",
+      "preservedEncoding": "identity",
+      "preservedSHA256": "167aa809c8050db36db13bb5833c86b2e3a84f4b7a66b715cc5c90b88de6c1d7"
+    },
+    {
+      "workspaceRelativePath": "A-surfaces/FULL-NATIVE-VERIFICATION-final-v5.json",
+      "bytes": 11372,
+      "sha256": "fce3f174c7280ebdb5941076015026fb4e85f80d6beeb55f49a8de8ca615dce2",
+      "scope": "600 actual full-native forward/reverse PNG/RGB hashes and fields verified",
+      "preservedRelativePath": "evidence/A-surfaces/FULL-NATIVE-VERIFICATION-final-v5.json",
+      "preservedEncoding": "identity",
+      "preservedSHA256": "fce3f174c7280ebdb5941076015026fb4e85f80d6beeb55f49a8de8ca615dce2"
+    }
+  ],
+  "archivedDrafts": [
+    {
+      "originalRepositoryPath": "docs/runner-final-20261204/IMPLEMENTATION.md",
+      "preservedRelativePath": "evidence/history/pre-ui7-current/docs/runner-final-20261204/IMPLEMENTATION.md",
+      "sha256": "846317f0168571ebe395b24c5ddd570f8832be969d571723603d150de6083360",
+      "bytes": 9268
+    },
+    {
+      "originalRepositoryPath": "docs/runner-final-20261204/MANAGER_HANDOFF.md",
+      "preservedRelativePath": "evidence/history/pre-ui7-current/docs/runner-final-20261204/MANAGER_HANDOFF.md",
+      "sha256": "7464e4fc31e69a985601cf17b929fda4c78d4f74e7c4ea1e2930f7ff01d80d56",
+      "bytes": 13928
+    },
+    {
+      "originalRepositoryPath": "docs/runner-final-20261204/REVIEW_INDEX.json",
+      "preservedRelativePath": "evidence/history/pre-ui7-current/docs/runner-final-20261204/REVIEW_INDEX.json",
+      "sha256": "5f8668817310164e382ff323841398486de37910845fc80c022ed77d1cfeb225",
+      "bytes": 31316
+    },
+    {
+      "originalRepositoryPath": "docs/SESSION_HANDOFF.json",
+      "preservedRelativePath": "evidence/history/pre-ui7-current/docs/SESSION_HANDOFF.json",
+      "sha256": "39c71dd00a9a515ad3230949b6d2b482127e58037576431cd4f27466b9678b62",
+      "bytes": 166972
+    },
+    {
+      "originalRepositoryPath": "docs/SESSION_COORDINATION.json",
+      "preservedRelativePath": "evidence/history/pre-ui7-current/docs/SESSION_COORDINATION.json",
+      "sha256": "f0da51354a8548605550a6609be6c81b4250911c0d18afa23367ebcacb4637c8",
+      "bytes": 19710
+    }
+  ]
+}
