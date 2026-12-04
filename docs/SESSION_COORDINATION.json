@@ -166,7 +166,7 @@
   "schema_version": 1,
   "purpose": "Maintain the combined EVA baseline and record the user-requested full switch to the current continuation chat.",
   "prepared_date": "2026-12-04",
-  "delivery_status": "SCROLL_TRAP_CORRECTION_VERIFIED_LOCALLY_PUBLICATION_PENDING",
+  "delivery_status": "PUBLISHED_AND_LIVE_VERIFIED_SCROLL_TRAP_CORRECTION",
   "recipient": "The other EVA session that refined MethodJourney, and any session continuing this landing.",
   "acknowledgment_status": "acknowledged_by_continuation_session",
   "acknowledgments": [
@@ -187,7 +187,7 @@
     "current_candidate_published": false,
     "source_parent": "d8a93cc162c4d08a8c8f7ae58c267263a0c2fcd9"
   },
-  "message_to_other_session": "The two requested runner fixes are live on Vercel main and existing public review Site97, source C2/UI7. Read current_runner_repair and docs/runner-final-20261204/MANAGER_HANDOFF.md first. Preserve all unified Alexv9/lower-page/business work. Allten reviews complete with qualified J03 loading/stress limits; do not claim100percent strict tests or physical-device perfection. Existing scoped work and routine GitHub/Sites/Vercel publication remain owner-authorised; obey current runtime approval gates. Customerdomain/DNS/realflow cutover remains on hold.",
+  "message_to_other_session": "Latest runtime is scroll-trap correction376eac6 / UIabf7940b, live on Vercelmain and reviewSite98. Read current_scroll_recovery and docs/runner-scroll-recovery-20261204.md first. Earlier UI7 readiness/exit conclusions are superseded after the owner reproduced a real blockage. All20 HD media,acceptedcamera/copy/CSS/lowerpage remain preserved. Never trap page gestures while a decoder waits; retain bounded fallback,slow-play retry,Skip tap exemption and complete opening exit. Routine scoped work/publication already owner-authorised; customerdomain/DNS/realflow cutover remainsheld.",
   "reconciled_work": [
     {
       "section": "#el-metodo",
@@ -506,7 +506,7 @@
   "current_release_precedence": "Latest current_scroll_recovery supersedes earlier UI7 opening/navigation conclusions. Preserve all prior business,clinical,design and lower-page decisions.",
   "current_scroll_recovery": {
     "UTC": "2026-12-04T22:52:24.795187+00:00",
-    "status": "LOCAL_VERIFIED_PUBLICATION_PENDING",
+    "status": "PUBLISHED_AND_LIVE_VERIFIED_SCROLL_TRAP_CORRECTION",
     "baselineCommit": "df221eef56ccfe14dbdcff0a8ef66a7cf57eb180",
     "uiSHA256": "abf7940b4329500d413d24cd95f742b70c4aca17ae2e769dca42522cc4931dfe",
     "all20MediaAssetsExactlyUnchanged": true,
@@ -575,13 +575,76 @@
         "path": "tools/webkit-libs/fixed-overlay-slow-retry.json",
         "bytes": 30433,
         "sha256": "7076cab0b1d22fb36d61246fdc8dbfb54c8967d6e966740a4dcf41fe3b078a5c"
+      },
+      {
+        "path": "QA/scroll-trap-fix/live-vercel-metadata-mobile-en.json",
+        "bytes": 21612,
+        "sha256": "a4bc0351cfd3c7697f080df64a15234c5279c5f40af42d9d18d471159cba27b2"
+      },
+      {
+        "path": "QA/scroll-trap-fix/live-vercel-normal-desktop-es.json",
+        "bytes": 10646,
+        "sha256": "f4a45db7ddbd374809a44a8e509394574bca357815543932e43cf235431c8f2c"
+      },
+      {
+        "path": "tools/webkit-libs/live-published-slow-retry.json",
+        "bytes": 21895,
+        "sha256": "7836ca5f60f9788ad0a1e44285fb9a52532a46f6f76366eb7035400a36a2e3a9"
+      },
+      {
+        "path": "QA/scroll-trap-fix/live-site-normal-mobile-en.json",
+        "bytes": 10423,
+        "sha256": "fa345e590a9d7465a50de42a620d2bb652d1601f98d8bf7699b2e6480487e74f"
+      },
+      {
+        "path": "QA/scroll-trap-fix/live-site-all-unavailable-desktop-es.json",
+        "bytes": 5351,
+        "sha256": "7426754da4ec0a5c65972860b96526efe6f0b840707c5f5cb7502722184ff0ec"
       }
     ],
     "publication": {
-      "state": "PENDING",
-      "GitHub": "https://github.com/imthejuandi/EvaRebranded",
-      "vercel": "https://eva-rebranded.vercel.app/en",
-      "site": "https://eva-content-review.jdlagop.chatgpt.site/en"
+      "sourceCommit": "376eac6c285669851995d435da9c0523af698743",
+      "vercel": {
+        "state": "READY",
+        "deploymentId": "dpl_GCTggFyGixUiJ5caX6YGhekXnr8g",
+        "english": "https://eva-rebranded.vercel.app/en",
+        "spanish": "https://eva-rebranded.vercel.app/es"
+      },
+      "sites": {
+        "state": "succeeded",
+        "version": 98,
+        "versionId": "appgprj_6ae2409926cc819180f1453af398551d~appgver_dcf16eec94e48191ad7453c7b8251b93",
+        "deploymentId": "appgdep_6b1344e714b88191b1a3e73edd23dbab",
+        "publishedUTC": "2026-12-04T22:55:51.406925+00:00",
+        "english": "https://eva-content-review.jdlagop.chatgpt.site/en",
+        "spanish": "https://eva-content-review.jdlagop.chatgpt.site/es"
+      },
+      "documentationOnlyFollowup": "Subsequent GitHEAD may contain final receipt-only changes; reviewed application/media remain source376eac6."
+    },
+    "sourceCommit": "376eac6c285669851995d435da9c0523af698743",
+    "independentReview": {
+      "approach_mapping": {
+        "code": "No blocking defect found; bounded entry, released ownership, cleanup and full opening exit checked",
+        "trustedSkipTap": "PASS with commanded2pxdrift; ChromiumcoalescedDOMtouchmove,notphysicaliPhoneproof",
+        "keyboardFaultHarness": "INCONCLUSIVE because it didnotcontrolbuffered; no functionalclaim from thisharness",
+        "browsersClosed": true
+      },
+      "safari_playback_audit": {
+        "HTTPSFinalBuildOverlay": "Normal+metadata-onlyfullQ/EandchapterexitPASS",
+        "actualPublishedHTTPS": "Slowunfinishedanimation followedbyrenewedtrustedgesture,staticfocusandnativewheelthroughnextactualchaptersPASS",
+        "physicaliPhoneCertified": false,
+        "browsersClosed": true
+      }
+    },
+    "updatedUTC": "2026-12-04T22:57:17.863834+00:00",
+    "liveVerification": {
+      "VercelMetadataOnlyTouchEN": "PASS:readingsandnaturalexit",
+      "VercelNormalDesktopES": "PASS:readingsandnaturalexit",
+      "VercelActualWebKitSlowRetry": "PASS:renewedtrustedgesture,staticfocus,nativewheelnextchapters,nooverlays",
+      "SiteNormalTouchEN": "PASS:readingsandnaturalexit",
+      "SiteAllMediaUnavailableDesktopES": "PASS:staticfocusandnaturalexit",
+      "allPageErrors": 0,
+      "physicaliPhoneCertified": false
     }
   }
 }
