@@ -1,0 +1,1247 @@
+{
+  "origin": "http://127.0.0.1:4318",
+  "tag": "final-local-corrected",
+  "scope": "Chromium Linux headless, desktop/mobile viewport and trusted CDP touch; not physical-device certification",
+  "results": [
+    {
+      "mobile": false,
+      "locale": "en",
+      "origin": "http://127.0.0.1:4318",
+      "errors": [],
+      "checks": [
+        {
+          "name": "natural forward reaches question",
+          "pass": true
+        },
+        {
+          "name": "natural forward reaches evidence",
+          "pass": true
+        },
+        {
+          "name": "reverse evidence reaches question",
+          "pass": true
+        },
+        {
+          "name": "natural scroll passes entire opening",
+          "pass": true
+        },
+        {
+          "name": "natural route does not use static fallback",
+          "pass": true
+        },
+        {
+          "name": "actual See the data control reaches evidence",
+          "pass": true
+        },
+        {
+          "name": "actual Return to question control reverses B",
+          "pass": true
+        },
+        {
+          "name": "reverse A returns to hero",
+          "pass": true
+        },
+        {
+          "name": "new gesture replays A after full reverse",
+          "pass": true
+        },
+        {
+          "name": "top jump resets immediately to hero",
+          "pass": true,
+          "details": {
+            "beforeTop": {
+              "now": 28330.10000000149,
+              "y": 12,
+              "phase": "question",
+              "direction": "forward",
+              "cut": "live",
+              "frame": "299",
+              "openingBottom": 3066,
+              "focus": "",
+              "overflow": false
+            },
+            "top": {
+              "now": 28703,
+              "y": 0,
+              "phase": "hero",
+              "direction": "forward",
+              "cut": "original",
+              "frame": "0",
+              "openingBottom": 3078,
+              "focus": "",
+              "overflow": false
+            }
+          }
+        },
+        {
+          "name": "actual Skip focuses static reading",
+          "pass": true
+        },
+        {
+          "name": "Skip uses accepted B HD endpoint",
+          "pass": true
+        },
+        {
+          "name": "no horizontal overflow",
+          "pass": true
+        },
+        {
+          "name": "static original HD dimensions",
+          "pass": true
+        },
+        {
+          "name": "static image is not stretched",
+          "pass": true
+        },
+        {
+          "name": "Skip route keeps ordinary scrolling",
+          "pass": true
+        },
+        {
+          "name": "no uncaught page errors",
+          "pass": true
+        }
+      ],
+      "snapshots": [
+        {
+          "label": "natural question",
+          "now": 10729.29999999702,
+          "y": 12,
+          "phase": "question",
+          "direction": "forward",
+          "cut": "live",
+          "frame": "299",
+          "openingBottom": 3066,
+          "focus": "",
+          "overflow": false
+        },
+        {
+          "label": "natural evidence",
+          "now": 13496.39999999851,
+          "y": 12,
+          "phase": "evidence",
+          "direction": "forward",
+          "cut": "live",
+          "frame": "299",
+          "openingBottom": 3066,
+          "focus": "",
+          "overflow": false
+        },
+        {
+          "label": "reverse B to question",
+          "now": 15881.09999999404,
+          "y": 12,
+          "phase": "question",
+          "direction": "forward",
+          "cut": "live",
+          "frame": "299",
+          "openingBottom": 3066,
+          "focus": "",
+          "overflow": false
+        },
+        {
+          "label": "natural exit 0",
+          "now": 19253.29999999702,
+          "y": 3258,
+          "phase": "evidence",
+          "direction": "forward",
+          "cut": "live",
+          "frame": "299",
+          "openingBottom": -180,
+          "focus": "",
+          "overflow": false
+        },
+        {
+          "label": "settled hero before replay",
+          "now": 22167.5,
+          "y": 12,
+          "phase": "hero",
+          "direction": "forward",
+          "cut": "original",
+          "frame": "0",
+          "openingBottom": 3066,
+          "focus": "",
+          "overflow": false
+        },
+        {
+          "label": "before programmatic system-top jump",
+          "now": 28330.10000000149,
+          "y": 12,
+          "phase": "question",
+          "direction": "forward",
+          "cut": "live",
+          "frame": "299",
+          "openingBottom": 3066,
+          "focus": "",
+          "overflow": false
+        },
+        {
+          "label": "100ms after system-top jump",
+          "now": 28703,
+          "y": 0,
+          "phase": "hero",
+          "direction": "forward",
+          "cut": "original",
+          "frame": "0",
+          "openingBottom": 3078,
+          "focus": "",
+          "overflow": false
+        },
+        {
+          "label": "actual Skip static",
+          "now": 4296.89999999851,
+          "y": 3054,
+          "phase": "approach",
+          "direction": "forward",
+          "cut": "live",
+          "frame": "0",
+          "openingBottom": 24,
+          "focus": "runner-motion-static",
+          "staticSrc": "http://127.0.0.1:4318/art/runner-scroll/final-20261204/backlight-photographic-60-desktop.png",
+          "overflow": false
+        },
+        {
+          "label": "static exit 0",
+          "now": 4886,
+          "y": 3258,
+          "phase": "approach",
+          "direction": "forward",
+          "cut": "live",
+          "frame": "0",
+          "openingBottom": -180,
+          "focus": "runner-motion-static",
+          "staticSrc": "http://127.0.0.1:4318/art/runner-scroll/final-20261204/backlight-photographic-60-desktop.png",
+          "overflow": false
+        }
+      ],
+      "static": {
+        "source": "http://127.0.0.1:4318/art/runner-scroll/final-20261204/backlight-photographic-60-desktop.png",
+        "natural": [
+          1920,
+          1080
+        ],
+        "image": {
+          "x": 0,
+          "y": 24,
+          "width": 1416.390625,
+          "height": 796.71875,
+          "top": 24,
+          "right": 1416.390625,
+          "bottom": 820.71875,
+          "left": 0
+        },
+        "objectFit": "fill",
+        "objectPosition": "50% 50%",
+        "transform": "none",
+        "section": {
+          "x": 0,
+          "y": 24,
+          "width": 1440,
+          "height": 900,
+          "top": 24,
+          "right": 1440,
+          "bottom": 924,
+          "left": 0
+        },
+        "poster": {
+          "x": 720,
+          "y": 24,
+          "width": 720,
+          "height": 794.8125,
+          "top": 24,
+          "right": 1440,
+          "bottom": 818.8125,
+          "left": 720
+        },
+        "heading": {
+          "x": 748.796875,
+          "y": 87,
+          "width": 643.203125,
+          "height": 140.59375,
+          "top": 87,
+          "right": 1392,
+          "bottom": 227.59375,
+          "left": 748.796875
+        },
+        "copy": "What does “healthy”\nreally mean?\n\nAmong adults who rated their health as good or very good:\n\n10%\nhad prediabetes.\nONS study\n\n46%\nof those with type 2 diabetes were undiagnosed.\nONS data tables\n\nHealth Survey for England · 2013–2019\n\nUnderstand what your body’s data means—and follow how it changes.\n\nStart for free\n\n5 free report uploads per account",
+        "fonts": [
+          {
+            "text": "Among adults who rated their health",
+            "size": "21.6px",
+            "lineHeight": "28.512px"
+          },
+          {
+            "text": "10% had prediabetes. ONS study",
+            "size": "16px",
+            "lineHeight": "24px"
+          },
+          {
+            "text": "46% of those with type 2 diabetes w",
+            "size": "16px",
+            "lineHeight": "24px"
+          },
+          {
+            "text": "Health Survey for England · 2013–20",
+            "size": "14px",
+            "lineHeight": "19.6px"
+          },
+          {
+            "text": "Understand what your body’s data me",
+            "size": "23.76px",
+            "lineHeight": "28.0368px"
+          },
+          {
+            "text": "5 free report uploads per account",
+            "size": "14px",
+            "lineHeight": "19.6px"
+          }
+        ],
+        "links": [
+          {
+            "text": "ONS study",
+            "href": "https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/healthinequalities/bulletins/riskfactorsforprediabetesandundiagnosedtype2diabetesinengland/2013to2019"
+          },
+          {
+            "text": "ONS data tables",
+            "href": "https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/healthinequalities/datasets/riskfactorsforprediabetesandundiagnosedtype2diabetesinengland"
+          },
+          {
+            "text": "Start for free",
+            "href": "http://127.0.0.1:4318/en/signup?plan=free&redirect=%2Fes%2Fupload"
+          }
+        ]
+      },
+      "pass": true
+    },
+    {
+      "mobile": false,
+      "locale": "es",
+      "origin": "http://127.0.0.1:4318",
+      "errors": [],
+      "checks": [
+        {
+          "name": "natural forward reaches question",
+          "pass": true
+        },
+        {
+          "name": "natural forward reaches evidence",
+          "pass": true
+        },
+        {
+          "name": "reverse evidence reaches question",
+          "pass": true
+        },
+        {
+          "name": "natural scroll passes entire opening",
+          "pass": true
+        },
+        {
+          "name": "natural route does not use static fallback",
+          "pass": true
+        },
+        {
+          "name": "actual See the data control reaches evidence",
+          "pass": true
+        },
+        {
+          "name": "actual Return to question control reverses B",
+          "pass": true
+        },
+        {
+          "name": "reverse A returns to hero",
+          "pass": true
+        },
+        {
+          "name": "new gesture replays A after full reverse",
+          "pass": true
+        },
+        {
+          "name": "top jump resets immediately to hero",
+          "pass": true,
+          "details": {
+            "beforeTop": {
+              "now": 28096.39999999851,
+              "y": 12,
+              "phase": "question",
+              "direction": "forward",
+              "cut": "live",
+              "frame": "299",
+              "openingBottom": 3066,
+              "focus": "",
+              "overflow": false
+            },
+            "top": {
+              "now": 28229.39999999851,
+              "y": 0,
+              "phase": "hero",
+              "direction": "forward",
+              "cut": "original",
+              "frame": "0",
+              "openingBottom": 3078,
+              "focus": "",
+              "overflow": false
+            }
+          }
+        },
+        {
+          "name": "actual Skip focuses static reading",
+          "pass": true
+        },
+        {
+          "name": "Skip uses accepted B HD endpoint",
+          "pass": true
+        },
+        {
+          "name": "no horizontal overflow",
+          "pass": true
+        },
+        {
+          "name": "static original HD dimensions",
+          "pass": true
+        },
+        {
+          "name": "static image is not stretched",
+          "pass": true
+        },
+        {
+          "name": "Skip route keeps ordinary scrolling",
+          "pass": true
+        },
+        {
+          "name": "no uncaught page errors",
+          "pass": true
+        }
+      ],
+      "snapshots": [
+        {
+          "label": "natural question",
+          "now": 10522.40000000596,
+          "y": 12,
+          "phase": "question",
+          "direction": "forward",
+          "cut": "live",
+          "frame": "299",
+          "openingBottom": 3066,
+          "focus": "",
+          "overflow": false
+        },
+        {
+          "label": "natural evidence",
+          "now": 13339.10000000149,
+          "y": 12,
+          "phase": "evidence",
+          "direction": "forward",
+          "cut": "live",
+          "frame": "299",
+          "openingBottom": 3066,
+          "focus": "",
+          "overflow": false
+        },
+        {
+          "label": "reverse B to question",
+          "now": 15716.5,
+          "y": 12,
+          "phase": "question",
+          "direction": "forward",
+          "cut": "live",
+          "frame": "299",
+          "openingBottom": 3066,
+          "focus": "",
+          "overflow": false
+        },
+        {
+          "label": "natural exit 0",
+          "now": 19154.80000000447,
+          "y": 3258,
+          "phase": "evidence",
+          "direction": "forward",
+          "cut": "live",
+          "frame": "299",
+          "openingBottom": -180,
+          "focus": "",
+          "overflow": false
+        },
+        {
+          "label": "settled hero before replay",
+          "now": 22053.29999999702,
+          "y": 12,
+          "phase": "hero",
+          "direction": "forward",
+          "cut": "original",
+          "frame": "0",
+          "openingBottom": 3066,
+          "focus": "",
+          "overflow": false
+        },
+        {
+          "label": "before programmatic system-top jump",
+          "now": 28096.39999999851,
+          "y": 12,
+          "phase": "question",
+          "direction": "forward",
+          "cut": "live",
+          "frame": "299",
+          "openingBottom": 3066,
+          "focus": "",
+          "overflow": false
+        },
+        {
+          "label": "100ms after system-top jump",
+          "now": 28229.39999999851,
+          "y": 0,
+          "phase": "hero",
+          "direction": "forward",
+          "cut": "original",
+          "frame": "0",
+          "openingBottom": 3078,
+          "focus": "",
+          "overflow": false
+        },
+        {
+          "label": "actual Skip static",
+          "now": 4898.80000000447,
+          "y": 3054,
+          "phase": "approach",
+          "direction": "forward",
+          "cut": "live",
+          "frame": "0",
+          "openingBottom": 24,
+          "focus": "runner-motion-static",
+          "staticSrc": "http://127.0.0.1:4318/art/runner-scroll/final-20261204/backlight-photographic-60-desktop.png",
+          "overflow": false
+        },
+        {
+          "label": "static exit 0",
+          "now": 5458.5,
+          "y": 3258,
+          "phase": "approach",
+          "direction": "forward",
+          "cut": "live",
+          "frame": "0",
+          "openingBottom": -180,
+          "focus": "runner-motion-static",
+          "staticSrc": "http://127.0.0.1:4318/art/runner-scroll/final-20261204/backlight-photographic-60-desktop.png",
+          "overflow": false
+        }
+      ],
+      "static": {
+        "source": "http://127.0.0.1:4318/art/runner-scroll/final-20261204/backlight-photographic-60-desktop.png",
+        "natural": [
+          1920,
+          1080
+        ],
+        "image": {
+          "x": 0,
+          "y": 24,
+          "width": 1416.390625,
+          "height": 796.71875,
+          "top": 24,
+          "right": 1416.390625,
+          "bottom": 820.71875,
+          "left": 0
+        },
+        "objectFit": "fill",
+        "objectPosition": "50% 50%",
+        "transform": "none",
+        "section": {
+          "x": 0,
+          "y": 24,
+          "width": 1440,
+          "height": 900,
+          "top": 24,
+          "right": 1440,
+          "bottom": 924,
+          "left": 0
+        },
+        "poster": {
+          "x": 720,
+          "y": 24,
+          "width": 720,
+          "height": 883.8125,
+          "top": 24,
+          "right": 1440,
+          "bottom": 907.8125,
+          "left": 720
+        },
+        "heading": {
+          "x": 748.796875,
+          "y": 87,
+          "width": 643.203125,
+          "height": 206.203125,
+          "top": 87,
+          "right": 1392,
+          "bottom": 293.203125,
+          "left": 748.796875
+        },
+        "copy": "¿Qué significa estar «sano»\nde verdad?\n\nEntre los adultos que valoraron su salud como buena o muy buena:\n\n10%\ntenían prediabetes.\nEstudio de la ONS\n\n46%\nde quienes tenían diabetes tipo 2 no estaban diagnosticados.\nTablas de la ONS\n\nHealth Survey for England · 2013–2019\n\nEntiende qué significan los datos de tu cuerpo y sigue su evolución.\n\nEmpieza gratis\n\n5 informes gratis por cuenta",
+        "fonts": [
+          {
+            "text": "Entre los adultos que valoraron su ",
+            "size": "21.6px",
+            "lineHeight": "28.512px"
+          },
+          {
+            "text": "10% tenían prediabetes. Estudio de ",
+            "size": "16px",
+            "lineHeight": "24px"
+          },
+          {
+            "text": "46% de quienes tenían diabetes tipo",
+            "size": "16px",
+            "lineHeight": "24px"
+          },
+          {
+            "text": "Health Survey for England · 2013–20",
+            "size": "14px",
+            "lineHeight": "19.6px"
+          },
+          {
+            "text": "Entiende qué significan los datos d",
+            "size": "23.76px",
+            "lineHeight": "28.0368px"
+          },
+          {
+            "text": "5 informes gratis por cuenta",
+            "size": "14px",
+            "lineHeight": "19.6px"
+          }
+        ],
+        "links": [
+          {
+            "text": "Estudio de la ONS",
+            "href": "https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/healthinequalities/bulletins/riskfactorsforprediabetesandundiagnosedtype2diabetesinengland/2013to2019"
+          },
+          {
+            "text": "Tablas de la ONS",
+            "href": "https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/healthinequalities/datasets/riskfactorsforprediabetesandundiagnosedtype2diabetesinengland"
+          },
+          {
+            "text": "Empieza gratis",
+            "href": "http://127.0.0.1:4318/es/signup?plan=free&redirect=%2Fes%2Fupload"
+          }
+        ]
+      },
+      "pass": true
+    },
+    {
+      "mobile": true,
+      "locale": "en",
+      "origin": "http://127.0.0.1:4318",
+      "errors": [],
+      "checks": [
+        {
+          "name": "natural forward reaches question",
+          "pass": true
+        },
+        {
+          "name": "natural forward reaches evidence",
+          "pass": true
+        },
+        {
+          "name": "reverse evidence reaches question",
+          "pass": true
+        },
+        {
+          "name": "natural scroll passes entire opening",
+          "pass": true
+        },
+        {
+          "name": "natural route does not use static fallback",
+          "pass": true
+        },
+        {
+          "name": "actual See the data control reaches evidence",
+          "pass": true
+        },
+        {
+          "name": "actual Return to question control reverses B",
+          "pass": true
+        },
+        {
+          "name": "reverse A returns to hero",
+          "pass": true
+        },
+        {
+          "name": "new gesture replays A after full reverse",
+          "pass": true
+        },
+        {
+          "name": "top jump resets immediately to hero",
+          "pass": true,
+          "details": {
+            "beforeTop": {
+              "now": 30224.39999999851,
+              "y": 12,
+              "phase": "question",
+              "direction": "forward",
+              "cut": "live",
+              "frame": "299",
+              "openingBottom": 3077.03125,
+              "focus": "",
+              "overflow": false
+            },
+            "top": {
+              "now": 30331.19999999553,
+              "y": 0,
+              "phase": "hero",
+              "direction": "forward",
+              "cut": "original",
+              "frame": "0",
+              "openingBottom": 3089.03125,
+              "focus": "",
+              "overflow": false
+            }
+          }
+        },
+        {
+          "name": "actual Skip focuses static reading",
+          "pass": true
+        },
+        {
+          "name": "Skip uses accepted B HD endpoint",
+          "pass": true
+        },
+        {
+          "name": "no horizontal overflow",
+          "pass": true
+        },
+        {
+          "name": "static original HD dimensions",
+          "pass": true
+        },
+        {
+          "name": "static image is not stretched",
+          "pass": true
+        },
+        {
+          "name": "Skip route keeps ordinary scrolling",
+          "pass": true
+        },
+        {
+          "name": "no uncaught page errors",
+          "pass": true
+        }
+      ],
+      "snapshots": [
+        {
+          "label": "natural question",
+          "now": 10685.39999999851,
+          "y": 12,
+          "phase": "question",
+          "direction": "forward",
+          "cut": "live",
+          "frame": "299",
+          "openingBottom": 3077.03125,
+          "focus": "",
+          "overflow": false
+        },
+        {
+          "label": "natural evidence",
+          "now": 13460,
+          "y": 12,
+          "phase": "evidence",
+          "direction": "forward",
+          "cut": "live",
+          "frame": "299",
+          "openingBottom": 3077.03125,
+          "focus": "",
+          "overflow": false
+        },
+        {
+          "label": "reverse B to question",
+          "now": 15882.09999999404,
+          "y": 12,
+          "phase": "question",
+          "direction": "forward",
+          "cut": "live",
+          "frame": "299",
+          "openingBottom": 3077.03125,
+          "focus": "",
+          "overflow": false
+        },
+        {
+          "label": "natural exit 0",
+          "now": 19491.5,
+          "y": 3288,
+          "phase": "evidence",
+          "direction": "forward",
+          "cut": "live",
+          "frame": "299",
+          "openingBottom": -198.96875,
+          "focus": "",
+          "overflow": false
+        },
+        {
+          "label": "settled hero before replay",
+          "now": 23023.79999999702,
+          "y": 12,
+          "phase": "hero",
+          "direction": "forward",
+          "cut": "original",
+          "frame": "0",
+          "openingBottom": 3077.03125,
+          "focus": "",
+          "overflow": false
+        },
+        {
+          "label": "before programmatic system-top jump",
+          "now": 30224.39999999851,
+          "y": 12,
+          "phase": "question",
+          "direction": "forward",
+          "cut": "live",
+          "frame": "299",
+          "openingBottom": 3077.03125,
+          "focus": "",
+          "overflow": false
+        },
+        {
+          "label": "100ms after system-top jump",
+          "now": 30331.19999999553,
+          "y": 0,
+          "phase": "hero",
+          "direction": "forward",
+          "cut": "original",
+          "frame": "0",
+          "openingBottom": 3089.03125,
+          "focus": "",
+          "overflow": false
+        },
+        {
+          "label": "actual Skip static",
+          "now": 4237.19999999553,
+          "y": 3065,
+          "phase": "approach",
+          "direction": "forward",
+          "cut": "live",
+          "frame": "0",
+          "openingBottom": 24.03125,
+          "focus": "runner-motion-static",
+          "staticSrc": "http://127.0.0.1:4318/art/runner-scroll/final-20261204/backlight-photographic-60-desktop.png",
+          "overflow": false
+        },
+        {
+          "label": "static exit 0",
+          "now": 5052.79999999702,
+          "y": 5015,
+          "phase": "approach",
+          "direction": "forward",
+          "cut": "live",
+          "frame": "0",
+          "openingBottom": -1925.96875,
+          "focus": "runner-motion-static",
+          "staticSrc": "http://127.0.0.1:4318/art/runner-scroll/final-20261204/backlight-photographic-60-desktop.png",
+          "overflow": false
+        }
+      ],
+      "static": {
+        "source": "http://127.0.0.1:4318/art/runner-scroll/final-20261204/backlight-photographic-60-desktop.png",
+        "natural": [
+          1920,
+          1080
+        ],
+        "image": {
+          "x": 59.203125,
+          "y": 24.03125,
+          "width": 540.15625,
+          "height": 303.828125,
+          "top": 24.03125,
+          "right": 599.359375,
+          "bottom": 327.859375,
+          "left": 59.203125
+        },
+        "objectFit": "fill",
+        "objectPosition": "50% 50%",
+        "transform": "none",
+        "section": {
+          "x": 0,
+          "y": 24.03125,
+          "width": 393,
+          "height": 942.390625,
+          "top": 24.03125,
+          "right": 393,
+          "bottom": 966.421875,
+          "left": 0
+        },
+        "poster": {
+          "x": 0,
+          "y": 327.859375,
+          "width": 393,
+          "height": 638.5625,
+          "top": 327.859375,
+          "right": 393,
+          "bottom": 966.421875,
+          "left": 0
+        },
+        "heading": {
+          "x": 24,
+          "y": 335.859375,
+          "width": 334.453125,
+          "height": 78.375,
+          "top": 335.859375,
+          "right": 358.453125,
+          "bottom": 414.234375,
+          "left": 24
+        },
+        "copy": "What does “healthy”\nreally mean?\n\nAmong adults who rated their health as good or very good:\n\n10%\nhad prediabetes.\nONS study\n\n46%\nof those with type 2 diabetes were undiagnosed.\nONS data tables\n\nHealth Survey for England · 2013–2019\n\nUnderstand what your body’s data means—and follow how it changes.\n\nStart for free\n\n5 free report uploads per account",
+        "fonts": [
+          {
+            "text": "Among adults who rated their health",
+            "size": "16.8px",
+            "lineHeight": "22.176px"
+          },
+          {
+            "text": "10% had prediabetes. ONS study",
+            "size": "16px",
+            "lineHeight": "24px"
+          },
+          {
+            "text": "46% of those with type 2 diabetes w",
+            "size": "16px",
+            "lineHeight": "24px"
+          },
+          {
+            "text": "Health Survey for England · 2013–20",
+            "size": "14px",
+            "lineHeight": "19.6px"
+          },
+          {
+            "text": "Understand what your body’s data me",
+            "size": "20px",
+            "lineHeight": "23.6px"
+          },
+          {
+            "text": "5 free report uploads per account",
+            "size": "14px",
+            "lineHeight": "19.6px"
+          }
+        ],
+        "links": [
+          {
+            "text": "ONS study",
+            "href": "https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/healthinequalities/bulletins/riskfactorsforprediabetesandundiagnosedtype2diabetesinengland/2013to2019"
+          },
+          {
+            "text": "ONS data tables",
+            "href": "https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/healthinequalities/datasets/riskfactorsforprediabetesandundiagnosedtype2diabetesinengland"
+          },
+          {
+            "text": "Start for free",
+            "href": "http://127.0.0.1:4318/en/signup?plan=free&redirect=%2Fes%2Fupload"
+          }
+        ]
+      },
+      "pass": true
+    },
+    {
+      "mobile": true,
+      "locale": "es",
+      "origin": "http://127.0.0.1:4318",
+      "errors": [],
+      "checks": [
+        {
+          "name": "natural forward reaches question",
+          "pass": true
+        },
+        {
+          "name": "natural forward reaches evidence",
+          "pass": true
+        },
+        {
+          "name": "reverse evidence reaches question",
+          "pass": true
+        },
+        {
+          "name": "natural scroll passes entire opening",
+          "pass": true
+        },
+        {
+          "name": "natural route does not use static fallback",
+          "pass": true
+        },
+        {
+          "name": "actual See the data control reaches evidence",
+          "pass": true
+        },
+        {
+          "name": "actual Return to question control reverses B",
+          "pass": true
+        },
+        {
+          "name": "reverse A returns to hero",
+          "pass": true
+        },
+        {
+          "name": "new gesture replays A after full reverse",
+          "pass": true
+        },
+        {
+          "name": "top jump resets immediately to hero",
+          "pass": true,
+          "details": {
+            "beforeTop": {
+              "now": 29694.30000000447,
+              "y": 12,
+              "phase": "question",
+              "direction": "forward",
+              "cut": "live",
+              "frame": "299",
+              "openingBottom": 3077.03125,
+              "focus": "",
+              "overflow": false
+            },
+            "top": {
+              "now": 29799.80000000447,
+              "y": 0,
+              "phase": "hero",
+              "direction": "forward",
+              "cut": "original",
+              "frame": "0",
+              "openingBottom": 3089.03125,
+              "focus": "",
+              "overflow": false
+            }
+          }
+        },
+        {
+          "name": "actual Skip focuses static reading",
+          "pass": true
+        },
+        {
+          "name": "Skip uses accepted B HD endpoint",
+          "pass": true
+        },
+        {
+          "name": "no horizontal overflow",
+          "pass": true
+        },
+        {
+          "name": "static original HD dimensions",
+          "pass": true
+        },
+        {
+          "name": "static image is not stretched",
+          "pass": true
+        },
+        {
+          "name": "Skip route keeps ordinary scrolling",
+          "pass": true
+        },
+        {
+          "name": "no uncaught page errors",
+          "pass": true
+        }
+      ],
+      "snapshots": [
+        {
+          "label": "natural question",
+          "now": 11543.09999999404,
+          "y": 12,
+          "phase": "question",
+          "direction": "forward",
+          "cut": "live",
+          "frame": "299",
+          "openingBottom": 3077.03125,
+          "focus": "",
+          "overflow": false
+        },
+        {
+          "label": "natural evidence",
+          "now": 14598.39999999851,
+          "y": 12,
+          "phase": "evidence",
+          "direction": "forward",
+          "cut": "live",
+          "frame": "299",
+          "openingBottom": 3077.03125,
+          "focus": "",
+          "overflow": false
+        },
+        {
+          "label": "reverse B to question",
+          "now": 16869.39999999851,
+          "y": 12,
+          "phase": "question",
+          "direction": "forward",
+          "cut": "live",
+          "frame": "299",
+          "openingBottom": 3077.03125,
+          "focus": "",
+          "overflow": false
+        },
+        {
+          "label": "natural exit 0",
+          "now": 20697,
+          "y": 3280,
+          "phase": "evidence",
+          "direction": "forward",
+          "cut": "live",
+          "frame": "299",
+          "openingBottom": -190.96875,
+          "focus": "",
+          "overflow": false
+        },
+        {
+          "label": "settled hero before replay",
+          "now": 22674,
+          "y": 12,
+          "phase": "hero",
+          "direction": "forward",
+          "cut": "original",
+          "frame": "0",
+          "openingBottom": 3077.03125,
+          "focus": "",
+          "overflow": false
+        },
+        {
+          "label": "before programmatic system-top jump",
+          "now": 29694.30000000447,
+          "y": 12,
+          "phase": "question",
+          "direction": "forward",
+          "cut": "live",
+          "frame": "299",
+          "openingBottom": 3077.03125,
+          "focus": "",
+          "overflow": false
+        },
+        {
+          "label": "100ms after system-top jump",
+          "now": 29799.80000000447,
+          "y": 0,
+          "phase": "hero",
+          "direction": "forward",
+          "cut": "original",
+          "frame": "0",
+          "openingBottom": 3089.03125,
+          "focus": "",
+          "overflow": false
+        },
+        {
+          "label": "actual Skip static",
+          "now": 4524.79999999702,
+          "y": 3065,
+          "phase": "approach",
+          "direction": "forward",
+          "cut": "live",
+          "frame": "0",
+          "openingBottom": 24.03125,
+          "focus": "runner-motion-static",
+          "staticSrc": "http://127.0.0.1:4318/art/runner-scroll/final-20261204/backlight-photographic-60-desktop.png",
+          "overflow": false
+        },
+        {
+          "label": "static exit 0",
+          "now": 5331.29999999702,
+          "y": 5103,
+          "phase": "approach",
+          "direction": "forward",
+          "cut": "live",
+          "frame": "0",
+          "openingBottom": -2013.96875,
+          "focus": "runner-motion-static",
+          "staticSrc": "http://127.0.0.1:4318/art/runner-scroll/final-20261204/backlight-photographic-60-desktop.png",
+          "overflow": false
+        }
+      ],
+      "static": {
+        "source": "http://127.0.0.1:4318/art/runner-scroll/final-20261204/backlight-photographic-60-desktop.png",
+        "natural": [
+          1920,
+          1080
+        ],
+        "image": {
+          "x": 59.203125,
+          "y": 24.03125,
+          "width": 540.15625,
+          "height": 303.828125,
+          "top": 24.03125,
+          "right": 599.359375,
+          "bottom": 327.859375,
+          "left": 59.203125
+        },
+        "objectFit": "fill",
+        "objectPosition": "50% 50%",
+        "transform": "none",
+        "section": {
+          "x": 0,
+          "y": 24.03125,
+          "width": 393,
+          "height": 999.4375,
+          "top": 24.03125,
+          "right": 393,
+          "bottom": 1023.46875,
+          "left": 0
+        },
+        "poster": {
+          "x": 0,
+          "y": 327.859375,
+          "width": 393,
+          "height": 695.609375,
+          "top": 327.859375,
+          "right": 393,
+          "bottom": 1023.46875,
+          "left": 0
+        },
+        "heading": {
+          "x": 24,
+          "y": 335.859375,
+          "width": 334.453125,
+          "height": 114.953125,
+          "top": 335.859375,
+          "right": 358.453125,
+          "bottom": 450.8125,
+          "left": 24
+        },
+        "copy": "¿Qué significa estar «sano»\nde verdad?\n\nEntre los adultos que valoraron su salud como buena o muy buena:\n\n10%\ntenían prediabetes.\nEstudio de la ONS\n\n46%\nde quienes tenían diabetes tipo 2 no estaban diagnosticados.\nTablas de la ONS\n\nHealth Survey for England · 2013–2019\n\nEntiende qué significan los datos de tu cuerpo y sigue su evolución.\n\nEmpieza gratis\n\n5 informes gratis por cuenta",
+        "fonts": [
+          {
+            "text": "Entre los adultos que valoraron su ",
+            "size": "16.8px",
+            "lineHeight": "22.176px"
+          },
+          {
+            "text": "10% tenían prediabetes. Estudio de ",
+            "size": "16px",
+            "lineHeight": "24px"
+          },
+          {
+            "text": "46% de quienes tenían diabetes tipo",
+            "size": "16px",
+            "lineHeight": "24px"
+          },
+          {
+            "text": "Health Survey for England · 2013–20",
+            "size": "14px",
+            "lineHeight": "19.6px"
+          },
+          {
+            "text": "Entiende qué significan los datos d",
+            "size": "20px",
+            "lineHeight": "23.6px"
+          },
+          {
+            "text": "5 informes gratis por cuenta",
+            "size": "14px",
+            "lineHeight": "19.6px"
+          }
+        ],
+        "links": [
+          {
+            "text": "Estudio de la ONS",
+            "href": "https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/healthinequalities/bulletins/riskfactorsforprediabetesandundiagnosedtype2diabetesinengland/2013to2019"
+          },
+          {
+            "text": "Tablas de la ONS",
+            "href": "https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/healthinequalities/datasets/riskfactorsforprediabetesandundiagnosedtype2diabetesinengland"
+          },
+          {
+            "text": "Empieza gratis",
+            "href": "http://127.0.0.1:4318/es/signup?plan=free&redirect=%2Fes%2Fupload"
+          }
+        ]
+      },
+      "pass": true
+    }
+  ]
+}

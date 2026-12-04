@@ -12,20 +12,23 @@
   font-family: 'EVA Hanken', Arial, sans-serif;
 }
 .report-runner-portrait {
+  --report-portrait-height: min(100svh, 960px);
+  --report-portrait-width: min(calc(100% * 1920 / 976), calc(var(--report-portrait-height) * 1920 / 1080));
   position: sticky;
   top: 0;
   display: block;
-  height: min(100svh, 960px);
+  height: var(--report-portrait-height);
   overflow: hidden;
   mask-image: linear-gradient(to right, #000 86%, transparent);
 }
 .report-runner-portrait img {
   display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: 16% center;
+  width: var(--report-portrait-width);
+  height: auto;
+  max-width: none;
+  max-height: none;
 }
+.report-understanding[data-cinematic-evidence="false"] {--report-paper: #090e0f}
 .report-poster {
   grid-column: 2;
   min-width: 0;
@@ -80,11 +83,11 @@
 @media (max-width: 720px) {
   .report-understanding {display: block}
   .report-runner-portrait {
+    --report-portrait-height: clamp(190px, 36svh, 360px);
     position: relative;
-    height: clamp(190px, 36svh, 360px);
     mask-image: linear-gradient(to bottom, #000 75%, transparent);
   }
-  .report-runner-portrait img {object-position: center 26%}
+  .report-runner-portrait img {margin-left: max(0px, calc((100% - var(--report-portrait-width) * 976 / 1920) / 2))}
   .report-poster {padding: 8px var(--gutter) 40px; margin-inline: auto}
   .report-poster h2 {max-width: 16ch; font-size: clamp(2.25rem, 9.5vw, 3.75rem)}
   .report-findings li {padding: 12px 0 8px}

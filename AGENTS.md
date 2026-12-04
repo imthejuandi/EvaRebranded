@@ -1,5 +1,11 @@
 # EVA landing refinement
 
+## Runner acceptance gate — latest owner feedback
+
+Read [the consolidated 25-point checklist](docs/runner-acceptance-checklist-20261204.md) before changing or delivering any runner work. Keep one current evidence ledger for the exact candidate. Check normal playback, explicit Skip, reduced motion, unavailable/slow media, reverse/replay/top reset, and actual scrolling into the next chapter. Button or Skip success alone does not prove natural scrolling. Preserve prior corrections across all branches.
+
+Static/Skip/reduced-motion portraits must use the same approved photographic HD backlit endpoint as the animated evidence, including its rounded lilac halo. Do not restore the older unlit approach holds. Keep the runner and copy independent and responsive, with an undistorted face and a matching scene field. Await image decode and a paint before judging screenshots; use actual viewport captures for sticky/fixed elements. Do not call missing or untested pixels a pass. Unchanged motion/media audits may be reused through exact identity; distinguish those from fresh browser checks and disclose physical-device limits. This adds verification, not a new permission requirement.
+
 ## Current continuation — 4 December 2026
 
 Read [the current handoff](docs/runner-final-20261204/MANAGER_HANDOFF.md) and [review index](docs/runner-final-20261204/REVIEW_INDEX.json) first. They record the current runner candidate, actual review boundaries and succeeded publication receipts when available. References below to Native 70, older previews or older checkout paths are historical context, not the current release identity or a reason to restore superseded work.

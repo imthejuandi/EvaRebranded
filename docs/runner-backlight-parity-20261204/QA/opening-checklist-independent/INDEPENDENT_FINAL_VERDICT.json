@@ -1,0 +1,270 @@
+{
+  "createdUTC": "2026-12-04T23:10:07.515897+00:00",
+  "verdict": "PASS_BOUNDED_FINAL_COMPILED_CANDIDATE_STATIC_BACKLIGHT_AND_FUNCTIONAL_REGRESSION",
+  "independentReviewer": "opening_checklist_qa; no application edits",
+  "candidate": {
+    "origin": "http://127.0.0.1:4318",
+    "gitBase": "13b7dd2630ea439b50426fd9fcb34861506c6217",
+    "sourceChangedFiles": {
+      "components/story/ReportUnderstanding.tsx": "694e812ff0ff901b99015aedf37802143ce4016f8a68f6e837e0023f9598cca6",
+      "components/story/report-understanding.css": "9bc60d1d149b26cac65bcc695265d9e187a2536ba5145c6e9899c4ec3be2d55a"
+    },
+    "backlightAsset": {
+      "path": "public/art/runner-scroll/final-20261204/backlight-photographic-60-desktop.png",
+      "sha256": "08011867d5ccbce9a3a52b9a468747af168a70ce584ef5a12652c06e70345145",
+      "nativeDimensions": [
+        1920,
+        1080
+      ]
+    },
+    "sourceScope": "Only these two application files differ from baseline; all runner motion/camera/clock code and media are unchanged. Root owns final commit/UI fingerprint and publication receipt."
+  },
+  "freshEvidence": {
+    "skip": {
+      "profiles": [
+        "EN 1440×900 desktop click",
+        "ES 1440×900 desktop click",
+        "EN 393×844 trusted CDP touch +2px drift",
+        "ES 393×844 trusted CDP touch +2px drift"
+      ],
+      "pass": true,
+      "focus": "runner-motion-static",
+      "image": "accepted immutable B photograph, proportional 16:9 image geometry",
+      "visualReview": "Literal authoritative viewport inspection: rounded white/lilac halo present, original photographic face/hair/neck/shoulder proportions retained, no rectangular field edge/double outline/portrait stretch, text remains readable.",
+      "reports": [
+        "final-local-skip.json",
+        "final-local-decoded-skip.json"
+      ]
+    },
+    "naturalAndControls": {
+      "pass": true,
+      "report": "final-local-corrected-flow.json",
+      "profiles": [
+        {
+          "mobile": false,
+          "locale": "en",
+          "pass": true,
+          "checks": 17
+        },
+        {
+          "mobile": false,
+          "locale": "es",
+          "pass": true,
+          "checks": 17
+        },
+        {
+          "mobile": true,
+          "locale": "en",
+          "pass": true,
+          "checks": 17
+        },
+        {
+          "mobile": true,
+          "locale": "es",
+          "pass": true,
+          "checks": 17
+        }
+      ],
+      "states": "Fresh real gestures: hero→question→evidence→past entire opening without Skip; reverse B; actual See data/Back taps; full A reverse; replay after settled signal/foreground restoration; programmatic system-top jump sampled in hero/frame0/original cut; actual Skip and ordinary scrolling afterward.",
+      "captureGuard": "Wait for restored signalReveal>3.65 and run-foreground>=.999, then new forward gesture. No autoplay-policy override flags."
+    },
+    "reducedMotion": {
+      "pass": true,
+      "report": "final-decoded-top-calm.json",
+      "profiles": [
+        [
+          1440,
+          900,
+          "en"
+        ],
+        [
+          1440,
+          900,
+          "es"
+        ],
+        [
+          393,
+          844,
+          "en"
+        ],
+        [
+          393,
+          844,
+          "es"
+        ],
+        [
+          320,
+          520,
+          "es"
+        ],
+        [
+          721,
+          900,
+          "en"
+        ]
+      ],
+      "states": "Actual reduced-motion branch with no runner Arc; section scrolled to its top; accepted 1920×1080 image decoded and two rAFs observed before viewport screenshot. Same sources/copy, proportional geometry and no horizontal overflow.",
+      "literalViews": "QA literally inspected all six final decoded top-aligned viewport PNGs; each shows the approved photographic portrait and rounded halo, readable EN/ES copy and no overlay/collision."
+    },
+    "faultRecovery": {
+      "pass": true,
+      "reports": [
+        "final-local-fault-all-unavailable-desktop-en.json",
+        "final-local-fault-all-unavailable-mobile-es.json",
+        "final-local-fault-metadata-desktop-es.json",
+        "final-local-fault-metadata-mobile-en.json"
+      ],
+      "cases": [
+        {
+          "fault": "all-unavailable",
+          "mobile": false,
+          "locale": "en",
+          "pass": true,
+          "recovery": "static",
+          "phase": "hero",
+          "nativeReady": 0,
+          "nativeError": null,
+          "ordinaryGesturesPastOpening": true
+        },
+        {
+          "fault": "all-unavailable",
+          "mobile": true,
+          "locale": "es",
+          "pass": true,
+          "recovery": "static",
+          "phase": "hero",
+          "nativeReady": 0,
+          "nativeError": null,
+          "ordinaryGesturesPastOpening": true
+        },
+        {
+          "fault": "metadata",
+          "mobile": false,
+          "locale": "es",
+          "pass": true,
+          "recovery": "frames",
+          "phase": "question",
+          "nativeReady": 1,
+          "nativeError": null,
+          "ordinaryGesturesPastOpening": true
+        },
+        {
+          "fault": "metadata",
+          "mobile": true,
+          "locale": "en",
+          "pass": true,
+          "recovery": "frames",
+          "phase": "question",
+          "nativeReady": 1,
+          "nativeError": null,
+          "ordinaryGesturesPastOpening": true
+        }
+      ],
+      "states": "Metadata-only readyState1/error-null/empty-buffer moves through frame fallback into Q/E and exits naturally; completely unavailable A+frame bank reaches focused readable static explanation, decoded B photo visible in viewport, then ordinary gestures leave opening."
+    },
+    "slowForwardRetry": {
+      "pass": true,
+      "report": "final-webkit-slow-retry.json",
+      "engine": "Playwright WebKit2336 on Linux WPE, trusted protocol touch, iPhone viewport; not physical Safari",
+      "origin": "HTTPS production origin with 40 exact final local compiled-file overlays and unchanged real production media; not a claim that final candidate was published",
+      "unfinishedMs": 7514,
+      "before": {
+        "phase": "approach",
+        "frame": "209"
+      },
+      "after": {
+        "focus": "runner-motion-static",
+        "recovery": "static",
+        "staticSrc": "https://eva-rebranded.vercel.app/art/runner-scroll/final-20261204/backlight-photographic-60-desktop.png"
+      },
+      "exit": "Trusted new swipe after unfinished motion reached decoded B static explanation; subsequent native wheels reached #otra-lectura/results. Literal static viewport inspected.",
+      "errors": []
+    }
+  },
+  "authoritativeVisuals": [
+    {
+      "path": "final-local-skip-desktop-en.png",
+      "sha256": "d3baea4b653a9256ee80d8fc062761445ac657bca1eb0af0def52fe0851035a7"
+    },
+    {
+      "path": "final-local-skip-mobile-en.png",
+      "sha256": "4a1c2786b5955b9995eee52da40cd5bd27e3e6e89b2e2f6c4a6b88183c7a3dfa"
+    },
+    {
+      "path": "final-local-decoded-skip-desktop-es.png",
+      "sha256": "0b596ad95383d6be135f9d947889411978d5fdee723c872eea1f44f5a016f3f3"
+    },
+    {
+      "path": "final-local-decoded-skip-mobile-es.png",
+      "sha256": "761ebab6a846e714d2861ac40c8cfdecf39aec2c2ee029cdd54ce9de6f6ba857"
+    },
+    {
+      "path": "final-decoded-top-calm-1440-en.png",
+      "sha256": "19119a95746cade2fdf27a7b819bb44542079999d8bc791effd51e2ef1f0c2d2"
+    },
+    {
+      "path": "final-decoded-top-calm-1440-es.png",
+      "sha256": "ec16a4c2f9c9bc19b9ec020a4ca57b957437d5aece5ef032be104e3891650ad7"
+    },
+    {
+      "path": "final-decoded-top-calm-393-en.png",
+      "sha256": "0cceddd47a79baf60d16a24386c99a73b21bd64efdd9cc715c5f59e294fc421a"
+    },
+    {
+      "path": "final-decoded-top-calm-393-es.png",
+      "sha256": "f6da986c916b5478000dfcc66ab293ad17efc87a6047a04867f4f974464b4544"
+    },
+    {
+      "path": "final-decoded-top-calm-320-es.png",
+      "sha256": "d5459c6d67455000ba823ea8465eaf4fbadfc61fa5d20765b6ef83f82f29c675"
+    },
+    {
+      "path": "final-decoded-top-calm-721-en.png",
+      "sha256": "41d072056bd86117af453293fe627b088d08831612fdd162d2c998887824f270"
+    },
+    {
+      "path": "final-local-fault-all-unavailable-desktop-en-static.png",
+      "sha256": "89d6c876c29fa8b572a60d09af36aa2c0404eecef2cf7462a33303b21b601e62"
+    },
+    {
+      "path": "final-local-fault-all-unavailable-mobile-es-static.png",
+      "sha256": "27197bfc65d014b1211cdf56754c709dfb59c034f6f638f3da36415a4fcde8c7"
+    },
+    {
+      "path": "final-webkit-slow-retry-static.png",
+      "sha256": "95c5a339e2184375e1b03260451b1c45e429d5e58e6e1bf62cd7e7d7fbea8261"
+    }
+  ],
+  "preservedEarlierEvidence": [
+    {
+      "path": "before.json",
+      "meaning": "Actual published pre-fix EN/ES Skip selects legacy unlit A portrait; all four initial viewport screenshots preserve defect."
+    },
+    {
+      "path": "final-local-flow.json",
+      "meaning": "First harness attempted replay only600ms after phase=hero while original lead/signals were still restoring. Desktop EN/ES timed out. Preserved; corrected settled-state run passes all four profiles without app changes."
+    },
+    {
+      "path": "first-harness-premature-replay.json",
+      "meaning": "Snapshot of first failed desktop EN harness result."
+    },
+    {
+      "path": "calm-overlay-diagnostic.json",
+      "meaning": "Locator element screenshot exposed offscreen fixed skip-link pixels and sticky-portrait capture artifacts. Active element BODY and skip focus=false/top=-100px before/after; real viewport remained clean. Element-method captures are non-authoritative for these visual judgements."
+    },
+    {
+      "path": "final-local-skip-desktop-es.png / final-local-skip-mobile-es.png",
+      "meaning": "Initial500ms ES captures lacked painted portrait despite correct source/box. Fresh decode+2rAF captures replace their visual authority. Both ES images were complete/naturalWidth1920 before readiness wait, which added45/64ms. No app defect inferred from those prematurely captured images."
+    }
+  ],
+  "limits": [
+    "Finite Linux headless Chromium and software WebKit/WPE emulation; not physical iPhone/Safari/Mac hardware certification.",
+    "This static source/CSS change does not constitute a new every-frame 300A/148B native audit or strict global timing pass; exact unchanged dependencies permit prior bounded evidence reuse.",
+    "Top-jump test uses programmatic window.scrollTo instant to model a system jump; sampled state proves no reverse episode but is not a physical system-status-bar tap or latency benchmark.",
+    "Screenshots and functional runs are not performance/timing benchmarks; some static suites ran concurrently.",
+    "Keyboard fault harness from prior work remains inconclusive; this review newly checks actual click/touch targets, focus and natural gestures.",
+    "Live Vercel/Sites deployment and GitHub source publication verification remain root-owned final gates."
+  ],
+  "networkSafety": "All non-GET/HEAD/OPTIONS network requests blocked in these independent browser harnesses. No accounts/uploads/payments/domain changes.",
+  "cleanup": "Every owned browser closed; stopped first harness and its owned browser process tree; all independent browser command sessions complete."
+}
