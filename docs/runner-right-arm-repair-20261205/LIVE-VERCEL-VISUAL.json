@@ -1,0 +1,37 @@
+{
+  "verdict": "PASS_BOUNDED_LIVE_ASSET_AND_WIDE_PHOTOGRAPHIC_SMOKE",
+  "host": "https://eva-rebranded.vercel.app/en",
+  "deployedUICommit": "6595566b8e783b3d955580dc871edb90e697c58c",
+  "checkedAt": "2026-12-05T11:14:58.994199+00:00",
+  "profile": "589x724 Chromium native",
+  "assetVersionPass": true,
+  "dimensions": {
+    "A": [
+      2880,
+      3072
+    ],
+    "arm": [
+      650,
+      665
+    ]
+  },
+  "assetHashes": [
+    {
+      "path": "/art/runner-scroll/final-20261204/approach-complete-hold-60-desktop.png?v=right-arm-20261205",
+      "liveSHA256": "910d39d60496e6b5cfed20b5f0be934469551b784fcba3ed7db8671f3c32dd7b",
+      "reviewedSHA256": "910d39d60496e6b5cfed20b5f0be934469551b784fcba3ed7db8671f3c32dd7b",
+      "pass": true
+    },
+    {
+      "path": "/art/runner-scroll/final-20261204/arm-light-handoff.png?v=right-arm-20261205",
+      "liveSHA256": "53e26b3e781ffab9edf13fd2d1484c1f3276085b414c52a4463c67f6e20ec776",
+      "reviewedSHA256": "53e26b3e781ffab9edf13fd2d1484c1f3276085b414c52a4463c67f6e20ec776",
+      "pass": true
+    }
+  ],
+  "QandECameraSame": true,
+  "failure": null,
+  "visualEvidence": "589x724-native/critical-frames.json",
+  "allOwnedBrowsersClosed": true,
+  "photographicFinding": "Actual full-size Q,B30,B48,B67,E match boundedV5 reviewed composition: complete connected early arm; torso boundary absent; added arm recedes with actual incoming words without distinct isolated fragment."
+}

@@ -2,8 +2,39 @@
   "current_right_arm_release": {
     "document": "docs/runner-right-arm-repair-20261205.md",
     "record": "docs/runner-right-arm-repair-20261205.json",
-    "status": "REVIEWED_READY_FOR_PUBLICATION",
-    "precedence": "Only repaired arm tail and matched lighting/reading handoff supersede prior centered release; all unrelated content remains exact."
+    "status": "PUBLISHED_AND_LIVE_VERIFIED_BOTH_MAIN_HOSTS",
+    "precedence": "Only repaired arm tail and matched lighting/reading handoff supersede prior centered release; all unrelated content remains exact.",
+    "deployedUICommit": "6595566b8e783b3d955580dc871edb90e697c58c",
+    "publication": {
+      "uiCommit": "6595566b8e783b3d955580dc871edb90e697c58c",
+      "vercel": {
+        "status": "READY",
+        "deploymentId": "dpl_Ds5m7r1jq4E8NQS9QseTqLxxs4fh",
+        "projectId": "prj_Xc9yLo3ArIN3QQxQwezjj0VNZWLQ",
+        "sourceCommit": "6595566b8e783b3d955580dc871edb90e697c58c",
+        "english": "https://eva-rebranded.vercel.app/en",
+        "spanish": "https://eva-rebranded.vercel.app/es"
+      },
+      "sites": {
+        "status": "succeeded",
+        "deploymentId": "appgdep_6b13f208a8a48191a86969ac8ee84950",
+        "version": 101,
+        "versionId": "appgprj_6ae2409926cc819180f1453af398551d~appgver_0ebf47c83418819197548cbbc8856fac",
+        "sourceCommit": "6595566b8e783b3d955580dc871edb90e697c58c",
+        "publishedUTC": "2026-12-05T11:14:36.081268+00:00",
+        "audience": "public preserved",
+        "english": "https://eva-content-review.jdlagop.chatgpt.site/en",
+        "spanish": "https://eva-content-review.jdlagop.chatgpt.site/es"
+      },
+      "customerDomainCutover": "ON_HOLD",
+      "documentationOnlyFollowup": "Subsequent receipt commit does not change application/media or republish the checked UI."
+    },
+    "liveChecks": {
+      "vercelNormalENESPhoneDesktop": 36,
+      "publicSitePhoneNormalSkipReduced": 9,
+      "errors": 0
+    },
+    "note": "The centered release below is historical; all later non-runner/lower-page content remains unchanged. This receipt commit is documentation-only."
   },
   "current_centered_runner_release": {
     "ownerApproved": true,

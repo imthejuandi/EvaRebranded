@@ -1,0 +1,171 @@
+{
+  "verdict": "PASS_BOUNDED_PUBLIC_SITE_PHONE_SMOKE",
+  "host": "https://eva-content-review.jdlagop.chatgpt.site/en",
+  "siteVersion": 101,
+  "deployment": "appgdep_6b13f208a8a48191a86969ac8ee84950",
+  "deployedUICommit": "6595566b8e783b3d955580dc871edb90e697c58c",
+  "checkedAt": "2026-12-05T11:15:44.587684+00:00",
+  "profile": "393x724 Chromium mobile viewport",
+  "modes": [
+    {
+      "mode": "normal",
+      "pass": true,
+      "checks": [
+        {
+          "name": "centered native repaired A is selected",
+          "pass": true,
+          "data": {
+            "scene": "centered",
+            "phase": "question",
+            "source": "video",
+            "camera": "matrix(0.720994, 0, 0, 0.720994, -59.6667, -18.1667)",
+            "armVisibility": "1.0000",
+            "AdataSource": "/art/runner-scroll/final-20261204/approach-complete-60-desktop.mp4?v=right-arm-20261205",
+            "Asrc": "blob:https://eva-content-review.jdlagop.chatgpt.site/124e3e29-f34d-4de9-b12f-39308bd3dafc",
+            "Adims": [
+              2880,
+              3072
+            ],
+            "Bsrc": "/art/runner-scroll/light-60-desktop.mp4",
+            "openingBottom": 2637.828125,
+            "y": 12
+          }
+        },
+        {
+          "name": "live A bytes match reviewed media",
+          "pass": true,
+          "data": "8a7728e92a4848d51f35b25c4e3f079555c5c443e21ffe64390e53caed95e605"
+        },
+        {
+          "name": "B02 route and unchanged Q E camera",
+          "pass": true,
+          "data": {
+            "scene": "centered",
+            "phase": "evidence",
+            "source": "video",
+            "camera": "matrix(0.720994, 0, 0, 0.720994, -59.6667, -18.1667)",
+            "armVisibility": "0.0000",
+            "AdataSource": "/art/runner-scroll/final-20261204/approach-complete-60-desktop.mp4?v=right-arm-20261205",
+            "Asrc": "blob:https://eva-content-review.jdlagop.chatgpt.site/124e3e29-f34d-4de9-b12f-39308bd3dafc",
+            "Adims": [
+              2880,
+              3072
+            ],
+            "Bsrc": "/art/runner-scroll/light-60-desktop.mp4",
+            "openingBottom": 2637.828125,
+            "y": 12
+          }
+        },
+        {
+          "name": "live approved B02 bank bytes exact",
+          "pass": true,
+          "data": "2ed5cc9e178104b79d0a366626fd5955060cb401a969693a5c930356e87e33de"
+        },
+        {
+          "name": "natural touch exits opening",
+          "pass": true,
+          "data": {
+            "scene": "centered",
+            "phase": "evidence",
+            "source": "video",
+            "camera": "matrix(0.720994, 0, 0, 0.720994, -59.6667, -18.1667)",
+            "armVisibility": "0.0000",
+            "AdataSource": "/art/runner-scroll/final-20261204/approach-complete-60-desktop.mp4?v=right-arm-20261205",
+            "Asrc": "blob:https://eva-content-review.jdlagop.chatgpt.site/124e3e29-f34d-4de9-b12f-39308bd3dafc",
+            "Adims": [
+              2880,
+              3072
+            ],
+            "Bsrc": "/art/runner-scroll/light-60-desktop.mp4",
+            "openingBottom": -142,
+            "y": 878
+          }
+        }
+      ],
+      "errors": []
+    },
+    {
+      "mode": "skip",
+      "pass": true,
+      "checks": [
+        {
+          "name": "centered native repaired A is selected",
+          "pass": true,
+          "data": {
+            "scene": "centered",
+            "phase": "question",
+            "source": "video",
+            "camera": "matrix(0.720994, 0, 0, 0.720994, -59.6667, -18.1667)",
+            "armVisibility": "1.0000",
+            "AdataSource": "/art/runner-scroll/final-20261204/approach-complete-60-desktop.mp4?v=right-arm-20261205",
+            "Asrc": "blob:https://eva-content-review.jdlagop.chatgpt.site/ca0e65d3-dcd2-423b-9e67-f395fc8fe625",
+            "Adims": [
+              2880,
+              3072
+            ],
+            "Bsrc": "/art/runner-scroll/light-60-desktop.mp4",
+            "openingBottom": 2637.828125,
+            "y": 12
+          }
+        },
+        {
+          "name": "approved original static B02 endpoint",
+          "pass": true,
+          "data": {
+            "scene": "centered",
+            "focus": "runner-motion-static",
+            "imgs": [
+              {
+                "src": "https://eva-content-review.jdlagop.chatgpt.site/art/runner-scroll/review-b02/hold-native.png",
+                "w": 1920,
+                "h": 1080
+              }
+            ],
+            "overflow": false
+          }
+        },
+        {
+          "name": "real Skip restores static focus",
+          "pass": true,
+          "data": "runner-motion-static"
+        }
+      ],
+      "errors": []
+    },
+    {
+      "mode": "reduced",
+      "pass": true,
+      "checks": [
+        {
+          "name": "approved original static B02 endpoint",
+          "pass": true,
+          "data": {
+            "scene": "centered",
+            "focus": "",
+            "imgs": [
+              {
+                "src": "https://eva-content-review.jdlagop.chatgpt.site/art/runner-scroll/review-b02/hold-native.png",
+                "w": 1920,
+                "h": 1080
+              }
+            ],
+            "overflow": false
+          }
+        }
+      ],
+      "errors": []
+    }
+  ],
+  "allPass": true,
+  "actualViewportVisualReview": [
+    "normal-Q.png",
+    "normal-E.png",
+    "normal-exit.png",
+    "skip-static.png",
+    "reduced-static.png"
+  ],
+  "exitPhotographicEvidence": "normal-exit.png visibly reaches the actual There is more to normal chapter and accepted fictional2.9mg/L range graphic.",
+  "reportSHA256": "ef898f574f2c3ad625f4be073a5fbaa348498740490150f5db44516014146cf3",
+  "limits": "Bounded fresh Chromium phone smoke; physical Safari timing and untested viewports are not certified. Root owns broader bilingual release matrix.",
+  "allOwnedBrowsersClosed": true
+}

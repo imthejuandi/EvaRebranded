@@ -1,0 +1,554 @@
+[
+  {
+    "name": "centered-mobile-en",
+    "errors": [],
+    "checks": [
+      {
+        "name": "selected composition is active",
+        "pass": true
+      },
+      {
+        "name": "no inset reading-boundary",
+        "pass": true
+      },
+      {
+        "name": "Q and E use identical camera transform",
+        "pass": true,
+        "details": {
+          "q": "matrix(0.618483, 0, 0, 0.618483, -59.6667, -18.1667)",
+          "e": "matrix(0.618483, 0, 0, 0.618483, -59.6667, -18.1667)"
+        }
+      },
+      {
+        "name": "native lighting film is approved B02",
+        "pass": true
+      },
+      {
+        "name": "no horizontal overflow",
+        "pass": true
+      },
+      {
+        "name": "exit responds to gesture without a teleport",
+        "pass": true,
+        "details": {
+          "delta": 105,
+          "before": {
+            "y": 12,
+            "phase": "evidence",
+            "scene": "centered",
+            "transform": "matrix(0.618483, 0, 0, 0.618483, -59.6667, -18.1667)",
+            "openingBottom": 3077.03125,
+            "openingHeight": 3089.03125,
+            "overflow": false,
+            "ink": "1.0000",
+            "Bsource": "/art/runner-scroll/light-60-desktop.mp4"
+          },
+          "after": {
+            "y": 117,
+            "phase": "evidence",
+            "scene": "centered",
+            "transform": "matrix(0.618483, 0, 0, 0.618483, -59.6667, -18.1667)",
+            "openingBottom": 739,
+            "openingHeight": 856,
+            "overflow": false,
+            "ink": "1.0000",
+            "Bsource": "/art/runner-scroll/light-60-desktop.mp4"
+          }
+        }
+      },
+      {
+        "name": "can continue below opening",
+        "pass": true,
+        "details": {
+          "y": 1033,
+          "phase": "evidence",
+          "scene": "centered",
+          "transform": "matrix(0.618483, 0, 0, 0.618483, -59.6667, -18.1667)",
+          "openingBottom": -177,
+          "openingHeight": 856,
+          "overflow": false,
+          "ink": "1.0000",
+          "Bsource": "/art/runner-scroll/light-60-desktop.mp4"
+        }
+      },
+      {
+        "name": "no shade before first-reading camera frame",
+        "pass": true
+      },
+      {
+        "name": "system top resets hero",
+        "pass": true,
+        "details": {
+          "y": 0,
+          "phase": "hero",
+          "scene": "centered",
+          "transform": "matrix(0.861845, 0, 0, 0.861845, -439.108, 69.5892)",
+          "openingBottom": 3089.03125,
+          "openingHeight": 3089.03125,
+          "overflow": false,
+          "ink": "0.0000",
+          "Bsource": "/art/runner-scroll/light-60-desktop.mp4"
+        }
+      }
+    ],
+    "question": {
+      "y": 12,
+      "phase": "question",
+      "scene": "centered",
+      "transform": "matrix(0.618483, 0, 0, 0.618483, -59.6667, -18.1667)",
+      "openingBottom": 3077.03125,
+      "openingHeight": 3089.03125,
+      "overflow": false,
+      "ink": "1.0000",
+      "Bsource": "/art/runner-scroll/light-60-desktop.mp4"
+    },
+    "evidence": {
+      "y": 12,
+      "phase": "evidence",
+      "scene": "centered",
+      "transform": "matrix(0.618483, 0, 0, 0.618483, -59.6667, -18.1667)",
+      "openingBottom": 3077.03125,
+      "openingHeight": 3089.03125,
+      "overflow": false,
+      "ink": "1.0000",
+      "Bsource": "/art/runner-scroll/light-60-desktop.mp4"
+    },
+    "exit": {
+      "y": 1033,
+      "phase": "evidence",
+      "scene": "centered",
+      "transform": "matrix(0.618483, 0, 0, 0.618483, -59.6667, -18.1667)",
+      "openingBottom": -177,
+      "openingHeight": 856,
+      "overflow": false,
+      "ink": "1.0000",
+      "Bsource": "/art/runner-scroll/light-60-desktop.mp4"
+    },
+    "top": {
+      "y": 0,
+      "phase": "hero",
+      "scene": "centered",
+      "transform": "matrix(0.861845, 0, 0, 0.861845, -439.108, 69.5892)",
+      "openingBottom": 3089.03125,
+      "openingHeight": 3089.03125,
+      "overflow": false,
+      "ink": "0.0000",
+      "Bsource": "/art/runner-scroll/light-60-desktop.mp4"
+    },
+    "pass": true
+  },
+  {
+    "name": "centered-mobile-es",
+    "errors": [],
+    "checks": [
+      {
+        "name": "selected composition is active",
+        "pass": true
+      },
+      {
+        "name": "no inset reading-boundary",
+        "pass": true
+      },
+      {
+        "name": "Q and E use identical camera transform",
+        "pass": true,
+        "details": {
+          "q": "matrix(0.618483, 0, 0, 0.618483, -59.6667, -18.1667)",
+          "e": "matrix(0.618483, 0, 0, 0.618483, -59.6667, -18.1667)"
+        }
+      },
+      {
+        "name": "native lighting film is approved B02",
+        "pass": true
+      },
+      {
+        "name": "no horizontal overflow",
+        "pass": true
+      },
+      {
+        "name": "exit responds to gesture without a teleport",
+        "pass": true,
+        "details": {
+          "delta": 105,
+          "before": {
+            "y": 12,
+            "phase": "evidence",
+            "scene": "centered",
+            "transform": "matrix(0.618483, 0, 0, 0.618483, -59.6667, -18.1667)",
+            "openingBottom": 3077.03125,
+            "openingHeight": 3089.03125,
+            "overflow": false,
+            "ink": "1.0000",
+            "Bsource": "/art/runner-scroll/light-60-desktop.mp4"
+          },
+          "after": {
+            "y": 117,
+            "phase": "evidence",
+            "scene": "centered",
+            "transform": "matrix(0.618483, 0, 0, 0.618483, -59.6667, -18.1667)",
+            "openingBottom": 739,
+            "openingHeight": 856,
+            "overflow": false,
+            "ink": "1.0000",
+            "Bsource": "/art/runner-scroll/light-60-desktop.mp4"
+          }
+        }
+      },
+      {
+        "name": "can continue below opening",
+        "pass": true,
+        "details": {
+          "y": 919,
+          "phase": "evidence",
+          "scene": "centered",
+          "transform": "matrix(0.618483, 0, 0, 0.618483, -59.6667, -18.1667)",
+          "openingBottom": -63,
+          "openingHeight": 856,
+          "overflow": false,
+          "ink": "1.0000",
+          "Bsource": "/art/runner-scroll/light-60-desktop.mp4"
+        }
+      },
+      {
+        "name": "no shade before first-reading camera frame",
+        "pass": true
+      },
+      {
+        "name": "system top resets hero",
+        "pass": true,
+        "details": {
+          "y": 0,
+          "phase": "hero",
+          "scene": "centered",
+          "transform": "matrix(0.861845, 0, 0, 0.861845, -439.108, 69.5892)",
+          "openingBottom": 3089.03125,
+          "openingHeight": 3089.03125,
+          "overflow": false,
+          "ink": "0.0000",
+          "Bsource": "/art/runner-scroll/light-60-desktop.mp4"
+        }
+      }
+    ],
+    "question": {
+      "y": 12,
+      "phase": "question",
+      "scene": "centered",
+      "transform": "matrix(0.618483, 0, 0, 0.618483, -59.6667, -18.1667)",
+      "openingBottom": 3077.03125,
+      "openingHeight": 3089.03125,
+      "overflow": false,
+      "ink": "1.0000",
+      "Bsource": "/art/runner-scroll/light-60-desktop.mp4"
+    },
+    "evidence": {
+      "y": 12,
+      "phase": "evidence",
+      "scene": "centered",
+      "transform": "matrix(0.618483, 0, 0, 0.618483, -59.6667, -18.1667)",
+      "openingBottom": 3077.03125,
+      "openingHeight": 3089.03125,
+      "overflow": false,
+      "ink": "1.0000",
+      "Bsource": "/art/runner-scroll/light-60-desktop.mp4"
+    },
+    "exit": {
+      "y": 919,
+      "phase": "evidence",
+      "scene": "centered",
+      "transform": "matrix(0.618483, 0, 0, 0.618483, -59.6667, -18.1667)",
+      "openingBottom": -63,
+      "openingHeight": 856,
+      "overflow": false,
+      "ink": "1.0000",
+      "Bsource": "/art/runner-scroll/light-60-desktop.mp4"
+    },
+    "top": {
+      "y": 0,
+      "phase": "hero",
+      "scene": "centered",
+      "transform": "matrix(0.861845, 0, 0, 0.861845, -439.108, 69.5892)",
+      "openingBottom": 3089.03125,
+      "openingHeight": 3089.03125,
+      "overflow": false,
+      "ink": "0.0000",
+      "Bsource": "/art/runner-scroll/light-60-desktop.mp4"
+    },
+    "pass": true
+  },
+  {
+    "name": "centered-desktop-en",
+    "errors": [],
+    "checks": [
+      {
+        "name": "selected composition is active",
+        "pass": true
+      },
+      {
+        "name": "no inset reading-boundary",
+        "pass": true
+      },
+      {
+        "name": "Q and E use identical camera transform",
+        "pass": true,
+        "details": {
+          "q": "matrix(1, 0, 0, 1, -69.4267, 0)",
+          "e": "matrix(1, 0, 0, 1, -69.4267, 0)"
+        }
+      },
+      {
+        "name": "native lighting film is approved B02",
+        "pass": true
+      },
+      {
+        "name": "no horizontal overflow",
+        "pass": true
+      },
+      {
+        "name": "exit responds to gesture without a teleport",
+        "pass": true,
+        "details": {
+          "delta": 120,
+          "before": {
+            "y": 12,
+            "phase": "evidence",
+            "scene": "centered",
+            "transform": "matrix(1, 0, 0, 1, -69.4267, 0)",
+            "openingBottom": 3066,
+            "openingHeight": 3078,
+            "overflow": false,
+            "ink": "1.0000",
+            "Bsource": "/art/runner-scroll/light-60-desktop.mp4"
+          },
+          "after": {
+            "y": 132,
+            "phase": "evidence",
+            "scene": "centered",
+            "transform": "matrix(1, 0, 0, 1, -69.4267, 0)",
+            "openingBottom": 780,
+            "openingHeight": 912,
+            "overflow": false,
+            "ink": "1.0000",
+            "Bsource": "/art/runner-scroll/light-60-desktop.mp4"
+          }
+        }
+      },
+      {
+        "name": "can continue below opening",
+        "pass": true,
+        "details": {
+          "y": 972,
+          "phase": "evidence",
+          "scene": "centered",
+          "transform": "matrix(1, 0, 0, 1, -69.4267, 0)",
+          "openingBottom": -60,
+          "openingHeight": 912,
+          "overflow": false,
+          "ink": "1.0000",
+          "Bsource": "/art/runner-scroll/light-60-desktop.mp4"
+        }
+      },
+      {
+        "name": "no shade before first-reading camera frame",
+        "pass": true
+      },
+      {
+        "name": "system top resets hero",
+        "pass": true,
+        "details": {
+          "y": 0,
+          "phase": "hero",
+          "scene": "centered",
+          "transform": "matrix(1.0112, 0, 0, 1.0112, -75.2378, 9.0926)",
+          "openingBottom": 3078,
+          "openingHeight": 3078,
+          "overflow": false,
+          "ink": "0.0000",
+          "Bsource": "/art/runner-scroll/light-60-desktop.mp4"
+        }
+      }
+    ],
+    "question": {
+      "y": 12,
+      "phase": "question",
+      "scene": "centered",
+      "transform": "matrix(1, 0, 0, 1, -69.4267, 0)",
+      "openingBottom": 3066,
+      "openingHeight": 3078,
+      "overflow": false,
+      "ink": "1.0000",
+      "Bsource": "/art/runner-scroll/light-60-desktop.mp4"
+    },
+    "evidence": {
+      "y": 12,
+      "phase": "evidence",
+      "scene": "centered",
+      "transform": "matrix(1, 0, 0, 1, -69.4267, 0)",
+      "openingBottom": 3066,
+      "openingHeight": 3078,
+      "overflow": false,
+      "ink": "1.0000",
+      "Bsource": "/art/runner-scroll/light-60-desktop.mp4"
+    },
+    "exit": {
+      "y": 972,
+      "phase": "evidence",
+      "scene": "centered",
+      "transform": "matrix(1, 0, 0, 1, -69.4267, 0)",
+      "openingBottom": -60,
+      "openingHeight": 912,
+      "overflow": false,
+      "ink": "1.0000",
+      "Bsource": "/art/runner-scroll/light-60-desktop.mp4"
+    },
+    "top": {
+      "y": 0,
+      "phase": "hero",
+      "scene": "centered",
+      "transform": "matrix(1.0112, 0, 0, 1.0112, -75.2378, 9.0926)",
+      "openingBottom": 3078,
+      "openingHeight": 3078,
+      "overflow": false,
+      "ink": "0.0000",
+      "Bsource": "/art/runner-scroll/light-60-desktop.mp4"
+    },
+    "pass": true
+  },
+  {
+    "name": "centered-desktop-es",
+    "errors": [],
+    "checks": [
+      {
+        "name": "selected composition is active",
+        "pass": true
+      },
+      {
+        "name": "no inset reading-boundary",
+        "pass": true
+      },
+      {
+        "name": "Q and E use identical camera transform",
+        "pass": true,
+        "details": {
+          "q": "matrix(1, 0, 0, 1, -69.4267, 0)",
+          "e": "matrix(1, 0, 0, 1, -69.4267, 0)"
+        }
+      },
+      {
+        "name": "native lighting film is approved B02",
+        "pass": true
+      },
+      {
+        "name": "no horizontal overflow",
+        "pass": true
+      },
+      {
+        "name": "exit responds to gesture without a teleport",
+        "pass": true,
+        "details": {
+          "delta": 120,
+          "before": {
+            "y": 12,
+            "phase": "evidence",
+            "scene": "centered",
+            "transform": "matrix(1, 0, 0, 1, -69.4267, 0)",
+            "openingBottom": 3066,
+            "openingHeight": 3078,
+            "overflow": false,
+            "ink": "1.0000",
+            "Bsource": "/art/runner-scroll/light-60-desktop.mp4"
+          },
+          "after": {
+            "y": 132,
+            "phase": "evidence",
+            "scene": "centered",
+            "transform": "matrix(1, 0, 0, 1, -69.4267, 0)",
+            "openingBottom": 780,
+            "openingHeight": 912,
+            "overflow": false,
+            "ink": "1.0000",
+            "Bsource": "/art/runner-scroll/light-60-desktop.mp4"
+          }
+        }
+      },
+      {
+        "name": "can continue below opening",
+        "pass": true,
+        "details": {
+          "y": 972,
+          "phase": "evidence",
+          "scene": "centered",
+          "transform": "matrix(1, 0, 0, 1, -69.4267, 0)",
+          "openingBottom": -60,
+          "openingHeight": 912,
+          "overflow": false,
+          "ink": "1.0000",
+          "Bsource": "/art/runner-scroll/light-60-desktop.mp4"
+        }
+      },
+      {
+        "name": "no shade before first-reading camera frame",
+        "pass": true
+      },
+      {
+        "name": "system top resets hero",
+        "pass": true,
+        "details": {
+          "y": 0,
+          "phase": "hero",
+          "scene": "centered",
+          "transform": "matrix(1.0112, 0, 0, 1.0112, -75.2378, 9.0926)",
+          "openingBottom": 3078,
+          "openingHeight": 3078,
+          "overflow": false,
+          "ink": "0.0000",
+          "Bsource": "/art/runner-scroll/light-60-desktop.mp4"
+        }
+      }
+    ],
+    "question": {
+      "y": 12,
+      "phase": "question",
+      "scene": "centered",
+      "transform": "matrix(1, 0, 0, 1, -69.4267, 0)",
+      "openingBottom": 3066,
+      "openingHeight": 3078,
+      "overflow": false,
+      "ink": "1.0000",
+      "Bsource": "/art/runner-scroll/light-60-desktop.mp4"
+    },
+    "evidence": {
+      "y": 12,
+      "phase": "evidence",
+      "scene": "centered",
+      "transform": "matrix(1, 0, 0, 1, -69.4267, 0)",
+      "openingBottom": 3066,
+      "openingHeight": 3078,
+      "overflow": false,
+      "ink": "1.0000",
+      "Bsource": "/art/runner-scroll/light-60-desktop.mp4"
+    },
+    "exit": {
+      "y": 972,
+      "phase": "evidence",
+      "scene": "centered",
+      "transform": "matrix(1, 0, 0, 1, -69.4267, 0)",
+      "openingBottom": -60,
+      "openingHeight": 912,
+      "overflow": false,
+      "ink": "1.0000",
+      "Bsource": "/art/runner-scroll/light-60-desktop.mp4"
+    },
+    "top": {
+      "y": 0,
+      "phase": "hero",
+      "scene": "centered",
+      "transform": "matrix(1.0112, 0, 0, 1.0112, -75.2378, 9.0926)",
+      "openingBottom": 3078,
+      "openingHeight": 3078,
+      "overflow": false,
+      "ink": "0.0000",
+      "Bsource": "/art/runner-scroll/light-60-desktop.mp4"
+    },
+    "pass": true
+  }
+]

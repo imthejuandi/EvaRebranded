@@ -1,5 +1,5 @@
 {
-  "status": "REVIEWED_READY_FOR_PUBLICATION",
+  "status": "PUBLISHED_AND_LIVE_VERIFIED_BOTH_MAIN_HOSTS",
   "baseCommit": "e430c8fd29f9c0db82e75331fd566463cc8c2a1b",
   "ownerRequest": "Fix the distorted right arm and keep the animation smooth; preserve the approved centered B02 and all prior corrections.",
   "scope": "Original F260 anatomical arm transported through A261\u2013299; exact native reverse/hold and fallback tail. Full connected arm during early lighting, measured original-B02 exposure, matched A support, lower photographic feather and whole-arm mobile reading occlusion.",
@@ -13,7 +13,14 @@
     "localNormalFlowTotal": 36,
     "localPageErrors": 0,
     "independentWholeSceneReview": "Two bounded V5 visual PASS judgments; native wide transition images plus continuous >10fps browser capture.",
-    "nativeIntegrity": "All300 forward and300 reverse decoded-frame bindings; all300 fallback cells; raw source changes confined to arm."
+    "nativeIntegrity": "All300 forward and300 reverse decoded-frame bindings; all300 fallback cells; raw source changes confined to arm.",
+    "liveVercelENESPhoneDesktopPassed": 36,
+    "liveVercelPageErrors": 0,
+    "livePublicSitePhoneChecksPassed": 9,
+    "livePublicSiteNormalExitSkipReducedMotion": "PASS",
+    "liveAssetHashes": "Repaired native A hold/arm/film and approved B02 bank match reviewed bytes",
+    "ownedBrowsersClosed": true,
+    "ownedQAServersStopped": true
   },
   "protectedFilesByteIdenticalToBase": [
     "app",
@@ -39,8 +46,52 @@
   ],
   "evidenceDirectory": "runner-right-arm-repair-20261205",
   "publication": {
-    "vercel": "pending",
-    "sites": "pending"
+    "uiCommit": "6595566b8e783b3d955580dc871edb90e697c58c",
+    "vercel": {
+      "status": "READY",
+      "deploymentId": "dpl_Ds5m7r1jq4E8NQS9QseTqLxxs4fh",
+      "projectId": "prj_Xc9yLo3ArIN3QQxQwezjj0VNZWLQ",
+      "sourceCommit": "6595566b8e783b3d955580dc871edb90e697c58c",
+      "english": "https://eva-rebranded.vercel.app/en",
+      "spanish": "https://eva-rebranded.vercel.app/es"
+    },
+    "sites": {
+      "status": "succeeded",
+      "deploymentId": "appgdep_6b13f208a8a48191a86969ac8ee84950",
+      "version": 101,
+      "versionId": "appgprj_6ae2409926cc819180f1453af398551d~appgver_0ebf47c83418819197548cbbc8856fac",
+      "sourceCommit": "6595566b8e783b3d955580dc871edb90e697c58c",
+      "publishedUTC": "2026-12-05T11:14:36.081268+00:00",
+      "audience": "public preserved",
+      "english": "https://eva-content-review.jdlagop.chatgpt.site/en",
+      "spanish": "https://eva-content-review.jdlagop.chatgpt.site/es"
+    },
+    "customerDomainCutover": "ON_HOLD",
+    "documentationOnlyFollowup": "Subsequent receipt commit does not change application/media or republish the checked UI."
   },
-  "customerDomainCutover": "ON_HOLD"
+  "customerDomainCutover": "ON_HOLD",
+  "deployedUICommit": "6595566b8e783b3d955580dc871edb90e697c58c",
+  "evidenceHashes": {
+    "LOCAL-FLOW.json": "adba1bd15c70334a019a978745c77f09ba7523ad4c557f48f1d93288f6a29cf6",
+    "SOURCE-REVIEW.json": "334f98fcecfda8d3b6c654f407027459eb9b8e64737a9df766010baf7c35ae47",
+    "PACKAGE.json": "a6ce31442bf7d7c311d2f30850fe536a1985432daa2b1a2ce4767d209a93c1e2",
+    "LIVE-VERCEL-FLOW.json": "adbd314e4e1b726afea32f858dbfc10b7b0713fc9472fa28df896188f33ef730",
+    "PUBLICATION.json": "a01881771136f185c441bbc0af602d9aa3717ff5355e11412128f62e22b3b95b",
+    "V5-INDEPENDENT-VISUAL-REVIEW.json": "69f77e3f7f7271ba0ad3a9844083a95af664890cb44680c75ae4c1ebe48bf12a",
+    "LIVE-VERCEL-VISUAL.json": "0a966a63475c0eb81b0a18bfaaaf866fac600fa1539baeed73569c3aff58eedd",
+    "DELIVERY-MANIFEST.json": "65df71d8d4018ca48e0f87e485b7a5359fe48b9fc3e747977a396033c23b53b9",
+    "V3-REVIEW.json": "060a9ad46b21bf8b531bf31d82fd537ee89e341bf038266afbb734b2c0fab469",
+    "reading-handoff.jpg": "ea9e37e38a2673e9aa99a109a2127729d277d51c94c95cc0196db2309c36a74d",
+    "question-arm.jpg": "64d1e521dd740f5cdcd36c2a118dc8f8fb64bd14adfb241c10083d328fd0d0e0",
+    "SOURCE-MANIFEST.json": "8a2a728892f1d1b6b85738e88062eca1f06a5a7f28cabb965b03f090f9409458",
+    "SOURCE-PIXEL-EVIDENCE.json": "d11c7a8a1d33347b2499ac9603cf5fdc1617abbab3103b29dbdd4e9feac54d24",
+    "V5-RESPONSIVE-REVIEW.md": "2afec17bf8db18b976d25dcc9ee4f96473618012ba31aba701ebe6f0726433db",
+    "INITIAL-FAILURE.json": "e8529aa5c3774943548b214fe9bdafec7d7180424961a38ad8842b0b925c1b2f",
+    "V5-RESPONSIVE-REVIEW.json": "5600611fb8bf63579a4194e2e01ed8360b5614a5460719a3c8ce50170debabde",
+    "V4-REVIEW.json": "686ef5b2e1b6618ea9f62aeedd4db2273f9810310703242f8b90f8073cd251d7",
+    "LIVE-SITE-RECEIPT.json": "f48d7aefebb514e5fe2612e556bf7d09aef08de1bd18cd8f032118c40fc98b71",
+    "live-site-evidence.png": "15b236b6edefe6735329e754ed5cf79cb455e3f8b312be0b4f70bc02d2244638",
+    "live-site-question.png": "811d85399650a98829f1d072035b93d37e8742b212c1db781587b1d14ad434e9",
+    "live-site-next-chapter.png": "0088e95d3a6529246eefc7cbb019bc6dd7321ce7e8a4c94466e1494a724da8a5"
+  }
 }
