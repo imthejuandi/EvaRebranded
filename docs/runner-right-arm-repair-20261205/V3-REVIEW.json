@@ -1,0 +1,34 @@
+{
+  "verdict": "FAILED_PHOTOGRAPHIC_HANDOFF_DO_NOT_PUBLISH",
+  "candidate": "V3 correct B02 exposure + reading ink synchronized to actual incoming words",
+  "reviewedAt": "2026-12-05T10:59:28.896011+00:00",
+  "reason": "Delayed ink exposes the1080px B rectangle over the bright lower held-A photographic support, causing a severe horizontal torso/background seam aroundscreeny407 at589x724. The arm is connected atB27 but whole-scene photography fails.",
+  "actualPhotographicEvidence": [
+    "candidate-seam-v3/589x724-native/critical-B027-actual-near029.jpg",
+    "candidate-seam-v3/589x724-native/critical-B048-actual-near048.jpg",
+    "candidate-seam-v3/589x724-native/critical-B070-actual-near070.jpg",
+    "candidate-seam-v3/589x724-fallback/critical-B027-actual-near028.jpg"
+  ],
+  "correctAuthority": {
+    "B02BankSHA256": "2ed5cc9e178104b79d0a366626fd5955060cb401a969693a5c930356e87e33de",
+    "curveSHA256": "106f4c390a7a42d5eb8269c896a4ab3a4f523d9460c6b4be1741418bcfc8bca0"
+  },
+  "sourceInputsSHA256": {
+    "components/story/RunnerScrollArc.tsx": "8832b9b12f01806d27f1dad14586f49a85a6c0be9755ca20a8c73732f3b2e006",
+    "components/story/runner-backlight.ts": "230ad0e70e4700e6d8291dda6c70013d5607f88bc42c70b97f8fe90e930bbc6d",
+    "components/story/runner-arm-handoff.json": "e0f3db1433aed64052da333d2631778f0f0adb76fab977b8fa079c332deb04d4",
+    "components/story/runner-camera.ts": "628deeac80001985e05f547eb2aecd09dd4e89652eb3571daa1debbff8510739",
+    "components/story/runner-scroll-arc.css": "f8610151e1d9e15276d80b70533fb5f12f7f6a7b51e561c8a7a87eebd94881de",
+    "components/story/ReportUnderstanding.tsx": "7eddda986e23aa7476d71632628aac92bca1ad2a82f00976e37fc0e4f168cc32",
+    "components/story/report-understanding.css": "49de26d09718ec48d4c1b7aa9c8397d162e2444b25b3650def5df9fdc48c382f",
+    "public/art/runner-scroll/final-20261204/arm-light-handoff.png": "53e26b3e781ffab9edf13fd2d1484c1f3276085b414c52a4463c67f6e20ec776"
+  },
+  "boundedRetainedResults": {
+    "nativeAndFallbackReachQBE": true,
+    "QandECameraUnchanged": true,
+    "staticReduced393AndDesktopDecodedAndVisuallyPass": true,
+    "sourceANativeArmContourPass": true
+  },
+  "allOwnedBrowsersClosed": true,
+  "earlierV2PassRetracted": true
+}

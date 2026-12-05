@@ -103,7 +103,7 @@ export function createRunnerFocusFrames(canvas: HTMLCanvasElement, format: 'mobi
     const sourceHeight=compact?supportLayout.originalHeight/ratio:HEIGHT;
     const cells: Cells = {frames: [], offsets: [], ready: false, failed: false, disposed: false, compact, offsetX:compact?supportLayout.sourceLeft/ratio:0};
     const source = extended
-      ? supportLayout.assetBase + 'focus-complete-desktop/' + path + '.webp'
+      ? supportLayout.assetBase + 'focus-complete-desktop/' + path + '.webp?v=' + supportLayout.assetVersion
       : '/art/runner-scroll/focus-reframed-' + format + '/' + path + '.webp';
     const bounds=extended&&!compact&&supportBounds.version===1&&supportBounds.columns===COLUMNS&&sourceWidth===supportBounds.cellWidth&&sourceHeight===supportBounds.cellHeight
       ? (supportBounds.sheets as Record<string,number[][]>)[path]:undefined;

@@ -1,0 +1,257 @@
+{
+  "verdict": "PASS_WITHIN_EXPLICIT_V5_REVIEW_SCOPE",
+  "reviewedAt": "2026-12-05T11:12:19.328787+00:00",
+  "origin": "http://127.0.0.1:4333",
+  "photographicFinding": "Actual wide native and forced-A-fallback full-frame B27/B48/B60/B68/B80 plus intervening screencast frames preserve the connected early arm; whole arm recedes with incoming reading words; no independent bright hand island, hard amputation or torso rectangle observed.",
+  "nativeCriticalEvidence": "candidate-seam-v5/589x724-native/critical-frames.json",
+  "fallbackCriticalEvidence": "candidate-seam-v5-cast-only/589x724-fallback/critical-frames.json",
+  "fallbackCoverageNote": "Initial fallback capture had aB68 gap; final cast-only rerun provides actualB60 andB68 full viewport images and is the fallback visual authority. Initial run retained.",
+  "screencastReportsSHA256": {
+    "native": "5d72b3b9012996a6672aed0435bf434aa3ff02516dfaedc7d05787cbb3a2b8f6",
+    "fallback-final": "068e5144e76fd115a866d559f2b01d7f2b6e5d25375fe7f384b7c4c7873cbbea"
+  },
+  "independentNativeReviewer": "../backlight-handoff/V5-SOURCE-GEOMETRY-REVIEW.json",
+  "resetChecks": [
+    {
+      "name": "393x724-native",
+      "pass": true,
+      "checks": [
+        {
+          "name": "correct native/fallback A source",
+          "pass": true,
+          "data": "video"
+        },
+        {
+          "name": "Q E same camera",
+          "pass": true
+        },
+        {
+          "name": "reverse Q clears support filter",
+          "pass": true,
+          "data": {
+            "y": 12,
+            "phase": "question",
+            "source": "video",
+            "backlightActive": null,
+            "supportGain": "",
+            "filters": [
+              "none",
+              "none",
+              "none",
+              "none",
+              "none",
+              "none"
+            ],
+            "armVisibility": "1.0000",
+            "armDisplay": "none",
+            "camera": "matrix(0.720994, 0, 0, 0.720994, -59.6667, -18.1667)",
+            "B": {
+              "backlightArmExposure": "1.000000",
+              "backlightFrame": "0",
+              "backlightSource": "video",
+              "backlightDirection": "reverse"
+            }
+          }
+        },
+        {
+          "name": "reverse Q restores same camera",
+          "pass": true
+        },
+        {
+          "name": "top resets immediately and clears support filter",
+          "pass": true,
+          "data": {
+            "y": 0,
+            "phase": "hero",
+            "source": "video",
+            "backlightActive": null,
+            "supportGain": "",
+            "filters": [
+              "none",
+              "none",
+              "none",
+              "none",
+              "none",
+              "none"
+            ],
+            "armVisibility": "1.0000",
+            "armDisplay": "none",
+            "camera": "matrix(0.808363, 0, 0, 0.808363, -314.902, 78.4452)",
+            "B": {
+              "backlightArmExposure": "0.075893",
+              "backlightFrame": "147",
+              "backlightSource": "video",
+              "backlightDirection": "forward"
+            }
+          }
+        },
+        {
+          "name": "replay Q source camera and exposure restored",
+          "pass": true,
+          "data": {
+            "y": 12,
+            "phase": "question",
+            "source": "video",
+            "backlightActive": null,
+            "supportGain": "",
+            "filters": [
+              "none",
+              "none",
+              "none",
+              "none",
+              "none",
+              "none"
+            ],
+            "armVisibility": "1.0000",
+            "armDisplay": "none",
+            "camera": "matrix(0.720994, 0, 0, 0.720994, -59.6667, -18.1667)",
+            "B": {
+              "backlightArmExposure": "0.075893",
+              "backlightFrame": "147",
+              "backlightSource": "video",
+              "backlightDirection": "forward"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "589x724-fallback",
+      "pass": true,
+      "checks": [
+        {
+          "name": "correct native/fallback A source",
+          "pass": true,
+          "data": "frames"
+        },
+        {
+          "name": "Q E same camera",
+          "pass": true
+        },
+        {
+          "name": "reverse Q clears support filter",
+          "pass": true,
+          "data": {
+            "y": 12,
+            "phase": "question",
+            "source": "frames",
+            "backlightActive": null,
+            "supportGain": "",
+            "filters": [
+              "none",
+              "none",
+              "none",
+              "none",
+              "none",
+              "none"
+            ],
+            "armVisibility": "1.0000",
+            "armDisplay": "none",
+            "camera": "matrix(0.562261, 0, 0, 0.562261, 94.7308, -0.0769)",
+            "B": {
+              "backlightArmExposure": "1.000000",
+              "backlightFrame": "0",
+              "backlightSource": "video",
+              "backlightDirection": "reverse"
+            }
+          }
+        },
+        {
+          "name": "reverse Q restores same camera",
+          "pass": true
+        },
+        {
+          "name": "top resets immediately and clears support filter",
+          "pass": true,
+          "data": {
+            "y": 0,
+            "phase": "hero",
+            "source": "frames",
+            "backlightActive": null,
+            "supportGain": "",
+            "filters": [
+              "none",
+              "none",
+              "none",
+              "none",
+              "none",
+              "none"
+            ],
+            "armVisibility": "1.0000",
+            "armDisplay": "none",
+            "camera": "matrix(0.711017, 0, 0, 0.711017, -155.317, 112.598)",
+            "B": {
+              "backlightArmExposure": "0.075893",
+              "backlightFrame": "147",
+              "backlightSource": "video",
+              "backlightDirection": "forward"
+            }
+          }
+        },
+        {
+          "name": "replay Q source camera and exposure restored",
+          "pass": true,
+          "data": {
+            "y": 12,
+            "phase": "question",
+            "source": "frames",
+            "backlightActive": null,
+            "supportGain": "",
+            "filters": [
+              "none",
+              "none",
+              "none",
+              "none",
+              "none",
+              "none"
+            ],
+            "armVisibility": "1.0000",
+            "armDisplay": "none",
+            "camera": "matrix(0.562261, 0, 0, 0.562261, 94.7308, -0.0769)",
+            "B": {
+              "backlightArmExposure": "0.075893",
+              "backlightFrame": "147",
+              "backlightSource": "video",
+              "backlightDirection": "forward"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "resetPixelComparison": "candidate-reset-v5/portrait-reset-pixel-comparison.json",
+  "staticChecks": [
+    {
+      "name": "393x724-reduced",
+      "pass": true
+    },
+    {
+      "name": "1440x900-reduced",
+      "pass": true
+    }
+  ],
+  "sourceInputsSHA256": {
+    "components/story/RunnerScrollArc.tsx": "dada25e325d7ebc321c8d619b4007d89fc4e2a19b492349be08f5e35110ba5a0",
+    "components/story/runner-backlight.ts": "7a3ae3fc8e1adf44a7a1a2902071f978aceb938c34c91974edc64f8202073c17",
+    "components/story/runner-arm-handoff.json": "e0f3db1433aed64052da333d2631778f0f0adb76fab977b8fa079c332deb04d4",
+    "components/story/runner-camera.ts": "628deeac80001985e05f547eb2aecd09dd4e89652eb3571daa1debbff8510739",
+    "components/story/runner-scroll-arc.css": "81ab64540c9689b11c7ab0a442a6188492fc08840e7bff65d2d65999b2c54e77",
+    "components/story/ReportUnderstanding.tsx": "6448bd750f86476f2dcd0d9718d31ff445ad972950102cf190a64f5b8a9a2589",
+    "components/story/report-understanding.css": "2bc26d5289d4af14df4fd8e1916efdda71d95a56900ad276f621d1d32c1f930d",
+    "components/story/runner-support-layout.json": "6a772de7c1675362797c4df16e7e5a0e59f2cb8ce23c77cac57d4eb8aece354b",
+    "public/art/runner-scroll/final-20261204/arm-light-handoff.png": "53e26b3e781ffab9edf13fd2d1484c1f3276085b414c52a4463c67f6e20ec776"
+  },
+  "exactE430BaselinePreservation": {
+    "components/story/ReportUnderstanding.tsx": true,
+    "components/story/report-understanding.css": true,
+    "components/story/runner-camera.ts": true
+  },
+  "B02BankSHA256": "2ed5cc9e178104b79d0a366626fd5955060cb401a969693a5c930356e87e33de",
+  "historyRetained": "V1FAILED; V2 broadPASS retracted; V3FAILED; V4NOTPASSED. Their reports and actual frames remain unchanged. V5 is a focused continuation after those failures, not a claim that the earlier loop cap did not occur.",
+  "bounds": [
+    "Chromium viewport emulation; physical iPhone/Safari timing not certified.",
+    "Native wide photographic judgment589x724; focused reset393x724native and589x724fallback; static393x724/1440x900.",
+    "Root owns broader36-flow bilingual release matrix and publication receipts."
+  ],
+  "allOwnedBrowsersClosed": true
+}

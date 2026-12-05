@@ -1,0 +1,546 @@
+{
+  "status": "LOCAL_NATIVE_DELIVERY_AND_OFFLINE_VERIFICATION_COMPLETE; independent actual app optical/cadence acceptance remains separate",
+  "scope": "Delivery assets only; source masters supplied by source agent; camera, clock, B media and app/public files not edited by this adapter",
+  "createdUTC": "2026-12-05T10:42:33.971788+00:00",
+  "sourceFreeze": {
+    "file": "/workspace/eva-runner-final/QA/right-arm-20261205/source-repair/ENCODING-RELEASE-MANIFEST.json",
+    "sha256": "8a2a728892f1d1b6b85738e88062eca1f06a5a7f28cabb965b03f090f9409458",
+    "allFrozenFileHashesVerified": 300,
+    "schema": "runner-a-master-freeze-v1"
+  },
+  "nativeGeometry": [
+    2880,
+    3072
+  ],
+  "originalPhotoRect": [
+    960,
+    0,
+    1920,
+    1080
+  ],
+  "fps": 60,
+  "frameCount": 300,
+  "encodingRecipe": "Existing A-surfaces/build-native.py: CRF13, GOP24, bf0, refs1, encoder-only RGB+1 then explicit PC-to-TV BT709; two encode threads",
+  "fieldNativeChrome": [
+    9,
+    14,
+    15
+  ],
+  "canonicalCache": "/workspace/eva-runner-final/QA/right-arm-20261205/native-cache",
+  "canonicalBrowser": "156.0.8078.79",
+  "all300PTSVerifiedPerMovie": true,
+  "all300CanonicalChromeFrameIndicesAndFieldsVerified": true,
+  "fullNativeForwardAndReverse": [
+    {
+      "direction": "forward",
+      "manifest": "/workspace/eva-runner-final/QA/right-arm-20261205/native-cache/full-forward/full-native-verification.json",
+      "sha256": "6eb3c294e6769abfde4fab083005a62bef8f840492260d6d14502353328cd114",
+      "frameCount": 300,
+      "movieSHA256": "8a7728e92a4848d51f35b25c4e3f079555c5c443e21ffe64390e53caed95e605",
+      "uniqueFields": [
+        [
+          9,
+          14,
+          15
+        ]
+      ]
+    },
+    {
+      "direction": "reverse",
+      "manifest": "/workspace/eva-runner-final/QA/right-arm-20261205/native-cache/full-reverse/full-native-verification.json",
+      "sha256": "4e23da038fcc63e939e9b937c0070dc19a321066c28b33619e647fcca0d4d6bf",
+      "frameCount": 300,
+      "movieSHA256": "1a88f4d5abcba1e14da1ac4678a81c80a146a0e8f648b51b8112aa6ecbbabcdb",
+      "uniqueFields": [
+        [
+          9,
+          14,
+          15
+        ]
+      ]
+    }
+  ],
+  "all600FullNativePNGAndRGBHashesRecorded": true,
+  "actualNativeRGBChangedOriginalSourceFramesVsV5": {
+    "forward": [
+      240,
+      241,
+      242,
+      243,
+      244,
+      245,
+      246,
+      247,
+      248,
+      249,
+      250,
+      251,
+      252,
+      253,
+      254,
+      255,
+      256,
+      257,
+      258,
+      259,
+      260,
+      261,
+      262,
+      263,
+      264,
+      265,
+      266,
+      267,
+      268,
+      269,
+      270,
+      271,
+      272,
+      273,
+      274,
+      275,
+      276,
+      277,
+      278,
+      279,
+      280,
+      281,
+      282,
+      283,
+      284,
+      285,
+      286,
+      287,
+      288,
+      289,
+      290,
+      291,
+      292,
+      293,
+      294,
+      295,
+      296,
+      297,
+      298,
+      299
+    ],
+    "reverse": [
+      252,
+      253,
+      254,
+      255,
+      256,
+      257,
+      258,
+      259,
+      260,
+      261,
+      262,
+      263,
+      264,
+      265,
+      266,
+      267,
+      268,
+      269,
+      270,
+      271,
+      272,
+      273,
+      274,
+      275,
+      276,
+      277,
+      278,
+      279,
+      280,
+      281,
+      282,
+      283,
+      284,
+      285,
+      286,
+      287,
+      288,
+      289,
+      290,
+      291,
+      292,
+      293,
+      294,
+      295,
+      296,
+      297,
+      298,
+      299
+    ]
+  },
+  "forwardF299RGBExactCanonicalHold": true,
+  "all300FallbackCellsVerified": true,
+  "flatFieldMismatches": 0,
+  "gatesByteIdenticalToV5": true,
+  "reusedBanks": [
+    "focus-complete-desktop/00.webp",
+    "focus-complete-desktop/01.webp",
+    "focus-complete-desktop/02.webp",
+    "focus-complete-desktop/03.webp",
+    "focus-complete-desktop/04.webp",
+    "focus-complete-desktop/05.webp",
+    "focus-complete-desktop/06.webp",
+    "focus-complete-desktop/07.webp"
+  ],
+  "rebuiltBanks": [
+    "focus-complete-desktop/08.webp",
+    "focus-complete-desktop/09.webp"
+  ],
+  "assets": [
+    {
+      "file": "approach-complete-60-desktop.mp4",
+      "localPath": "/workspace/eva-runner-final/QA/right-arm-20261205/delivery/approach-complete-60-desktop.mp4",
+      "bytes": 8284658,
+      "sha256": "8a7728e92a4848d51f35b25c4e3f079555c5c443e21ffe64390e53caed95e605",
+      "previousSHA256": "d0e40003ef68042aabb63f31379e68e52443888cbfbcf7fb5822bc8aeb1780ea",
+      "changed": true
+    },
+    {
+      "file": "approach-complete-reverse-60-desktop.mp4",
+      "localPath": "/workspace/eva-runner-final/QA/right-arm-20261205/delivery/approach-complete-reverse-60-desktop.mp4",
+      "bytes": 9071935,
+      "sha256": "1a88f4d5abcba1e14da1ac4678a81c80a146a0e8f648b51b8112aa6ecbbabcdb",
+      "previousSHA256": "6d05bcddecb2f849165091d74b31f302e65cd2bd3b040ad97e01699e9be1cc65",
+      "changed": true
+    },
+    {
+      "file": "approach-complete-hold-60-desktop.png",
+      "localPath": "/workspace/eva-runner-final/QA/right-arm-20261205/delivery/approach-complete-hold-60-desktop.png",
+      "bytes": 2553012,
+      "sha256": "910d39d60496e6b5cfed20b5f0be934469551b784fcba3ed7db8671f3c32dd7b",
+      "rasterDimensions": [
+        2880,
+        3072
+      ],
+      "previousSHA256": "d216e125580874a23399710f7131807945fdd9d85e798655e5d50cc7902a25a0",
+      "changed": true
+    },
+    {
+      "file": "reading-boundary.png",
+      "localPath": "/workspace/eva-runner-final/QA/right-arm-20261205/delivery/reading-boundary.png",
+      "bytes": 46899,
+      "sha256": "17bda81a8bbcfdc09f1fc8ab8dc5e521c25add3963499e8034a6e6bc1f657fba",
+      "rasterDimensions": [
+        2880,
+        3072
+      ],
+      "previousSHA256": "17bda81a8bbcfdc09f1fc8ab8dc5e521c25add3963499e8034a6e6bc1f657fba",
+      "changed": false
+    },
+    {
+      "file": "focus-complete-desktop/00.webp",
+      "localPath": "/workspace/eva-runner-final/QA/right-arm-20261205/delivery/focus-complete-desktop/00.webp",
+      "bytes": 200294,
+      "sha256": "1938a36432d416477da861395218e52440c27755f3d336cd42b4b3246a55ae5b",
+      "rasterDimensions": [
+        5760,
+        5120
+      ],
+      "previousSHA256": "1938a36432d416477da861395218e52440c27755f3d336cd42b4b3246a55ae5b",
+      "changed": false
+    },
+    {
+      "file": "focus-complete-desktop/01.webp",
+      "localPath": "/workspace/eva-runner-final/QA/right-arm-20261205/delivery/focus-complete-desktop/01.webp",
+      "bytes": 347006,
+      "sha256": "707472ee16925eb5e70b786207320578eb3df805a4d113d8c9af91d873394257",
+      "rasterDimensions": [
+        5760,
+        5120
+      ],
+      "previousSHA256": "707472ee16925eb5e70b786207320578eb3df805a4d113d8c9af91d873394257",
+      "changed": false
+    },
+    {
+      "file": "focus-complete-desktop/02.webp",
+      "localPath": "/workspace/eva-runner-final/QA/right-arm-20261205/delivery/focus-complete-desktop/02.webp",
+      "bytes": 477244,
+      "sha256": "f58bb8690d5d64028aeaf9171b8dd3b39a2af26bfdfe0544f18dfc2fcfc3bbba",
+      "rasterDimensions": [
+        5760,
+        5120
+      ],
+      "previousSHA256": "f58bb8690d5d64028aeaf9171b8dd3b39a2af26bfdfe0544f18dfc2fcfc3bbba",
+      "changed": false
+    },
+    {
+      "file": "focus-complete-desktop/03.webp",
+      "localPath": "/workspace/eva-runner-final/QA/right-arm-20261205/delivery/focus-complete-desktop/03.webp",
+      "bytes": 583480,
+      "sha256": "920999793d2e94b0edaabeb89e5e1031a02e2e8b6095a03dd296fffd45b122c5",
+      "rasterDimensions": [
+        5760,
+        5120
+      ],
+      "previousSHA256": "920999793d2e94b0edaabeb89e5e1031a02e2e8b6095a03dd296fffd45b122c5",
+      "changed": false
+    },
+    {
+      "file": "focus-complete-desktop/04.webp",
+      "localPath": "/workspace/eva-runner-final/QA/right-arm-20261205/delivery/focus-complete-desktop/04.webp",
+      "bytes": 810672,
+      "sha256": "cda125ac5520e4eccba3d2651e29f4b2f6d6af8c6ba6d32ac9734bbea253057a",
+      "rasterDimensions": [
+        5760,
+        5120
+      ],
+      "previousSHA256": "cda125ac5520e4eccba3d2651e29f4b2f6d6af8c6ba6d32ac9734bbea253057a",
+      "changed": false
+    },
+    {
+      "file": "focus-complete-desktop/05.webp",
+      "localPath": "/workspace/eva-runner-final/QA/right-arm-20261205/delivery/focus-complete-desktop/05.webp",
+      "bytes": 847154,
+      "sha256": "0778158dd56359f954154522f492bdb76c50679757737b7297fc25128e9141bc",
+      "rasterDimensions": [
+        5760,
+        5120
+      ],
+      "previousSHA256": "0778158dd56359f954154522f492bdb76c50679757737b7297fc25128e9141bc",
+      "changed": false
+    },
+    {
+      "file": "focus-complete-desktop/06.webp",
+      "localPath": "/workspace/eva-runner-final/QA/right-arm-20261205/delivery/focus-complete-desktop/06.webp",
+      "bytes": 1034140,
+      "sha256": "3068a764013273759e0294d060e66acf70690c2a286d002bdb07d8651a7507a2",
+      "rasterDimensions": [
+        5760,
+        5120
+      ],
+      "previousSHA256": "3068a764013273759e0294d060e66acf70690c2a286d002bdb07d8651a7507a2",
+      "changed": false
+    },
+    {
+      "file": "focus-complete-desktop/07.webp",
+      "localPath": "/workspace/eva-runner-final/QA/right-arm-20261205/delivery/focus-complete-desktop/07.webp",
+      "bytes": 1200086,
+      "sha256": "2f1873e0fa492507e65d848a64796bf8288d277f9b5a75149c0f765b876e6214",
+      "rasterDimensions": [
+        5760,
+        5120
+      ],
+      "previousSHA256": "2f1873e0fa492507e65d848a64796bf8288d277f9b5a75149c0f765b876e6214",
+      "changed": false
+    },
+    {
+      "file": "focus-complete-desktop/08.webp",
+      "localPath": "/workspace/eva-runner-final/QA/right-arm-20261205/delivery/focus-complete-desktop/08.webp",
+      "bytes": 1206644,
+      "sha256": "05a7b89ff6831fc121f500e03d161a1127bfcc05f592068c20e018645807bb31",
+      "rasterDimensions": [
+        5760,
+        5120
+      ],
+      "previousSHA256": "e85b4e8c6b0ae2c9ff43cc309afaa7c8778ca76e4f426dbd927ed16e638ec22b",
+      "changed": true
+    },
+    {
+      "file": "focus-complete-desktop/09.webp",
+      "localPath": "/workspace/eva-runner-final/QA/right-arm-20261205/delivery/focus-complete-desktop/09.webp",
+      "bytes": 1162494,
+      "sha256": "e7344de6f9b521a019ae89f69c54688375ae4ecfb4ea5d9a2844ec1e92fe8303",
+      "rasterDimensions": [
+        5760,
+        5120
+      ],
+      "previousSHA256": "d6e4e438ac07dbd87a55fda564895bc4dcd9a8d91b3bdbe8186d12386bc2f361",
+      "changed": true
+    },
+    {
+      "file": "focus-complete-desktop/native-preroll.webp",
+      "localPath": "/workspace/eva-runner-final/QA/right-arm-20261205/delivery/focus-complete-desktop/native-preroll.webp",
+      "bytes": 182022,
+      "sha256": "b34df96f9ead91ae77ed205d6b5376415a92d9794679db74dca48cb513ab969f",
+      "rasterDimensions": [
+        3840,
+        2160
+      ],
+      "previousSHA256": "b34df96f9ead91ae77ed205d6b5376415a92d9794679db74dca48cb513ab969f",
+      "changed": false
+    },
+    {
+      "file": "focus-complete-desktop/native-release.webp",
+      "localPath": "/workspace/eva-runner-final/QA/right-arm-20261205/delivery/focus-complete-desktop/native-release.webp",
+      "bytes": 729672,
+      "sha256": "b498a54cbe80131e2addc296bcb903519de2f326b9de47b7d2caa3254f8c6c9a",
+      "rasterDimensions": [
+        3840,
+        1800
+      ],
+      "previousSHA256": "b498a54cbe80131e2addc296bcb903519de2f326b9de47b7d2caa3254f8c6c9a",
+      "changed": false
+    }
+  ],
+  "assetCount": 16,
+  "totalRuntimeBytes": 28737412,
+  "changedRuntimeFiles": [
+    "approach-complete-60-desktop.mp4",
+    "approach-complete-reverse-60-desktop.mp4",
+    "approach-complete-hold-60-desktop.png",
+    "focus-complete-desktop/08.webp",
+    "focus-complete-desktop/09.webp"
+  ],
+  "supportBounds": {
+    "candidate": "/workspace/eva-runner-final/QA/right-arm-20261205/delivery/support-bounds/runner-support-bounds.json",
+    "sha256": "ce450d456c8ec1c948e38e084a3fb00792c4ac4fae496aa709e45859090da371",
+    "changedFrames": [
+      241,
+      244,
+      245,
+      254,
+      255,
+      256,
+      257,
+      261,
+      262,
+      263,
+      288,
+      289,
+      290,
+      291,
+      292,
+      293,
+      294,
+      295,
+      296,
+      297,
+      298,
+      299
+    ],
+    "componentDataChanged": true
+  },
+  "maxMeanFallbackPhotoRGBError": 2.1179093925055748,
+  "maxP99FallbackPhotoRGBError": 9.0,
+  "armOverlayCandidate": {
+    "scope": "Static arm overlay candidate from actual forward Chrome-native F299, projected to unchanged original 1920x1080 photograph plane; B media not edited",
+    "rgbAuthority": "/workspace/eva-runner-final/QA/right-arm-20261205/native-cache/approach-complete-hold-60-desktop.png",
+    "rgbAuthoritySHA256": "910d39d60496e6b5cfed20b5f0be934469551b784fcba3ed7db8671f3c32dd7b",
+    "alphaAuthority": "/workspace/eva-runner-final/QA/right-arm-20261205/source-repair/masks/F299-alpha.png",
+    "alphaAuthoritySHA256": "4d030c29907d583ece9283e137d1650be94fcc5301d9f1d4f16b97445b78ebd9",
+    "crop": [
+      960,
+      0,
+      1920,
+      1080
+    ],
+    "file": "/workspace/eva-runner-final/QA/right-arm-20261205/delivery/proof/A299-to-B0-Chrome-native-1920x1080-arm-rgba.png",
+    "sha256": "5c95d3f8d1e43c9a5ea352ebfdbf47fa9223f6ded5c9387c175b3f10d2a43521",
+    "dimensions": [
+      1920,
+      1080
+    ],
+    "alphaBounds": [
+      700,
+      768,
+      1437,
+      1080
+    ],
+    "croppedFile": "/workspace/eva-runner-final/QA/right-arm-20261205/delivery/proof/A299-to-B0-Chrome-native-arm-cropped-rgba.png",
+    "croppedSHA256": "ce8f89c0e64b6ad1d0d4ff59840115d10054720ce89d60688299caf08183166f",
+    "croppedOriginalPlaneRect": [
+      700,
+      768,
+      737,
+      312
+    ],
+    "publication": false,
+    "foregroundTightVariant": {
+      "alphaAuthority": "/workspace/eva-runner-final/QA/right-arm-20261205/source-repair/masks/A299-to-B0-foreground-tight-1920x1080-alpha.png",
+      "alphaAuthoritySHA256": "b3f232de4c8acf7907ac488b162b87d0f4b7ebf3affbedd1e30c157fd0708dfa",
+      "file": "/workspace/eva-runner-final/QA/right-arm-20261205/delivery/proof/A299-to-B0-Chrome-native-arm-tight-cropped-rgba.png",
+      "sha256": "22fa805ce345f82b845b0d17b808540f1136e56a7b7891f17c6cdf574a993ed2",
+      "originalPlaneRect": [
+        700,
+        773,
+        650,
+        307
+      ]
+    }
+  },
+  "proofSheet": "/workspace/eva-runner-final/QA/right-arm-20261205/delivery/proof/native-arm-before-after-6frames.png",
+  "receipts": [
+    {
+      "path": "/workspace/eva-runner-final/QA/right-arm-20261205/delivery/native-manifest.json",
+      "sha256": "c645b14644c9bad3f9473f6ab30f095c2c4e5078bfc7a1dc4fbb8438badd1a31"
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/right-arm-20261205/delivery/atlas-manifest.json",
+      "sha256": "89348d271ae5b1bdca2a28b864e5553d0e210453ff8d5e9e574272eabe81a894"
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/right-arm-20261205/delivery/surface-verification.json",
+      "sha256": "b23731290b0769314e600553aad335fe254de01167333042e9d21e1721fd0786"
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/right-arm-20261205/native-cache/capture.json",
+      "sha256": "9be01d0f098f4a3bf9da14964f9f0d4af0d556a526cca212b693dfada5118b45"
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/right-arm-20261205/delivery/support-bounds/ROI-BOUNDS-VERIFICATION-final-v5.json",
+      "sha256": "3007a33f87233052186fbbc3e3021f2e7341197c21fcfa1f885fc3f14d81a005"
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/right-arm-20261205/delivery/support-bounds/runner-support-bounds.json",
+      "sha256": "ce450d456c8ec1c948e38e084a3fb00792c4ac4fae496aa709e45859090da371"
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/right-arm-20261205/delivery/proof/native-arm-overlay.json",
+      "sha256": "7067e6c5eefa3f0693f202bb359d6a2b57ef22aae5f3fd952af9c190441c4a39"
+    }
+  ],
+  "tooling": [
+    {
+      "path": "/workspace/eva-runner-final/A-surfaces/build-native.py",
+      "sha256": "ff38a9ce17e96f9b89388ef1c6f94536513050f51156fb825adf5cd69ab2dd2d"
+    },
+    {
+      "path": "/workspace/eva-runner-final/A-surfaces/capture-native-canonical-v4.cjs",
+      "sha256": "1c0f4b7a18fa48106e582af97b670e520d785eeca0c1f36366595a1191f71ce5"
+    },
+    {
+      "path": "/workspace/eva-runner-final/A-surfaces/capture-native.cjs",
+      "sha256": "71663a69598f5c5589c06fc64b56e6abadecb076aa4d78be6d52c0fc264b35fd"
+    },
+    {
+      "path": "/workspace/eva-runner-final/A-surfaces/hash-full-native-cache.py",
+      "sha256": "92f5b14cee57c5ab4240d23b0ffd2701781c116c8474acb715c59097d6c5b8af"
+    },
+    {
+      "path": "/workspace/eva-runner-final/A-surfaces/build-atlases-v5.py",
+      "sha256": "bf6d6233be4283a896ffde0642d9c296183de396b96bed906b773bd60733f724"
+    },
+    {
+      "path": "/workspace/eva-runner-final/A-surfaces/verify-surfaces.py",
+      "sha256": "c280028d5ee68e9130efec6b2d3947642d2c361127a8651548226d106fca0b45"
+    },
+    {
+      "path": "/workspace/eva-runner-final/A-surfaces/build-support-bounds-v5.py",
+      "sha256": "e17425a2c9a622af6fc05a84598ffe88cba55fa733b4ea1e5f02c85a62630312"
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/right-arm-20261205/delivery/tools/rebuild-local-atlases.py",
+      "sha256": "014a067b0b03906195dc29a871d9ac1ca8e3ec2fe096028bd1126d1f72ac6dfc"
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/right-arm-20261205/delivery/tools/make-native-entry-overlay.py",
+      "sha256": "472459134c8679ce3c161ffcece4587aef6eedbf5b7588ecc28958d399008a7a"
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/right-arm-20261205/delivery/tools/seal-local-delivery.py",
+      "sha256": "2bcc0735aac61b127894b34f69c53b697c872f53d890e7ffa2fc25c2df8547cd"
+    }
+  ],
+  "verificationLimit": "Paused native source/frame readback and offline raster checks; no timing, universal100 score or full app playback acceptance claim",
+  "allOwnCodecCaptureWorkersStopped": true,
+  "appOrPublicChangedByThisAgent": false,
+  "publicationApproved": false,
+  "published": false
+}

@@ -1,0 +1,117 @@
+{
+  "status": "PASS_BOUNDED_V5_ACTUAL_WHOLE_FRAME_589x724_NATIVE_CRITICAL_TRANSITION",
+  "createdUTC": "2026-12-05T11:10:33.679236+00:00",
+  "scope": "Independent direct full-size inspection of actual responsive agent V5 viewport captures nearB28/B47/B61/B67/B79 and surrounding transition samples associated withB55/B59/B65/B71. Read-only source/bank/geometry checks. This is not an all148frame, allviewport or FPS pass.",
+  "viewport": [
+    589,
+    724
+  ],
+  "route": "native B, stable question reading before lighting",
+  "criticalFullFrameImages": [
+    {
+      "path": "/workspace/eva-runner-final/QA/right-arm-20261205/responsive/candidate-seam-v5/589x724-native/critical-B027-actual-near028.jpg",
+      "sha256": "64d1e521dd740f5cdcd36c2a118dc8f8fb64bd14adfb241c10083d328fd0d0e0"
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/right-arm-20261205/responsive/candidate-seam-v5/589x724-native/critical-B048-actual-near047.jpg",
+      "sha256": "46c21242f2b1b6593f2f8f94d29b2d51810f9101200f884092f6c88e9d6a39bc"
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/right-arm-20261205/responsive/candidate-seam-v5/589x724-native/critical-B060-actual-near061.jpg",
+      "sha256": "0b8f6339d387a40ebeb26dd72e991ea924a2a5617c074575f138b6048c9d062d"
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/right-arm-20261205/responsive/candidate-seam-v5/589x724-native/critical-B068-actual-near067.jpg",
+      "sha256": "ea9e37e38a2673e9aa99a109a2127729d277d51c94c95cc0196db2309c36a74d"
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/right-arm-20261205/responsive/candidate-seam-v5/589x724-native/critical-B080-actual-near079.jpg",
+      "sha256": "9b40f568bef6cae4b5aaa8e445af16aab917025f6fadec8affafb794bc96c9ce"
+    }
+  ],
+  "additionalTransitionImages": [
+    {
+      "path": "/workspace/eva-runner-final/QA/right-arm-20261205/responsive/candidate-seam-v5/589x724-native/cast-018.jpg",
+      "sha256": "29c2c91dff6bf17d61abfc41547f3bfbe138f8d6b2769893ad167f179215727c"
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/right-arm-20261205/responsive/candidate-seam-v5/589x724-native/cast-019.jpg",
+      "sha256": "375b059c425c564c2a7438008f8420d65ed18828f3b0b57d21693c1de69e72a1"
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/right-arm-20261205/responsive/candidate-seam-v5/589x724-native/cast-021.jpg",
+      "sha256": "0b8f6339d387a40ebeb26dd72e991ea924a2a5617c074575f138b6048c9d062d"
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/right-arm-20261205/responsive/candidate-seam-v5/589x724-native/cast-023.jpg",
+      "sha256": "ea9e37e38a2673e9aa99a109a2127729d277d51c94c95cc0196db2309c36a74d"
+    }
+  ],
+  "actualVisualJudgment": {
+    "earlyNearB28B47": "Complete arm remains visually connected and photographed; no V3 rectangular torso exposure join.",
+    "nearB61": "Fist/forearm darken while their connection remains visible. No hard cut, deformation or second arm contour observed.",
+    "nearB65Through71": "The added foreground withdraws with incoming reading. The upper fist becomes indistinct in the field before the connector is hidden, avoiding the distinct isolated dark fragment seen inV4. No sharp anatomical amputation observed in the inspected sequence.",
+    "nearB79": "No visible isolated fist remains above the evidence reading.",
+    "readingOwnedOcclusion": "The mobile added-arm layer intentionally recedes with reading; this is not a claim that the source photograph or native B lighting alone causes the withdrawal.",
+    "decision": "PASS within these inspected actual full-frame transition samples."
+  },
+  "sourceBinding": {
+    "runtimeBankSHA256": "2ed5cc9e178104b79d0a366626fd5955060cb401a969693a5c930356e87e33de",
+    "curveAuthoritySHA256": "2ed5cc9e178104b79d0a366626fd5955060cb401a969693a5c930356e87e33de",
+    "curveFileSHA256": "106f4c390a7a42d5eb8269c896a4ab3a4f523d9460c6b4be1741418bcfc8bca0",
+    "all148InstalledGainsMatchWithin5e9": true,
+    "finalGain": 0.07589307,
+    "fullRGBAExactCorrectedV2": true,
+    "publicImageSHA256": "53e26b3e781ffab9edf13fd2d1484c1f3276085b414c52a4463c67f6e20ec776",
+    "sharedOriginalPlaneRect": [
+      700,
+      773,
+      650,
+      665
+    ],
+    "PNGAlphaStatic": true,
+    "mobileAddedForegroundGlobalOpacity": "1-step(p,1.31,1.40), explicitly owned by incoming reading",
+    "desktopAddedForegroundGlobalOpacity": 1,
+    "staticReportAddedArmRemovedAndCodeExactBaseline": true,
+    "underlayExposureAndBottomBFeather": "V4 matching support exposure during B and sourcey999..1080 Bbottom blend remain.",
+    "nativeBFaceAboveBottomFeatherUnmodified": true,
+    "cameraAndNativeFrameClockUnchanged": true,
+    "perFrameImageOrCanvasAllocationsAdded": false,
+    "runtimePixelReadsOrConversionsAdded": false
+  },
+  "sourceHashes": [
+    {
+      "path": "/workspace/eva-runner-final/site/components/story/runner-backlight.ts",
+      "sha256": "7a3ae3fc8e1adf44a7a1a2902071f978aceb938c34c91974edc64f8202073c17"
+    },
+    {
+      "path": "/workspace/eva-runner-final/site/components/story/RunnerScrollArc.tsx",
+      "sha256": "dada25e325d7ebc321c8d619b4007d89fc4e2a19b492349be08f5e35110ba5a0"
+    },
+    {
+      "path": "/workspace/eva-runner-final/site/components/story/runner-scroll-arc.css",
+      "sha256": "81ab64540c9689b11c7ab0a442a6188492fc08840e7bff65d2d65999b2c54e77"
+    },
+    {
+      "path": "/workspace/eva-runner-final/site/components/story/runner-arm-handoff.json",
+      "sha256": "e0f3db1433aed64052da333d2631778f0f0adb76fab977b8fa079c332deb04d4"
+    },
+    {
+      "path": "/workspace/eva-runner-final/site/components/story/ReportUnderstanding.tsx",
+      "sha256": "6448bd750f86476f2dcd0d9718d31ff445ad972950102cf190a64f5b8a9a2589"
+    },
+    {
+      "path": "/workspace/eva-runner-final/site/components/story/report-understanding.css",
+      "sha256": "2bc26d5289d4af14df4fd8e1916efdda71d95a56900ad276f621d1d32c1f930d"
+    }
+  ],
+  "previousFailuresRetained": [
+    "QA/right-arm-20261205/backlight-handoff/FIRST-LOOP-WHOLE-SCENE-FAILURE.json",
+    "QA/right-arm-20261205/backlight-handoff/V2-SOURCE-GEOMETRY-REVIEW.json",
+    "QA/right-arm-20261205/backlight-handoff/V3-SOURCE-GEOMETRY-REVIEW.json",
+    "QA/right-arm-20261205/backlight-handoff/V4-SOURCE-GEOMETRY-REVIEW.json"
+  ],
+  "remainingAcceptanceScope": "Other viewports, forced fallback, return behavior, static report actual rendering and cadence belong to their independent browser reviews. Overall publication decision remains with root.",
+  "duplicateHeavyBrowserJobRun": false,
+  "appOrPublicChangedByReviewer": false
+}

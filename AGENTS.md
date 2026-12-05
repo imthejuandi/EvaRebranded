@@ -1,5 +1,10 @@
 # EVA landing refinement
 
+## Current right-arm repair — 5 December 2026
+
+Read [the right-arm repair release](docs/runner-right-arm-repair-20261205.md) and its JSON before runner work. It supersedes the centred release only for the repaired anatomical tail and lighting/reading handoff. Preserve centred original dark HD B02, the camera/cadence and all lower content. The complete arm is on its full-height registered plane, exposed from the original B02 curve; on mobile it recedes as one foreground with the incoming reading. Do not restore the clipped wrist, bright later lighting bank, early moving reading shade or static experimental overlays. Existing centred release identities below remain historical until the new release records publication.
+
+
 ## Approved centred runner — 5 December 2026
 
 The owner selected the centred composition from the B02 comparison. Read

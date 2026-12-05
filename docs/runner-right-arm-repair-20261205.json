@@ -1,0 +1,46 @@
+{
+  "status": "REVIEWED_READY_FOR_PUBLICATION",
+  "baseCommit": "e430c8fd29f9c0db82e75331fd566463cc8c2a1b",
+  "ownerRequest": "Fix the distorted right arm and keep the animation smooth; preserve the approved centered B02 and all prior corrections.",
+  "scope": "Original F260 anatomical arm transported through A261\u2013299; exact native reverse/hold and fallback tail. Full connected arm during early lighting, measured original-B02 exposure, matched A support, lower photographic feather and whole-arm mobile reading occlusion.",
+  "mediaVersion": "right-arm-20261205",
+  "approvedLightingBankSHA256": "2ed5cc9e178104b79d0a366626fd5955060cb401a969693a5c930356e87e33de",
+  "tests": {
+    "typescript": "PASS",
+    "logicPassed": 45,
+    "productionBuild": "PASS",
+    "localNormalFlowPassed": 36,
+    "localNormalFlowTotal": 36,
+    "localPageErrors": 0,
+    "independentWholeSceneReview": "Two bounded V5 visual PASS judgments; native wide transition images plus continuous >10fps browser capture.",
+    "nativeIntegrity": "All300 forward and300 reverse decoded-frame bindings; all300 fallback cells; raw source changes confined to arm."
+  },
+  "protectedFilesByteIdenticalToBase": [
+    "app",
+    "lib",
+    "components/site",
+    "components/landing",
+    "components/dashboard",
+    "components/story/runner-camera.ts",
+    "components/story/runner-trigger-player.ts",
+    "components/story/runner-reading-clock.ts",
+    "components/story/ReportUnderstanding.tsx",
+    "components/story/report-understanding.css"
+  ],
+  "reviewHistory": {
+    "initialThreeReviewRounds": "FAILED: V1 clipped connector, V2 bright isolated fist, V3 exposed torso rectangle. Not published.",
+    "targetedFollowups": "V4 matched support/feather but retained faint isolated fist during reading. V5 whole-arm occlusion with incoming reading passed bounded visual review.",
+    "capDisclosure": "Initial three-round target was exhausted; two subsequent targeted corrections were made under the standing instruction to complete the repair. No claim of ten independent judges or universal perfection."
+  },
+  "limits": [
+    "Software Chromium viewports, not a physical iPhone/Safari certification.",
+    "All-source-frame and codec checks are separate from bounded actual-browser photographic review.",
+    "Original B02 face/head/source bank unchanged; compositor-only bottom feather begins below native y999."
+  ],
+  "evidenceDirectory": "runner-right-arm-repair-20261205",
+  "publication": {
+    "vercel": "pending",
+    "sites": "pending"
+  },
+  "customerDomainCutover": "ON_HOLD"
+}

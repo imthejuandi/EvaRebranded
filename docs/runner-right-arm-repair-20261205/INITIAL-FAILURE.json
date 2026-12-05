@@ -1,0 +1,9 @@
+{
+  "status": "WHOLE_SCENE_OPTICAL_GATE_FAIL_FIRST_LOOP; prior explicit1080compositor pass remains limited to its recorded scope",
+  "priorLimitedReceipt": "/workspace/eva-runner-final/QA/right-arm-20261205/backlight-handoff/OPTICAL-REVIEW.json",
+  "priorLimitedReceiptSHA256": "86c4109473b030e2aa6a0422a2867d518f2fbd89b7f3c322832a19b3888b95a3",
+  "cause": "The complete connecting elbow/forearm extends below original Bcanvas y1080. The cropped local repair rendered a floating fist when whole-scene composition exposed the clipped edge. A42-frame opacity fade removed the fist separately.",
+  "evidence": "QA/right-arm-20261205/responsive/candidate-seam/589x724-native/000-B27-backlight.png",
+  "nextCandidate": "Full650x665 photographic foreground on existing expanded A-plane affine, static silhouette alpha, exposure matched to original B near bicep; actual whole-scene QA required",
+  "priorFullAppApproval": false
+}

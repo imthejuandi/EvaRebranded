@@ -191,6 +191,19 @@
 /* Both halves of the lighting shot share the registered portrait's crop and
    foreground plane. Native decoders paint into this single visible surface. */
 .runner-arc-lit-portrait{z-index:4}
+.runner-arc[data-arc-mode="trigger"] .runner-arc-approach[data-backlight-active="true"]>.runner-arc-a-surface{
+  filter:brightness(var(--runner-support-exposure,1));
+}
+/* B's authored photo ends at1080px. Its matching full A support continues
+   beneath it with the same exposure, so this photographic edge has no cut. */
+.runner-arc[data-arc-mode="trigger"] .runner-arc-lit-portrait{
+  mask-image:linear-gradient(to bottom,#000 92.5%,transparent 100%);
+}
+.runner-arc[data-arc-mode="trigger"] .runner-arc-approach>.runner-arc-arm-lighting{
+  display:none;position:absolute;inset:auto;height:auto;max-width:none;max-height:none;
+  z-index:6;object-fit:contain;mask-image:none;opacity:var(--arc-arm-visibility,1);pointer-events:none;
+}
+.runner-arc-lit-portrait:not([hidden])~.runner-arc-arm-lighting[data-arm-ready="true"]{display:block!important}
 .runner-arc-lit-field{display:none}
 /* A narrow desktop can fit the complete head without making the source wall
    tall enough to reach the viewport bottom. Extend only the lit field after

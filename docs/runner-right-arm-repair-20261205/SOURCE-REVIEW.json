@@ -1,0 +1,17 @@
+{
+  "status": "SOURCE_VISUAL_AND_PIXEL_GATES_PASS",
+  "pixelEvidence": "/workspace/eva-runner-final/QA/right-arm-20261205/source-repair/PIXEL-AND-TEMPORAL-EVIDENCE.json",
+  "independentVisualReview": "/workspace/eva-runner-final/QA/right-arm-20261205/responsive/source-review/VISUAL_REVIEW.md",
+  "sourceManifest": "/workspace/eva-runner-final/QA/right-arm-20261205/source-repair/MANIFEST.json",
+  "encodingManifest": "/workspace/eva-runner-final/QA/right-arm-20261205/source-repair/ENCODING-RELEASE-MANIFEST.json",
+  "encodingManifestSHA256": "8a2a728892f1d1b6b85738e88062eca1f06a5a7f28cabb965b03f090f9409458",
+  "frozenMastersNotModified": true,
+  "frozenManifestNotModified": true,
+  "sourceContourVerdict": "All40 late frame views including261 exact camera transition show a complete continuous shoulder-elbow-wrist-fist photographic contour; independent all39 adjacent pairs PASS.",
+  "optionalBMask": {
+    "purpose": "Handoff-only tighter foreground photographic support to avoid carrying unnecessary field area into emerging B wall",
+    "nativeAlpha": "/workspace/eva-runner-final/QA/right-arm-20261205/source-repair/masks/A299-to-B0-foreground-tight-1920x1080-alpha.png",
+    "nativeRGBA": "/workspace/eva-runner-final/QA/right-arm-20261205/source-repair/A299-to-B0-foreground-tight-1920x1080-rgba.png",
+    "method": "Same bounded source alpha multiplied by C2 32px field fringe falloff around union of old/repaired actualforeground (>8codes from rawfield); no RGB/master edits."
+  }
+}

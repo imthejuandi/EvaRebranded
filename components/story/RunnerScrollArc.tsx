@@ -14,6 +14,7 @@ import {signalTravelMs} from './runner-signal-clock';
 import {HERO_ENTRANCE_RATE} from '@/lib/story-scroll-timing';
 import {signalStart} from '@/lib/runner-signals';
 import supportLayout from './runner-support-layout.json' with {type:'json'};
+import armHandoff from './runner-arm-handoff.json' with {type:'json'};
 import {scrollArcSample, scrollArcTrack} from './runner-scroll-clock';
 import {createRunnerVideoScrubber} from './runner-video-scrubber';
 import {createRunnerTriggerPlayer, RUNNER_APPROACH_PLAYBACK_RATE, type RunnerTriggerState} from './runner-trigger-player';
@@ -46,6 +47,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
   const reverseLight = useRef<HTMLVideoElement>(null);
   const litPortrait = useRef<HTMLCanvasElement>(null);
   const litEndpoint = useRef<HTMLImageElement>(null);
+  const armEntryRepair = useRef<HTMLImageElement>(null);
   const reverseA = useRef<HTMLVideoElement>(null);
   const finalPlate = useRef<HTMLImageElement>(null);
   const approachHold=useRef<HTMLCanvasElement>(null);
@@ -62,7 +64,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
   const [lightingFormat,setLightingFormat] = useState<string|null>(null);
   const [lightingReturnFormat,setLightingReturnFormat] = useState<string|null>(null);
   const [needsApproachPlate,setNeedsApproachPlate] = useState(false);
-  const cameraFile=(name:string,extension='mp4')=>format?`${base}/${name}-desktop.${extension}`:undefined;
+  const cameraFile=(name:string,extension='mp4')=>format?`${base}/${name}-desktop.${extension}${name.includes('approach-complete')?'?v='+supportLayout.assetVersion:''}`:undefined;
   const approachPath=mode!=='scroll'?(mode==='trigger'?cameraFile('final-20261204/approach-complete-60'):file('approach','mp4')):undefined;
   const lightPath=mode==='legacy'?file('light','mp4'):undefined;
   const returnPath=(name:string)=>mode==='trigger'&&returnFormat===format
@@ -93,7 +95,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
     const cameraFrames = mode === 'trigger' && focusFrames.current ? createRunnerFocusFrames(focusFrames.current,'desktop',()=>registrationMask,true) : null;
     const mobileFocus = format === 'mobile' ? cameraFrames : null;
     const backlight = mode==='trigger' && litPortrait.current && forwardLight.current && reverseLight.current && litEndpoint.current
-      ? createRunnerBacklight(litPortrait.current,forwardLight.current,reverseLight.current,litEndpoint.current,'desktop',{bankURL:`${base}/review-b02/lighting-hd.pack`,sheetBase:`${base}/backlight-frames/desktop`}) : undefined;
+      ? createRunnerBacklight(litPortrait.current,forwardLight.current,reverseLight.current,litEndpoint.current,'desktop',{bankURL:`${base}/review-b02/lighting-hd.pack`,sheetBase:`${base}/backlight-frames/desktop`,entryRepair:armEntryRepair.current?{image:armEntryRepair.current,...armHandoff}:undefined}) : undefined;
     let warmedBacklight=false;
     let prefetchedBacklight=false;
     let preparedLighting=false, preparedLightingReturn=false;
@@ -784,18 +786,26 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
           const ar=approach.videoWidth&&approach.videoHeight?approach.videoWidth/approach.videoHeight:976/1080;
           const mediaH=Math.max(layout.h*planeHeight,layout.w/ar);
           const pictureBottom=(layout.h*planeHeight-mediaH)*.4+mediaH;
-          const mix=step(p,1.10,1.35);
+          // Move the reading field with the incoming evidence words. Moving
+          // it while those words are still invisible cuts through the elbow
+          // and leaves the raised fist disconnected from the visible body.
+          const mix=step(p,1.31,1.55);
           const questionEnd=Math.min(pictureBottom,layout.questionTop-10);
           const end=questionEnd+(layout.evidenceTop-10-questionEnd)*mix;
           const feather=Math.min(48,Math.max(32,layout.h*.055));
           el.style.setProperty('--arc-ink-start',Math.max(0,end-feather).toFixed(2)+'px');
           el.style.setProperty('--arc-ink-end',Math.max(0,end).toFixed(2)+'px');
           set('--arc-ink-alpha',readingFade);
+          // Conceal the complete repaired arm with the incoming reading,
+          // before that reading field hides its elbow connection. This is
+          // whole-foreground occlusion, never a separate fading wrist.
+          set('--arc-arm-visibility',1-step(p,1.31,1.40));
           // Keep the picture unmasked. A sibling ink layer protects the text.
           el.style.setProperty('--arc-aperture-end','100%');
           el.style.setProperty('--arc-aperture-solid','100%');
           set('--arc-portrait-height', planeHeight);
         } else if(mode==='trigger') {
+          set('--arc-arm-visibility',1);
           // Protect only the adjacent text column; the face is outside this fade.
           set('--arc-ink-alpha',readingFade);
           el.style.setProperty('--arc-copy-feather',(Math.max(35,Math.min(75,layout.w*.05))+32).toFixed(2)+'px');
@@ -1214,6 +1224,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
         <img className={'runner-arc-settle'+(mode==='trigger'?' runner-arc-a-surface':'')} alt="" src={mode==='trigger'?(needsApproachPlate?cameraFile('final-20261204/approach-complete-hold-60','png'):undefined):file('portrait')}/>
         {mode==='trigger' && <canvas ref={litPortrait} hidden className="runner-arc-entry runner-arc-lit-portrait"/>}
         {mode==='trigger' && <div className="runner-arc-lit-field"/>}
+        {mode==='trigger' && <img ref={armEntryRepair} className="runner-arc-arm-lighting" alt="" data-runner-arm-handoff={`${base}/final-20261204/arm-light-handoff.png?v=${supportLayout.assetVersion}`} style={{left:`${armHandoff.x/1920*100}%`,top:`${armHandoff.y/1080*100}%`,width:`${armHandoff.width/1920*100}%`}}/>}
       </div>
       {mode==='trigger' && <div className="runner-light-decoders" aria-hidden="true">
         <video ref={forwardLight} data-light-track="forward" src={lightingFormat===format?cameraFile('light-60'):undefined} preload="auto" muted playsInline disablePictureInPicture disableRemotePlayback/>

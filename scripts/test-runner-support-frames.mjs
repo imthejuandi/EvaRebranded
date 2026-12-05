@@ -1,8 +1,10 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import {createRunnerFocusFrames} from '../components/story/runner-focus-frames.ts';
+import supportLayout from '../components/story/runner-support-layout.json' with {type:'json'};
 
 const flush=()=>new Promise(resolve=>setImmediate(resolve));
+const assetPath=path=>new URL(path,'https://eva.test').pathname;
 
 test('extended support keeps compact entry geometry, serial preparation and fresh opaque fields',async()=>{
   const previousWorker=globalThis.Worker;
@@ -13,7 +15,7 @@ test('extended support keeps compact entry geometry, serial preparation and fres
     postMessage(request){requests.push(request);active++;peak=Math.max(peak,active);}
     terminate(){}
     async finish(name,offsets){
-      const request=requests.find(r=>r.path.endsWith('/'+name+'.webp'));
+      const request=requests.find(r=>assetPath(r.path).endsWith('/'+name+'.webp'));
       assert.ok(request,'Expected a posted decoder request for '+name);
       const frames=Array.from({length:request.count},(_,i)=>({name:name+':'+i,closed:0,close(){this.closed++;}}));
       bitmaps.push(...frames);active--;
@@ -29,6 +31,8 @@ test('extended support keeps compact entry geometry, serial preparation and fres
     await flush();
     assert.deepEqual([canvas.width,canvas.height],[960,1024]);
     assert.equal(requests.length,1,'Only one large sheet may be preparing at once.');
+    assert.equal(new URL(requests[0].path,'https://eva.test').searchParams.get('v'),supportLayout.assetVersion,
+      'Repaired photography must not reuse an older cached frame bank.');
     assert.deepEqual([requests[0].width,requests[0].height,requests[0].count],[640,360,33]);
     await worker.finish('native-preroll');
     assert.equal(requests.length,2);
@@ -54,11 +58,11 @@ test('extended support keeps compact entry geometry, serial preparation and fres
     sampler.dispose();
     const afterDispose=ops.length;
     const pending=requests.at(-1);
-    if(pending.path.endsWith('/05.webp'))await worker.finish('05');
+    if(assetPath(pending.path).endsWith('/05.webp'))await worker.finish('05');
     await flush();
     assert.equal(ops.length,afterDispose,'Disposed queued work must never repaint the held surface.');
     assert.equal(before,afterDispose,'Warming non-visible support may not paint the target.');
-    assert.equal(requests.some(r=>r.path.endsWith('/06.webp')),false,'Disposal cancels queued decoder work before posting it.');
+    assert.equal(requests.some(r=>assetPath(r.path).endsWith('/06.webp')),false,'Disposal cancels queued decoder work before posting it.');
     assert.ok(bitmaps.every(frame=>frame.closed===1),'Every decoded raster is released exactly once.');
   }finally{sampler.dispose();globalThis.Worker=previousWorker;}
 });
@@ -132,7 +136,7 @@ test('a sampled forward endpoint retains its prepared final three sheets for imm
   globalThis.Worker=class{
     postMessage(request){
       requests.push(request);
-      const name=request.path.split('/').at(-1).replace('.webp','');
+      const name=assetPath(request.path).split('/').at(-1).replace('.webp','');
       const frames=Array.from({length:request.count},()=>({closed:0,close(){this.closed++;}}));
       framesBySheet.set(name,frames);
       setImmediate(()=>this.onmessage({data:{id:request.id,frames}}));
@@ -158,6 +162,6 @@ test('a sampled forward endpoint retains its prepared final three sheets for imm
     assert.equal(requests.length,requestCount,'Returning does not request the already prepared endpoint sheets again.');
     assert.equal(sampler.render(269/299,true),'ready');
     await settled();
-    for(const name of ['07','08'])assert.equal(requests.filter(r=>r.path.endsWith('/'+name+'.webp')).length,1);
+    for(const name of ['07','08'])assert.equal(requests.filter(r=>assetPath(r.path).endsWith('/'+name+'.webp')).length,1);
   }finally{sampler.dispose();globalThis.Worker=previousWorker;}
 });

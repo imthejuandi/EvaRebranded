@@ -1,0 +1,32 @@
+{
+  "verdict": "NOT_PASSED_REMAINING_PHOTOGRAPHIC_HANDOFF_DEFECT",
+  "candidate": "V4 whole-A support follows B exposure; B bottom7.5percent feathers into support",
+  "reviewedAt": "2026-12-05T11:04:21.947605+00:00",
+  "fixed": [
+    "Wide mobile B27/B48 horizontal torso rectangle removed.",
+    "393px B27 torso boundary removed.",
+    "Wide B27 arm connector remains visible."
+  ],
+  "remaining": [
+    "At wide mobile B68(native) andB72(forced-A-fallback), the wrist/fist remains visibly isolated at right while the reading ink hides its anatomical connector. It is darker/later thanV2 but remains a visible photographic concern."
+  ],
+  "evidence": [
+    "candidate-seam-v4/589x724-native/critical-B027-actual-near027.jpg",
+    "candidate-seam-v4/589x724-native/critical-B048-actual-near049.jpg",
+    "candidate-seam-v4/589x724-native/critical-B070-actual-near068.jpg",
+    "candidate-seam-v4/589x724-fallback/critical-B070-actual-near072.jpg",
+    "candidate-seam-v4/393x724-native/critical-B027-actual-near025.jpg"
+  ],
+  "sourceInputsSHA256": {
+    "components/story/RunnerScrollArc.tsx": "8832b9b12f01806d27f1dad14586f49a85a6c0be9755ca20a8c73732f3b2e006",
+    "components/story/runner-backlight.ts": "7a3ae3fc8e1adf44a7a1a2902071f978aceb938c34c91974edc64f8202073c17",
+    "components/story/runner-arm-handoff.json": "e0f3db1433aed64052da333d2631778f0f0adb76fab977b8fa079c332deb04d4",
+    "components/story/runner-camera.ts": "628deeac80001985e05f547eb2aecd09dd4e89652eb3571daa1debbff8510739",
+    "components/story/runner-scroll-arc.css": "ceba71e3f095ddda48a5b9fb6e51d449d13057b9756415982ad2df5d4dcef889",
+    "components/story/ReportUnderstanding.tsx": "7eddda986e23aa7476d71632628aac92bca1ad2a82f00976e37fc0e4f168cc32",
+    "components/story/report-understanding.css": "49de26d09718ec48d4c1b7aa9c8397d162e2444b25b3650def5df9fdc48c382f"
+  },
+  "conditionalReverseTopStatics": "Not run: requested only after whole-photo gate passes.",
+  "allOwnedBrowsersClosed": true,
+  "previousLoops": "V1FAILED, V2 broadPASS retracted, V3FAILED all retained."
+}

@@ -14,7 +14,7 @@ type Source = 'video' | 'frames' | 'still';
 export function createRunnerBacklight(
   canvas: HTMLCanvasElement, forward: HTMLVideoElement, backward: HTMLVideoElement,
   final: HTMLImageElement, format: 'desktop' | 'mobile',
-  options:{bankURL?:string;sheetBase?:string}={},
+  options:{bankURL?:string;sheetBase?:string;entryRepair?:{image:HTMLImageElement;exposures:readonly number[]}}={},
 ) {
   for (const video of [forward, backward]) {
     video.defaultPlaybackRate = RUNNER_CAMERA_PLAYBACK_RATE;
@@ -30,6 +30,35 @@ export function createRunnerBacklight(
   let lastMovement = 0, awaitingSheet = -1, sheetSince = 0, starting = false;
   let movedSinceChoice=false;
   let disposed=false;
+  let repairRequested=false,repairFailed=false,repairTimer=0;
+  const repair=options.entryRepair;
+  const repairReady=()=>!repair || repairFailed || (repair.image.complete&&repair.image.naturalWidth>0);
+  const repairLoaded=()=>{clearTimeout(repairTimer);if(repair&&!repairFailed)repair.image.dataset.armReady='true';canvas.dispatchEvent(new Event('eva-backlight-ready'));};
+  const repairError=()=>{repairFailed=true;if(repair)repair.image.dataset.armReady='false';repairLoaded();};
+  function prepareRepair(){
+    if(!repair||repairRequested||disposed)return;
+    repairRequested=true;
+    repair.image.addEventListener('load',repairLoaded);
+    repair.image.addEventListener('error',repairError);
+    repairTimer=window.setTimeout(repairError,1600);
+    if(!repair.image.getAttribute('src')&&repair.image.dataset.runnerArmHandoff)repair.image.src=repair.image.dataset.runnerArmHandoff;
+    void repair.image.decode().then(repairLoaded,repairError);
+  }
+  function repairEntry(frame:number){
+    if(!ctx||!repair||repairFailed||!repair.image.complete||!repair.image.naturalWidth)return;
+    const index=Math.max(0,Math.min(LAST,Math.round(frame)));
+    const gain=repair.exposures[index]??1;
+    // Keep the entire anatomical foreground opaque on its own full-height
+    // plane. Only measured photographic exposure changes with the backlight.
+    // A1080px canvas or a local opacity fade would sever the connecting arm.
+    const value=gain.toFixed(6);
+    if(canvas.dataset.backlightArmExposure!==value){
+      repair.image.style.filter=`brightness(${value})`;
+      canvas.parentElement?.style.setProperty('--runner-support-exposure',value);
+      if(canvas.parentElement)canvas.parentElement.dataset.backlightActive='true';
+      canvas.dataset.backlightArmExposure=value;
+    }
+  }
   const primed=new WeakSet<HTMLVideoElement>();
   const priming=new Map<HTMLVideoElement,()=>void>();
   const currentVideo = () => direction === 'reverse' ? backward : forward;
@@ -99,7 +128,7 @@ export function createRunnerBacklight(
     const video=reverse?backward:forward;
     const nativeReady=!video.error && !video.seeking && video.readyState>=2 &&
       (typeof video.requestVideoFrameCallback!=='function' || (primed.has(video) && video.currentTime<.002));
-    return !!hdFrames?.ready || nativeReady;
+    return repairReady() && (!!hdFrames?.ready || nativeReady);
   }
 
   function sheet(index: number) {
@@ -187,6 +216,7 @@ export function createRunnerBacklight(
     if (!w || !h) return;
     if (canvas.width!==w || canvas.height!==h) {canvas.width=w; canvas.height=h;}
     ctx.drawImage(img,0,0);
+    repairEntry(frame);
     stamp(frame,kind);
   }
 
@@ -238,7 +268,7 @@ export function createRunnerBacklight(
         hdFrames.warm();
         const retained=frame===lastDrawn && drawnFrom==='frames' && !canvas.hidden;
         if (retained || hdFrames.draw(frame)) {
-          if (!retained) stamp(frame,'frames');
+          if (!retained) {repairEntry(frame);stamp(frame,'frames');}
           awaitingSheet=-1;
           if (!reverse && next===1 && final.complete && final.naturalWidth) drawImage(final,LAST,'frames');
           return next;
@@ -281,13 +311,14 @@ export function createRunnerBacklight(
     lastDrawn=-1;
     drawnFrom=undefined;
     canvas.hidden=true;
+    if(canvas.parentElement){delete canvas.parentElement.dataset.backlightActive;canvas.parentElement.style.removeProperty('--runner-support-exposure');}
   }
-  return {advance, pause, reset, prefetch:()=>hdFrames?.prefetch(), isReady,
+  return {advance, pause, reset, prefetch:()=>{prepareRepair();hdFrames?.prefetch();}, isReady,
     prime(reverse=false) {
       const video=reverse?backward:forward;
       if(video.error){hdFrames?.prefetch();hdFrames?.warm();}
       primeVideo(video);
     },
-    warm:()=>hdFrames ? hdFrames.warm() : sheet(0),
-    dispose() {disposed=true;reset();hdFrames?.dispose();cache.clear();}};
+    warm:()=>{prepareRepair();return hdFrames ? hdFrames.warm() : sheet(0);},
+    dispose() {disposed=true;clearTimeout(repairTimer);repair?.image.removeEventListener('load',repairLoaded);repair?.image.removeEventListener('error',repairError);reset();hdFrames?.dispose();cache.clear();}};
 }
