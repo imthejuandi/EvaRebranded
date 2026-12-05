@@ -1,0 +1,42 @@
+{
+  "status": "VALIDATED_READY_TO_PUBLISH",
+  "approvedUTC": "2026-12-05",
+  "ownerInstruction": "Perfect finally nailed it, use the centered version",
+  "approvedComparisonCommit": "29c456e1ab46627dbaed18d4de111c887f7d104c",
+  "baseMainCommit": "eb47d4c824ca4391a062732b8a10319422865d7d",
+  "selection": "centered in SSR, animation, Skip, calm and failure recovery; query/storage ignored",
+  "approvedSource": "Original dark HD B02",
+  "publicSiteProject": "appgprj_6ae2409926cc819180f1453af398551d",
+  "publicSiteAudience": "public preserved",
+  "vercelProject": "prj_Xc9yLo3ArIN3QQxQwezjj0VNZWLQ",
+  "vercelTeam": "team_6qIdH7ORoJh8amU5IAGoSY0X",
+  "tests": {
+    "typescript": "PASS",
+    "runnerLogic": 45,
+    "productionBuild": "PASS",
+    "normalENESMobileDesktop": {
+      "profiles": 4,
+      "checksPassed": 36
+    },
+    "selectorStaticReport": "PASS",
+    "reducedViews": 12,
+    "actualSkipMobileDesktop": "PASS",
+    "blockedARecovery": "PASS",
+    "pageErrors": 0
+  },
+  "evidence": {
+    "flows": "/workspace/eva-runner-final/QA/centered-release/flow.json",
+    "selectionAndStatic": "/workspace/eva-runner-final/QA/centered-release/selector-static/report.json"
+  },
+  "allUnrelatedAppLibDashboardLowerPageFilesUnchanged": true,
+  "physicalDeviceCertified": false,
+  "publication": {
+    "status": "pending"
+  },
+  "approvedMedia": {
+    "hold-native.png": "4ce20dce98f0c7c179631c640361f903eaa96cb386cf2ff915805b878da297af",
+    "native-first.png": "6771c806d74c15d7031031584e807a53f2aa93dcb825e2b2c83d41d2656ec52a",
+    "lighting-hd.pack": "2ed5cc9e178104b79d0a366626fd5955060cb401a969693a5c930356e87e33de",
+    "source-proof.json": "fd57a880f5c3b8e1717b4be2f3f40c892521881f11c1ee11225f4fa550280a49"
+  }
+}

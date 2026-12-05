@@ -1,5 +1,17 @@
 # EVA landing refinement
 
+## Approved centred runner — 5 December 2026
+
+The owner selected the centred composition from the B02 comparison. Read
+[the centred release](docs/runner-centered-release-20261205.md) first for its
+current state and exact publication identities. The production selection is
+always centred, including SSR, animation, Skip, calm and failure recovery.
+Old review query/session preferences must never restore the off-centre view.
+The approved source is the original dark HD B02 with its broad lilac wall,
+not the later brighter photographic treatment. Preserve the approved camera,
+native cadence, independent reading layer, scroll handoff and all lower content.
+The isolated comparison Site remains historical and is not the main landing.
+
 ## Runner acceptance gate — latest owner feedback
 
 Read [the consolidated 25-point checklist](docs/runner-acceptance-checklist-20261204.md) before changing or delivering any runner work. Keep one current evidence ledger for the exact candidate. Check normal playback, explicit Skip, reduced motion, unavailable/slow media, reverse/replay/top reset, and actual scrolling into the next chapter. Button or Skip success alone does not prove natural scrolling. Preserve prior corrections across all branches.
