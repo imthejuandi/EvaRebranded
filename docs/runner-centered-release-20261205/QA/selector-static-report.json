@@ -1,0 +1,698 @@
+{
+  "origin": "http://127.0.0.1:4331",
+  "started": "2026-12-05T01:24:04.053Z",
+  "selectors": [
+    {
+      "name": "no-query-no-storage",
+      "initial": [
+        {
+          "tag": "DIV",
+          "classes": "runner-arc",
+          "scene": "centered"
+        },
+        {
+          "tag": "SECTION",
+          "classes": "report-understanding",
+          "scene": "centered"
+        }
+      ],
+      "storage": null,
+      "pass": true
+    },
+    {
+      "name": "hostile-query-saved-reference-language-popstate",
+      "initial": [
+        {
+          "tag": "DIV",
+          "classes": "runner-arc",
+          "scene": "centered"
+        },
+        {
+          "tag": "SECTION",
+          "classes": "report-understanding",
+          "scene": "centered"
+        }
+      ],
+      "afterLanguage": [
+        {
+          "tag": "DIV",
+          "classes": "runner-arc",
+          "scene": "centered"
+        },
+        {
+          "tag": "SECTION",
+          "classes": "report-understanding",
+          "scene": "centered"
+        }
+      ],
+      "languageURL": "http://127.0.0.1:4331/es?runnerScene=reference",
+      "afterPopstate": [
+        {
+          "tag": "DIV",
+          "classes": "runner-arc",
+          "scene": "centered"
+        },
+        {
+          "tag": "SECTION",
+          "classes": "report-understanding",
+          "scene": "centered"
+        }
+      ],
+      "popstateURL": "http://127.0.0.1:4331/es?runnerScene=reference&selectorRegression=back",
+      "pass": true
+    }
+  ],
+  "profiles": [
+    {
+      "name": "phone-en-reduced",
+      "size": {
+        "name": "phone-en",
+        "width": 393,
+        "height": 844,
+        "locale": "en"
+      },
+      "default": {
+        "scene": "centered",
+        "cinematic": "false",
+        "source": "http://127.0.0.1:4331/art/runner-scroll/review-b02/hold-native.png",
+        "natural": [
+          1920,
+          1080
+        ],
+        "scale": 0.4261393229166667,
+        "image": {
+          "x": -29.34375,
+          "y": -8.4375,
+          "width": 818.1875,
+          "height": 460.21875
+        },
+        "headCenterX": 196.51009114583334,
+        "copy": {
+          "left": 0,
+          "top": 337.59375,
+          "width": 393,
+          "height": 604.5625,
+          "paddingBottom": "14px"
+        },
+        "section": {
+          "width": 393,
+          "height": 942.15625
+        },
+        "overflow": false,
+        "visiblePixels": true,
+        "expectedHeadCenterX": 196.5,
+        "headCenterDelta": 0.010091145833342807
+      },
+      "hostile": {
+        "scene": "centered",
+        "cinematic": "false",
+        "source": "http://127.0.0.1:4331/art/runner-scroll/review-b02/hold-native.png",
+        "natural": [
+          1920,
+          1080
+        ],
+        "scale": 0.4261393229166667,
+        "image": {
+          "x": -29.34375,
+          "y": -8.4375,
+          "width": 818.1875,
+          "height": 460.21875
+        },
+        "headCenterX": 196.51009114583334,
+        "copy": {
+          "left": 0,
+          "top": 337.59375,
+          "width": 393,
+          "height": 604.5625,
+          "paddingBottom": "14px"
+        },
+        "section": {
+          "width": 393,
+          "height": 942.15625
+        },
+        "overflow": false,
+        "visiblePixels": true,
+        "expectedHeadCenterX": 196.5,
+        "headCenterDelta": 0.010091145833342807
+      },
+      "language": {
+        "scene": "centered",
+        "cinematic": "false",
+        "source": "http://127.0.0.1:4331/art/runner-scroll/review-b02/hold-native.png",
+        "natural": [
+          1920,
+          1080
+        ],
+        "scale": 0.4261393229166667,
+        "image": {
+          "x": -29.34375,
+          "y": -8.4375,
+          "width": 818.1875,
+          "height": 460.21875
+        },
+        "headCenterX": 196.51009114583334,
+        "copy": {
+          "left": 0,
+          "top": 337.59375,
+          "width": 393,
+          "height": 661.609375,
+          "paddingBottom": "14px"
+        },
+        "section": {
+          "width": 393,
+          "height": 999.203125
+        },
+        "overflow": false,
+        "visiblePixels": true,
+        "expectedHeadCenterX": 196.5,
+        "headCenterDelta": 0.010091145833342807
+      },
+      "afterPopstate": [
+        {
+          "tag": "SECTION",
+          "classes": "report-understanding",
+          "scene": "centered"
+        }
+      ],
+      "pass": true
+    },
+    {
+      "name": "phone-es-reduced",
+      "size": {
+        "name": "phone-es",
+        "width": 393,
+        "height": 844,
+        "locale": "es"
+      },
+      "default": {
+        "scene": "centered",
+        "cinematic": "false",
+        "source": "http://127.0.0.1:4331/art/runner-scroll/review-b02/hold-native.png",
+        "natural": [
+          1920,
+          1080
+        ],
+        "scale": 0.4261393229166667,
+        "image": {
+          "x": -29.34375,
+          "y": -8.4375,
+          "width": 818.1875,
+          "height": 460.21875
+        },
+        "headCenterX": 196.51009114583334,
+        "copy": {
+          "left": 0,
+          "top": 337.59375,
+          "width": 393,
+          "height": 661.609375,
+          "paddingBottom": "14px"
+        },
+        "section": {
+          "width": 393,
+          "height": 999.203125
+        },
+        "overflow": false,
+        "visiblePixels": true,
+        "expectedHeadCenterX": 196.5,
+        "headCenterDelta": 0.010091145833342807
+      },
+      "hostile": {
+        "scene": "centered",
+        "cinematic": "false",
+        "source": "http://127.0.0.1:4331/art/runner-scroll/review-b02/hold-native.png",
+        "natural": [
+          1920,
+          1080
+        ],
+        "scale": 0.4261393229166667,
+        "image": {
+          "x": -29.34375,
+          "y": -8.4375,
+          "width": 818.1875,
+          "height": 460.21875
+        },
+        "headCenterX": 196.51009114583334,
+        "copy": {
+          "left": 0,
+          "top": 337.59375,
+          "width": 393,
+          "height": 661.609375,
+          "paddingBottom": "14px"
+        },
+        "section": {
+          "width": 393,
+          "height": 999.203125
+        },
+        "overflow": false,
+        "visiblePixels": true,
+        "expectedHeadCenterX": 196.5,
+        "headCenterDelta": 0.010091145833342807
+      },
+      "pass": true
+    },
+    {
+      "name": "desktop-en-reduced",
+      "size": {
+        "name": "desktop-en",
+        "width": 1440,
+        "height": 900,
+        "locale": "en"
+      },
+      "default": {
+        "scene": "centered",
+        "cinematic": "false",
+        "source": "http://127.0.0.1:4331/art/runner-scroll/review-b02/hold-native.png",
+        "natural": [
+          1920,
+          1080
+        ],
+        "scale": 0.8333333333333334,
+        "image": {
+          "x": -69.421875,
+          "y": 0,
+          "width": 1600,
+          "height": 900
+        },
+        "headCenterX": 372.2447916666667,
+        "copy": {
+          "left": 744.46875,
+          "top": 0,
+          "width": 695.515625,
+          "height": 818.203125,
+          "paddingBottom": "54px"
+        },
+        "section": {
+          "width": 1440,
+          "height": 900
+        },
+        "overflow": false,
+        "visiblePixels": true,
+        "expectedHeadCenterX": 372.24,
+        "headCenterDelta": 0.0047916666666765195
+      },
+      "hostile": {
+        "scene": "centered",
+        "cinematic": "false",
+        "source": "http://127.0.0.1:4331/art/runner-scroll/review-b02/hold-native.png",
+        "natural": [
+          1920,
+          1080
+        ],
+        "scale": 0.8333333333333334,
+        "image": {
+          "x": -69.421875,
+          "y": 0,
+          "width": 1600,
+          "height": 900
+        },
+        "headCenterX": 372.2447916666667,
+        "copy": {
+          "left": 744.46875,
+          "top": 0,
+          "width": 695.515625,
+          "height": 818.203125,
+          "paddingBottom": "54px"
+        },
+        "section": {
+          "width": 1440,
+          "height": 900
+        },
+        "overflow": false,
+        "visiblePixels": true,
+        "expectedHeadCenterX": 372.24,
+        "headCenterDelta": 0.0047916666666765195
+      },
+      "pass": true
+    },
+    {
+      "name": "desktop-es-reduced",
+      "size": {
+        "name": "desktop-es",
+        "width": 1440,
+        "height": 900,
+        "locale": "es"
+      },
+      "default": {
+        "scene": "centered",
+        "cinematic": "false",
+        "source": "http://127.0.0.1:4331/art/runner-scroll/review-b02/hold-native.png",
+        "natural": [
+          1920,
+          1080
+        ],
+        "scale": 0.8333333333333334,
+        "image": {
+          "x": -69.421875,
+          "y": 0,
+          "width": 1600,
+          "height": 900
+        },
+        "headCenterX": 372.2447916666667,
+        "copy": {
+          "left": 744.46875,
+          "top": 0,
+          "width": 695.515625,
+          "height": 883.8125,
+          "paddingBottom": "54px"
+        },
+        "section": {
+          "width": 1440,
+          "height": 900
+        },
+        "overflow": false,
+        "visiblePixels": true,
+        "expectedHeadCenterX": 372.24,
+        "headCenterDelta": 0.0047916666666765195
+      },
+      "hostile": {
+        "scene": "centered",
+        "cinematic": "false",
+        "source": "http://127.0.0.1:4331/art/runner-scroll/review-b02/hold-native.png",
+        "natural": [
+          1920,
+          1080
+        ],
+        "scale": 0.8333333333333334,
+        "image": {
+          "x": -69.421875,
+          "y": 0,
+          "width": 1600,
+          "height": 900
+        },
+        "headCenterX": 372.2447916666667,
+        "copy": {
+          "left": 744.46875,
+          "top": 0,
+          "width": 695.515625,
+          "height": 883.8125,
+          "paddingBottom": "54px"
+        },
+        "section": {
+          "width": 1440,
+          "height": 900
+        },
+        "overflow": false,
+        "visiblePixels": true,
+        "expectedHeadCenterX": 372.24,
+        "headCenterDelta": 0.0047916666666765195
+      },
+      "pass": true
+    },
+    {
+      "name": "tablet-edge-en-reduced",
+      "size": {
+        "name": "tablet-edge-en",
+        "width": 721,
+        "height": 844,
+        "locale": "en"
+      },
+      "default": {
+        "scene": "centered",
+        "cinematic": "false",
+        "source": "http://127.0.0.1:4331/art/runner-scroll/review-b02/hold-native.png",
+        "natural": [
+          1920,
+          1080
+        ],
+        "scale": 0.5782796223958333,
+        "image": {
+          "x": -120.109375,
+          "y": -34.296875,
+          "width": 1110.296875,
+          "height": 624.53125
+        },
+        "headCenterX": 186.37882486979163,
+        "copy": {
+          "left": 372.75,
+          "top": 0,
+          "width": 348.25,
+          "height": 810.03125,
+          "paddingBottom": "50.64px"
+        },
+        "section": {
+          "width": 721,
+          "height": 844
+        },
+        "overflow": false,
+        "visiblePixels": true,
+        "expectedHeadCenterX": 186.3785,
+        "headCenterDelta": 0.00032486979162626994
+      },
+      "hostile": {
+        "scene": "centered",
+        "cinematic": "false",
+        "source": "http://127.0.0.1:4331/art/runner-scroll/review-b02/hold-native.png",
+        "natural": [
+          1920,
+          1080
+        ],
+        "scale": 0.5782796223958333,
+        "image": {
+          "x": -120.109375,
+          "y": -34.296875,
+          "width": 1110.296875,
+          "height": 624.53125
+        },
+        "headCenterX": 186.37882486979163,
+        "copy": {
+          "left": 372.75,
+          "top": 0,
+          "width": 348.25,
+          "height": 810.03125,
+          "paddingBottom": "50.64px"
+        },
+        "section": {
+          "width": 721,
+          "height": 844
+        },
+        "overflow": false,
+        "visiblePixels": true,
+        "expectedHeadCenterX": 186.3785,
+        "headCenterDelta": 0.00032486979162626994
+      },
+      "pass": true
+    },
+    {
+      "name": "small-phone-en-reduced",
+      "size": {
+        "name": "small-phone-en",
+        "width": 320,
+        "height": 568,
+        "locale": "en"
+      },
+      "default": {
+        "scene": "centered",
+        "cinematic": "false",
+        "source": "http://127.0.0.1:4331/art/runner-scroll/review-b02/hold-native.png",
+        "natural": [
+          1920,
+          1080
+        ],
+        "scale": 0.2599690755208333,
+        "image": {
+          "x": 22.203125,
+          "y": 0,
+          "width": 499.140625,
+          "height": 280.765625
+        },
+        "headCenterX": 159.98673502604166,
+        "copy": {
+          "left": 0,
+          "top": 227.1875,
+          "width": 320,
+          "height": 673.03125,
+          "paddingBottom": "14px"
+        },
+        "section": {
+          "width": 320,
+          "height": 900.21875
+        },
+        "overflow": false,
+        "visiblePixels": true,
+        "expectedHeadCenterX": 160,
+        "headCenterDelta": -0.013264973958342807
+      },
+      "hostile": {
+        "scene": "centered",
+        "cinematic": "false",
+        "source": "http://127.0.0.1:4331/art/runner-scroll/review-b02/hold-native.png",
+        "natural": [
+          1920,
+          1080
+        ],
+        "scale": 0.2599690755208333,
+        "image": {
+          "x": 22.203125,
+          "y": 0,
+          "width": 499.140625,
+          "height": 280.765625
+        },
+        "headCenterX": 159.98673502604166,
+        "copy": {
+          "left": 0,
+          "top": 227.1875,
+          "width": 320,
+          "height": 673.03125,
+          "paddingBottom": "14px"
+        },
+        "section": {
+          "width": 320,
+          "height": 900.21875
+        },
+        "overflow": false,
+        "visiblePixels": true,
+        "expectedHeadCenterX": 160,
+        "headCenterDelta": -0.013264973958342807
+      },
+      "pass": true
+    },
+    {
+      "name": "phone-en-actual-skip-hostile",
+      "before": [
+        {
+          "tag": "SECTION",
+          "classes": "report-understanding",
+          "scene": "centered"
+        }
+      ],
+      "after": {
+        "scene": "centered",
+        "cinematic": "false",
+        "source": "http://127.0.0.1:4331/art/runner-scroll/review-b02/hold-native.png",
+        "natural": [
+          1920,
+          1080
+        ],
+        "scale": 0.4261393229166667,
+        "image": {
+          "x": -29.34375,
+          "y": -8.4375,
+          "width": 818.1875,
+          "height": 460.21875
+        },
+        "headCenterX": 196.51009114583334,
+        "copy": {
+          "left": 0,
+          "top": 337.59375,
+          "width": 393,
+          "height": 604.5625,
+          "paddingBottom": "14px"
+        },
+        "section": {
+          "width": 393,
+          "height": 942.15625
+        },
+        "overflow": false,
+        "visiblePixels": true,
+        "expectedHeadCenterX": 196.5,
+        "headCenterDelta": 0.010091145833342807
+      },
+      "focus": {
+        "id": "runner-motion-static",
+        "tag": "DIV"
+      },
+      "scrollDelta": 400,
+      "pass": true
+    },
+    {
+      "name": "desktop-en-actual-skip-hostile",
+      "after": {
+        "scene": "centered",
+        "cinematic": "false",
+        "source": "http://127.0.0.1:4331/art/runner-scroll/review-b02/hold-native.png",
+        "natural": [
+          1920,
+          1080
+        ],
+        "scale": 0.8333333333333334,
+        "image": {
+          "x": -69.421875,
+          "y": 0,
+          "width": 1600,
+          "height": 900
+        },
+        "headCenterX": 372.2447916666667,
+        "copy": {
+          "left": 744.46875,
+          "top": 0,
+          "width": 695.515625,
+          "height": 818.203125,
+          "paddingBottom": "54px"
+        },
+        "section": {
+          "width": 1440,
+          "height": 900
+        },
+        "overflow": false,
+        "visiblePixels": true,
+        "expectedHeadCenterX": 372.24,
+        "headCenterDelta": 0.0047916666666765195
+      },
+      "focus": "runner-motion-static",
+      "pass": true
+    },
+    {
+      "name": "phone-en-automatic-blocked-A-focus-recovery",
+      "after": {
+        "scene": "centered",
+        "cinematic": "false",
+        "source": "http://127.0.0.1:4331/art/runner-scroll/review-b02/hold-native.png",
+        "natural": [
+          1920,
+          1080
+        ],
+        "scale": 0.4261393229166667,
+        "image": {
+          "x": -29.34375,
+          "y": -8.4375,
+          "width": 818.1875,
+          "height": 460.21875
+        },
+        "headCenterX": 196.51009114583334,
+        "copy": {
+          "left": 0,
+          "top": 337.59375,
+          "width": 393,
+          "height": 604.5625,
+          "paddingBottom": "14px"
+        },
+        "section": {
+          "width": 393,
+          "height": 942.15625
+        },
+        "overflow": false,
+        "visiblePixels": true,
+        "expectedHeadCenterX": 196.5,
+        "headCenterDelta": 0.010091145833342807
+      },
+      "recovery": "static",
+      "pass": true
+    }
+  ],
+  "errors": [],
+  "limits": [
+    "Chromium viewport emulation; physical iPhone Safari not tested."
+  ],
+  "media": [
+    {
+      "name": "hold-native.png",
+      "expected": "4ce20dce98f0c7c179631c640361f903eaa96cb386cf2ff915805b878da297af",
+      "actual": "4ce20dce98f0c7c179631c640361f903eaa96cb386cf2ff915805b878da297af",
+      "pass": true
+    },
+    {
+      "name": "lighting-hd.pack",
+      "expected": "2ed5cc9e178104b79d0a366626fd5955060cb401a969693a5c930356e87e33de",
+      "actual": "2ed5cc9e178104b79d0a366626fd5955060cb401a969693a5c930356e87e33de",
+      "pass": true
+    }
+  ],
+  "finished": "2026-12-05T01:25:50.549Z",
+  "pass": true,
+  "preliminaryHarnessNote": "Initial selector checks sampled before async arc mount; corrected explicit arc-readiness wait below.",
+  "harnessCorrections": [
+    "Initial selector sampling was too early for asynchronously mounted arc; corrected explicit arc-readiness wait.",
+    "Language link correctly navigated but default waitUntil=load exceeded 30 seconds; corrected navigation waitUntil=domcontentloaded and focused rerun passed. Earlier harness results retained separately."
+  ],
+  "browsersClosed": true
+}

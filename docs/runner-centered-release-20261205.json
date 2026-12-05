@@ -1,5 +1,5 @@
 {
-  "status": "VALIDATED_READY_TO_PUBLISH",
+  "status": "PUBLISHED_AND_LIVE_VERIFIED_BOTH_MAIN_HOSTS",
   "approvedUTC": "2026-12-05",
   "ownerInstruction": "Perfect finally nailed it, use the centered version",
   "approvedComparisonCommit": "29c456e1ab46627dbaed18d4de111c887f7d104c",
@@ -25,18 +25,81 @@
     "pageErrors": 0
   },
   "evidence": {
-    "flows": "/workspace/eva-runner-final/QA/centered-release/flow.json",
-    "selectionAndStatic": "/workspace/eva-runner-final/QA/centered-release/selector-static/report.json"
+    "localFlows": "runner-centered-release-20261205/QA/local-flow.json",
+    "selectorStatic": "runner-centered-release-20261205/QA/selector-static-report.json",
+    "liveVercel": "runner-centered-release-20261205/QA/live-vercel-flow.json",
+    "liveSite": "runner-centered-release-20261205/QA/live-site-report.json"
   },
   "allUnrelatedAppLibDashboardLowerPageFilesUnchanged": true,
   "physicalDeviceCertified": false,
   "publication": {
-    "status": "pending"
+    "vercel": {
+      "status": "READY",
+      "deploymentId": "dpl_BK46h8hVuvjhv1zxmTchRCNpKr1T",
+      "sourceCommit": "32d952429ee087dc7c5847b3b6a0c2b5636e4c56",
+      "english": "https://eva-rebranded.vercel.app/en",
+      "spanish": "https://eva-rebranded.vercel.app/es",
+      "liveFlowChecksPassed": 36
+    },
+    "sites": {
+      "status": "succeeded",
+      "version": 100,
+      "versionId": "appgprj_6ae2409926cc819180f1453af398551d~appgver_d40dbfd8aed48191b01c4586980bb899",
+      "deploymentId": "appgdep_6b1368fffb688191ae485696237c5b67",
+      "sourceCommit": "32d952429ee087dc7c5847b3b6a0c2b5636e4c56",
+      "publishedUTC": "2026-12-05T01:29:52.403941Z",
+      "audience": "public preserved",
+      "english": "https://eva-content-review.jdlagop.chatgpt.site/en",
+      "spanish": "https://eva-content-review.jdlagop.chatgpt.site/es",
+      "liveSmoke": {
+        "passed": 15,
+        "total": 15,
+        "pageErrors": 0,
+        "actualMobileNaturalExit": "PASS"
+      }
+    },
+    "documentationOnlyFollowup": "Subsequent receipt commit does not change the checked application or media."
   },
   "approvedMedia": {
     "hold-native.png": "4ce20dce98f0c7c179631c640361f903eaa96cb386cf2ff915805b878da297af",
     "native-first.png": "6771c806d74c15d7031031584e807a53f2aa93dcb825e2b2c83d41d2656ec52a",
     "lighting-hd.pack": "2ed5cc9e178104b79d0a366626fd5955060cb401a969693a5c930356e87e33de",
     "source-proof.json": "fd57a880f5c3b8e1717b4be2f3f40c892521881f11c1ee11225f4fa550280a49"
+  },
+  "deployedUICommit": "32d952429ee087dc7c5847b3b6a0c2b5636e4c56",
+  "package": {
+    "archive": "/workspace/eva-runner-final/QA/centered-release/centered-review-site.tar.gz",
+    "compressedBytes": 257133276,
+    "expandedFileBytes": 265910361,
+    "files": 935,
+    "excludedOnlyInactiveLegacyFilms": [
+      "art/runner-scroll/approach-paced-60-desktop.mp4",
+      "art/runner-scroll/approach-paced-60-mobile.mp4",
+      "art/runner-scroll/approach-reframed-60-desktop.mp4",
+      "art/runner-scroll/approach-reframed-reverse-60-desktop.mp4",
+      "art/runner-scroll/final-20261204/light-photographic-60-desktop.mp4",
+      "art/runner-scroll/final-20261204/light-photographic-reverse-60-desktop.mp4",
+      "art/runner-scroll/light-reframed-60-desktop.mp4",
+      "art/runner-scroll/light-reframed-reverse-60-desktop.mp4",
+      "art/tasso-home-video/process-1x-v1.mp4",
+      "art/tasso-home-video/process-black-v1.mp4"
+    ],
+    "allHistoricalArchiveDownloadsIncluded": true,
+    "sourceAndCurrentApplicationUnchanged": true
+  },
+  "evidenceHashes": {
+    "live-site-report.json": "01b78ceaef77ab8d8505795243b4c11be6f5c96f64e1a6b7c455cad16483b6a6",
+    "published-phone-es.png": "a5587b839ab557b2bbc81ff8d63d84c2024b02dbbb077a2e6c95b09433637c68",
+    "selector-static-report.json": "2cfbf098469850656433398ad34e2dd199005e4b0c2c6214f8f1b52aeb8ce506",
+    "local-flow.json": "0e335689b96cd6d37cdb38dec2f27bc585b6b9f7feb5d7e764ec5fae6a111174",
+    "published-desktop-skip-en.png": "9f59dba8744edc63c243e4923126bc9946db9df22f8296869deb072e4d3429ab",
+    "live-vercel-flow.json": "e3ef0e8a6bda96401f7ea721f144ab21aab321fc1def9120144f1e5845196231"
+  },
+  "liveVerification": {
+    "VercelPhoneDesktopENES": 36,
+    "publicReviewSite": 15,
+    "pageErrors": 0,
+    "allOwnedBrowsersClosed": true,
+    "physicalDevicesCertified": false
   }
 }

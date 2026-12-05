@@ -1,0 +1,282 @@
+{
+  "origin": "https://eva-content-review.jdlagop.chatgpt.site",
+  "source": "32d952429ee087dc7c5847b3b6a0c2b5636e4c56",
+  "siteVersion": 100,
+  "deployment": "appgdep_6b1368fffb688191ae485696237c5b67",
+  "profiles": [
+    {
+      "name": "phone-en-reduced",
+      "markers": [
+        {
+          "classes": "report-understanding",
+          "scene": "centered"
+        }
+      ],
+      "static": {
+        "scene": "centered",
+        "source": "https://eva-content-review.jdlagop.chatgpt.site/art/runner-scroll/review-b02/hold-native.png",
+        "natural": [
+          1920,
+          1080
+        ],
+        "headCenter": 196.51009114583334,
+        "expectedCenter": 196.5,
+        "ratio": 1.777823046105792,
+        "overflow": false
+      },
+      "pass": true
+    },
+    {
+      "name": "desktop-es-reduced",
+      "markers": [
+        {
+          "classes": "report-understanding",
+          "scene": "centered"
+        }
+      ],
+      "static": {
+        "scene": "centered",
+        "source": "https://eva-content-review.jdlagop.chatgpt.site/art/runner-scroll/review-b02/hold-native.png",
+        "natural": [
+          1920,
+          1080
+        ],
+        "headCenter": 372.2447916666667,
+        "expectedCenter": 372.24,
+        "ratio": 1.7777777777777777,
+        "overflow": false
+      },
+      "pass": true
+    },
+    {
+      "name": "desktop-en-skip",
+      "markers": [
+        {
+          "classes": "runner-arc",
+          "scene": "centered"
+        },
+        {
+          "classes": "report-understanding",
+          "scene": "centered"
+        }
+      ],
+      "question": "matrix(1, 0, 0, 1, -69.4267, 0)",
+      "static": {
+        "scene": "centered",
+        "source": "https://eva-content-review.jdlagop.chatgpt.site/art/runner-scroll/review-b02/hold-native.png",
+        "natural": [
+          1920,
+          1080
+        ],
+        "headCenter": 372.2447916666667,
+        "expectedCenter": 372.24,
+        "ratio": 1.7777777777777777,
+        "overflow": false
+      },
+      "pass": true
+    },
+    {
+      "name": "phone-es-normal",
+      "markers": [
+        {
+          "classes": "runner-arc",
+          "scene": "centered"
+        },
+        {
+          "classes": "report-understanding",
+          "scene": "centered"
+        }
+      ],
+      "question": "matrix(0.618483, 0, 0, 0.618483, -59.6667, -18.1667)",
+      "evidence": "matrix(0.618483, 0, 0, 0.618483, -59.6667, -18.1667)",
+      "beforeExit": 12,
+      "exitDelta": 181,
+      "openingBottom": -115,
+      "pass": true
+    }
+  ],
+  "media": [
+    {
+      "name": "hold-native.png",
+      "expected": "4ce20dce98f0c7c179631c640361f903eaa96cb386cf2ff915805b878da297af",
+      "ok": true,
+      "actual": "4ce20dce98f0c7c179631c640361f903eaa96cb386cf2ff915805b878da297af",
+      "pass": true
+    },
+    {
+      "name": "lighting-hd.pack",
+      "expected": "2ed5cc9e178104b79d0a366626fd5955060cb401a969693a5c930356e87e33de",
+      "ok": true,
+      "actual": "2ed5cc9e178104b79d0a366626fd5955060cb401a969693a5c930356e87e33de",
+      "pass": true
+    }
+  ],
+  "checks": [
+    {
+      "name": "phone-en-reduced hostile query+saved reference stays centered",
+      "pass": true,
+      "details": [
+        {
+          "classes": "report-understanding",
+          "scene": "centered"
+        }
+      ]
+    },
+    {
+      "name": "phone-en-reduced decoded static B02 centered",
+      "pass": true,
+      "details": {
+        "scene": "centered",
+        "source": "https://eva-content-review.jdlagop.chatgpt.site/art/runner-scroll/review-b02/hold-native.png",
+        "natural": [
+          1920,
+          1080
+        ],
+        "headCenter": 196.51009114583334,
+        "expectedCenter": 196.5,
+        "ratio": 1.777823046105792,
+        "overflow": false
+      }
+    },
+    {
+      "name": "published hold-native.png browser-fetch hash",
+      "pass": true,
+      "details": "4ce20dce98f0c7c179631c640361f903eaa96cb386cf2ff915805b878da297af"
+    },
+    {
+      "name": "published lighting-hd.pack browser-fetch hash",
+      "pass": true,
+      "details": "2ed5cc9e178104b79d0a366626fd5955060cb401a969693a5c930356e87e33de"
+    },
+    {
+      "name": "desktop-es-reduced hostile query+saved reference stays centered",
+      "pass": true,
+      "details": [
+        {
+          "classes": "report-understanding",
+          "scene": "centered"
+        }
+      ]
+    },
+    {
+      "name": "desktop-es-reduced decoded static B02 centered",
+      "pass": true,
+      "details": {
+        "scene": "centered",
+        "source": "https://eva-content-review.jdlagop.chatgpt.site/art/runner-scroll/review-b02/hold-native.png",
+        "natural": [
+          1920,
+          1080
+        ],
+        "headCenter": 372.2447916666667,
+        "expectedCenter": 372.24,
+        "ratio": 1.7777777777777777,
+        "overflow": false
+      }
+    },
+    {
+      "name": "desktop-en-skip hostile query+saved reference stays centered",
+      "pass": true,
+      "details": [
+        {
+          "classes": "runner-arc",
+          "scene": "centered"
+        },
+        {
+          "classes": "report-understanding",
+          "scene": "centered"
+        }
+      ]
+    },
+    {
+      "name": "desktop-en-skip decoded static B02 centered",
+      "pass": true,
+      "details": {
+        "scene": "centered",
+        "source": "https://eva-content-review.jdlagop.chatgpt.site/art/runner-scroll/review-b02/hold-native.png",
+        "natural": [
+          1920,
+          1080
+        ],
+        "headCenter": 372.2447916666667,
+        "expectedCenter": 372.24,
+        "ratio": 1.7777777777777777,
+        "overflow": false
+      }
+    },
+    {
+      "name": "desktop-en-skip Skip focuses static anchor",
+      "pass": true
+    },
+    {
+      "name": "phone-es-normal hostile query+saved reference stays centered",
+      "pass": true,
+      "details": [
+        {
+          "classes": "runner-arc",
+          "scene": "centered"
+        },
+        {
+          "classes": "report-understanding",
+          "scene": "centered"
+        }
+      ]
+    },
+    {
+      "name": "phone-es-normal Q/E actual camera match",
+      "pass": true,
+      "details": {
+        "question": "matrix(0.618483, 0, 0, 0.618483, -59.6667, -18.1667)",
+        "evidence": "matrix(0.618483, 0, 0, 0.618483, -59.6667, -18.1667)"
+      }
+    },
+    {
+      "name": "phone-es-normal natural exit begins without teleport",
+      "pass": true,
+      "details": 181
+    },
+    {
+      "name": "phone-es-normal actual next chapter reached",
+      "pass": true,
+      "details": -115
+    },
+    {
+      "name": "phone-en-normal-arc-markers hostile arc and static markers centered",
+      "pass": true,
+      "details": [
+        {
+          "classes": "runner-arc",
+          "scene": "centered"
+        },
+        {
+          "classes": "report-understanding",
+          "scene": "centered"
+        }
+      ]
+    },
+    {
+      "name": "desktop-es-normal-arc-markers hostile arc and static markers centered",
+      "pass": true,
+      "details": [
+        {
+          "classes": "runner-arc",
+          "scene": "centered"
+        },
+        {
+          "classes": "report-understanding",
+          "scene": "centered"
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "blockedMutations": [],
+  "limits": [
+    "Chromium viewport emulation; physical devices not tested."
+  ],
+  "pass": true,
+  "passedChecks": 15,
+  "totalChecks": 15,
+  "finished": "2026-12-05T01:31:50.494Z",
+  "browsersClosed": true
+}

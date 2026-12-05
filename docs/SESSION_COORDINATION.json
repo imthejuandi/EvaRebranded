@@ -1,4 +1,50 @@
 {
+  "current_centered_runner_release": {
+    "ownerApproved": true,
+    "selection": "centered",
+    "status": "PUBLISHED_AND_LIVE_VERIFIED_BOTH_MAIN_HOSTS",
+    "approvedComparisonCommit": "29c456e1ab46627dbaed18d4de111c887f7d104c",
+    "releaseRecord": "runner-centered-release-20261205.json",
+    "preserve": "All current lower-page content, B02 photography, shared camera, independent reading layer and native scroll handoff",
+    "physicalDeviceCertified": false,
+    "sourceCommit": "32d952429ee087dc7c5847b3b6a0c2b5636e4c56",
+    "publication": {
+      "vercel": {
+        "status": "READY",
+        "deploymentId": "dpl_BK46h8hVuvjhv1zxmTchRCNpKr1T",
+        "sourceCommit": "32d952429ee087dc7c5847b3b6a0c2b5636e4c56",
+        "english": "https://eva-rebranded.vercel.app/en",
+        "spanish": "https://eva-rebranded.vercel.app/es",
+        "liveFlowChecksPassed": 36
+      },
+      "sites": {
+        "status": "succeeded",
+        "version": 100,
+        "versionId": "appgprj_6ae2409926cc819180f1453af398551d~appgver_d40dbfd8aed48191b01c4586980bb899",
+        "deploymentId": "appgdep_6b1368fffb688191ae485696237c5b67",
+        "sourceCommit": "32d952429ee087dc7c5847b3b6a0c2b5636e4c56",
+        "publishedUTC": "2026-12-05T01:29:52.403941Z",
+        "audience": "public preserved",
+        "english": "https://eva-content-review.jdlagop.chatgpt.site/en",
+        "spanish": "https://eva-content-review.jdlagop.chatgpt.site/es",
+        "liveSmoke": {
+          "passed": 15,
+          "total": 15,
+          "pageErrors": 0,
+          "actualMobileNaturalExit": "PASS"
+        }
+      },
+      "documentationOnlyFollowup": "Subsequent receipt commit does not change the checked application or media."
+    },
+    "latestUserSelection": "Centred version approved and applied to both existing main hosts",
+    "liveVerification": {
+      "VercelPhoneDesktopENES": 36,
+      "publicReviewSite": 15,
+      "pageErrors": 0,
+      "allOwnedBrowsersClosed": true,
+      "physicalDevicesCertified": false
+    }
+  },
   "current_runner_repair": {
     "date": "2026-12-04",
     "status": "Published both hosts; live EN/ES phone56/56 and desktop88/88 checks pass within declared scope; strict J03 global timing FIX remains",
@@ -794,14 +840,5 @@
       "allOwnedBrowsersClosed": true
     }
   },
-  "runner_acceptance_checklist": "docs/runner-acceptance-checklist-20261204.md",
-  "current_centered_runner_release": {
-    "ownerApproved": true,
-    "selection": "centered",
-    "status": "validated; publishing existing main hosts",
-    "approvedComparisonCommit": "29c456e1ab46627dbaed18d4de111c887f7d104c",
-    "releaseRecord": "runner-centered-release-20261205.json",
-    "preserve": "All current lower-page content, B02 photography, shared camera, independent reading layer and native scroll handoff",
-    "physicalDeviceCertified": false
-  }
+  "runner_acceptance_checklist": "docs/runner-acceptance-checklist-20261204.md"
 }

@@ -1,5 +1,10 @@
 # EVA runner — consolidated acceptance checklist
 
+> Latest owner selection: the centred original dark HD B02 composition is now
+> published on both main hosts. Read [the current centred release](runner-centered-release-20261205.md)
+> and its JSON ledger first. The25 requirements below remain active; older
+> publication identities and per-release evidence columns are historical.
+
 **Published and verified on both live hosts.** This is the accumulated runner specification. Current UI fingerprint is `2d914e26be083ae7782c62e3d03b07ad8f275307be9a9df66c10e519c6800e7c`. Fresh rendered checks and exact-identity preservation are distinguished below; no universal or physical-device performance guarantee is implied.
 
 Baseline before this correction: runtime `376eac6c285669851995d435da9c0523af698743`, documentation `13b7dd2630ea439b50426fd9fcb34861506c6217`, UI fingerprint `abf7940b4329500d413d24cd95f742b70c4aca17ae2e769dca42522cc4931dfe`. The latest owner instruction adds backlight parity after Skip; it does not authorise undoing the accepted photography, camera, copy, layout or scroll recovery.

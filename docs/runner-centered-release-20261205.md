@@ -20,8 +20,8 @@ remain on hold.
 
 ## Verification and release identities
 
-Status: checked centred release ready for publication. Current checks and eventual
-native publication receipts are recorded in `runner-centered-release-20261205.json`.
+Status: published and live-verified on both main hosts; Vercel passes36/36
+live flow checks and the public review Site passes15/15 bounded live checks. Current checks and native publication receipts are recorded in `runner-centered-release-20261205.json`.
 Prior comparison evidence:45 logic tests,36 mobile/desktop flow checks,
 12 static profiles,6,600 numerical camera poses and13 published-preview checks.
 Only exact unchanged dependencies reuse that evidence. Fresh production checks
@@ -31,3 +31,11 @@ and static fallback. Browser simulations do not certify physical iPhone timing.
 Preserve [the consolidated25-point requirements](runner-acceptance-checklist-20261204.md).
 Its older publication identities and per-release evidence columns are historical;
 this selected composition and its new receipts govern the current release.
+
+Deployed UI commit: `32d952429ee087dc7c5847b3b6a0c2b5636e4c56`.
+Vercel production is READY; the public review Site is version100, succeeded.
+Later receipt-only source commits do not replace this runtime identity.
+
+Final evidence is retained in [the release QA folder](runner-centered-release-20261205/QA/).
+All owned browsers are closed. Production selected framing is centred even
+with old review queries/session preferences; the comparison archive stays historical.
