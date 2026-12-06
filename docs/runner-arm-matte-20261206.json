@@ -1,5 +1,5 @@
 {
-  "status": "REVIEWED_READY_FOR_PUBLICATION",
+  "status": "PUBLISHED_AND_LIVE_VERIFIED_BOTH_MAIN_HOSTS",
   "baseCommit": "98a7a3dcb8d26d7445171335359e4e727a081350",
   "ownerFeedback": "The arm still morphs, fix it, use agents to verify",
   "diagnosis": "The arm PNG contained scalloped alpha holes and source-field-black edge RGB, visible as morphing black teeth at B28\u201365. Overlay-hidden browser causal test removed the defect. Prior Dec5 broad visual PASS did not cover this defect and is superseded.",
@@ -26,12 +26,16 @@
     "independentCompositor": "PASS on B27/43/58/67 old/new actual-bank reconstruction",
     "independentBrowser": "PASS at393x844,589x724,1440x900; continuous29\u201347fps captures; all captured B28\u201365 edges inspected; no pageerrors; matching Q/E camera.",
     "ASequence": "All281 distinct captured A frames reviewed sequentially; no additional abrupt arm morph identified beforeB.",
-    "independentAgents": 3
+    "independentAgents": 3,
+    "liveVercel": "PASS: exact new asset URL/hash, actual middle-frame edges, 459 viewport frames at46.76fps, natural exit, zero page errors",
+    "livePublicSite102": "PASS: exact new asset URL/hash, forward/reverse/replay actual critical edges,655 viewport frames at43.86fps, unchanged Q/E camera, natural exit to normal/range chapter, zero page errors",
+    "ownedBrowsersClosed": true
   },
   "reviewLoops": {
     "used": 1,
     "cap": 3,
-    "finalFeedback": "Sawtooth band and dark halo removed; anatomy remains attached; no geometry/timing/camera change."
+    "finalFeedback": "Sawtooth band and dark halo removed; anatomy remains attached; no geometry/timing/camera change.",
+    "finalIntegratedAndLiveChecks": "PASS on exact published bytes; no route interception"
   },
   "limits": [
     "Software Chromium viewports; not physical iPhone/Safari certification.",
@@ -40,8 +44,48 @@
   ],
   "evidenceDirectory": "runner-arm-matte-20261206",
   "publication": {
-    "vercel": "pending",
-    "sites": "pending"
+    "uiCommit": "9edf4547b935576f962e3bc132efc8f898e4c096",
+    "vercel": {
+      "status": "READY",
+      "deploymentId": "dpl_7gMSSnQZtWofi4PRtPRD3BJZEHaR",
+      "projectId": "prj_Xc9yLo3ArIN3QQxQwezjj0VNZWLQ",
+      "sourceCommit": "9edf4547b935576f962e3bc132efc8f898e4c096",
+      "english": "https://eva-rebranded.vercel.app/en",
+      "spanish": "https://eva-rebranded.vercel.app/es"
+    },
+    "sites": {
+      "status": "succeeded",
+      "deploymentId": "appgdep_6b1555727f208191b20458ddd1c06d6c",
+      "version": 102,
+      "versionId": "appgprj_6ae2409926cc819180f1453af398551d~appgver_d90f2c4291248191938b48c29c43fc2f",
+      "sourceCommit": "9edf4547b935576f962e3bc132efc8f898e4c096",
+      "publishedUTC": "2026-12-06T12:30:58.322157+00:00",
+      "audience": "public preserved",
+      "english": "https://eva-content-review.jdlagop.chatgpt.site/en",
+      "spanish": "https://eva-content-review.jdlagop.chatgpt.site/es"
+    },
+    "documentationFollowup": "A later documentation-only commit does not change application/media or republish the checked UI.",
+    "customerDomainCutover": "ON_HOLD"
   },
-  "customerDomainCutover": "ON_HOLD"
+  "customerDomainCutover": "ON_HOLD",
+  "deployedUICommit": "9edf4547b935576f962e3bc132efc8f898e4c096",
+  "evidenceHashes": {
+    "BASELINE-FAILURE.json": "f674dd1719c232c8527888eb138a785d88cbf8562c6d5acd8dca044930c17a64",
+    "SOURCE-REVIEW.json": "6f7d0bc85b8ba967df88dd9bf4474631c92e6823ac32aa4a970779ab6e8cf019",
+    "PACKAGE.json": "bae290f3b1a460f1dd81758ef71a9d24f1ddf16874c2d2d40eacac9c94c7fed2",
+    "PUBLICATION.json": "62d29a2be09e16c4683c8e9acc5bcefea405375a16e9d24710954fb62e920c87",
+    "live-vercel-middle-frame.jpg": "325f31d3e76f41ceeaa33ab2d740e1579f2464d92c9236f568381f49f472e6dc",
+    "ALL148-COMPOSITES.json": "83cd5ffc886f868946ac247aae0ebfe79a964ed9b5396f1d353352ccddf99f46",
+    "corrected-matte.png": "8d951077369e184fe04424070a4b2514608797db4e7e3ec963e266a35d116451",
+    "BROWSER-REVIEW.json": "d9bf472fffdbcd62359ff74a2bbf94eee7e77406157a70eb0eec6ce34e438ebb",
+    "MATTE-OPERATOR.py": "2d03a496d1c713617f0cf02f245e3eae45a62e1c5ce9dc239b6cc78c20030192",
+    "old-matte.png": "6889aee7c87aff9f11a5a1e1547dd24c3d11ed9cb54b6ff325cb418702270f34",
+    "COMPOSITOR-REVIEW.json": "bd290ee682591b431fb19666301c3f39415f5db3453ec072fb88a7c992802226",
+    "LIVE-VERCEL-RECEIPT.json": "7a29a23f771edf4a77b8aa811820fb933600aa7d55b7bc377e8fe44bd76bd759",
+    "CONTAMINATION.json": "e67f31ba21a861685f90999f18250e94326167930e6c4407c7214fe1a049b339",
+    "MATTE-METADATA.json": "6e9c1b9f2c623df2d03964d090655304b80cf967892e4b48a8e8f66730065028",
+    "phone-B54-candidate.jpg": "8abbb368f9f6068afd02a57d3a304d996fe5627a26259a35d509c9f572dddb09",
+    "before-after.jpg": "b31ca7dd7d649689818be3ca7fd2d8a624f81ab4b55dfca45ce1eba9aca032e0",
+    "LIVE-SITE-RECEIPT.json": "426093d09058cf3aa7ab0f298444c821eee3e8dd25dce9f65b6702df7babc198"
+  }
 }

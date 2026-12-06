@@ -2,8 +2,36 @@
   "current_arm_matte_release": {
     "document": "docs/runner-arm-matte-20261206.md",
     "record": "docs/runner-arm-matte-20261206.json",
-    "status": "REVIEWED_READY_FOR_PUBLICATION",
-    "precedence": "Only repaired arm matte/cache version supersede Dec5 source; original centered B02 and all prior other content remain exact."
+    "status": "PUBLISHED_AND_LIVE_VERIFIED_BOTH_MAIN_HOSTS",
+    "precedence": "Only repaired arm matte/cache version supersede Dec5 source; original centered B02 and all prior other content remain exact.",
+    "deployedUICommit": "9edf4547b935576f962e3bc132efc8f898e4c096",
+    "publication": {
+      "uiCommit": "9edf4547b935576f962e3bc132efc8f898e4c096",
+      "vercel": {
+        "status": "READY",
+        "deploymentId": "dpl_7gMSSnQZtWofi4PRtPRD3BJZEHaR",
+        "projectId": "prj_Xc9yLo3ArIN3QQxQwezjj0VNZWLQ",
+        "sourceCommit": "9edf4547b935576f962e3bc132efc8f898e4c096",
+        "english": "https://eva-rebranded.vercel.app/en",
+        "spanish": "https://eva-rebranded.vercel.app/es"
+      },
+      "sites": {
+        "status": "succeeded",
+        "deploymentId": "appgdep_6b1555727f208191b20458ddd1c06d6c",
+        "version": 102,
+        "versionId": "appgprj_6ae2409926cc819180f1453af398551d~appgver_d90f2c4291248191938b48c29c43fc2f",
+        "sourceCommit": "9edf4547b935576f962e3bc132efc8f898e4c096",
+        "publishedUTC": "2026-12-06T12:30:58.322157+00:00",
+        "audience": "public preserved",
+        "english": "https://eva-content-review.jdlagop.chatgpt.site/en",
+        "spanish": "https://eva-content-review.jdlagop.chatgpt.site/es"
+      },
+      "documentationFollowup": "A later documentation-only commit does not change application/media or republish the checked UI.",
+      "customerDomainCutover": "ON_HOLD"
+    },
+    "latestFeedbackResolved": "Black scalloped matte visible at B28\u201365 removed; middle-frame shoulder edge verified on both live hosts, including reverse/replay.",
+    "verification": "Three agents; all148 source composites, three actual candidate sizes, final non-intercepted live phone checks; not a physical-device certification.",
+    "documentationFollowup": "Subsequent receipt-only commit leaves deployed UI9edf454 unchanged."
   },
   "current_right_arm_release": {
     "document": "docs/runner-right-arm-repair-20261205.md",

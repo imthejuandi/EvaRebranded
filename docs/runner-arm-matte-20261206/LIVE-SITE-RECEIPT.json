@@ -1,0 +1,109 @@
+{
+  "verdict": "PASS_WITHIN_LIVE_SITE_PHONE_SCOPE",
+  "runtime": "9edf4547b935576f962e3bc132efc8f898e4c096",
+  "nativeSiteVersion": 102,
+  "origin": "https://eva-content-review.jdlagop.chatgpt.site/en",
+  "interceptionUsed": false,
+  "asset": {
+    "src": "https://eva-content-review.jdlagop.chatgpt.site/art/runner-scroll/final-20261204/arm-light-handoff.png?v=arm-matte-20261206",
+    "data": "/art/runner-scroll/final-20261204/arm-light-handoff.png?v=arm-matte-20261206",
+    "complete": true,
+    "w": 650,
+    "h": 665,
+    "status": 200,
+    "sha256": "16b4fb568e2c31cd2206c26e63bd732363a36ec243a7c79c92773d32b5572cf6"
+  },
+  "capture": {
+    "frames": 655,
+    "fps": 43.86336121212595,
+    "criticalActualFramesInspected": {
+      "forward": [
+        28,
+        30,
+        32,
+        34,
+        36,
+        37,
+        40,
+        42,
+        43,
+        48,
+        49,
+        52,
+        53,
+        55,
+        56,
+        59,
+        60,
+        64,
+        65
+      ],
+      "reverse": [
+        65,
+        64,
+        63,
+        62,
+        59,
+        58,
+        54,
+        52,
+        50,
+        48,
+        47,
+        45,
+        41,
+        39,
+        38,
+        35,
+        33,
+        32,
+        28
+      ],
+      "replay": [
+        28,
+        30,
+        31,
+        34,
+        35,
+        36,
+        37,
+        38,
+        40,
+        41,
+        42,
+        44,
+        46,
+        48,
+        49,
+        52,
+        53,
+        54,
+        55,
+        56,
+        59,
+        61,
+        64,
+        65
+      ]
+    }
+  },
+  "finding": "Actual new-production forward, reverseEtoQ and replayE B28\u201365 sampled edges remain smooth with no black scalloped fringe, holes or duplicate contour observed. Full-size forwardB53/reverseB52 photographs preserve attachment.",
+  "QEcameraIdentical": true,
+  "cameraQuestion": [
+    "matrix(0.618483, 0, 0, 0.618483, -59.6667, -18.1667)"
+  ],
+  "cameraEvidence": [
+    "matrix(0.618483, 0, 0, 0.618483, -59.6667, -18.1667)"
+  ],
+  "naturalExit": {
+    "y": 1009,
+    "openingBottom": -153,
+    "phase": "evidence"
+  },
+  "pageErrors": [],
+  "ownedBrowserClosed": true,
+  "limits": [
+    "Chromium viewport393x844, not physical-device certification.",
+    "Captured frames exceed10fps; authored all60fps source frames are a separate audit."
+  ]
+}

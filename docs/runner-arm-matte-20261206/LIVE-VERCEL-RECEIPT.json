@@ -1,0 +1,55 @@
+{
+  "verdict": "PASS_WITHIN_LIVE_VERCEL_PHONE_SCOPE",
+  "runtime": "9edf4547b935576f962e3bc132efc8f898e4c096",
+  "origin": "https://eva-rebranded.vercel.app/en",
+  "interceptionUsed": false,
+  "asset": {
+    "src": "https://eva-rebranded.vercel.app/art/runner-scroll/final-20261204/arm-light-handoff.png?v=arm-matte-20261206",
+    "data": "/art/runner-scroll/final-20261204/arm-light-handoff.png?v=arm-matte-20261206",
+    "complete": true,
+    "w": 650,
+    "h": 665,
+    "status": 200,
+    "sha256": "16b4fb568e2c31cd2206c26e63bd732363a36ec243a7c79c92773d32b5572cf6"
+  },
+  "capture": {
+    "frames": 459,
+    "fps": 46.75908632758367,
+    "criticalActualFramesInspected": [
+      28,
+      30,
+      32,
+      34,
+      36,
+      38,
+      41,
+      42,
+      44,
+      47,
+      48,
+      49,
+      50,
+      52,
+      54,
+      56,
+      58,
+      60,
+      61,
+      64,
+      65
+    ]
+  },
+  "finding": "Actual new-production B28\u201365 sampled edges are smooth; black scallops/holes are absent. Full transition and matchingQ/E photograph remain coherent.",
+  "naturalExit": {
+    "y": 876,
+    "openingBottom": -20,
+    "phase": "evidence"
+  },
+  "pageErrors": [],
+  "ownedBrowserClosed": true,
+  "limits": [
+    "Chromium viewport393x844, not physical-device certification.",
+    "Captured frames exceed10fps; all native source60fps frames are a separate source audit."
+  ],
+  "retainedIncompleteRun": "../live-vercel-393x844/report.json: browser capture succeeded; Node API client direct-network request failed before naturalexit. This run uses working browserfetch for actualhash and completesexit."
+}

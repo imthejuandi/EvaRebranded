@@ -10,5 +10,17 @@
   "edgeRGBChangedPixels": 18831,
   "allEnclosedAlphaHolesFilled": 1327,
   "method": "Constant-field full photographic foreground mask >40nativeRGB codes, largest connected component, fill allholes,3pxclose,0.8pxmatte. Smooth22pxleft/18pxtop attachment to original B.9pxerosion nearest recorded skin edge-color extension only where photographic edge is partially contaminated. No pose/geometry/body synthesis.",
-  "limitations": "Threshold matte may slightly tighten native softedge; requires exact B43/58/browser and all148composite review."
+  "limitations": "Threshold matte may slightly tighten native softedge; requires exact B43/58/browser and all148composite review.",
+  "reproductionInput": {
+    "trackedSource": "public/art/runner-scroll/final-20261204/approach-complete-hold-60-desktop.png",
+    "crop": [
+      1660,
+      773,
+      2310,
+      1438
+    ],
+    "RGBSHA256": "0894abe447b45c9c23a936d6b0580bb8bc7a8a380734f665924d8fae554e6fe1",
+    "operator": "MATTE-OPERATOR.py",
+    "note": "Frozen QA operator reads this exact RGB crop as raw-arm-rgb.png; no source/body resynthesis."
+  }
 }
