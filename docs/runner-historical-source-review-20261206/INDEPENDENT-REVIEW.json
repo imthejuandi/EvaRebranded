@@ -1,0 +1,72 @@
+{
+  "scope": "Independent historical-source judging, no implementation/generation/credits",
+  "recommendedExistingSource": {
+    "file": "/workspace/eva-runner-final/site/public/art/runner-scroll/approach-unpaced-60-desktop.mp4",
+    "sha256": "cc4aef11e207d178ad5f69a4950f45f7915375610767b714f6fba4d343e473e0",
+    "dimensions": [
+      1920,
+      1080
+    ],
+    "fps": 60,
+    "frames": 300,
+    "duration": 5
+  },
+  "whyStrongest": [
+    "Reuses original natural visible upper-body photography without synthesized lower-arm extension.",
+    "Original1x300-frame cadence, without the275-frame paced speedup.",
+    "No baked lower/left inset matte from reframed version; reading shade can remain independently owned by actual words.",
+    "Original darkB02 companion matches the same subject/face/photographic scene and stays the accepted final silhouette."
+  ],
+  "criticalLimitations": [
+    "Native author photograph ends at1080: full elbow/lowerforearm is not captured. It is not evidence that a complete lower arm was ever natural.",
+    "Native source fist fades in its last~0.5s, visibly betweenF265\u2013285. This is baked into oldfootage.",
+    "Earlier centered approval moved source truncation outsidephone framing; that was a framing choice and not full-arm anatomical approval.",
+    "Existing sources do not support claiming a free pixel-exact complete new arm at the current expanded crop."
+  ],
+  "bestCleanLiteralPoseInterval": {
+    "frames": [
+      240,
+      255
+    ],
+    "timeSeconds": [
+      4.0,
+      4.25
+    ],
+    "meaning": "Pre-fade original authored portrait with visible fist; lowerelbow remains outsideframe. Tighter preferred reviewstop is4.25s, before literal original24F105\u2013108 fade onset. Needs endtiming/Bhandoff evaluation if selected."
+  },
+  "rankedAlternatives": [
+    {
+      "rank": 1,
+      "name": "Original HD60 unpaced native source",
+      "recommendation": "Strongest reuse basis; show originalframing openly and evaluate tailfade."
+    },
+    {
+      "rank": 2,
+      "name": "Original native24 source",
+      "recommendation": "Best source provenance but longerhairtrail and24fps; not preferable to existing60fps derivative for playback."
+    },
+    {
+      "rank": 3,
+      "name": "Original Matched Portrait720p screenrecording",
+      "recommendation": "Best memory/reference of formerwebsite success, not productionmedia: bakedsitecopy/UI andcompressed720p."
+    }
+  ],
+  "rejectedReuse": [
+    "Paced275frame source: shortened4.583s cadence revives speedup concern.",
+    "Reframed300frame source: baked lower/left matte revives premature cutoff/shading.",
+    "Extended Dec4/current complete: generated lowerarm carries the exact new defect."
+  ],
+  "evidence": [
+    "unpaced-ending-all-critical.jpg",
+    "0-approach-desktop.mp4.png",
+    "1-approach-unpaced-60-desktop.mp4.png",
+    "2-approach-paced-60-desktop.mp4.png",
+    "3-approach-reframed-60-desktop.mp4.png",
+    "../source/unpaced60-10fps-contact.jpg",
+    "../source/attachment-10fps-contact.jpg"
+  ],
+  "noAppOrPublicEdits": true,
+  "universalProductionPass": false,
+  "recommendedReviewClip": "../source/unpaced60-review-stop-at-4p25s.mp4",
+  "newOwnerDirection": "Use historical existing footage, no credit spend or new generation; analysis/recommendation before integration."
+}

@@ -1,0 +1,84 @@
+{
+  "scope": "Read-only actual existing media audit; no credits, generation, app edits, deployment or new limb reconstruction. Review clips use existingsource only, with explicitly disclosed early hold.",
+  "bestExistingMaster": "unpaced60",
+  "bestNativeTruth": "original24",
+  "recommendedStop": "original24 F102\u2013F104 (4.25\u20134.333seconds), before authoredhandfade; corresponding unpaced60aroundF255\u2013260",
+  "ranking": [
+    {
+      "rank": 1,
+      "asset": "unpaced60",
+      "why": "FullHD60fpsoriginal approach preserves original photographic anatomy and avoids extra1.30retime; cleanest existing playbackmaster.",
+      "requiredTreatment": "Use native upperbody composition; choose pre-fade stop. Do not copy entire end unmodified, because hand fades."
+    },
+    {
+      "rank": 2,
+      "asset": "original24",
+      "why": "Earliest preserved exact native119frame approach; highest source-truth, excellent clear upperbody.",
+      "tradeoff": "24fpsdelivery and same authoredhandfade; use as original reference/truth rather than reinterpolating native pose."
+    },
+    {
+      "rank": 3,
+      "asset": "attachment",
+      "why": "Strongest visual composition/timing reference across threephases and originaldarkB02 silhouette.",
+      "tradeoff": "1280\u00d7720screenrecording/composedUI, not clean media source. Elbow not visible; same handfade. Do not use recording as runtimefilm."
+    }
+  ],
+  "rejectedAsRestoration": [
+    "paced60: extra1.30averageretime changes speed; no better arm photography",
+    "reframed60: adds bottom mask/hard source cutoff; no better anatomy",
+    "current/v4/v5complete: extended generated lower arm already contains elongation, so reverting only a recent commit is insufficient"
+  ],
+  "anatomyBoundary": "No clean earlier matching uncropped full-lower-arm master found. Original source has a naturally cropped upperbody1080-high shot. Its visible upperbody is more trustworthy; do not describe the unpictured elbow as anatomically certified or claim the old fullarm was proven perfect.",
+  "reviewCoverage": {
+    "original24WholeClip": "50samplesat10fps plus all29nativeendingframesF90..118",
+    "unpaced60WholeClip": "50samplesat10fps",
+    "paced60WholeClip": "46samplesat10fps",
+    "reframed60WholeClip": "50samplesat10fps",
+    "currentWholeClip": "50samplesat10fps",
+    "attachment": "31overview at2fps plus37actualstop samplesat10fps from4.5\u20138.2s"
+  },
+  "proof": [
+    "original24-ending-every-frame.jpg",
+    "stopped-original-vs-current.jpg",
+    "attachment-stop-10fps.jpg",
+    "original-ending-hand-and-B0-alignment.json"
+  ],
+  "reviewClips": [
+    "original24-source-ending.mp4",
+    "original24-review-stop-at-F105.mp4",
+    "unpaced60-review-stop-at-4p25s.mp4"
+  ],
+  "assets": {
+    "original24": {
+      "path": "/workspace/eva-runner-final/site/public/art/runner-scroll/approach-desktop.mp4",
+      "bytes": 2317630,
+      "sha256": "1f1f6516d598061ac6093e5e26cc50d3422ba6d96c8c61b2a0a1fba541dc3a00"
+    },
+    "unpaced60": {
+      "path": "/workspace/eva-runner-final/site/public/art/runner-scroll/approach-unpaced-60-desktop.mp4",
+      "bytes": 2858626,
+      "sha256": "cc4aef11e207d178ad5f69a4950f45f7915375610767b714f6fba4d343e473e0"
+    },
+    "paced60": {
+      "path": "/workspace/eva-runner-final/site/public/art/runner-scroll/approach-paced-60-desktop.mp4",
+      "bytes": 2786751,
+      "sha256": "ac6736a37b50a020b64b9e82375b1449246ccd2ab92728d3058176e4fc4e728b"
+    },
+    "reframed60": {
+      "path": "/workspace/eva-runner-final/site/public/art/runner-scroll/approach-reframed-60-desktop.mp4",
+      "bytes": 2546312,
+      "sha256": "f420394376b5c5053838b1785e76485b699d7d1775cc9be05f373d1066121538"
+    },
+    "current": {
+      "path": "/workspace/eva-runner-final/site/public/art/runner-scroll/final-20261204/approach-complete-60-desktop.mp4",
+      "bytes": 8284658,
+      "sha256": "8a7728e92a4848d51f35b25c4e3f079555c5c443e21ffe64390e53caed95e605"
+    },
+    "attachment": {
+      "path": "/workspace/attachments/664745f6-4f42-4e44-aaba-647f4bb70578/EVA Runner - Matched Portrait.mp4",
+      "bytes": 2472477,
+      "sha256": "da007d4b506b09b0ced11697b2a32fdc5a590960d9dd51aa1a7657720bbf4f70"
+    }
+  },
+  "B02Match": "F102head/torso uniform similarity1.01086, medianmatchedfeature residual1.011px,p95=1.815px. No body/limb warp applied. Awebsite handoff still needs actual rendering if selected."
+}

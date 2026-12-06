@@ -1,5 +1,19 @@
 # EVA landing refinement
 
+## Latest owner direction — reuse historical runner footage
+
+The owner declined new credit spending and requested analysis of earlier existing videos where the stopped screen-right/anatomical-left arm was natural. DO NOT submit the staged20-credit Higgsfield quote or make new generations. The old async budget question is superseded. Current task is historical video/pose comparison and selection of the strongest usable prior source, with existing approved centered dark B02 and other landing requirements retained. Read [the historical source recommendation](docs/runner-historical-source-review-20261206.md) first; detailed QA is in `/workspace/eva-runner-final/QA/history-reuse-20261206/`. Prior failed motion reconstructions remain quarantined. Unpublished exposure/version changes were archived and restored from runtime files. The selected original unpaced60 source needs original-plane/layout and stop/B02 handoff integration before publication.
+
+
+## Active stopped-arm anatomy repair — 6 December 2026
+
+The owner reports the anatomical LEFT arm on SCREEN RIGHT is still elongated/morphed in the stopped clear A299 pose. This is baked into the A movie/hold; prior matte/fringe PASS does not establish anatomy. Read `/workspace/eva-runner-final/QA/stopped-arm-20261206/ACTIVE-HANDOFF.json` and `ACCEPTANCE.md` before continuing. Live UI remains9edf454 / public Site102; no new runtime has been published for this feedback.
+
+Candidate3b source (`photo-option/A299-photo-arm-candidate3b.png`, SHA f90101ce037fb66e8ea57b2c534ace6d18d1a4265c22f83cf0e09ce060916242) passes independent anatomy and actual393/589/1440 stopped-pose review. Three local moving-source methods failed shoulder/hand continuity; none may be encoded. A five-second1080p Higgsfield Genjutsu Lite repair is fully prepared/quoted at20credits, but NO job has been submitted. That20-credit request is now superseded by the owner's explicit no-credit historical-reuse direction. Do not submit it.
+
+Earlier arm/support exposure and media-version experiments were archived under the historical-reuse QA and restored from runtime files. New A forward/reverse/hold/fallback and matching actual-native-F299 lighting plate must be generated from an accepted moving result, then the whole website transition checked. Preserve original centered dark HD B02 head/halo, camera/cadence, reading/scroll clocks, all lower content and customer-domain hold. Do not declare the live bug fixed from an improved still or a clean fringe alone.
+
+
 ## Current runner arm matte — 6 December 2026
 
 Read [the arm matte release](docs/runner-arm-matte-20261206.md) first. Owner reproduction supersedes the Dec5 arm visual PASS: its alpha had scalloped holes and black fringe visible at B28–65. The corrected PNG uses one smooth connected matte and recorded edge colour, with an independent `arm-matte-20261206` cache version. Require literal middle-frame shoulder-edge review, including B43–58; hand-connected endpoint checks alone miss this defect. Preserve every native movie/bank, centred original dark B02, camera, CSS, timing, scrolling and all lower content.

@@ -1,0 +1,136 @@
+{
+  "status": "HISTORICAL_SOURCE_AUDIT_COMPLETE_NO_RUNTIME_CHANGE",
+  "ownerDirection": "No credits or generation; recover prior videos and analyze best reusable source.",
+  "finding": "Earlier original-bust videos do not display the elongated complete elbow; the current full stopped arm was added beyond the original1080photo plane. No earlier fully visible anatomically correct stopped elbow was found in the audited approach family.",
+  "best": {
+    "file": "/workspace/eva-runner-final/site/public/art/runner-scroll/approach-unpaced-60-desktop.mp4",
+    "relativePath": "public/art/runner-scroll/approach-unpaced-60-desktop.mp4",
+    "SHA256": "cc4aef11e207d178ad5f69a4950f45f7915375610767b714f6fba4d343e473e0",
+    "width": 1920,
+    "height": 1080,
+    "r_frame_rate": "60/1",
+    "duration": "5.000000",
+    "nb_frames": "300",
+    "rank": 1,
+    "recommendation": "Strongest reusable original A take",
+    "strengths": [
+      "Original1920x1080 authored photo bounds; no generated long-elbow/lowerbody extension",
+      "Five seconds300frames60fps; precedes accelerated retime",
+      "Unmasked source permits current independent text/reading layer instead of baked bottom shade",
+      "Same original close-up subject/pose family as approvedB02"
+    ],
+    "tradeoffs": [
+      "Original source already contains authored camera move, slowdown and late hand fade; not a perfect uncropped physical-arm master",
+      "End composition is a bust: full elbow/forearm is outside the photographed plane",
+      "Older long hair glow and field seams require preserved existing local corrections if reused in modern compositor",
+      "Must validate current hero entry/pose/reading/source bounds; cannot just swap a2880x3072 URL to1920x1080"
+    ],
+    "firstTrackedCommit": "3b1ca33c81fc70ace5b078ef09eef38c027d1e1e",
+    "publicReviewURL": "https://eva-rebranded.vercel.app/art/runner-scroll/approach-unpaced-60-desktop.mp4"
+  },
+  "alternatives": [
+    {
+      "file": "/workspace/eva-runner-final/site/public/art/runner-scroll/approach-reframed-60-desktop.mp4",
+      "relativePath": "public/art/runner-scroll/approach-reframed-60-desktop.mp4",
+      "SHA256": "f420394376b5c5053838b1785e76485b699d7d1775cc9be05f373d1066121538",
+      "width": 1920,
+      "height": 1080,
+      "r_frame_rate": "60/1",
+      "duration": "5.000000",
+      "nb_frames": "300",
+      "rank": 2,
+      "recommendation": "Closest pre-extension delivery alternative; bounded original portrait",
+      "strengths": [
+        "Existing60fps300frame responsive-era output",
+        "Clear endpoint hair is tidier and original portrait pose remains compatible withB02",
+        "Precedes complete-body extension"
+      ],
+      "tradeoffs": [
+        "Baked bottom feather/premask truncates torso/arm before text; directly conflicts with owner independent reading/shade requirement if reused unchanged",
+        "Still not a complete correct elbow; original bounds do not contain it"
+      ],
+      "firstTrackedCommit": "5e0c6f2dfc9ebf1ca4571b36ed1eb6f7af46eeef",
+      "publicReviewURL": "https://eva-rebranded.vercel.app/art/runner-scroll/approach-reframed-60-desktop.mp4"
+    },
+    {
+      "file": "/workspace/eva-runner-final/site/public/art/runner-scroll/approach-desktop.mp4",
+      "relativePath": "public/art/runner-scroll/approach-desktop.mp4",
+      "SHA256": "1f1f6516d598061ac6093e5e26cc50d3422ba6d96c8c61b2a0a1fba541dc3a00",
+      "width": 1920,
+      "height": 1080,
+      "r_frame_rate": "24/1",
+      "duration": "4.958333",
+      "nb_frames": "119",
+      "rank": 3,
+      "recommendation": "Earliest clean local source/provenance fallback, dominated by existing unpaced60derivative",
+      "strengths": [
+        "119authored24fpsframes1920x1080 before later retime/extended geometry",
+        "Useful authority for natural photographic endpoint/arm bounds"
+      ],
+      "tradeoffs": [
+        "24fps rather than60delivery",
+        "Original baked hand disappearance/camera slowdown and long hair trail remain",
+        "Full elbow never shown at stopped portrait"
+      ],
+      "firstTrackedCommit": "3b1ca33c81fc70ace5b078ef09eef38c027d1e1e",
+      "publicReviewURL": "https://eva-rebranded.vercel.app/art/runner-scroll/approach-desktop.mp4"
+    }
+  ],
+  "rejectedForReuse": [
+    {
+      "file": "/workspace/eva-runner-final/site/public/art/runner-scroll/approach-paced-60-desktop.mp4",
+      "reason": "4.583333s275frames accelerated retime (original1.30average source retime); risks reintroducing rejected speed-up."
+    },
+    {
+      "file": "/workspace/eva-runner-final/A-surfaces/delivery-final-v4/approach-complete-60-desktop.mp4",
+      "SHA256": "3299c60c8b1c8af13e8b43d7c9ff2125690c6003220360f49f4bb3899d448aab",
+      "reason": "Already generated longlowerarm; native endpoint removes/fades fist leaving elbow stump. Not a complete good earlier arm."
+    },
+    {
+      "file": "/workspace/eva-runner-final/A-surfaces/delivery-final-v5/approach-complete-60-desktop.mp4",
+      "SHA256": "d0e40003ef68042aabb63f31379e68e52443888cbfbcf7fb5822bc8aeb1780ea",
+      "reason": "Same extended/anatomically long arm with missingfist atstop; not a genuine solution."
+    },
+    {
+      "file": "/workspace/eva-runner-final/site/public/art/runner-athletic-loop.mp4",
+      "reason": "Authentic blurred fullbody runningloop864x1080, no closeup endpoint/HDface. Not a drop-in for stopped clear portrait."
+    }
+  ],
+  "originalReference": {
+    "file": "/workspace/attachments/664745f6-4f42-4e44-aaba-647f4bb70578/EVA Runner - Matched Portrait.mp4",
+    "SHA256": "da007d4b506b09b0ced11697b2a32fdc5a590960d9dd51aa1a7657720bbf4f70",
+    "dimensions": [
+      1280,
+      720
+    ],
+    "fps": 30,
+    "frames": 461,
+    "duration": 15.366667,
+    "finding": "A composed screen recording including site text. Around5\u20138s it uses the original bust endpoint with lower arm out ofphotograph; confirms owner memory of earlier appearance, but not a clean uncropped production source."
+  },
+  "regressionBoundary": [
+    {
+      "commit": "3b1ca33c81fc70ace5b078ef09eef38c027d1e1e",
+      "meaning": "First tracked import of original/boundedA source family."
+    },
+    {
+      "commit": "5e0c6f2dfc9ebf1ca4571b36ed1eb6f7af46eeef",
+      "meaning": "Reframed responsive60delivery added; still1080photoplane with bakedfeather."
+    },
+    {
+      "commit": "8ee54ff2e7390e8e662ac86b73b7395df643e00e",
+      "meaning": "Expanded2880x3072 completeA introduced; stopped generated elbow already long/fist fades."
+    },
+    {
+      "commit": "6595566b8e783b3d955580dc871edb90e697c58c",
+      "meaning": "F260completearm transported intoA261\u2013299, retaining fist; exposes the complete deep-U arm atstop. Did not originate its generated anatomy."
+    }
+  ],
+  "preserve": "Approved original darkHD B02 head/halo remains the Bsource; source choice onlyfor A. No app, public assets, history, branch or paid tool changed by this audit.",
+  "evidence": [
+    "historical-approach-endpoints.jpg",
+    "extended-arm-regression-history.jpg",
+    "matched-original-timeline.jpg"
+  ],
+  "sourceQualification": "docs/browser-qa-runner-straight-camera/source-provenance.json explicitly records that pre-retime source already bakes camera/slowdown/handremoval, and no clean earlier uncropped same-camera local source existed."
+}

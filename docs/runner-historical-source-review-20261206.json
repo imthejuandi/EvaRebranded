@@ -1,0 +1,56 @@
+{
+  "status": "ANALYSIS_COMPLETE_RECOMMEND_EXISTING_SOURCE_MAIN_UNCHANGED",
+  "ownerDirection": "No credits or new generations. Use memory and existing earlier videos, identify strongest source without the stopped-arm error.",
+  "recommendedSource": {
+    "file": "public/art/runner-scroll/approach-unpaced-60-desktop.mp4",
+    "sha256": "cc4aef11e207d178ad5f69a4950f45f7915375610767b714f6fba4d343e473e0",
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "frames": 300,
+    "duration": 5,
+    "cleanStopFrame": 255,
+    "cleanStopSeconds": 4.25,
+    "nativeSourceCorrespondence": "Original24fps frame102, before authored hand fade."
+  },
+  "decision": "Restore the original authored upper-body source as the base, use its intact pre-fade stop, keep original dark B02 companion. Do not retain reconstructed lower-arm/body extension.",
+  "why": [
+    "Native HD source without generated long elbow/lower-body extension",
+    "No paced1.3x speedup",
+    "No reframed baked lower/inset shading",
+    "Original B02 face/torso match at clean stop has about1.011uniform scale and1.01px median residual; integration still needs checking."
+  ],
+  "limits": [
+    "Original stopped view is upper-body framing; complete elbow is outside its1080-high source. No complete natural uncropped lower-arm stop was found in the audited original approach family.",
+    "The final~0.5second contains an authored disappearing-fist fade. Do not restore full ending blindly.",
+    "Current complete renderer assumes2880x3072 A support. A1920x1080 URL swap would stretch/misregister it.",
+    "Camera/text/stop/B02 handoff needs a deliberate source-plane integration and frame-by-frame review before publication."
+  ],
+  "regressionBoundary": {
+    "8ee54ff": "Introduces complete expanded A plane with reconstructed lower body/arm; long elbow already present.",
+    "6595566": "Carries F260 hand into tail; full deep-U extension remains visible."
+  },
+  "reviewClip": {
+    "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/980c47d1-80a7-4da4-bf4b-dba6caf9fa3b.mp4",
+    "localPath": "/workspace/eva-runner-final/QA/history-reuse-20261206/recommended-original-clean-stop.mp4",
+    "sha256": "d8c879197f706b1e2ca1f78fae434b3dff17afe96706ec98375b491be92bad1a",
+    "servedVerified": true,
+    "actualWidth": 1920,
+    "actualHeight": 1080,
+    "actualDuration": 4.25,
+    "treatment": "Existing source trimmed at the selected pre-fade stop; no new limb imagery or model generation. Native video ending holds its last frame in the player."
+  },
+  "creditSpend": 0,
+  "newGenerationJobsSubmitted": 0,
+  "staged20CreditRepair": "ABANDONED; owner chose historical reuse. Never submit the old quote.",
+  "independentReviewers": 3,
+  "liveUIUnchanged": "9edf4547b935576f962e3bc132efc8f898e4c096; public Site102",
+  "previousUnpublishedExperiments": "Runtime metadata/exposure preparation archived as QA/history-reuse-20261206/prior-unpublished-preparation.patch and restored to HEAD.",
+  "nextImplementationChecks": [
+    "Fit original photographic plane and authored upper-body crop to mobile/desktop without synthetic extension.",
+    "Place real pre-fade stop and text reveal on one coherent native clock; no frozen runner moving again.",
+    "Uniformly register original B02 to same head/portrait position and verify wrist/hand/lighting transition.",
+    "Preserve biomarker reverse outro, hero departure before zoom, independent text ink, natural exit/reverse/replay/Skip/reduced and all lower landing content.",
+    "Verify exact final frames and actual website on both viewports before publishing."
+  ]
+}
