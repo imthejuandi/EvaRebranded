@@ -1,0 +1,33 @@
+{
+  "status": "PASS_BOUNDED_COMPOSITOR_PHOTOGRAPHIC_GATE",
+  "candidate": "/workspace/eva-runner-final/QA/arm-morph-20261206/source-audit/arm-light-handoff-candidate1.png",
+  "candidateSHA256": "16b4fb568e2c31cd2206c26e63bd732363a36ec243a7c79c92773d32b5572cf6",
+  "candidateDimensions": [
+    650,
+    665
+  ],
+  "observedFailureInCurrentAsset": "Opaque black/dark RGB fringe and hard garment-exclusion scallops/holes along the inner shoulder boundary; visible as black teeth as original B02 backdrop brightens. CSS geometry remains uniform.",
+  "method": "Decoded exact eight-key approved original B02 pack and its recorded blends. Independently synthesized actualframes27,43,58,67 using existing gain array, current B lower-edge feather, A299 supporting photograph, full650x665PNG source placement and current smoothstep armopacity. Compared old/new arm composites and contradictory white/lilac/magenta backings.",
+  "findings": [
+    "Candidate1 removes severe black scallops at B43 and58.",
+    "Fist, forearm and elbow remain connected during early B; no shape scale/position edit involved.",
+    "Existing whole-arm mobile reading withdrawal still occurs; no additional fade or timing change needed.",
+    "No broad B eraser required by investigated source support; mask-only replacement avoids touching approved face/halo/native lighting.",
+    "Independent bright-skin support test700..1350x773..1080 found19274Bskinpixels,94threshold-edge pixels absent below25luma in A299; this small threshold/codec boundary is not a new whole arm contour."
+  ],
+  "recommendedChange": "Only replace arm-light-handoff.png and give its URL its own new cache version. Keep movies, bank, camera, CSS, cadence and lower page byte-identical.",
+  "limitations": [
+    "Synthetic native-plane photographic gate, not actual browser typography/reading-mask proof.",
+    "Parent browser agent must inspect exact candidate continuous actual phone/desktop transition before publication.",
+    "Not physical iPhone/Safari certification."
+  ],
+  "evidence": [
+    "current-patch-backing-colors.png",
+    "current-patch-alpha.png",
+    "B27-43-58-67-old-new-contact.png",
+    "B027-candidate1-composite.png",
+    "B043-candidate1-composite.png",
+    "B058-candidate1-composite.png",
+    "B067-candidate1-composite.png"
+  ]
+}

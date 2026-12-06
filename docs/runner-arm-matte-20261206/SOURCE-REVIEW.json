@@ -1,0 +1,59 @@
+{
+  "status": "CANDIDATE1_SOURCE_MATTE_PASS_PENDING_ACTUAL_BROWSER_GATE",
+  "diagnosis": "The visible morph at B43\u201358 was a defective foreground matte, not CSS aspect distortion. Shirt-colour exclusions punched multiple scalloped holes along the shoulder/bicep; alpha also retained near-black source-field RGB, which became teeth and a dark rim against the growing lilac wall. Hiding this PNG removed the defect in actual browser reproduction.",
+  "falseHypothesisRetracted": "B0 and A299 differ in far-arm image extent, but no oldB-only foreground survives outsideA and existingpatchalpha in checkednativeROI. BroadB erasure is not justified.",
+  "primarySourceEvidence": [
+    "current-arm-alpha-on-lilac.png",
+    "A299-B000-current-overlay-comparison.jpg",
+    "opaque-black-contamination-before-after.json"
+  ],
+  "A240_299Review": "All60 source frames inspected through sequential contact sheets and camera-normalized diagnostics. Fixed F260 transport from261 onward is bounded; no giant shape change occurs there. It does not repair malformed B overlay alpha.",
+  "candidate": "arm-light-handoff-candidate1.png",
+  "candidateSHA256": "16b4fb568e2c31cd2206c26e63bd732363a36ec243a7c79c92773d32b5572cf6",
+  "dimensions": [
+    650,
+    665
+  ],
+  "productionAppPublicEdits": false,
+  "originalInteriorRGBChangedPixels": 0,
+  "edgeRecordedColorExtendedPixels": 18831,
+  "contamination": [
+    {
+      "name": "current",
+      "opaqueNearBlackFieldPixels": 23301,
+      "bounds": [
+        27,
+        39,
+        630,
+        645
+      ],
+      "partialAlphaNearBlackFieldPixels": 42768
+    },
+    {
+      "name": "candidate1",
+      "opaqueNearBlackFieldPixels": 11,
+      "bounds": [
+        494,
+        155,
+        500,
+        161
+      ],
+      "partialAlphaNearBlackFieldPixels": 0
+    }
+  ],
+  "all148Review": {
+    "generatedAndHashedEveryFrame": true,
+    "alphaConstantEveryFrame": true,
+    "fullArmFrames": "all148-candidate1/B000-arm.png \u2026 B147-arm.png",
+    "everyShoulderAttachmentFrameVisuallyInspected": true,
+    "sequentialSheets": [
+      "all148-attachment-B000-049.jpg",
+      "all148-attachment-B050-099.jpg",
+      "all148-attachment-B100-147.jpg"
+    ],
+    "observation": "No alternating black teeth, fringe halo, new missing-arm fragment or contour movement seen across all148 source-bank composite attachment views. Lighting changes only; fixed mask carries full photographed arm.",
+    "boundedMethod": "Exact approvedB02 losslesskeyimages/blends and existing A299/gain/bottomfeather; fixedfullarmopacity1 to stressmatte. Actual native/browser scroll and fade review is independent."
+  },
+  "recommendation": "Integrate candidate1 PNG only, cache-bust that PNG independently. Preserve original B02, A native media, camera, timing, reading ink, current mobile occlusion, lower-page content. Do not regenerate video or change poses.",
+  "independentReview": "arm_morph_compositor_audit gave actual B02/lilac/white/magenta sourcecomposite PASS; browser reviewer independently testing3profiles."
+}

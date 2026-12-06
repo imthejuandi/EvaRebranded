@@ -1,0 +1,43 @@
+{
+  "verdict": "FAIL_CURRENT_PRODUCTION_V5",
+  "candidate": "Runtime6595566 / assetVersionright-arm-20261205",
+  "finding": "Scalloped near-black far/right shoulder-to-upper-arm edge emerges against lilac light at B28\u201360 and fades to a smooth contour around B65\u201370. It reads as arm morphing.",
+  "causalTest": "Browser-only visibility:hidden of .runner-arc-arm-lighting removes the scalloped band; original B beneath has a smooth anatomical edge. Removing whole overlay is diagnostic, not proposed final repair because full lower arm depends on it.",
+  "profiles": [
+    {
+      "name": "393x844",
+      "frames": 465,
+      "fps": 47.370316214218754,
+      "errors": [],
+      "failure": null
+    },
+    {
+      "name": "589x724",
+      "frames": 451,
+      "fps": 45.86624206740554,
+      "errors": [],
+      "failure": null
+    },
+    {
+      "name": "diagnostic-overlay-hidden-393x844",
+      "frames": 446,
+      "fps": 45.357746044477594,
+      "errors": [],
+      "failure": null
+    }
+  ],
+  "actualViews": [
+    "393x844/cast-0399.jpg",
+    "393x844/cast-0411.jpg",
+    "393x844/B-edge-all-00.jpg",
+    "589x724/arm-sequence-01.jpg",
+    "diagnostic-overlay-hidden-393x844/B-edge-all-00.jpg"
+  ],
+  "limits": [
+    "Captured imagery is headless Chromium phone viewport emulation, not physical iPhone certification.",
+    "All recorded raw frames remain available; critical whole-scene/contact strips were inspected, not a claim that every raw frame in all scenes was visually adjudicated.",
+    "A-source/encoded sequential geometry is a separate source-agent check."
+  ],
+  "appOrPublicFilesChanged": false,
+  "ownedBrowsersClosed": true
+}

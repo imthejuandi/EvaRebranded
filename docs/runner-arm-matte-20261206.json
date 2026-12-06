@@ -1,0 +1,47 @@
+{
+  "status": "REVIEWED_READY_FOR_PUBLICATION",
+  "baseCommit": "98a7a3dcb8d26d7445171335359e4e727a081350",
+  "ownerFeedback": "The arm still morphs, fix it, use agents to verify",
+  "diagnosis": "The arm PNG contained scalloped alpha holes and source-field-black edge RGB, visible as morphing black teeth at B28\u201365. Overlay-hidden browser causal test removed the defect. Prior Dec5 broad visual PASS did not cover this defect and is superseded.",
+  "fix": "One connected smooth photographic matte; fill alpha holes and extend recorded skin to contaminated edge. Same650x665 plane and interior photo RGB. Arm-only cacheversion prevents stale PNG reuse.",
+  "armAssetVersion": "arm-matte-20261206",
+  "candidateSHA256": "16b4fb568e2c31cd2206c26e63bd732363a36ec243a7c79c92773d32b5572cf6",
+  "runtimeFilesChanged": [
+    "components/story/RunnerScrollArc.tsx",
+    "components/story/runner-arm-handoff.json",
+    "public/art/runner-scroll/final-20261204/arm-light-handoff.png"
+  ],
+  "allOtherTrackedRuntimeFilesUnchanged": true,
+  "preserved": [
+    "A forward/reverse/hold and fallback banks",
+    "Original approved B02 bank/native film/hold and centered face/halo",
+    "Camera/zoom/running rate/reading clocks/CSS/scroll logic",
+    "All EN/ES copy, dashboard, Tasso, pricing and lower-page content"
+  ],
+  "tests": {
+    "typescript": "PASS",
+    "runnerLogicPassed": 45,
+    "productionBuild": "PASS",
+    "source": "All148 B02 lighting composites generated and every shoulder-attachment frame inspected; all60 late A sourceframes reviewed; zero interiorRGB changes.",
+    "independentCompositor": "PASS on B27/43/58/67 old/new actual-bank reconstruction",
+    "independentBrowser": "PASS at393x844,589x724,1440x900; continuous29\u201347fps captures; all captured B28\u201365 edges inspected; no pageerrors; matching Q/E camera.",
+    "ASequence": "All281 distinct captured A frames reviewed sequentially; no additional abrupt arm morph identified beforeB.",
+    "independentAgents": 3
+  },
+  "reviewLoops": {
+    "used": 1,
+    "cap": 3,
+    "finalFeedback": "Sawtooth band and dark halo removed; anatomy remains attached; no geometry/timing/camera change."
+  },
+  "limits": [
+    "Software Chromium viewports; not physical iPhone/Safari certification.",
+    "All148 source-bank composite review is separate from sampled actual-browser captures.",
+    "Prior source/native byte checks reused only for unchanged media."
+  ],
+  "evidenceDirectory": "runner-arm-matte-20261206",
+  "publication": {
+    "vercel": "pending",
+    "sites": "pending"
+  },
+  "customerDomainCutover": "ON_HOLD"
+}

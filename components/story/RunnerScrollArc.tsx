@@ -1224,7 +1224,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
         <img className={'runner-arc-settle'+(mode==='trigger'?' runner-arc-a-surface':'')} alt="" src={mode==='trigger'?(needsApproachPlate?cameraFile('final-20261204/approach-complete-hold-60','png'):undefined):file('portrait')}/>
         {mode==='trigger' && <canvas ref={litPortrait} hidden className="runner-arc-entry runner-arc-lit-portrait"/>}
         {mode==='trigger' && <div className="runner-arc-lit-field"/>}
-        {mode==='trigger' && <img ref={armEntryRepair} className="runner-arc-arm-lighting" alt="" data-runner-arm-handoff={`${base}/final-20261204/arm-light-handoff.png?v=${supportLayout.assetVersion}`} style={{left:`${armHandoff.x/1920*100}%`,top:`${armHandoff.y/1080*100}%`,width:`${armHandoff.width/1920*100}%`}}/>}
+        {mode==='trigger' && <img ref={armEntryRepair} className="runner-arc-arm-lighting" alt="" data-runner-arm-handoff={`${base}/final-20261204/arm-light-handoff.png?v=${armHandoff.assetVersion}`} style={{left:`${armHandoff.x/1920*100}%`,top:`${armHandoff.y/1080*100}%`,width:`${armHandoff.width/1920*100}%`}}/>}
       </div>
       {mode==='trigger' && <div className="runner-light-decoders" aria-hidden="true">
         <video ref={forwardLight} data-light-track="forward" src={lightingFormat===format?cameraFile('light-60'):undefined} preload="auto" muted playsInline disablePictureInPicture disableRemotePlayback/>

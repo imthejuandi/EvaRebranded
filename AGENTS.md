@@ -1,5 +1,10 @@
 # EVA landing refinement
 
+## Current runner arm matte — 6 December 2026
+
+Read [the arm matte release](docs/runner-arm-matte-20261206.md) first. Owner reproduction supersedes the Dec5 arm visual PASS: its alpha had scalloped holes and black fringe visible at B28–65. The corrected PNG uses one smooth connected matte and recorded edge colour, with an independent `arm-matte-20261206` cache version. Require literal middle-frame shoulder-edge review, including B43–58; hand-connected endpoint checks alone miss this defect. Preserve every native movie/bank, centred original dark B02, camera, CSS, timing, scrolling and all lower content.
+
+
 ## Current right-arm repair — 5 December 2026
 
 Read [the right-arm repair release](docs/runner-right-arm-repair-20261205.md) and its JSON before runner work. It supersedes the centred release only for the repaired anatomical tail and lighting/reading handoff. Preserve centred original dark HD B02, the camera/cadence and all lower content. The complete arm is on its full-height registered plane, exposed from the original B02 curve; on mobile it recedes as one foreground with the incoming reading. Do not restore the clipped wrist, bright later lighting bank, early moving reading shade or static experimental overlays. Existing centred release identities below remain historical until the new release records publication.

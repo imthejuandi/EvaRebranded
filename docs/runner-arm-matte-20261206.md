@@ -1,0 +1,9 @@
+# Runner arm matte — 6 December 2026
+
+The owner reproduced arm morphing after the previous release. Fresh continuous browser captures identified scalloped black teeth along the shoulder/bicep at B28–65. Hiding only the arm PNG removed the defect. The old mask had shirt-colour holes and tens of thousands of near-black background pixels inside its alpha. The earlier Dec5 visual gate missed this middle-frame defect; that conclusion is superseded.
+
+This repair changes the arm PNG and its independent cache version only. The matte is one connected photographed arm with smooth shoulder overlap, filled holes and edge colour extended from recorded skin. All interior skin pixels are unchanged. The source remains650×665, registered on the same plane. No native movies, source banks, camera/zoom, running rate, CSS, reading/scroll clocks, copy or lower-page content change.
+
+Three independent agents verified source/matte, compositor and actual-browser playback. Every one of148 lighting-composite attachment frames was inspected; actual browser review covered two phone sizes and desktop at29–47captured frames per second, including every captured middle-frame edge. The browser reviewer also inspected all281distinct captured A frames. The first corrected candidate passed all three gates. TypeScript,45runner logic checks and production build pass.
+
+Read [the release record](runner-arm-matte-20261206.json), [source review](runner-arm-matte-20261206/SOURCE-REVIEW.json), [independent compositor review](runner-arm-matte-20261206/COMPOSITOR-REVIEW.json), [browser review](runner-arm-matte-20261206/BROWSER-REVIEW.json) and [before/after](runner-arm-matte-20261206/before-after.jpg). Browser samples are not a physical-device certification. Publication identities and fresh live verification are added after deployment. Customer-domain/DNS/account cutover remains on hold.

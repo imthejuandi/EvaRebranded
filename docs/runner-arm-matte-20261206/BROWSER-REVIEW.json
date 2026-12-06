@@ -1,0 +1,116 @@
+{
+  "verdict": "PASS_WITHIN_EXPLICIT_CANDIDATE1_BROWSER_SCOPE",
+  "candidatePNG": "/workspace/eva-runner-final/QA/arm-morph-20261206/source-audit/arm-light-handoff-candidate1.png",
+  "candidateSHA256": "16b4fb568e2c31cd2206c26e63bd732363a36ec243a7c79c92773d32b5572cf6",
+  "method": "Production route interception of arm-light-handoff.png only; app/nativeA/nativeB/clock/camera untouched. Continuous actual viewport screencasts with rAF A/B labels.",
+  "findings": [
+    "Every distinct actually captured B28\u201365 far-arm edge in393,589 and1440 contact strips was inspected. The reproduced black sawtooth band is gone throughout those samples, with no new black halo, alpha-hole pop or second contour observed.",
+    "Full-size B54 phone, B53 wide phone and B51 desktop views preserve arm/body attachment and the complete foreground. Full Q/E endpoints remain approved and no camera/copy layout change was introduced.",
+    "All281 distinct captured A0\u2013298 frames from393 baseline were inspected sequentially in six A-all sheets. Normal stride and proportional zoom remain; no additional abrupt far-arm morph was identified before B. This is separate from all300 authored source-frame review.",
+    "The original current-production failure and browser-only overlay-hidden causal test remain retained."
+  ],
+  "profiles": [
+    {
+      "name": "candidate1-393x844",
+      "frames": 452,
+      "fps": 46.04598367480692,
+      "criticalActualBFrames": [
+        28,
+        30,
+        31,
+        32,
+        35,
+        37,
+        40,
+        41,
+        43,
+        44,
+        47,
+        49,
+        52,
+        54,
+        56,
+        59,
+        61,
+        65
+      ],
+      "cameraQuestion": [
+        "matrix(0.618483, 0, 0, 0.618483, -59.6667, -18.1667)"
+      ],
+      "cameraEvidence": [
+        "matrix(0.618483, 0, 0, 0.618483, -59.6667, -18.1667)"
+      ],
+      "sameQE": true,
+      "pageErrors": [],
+      "failure": null
+    },
+    {
+      "name": "candidate1-589x724",
+      "frames": 466,
+      "fps": 46.91463298864385,
+      "criticalActualBFrames": [
+        28,
+        30,
+        32,
+        34,
+        36,
+        37,
+        40,
+        41,
+        42,
+        43,
+        44,
+        47,
+        48,
+        49,
+        50,
+        53,
+        54,
+        55,
+        56,
+        61,
+        62,
+        65
+      ],
+      "cameraQuestion": [
+        "matrix(0.562261, 0, 0, 0.562261, 94.7308, -0.0769)"
+      ],
+      "cameraEvidence": [
+        "matrix(0.562261, 0, 0, 0.562261, 94.7308, -0.0769)"
+      ],
+      "sameQE": true,
+      "pageErrors": [],
+      "failure": null
+    },
+    {
+      "name": "candidate1-1440x900",
+      "frames": 345,
+      "fps": 29.81874882721587,
+      "criticalActualBFrames": [
+        30,
+        38,
+        41,
+        44,
+        51,
+        63
+      ],
+      "cameraQuestion": [
+        "matrix(1, 0, 0, 1, -69.4267, 0)"
+      ],
+      "cameraEvidence": [
+        "matrix(1, 0, 0, 1, -69.4267, 0)"
+      ],
+      "sameQE": true,
+      "pageErrors": [],
+      "failure": null
+    }
+  ],
+  "appOrPublicFilesChanged": false,
+  "ownedBrowsersClosed": true,
+  "limits": [
+    "Chromium viewport emulation, not physical iPhone/Safari certification.",
+    "Actual captured frames are sampled by the browser screencast at recorded rate; not a claim that every one of60Hz authored frames was presented/observed.",
+    "Desktop capture29.8fps and phone46fps exceed requested10fps review threshold; no claim of native60fps device performance.",
+    "Review applies to exact candidate PNG; built/live integration still requires exact byte binding."
+  ]
+}
