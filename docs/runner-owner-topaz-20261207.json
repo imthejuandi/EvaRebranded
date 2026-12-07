@@ -1,5 +1,5 @@
 {
-  "status": "REVIEWED_ROUND3_AWAITING_FINAL_PUBLICATION",
+  "status": "PUBLISHED_AND_LIVE_VERIFIED_BOTH_HOSTS",
   "date": "2026-12-07",
   "ownerInstruction": "Use owner-uploaded Topaz file for actual landing zoom and preserve all25 accumulated requirements. No new generation.",
   "source": {
@@ -50,8 +50,68 @@
   "existingRunnerAssets": 176,
   "physicalSafariVerified": false,
   "publications": {
-    "vercel": "PENDING",
-    "site": "PENDING"
+    "github": {
+      "repository": "imthejuandi/EvaRebranded",
+      "mainUICommit": "ec96cb44f01e2e58d73546637bfa795ccae534b8",
+      "reviewBranch": "review/hd-runner-completion-20261207"
+    },
+    "vercel": {
+      "id": "dpl_JDyfx9cf5VwUWuyD4dgvTUGiWRr9",
+      "readyState": "READY",
+      "url": "eva-rebranded-hwcpk6ppt-juanlago96-1445s-projects.vercel.app",
+      "alias": [
+        "eva-rebranded.vercel.app",
+        "eva-rebranded-juanlago96-1445s-projects.vercel.app",
+        "eva-rebranded-git-main-juanlago96-1445s-projects.vercel.app"
+      ],
+      "target": "production",
+      "meta": {
+        "githubCommitRef": "main",
+        "githubCommitSha": "ec96cb44f01e2e58d73546637bfa795ccae534b8",
+        "githubCommitMessage": "Keep the owner Topaz zoom in native HD through the final pose",
+        "githubRepo": "EvaRebranded",
+        "githubOrg": "imthejuandi"
+      },
+      "project": {
+        "id": "prj_Xc9yLo3ArIN3QQxQwezjj0VNZWLQ",
+        "name": "eva-rebranded",
+        "framework": null
+      }
+    },
+    "site": {
+      "projectId": "appgprj_6ae2409926cc819180f1453af398551d",
+      "version": 111,
+      "versionId": "appgprj_6ae2409926cc819180f1453af398551d~appgver_5369d7c2cb148191b304767be6e8209b",
+      "sourceCommit": "ec96cb44f01e2e58d73546637bfa795ccae534b8",
+      "deployment": {
+        "id": "appgdep_6b170ff7a7a48191855301a4d46be123",
+        "project_id": "appgprj_6ae2409926cc819180f1453af398551d",
+        "title": "EVA Content Review",
+        "version_id": "appgprj_6ae2409926cc819180f1453af398551d~appgver_5369d7c2cb148191b304767be6e8209b",
+        "type": "publish",
+        "status": "succeeded",
+        "url": "https://eva-content-review.jdlagop.chatgpt.site",
+        "has_mcp": false,
+        "screenshot_asset_pointer": null,
+        "provider_deployment_id": "site---6ae2409926cc819180f1453af398551d",
+        "failure_message": null,
+        "env_set_revision": 0,
+        "updated_at": "2026-12-07T19:58:58.847692+00:00"
+      },
+      "archiveStorage": {
+        "archive_format": "tar",
+        "sediment_file_id": "file_000000002054822f9f649bc966d18a9c",
+        "content_hash": "sha256:b92bbafe5bf50ea9e75ee2c32392f8bf735ea39cecad471291db2cb7d65f1cdb",
+        "size_bytes": 257863680,
+        "file_count": 966
+      },
+      "audience": "public"
+    },
+    "mainURL": "https://eva-rebranded.vercel.app/en",
+    "mainSpanishURL": "https://eva-rebranded.vercel.app/es",
+    "reviewURL": "https://eva-content-review.jdlagop.chatgpt.site/en",
+    "reviewSpanishURL": "https://eva-content-review.jdlagop.chatgpt.site/es",
+    "laterDocumentationCommit": "A later documentation-only commit records these receipts; it is distinct from the checked and deployed UI commit."
   },
   "limitations": [
     "Software Chromium viewport and all-frame checks do not certify physical iPhone/Safari performance.",
@@ -137,8 +197,8 @@
       }
     },
     "overallAdjudication": {
-      "status": "ROUND3_PASS_BOUNDED_24_CONTENT_AND_INTERACTION_REQUIREMENTS__PUBLICATION_PENDING",
-      "reportSHA256": "3376d436892c7d81bea17d50fe925a48aa429afebea154d51675f589b26d10e3",
+      "status": "ROUND3_PASS_BOUNDED_PUBLISHED_AND_LIVE_VERIFIED_ALL_25",
+      "reportSHA256": "e28d405fb25b2854c2a1d2a3ac6e090892dd1f432aafada5105a936d34bff121",
       "rows": [
         {
           "id": 1,
@@ -437,12 +497,67 @@
         {
           "id": 25,
           "requirement": "Exact reviewed candidate live on main/Site with receipts",
-          "status": "PENDING_PUBLICATION",
+          "status": "PASS_BOUNDED_EXACT_SOURCE_PUBLICATION_AND_LIVE_VERIFICATION",
           "evidence": [
-            "judge-adjudicator-protected-round2.json",
-            "judge-adjudicator-assets-round2.json"
+            "VERCEL-ROUND3-RECEIPT.json",
+            "SITES-ROUND3-RECEIPT.json",
+            "FINAL-LIVE-CONTROLS-ROUND3.json",
+            "live-vercel-r3/NORMAL.json",
+            "live-site-r3/NORMAL.json"
           ],
-          "assessment": "Root must bind actualtestedruntimehashes toGitHubcommit, succeededVercel+Sitesreceipts, exactEN/ESlivechecks and durablehandoff. Do not markfromGitHEADalone."
+          "assessment": "Exact reviewedUI ec96cb44 is GitHub main production VercelREADY and public reviewSite111SUCCEEDED. Four fresh live ENphone/ESdesktop profiles across both hosts pass64assertions: actualnative2160x2880 at1x through299, Q4.9878..5s, no postclaim bank, errorsnull and naturalexit. Five runtimefiles match actualdisk, exactGitUIcommit and finalQAhashes. Root owns the final documentation-only receipt/handoff commit, distinct from deployedUI."
+        }
+      ],
+      "tenIndependentRoles": [
+        {
+          "role": "Source anatomy and photography",
+          "evidence": "source-audit.json",
+          "verdict": "PASS_WITHIN_STATED_SCOPE"
+        },
+        {
+          "role": "Measured entry and endpoint registration",
+          "evidence": "registration.json",
+          "verdict": "PASS_WITHIN_STATED_SCOPE"
+        },
+        {
+          "role": "Native source and delivered cadence",
+          "evidence": "motion-source.json; delivery-audit.json",
+          "verdict": "PASS_WITHIN_STATED_SCOPE"
+        },
+        {
+          "role": "Code and projection mathematics",
+          "evidence": "judge-adjudication-round3-code.json; judge-r3-trigger-tests.log; unchanged600samplecamera/rendererproof",
+          "verdict": "PASS_WITHIN_STATED_SCOPE"
+        },
+        {
+          "role": "Responsive UX and readable copy",
+          "evidence": "../owner-topaz-integration-20261207/responsive/RESPONSIVE-R2.json",
+          "verdict": "PASS_WITHIN_STATED_SCOPE"
+        },
+        {
+          "role": "Every captured native viewport frame/pair",
+          "evidence": "../owner-topaz-frame-review/ROUND3-REVIEW.json",
+          "verdict": "PASS_WITHIN_STATED_SCOPE"
+        },
+        {
+          "role": "Trusted controls and scrolling",
+          "evidence": "controls/round3/FINAL-CONTROLS.json; judge-r3-startup-criterion.json",
+          "verdict": "PASS_WITHIN_STATED_SCOPE"
+        },
+        {
+          "role": "Reduced/calm/Skip/fault recovery",
+          "evidence": "accessibility/round2/ACCESSIBILITY-R2.json",
+          "verdict": "PASS_WITHIN_STATED_SCOPE"
+        },
+        {
+          "role": "Protected application/media regression",
+          "evidence": "judge-adjudication-round3-code.json (fresh389/176hashes); judge-regression.json",
+          "verdict": "PASS_WITHIN_STATED_SCOPE"
+        },
+        {
+          "role": "Current overall25-row adjudication and exact asset binding",
+          "evidence": "judge-adjudication-round3.json; judge-adjudicator-assets-round2.json (identicalsource/URLassets)",
+          "verdict": "PASS_WITHIN_STATED_SCOPE"
         }
       ]
     },
@@ -484,5 +599,50 @@
     "vercelDeployment": "dpl_7qkcdF4DVtDdRFPzaDfG7HRYozFE",
     "liveNativeQuality": "FAILED_PHONE_BOTH_HOSTS__NOT_FINAL_RELEASE"
   },
-  "lastReviewFeedback": "The100ms native callback-gap policy could permanently downgrade a healthy mobile source. Topaz-only400ms grace resolves this; alltested normalprofiles retain native through299 and actualheldendpoint."
+  "lastReviewFeedback": "Transient100ms callback-gap detection permanently switched a healthy phone to the lower-resolution bank. The Topaz-only400ms grace resolved it. All4final live profiles retain native video through299 with zero laterbankreversions.",
+  "uiCommit": "ec96cb44f01e2e58d73546637bfa795ccae534b8",
+  "roundLimitReachedWithUnresolvedFailure": false,
+  "liveVerification": {
+    "pass": true,
+    "assertions": 64,
+    "normalProfiles": 4,
+    "hosts": [
+      "https://eva-rebranded.vercel.app",
+      "https://eva-content-review.jdlagop.chatgpt.site"
+    ],
+    "nativeRaster": [
+      2160,
+      2880
+    ],
+    "nativeThroughFrame": 299,
+    "nativeHeldVideoTimes": [
+      5,
+      4.9878,
+      5,
+      5
+    ],
+    "lateFallbackReversions": 0,
+    "nativePlaybackRate": 1,
+    "firstNativeFrames": [
+      13,
+      16,
+      10,
+      14
+    ],
+    "report": "/workspace/eva-runner-final/QA/owner-topaz-runner-20261207/FINAL-LIVE-CONTROLS-ROUND3.json",
+    "reportSHA256": "347d907a21c213b3b69ab3f7df3600bafc453b80627d5b0d3951ae911ecb02d3",
+    "physicalDeviceVerified": false,
+    "allOwnedBrowsersClosed": true
+  },
+  "package": {
+    "archive": "/workspace/eva-runner-final/QA/owner-topaz-runner-20261207/owner-topaz-site.tar.gz",
+    "compressedBytes": 248264167,
+    "expandedTarBytes": 258856960,
+    "sha256": "4be4c7eee2eff29c69cef6a152579ac99705f08c5a86a2ab0aa7fc51c042812f",
+    "files": 966,
+    "ownerAssetsExternallyMapped": 15,
+    "all38HistoricalArchiveDownloadsIncluded": true,
+    "originalLandingAndB02Included": true,
+    "scope": "Complete landing and all prior routes. Only verified externally hosted duplicate media omitted from Site archive; repository originals retained."
+  }
 }

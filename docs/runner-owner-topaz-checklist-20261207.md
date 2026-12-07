@@ -1,10 +1,10 @@
 # Owner-uploaded Topaz runner: final acceptance checklist
 
-The owner-selected 2160×2880 Topaz master is preserved unchanged: SHA256 `9c3e3d825d132f8bd135a423e5b9e1f383aaee0c0699885fcd4f2c23d60afd06`. No additional generation/upscale credits were used. See [the release record](runner-owner-topaz-20261207.json).
+The owner-selected 2160×2880 Topaz master is preserved unchanged: SHA256 `9c3e3d825d132f8bd135a423e5b9e1f383aaee0c0699885fcd4f2c23d60afd06`. No additional generation/upscale credits were used. The exact checked UI `ec96cb44f01e2e58d73546637bfa795ccae534b8` is live on [Vercel main](https://eva-rebranded.vercel.app/en) and the [public review Site 111](https://eva-content-review.jdlagop.chatgpt.site/en). Final live checks pass 64/64 across four phone/desktop profiles, with full native video through the held pose. See [the release record](runner-owner-topaz-20261207.json).
 
 All three permitted implementation review rounds were used. Round 1 found an obsolete torso fade, a stale entry repaint and abrupt backlight promotion. Round 2 corrected those, then live phone checks exposed a permanent low-resolution downgrade after a brief decoder callback gap. Round 3 gives only this Topaz source 400 ms of native grace; legacy callers keep 100 ms. Actual presented frames still own the camera, and explicit errors recover immediately. There are no remaining confirmed implementation defects within the completed checks.
 
-The matching startup bridge uses lower-resolution frames while the full body remains small. Native HD owns before 1.25×opening magnification and 15% lens travel, then stays through the close-up and held endpoint. Four ordinary EN/ES phone/desktop runs claimed native at frames 9/32/13/17 and never returned to the bank. An invented 24-frame QA threshold was corrected transparently; its original failure is archived. Native 24 fps poses repeat on 60 Hz delivery; no new motion poses were generated.
+The matching startup bridge uses lower-resolution frames while the full body remains small. Native HD owns before 1.25× opening magnification and 15% lens travel, then stays through the close-up and held endpoint. Four ordinary EN/ES phone/desktop runs claimed native at frames 9/32/13/17 and never returned to the bank. An invented 24-frame QA threshold was corrected transparently; its original failure is archived. Native 24 fps poses repeat on 60 Hz delivery; no new motion poses were generated.
 
 Ten independent review roles covered source anatomy, registration, cadence, code/projection, actual frames, responsive design, controls, recovery, regression and overall acceptance. Source 121 frames/120 pairs, delivery 300 forward + 300 reverse frames,600 camera samples and 905 actual presented frames/903 pairs were checked. Browser captures ran at 37.48 fps phone/23.24 fps desktop. These bounded software Chromium checks do not certify physical iPhone/Safari performance or always-HD failed-decoder recovery.
 
@@ -34,6 +34,6 @@ Ten independent review roles covered source anatomy, registration, cadence, code
 | 22 | Calm/reduced/Skip meaning and citations | PASS | 18 cases/106 assertions retain the same dark B02 and readable explanations. |
 | 23 | Preserve EN/ES facts and calls to action | IDENTITY / PASS | No copy change; all 389 protected files match. |
 | 24 | Preserve all accepted lower sections | IDENTITY / PASS | 389 protected files and176 old runner assets unchanged; narrative, kit and 500 ms reveal checks pass. |
-| 25 | Publish exact checked version on both hosts | PENDING FINAL RELEASE | Final GitHub/Sites/Vercel receipts and actual live-native checks belong in the release JSON. |
+| 25 | Publish exact checked version on both hosts | PASS | Exact UI `ec96cb4` is READY on Vercel and succeeded as public Site 111. All 4 live profiles pass 64/64 assertions, native through 299 with no later bank downgrade. |
 
 The exact current runtime, source/media hashes, report identities and publication receipts are recorded in [the release JSON](runner-owner-topaz-20261207.json). The original master and all historical footage remain preserved. Customer-domain, DNS, real-account and payment migration remain on hold.
