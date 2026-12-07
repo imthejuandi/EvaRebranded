@@ -1,0 +1,146 @@
+{
+  "date": "2026-12-07",
+  "status": "PUBLISHED_ISOLATED_REVIEW_NOT_A_LANDING_REPLACEMENT",
+  "uiCommit": "3ed1c0a98842a8b68cb68131b86c1ab33fe09a23",
+  "branch": "review/original-fullbody-upscale-20261207",
+  "github": "https://github.com/imthejuandi/EvaRebranded/tree/review/original-fullbody-upscale-20261207",
+  "reviewURL": "https://eva-content-review.jdlagop.chatgpt.site/en/review/runner-upscale",
+  "spanishReviewURL": "https://eva-content-review.jdlagop.chatgpt.site/es/review/runner-upscale",
+  "siteVersion": 107,
+  "savedVersionId": "appgprj_6ae2409926cc819180f1453af398551d~appgver_7242f806a68c8191ad39b1f22bed5a89",
+  "deploymentId": "appgdep_6b16d15dd0208191ba426d5768b20361",
+  "deploymentStatus": "succeeded",
+  "publishedAtUTC": "2026-12-07T15:31:53.762891+00:00",
+  "archiveSHA256": "929d6c3f818f175dff92d6ca59bcc6b643ace7bd3c0551d8cb0c45a14cc69f06",
+  "originalSource": {
+    "job": "ce771e95-cce3-4c99-9822-231851ed4752",
+    "qualification": "Historical motion-transfer donor tied to the original clear fullbody photograph, not the exact approved524b approach",
+    "sha256": "a00c478ebd16bfaf67878f8859ee9604af32c0ea2bfbbc7af0c68e3c19c16f28",
+    "dimensions": [
+      834,
+      1112
+    ],
+    "fps": 24,
+    "frames": 121
+  },
+  "upscale": {
+    "master": [
+      2502,
+      3336
+    ],
+    "masterSHA256": "880ceac757c2239cb06f86f7dc4c8fe79431aa0a25198f7ac8ffa00be1610f73",
+    "review": [
+      1080,
+      1440
+    ],
+    "reviewSHA256": "ee1371fa6243e78bd4f9205f8bc803dd95189f86e6351e97920e37f189c36567",
+    "method": "75% ESPCN x4 +25% bicubic, uniform Lanczos resampling to3x; original24fps PTS",
+    "newGeneration": false,
+    "additionalHiggsfieldCredits": 0,
+    "newCapturedFacialDetailClaimed": false
+  },
+  "motion": {
+    "sourceStartFrame": 15,
+    "sourceHoldFrame": 117,
+    "cameraSeconds": 4.25,
+    "rampSeconds": 0.35,
+    "rate": 1,
+    "delivery": "Whole-file seekable Blob via the existing landing hook; wrong opening seek is rejected",
+    "liveCapture": "/workspace/eva-runner-final/QA/original-fullbody-upscale-20261207/browser/site107-en-393x844",
+    "liveFrames": 286,
+    "averageCaptureFPS": 59.793140901433475,
+    "maxCaptureGapSeconds": 0.03328990936279297,
+    "browserErrors": 0,
+    "independentFinalSeal": "PASS bounded Site107: all285pairs;49actualframes at>=10fps plus8largestpairs/freeze; manifest2ef27ca866fde3780cd60b8f177940ed7f7dcf94f193da651f08c1a9b887a118"
+  },
+  "independentJudges": [
+    {
+      "role": "Source authority",
+      "evidence": "source-recovery/donor-audit/DECISION.md",
+      "result": "ce771 strongest earlier clear fullbody donor; exact approved identity not established"
+    },
+    {
+      "role": "Geometry",
+      "evidence": "judge02-original-geometry.json",
+      "result": "Bounded donor geometry/temporal conservation pass, all121frames/120pairs"
+    },
+    {
+      "role": "Codec",
+      "evidence": "judge03-codec-delivery/REPORT.json",
+      "result": "24fps121framePTS, High5.1/4.0, BT709, faststart pass"
+    },
+    {
+      "role": "Conservation",
+      "evidence": "independent/judge4-conservation-initial.json",
+      "result": "389protected files and176existingrunnerassets unchanged"
+    },
+    {
+      "role": "Backlight",
+      "evidence": "judge05-backlight/JUDGE05-VERDICT.json",
+      "result": "Uniform head fit pass; limited172px source detail and pose handoff remain unapproved"
+    },
+    {
+      "role": "Controls",
+      "evidence": "judge06/BLOB-LOADING-VERDICT.md",
+      "result": "57/57 new Blob delivery/control checks pass on UI3ed1c0a; previous115retained+4repaired+32focused replay checks separatelyqualified"
+    },
+    {
+      "role": "Responsive",
+      "evidence": "judge07/VERDICT.md",
+      "result": "86/86 across6profiles pass; excludes source floor, physical Safari and full landing"
+    },
+    {
+      "role": "Motion",
+      "evidence": "judge08-motion-camera/FINAL-REPORT.json",
+      "result": "Site107 F15entry/native1x/straightcamera/fixedF117 pass; all285pairs audited,49frames visuallyreviewed>=10fps; Site106F0gap archived"
+    },
+    {
+      "role": "Field quality",
+      "evidence": "judge9/FINAL-VERDICT.md",
+      "result": "FAIL at3/3 visual rounds; cleanup quarantined, donor floor retained"
+    },
+    {
+      "role": "UX/accessibility",
+      "evidence": "judge10-ux-accessibility/REPORT.md",
+      "result": "Bounded focus/scroll/error/reduced motion/wording pass; new loading paths separately57/57"
+    }
+  ],
+  "allPriorRequirementsPassed": false,
+  "productionReplacementApproved": false,
+  "remaining": [
+    "Original donor floor/rectangle remains",
+    "Native closeup detail remains soft",
+    "Exact hero-to-new-film entry not integrated",
+    "Full moving backlight handoff not approved",
+    "Full landing natural exit not re-certified for this study",
+    "Physical Safari/iPhone/Mac hardware playback unverified"
+  ],
+  "backgroundRepair": {
+    "rounds": 3,
+    "limit": 3,
+    "lastFeedback": "Retained grey/green floor tabs beneath shoes atF53/F92",
+    "disposition": "All local floor repairs quarantined; no introduced matte repair published"
+  },
+  "unchanged": {
+    "githubMain": "f35b924805bb8e04691b01a2d85d9f2dc86a8e67",
+    "vercelProductionUI": "6f8bc7ec98af1a2bcf61700764caf02e1acb018c",
+    "vercelURL": "https://eva-rebranded.vercel.app/en",
+    "defaultLanding": true,
+    "protectedContentFiles": 389,
+    "approvedB02": true
+  },
+  "holds": [
+    "No further paid generation without explicit new authorization",
+    "No customer domain/DNS/account/upload/purchase cutover"
+  ],
+  "qaRoot": "/workspace/eva-runner-final/QA/original-fullbody-upscale-20261207",
+  "liveDelivery": {
+    "mediaFiles": "All3publicMP4hashesexactlymatchsealedfiles",
+    "spanishDesktop": "Normalplay\u2192question\u2192evidence pass,Blobsource,F117held,sharedcamera,zeroerrors",
+    "mainSmoke": "OriginalKnowyourhealthheading,herovideo,nohorizontaloverflow,zeroerrors",
+    "receipts": [
+      "LIVE-MEDIA-HASHES.json",
+      "LIVE-ES-DESKTOP-MAIN.json"
+    ]
+  }
+}
