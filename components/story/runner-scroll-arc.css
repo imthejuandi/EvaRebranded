@@ -273,3 +273,19 @@
   mask-image:url('/art/runner-scroll/final-20261204/reading-boundary.png');
   mask-mode:alpha;mask-size:100% 100%;mask-repeat:no-repeat;
 }
+.runner-arc[data-runner-source-profile="original-continuity"] .runner-arc-lit-portrait{
+  transform:none;mask-image:none;
+}
+.runner-arc[data-runner-source-profile="original-continuity"] .runner-arc-approach{
+  /* Source-only cleanup reveals this opaque photographed field, never the
+     old hero frame below A. B and its luminous wall remain above this plane. */
+  background:var(--runner-field,#0c1011);
+}
+.runner-arc[data-runner-source-profile="original-continuity"][data-arc-beat="approach"] .runner-arc-a-surface{
+  filter:blur(var(--arc-original-focus,0px));
+}
+.runner-arc[data-runner-source-profile="original-continuity"] .runner-arc-lit-top-edge{
+  transform:none;top:calc(-100% * var(--arc-original-top-rows,8) / 1080);
+  height:calc(100% * (var(--arc-original-top-rows,8) + 1) / 1080);
+}
+.runner-arc[data-runner-source-profile="original-continuity"] .runner-arc-lit-field{display:none!important}

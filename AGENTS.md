@@ -1,5 +1,16 @@
 # EVA landing refinement
 
+
+## Active owner direction: original runner continuity review — 7 December 2026
+
+**Candidate is NOT accepted:** final forward playback reaches original frame299 and the matching B02, but the three-round review cap is reached with an early pose/focus cut, a thin desktop cleanup fringe and normal reverse falling back to static. Publish only the isolated review routes with these limits disclosed; preserve main and do not claim27/27, ten unanimous judges or perfect transitions.
+
+The owner rejects the Topaz source for this transition because its runner visibly changes appearance when switching into the original backlit portrait. Create a NEW isolated review version using the original footage that actually matches the approved B02 runner. Preserve the published main and existing review landing while preparing the new version. The new branch is `review/original-runner-continuity-20261207`.
+
+Add explicit requirements26and27: appearance/pose/clothing/anatomy must remain the same across the zoom, actual held frame and backlight; and there may be no hard asset edge or accidentally truncated limbs in the visible image on mobile or desktop. Intentional close-up framing at the screen boundary is different from a visible cropped-photo edge inside the scene. Never invent missing body parts, distort proportions, or hide an early moving edge under reading shade before words. Inspect actual original sources and every handoff frame before implementation. Source detail, source support and responsive framing are separate gates. Existing25requirements, original dark centred B02, native1×, camera/reading/scroll/recovery/copy and all lower content remain active. No generation/credits are authorized by this instruction. Maximum3focused correction rounds for this new candidate; report real remaining limitations rather than calling untested frames perfect.
+
+Read `docs/runner-original-continuity-20261207.md` and the new27-point checklist. Earlier Topaz release receipts are historical and do not override this new owner rejection. No customer-domain/account/payment cutover.
+
 ## Active owner-selected Topaz landing integration — 7 December 2026
 
 Published and live-verified: UI `ec96cb44f01e2e58d73546637bfa795ccae534b8` on Vercel main and public review Site 111. All 25 bounded requirements pass after the third and final implementation round; 64/64 final live checks retain native video through frame 299. Preserve the Topaz-only 400 ms native callback grace (legacy default 100 ms). Metadata plus a few early native samples cannot establish HD acceptance: healthy native must own the meaningful zoom and actual held endpoint without later bank reversion. The matched low-resolution startup bridge remains intentional while the full body is small. No additional generation/credits.

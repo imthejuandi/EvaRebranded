@@ -1,6 +1,6 @@
 'use client';
 
-import {useLayoutEffect,useRef} from 'react';
+import {useCallback,useLayoutEffect,useRef} from 'react';
 import {useSiteLanguage} from '@/components/site/SiteLanguage';
 import {businessLinks} from '@/lib/landing-content';
 import {flowHref} from '@/lib/preview/policy';
@@ -8,6 +8,8 @@ import {reportUnderstanding} from '@/lib/site-content/report-understanding';
 import {uploadAllowance} from '@/lib/site-content/upload-allowance';
 import {runnerSceneEndpoint} from './runner-camera';
 import {RUNNER_REFERENCE_PORTRAIT,useRunnerSceneReview} from './runner-scene-review';
+import {useRunnerOriginalReview} from './runner-original-review';
+import {runnerOriginalSceneEndpoint} from './runner-original-camera';
 import './report-understanding.css';
 
 export const reportChapterId = 'entender-tus-analisis';
@@ -24,9 +26,13 @@ function DotImpression({percent}: {percent: number}) {
 export function ReportUnderstanding({calm, cinematic = false, fallbackAnchor = false}: {calm: boolean; cinematic?: boolean; fallbackAnchor?:boolean}) {
   const {locale, href} = useSiteLanguage();
   const {scenePosition}=useRunnerSceneReview();
+  const originalReview=useRunnerOriginalReview();
   const section=useRef<HTMLElement>(null);
   const portrait=useRef<HTMLElement>(null);
   const poster=useRef<HTMLDivElement>(null);
+  const originalWall=useRef<HTMLCanvasElement>(null);
+  const Portrait=originalReview?'div':'picture';
+  const setPortrait=useCallback((node:HTMLElement|null)=>{portrait.current=node;},[]);
   const copy = reportUnderstanding[locale];
   const uploadHref = flowHref(businessLinks.signup, {plan: 'free', returnTo: businessLinks.upload, reportId: null, invalidPlan: false});
 
@@ -40,26 +46,35 @@ export function ReportUnderstanding({calm, cinematic = false, fallbackAnchor = f
       const artTop=mobile&&height<=660?52:64;
       const copyTop=poster.current.getBoundingClientRect().top-box.top;
       const artBottom=mobile?Math.min(height-32,copyTop-(height<=660?40:52)):height-32;
-      const endpoint=runnerSceneEndpoint({width,height,mobile,artTop,artBottom,copyLeft:width*.517,scenePosition});
+      const endpoint=(originalReview?runnerOriginalSceneEndpoint:runnerSceneEndpoint)({width,height,mobile,artTop,artBottom,copyLeft:width*.517,scenePosition});
       portrait.current.style.setProperty('--report-scene-width',`${1920*endpoint.scale}px`);
       portrait.current.style.setProperty('--report-scene-left',`${endpoint.x}px`);
       portrait.current.style.setProperty('--report-scene-top',`${endpoint.y}px`);
       portrait.current.style.setProperty('--report-scene-bottom',`${endpoint.y+1080*endpoint.scale}px`);
+      const wall=originalWall.current,image=portrait.current.querySelector('img');
+      if(originalReview&&wall&&image?.complete&&image.naturalWidth){
+        if(wall.width!==1920){wall.width=1920;wall.height=1;}
+        wall.getContext('2d')?.drawImage(image,0,0,1920,1,0,0,1920,1);
+        Object.assign(wall.style,{position:'absolute',left:`${endpoint.x}px`,top:'0px',width:`${1920*endpoint.scale}px`,height:`${Math.max(0,endpoint.y+2)}px`,zIndex:'0',pointerEvents:'none'});
+      }
     };
     measure();
     const observer=new ResizeObserver(measure);
     observer.observe(section.current);observer.observe(portrait.current);observer.observe(poster.current);
     window.addEventListener('resize',measure);
     void document.fonts.ready.then(measure);
-    return ()=>{active=false;observer.disconnect();window.removeEventListener('resize',measure);};
-  },[cinematic,locale,scenePosition]);
+    const image=portrait.current.querySelector('img');
+    image?.addEventListener('load',measure);
+    return ()=>{active=false;observer.disconnect();window.removeEventListener('resize',measure);image?.removeEventListener('load',measure);};
+  },[cinematic,locale,scenePosition,originalReview]);
 
-  return <section ref={section} id={reportChapterId} className="report-understanding" data-problem-chapter data-calm={calm} data-cinematic-evidence={cinematic} data-runner-scene={scenePosition}
+  return <section ref={section} id={reportChapterId} className="report-understanding" data-problem-chapter data-calm={calm} data-cinematic-evidence={cinematic} data-runner-scene={scenePosition} data-original-runner-review={originalReview||undefined}
     aria-labelledby={cinematic ? undefined : "report-understanding-title"} tabIndex={-1}>
     {fallbackAnchor&&<div id="runner-motion-static" className="runner-motion-static-anchor" tabIndex={-1}/>}
-    {!cinematic && <picture ref={portrait} className="report-runner-portrait" data-report-portrait="approved-B02-backlight" aria-hidden="true">
+    {!cinematic && <Portrait ref={setPortrait} className="report-runner-portrait" data-report-portrait="approved-B02-backlight" aria-hidden="true">
+      {originalReview&&<canvas ref={originalWall} aria-hidden="true"/>}
       <img src={RUNNER_REFERENCE_PORTRAIT} width="1920" height="1080" alt="" loading="lazy"/>
-    </picture>}
+    </Portrait>}
     <div ref={poster} className="report-poster">
       {!cinematic && <>
         <h2 id="report-understanding-title">{copy.heading[0]} <em>{copy.heading[1]}</em></h2>

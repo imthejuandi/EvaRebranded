@@ -99,3 +99,8 @@ Current proposed explanation: [normal-explanation-proposal.md](normal-explanatio
 ## 4 December: owner-reported scroll trap
 
 The previous144 smoke checks did not cover metadata-only/error-null/empty-buffer media or natural exit over contained evidence text. Use the actual newly reported failure, not button/Skip success, as the regression gate. Current recovery source376eac6/UIabf7940b: bounded native/frame readiness,explicit slow-play forward retry,Skip touch exemption,full opening exit. Six local Chromium scenarios plus actual published Chromium and WebKit recovery/navigation checks are recorded in docs/runner-scroll-recovery-20261204/RELEASE.json. Keyboard fault harness was inconclusive; physical iPhone smoothness remains unverified. Preserve these limits and do not resurrect the older unbounded gate.
+
+
+## 7 December: original runner continuity
+
+The owner rejects the Topaz-to-B02 face/appearance change. Add explicit requirements26(single original runner appearance/pose throughheldframe/backlight) and27(no visible internal sourcecut or accidentally truncated limb on mobile/desktop). Source registration and a dissolve cannot excuse a different-looking portrait. Use originalA299/B0; originalA255handpatch and transform are not valid for this endpoint. The original footage has early internal crop rows, so endpoint-only composition checks are insufficient. Verify actual source boundaries and genuine early full-body ownership before declaring no-cut. Newwork is an isolated review route/branch; main publication is not authorized by this new-version request. Clinical copy and translation are unaffected; those lenses are NOT APPLICABLE for unchanged wording, not fresh all-fieldspasses.
