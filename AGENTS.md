@@ -1,5 +1,9 @@
 # EVA landing refinement
 
+## Latest owner-authorized full Higgsfield detail upscale
+
+The owner explicitly replaced the earlier no-credit restriction for ONE full-clip Higgsfield upscale, rejecting the7.5-credit short paid test. The full5.0417s native full-body input with corrected background was submitted to Bytedance Video Upscale Pro4K/24fps at the quoted37.5credits. Job `22d10e3b-1980-4de1-961f-e24001542681` is the single active paid result; read `docs/runner-hf-detail-upscale-20261207.json`. Do not submit again or spend on another test. The input is the original834×1112 source/motion with reviewed source-backed matting, not the earlier FSRCNN export. Inspect actual maximum HD zoom and all25requirements before integrating. Native detail restoration, source-frame and website acceptance remain separate; no production replacement has been approved yet.
+
 ## Latest owner direction — original full-body footage and local upscale
 
 The isolated EN/ES `/review/runner-upscale` study is now live on the public review Site107, UI `3ed1c0a98842a8b68cb68131b86c1ab33fe09a23`. Read `docs/runner-upscale-review-release-20261207.json` for exact publication, source and QA limits. GitHub/Vercel production main remains unchanged. Ten independent roles reviewed bounded criteria; this is not unanimous production acceptance. The background repair reached3/3 rounds and was quarantined because small floor tabs remained. Keep the older donor background and soft close-up limitations explicit. Do not merge this study into the actual landing as an approved replacement. The preview's full-file Blob loader is required because the public host ignores byte ranges; direct streaming had started atF0 instead ofF15. Earlier Site106 timing evidence is historical. Later documentation-only HEAD must be distinguished from the Site107 UI commit.
