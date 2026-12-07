@@ -1,0 +1,43 @@
+{
+  "state": "SEALED_PAID_RESULT_QA_INDEPENDENT_VERDICTS_PENDING",
+  "paidJobId": "22d10e3b",
+  "paidOutputSHA256": "a932d077143ab09647c8ef64d3070cd27c1f09d2560e9f21220623935377df5b",
+  "paidActualDimensions": [
+    2160,
+    2880
+  ],
+  "sourceInputSHA256": "be58f273783f6bf9df96e2dcda0d578afb5ddb609228138ec3ef50b3ddb57095",
+  "sourceInputDimensions": [
+    834,
+    1112
+  ],
+  "frames": 121,
+  "pairs": 120,
+  "durationSeconds": 5.041666666666667,
+  "all121NativeFramesStreamDecodedAndHashed": true,
+  "all121PTSAndDurationsMatch24Hz": true,
+  "all121CompactLosslessInputGeometryNativeCropAndViewportRetained": true,
+  "maximumViewport": [
+    1080,
+    2320
+  ],
+  "nativePaidVisibleCropDimensions": [
+    558,
+    1197
+  ],
+  "codedScale": 2.5899280575539567,
+  "extraResamplingAtMaximumViewport": 1.9386053317535545,
+  "dimensionQualification": "Requested4Klabel;actualsourcefile2160x2880,not3840longedge.1080x2320viewportisresampledfromabout558x1197codedpixels;notnative1080HD.",
+  "producerVisualObservation": "Paidresultoffersstrongerapparentear/hair/skin/shirtdefinitionthanFSRCNNandWDN100,butvisiblelight/cyanrimanddoublecontour/sticker-likeedgeartifactsremain;inferredfeaturesarenotcaptured-detailtruth.",
+  "paidVsSubmittedInputNativeMAERange": [
+    0.7575658897342558,
+    1.3671695736935632
+  ],
+  "writtenPNGBytes": 320556135,
+  "independentReviewState": "Geometry,motionandfieldjudgeshaveall121/all120evidence;theirverdictspending.",
+  "runtimePublicAtlasOrMainEditsByProducer": false,
+  "additionalPaidJobsOrCreditsTriggeredByProducer": 0,
+  "paidResultOriginalFilePreserved": true,
+  "activeProducerJobs": false,
+  "freeDiskBytesAtSeal": 2237407232
+}

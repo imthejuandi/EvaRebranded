@@ -1,0 +1,133 @@
+{
+  "judge": "zoom_archive_accessibility_judge",
+  "lens": 10,
+  "loop": 3,
+  "verdict": "BOUNDED_PASS",
+  "checksPassed": 13,
+  "checksTotal": 13,
+  "checks": [
+    {
+      "id": "route_language",
+      "pass": true
+    },
+    {
+      "id": "native_player_labels_controls",
+      "pass": true
+    },
+    {
+      "id": "reduced_motion_no_autoplay",
+      "pass": true
+    },
+    {
+      "id": "keyboard_filter_activation",
+      "pass": true
+    },
+    {
+      "id": "named_pressed_selection_states",
+      "pass": true
+    },
+    {
+      "id": "named_shared_range",
+      "pass": true
+    },
+    {
+      "id": "visible_keyboard_focus",
+      "pass": true
+    },
+    {
+      "id": "normal_text_reflow",
+      "pass": true
+    },
+    {
+      "id": "text200_document_reflow",
+      "pass": true
+    },
+    {
+      "id": "text200_metadata_and_clocks",
+      "pass": true
+    },
+    {
+      "id": "prehydration_error_recovery_bilingual",
+      "pass": true
+    },
+    {
+      "id": "error_fallback_link_focus",
+      "pass": true
+    },
+    {
+      "id": "no_javascript_page_errors",
+      "pass": true
+    }
+  ],
+  "scope": "Exact finalround3 productionexport served4318; EN/ES393x844 headlessChromium, reduced-motion emulation and directfont-size200%stress. Not physicalSafari, assistivetechnologytesting, universalWCAGcertification or mainanimation-qualityapproval.",
+  "resolvedFromEarlierLoops": [
+    "A/Bselectionbuttons nowwrap withinviewport.",
+    "Fixedcountlabels wrap and no longer enlarge documentwidth.",
+    "Definitionmetadata labels get max-content width; no source-label/DDoverlap.",
+    "Seekclock spans preserve width at200%text.",
+    "Videoerror alreadyfiredbeforehydration is detected andrendered aslocalizedrole=status message; directsourcefallbacklinkremainsfocusable."
+  ],
+  "observedWidths": {
+    "en": {
+      "normal": 393,
+      "text200": 393,
+      "viewport": 393
+    },
+    "es": {
+      "normal": 393,
+      "text200": 393,
+      "viewport": 393
+    }
+  },
+  "coldErrorProof": {
+    "en": {
+      "videos": [
+        {
+          "code": 4,
+          "readyState": 0,
+          "currentSrc": "https://d2ol7oe51mr4n9.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/59bf50e7-823e-4ed9-ba74-f430ac5edeac.mp4"
+        },
+        {
+          "readyState": 4,
+          "currentSrc": "http://127.0.0.1:4318/art/runner-scroll/original-approved-20261207/approach-complete-60-desktop.mp4"
+        }
+      ],
+      "errorMessage": "This file could not play here. Try opening the video directly or choose another version."
+    },
+    "es": {
+      "videos": [
+        {
+          "code": 4,
+          "readyState": 0,
+          "currentSrc": "https://d2ol7oe51mr4n9.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/59bf50e7-823e-4ed9-ba74-f430ac5edeac.mp4"
+        },
+        {
+          "readyState": 4,
+          "currentSrc": "http://127.0.0.1:4318/art/runner-scroll/original-approved-20261207/approach-complete-60-desktop.mp4"
+        }
+      ],
+      "errorMessage": "Este archivo no se ha podido reproducir aqu\u00ed. \u00c1brelo directamente o elige otra versi\u00f3n."
+    }
+  },
+  "artifacts": [
+    "judge10-accessibility-observations.json",
+    "judge10-en-text200.jpg",
+    "judge10-es-text200.jpg",
+    "judge10-error-observations.json",
+    "judge10-loop3-diagnosis.json",
+    "judge10-loop3-check.log",
+    "judge10-loop3-error.log"
+  ],
+  "sourceHashes": {
+    "components/review/RunnerVersionsReview.tsx": "5a47074f1503e8774ee02336c85f19325fe447f5c4bcbed98985ac6a7a1cce9e",
+    "components/review/runner-versions-review.css": "465e18bbaf3d11049e7a52c4c5f2651b417f72a809b4285981780d59aee5f6c9",
+    "components/review/runner-versions-catalogue.json": "23e4b4c375deedae50fea5c5e8775b67e1fb0b545cf8fb74bb1edfdbd97467b7"
+  },
+  "buildArtifactHashes": {
+    "dist/client/en/review/runner-versions.html": "53f4d71045673b581426788e67715615a804b7ee615963c2beb9bb10d6fd6dd5",
+    "dist/client/es/review/runner-versions.html": "7a3b7c63320095d39b7c8bad141a266ab496942634646c16562bff02fbfca923"
+  },
+  "historicalLoop1": "judge10-loop1/judge10-accessibility.json",
+  "historicalLoop2": "judge10-loop2-accessibility.json",
+  "changesByJudge": "QA scripts/reports/screenshots only; noappcode/mediachanges. Allownedbrowsersclosed."
+}

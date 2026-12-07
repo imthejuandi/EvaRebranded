@@ -1,5 +1,9 @@
 # EVA landing refinement
 
+## Runner version comparison — current continuation
+
+The owner requested a page comparing all recoverable runner zoom versions after the full-clip upscale. Additive routes are `/en/review/runner-versions` and `/es/review/runner-versions` on branch `review/hd-runner-completion-20261207`. Preserve the actual landing, original centred dark B02, all389protected files and176existing runner assets. The ONE paid full-clip job22d10e3b is completed, not pending: requested4K preset, delivered2160×2880/24fps/121frames. All121frames/120pairs were inspected; anatomy/cadence/field pass bounded checks but photographic-HD/halo-free detail FAIL. Treat it as an explicitly labelled comparison candidate, not an accepted landing replacement or unanimous10-judge pass. No additional paid generation/upscaling is authorized. Read docs/runner-hf-detail-upscale-20261207.json and the comparison release record. Keep old films/rejected looks available for owner selection.
+
 ## Latest owner-authorized full Higgsfield detail upscale
 
 The owner explicitly replaced the earlier no-credit restriction for ONE full-clip Higgsfield upscale, rejecting the7.5-credit short paid test. The full5.0417s native full-body input with corrected background was submitted to Bytedance Video Upscale Pro4K/24fps at the quoted37.5credits. Job `22d10e3b-1980-4de1-961f-e24001542681` is the single active paid result; read `docs/runner-hf-detail-upscale-20261207.json`. Do not submit again or spend on another test. The input is the original834×1112 source/motion with reviewed source-backed matting, not the earlier FSRCNN export. Inspect actual maximum HD zoom and all25requirements before integrating. Native detail restoration, source-frame and website acceptance remain separate; no production replacement has been approved yet.

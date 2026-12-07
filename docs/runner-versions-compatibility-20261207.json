@@ -1,0 +1,94 @@
+{
+  "scope": "Free codec conversion only; no generation. Source HEVC not supported by tested Chromium; primary playback uses H.264. Source frames/raster/cadence preserved, compression changes pixels. Invalid intermediate unconfirmed file not used.",
+  "files": {
+    "results": [
+      {
+        "media_id": "22a40859-afcd-4f49-98a0-8e33ac52ec5a",
+        "status": "uploaded",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/22a40859-afcd-4f49-98a0-8e33ac52ec5a.mp4"
+      },
+      {
+        "media_id": "e5a56451-934d-4e37-8d32-87561bf321ff",
+        "status": "uploaded",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/e5a56451-934d-4e37-8d32-87561bf321ff.mp4"
+      }
+    ],
+    "transfers": [
+      {
+        "id": "524b2e75-6a0e-4cc1-9565-d8ac39d1a0c2",
+        "inputSHA256": "79bc94ca4ec2700637bbe2b4e151e6b1f57fb166921d93f797df6e5bdd392ce8",
+        "outputSHA256": "2471cd8d3187146a1b118955ce76106221bc1c7c425d302abe9dff83cf097b7c",
+        "input": {
+          "programs": [],
+          "streams": [
+            {
+              "codec_name": "hevc",
+              "width": 1920,
+              "height": 1080,
+              "pix_fmt": "yuv420p10le",
+              "r_frame_rate": "24/1",
+              "nb_frames": "145"
+            }
+          ],
+          "format": {
+            "duration": "6.041667"
+          }
+        },
+        "output": {
+          "programs": [],
+          "streams": [
+            {
+              "codec_name": "h264",
+              "width": 1920,
+              "height": 1080,
+              "pix_fmt": "yuv420p",
+              "r_frame_rate": "24/1",
+              "nb_frames": "145"
+            }
+          ],
+          "format": {
+            "duration": "6.042000"
+          }
+        },
+        "bytes": 4903666,
+        "putStatus": 200
+      },
+      {
+        "id": "c786be53-89bc-4aad-a3f4-098fa97b5049",
+        "inputSHA256": "2c0b83a925d3d61f1fc36135282ae6b70c7ee88da6a24b78a2c63d390d191904",
+        "outputSHA256": "0fb3883371ce7905ec93d8402e02a656499b0116abbfbf4d2e1c33680620f822",
+        "input": {
+          "programs": [],
+          "streams": [
+            {
+              "codec_name": "hevc",
+              "width": 2160,
+              "height": 3840,
+              "pix_fmt": "yuv420p10le",
+              "r_frame_rate": "24/1",
+              "nb_frames": "121"
+            }
+          ],
+          "format": {
+            "duration": "5.041667"
+          }
+        },
+        "output": {
+          "programs": [],
+          "streams": [
+            {
+              "codec_name": "h264",
+              "width": 2160,
+              "height": 3840,
+              "level": 51,
+              "r_frame_rate": "24/1",
+              "nb_frames": "121"
+            }
+          ]
+        },
+        "bytes": 12702111,
+        "putStatus": 200
+      }
+    ]
+  }
+}

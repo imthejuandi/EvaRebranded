@@ -1,0 +1,88 @@
+{
+  "judge": "04 independent source/provenance and resolution honesty",
+  "verdict": "PASS_BOUNDED_PROVENANCE_RESOLUTION_COMPATIBILITY",
+  "scope": "Source identity/raster/frame-rate/approval-state audit only; no visual motion or physical-device verdict.",
+  "catalogueSHA256": "23e4b4c375deedae50fea5c5e8775b67e1fb0b545cf8fb74bb1edfdbd97467b7",
+  "catalogueEntries": 26,
+  "playableEntries": 23,
+  "unavailableRecords": [
+    "floor-repair-quarantined",
+    "wdn-maxzoom-study",
+    "missing-r3-backlight"
+  ],
+  "checks": {
+    "all23PrimaryRasterFPS": "PASS:18 repo-local primaryfiles directly probed;4 recovered CDN-sourcefamilies probed/hashmatched to retained sourcebytes;originalhero remotelyffprobed1440x1440/24fps/121frames.",
+    "allApplicablePlaybackHashes": "PASS: new paidmatchedzoom0657e4a5\u2026 andFSmatchedzoom3204d0fd\u2026 match local bytes and confirmedhostingmap.",
+    "paidFullClipChain": "PASS: job22d10 receives834x1112/121frames/24fps sourceinputbe58f273\u2026 anddelivers2160x2880/121frames/24fps a932d077\u2026; one fullclipjob recorded, no paidshorttest.",
+    "paidNotMisrepresentedAsProductionApproved": "PASS: statuspending, source-review-pending ledger and explicit no landing replacement.",
+    "rawVsWebsiteScene": "PASS: catalogue disclosesclean sourcefootage vs owner15.37s composedrecording and newbakedcomparisoncamera;historical60/24/mobile deliveries groupedasrelated.",
+    "B02AndRejectedRunnerBoundary": "PASS: originaldarkB02 current;brightB07 andwrongproportionc786 rejected; no claim thatc786isnewupscaleinput.",
+    "archiveBoundary": "PASS:26records/23playable;two unfinishedquarantinedresearchfamilies andonemissingB-R3 clearly unplayable; no silent recreation.",
+    "compatibleCopies": "PASS: independently downloaded bothactualprimaryCDNfiles withHTTP200; SHA2471cd8d\u2026 and0fb38833\u2026 matchcatalogue. Actualremoteffprobe524bH264HighL4.2/1920x1080/145frames24fps; c786H264L5.1/2160x3840/121frames24fps. OriginalHEVCsourceURLs retained inrelated links; resolution/framecount/cadence preservation stated withoutpixel-identityclaim."
+  },
+  "findings": [],
+  "limits": [
+    "No assertionofphotographicHDfromencodedrasters or4Kpreset.",
+    "No visualwholeframe/joint/cadence or UIcontrolsjudgmentbythislens.",
+    "HTTPuploadreceiptsareauthorityforconfirmedhosting;thisauditdidnotredownloadall13CDNfiles."
+  ],
+  "noSourceCodeMediaMutations": true,
+  "loop1": {
+    "verdict": "NEEDS_TWO_PROVENANCE_CORRECTIONS",
+    "catalogueSHA256": "1c1478192f520d7a3899e0fa8b81ef631d0faad3daa81542d2e656c77e78a964",
+    "findings": [
+      {
+        "severity": "required_label_qualification",
+        "entry": "latest-4k",
+        "field": "source",
+        "current": "Native source2160\u00d72880",
+        "fix": "Use deliveredupscale2160\u00d72880; originalnativeinputis834\u00d71112. Native-source wording risks suggesting newlycapturedHDdetail."
+      },
+      {
+        "severity": "required_provenance_correction",
+        "entry": "fullbody-fsrcnn-4k",
+        "field": "sourceSHA256",
+        "current": "2706eec34af864fc937bbc5bc0f66e97870c27fa3b3ae88db71f006928b9f7c4",
+        "fix": "Actualbakedzoominputismaster92a7e3ebc12fd0cf962ec47884d1440c24c9b0d82a3e1036e62bbc68cbec83d5;2706\u2026isthe1080fulbodyplaybackdelivery. NewmatchedzoomplaybackSHA3204\u2026alreadycorrect."
+      }
+    ]
+  },
+  "reviewLoop": 2,
+  "compatibilityDocumentSHA256": "e6234e184695ac15279f140165bee65393234c9d286c39373fd9d9e395be32ba",
+  "resolvedFindings": [
+    "Deliveredupscale wording nowexplicitinEN/ES with834x1112originalinput.",
+    "FSRCNNzoomsourceSHA nowactual2880x3840master92a7\u2026;newplaybackSHA remainscorrect."
+  ],
+  "compatibilityReceipts": [
+    {
+      "id": "original-raw-524b",
+      "http": 200,
+      "bytes": 4903666,
+      "sha256": "2471cd8d3187146a1b118955ce76106221bc1c7c425d302abe9dff83cf097b7c",
+      "codec": "h264",
+      "level": 42,
+      "raster": [
+        1920,
+        1080
+      ],
+      "frames": 145,
+      "fps": 24,
+      "seconds": 6.041667
+    },
+    {
+      "id": "rejected-new-runner",
+      "http": 200,
+      "bytes": 12702111,
+      "sha256": "0fb3883371ce7905ec93d8402e02a656499b0116abbfbf4d2e1c33680620f822",
+      "codec": "h264",
+      "level": 51,
+      "raster": [
+        2160,
+        3840
+      ],
+      "frames": 121,
+      "fps": 24,
+      "seconds": 5.041667
+    }
+  ]
+}

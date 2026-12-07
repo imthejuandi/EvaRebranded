@@ -1,0 +1,90 @@
+{
+  "state": "GALLERY_FINAL_CHECKS_PASS_AWAITING_PUBLICATION",
+  "scope": "Additive review page only; owner requested all recoverable earlier runner zoom scenes to compare after one full-clip upscale. No new landing runner selected.",
+  "projectId": "appgprj_6ae2409926cc819180f1453af398551d",
+  "audience": "public, preserved",
+  "branch": "review/hd-runner-completion-20261207",
+  "routes": [
+    "/en/review/runner-versions",
+    "/es/review/runner-versions"
+  ],
+  "records": 26,
+  "playableFilms": 23,
+  "recordOnly": 3,
+  "features": [
+    "Choose any two historical/current films",
+    "Shared playback warms both decoders before start",
+    "Shared pause/replay/elapsed-time seek; native controls and direct files remain available",
+    "Original HEVC masters retained as secondary downloads, H.264 copies for two incompatible browser sources",
+    "Approved original dark B02 and rejected variants explicitly distinguished",
+    "All EN/ES visible metadata translated",
+    "Only the selected pair preloads; no autoplay"
+  ],
+  "upscaleJob": "22d10e3b-1980-4de1-961f-e24001542681",
+  "paidJobCount": 1,
+  "paidTestCount": 0,
+  "quotedCredits": 37.5,
+  "upscaleActualRaster": [
+    2160,
+    2880
+  ],
+  "sourceFramesReviewed": 121,
+  "sourcePairsReviewed": 120,
+  "sourcePhotographicHDVerdict": "FAIL: sharper apparent details but pale/cyan edges and inferred facial texture remain; no production replacement.",
+  "productionMainChanged": false,
+  "customerDomainCutover": "On hold",
+  "reviewProtocol": {
+    "maxRounds": 3,
+    "sourceJudges": 3,
+    "archiveJudges": 7,
+    "unanimousProductionAcceptance": false,
+    "archiveRoundsUsed": 3,
+    "archiveRoundCapReached": true,
+    "archiveFinalScopesPass": true,
+    "remainingSourceFeedback": "Photographic-HD/halo-free source failed across three independent source judges. Candidate is available for owner comparison, not applied to landing."
+  },
+  "protectedIdentityChecks": {
+    "applicationFiles": 389,
+    "existingRunnerAssets": 176,
+    "additionalProductionAppFiles": 398,
+    "matches": true
+  },
+  "verificationLimits": [
+    "Software Chromium with emulated phone/Mac viewports is not physical iPhone/Safari performance proof.",
+    "Shared elapsed-time controls do not frame-lock films with different frame rates or durations.",
+    "Upscaling does not establish newly captured photographic detail."
+  ],
+  "reviewUrl": "https://eva-content-review.jdlagop.chatgpt.site/en/review/runner-versions",
+  "archiveBytes": 248263406,
+  "archiveSHA256": "6bce90c6161aa6311f82e782a2bb6dd2adf31e4399b323b0c775e572877982f5",
+  "galleryChecks": {
+    "browserMediaPlayback": "23/23 source entries play/advance/seek,21initial+2codec-repair",
+    "functionalControls": 18,
+    "cancelRecovery": 5,
+    "coldStartTrials": 3,
+    "coldStartSkewMs": [
+      45.5,
+      35.2,
+      16.4
+    ],
+    "responsiveProfiles": 5,
+    "accessibilityScopedChecks": 13,
+    "noJSExtendedClaims": false,
+    "UIJudgeReports": [
+      "docs/runner-versions-qa-20261207/judge04-provenance.json",
+      "docs/runner-versions-qa-20261207/judge05-copy.json",
+      "docs/runner-versions-qa-20261207/judge06-loop3-verdict.json",
+      "docs/runner-versions-qa-20261207/judge07-responsive.json",
+      "docs/runner-versions-qa-20261207/judge08-completeness.json",
+      "docs/runner-versions-qa-20261207/judge09-regression.json",
+      "docs/runner-versions-qa-20261207/judge10-accessibility.json"
+    ]
+  },
+  "candidateHashes": {
+    "components/review/RunnerVersionsReview.tsx": "5a47074f1503e8774ee02336c85f19325fe447f5c4bcbed98985ac6a7a1cce9e",
+    "components/review/runner-versions-review.css": "465e18bbaf3d11049e7a52c4c5f2651b417f72a809b4285981780d59aee5f6c9",
+    "components/review/runner-versions-catalogue.json": "23e4b4c375deedae50fea5c5e8775b67e1fb0b545cf8fb74bb1edfdbd97467b7",
+    "dist/client/en/review/runner-versions.html": "53f4d71045673b581426788e67715615a804b7ee615963c2beb9bb10d6fd6dd5",
+    "dist/client/es/review/runner-versions.html": "7a3b7c63320095d39b7c8bad141a266ab496942634646c16562bff02fbfca923"
+  }
+}

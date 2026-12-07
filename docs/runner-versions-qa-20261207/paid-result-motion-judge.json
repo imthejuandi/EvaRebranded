@@ -1,0 +1,264 @@
+{
+  "judge": "Independent paid-result motion and scene-field judge",
+  "createdUTC": "2026-12-07T17:47:01.860007+00:00",
+  "job": "22d10e3b",
+  "status": "NOT ACCEPTED FOR HD INTEGRATION \u2014 BOUNDED TIMING/FAR-FIELD PASSES; CONTOUR/TEXTURE GATE NOT CLEARED",
+  "sourceTruth": {
+    "PNGDirectory": "/workspace/eva-runner-final/QA/runner-zoom-definition-20261207/matting/protected050/composite",
+    "PNGFrames": 121,
+    "allPNGSealsMatchProtected050Delivery": true,
+    "submittedEncodedInput": "/workspace/eva-runner-final/original-fullbody-upscale/public/review/runner-definition-test/fullbody-hf-upscale-input.mp4",
+    "submittedInputSHA256": "be58f273783f6bf9df96e2dcda0d578afb5ddb609228138ec3ef50b3ddb57095",
+    "paidResult": "/workspace/eva-runner-final/QA/runner-zoom-definition-20261207/fullbody-higgsfield-pro-4k.mp4",
+    "paidSHA256": "a932d077143ab09647c8ef64d3070cd27c1f09d2560e9f21220623935377df5b",
+    "qualification": "Existing protected050 native PNG source is the comparison truth for this paid upscale. This does not establish owner approval of the historical full-body donor, original anatomy outside those pixels or RVM source-matte acceptance."
+  },
+  "coverage": {
+    "independentOutputFramesDecodedAndHashed": 121,
+    "inputFramesDecoded": 121,
+    "allAdjacentPairsMeasured": 120,
+    "outputFrameRaster": [
+      2160,
+      2880
+    ],
+    "sourceRaster": [
+      834,
+      1112
+    ],
+    "frameRate": 24,
+    "visualCensus": "Every F000\u2013F120 source/input versus paid frame inspected in paired body, head/ponytail, arms/torso and feet/legs witness rows. F000\u2013F119 inspected on24 full contact pages; F120 inspected via a retained combined crop of the four final page cells. Compact navigation witnesses are not claimed as full-native detail views.",
+    "deepVisualViews": [
+      "paid-pro-fullqa/comparisons/F117-paid-top1100.png",
+      "judge-motion/paid-22d10e3b/peak-face-pair-042.png",
+      "judge-motion/paid-22d10e3b/peak-face-pair-077.png",
+      "judge-motion/paid-22d10e3b/peak-face-pair-082.png",
+      "judge-motion/paid-22d10e3b/peak-face-pair-117.png"
+    ],
+    "deepViewMeaning": "Source/paid adjacent actual-target face/neck crops, preserving target pixel sampling, plus F117 full top1100 viewport. These pairs include four of the largest added temporal residuals.",
+    "notPerformed": "No new browser/player or physical-device test. Not every full 2160\u00d72880 frame was visually viewed at 100%; all 121 were decoded, hashed and analyzed, with complete native-grid/visible-crop/target evidence retained by the producer.",
+    "QAOnly": "No paid tool call, runtime/public-code edit, new processing job or publication by this judge. Only QA analysis/proofs/report artifacts."
+  },
+  "findings": [
+    {
+      "requirement": "Preserve encoded source cadence",
+      "result": "PASS within encoded timing scope",
+      "evidence": {
+        "frames": 121,
+        "adjacentPairs": 120,
+        "sourceAndOutputFPS": "24/1",
+        "durationSeconds": 5.041667,
+        "allDecodedDimensionsConstant": true,
+        "maxOutputPTSGridErrorSeconds": 3.33333333379926e-07,
+        "sourcePTSAndOutputPTS": "Both decode on i/24 presentation grid for i=0..120. Producer additionally records every duration 1/24.",
+        "limits": "This establishes native-rate CFR delivery, not all-device playback smoothness or browser no-debt ownership."
+      }
+    },
+    {
+      "requirement": "Retain gait/pose order and body continuity",
+      "result": "BOUNDED GROSS CONTINUITY PASS; EXACT CONTENT IDENTITY NOT UNIVERSALLY CERTIFIED",
+      "evidence": {
+        "observation": "All 121 paired witnesses retain the same broad arm pump, head bob, ponytail trajectory, alternating legs and two shoes. No gross new limb disappearance, detached body part, long-arm extension, rightward exit or multi-frame pose jump found in this census.",
+        "localContentMatches": 116,
+        "nearNeighborAmbiguities": [
+          {
+            "frame": 11,
+            "closest": 12,
+            "expectedMAEPenaltyFraction": 0.019760286933114657
+          },
+          {
+            "frame": 14,
+            "closest": 15,
+            "expectedMAEPenaltyFraction": 0.013987428661571677
+          },
+          {
+            "frame": 17,
+            "closest": 18,
+            "expectedMAEPenaltyFraction": 0.0458603167123795
+          },
+          {
+            "frame": 21,
+            "closest": 20,
+            "expectedMAEPenaltyFraction": 0.015268124749136617
+          },
+          {
+            "frame": 24,
+            "closest": 23,
+            "expectedMAEPenaltyFraction": 0.008645601519138083
+          }
+        ],
+        "interpretation": "116/121 coarse low-frequency comparisons prefer the equal-index input frame. Five comparisons prefer an adjacent pose by only0.9\u20134.6%; these are similarity ambiguities, not proof of retiming. They prevent claiming exact per-frame content identity from this metric alone.",
+        "sourcePNGMatchesAlso116": 116,
+        "limitations": "Broad continuity does not approve fine facial identity, reconstructed ear/lash/cloth/shoe detail or exact joint geometry."
+      }
+    },
+    {
+      "requirement": "No geometry drift/new silhouette",
+      "result": "NOT CLEARED FOR FINE SHAPE; NO GROSS BODY-RATIO CHANGE OBSERVED",
+      "evidence": {
+        "independentCoarseContrastCentroidShiftMaxNativePx": 2.5872489111909385,
+        "independentCoarseContrastEdgeP95MaxNativePx": 3.819999933242798,
+        "metricMeaning": "Contrast masks can move from sharpening/halos without actual joint movement; these are flags, not anatomy measurements.",
+        "attributedDetailedGeometryReport": "/workspace/eva-runner-final/QA/runner-zoom-definition-20261207/paid-result-geometry-judge.json",
+        "attributedDetailedGeometrySHA256": "0c8af2e7cef8a4cc3bb1d81d3f7d5b21b61057ce08724ec734dcfe3d4e2e4dad",
+        "attributedDetailedGeometryVerdict": "FAIL_PHOTOGRAPHIC_HD_MAXZOOM_GATE;BOUNDED_GROSS_GEOMETRY_PASS_ONLY",
+        "observation": "Broad body proportions and body-part placement track the source in the compact census. Strong outlined contours and inferred fine features remain unacceptable for a strict faithful-shape/detail claim."
+      }
+    },
+    {
+      "requirement": "No new texture flicker or skin/ponytail instability",
+      "result": "NOT CLEARED \u2014 STRONG ADDED TEMPORAL DETAIL FLAGS; NO PROVEN GROSS CADENCE FLICKER",
+      "evidence": {
+        "method": "Use identical original-source head flow to motion-compensate original PNG, exact encoded input and paid output, at the fixed1080\u00d71100 top of the maximum1080\u00d72320 crop. Reject inconsistent/occluded source-flow pixels.",
+        "headHighpassResidualMedian8bit": {
+          "png": 0.4889169931411743,
+          "input": 0.5223799645900726,
+          "paid": 2.032351016998291
+        },
+        "addedResidualFlagCount": 119,
+        "totalPairs": 120,
+        "flagDefinition": "Paid mean highpass residual exceeds both 1.5\u00d7 PNG baseline and PNG baseline + 0.5 DN. Exact encoded input comparison also flags119/120.",
+        "largestPaidMinusPNGResidualMean8bit": 2.6265215277671814,
+        "largestPairs": [
+          [
+            117,
+            118
+          ],
+          [
+            42,
+            43
+          ],
+          [
+            77,
+            78
+          ],
+          [
+            82,
+            83
+          ],
+          [
+            116,
+            117
+          ],
+          [
+            97,
+            98
+          ],
+          [
+            98,
+            99
+          ],
+          [
+            118,
+            119
+          ],
+          [
+            37,
+            38
+          ],
+          [
+            43,
+            44
+          ],
+          [
+            22,
+            23
+          ],
+          [
+            39,
+            40
+          ]
+        ],
+        "skinDeltaMeanRGBJumpMaxDN": 1.9447987262558584,
+        "interpretation": "Macro gait/skin exposure remains coherent; no gross whole-subject flash found in contact witnesses. Added etched hair, ear/lash, skin and contour detail varies with frames. Sharpening/source-flow limits contribute to the residual rise, so flags alone do not prove visible playback flicker. Texture stability is not passed without a clean perceptual motion result."
+      }
+    },
+    {
+      "requirement": "Uniform restored background and clean subject boundary",
+      "result": "FAR-FIELD FLATNESS/STABILITY PASS; CLEAN CONTOUR/SCENE-MATCH GATE NOT PASSED",
+      "evidence": {
+        "farFieldMask": "Protected050 alpha==0 eroded 21\u00d721 native pixels, excluding immediate subject edges.",
+        "paidFarMeanRGBMedianOpenCVDecode": [
+          7.01638278248522,
+          13.985025012717179,
+          12.014313927870997
+        ],
+        "inputFarMeanRGBMedianSameDecode": [
+          6.999987626995147,
+          13.999987893934726,
+          12.000009747321576
+        ],
+        "PNGTargetFieldRGB": [
+          9,
+          14,
+          15
+        ],
+        "paidFarMeanRGBRanges": [
+          [
+            7.002521471041621,
+            7.027359625127788
+          ],
+          [
+            13.976788971678399,
+            13.996469141335723
+          ],
+          [
+            11.999073717242897,
+            12.029381696869567
+          ]
+        ],
+        "paidFarMaximumChannelStdDN": 0.2871180767743872,
+        "maxAdjacentFarMeanChannelChangeDN": 0.010492254151209579,
+        "observationFarField": "All 121 witnesses show a coherent flat near-black field with no new floor strip, hard rectangle or large brightness pulse.",
+        "observationBoundary": "At the actual maximum crop, paid F42/43, F77/78, F82/83 and F117/118 visibly have pale/cyan double contours along jaw, neck and shoulder. Similar aggressive rims occur on arms/hair in the all-frame witness rows. The edge treatment breaks photographic blending despite the flat distant field.",
+        "decoderQualification": "Producer explicit FFmpeg BT709 and independent OpenCV/libav RGB differ by roughly 1 DN in some channels. Exact output-to-scene colour match has not been verified in a browser. This does not affect the visible multi-pixel contour finding."
+      }
+    },
+    {
+      "requirement": "Actual maximum-crop HD support",
+      "result": "NOT ESTABLISHED BY THIS OUTPUT",
+      "evidence": {
+        "codedOutput": [
+          2160,
+          2880
+        ],
+        "nativeScale": 2.5899280575539567,
+        "actualVisiblePaidCropRaster": [
+          558,
+          1197
+        ],
+        "targetViewport": [
+          1080,
+          2320
+        ],
+        "additionalEnlargementOverPaid": 1.9386053317535545,
+        "interpretation": "The4Kpreset label is not 1080-wide resolved detail in the final crop. The paid result is sharper, but the maximum crop still enlarges the coded region about 1.94\u00d7, and visible edge ringing/inferred texture prevents a photographic-HD acceptance. No new captured-detail claim is made."
+      }
+    }
+  ],
+  "blockingFindings": [
+    "Pale/cyan double contours at actual maximum zoom break clean photographic subject/field blending.",
+    "Fine texture/identity stability is not cleared;119/120 added temporal detail diagnostics flag, with reconstruction and sharpened contours visibly prominent.",
+    "The output size and coarse pose preservation do not establish the requested photographic HD maximum crop or all 25 landing acceptance."
+  ],
+  "limits": [
+    "All 120 pairs have numerical coverage and every frame has compact visual witnesses. This is not a claim that every 2160\u00d72880 pixel was visually approved at100%.",
+    "No normal camera, actual F117 UI freeze, B02 handoff, EN/ES layout, reverse/replay, reduced motion, recovery, scrolling or browser/physicalSafari performance tested here.",
+    "OriginalPNG/encoded-input/paid comparisons distinguish source and codec contributions; scalar flow/edge/residual metrics cannot establish identity or prove perceptual flicker by themselves.",
+    "No publication or full-site acceptance is authorized by this report."
+  ],
+  "artifacts": {
+    "independentMetrics": "/workspace/eva-runner-final/QA/runner-zoom-definition-20261207/judge-motion/paid-22d10e3b/METRICS.json",
+    "independentMetricsSHA256": "9cece991fa5b6d9b7627c3cd730af88fd180b8a9d93dea64eea4bc0f71f277f2",
+    "independentFramePTS": "/workspace/eva-runner-final/QA/runner-zoom-definition-20261207/judge-motion/paid-22d10e3b/PROBES.json",
+    "encodedInputPhaseCheck": "/workspace/eva-runner-final/QA/runner-zoom-definition-20261207/judge-motion/paid-22d10e3b/ENCODED-INPUT-PHASE-CHECK.json",
+    "evidenceManifest": "/workspace/eva-runner-final/QA/runner-zoom-definition-20261207/judge-motion/paid-22d10e3b/EVIDENCE-MANIFEST.json",
+    "evidenceManifestSHA256": "973065258f0b52b34921212a2bf7e553b5b9597c5401e7a2e84a57b046520799",
+    "verifiedProducerPNGFiles": 492,
+    "allProducerFileSealsMatch": true,
+    "producerCensus": "/workspace/eva-runner-final/QA/runner-zoom-definition-20261207/paid-pro-fullqa/BUILD.json",
+    "producerRows": "/workspace/eva-runner-final/QA/runner-zoom-definition-20261207/paid-pro-fullqa/rows.jsonl",
+    "producerContacts": "/workspace/eva-runner-final/QA/runner-zoom-definition-20261207/paid-pro-fullqa/contacts",
+    "QAFrame120Witness": "/workspace/eva-runner-final/QA/runner-zoom-definition-20261207/judge-motion/paid-22d10e3b/F120-all-regions.png"
+  },
+  "recommendation": "Keep this paid result as reviewed evidence; do not mark it an accepted HD/full25 replacement. Preserve the exact result and source/input seals. No further paid job or code/media change is performed or requested by this judge."
+}

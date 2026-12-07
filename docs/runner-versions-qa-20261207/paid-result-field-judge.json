@@ -1,0 +1,191 @@
+{
+  "judge": "lens3-field-matte / original_field_judge",
+  "state": "HOLD_FOR_EDGE_QUALITY; no blanket final-HD approval",
+  "scope": "Read-only audit of paid result 22d10e3b. QA reports/crops only; no body, matte, public, runtime, or media changes and no paid tool calls.",
+  "identity": {
+    "job": "22d10e3b",
+    "paidFile": "/workspace/eva-runner-final/QA/runner-zoom-definition-20261207/fullbody-higgsfield-pro-4k.mp4",
+    "paidSHA256": "a932d077143ab09647c8ef64d3070cd27c1f09d2560e9f21220623935377df5b",
+    "submittedInputSHA256": "be58f273783f6bf9df96e2dcda0d578afb5ddb609228138ec3ef50b3ddb57095",
+    "actualDimensions": [
+      2160,
+      2880
+    ],
+    "frames": 121,
+    "fps": 24,
+    "durationSeconds": 5.041666666666667,
+    "dimensionCaveat": "The 4K marketing request returned a 2880px long edge; dimensions do not certify photographic detail."
+  },
+  "verdicts": {
+    "constantNearBlackFarField": "PASS (bounded decoded field; all 121 frames / 120 adjacent pairs)",
+    "floorTabsOrReturningFloor": "PASS (none visible in all-frame body and feet census; no distant field patch in metrics)",
+    "visibleLimbAndHairMassRetention": "PASS at the stated inspection scales; no visible new missing limb, body hole, ankle cutoff, or missing head/ponytail mass",
+    "haloFreeEdgesAtActualEndZoom": "FAIL: thin pale/cyan hard outlines around jaw, neck, outer shoulder, underarm/arms, legs and shoes; purple hair rim strengthened into hard bright strands",
+    "sourcePixelEqualityAfterPaidSR": "NOT PRESERVED / not claimed: paid model changes core texture and contrast; native RVM source guard equality applies only before encoded input and paid processing",
+    "literalRGB9_14_15InEncodedResult": "FAIL: PNG master target is [9,14,15], decoded submitted and paid median is [6,13,12]. This bias is already present in submitted H264.",
+    "fullPhotographicHDOrIdentityAuthenticity": "NOT CERTIFIED by this field/matte audit; inferred facial/hair texture and skin smoothing remain visible"
+  },
+  "canonicalDecode": {
+    "basis": "Sealed paid-pro-fullqa explicit BT709 PNG decode; native-grid analysis uniformly inverse-scales paid to 834x1112. Initial direct-FFmpeg lanczos RGB metrics differed by approximately 1 DN due to conversion/rounding and are superseded for color by ALL121-FIELD-METRICS-BT709.json. Neither path changes media.",
+    "allFrameFieldMetrics": "/workspace/eva-runner-final/QA/runner-zoom-definition-20261207/paid-field-evidence/ALL121-FIELD-METRICS-BT709.json",
+    "producerSeal": "/workspace/eva-runner-final/QA/runner-zoom-definition-20261207/paid-pro-fullqa/BUILD.json"
+  },
+  "fieldMetrics": {
+    "mask": "Far background >12 native pixels outside protected050 alpha>.01; exterior band 0..3 native pixels outside the same support.",
+    "submittedAndPaidFarMedianRGBEveryFrame": [
+      6,
+      13,
+      12
+    ],
+    "paidMaxFarRGBStdDN": [
+      0.33744737825135035,
+      0.2372867136262162,
+      0.28760020961905813
+    ],
+    "paidMaxFarP99AbsoluteDeviationDN": 1.0,
+    "paidMaxFarPixelsAboveMedianBy10DN": 0,
+    "maxAdjacentFarMeanRGBDeltaDN": [
+      0.014522096406741625,
+      0.00561893982545314,
+      0.008148896051679344
+    ],
+    "paidMaxExteriorBandLumaAboveBGp95DN": 6.573599999999997,
+    "submittedMaxExteriorBandLumaAboveBGp95DN": 2.9999999999999982,
+    "paidMaxExteriorBandPixelCountAboveBG15DN": 9,
+    "edgeMetricLimit": "The largest visible rings often sit inside the original soft silhouette, so the exterior-band scalar understates the visible hard border. Visual max-crop failure takes precedence."
+  },
+  "coreDiagnostics": {
+    "test": "Original protected050 guard eroded 3px; source Y>50 but paid native Y<far-background-Y+10. Shoes use alpha>.98 eroded2px at y>=850.",
+    "all121WarmGuardNearBackgroundPixelSum": 1926,
+    "all121ShoeCoreNearBackgroundPixelSum": 0,
+    "largestConnectedFlag": {
+      "frame": 90,
+      "xywhNative": [
+        433,
+        524,
+        17,
+        3
+      ],
+      "pixels": 23,
+      "visualLocation": "darkened garment hem / waist seam"
+    },
+    "reviewedFlagFrames": [
+      19,
+      38,
+      43,
+      59,
+      78,
+      90,
+      98,
+      117
+    ],
+    "interpretation": "Small dark sharpened seams, eye/ear shadows and hair channels, not visible missing support. These diagnostics do not prove anatomical or texture equality.",
+    "allFrameComponents": "/workspace/eva-runner-final/QA/runner-zoom-definition-20261207/paid-field-evidence/CORE-LOCALIZATION.json",
+    "knownPriorHoleProbes": [
+      {
+        "frame": 52,
+        "nativeXY": [
+          509,
+          497
+        ],
+        "sourceAlpha16": 65535,
+        "PNGsourceRGB": [
+          127,
+          70,
+          51
+        ],
+        "submittedRGB": [
+          122,
+          69,
+          47
+        ],
+        "paidNativeRGB": [
+          132,
+          67,
+          50
+        ],
+        "observation": "hand support remains visible"
+      },
+      {
+        "frame": 73,
+        "nativeXY": [
+          420,
+          705
+        ],
+        "sourceAlpha16": 65535,
+        "PNGsourceRGB": [
+          114,
+          67,
+          44
+        ],
+        "submittedRGB": [
+          112,
+          66,
+          43
+        ],
+        "paidNativeRGB": [
+          124,
+          75,
+          54
+        ],
+        "observation": "far-thigh support remains visible"
+      }
+    ]
+  },
+  "visualCoverage": {
+    "all121BodyFeetHairTriptychCensus": true,
+    "comparisonOrder": "protected050 PNG / encoded submitted input / paid inverse-scaled native",
+    "inspectionScales": "Body contact panel225x300; feet panel278x137 from834x412 crop; hair310x285 native crop. Selected native feet crops and actual1080x2320 end view also inspected. These are static witnesses, not an all-frame 1:1 2160x2880 certification.",
+    "contactPatterns": [
+      "/workspace/eva-runner-final/QA/runner-zoom-definition-20261207/paid-field-evidence/body-###.jpg",
+      "/workspace/eva-runner-final/QA/runner-zoom-definition-20261207/paid-field-evidence/feet-###.jpg",
+      "/workspace/eva-runner-final/QA/runner-zoom-definition-20261207/paid-field-evidence/hair-###.jpg"
+    ],
+    "selectedNativeFootFrames": [
+      0,
+      3,
+      7,
+      13,
+      52,
+      53,
+      73,
+      92,
+      94,
+      106,
+      111,
+      116,
+      117,
+      120
+    ],
+    "actualMaxCropFramesInspected": [
+      106,
+      116,
+      117
+    ],
+    "canonicalActualEndFrame": "/workspace/eva-runner-final/QA/runner-zoom-definition-20261207/paid-pro-fullqa/viewport/F117.png",
+    "sourcePaidHeadAtActualCrop": "/workspace/eva-runner-final/QA/runner-zoom-definition-20261207/paid-field-evidence/actual-max-head-source-paid-F117.jpg",
+    "cameraCSS": [
+      1.82655,
+      0,
+      0,
+      1.82655,
+      -612.407,
+      -123.374
+    ],
+    "CSSViewport": [
+      393,
+      844
+    ],
+    "deliveryView": [
+      1080,
+      2320
+    ],
+    "actualVisiblePaidCrop": [
+      558,
+      1197
+    ],
+    "additionalScaleFromPaidCropToDelivery": 1.9386053317535545,
+    "observation": "Sharper than the native source at end zoom, but the pale/cyan perimeter is conspicuous and skin remains smoothed. Source already contains purple rim lighting; the paid upscale amplifies it and adds a thin hard pale/cyan border rather than returning a floor patch."
+  },
+  "boundedHandoff": "Keep paid file as a comparison/review version. This lens clears near-black field and visible support retention only, and rejects an unqualified halo-free final zoom claim. Other judges own motion, geometry, detail/identity and browser gates. Earlier threshold floor repairs remain quarantined; protected050 PNG source-stage pass is unchanged."
+}

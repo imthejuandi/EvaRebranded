@@ -1,0 +1,45 @@
+{
+  "judge": 6,
+  "loop": 3,
+  "verdict": "PASS_BOUNDED_GALLERY_CONTROLS",
+  "mainFunctionalFlows": {
+    "checks": 18,
+    "passed": true,
+    "report": "judge06-loop3-controls.json"
+  },
+  "warmCancelRecovery": {
+    "checks": 5,
+    "passed": true,
+    "report": "judge06-loop3-warm-cancel.json"
+  },
+  "threeColdStarts": {
+    "skewsSeconds": [
+      0.045499999999999985,
+      0.03520000000000001,
+      0.016399999999999998
+    ],
+    "passed": true,
+    "report": "judge06-loop3-cold.json"
+  },
+  "sourceHashes": [
+    {
+      "file": "RunnerVersionsReview.tsx",
+      "sha256": "5a47074f1503e8774ee02336c85f19325fe447f5c4bcbed98985ac6a7a1cce9e"
+    },
+    {
+      "file": "runner-versions-catalogue.json",
+      "sha256": "23e4b4c375deedae50fea5c5e8775b67e1fb0b545cf8fb74bb1edfdbd97467b7"
+    },
+    {
+      "file": "runner-versions-review.css",
+      "sha256": "465e18bbaf3d11049e7a52c4c5f2651b417f72a809b4285981780d59aee5f6c9"
+    }
+  ],
+  "priorScope": "Loop1 original17functionalflows passed butcoldstartskew1.2913sfailedquality. Loop2 newwarmcancel5passed but300msbuffergateintermittentlytimedout. Loop3 freshflows18/18 andwarmcancel5/5plus3coldstartsreplaceearlierfailures for thisscope only.",
+  "limits": [
+    "Emulateddesktop/mobileChromium and localproductionbuild, notphysicalSafari",
+    "Controls synchronize elapsedtime, notdecoderframe-lock",
+    "No sourcegeometry/photographicHD/wholelandingacceptanceclaim",
+    "Allownedbrowsercontextsclosed"
+  ]
+}

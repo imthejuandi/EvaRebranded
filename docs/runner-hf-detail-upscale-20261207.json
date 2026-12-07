@@ -1,5 +1,5 @@
 {
-  "status": "COMPLETED_SOURCE_REVIEW_PENDING_NOT_PRODUCTION_ACCEPTED",
+  "status": "COMPLETED_REVIEW_CANDIDATE_DETAIL_GATE_FAILED_NOT_PRODUCTION_ACCEPTED",
   "jobId": "22d10e3b-1980-4de1-961f-e24001542681",
   "model": "bytedance_video_upscale",
   "modelVersion": "pro",
@@ -36,5 +36,20 @@
   "resultFPS": 24,
   "resultSeconds": 5.041666666666667,
   "resolutionQualification": "Requested4K model preset; delivered2160x2880. Actualmaximum1080widezoomcontainsabout558x1197codedsourcepixels before enlargement. No nativeHD claim from preset or raster alone.",
-  "additionalPaidJobsSubmitted": 0
+  "additionalPaidJobsSubmitted": 0,
+  "allFrameAudit": {
+    "frames": 121,
+    "adjacentPairs": 120,
+    "cadence": "24fps preserved",
+    "grossAnatomy": "No obvious newly elongated arm or missing limb in the bounded all-frame review",
+    "field": "Stable near-black field, no returning floor tabs",
+    "maximumZoom": "Photographic-HD gate failed: cyan/light contours, inferred oversharpened facial texture; fine identity not cleared",
+    "independentJudges": 3,
+    "judgments": [
+      "/workspace/eva-runner-final/QA/runner-zoom-definition-20261207/paid-result-geometry-judge.json",
+      "/workspace/eva-runner-final/QA/runner-zoom-definition-20261207/paid-result-motion-judge.json",
+      "/workspace/eva-runner-final/QA/runner-zoom-definition-20261207/paid-result-field-judge.json"
+    ]
+  },
+  "nextReview": "Owner requested all earlier zoom versions on a comparison page. Publish gallery only; do not replace the landing with this failed-detail candidate."
 }

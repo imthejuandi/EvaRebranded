@@ -214,7 +214,7 @@ export default function RunnerUpscaleReview(){
           <button aria-pressed={mode==='earlier'} onClick={()=>choose('earlier')}>{es?'Vídeo anterior':'Earlier footage'}</button>
           <button aria-pressed={mode==='zoom'} onClick={()=>choose('zoom')}>{es?'Zoom con ampliación':'Upscaled zoom'}</button>
         </div>
-        <a className="upscale-review-download" href={BASE+'fullbody-master.mp4'} download>{es?'Descargar':'Download'}</a>
+        <a className="upscale-review-download" href="https://d2ol7oe51mr4n9.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/268119ad-1471-44a4-b336-96d07e724ccb.mp4" download>{es?'Descargar':'Download'}</a>
       </div>
       <p>{es?'Vídeo anterior, ampliado localmente. No se ha generado un cuerpo nuevo.':'Earlier footage, enlarged locally. No new body has been generated.'}</p>
       <p>{es?'Este es un estudio independiente: conserva el movimiento y las proporciones del vídeo de origen. La transición al contraluz sigue pendiente de revisión; la página principal no cambia.':'This isolated study preserves the source video’s motion and proportions. The backlight transition remains under review; the main landing page is unchanged.'}</p>

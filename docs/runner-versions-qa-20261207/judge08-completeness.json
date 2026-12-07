@@ -1,0 +1,180 @@
+{
+  "judge": "zoom_archive_completeness_judge",
+  "role": "Independent judge08 — archive completeness",
+  "candidateCatalogueSHA256": "9081089fd0f494ef5e446b12abd275fce0c50801a3394ba790161648a84c39ec",
+  "verifiedUTC": "2026-12-07T17:50:11.117316+00:00",
+  "status": "PASS_SCOPED_ARCHIVE_COMPLETENESS",
+  "scope": "Recovered distinct source/scene families and A/B history mapping. Read-only audit; no app or media mutation. This does not establish every historical website release is retained as a composed film.",
+  "counts": {
+    "catalogueEntries": 26,
+    "playablePrimary": 23,
+    "archiveRecordOnly": 3,
+    "historicalSceneInventory": 11,
+    "missingHistoricalDeliveryLinks": 0
+  },
+  "checks": [
+    {
+      "criterion": "All four historical approach records A01–A04 represented by exact source hashes",
+      "result": "PASS"
+    },
+    {
+      "criterion": "Original B01/B02/B04 delivery family grouped rather than inflating scene count",
+      "result": "PASS"
+    },
+    {
+      "criterion": "B05 rounded mobile halo, B06 reframed dark and B07 rejected brighter lighting are distinct visible records",
+      "result": "PASS"
+    },
+    {
+      "criterion": "B03 original mobile24 source is accessible from catalogue",
+      "result": "PASS",
+      "sourceExists": true,
+      "sha256": "59284b679fcac1351c8ad9deb12c4eee91d8960942095de8ea3cd401bd7baba5",
+      "relatedLabel": {
+        "en": "Original mobile · 24 fps",
+        "es": "Original para móvil · 24 fps"
+      }
+    },
+    {
+      "criterion": "Owner-uploaded Matched Portrait composed reference is playable and distinguished from raw source footage",
+      "result": "PASS",
+      "id": "matched-portrait-recording",
+      "sha256": "da007d4b506b09b0ced11697b2a32fdc5a590960d9dd51aa1a7657720bbf4f70"
+    },
+    {
+      "criterion": "Early expanded-arm v4 and v5 separate retained source movies are playable, marked rejected and not confused with Dec5 mutation",
+      "result": "PASS",
+      "ids": [
+        "extended-arm-v4",
+        "extended-arm-v5",
+        "extended-arm-dec5"
+      ]
+    },
+    {
+      "criterion": "Approved original dark B02 centred composition and rejected brighter B07 clearly distinguished",
+      "result": "PASS"
+    },
+    {
+      "criterion": "Native524b, nativece771, hero8c476530, d80 reconstruction, rejectedc786 and paid22d10 output families are recoverable named records",
+      "result": "PASS"
+    },
+    {
+      "criterion": "Three record-only entries explain recovery/publication limits rather than promising unavailable playback",
+      "result": "PASS_WITH_SCOPE",
+      "ids": [
+        "floor-repair-quarantined",
+        "wdn-maxzoom-study",
+        "missing-r3-backlight"
+      ],
+      "note": "Floor/WDN research binaries are retained but intentionally unpublished; WDN is only a12frame study, not completed film. R3 actual movie/hold/bank bytes missing. Do not say every retained research file is playable."
+    },
+    {
+      "criterion": "Mobile/frame-rate/bitrate companions grouped as related links instead of new creative version claims",
+      "result": "PASS"
+    }
+  ],
+  "historicalMapping": [
+    {
+      "historicalId": "A01",
+      "label": "Original paced HD approach endpoint",
+      "filmSHA256": "ac6736a37b50a020b64b9e82375b1449246ccd2ab92728d3058176e4fc4e728b",
+      "coveredBy": "paced60",
+      "coverage": "PRESENT_PRIMARY_OR_GROUPED"
+    },
+    {
+      "historicalId": "A02",
+      "label": "Straight unpaced approach endpoint",
+      "filmSHA256": "cc4aef11e207d178ad5f69a4950f45f7915375610767b714f6fba4d343e473e0",
+      "coveredBy": "unpaced60",
+      "coverage": "PRESENT_PRIMARY_OR_GROUPED"
+    },
+    {
+      "historicalId": "A03",
+      "label": "Reframed v96 approach endpoint",
+      "filmSHA256": "f420394376b5c5053838b1785e76485b699d7d1775cc9be05f373d1066121538",
+      "coveredBy": "reframed60",
+      "coverage": "PRESENT_PRIMARY_OR_GROUPED"
+    },
+    {
+      "historicalId": "A04",
+      "label": "Current complete extended A endpoint — owner rejects arm presentation",
+      "filmSHA256": "d0e40003ef68042aabb63f31379e68e52443888cbfbcf7fb5822bc8aeb1780ea",
+      "coveredBy": "extended-arm-v5",
+      "coverage": "PRESENT_PRIMARY_OR_GROUPED"
+    },
+    {
+      "historicalId": "B01",
+      "label": "Original wide dark backlight, 24 fps",
+      "filmSHA256": "0227983534134c485674687f1ec55a8016ef42e8b1f5377a73a3e88bae4f2dee",
+      "coveredBy": "approved-dark-b02 related delivery",
+      "coverage": "PRESENT_PRIMARY_OR_GROUPED"
+    },
+    {
+      "historicalId": "B02",
+      "label": "Original wide HD dark backlight, 60 fps",
+      "filmSHA256": "f006bf1d6a44edfb4c39a9278a2ce9e0cf216838b5fc4e650bc57f33c62f7584",
+      "coveredBy": "approved-dark-b02",
+      "coverage": "PRESENT_PRIMARY_OR_GROUPED"
+    },
+    {
+      "historicalId": "B03",
+      "label": "Original mobile dark backlight, 24 fps",
+      "filmSHA256": "59284b679fcac1351c8ad9deb12c4eee91d8960942095de8ea3cd401bd7baba5",
+      "coveredBy": "approved-dark-b02 related original mobile24 delivery",
+      "coverage": "PRESENT_PRIMARY_OR_GROUPED"
+    },
+    {
+      "historicalId": "B04",
+      "label": "HD mobile dark backlight, original halo",
+      "filmSHA256": "5e2a6b01ff22bd8f6fad8cb391113a5a48d0ca9fbf3db5b226ea973be322dccd",
+      "coveredBy": "approved-dark-b02 related delivery",
+      "coverage": "PRESENT_PRIMARY_OR_GROUPED"
+    },
+    {
+      "historicalId": "B05",
+      "label": "HD mobile dark backlight, rounded halo",
+      "filmSHA256": "7ab2a7f4792258d60b2311c7d6cf758d7ea1e75c63848aad89cbdb8f9f39d234",
+      "coveredBy": "backlight-rounded-mobile",
+      "coverage": "PRESENT_PRIMARY_OR_GROUPED"
+    },
+    {
+      "historicalId": "B06",
+      "label": "Reframed HD desktop dark backlight",
+      "filmSHA256": "365dab8e8f37147d5abf8c59e6ce892796f457f4b8ad46276825cb7e974dd7dc",
+      "coveredBy": "backlight-reframed",
+      "coverage": "PRESENT_PRIMARY_OR_GROUPED"
+    },
+    {
+      "historicalId": "B07",
+      "label": "Current photographic HD backlight — owner rejected",
+      "filmSHA256": "e06f8cf61307026d20c25e21557c0825cc502c25df234285f3b082ec53bd0a38",
+      "coveredBy": "backlight-brighter-rejected",
+      "coverage": "PRESENT_PRIMARY_OR_GROUPED"
+    }
+  ],
+  "filesRead": [
+    "QA/scene-selection-history.json",
+    "/workspace/sites/eva-runner-scene-archive/source-provenance.json",
+    "QA/runner-versions-catalogue-20261207/PROVENANCE.json",
+    "QA/runner-versions-catalogue-20261207/HISTORY-COPIES.json",
+    "docs/runner-historical-source-review-20261206/HISTORY-AUDIT.json",
+    "docs/runner-original-integration-20261207.json"
+  ],
+  "limits": [
+    "No browser/network playback inspection; controls/source provenance judges own those checks.",
+    "Raw historical source films do not reproduce every website camera/text/scroll treatment; catalogue copy states this.",
+    "Originalmobile24 is a companion delivery, not a new creative scene. Adding it changes related-link coverage, not entry or playable-primary counts."
+  ],
+  "previousCandidateCatalogueSHA256": "c529169c4c5ef6cbcc95f6f5a28a4d0cdea03b849770c2f3e5e8567f15055edc",
+  "reviewRound": 2,
+  "loop2Recheck": {
+    "solePriorBlocker": "B03 mobile24 delivery not linked",
+    "result": "PASS",
+    "sourceHashMatchesKnownHistoricalB03": true,
+    "primaryCountsUnchanged": [
+      26,
+      23
+    ],
+    "boundary": "23playable primaryfilms and3explicitresearch/missing records; does not claim every historical composedwebsite release or research binary is playable."
+  }
+}

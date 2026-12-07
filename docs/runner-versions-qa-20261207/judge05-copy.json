@@ -1,0 +1,93 @@
+{
+  "judge": "zoom_archive_copy_judge",
+  "lens": "05 independent bilingual copy, information hierarchy, label legibility and acceptance honesty",
+  "round": 2,
+  "verdict": "PASS_BOUNDED_COPY_SCOPE",
+  "candidateHashes": {
+    "components/review/RunnerVersionsReview.tsx": "4b74667a473317f7f092eef58c16825cf82fce7b9fd924a080868a604c87c271",
+    "components/review/runner-versions-review.css": "f8d98259a7efc8f6cb42d97c4ae1cc7e1cc4589da689e096b82bbe43f2d394d9",
+    "components/review/runner-versions-catalogue.json": "23e4b4c375deedae50fea5c5e8775b67e1fb0b545cf8fb74bb1edfdbd97467b7"
+  },
+  "passes": [
+    "All previously blocking glued-number copy examples corrected throughout EN/ES visible strings.",
+    "All26records use bilingual Text for source, reason, resolution and related.label; JSX selects locale for each rendered field.",
+    "Spanish corredora agreement corrected in final source.",
+    "Actual headless Chromium393x844 EN/ES production-export pages render26records, localized source/related-link/unavailable text and the original approved darkB02 distinction. No object-string rendering or English-only source/reason leak inSpanish.",
+    "Actual computed metadata font14px/body16px verified in both mobile pages. CSSregular minimum14px labels/16px explanatory body remains intact.",
+    "Actual delivered2160x2880 is distinguished from1080x2320 comparison export, with remaining outline artifacts acknowledged. No universalHD/perfect acceptance claim.",
+    "Sharedcontrolcopy states elapsed-time comparison, not frame-locked playback; sources remain separated from website composition and rejected arms/newbody are labelled."
+  ],
+  "resolved": [
+    "C05-1",
+    "C05-2",
+    "C05-3"
+  ],
+  "unresolvedBlockingFindings": [],
+  "renderEvidence": "judge05-copy-render-loop2.json",
+  "evidenceQualification": "Browser text witness was captured immediately before onecharacterSpanishgender correction; that correction is verified in final source hash. No othercopyblockersremain. Source/CSS and renderedtext scope only, not motion-detail acceptance or physicaldevice performance.",
+  "notVerified": [
+    "Physical iPhone/Mac playback",
+    "All25original motion requirements or photographic-HD acceptance",
+    "Livepostpublicationbuild"
+  ],
+  "productionAnimationAcceptance": false,
+  "previousRound": {
+    "judge": "zoom_archive_copy_judge",
+    "lens": "05 independent bilingual copy, information hierarchy, label legibility and acceptance honesty",
+    "round": 1,
+    "verdict": "FAIL_PENDING_COPY_FIX",
+    "scope": "Static source/CSS audit only; no rendered layout or physical-device claim. No main landing changes audited as new motion acceptance.",
+    "candidateHashes": {
+      "components/review/RunnerVersionsReview.tsx": "11dbe9cb2c7f2386355525313749141ab27e3efaa5fdf53eb7ff47b022b37ff5",
+      "components/review/runner-versions-review.css": "d094cf5f256d78f212886b6fbebeac24f38d2208664407a6402cb7c59007c1a8",
+      "components/review/runner-versions-catalogue.json": "1c1478192f520d7a3899e0fa8b81ef631d0faad3daa81542d2e656c77e78a964"
+    },
+    "passes": [
+      "Latest upscale differentiates source resolution2160x2880 from review export1080x2320 and explicitly warns of bright outlines at maximum zoom.",
+      "Current landing source, rejected arm/new-body revisions and approved dark B02 are separately identified; no universal100%HD/perfect claim.",
+      "Descriptions distinguish clean source films from composed website recording and state shared elapsed-time controls are not frame-locked.",
+      "Regular CSS labels/metadata are14px minimum and explanatory body16px including mobile overrides.9px registered trademark is nonessential decoration.",
+      "Spanish primary controls and most title/difference copy carry equivalent meaning."
+    ],
+    "blockingFindings": [
+      {
+        "id": "C05-1",
+        "issue": "Numeral/word spacing missing throughout visible catalogue copy in both languages.",
+        "examples": [
+          "Original121-frame",
+          "native24fps",
+          "source2160×2880",
+          "five-second60fps",
+          "del5de diciembre",
+          "de121fotogramas",
+          "B02oscuro",
+          "B02aprobado"
+        ],
+        "fix": "Copyedit title, difference, resolution, source and related-label strings to normal word/number spacing without changing IDs, URLs, hashes or numeric facts."
+      },
+      {
+        "id": "C05-2",
+        "issue": "Spanish page still renders English-only source metadata, related file labels and unavailable reasons.",
+        "examples": [
+          "Source film/current source descriptors",
+          "Full-body source / Mobile framing / Native endpoint",
+          "Missing source bytes; old SHA records alone do not provide a playable scene."
+        ],
+        "fix": "Localize rendered source, reason, related.label and any textual resolution qualifiers into EN/ES while preserving technical IDs and dimensions."
+      }
+    ],
+    "minorFindings": [
+      {
+        "id": "C05-3",
+        "issue": "Spanish uses male corredor for a female runner in hero title/local-source description.",
+        "fix": "Use corredora consistently or keep neutral runner consistently; prefer corredora in descriptions."
+      }
+    ],
+    "notVerified": [
+      "Actual browser layout/colour contrast/controls operation",
+      "Physical iPhone/Mac playback",
+      "All25original motion requirements or photographic-HD acceptance"
+    ],
+    "productionAnimationAcceptance": false
+  }
+}

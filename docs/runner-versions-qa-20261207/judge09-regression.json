@@ -1,0 +1,107 @@
+{
+  "judge": "Independent judge09 regression/source isolation",
+  "reviewedUTC": "2026-12-07T17:43:40.455807+00:00",
+  "worktree": "/workspace/eva-runner-final/hd-runner-completion",
+  "observedHEAD": "9bbd06dc7385f062617e2c1780045dbc46814be1",
+  "baselineProductionUI": "6f8bc7ec98af1a2bcf61700764caf02e1acb018c",
+  "galleryBranchBase": "296a1f2",
+  "verdict": "BOUNDED_PASS",
+  "scope": "Source and media identity only; no new landing animation is approved and no browser/per-device behavior claim is made. Gallery copy may be revised without invalidating protected-file identity; rerun if any existing landing file changes.",
+  "protectedAudits": [
+    {
+      "sourceManifest": "/workspace/eva-runner-final/QA/original-fullbody-upscale-20261207/independent/judge4-protected-hashes.json",
+      "sourceManifestSHA256": "5699d5eacfc63e50ff4c854d75cb45489c2337659d407d3f4691e2172f49afda",
+      "count": 389,
+      "same": 389,
+      "mismatches": [],
+      "auditSHA256": "526162f154e094c0a19150a4299b68a9a7528bfce80a0a02637b05b1018dbbb2"
+    },
+    {
+      "sourceManifest": "/workspace/eva-runner-final/QA/original-fullbody-upscale-20261207/independent/judge4-runner-asset-hashes.json",
+      "sourceManifestSHA256": "301b032b28c7b48229807b5b2afca03b27bff93895da0ebe5eff6d82cd56e090",
+      "count": 176,
+      "same": 176,
+      "mismatches": [],
+      "auditSHA256": "fc95fdfaec850b3331f2c865338c7954bab671011a7f811776d1183cb582ae44"
+    }
+  ],
+  "allExistingProductionAppComponentLibStyleFiles": {
+    "count": 398,
+    "missing": [],
+    "modified": [],
+    "forbiddenModified": [],
+    "aggregateGitBlobSHA256": "0bfc6546d7df9e06fd8749ad6c13f2b970f51ad9caff6763cd0a6aca4f330738"
+  },
+  "criticalRunnerIdentity": [
+    {
+      "path": "components/story/RunnerScrollArc.tsx",
+      "sha256": "fc4c48143bd38185b472ee974f6ab0711ec4663312d71ae5196c910bdf629d3d",
+      "matchesProduction": true
+    },
+    {
+      "path": "components/story/runner-scroll-arc.css",
+      "sha256": "55be468315bba7addfac001cc478dd8547784e95a22e7b4c34211d7ea5c2c201",
+      "matchesProduction": true
+    },
+    {
+      "path": "components/story/runner-camera.ts",
+      "sha256": "74db2bff5db9aa2497b9e3e08556eb53f966497dbc6efe2d504f7e861f7dd075",
+      "matchesProduction": true
+    },
+    {
+      "path": "components/story/runner-camera-data.json",
+      "sha256": "4c616fb2e81873a9a7d5b510aad50ed738b40f63d1f7853b41feb5049eb2405a",
+      "matchesProduction": true
+    },
+    {
+      "path": "components/story/runner-scene-review.ts",
+      "sha256": "8051e2a0d2e9eaaf1bab4c6e50a14607474d0d343a24a22c04af18592821d75f",
+      "matchesProduction": true
+    },
+    {
+      "path": "public/art/runner-scroll/review-b02/hold-native.png",
+      "sha256": "4ce20dce98f0c7c179631c640361f903eaa96cb386cf2ff915805b878da297af",
+      "matchesProduction": true
+    },
+    {
+      "path": "public/art/runner-scroll/review-b02/native-first.png",
+      "sha256": "6771c806d74c15d7031031584e807a53f2aa93dcb825e2b2c83d41d2656ec52a",
+      "matchesProduction": true
+    },
+    {
+      "path": "public/art/runner-scroll/review-b02/lighting-hd.pack",
+      "sha256": "2ed5cc9e178104b79d0a366626fd5955060cb401a969693a5c930356e87e33de",
+      "matchesProduction": true
+    }
+  ],
+  "gallerySourceChanges": [
+    "A\tapp/(english)/en/review/runner-versions/page.tsx",
+    "A\tapp/(spanish)/es/review/runner-versions/page.tsx",
+    "M\tcomponents/review/RunnerUpscaleReview.tsx",
+    "A\tcomponents/review/RunnerVersionsReview.tsx",
+    "A\tcomponents/review/runner-versions-catalogue.json",
+    "A\tcomponents/review/runner-versions-review.css",
+    "A\tpublic/review/runner-versions/fsrcnn-zoom-F015.jpg",
+    "A\tpublic/review/runner-versions/fsrcnn-zoom-F060.jpg",
+    "A\tpublic/review/runner-versions/fsrcnn-zoom-F117.jpg",
+    "A\tpublic/review/runner-versions/fsrcnn-zoom.mp4",
+    "A\tpublic/review/runner-versions/higgsfield-pro-zoom-F015.jpg",
+    "A\tpublic/review/runner-versions/higgsfield-pro-zoom-F060.jpg",
+    "A\tpublic/review/runner-versions/higgsfield-pro-zoom-F117.jpg",
+    "A\tpublic/review/runner-versions/higgsfield-pro-zoom.mp4",
+    "A\tpublic/review/runner-versions/history/expanded-approach-v4-20261204.mp4",
+    "A\tpublic/review/runner-versions/history/expanded-approach-v5-20261204.mp4",
+    "A\tpublic/review/runner-versions/history/owner-matched-portrait-recording.mp4"
+  ],
+  "onlyOldReviewMutation": {
+    "path": "components/review/RunnerUpscaleReview.tsx",
+    "change": "Download href moved from local fullbody-master.mp4 to confirmed public CDN copy; review animation logic unchanged.",
+    "diff": "diff --git a/components/review/RunnerUpscaleReview.tsx b/components/review/RunnerUpscaleReview.tsx\nindex 3fd9cca..a4e8974 100644\n--- a/components/review/RunnerUpscaleReview.tsx\n+++ b/components/review/RunnerUpscaleReview.tsx\n@@ -214,7 +214,7 @@ export default function RunnerUpscaleReview(){\n           <button aria-pressed={mode==='earlier'} onClick={()=>choose('earlier')}>{es?'V\u00eddeo anterior':'Earlier footage'}</button>\n           <button aria-pressed={mode==='zoom'} onClick={()=>choose('zoom')}>{es?'Zoom con ampliaci\u00f3n':'Upscaled zoom'}</button>\n         </div>\n-        <a className=\"upscale-review-download\" href={BASE+'fullbody-master.mp4'} download>{es?'Descargar':'Download'}</a>\n+        <a className=\"upscale-review-download\" href=\"https://d2ol7oe51mr4n9.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/268119ad-1471-44a4-b336-96d07e724ccb.mp4\" download>{es?'Descargar':'Download'}</a>\n       </div>\n       <p>{es?'V\u00eddeo anterior, ampliado localmente. No se ha generado un cuerpo nuevo.':'Earlier footage, enlarged locally. No new body has been generated.'}</p>\n       <p>{es?'Este es un estudio independiente: conserva el movimiento y las proporciones del v\u00eddeo de origen. La transici\u00f3n al contraluz sigue pendiente de revisi\u00f3n; la p\u00e1gina principal no cambia.':'This isolated study preserves the source video\u2019s motion and proportions. The backlight transition remains under review; the main landing page is unchanged.'}</p>\n",
+    "mediaSHA256": "880ceac757c2239cb06f86f7dc4c8fe79431aa0a25198f7ac8ffa00be1610f73",
+    "mediaUrl": "https://d2ol7oe51mr4n9.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/268119ad-1471-44a4-b336-96d07e724ccb.mp4"
+  },
+  "limits": [
+    "Live native publication/archive contents are root release scope; source identity alone does not prove every required file is packaged.",
+    "No physical Safari/iPhone performance or frame-perfect runtime claim."
+  ]
+}
