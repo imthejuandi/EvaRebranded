@@ -1,0 +1,65 @@
+{
+  "status": "CLEAR_ONLY_REFERENCE_PREPARED_COST_APPROVAL_PENDING",
+  "liveUIUnchanged": "6f8bc7ec98af1a2bcf61700764caf02e1acb018c",
+  "blurredLoop": "Unchanged and excluded from all generation references.",
+  "preparedRequest": {
+    "model": "auto",
+    "mode": "omni_reference",
+    "duration": 5,
+    "resolution": "4k",
+    "aspect_ratio": "9:16",
+    "generate_audio": false,
+    "bitrate_mode": "high",
+    "count": 1,
+    "medias": [
+      {
+        "role": "image",
+        "value": "https://eva-rebranded.vercel.app/art/runner-scroll/original-approved-20261207/approach-complete-hold-60-desktop.png"
+      },
+      {
+        "role": "image",
+        "value": "https://raw.githubusercontent.com/imthejuandi/EvaRebranded/refs/heads/review/clear-runner-fullframe-20261207/public/review/runner-clear-fullframe/reference.png"
+      }
+    ],
+    "prompt": "One continuous five-second photorealistic portrait studio film, 9:16, 4K output. Use ONLY these CLEAR photographs. The FIRST photograph is the primary identity, face, hair, orange singlet, lighting and upper-body pose authority: preserve that woman faithfully. The SECOND clear portrait is only a proposed anatomical and framing guide for the newly visible body below the original crop. Preserve the first photograph's facial identity and natural body proportions; do not substitute the reinterpreted face or bulk up her physique. Animate the clear runner steadily running in place, facing right in profile, at a consistent natural real-time cadence. Camera is locked and the runner's torso remains in the same place and same scale: no pan, tracking, zoom, drift, angle change, speed ramp or automatic reframing. The website supplies the existing straight zoom separately. The entire natural figure, both complete arms, elbows, forearms, wrists, hands, legs and both shoes remain continuously photographed and inside the central 80 percent of the frame at every stride. Start with generous dark margin around the entire motion envelope; never crop a hand, elbow or shoe at any time. Natural athletic elbow flexion and synchronized arm pump, constant upper-arm and forearm lengths, stable face and hair, five natural fingers, no bending or stretching bones, rubber limbs, disappearing body parts or changing proportions. Sharp photographic detail in the face, neck, hair and orange fabric, without a soft or artificially waxy face. Completely uniform near-black studio background matching RGB9,14,15 across the entire image; no floor, horizon, table, cast shadow, spotlight disc, vignette, gradient, rectangles or baked shading. No blur-to-clear effect and no blurred runner: the existing blurred website loop is separate and must not be reproduced. No text, labels, typography, logos, overlays or cuts. Maintain the approved clear right-facing head orientation and orange-shirt shoulder pose as the visual anchor for matching the existing backlit portrait later. Genuine continuous running motion rather than a still image with a camera move. Do not fade limbs or the subject into the background."
+  },
+  "quote": {
+    "cost": {
+      "credits": 140,
+      "credits_exact": 140
+    },
+    "adjustments": {
+      "params.model": {
+        "requested": "auto",
+        "used": "seedance_2_5",
+        "reason": "the default model for this request"
+      },
+      "medias[0].role": {
+        "requested": "image",
+        "used": "image_references",
+        "reason": "Seedance 2.5 backend expects schema-key media roles"
+      },
+      "medias[1].role": {
+        "requested": "image",
+        "used": "image_references",
+        "reason": "Seedance 2.5 backend expects schema-key media roles"
+      }
+    },
+    "quote_ref": "quote:qovKcZtlEcVMGtIaTlaHrw"
+  },
+  "generationSubmitted": false,
+  "higgsfieldCreditsSpent": 0,
+  "inputReferencePixels": [
+    941,
+    1672
+  ],
+  "referenceState": "Provisional full-frame preparation, not owner-approved. Original clear A255 remains primary identity reference.",
+  "reviewFindings": [
+    "Both reviewers found continuous plausible arms/legs/shoes; shoe margins need more room during motion.",
+    "Prepared image reinterprets face/hair; original clear photograph must govern identity.",
+    "Prepared field differs from landing; exact field must be checked on the movie.",
+    "4K output dimensions do not establish original HD facial detail; inspect actual frames."
+  ],
+  "supersededQuote": "quote:D5Jj2zWpfxTfKllHJ_yluA: do not submit; included a blurred reference.",
+  "next": "Await specific approval to spend140credits for one5second4K test, respecting the owner's earlier no-spend instruction. Submit only params:{ref:quote_ref} after that approval."
+}
