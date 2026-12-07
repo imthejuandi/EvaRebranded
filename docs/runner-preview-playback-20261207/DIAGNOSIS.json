@@ -1,0 +1,33 @@
+{
+  "finding": "Original source is mobile-compatible H264High4.2; review derivative unnecessarily declares High6.2 and could be rejected by mobile hardware decoders. HTTP/CDN delivery itself works.",
+  "derivative": {
+    "profile": "High",
+    "level": 62,
+    "codec": "h264",
+    "pixelFormat": "yuv420p",
+    "width": 1920,
+    "height": 1080,
+    "fps": "60/1",
+    "averageFPS": "1024/17",
+    "frames": "256",
+    "duration": "4.250000"
+  },
+  "delivery": {
+    "headStatus": 200,
+    "rangeStatus": 206,
+    "mime": "video/mp4",
+    "byteRange": true,
+    "faststartMoovOffset": 32
+  },
+  "allFramesFFmpegDecode": "No decoder errors,255readframes vs256declared; do not describe as clean256-frameCFR",
+  "recommendedFix": "Export explicit CFR60fps, yuv420p, avc1H264highLevel4.2 (or30fpsLevel4.1), faststart. Host on existing primary website with plain controls/playsinline and native download fallback.",
+  "limits": "The declared level is a strong compatibility diagnosis, not a physical iPhone test.",
+  "decodedFrameCount": 255,
+  "declaredFrameCount": 256,
+  "timingIssue": "MP4 declares256frames but ffprobe counts255decodedframes;4.25seconds/avg1024:17 suggests malformed orzero terminalpacket-duration metadata. A freshCFR export is safer than SPSheaderpatch.",
+  "browserChecks": {
+    "Chromium": "PASS oldvideo loads and plays",
+    "WebKit": "NOT VERIFIED;6systemlibraries unavailable; no install attempted",
+    "ownedBrowsersClosed": true
+  }
+}

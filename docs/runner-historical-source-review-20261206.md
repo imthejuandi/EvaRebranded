@@ -1,6 +1,6 @@
 # Historical runner source selection — 6 December 2026
 
-The strongest existing basis is **the original HD unpaced60fps approach**, stopped around **4.25seconds**, before the authored hand fade. Three independent reviewers agree. [Watch the selected existing-source preview](https://d2ol7oe51mr4n9.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/980c47d1-80a7-4da4-bf4b-dba6caf9fa3b.mp4). No credits or new generation were used.
+The strongest existing basis is **the original HD unpaced60fps approach**, stopped around **4.25seconds**, before the authored hand fade. Three independent reviewers agree. [Watch the selected existing-source preview](https://eva-rebranded.vercel.app/review/runner-original.html). No credits or new generation were used.
 
 The visible elongated elbow was introduced by the later expanded body/arm layer. Commit8ee54ff adds the extended A plane;6595566 keeps the fist visible while retaining that long generated lower arm. The earlier stopped shot uses its original upper-body frame. Its full elbow is outside the1080-high source; it is not evidence that a complete natural uncropped stopped elbow exists.
 
@@ -20,3 +20,5 @@ Integration must fit the original authored upper-body bounds to the responsive s
 This is a **source recommendation and review clip**, not a published landing-page fix. Live UI remains9edf454 / public Site102. Previous unpublished reconstruction/exposure experiments were saved and restored from runtime files. The staged20-credit generation is abandoned under the owner's latest direction.
 
 [Exact source/version audit](runner-historical-source-review-20261206/HISTORY-AUDIT.json) · [Independent source-frame audit](runner-historical-source-review-20261206/SOURCE-AUDIT.json) · [Independent judgment](runner-historical-source-review-20261206/INDEPENDENT-REVIEW.json) · [Hosted preview verification](runner-historical-source-review-20261206/PREVIEW-VERIFICATION.json) · [Expansion regression comparison](runner-historical-source-review-20261206/extension-regression.jpg).
+
+The original review export was superseded after owner playback failure. Read [the compatible preview delivery record](runner-preview-playback-20261207.md); the historical source recommendation is unchanged.

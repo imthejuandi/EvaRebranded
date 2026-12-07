@@ -1,0 +1,50 @@
+{
+  "status": "ENCODED_AND_BUILT_READY_FOR_PUBLICATION",
+  "baseCommit": "12e0f39ac7909af89116eae86e9498ffc783b97a",
+  "ownerIssue": "The recovered runner review video does not load.",
+  "finding": "Old derivative was H264HighLevel6.2, declared256frames but decoded255 with an irregular terminalpacket. HTTP200/206,MIME andfaststart were valid. SoftwareChrome tolerated it; mobilehardware compatibility was not verified.",
+  "fix": "Re-export original unpaced frames0\u2013255 with explicitCFR, supportedprofile/level, yuv420p andfaststart. Add isolated same-origin player with nativecontrols, trustedplay/replay,pause, automatic720fallback and direct/downloadlinks.",
+  "pageURL": "https://eva-rebranded.vercel.app/review/runner-original.html",
+  "directVideoURL": "https://eva-rebranded.vercel.app/review/runner-original/runner-1080.mp4",
+  "alternateSitePage": "https://eva-content-review.jdlagop.chatgpt.site/review/runner-original.html",
+  "exports": {
+    "FullHD": {
+      "width": 1920,
+      "height": 1080,
+      "fps": 60,
+      "profile": "High",
+      "level": 42,
+      "declaredFrames": 256,
+      "decodedFrames": 256
+    },
+    "fallback": {
+      "width": 1280,
+      "height": 720,
+      "fps": 30,
+      "profile": "ConstrainedBaseline",
+      "level": 31,
+      "declaredFrames": 128,
+      "decodedFrames": 128
+    }
+  },
+  "tests": {
+    "typescript": "PASS",
+    "productionBuild": "PASS",
+    "independentFullDecodeAndSourceImageReview": "PASS",
+    "browserBeforePublication": "file:// navigation blocked by managed browser policy; fresh publicHTTPS functional check pending."
+  },
+  "landingAnimationAndAllOtherTrackedRuntimeSourceUnchanged": true,
+  "newGenerationJobs": 0,
+  "creditSpend": 0,
+  "evidenceDirectory": "runner-preview-playback-20261207",
+  "publication": "pending",
+  "verificationLimits": [
+    "No physicaliPhone/Safari certification. InstalledWebKit could not launch because system libraries are absent.",
+    "Preview delivery repair only; anatomical-source restoration is not applied to landing."
+  ],
+  "assetSHA256": {
+    "runner-1080.mp4": "344e5fdba55022dfea793588f4a6e91f109a80bbbe644df04e0c2fcf2963bafc",
+    "runner-720.mp4": "01633174b57d35851f619b2e1578ac0953f25ef1f7f5162212233ab54275ec35",
+    "poster.jpg": "9f8d2109b25033cf7994c4254f3f65180e57ad871a89f7856f06a5e0e58f71fa"
+  }
+}

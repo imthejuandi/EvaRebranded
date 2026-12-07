@@ -1,5 +1,10 @@
 # EVA landing refinement
 
+## Runner source preview delivery — 7 December 2026
+
+Read [the playback delivery repair](docs/runner-preview-playback-20261207.md) for the replacement source-review link. The prior uploaded derivative used Level6.2 and irregular terminaltiming; the new isolated `/review/runner-original.html` page uses supported1080p60 and720p30 exports with play/replay/fallback/download controls. This changes review delivery only; landing anatomy and source selection remain unchanged. No generation/credits are authorized or spent. Use fresh publicHTTPS functional evidence; softwareChrome success is not a physicalSafari guarantee.
+
+
 ## Latest owner direction — reuse historical runner footage
 
 The owner declined new credit spending and requested analysis of earlier existing videos where the stopped screen-right/anatomical-left arm was natural. DO NOT submit the staged20-credit Higgsfield quote or make new generations. The old async budget question is superseded. Current task is historical video/pose comparison and selection of the strongest usable prior source, with existing approved centered dark B02 and other landing requirements retained. Read [the historical source recommendation](docs/runner-historical-source-review-20261206.md) first; detailed QA is in `/workspace/eva-runner-final/QA/history-reuse-20261206/`. Prior failed motion reconstructions remain quarantined. Unpublished exposure/version changes were archived and restored from runtime files. The selected original unpaced60 source needs original-plane/layout and stop/B02 handoff integration before publication.
