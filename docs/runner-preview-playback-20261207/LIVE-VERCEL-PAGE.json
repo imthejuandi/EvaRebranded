@@ -1,0 +1,88 @@
+[
+  {
+    "name": "phone",
+    "errors": [],
+    "checks": [
+      {
+        "name": "metadata is compatible Full HD source",
+        "pass": true
+      },
+      {
+        "name": "no horizontal overflow",
+        "pass": true
+      },
+      {
+        "name": "trusted play advances video",
+        "pass": true
+      },
+      {
+        "name": "video reaches clean end",
+        "pass": true,
+        "data": {
+          "time": 4.266667,
+          "duration": 4.266667
+        }
+      },
+      {
+        "name": "replay works",
+        "pass": true
+      },
+      {
+        "name": "pause works",
+        "pass": true
+      },
+      {
+        "name": "direct and download alternatives present",
+        "pass": true
+      },
+      {
+        "name": "720p fallback plays if Full HD request fails",
+        "pass": true
+      }
+    ],
+    "pass": true
+  },
+  {
+    "name": "desktop",
+    "errors": [],
+    "checks": [
+      {
+        "name": "metadata is compatible Full HD source",
+        "pass": true
+      },
+      {
+        "name": "no horizontal overflow",
+        "pass": true
+      },
+      {
+        "name": "trusted play advances video",
+        "pass": true
+      },
+      {
+        "name": "video reaches clean end",
+        "pass": true,
+        "data": {
+          "time": 4.266667,
+          "duration": 4.266667
+        }
+      },
+      {
+        "name": "replay works",
+        "pass": true
+      },
+      {
+        "name": "pause works",
+        "pass": true
+      },
+      {
+        "name": "direct and download alternatives present",
+        "pass": true
+      },
+      {
+        "name": "720p fallback plays if Full HD request fails",
+        "pass": true
+      }
+    ],
+    "pass": true
+  }
+]

@@ -1,0 +1,92 @@
+{
+  "origin": "https://eva-content-review.jdlagop.chatgpt.site",
+  "rows": [
+    {
+      "path": "/review/runner-original.html",
+      "status": "200",
+      "effectiveURL": "https://eva-content-review.jdlagop.chatgpt.site/review/runner-original",
+      "exit": 0,
+      "contentType": [
+        "text/html"
+      ],
+      "bytes": 4318,
+      "sha256": "1eb84d3294d49fdee52e31d8bea640f8ae9e70a93a61c5532f85388d9a7aba63",
+      "expectedSHA256": "1eb84d3294d49fdee52e31d8bea640f8ae9e70a93a61c5532f85388d9a7aba63",
+      "exactLocalBytes": true
+    },
+    {
+      "path": "/review/runner-original/runner-1080.mp4",
+      "status": "200",
+      "effectiveURL": "https://eva-content-review.jdlagop.chatgpt.site/review/runner-original/runner-1080.mp4",
+      "exit": 0,
+      "contentType": [
+        "video/mp4"
+      ],
+      "bytes": 1555197,
+      "sha256": "344e5fdba55022dfea793588f4a6e91f109a80bbbe644df04e0c2fcf2963bafc",
+      "expectedSHA256": "344e5fdba55022dfea793588f4a6e91f109a80bbbe644df04e0c2fcf2963bafc",
+      "exactLocalBytes": true,
+      "rangeStatus": "200",
+      "rangeContentHeader": [],
+      "servedProbe": {
+        "codec_name": "h264",
+        "profile": "High",
+        "width": 1920,
+        "height": 1080,
+        "pix_fmt": "yuv420p",
+        "level": 42,
+        "r_frame_rate": "60/1",
+        "avg_frame_rate": "60/1",
+        "duration": "4.266667",
+        "nb_frames": "256"
+      }
+    },
+    {
+      "path": "/review/runner-original/runner-720.mp4",
+      "status": "200",
+      "effectiveURL": "https://eva-content-review.jdlagop.chatgpt.site/review/runner-original/runner-720.mp4",
+      "exit": 0,
+      "contentType": [
+        "video/mp4"
+      ],
+      "bytes": 704645,
+      "sha256": "01633174b57d35851f619b2e1578ac0953f25ef1f7f5162212233ab54275ec35",
+      "expectedSHA256": "01633174b57d35851f619b2e1578ac0953f25ef1f7f5162212233ab54275ec35",
+      "exactLocalBytes": true,
+      "rangeStatus": "200",
+      "rangeContentHeader": [],
+      "servedProbe": {
+        "codec_name": "h264",
+        "profile": "Constrained Baseline",
+        "width": 1280,
+        "height": 720,
+        "pix_fmt": "yuv420p",
+        "level": 31,
+        "r_frame_rate": "30/1",
+        "avg_frame_rate": "30/1",
+        "duration": "4.266667",
+        "nb_frames": "128"
+      }
+    },
+    {
+      "path": "/review/runner-original/poster.jpg",
+      "status": "200",
+      "effectiveURL": "https://eva-content-review.jdlagop.chatgpt.site/review/runner-original/poster.jpg",
+      "exit": 0,
+      "contentType": [
+        "image/jpeg"
+      ],
+      "bytes": 41650,
+      "sha256": "9f8d2109b25033cf7994c4254f3f65180e57ad871a89f7856f06a5e0e58f71fa",
+      "expectedSHA256": "9f8d2109b25033cf7994c4254f3f65180e57ad871a89f7856f06a5e0e58f71fa",
+      "exactLocalBytes": true
+    }
+  ],
+  "pass": false,
+  "scope": "HTTP/MIME/exactservedbytes/servedcodec; range support recorded independently. No duplicatebrowser suite.",
+  "status": "CONTENT_AND_CODEC_PASS_RANGE_LIMITED",
+  "canonicalPreview": "https://eva-content-review.jdlagop.chatgpt.site/review/runner-original",
+  "contentAndCodecPass": true,
+  "rangeParityPass": false,
+  "rangeLimitation": "Sites serves full MP4 with200 to byte-range requests; Vercel has verified206 and is preferred for the final playback link."
+}

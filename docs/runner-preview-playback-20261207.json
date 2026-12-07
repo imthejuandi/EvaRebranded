@@ -1,10 +1,10 @@
 {
-  "status": "ENCODED_AND_BUILT_READY_FOR_PUBLICATION",
+  "status": "PUBLISHED_CANONICAL_VERCEL_PLAYBACK_VERIFIED",
   "baseCommit": "12e0f39ac7909af89116eae86e9498ffc783b97a",
   "ownerIssue": "The recovered runner review video does not load.",
   "finding": "Old derivative was H264HighLevel6.2, declared256frames but decoded255 with an irregular terminalpacket. HTTP200/206,MIME andfaststart were valid. SoftwareChrome tolerated it; mobilehardware compatibility was not verified.",
   "fix": "Re-export original unpaced frames0\u2013255 with explicitCFR, supportedprofile/level, yuv420p andfaststart. Add isolated same-origin player with nativecontrols, trustedplay/replay,pause, automatic720fallback and direct/downloadlinks.",
-  "pageURL": "https://eva-rebranded.vercel.app/review/runner-original.html",
+  "pageURL": "https://eva-rebranded.vercel.app/review/runner-original",
   "directVideoURL": "https://eva-rebranded.vercel.app/review/runner-original/runner-1080.mp4",
   "alternateSitePage": "https://eva-content-review.jdlagop.chatgpt.site/review/runner-original.html",
   "exports": {
@@ -31,13 +31,42 @@
     "typescript": "PASS",
     "productionBuild": "PASS",
     "independentFullDecodeAndSourceImageReview": "PASS",
-    "browserBeforePublication": "file:// navigation blocked by managed browser policy; fresh publicHTTPS functional check pending."
+    "browserBeforePublication": "file:// navigation blocked by managed browser policy; fresh publicHTTPS functional check pending.",
+    "liveVercelPhoneDesktop": "16/16 play,end,replay,pause,links,layout and injected720fallback checks; zero page errors",
+    "liveVercelDelivery": "HTML/media/poster exact hashes; both videos proper206 range and safe codecs",
+    "liveSiteSoftware": "16/16 same functional checks, zero page errors",
+    "liveSiteDeliveryLimit": "Exact assets served, but range requests return200 fullbody. Vercel canonical is the user-facing delivery link.",
+    "allOwnedBrowsersClosed": true
   },
   "landingAnimationAndAllOtherTrackedRuntimeSourceUnchanged": true,
   "newGenerationJobs": 0,
   "creditSpend": 0,
   "evidenceDirectory": "runner-preview-playback-20261207",
-  "publication": "pending",
+  "publication": {
+    "uiCommit": "e6ee38db81f2bace70a749daacefcb5f69a41f74",
+    "vercel": {
+      "status": "READY",
+      "deploymentId": "dpl_rdnGBr6ckXhjJDFb3YJJFYL5etdj",
+      "sourceCommit": "e6ee38db81f2bace70a749daacefcb5f69a41f74",
+      "page": "https://eva-rebranded.vercel.app/review/runner-original",
+      "liveChecksPassed": 16,
+      "byteRange": "206 verified"
+    },
+    "sites": {
+      "status": "succeeded",
+      "deploymentId": "appgdep_6b1606b0db0c8191afb5baeb1b51da24",
+      "version": 103,
+      "versionId": "appgprj_6ae2409926cc819180f1453af398551d~appgver_5f8087ea03908191957e8733023c54a5",
+      "sourceCommit": "e6ee38db81f2bace70a749daacefcb5f69a41f74",
+      "publishedUTC": "2026-12-07T01:07:12.185465+00:00",
+      "page": "https://eva-content-review.jdlagop.chatgpt.site/review/runner-original",
+      "liveSoftwareChecksPassed": 16,
+      "byteRange": "200 full-body response; prefer Vercel for hardware/Safari playback"
+    },
+    "landingSourceUnchanged": true,
+    "creditSpend": 0,
+    "documentationFollowup": "Later documentation-only source commit does not change or republish the checked UI."
+  },
   "verificationLimits": [
     "No physicaliPhone/Safari certification. InstalledWebKit could not launch because system libraries are absent.",
     "Preview delivery repair only; anatomical-source restoration is not applied to landing."
@@ -46,5 +75,18 @@
     "runner-1080.mp4": "344e5fdba55022dfea793588f4a6e91f109a80bbbe644df04e0c2fcf2963bafc",
     "runner-720.mp4": "01633174b57d35851f619b2e1578ac0953f25ef1f7f5162212233ab54275ec35",
     "poster.jpg": "9f8d2109b25033cf7994c4254f3f65180e57ad871a89f7856f06a5e0e58f71fa"
+  },
+  "deployedUICommit": "e6ee38db81f2bace70a749daacefcb5f69a41f74",
+  "evidenceHashes": {
+    "PACKAGE.json": "1340bd5a891922e434b374eba77eb1996eebd0632e3852a3d388d7b15c42e5b1",
+    "LIVE-SITE-HEADERS.json": "a89ebbeed4aa7343bd079b5f4bfd946df7cdba3f81dbb948dd497f24e2aafc92",
+    "PUBLICATION.json": "a1e5cb0feb122609f4217be7f3318c5d59a7cff12a295bf9a24199c171d4b4b0",
+    "LIVE-VERCEL-HEADERS.json": "0dd1afe7cbf2821763ec0e18f524173e07ae423e2836009ceea56003fd2f7e76",
+    "LIVE-SITE-PAGE.json": "dfce6db319273d7a4ee4f48c88a5aa06a316920589b896d1ec161f0817342bd8",
+    "DIAGNOSIS.json": "cff8fae59e18b8a603e6987fea02473baf5ab6590c7eeb8c83bc7d2fa6e1b4bf",
+    "source-vs-compatible-exports.jpg": "a76a5c5ef35461eb3683d626fb8591271373979e52c873842a7575cc9c65f350",
+    "LIVE-VERCEL-PAGE.json": "dfce6db319273d7a4ee4f48c88a5aa06a316920589b896d1ec161f0817342bd8",
+    "phone-ended.png": "ef0b238b4fa6c1f283dbb5f6289584efc1c2d5711c75864c68433d0119d08a5a",
+    "EXPORT-REVIEW.json": "e6c7407dcec788e2a4894a77f900bc1d690c771c4f2be70d45befe2e3eb286be"
   }
 }

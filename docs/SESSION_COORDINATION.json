@@ -2,10 +2,37 @@
   "current_runner_preview_delivery": {
     "document": "docs/runner-preview-playback-20261207.md",
     "record": "docs/runner-preview-playback-20261207.json",
-    "status": "ENCODED_AND_BUILT_READY_FOR_PUBLICATION",
-    "pageURL": "https://eva-rebranded.vercel.app/review/runner-original.html",
+    "status": "PUBLISHED_CANONICAL_VERCEL_PLAYBACK_VERIFIED",
+    "pageURL": "https://eva-rebranded.vercel.app/review/runner-original",
     "landingAnimationChanged": false,
-    "creditSpend": 0
+    "creditSpend": 0,
+    "deployedUICommit": "e6ee38db81f2bace70a749daacefcb5f69a41f74",
+    "publication": {
+      "uiCommit": "e6ee38db81f2bace70a749daacefcb5f69a41f74",
+      "vercel": {
+        "status": "READY",
+        "deploymentId": "dpl_rdnGBr6ckXhjJDFb3YJJFYL5etdj",
+        "sourceCommit": "e6ee38db81f2bace70a749daacefcb5f69a41f74",
+        "page": "https://eva-rebranded.vercel.app/review/runner-original",
+        "liveChecksPassed": 16,
+        "byteRange": "206 verified"
+      },
+      "sites": {
+        "status": "succeeded",
+        "deploymentId": "appgdep_6b1606b0db0c8191afb5baeb1b51da24",
+        "version": 103,
+        "versionId": "appgprj_6ae2409926cc819180f1453af398551d~appgver_5f8087ea03908191957e8733023c54a5",
+        "sourceCommit": "e6ee38db81f2bace70a749daacefcb5f69a41f74",
+        "publishedUTC": "2026-12-07T01:07:12.185465+00:00",
+        "page": "https://eva-content-review.jdlagop.chatgpt.site/review/runner-original",
+        "liveSoftwareChecksPassed": 16,
+        "byteRange": "200 full-body response; prefer Vercel for hardware/Safari playback"
+      },
+      "landingSourceUnchanged": true,
+      "creditSpend": 0,
+      "documentationFollowup": "Later documentation-only source commit does not change or republish the checked UI."
+    },
+    "verification": "Vercel16/16functional checks, correct hashes/MIME/206; Site103software16/16 but ranges limited. Prefer Vercel."
   },
   "current_historical_runner_source_review": {
     "status": "ANALYSIS_COMPLETE_RECOMMEND_EXISTING_SOURCE_MAIN_UNCHANGED",
@@ -23,7 +50,7 @@
       "cleanStopSeconds": 4.25,
       "nativeSourceCorrespondence": "Original24fps frame102, before authored hand fade."
     },
-    "reviewClip": "https://eva-rebranded.vercel.app/review/runner-original.html",
+    "reviewClip": "https://eva-rebranded.vercel.app/review/runner-original",
     "creditSpend": 0,
     "liveUIUnchanged": "9edf4547b935576f962e3bc132efc8f898e4c096; public Site102",
     "next": "Integrate original authored upperbody source/frame255 clean stop with current B02 and responsive layout, after deliberate frame-by-frame checks; no new generations."
