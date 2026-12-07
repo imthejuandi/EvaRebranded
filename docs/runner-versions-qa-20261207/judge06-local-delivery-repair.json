@@ -1,0 +1,427 @@
+{
+  "judge": 6,
+  "scope": "Targeted shared metadata-duration/seek/replay delivery regression. Does not repeat source geometry/HD or all prior controls tests.",
+  "label": "local-delivery-repair",
+  "origin": "http://127.0.0.1:4318",
+  "cases": [
+    {
+      "locale": "en",
+      "width": 393,
+      "height": 844,
+      "checks": [
+        {
+          "name": "New route and full catalogue present",
+          "pass": true,
+          "evidence": {
+            "http": 200,
+            "htmlSHA256": "94af1cb75e88a33ffafc677569f915fb3a1c1fc3f5fd827105aecbfec45a0a22",
+            "records": 26,
+            "playable": 23
+          }
+        },
+        {
+          "name": "Initial shared range reflects decoded metadata before playback",
+          "pass": true,
+          "evidence": {
+            "slider": {
+              "max": 5,
+              "disabled": false,
+              "value": 0
+            },
+            "films": [
+              {
+                "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/59bf50e7-823e-4ed9-ba74-f430ac5edeac.mp4",
+                "time": 0,
+                "paused": true,
+                "ready": 4,
+                "duration": 5.291667,
+                "error": null
+              },
+              {
+                "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/0396db74-e1b3-4ad6-8814-dfb305de8fbf.mp4",
+                "time": 0,
+                "paused": true,
+                "ready": 4,
+                "duration": 5,
+                "error": null
+              }
+            ]
+          }
+        },
+        {
+          "name": "Both selected primary movies now use verified external CDN",
+          "pass": true,
+          "evidence": {
+            "films": [
+              {
+                "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/59bf50e7-823e-4ed9-ba74-f430ac5edeac.mp4",
+                "time": 0,
+                "paused": true,
+                "ready": 4,
+                "duration": 5.291667,
+                "error": null
+              },
+              {
+                "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/0396db74-e1b3-4ad6-8814-dfb305de8fbf.mp4",
+                "time": 0,
+                "paused": true,
+                "ready": 4,
+                "duration": 5,
+                "error": null
+              }
+            ]
+          }
+        },
+        {
+          "name": "Shared play advances both after preparation",
+          "pass": true,
+          "evidence": {
+            "films": [
+              {
+                "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/59bf50e7-823e-4ed9-ba74-f430ac5edeac.mp4",
+                "time": 0.1664,
+                "paused": false,
+                "ready": 3,
+                "duration": 5.291667,
+                "error": null
+              },
+              {
+                "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/0396db74-e1b3-4ad6-8814-dfb305de8fbf.mp4",
+                "time": 0.1895,
+                "paused": false,
+                "ready": 3,
+                "duration": 5,
+                "error": null
+              }
+            ],
+            "skew": 0.02310000000000001
+          }
+        },
+        {
+          "name": "Pause stops both",
+          "pass": true,
+          "evidence": [
+            {
+              "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/59bf50e7-823e-4ed9-ba74-f430ac5edeac.mp4",
+              "time": 0.2538,
+              "paused": true,
+              "ready": 3,
+              "duration": 5.291667,
+              "error": null
+            },
+            {
+              "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/0396db74-e1b3-4ad6-8814-dfb305de8fbf.mp4",
+              "time": 0.2831,
+              "paused": true,
+              "ready": 3,
+              "duration": 5,
+              "error": null
+            }
+          ]
+        },
+        {
+          "name": "Metadata remains synchronized after warmup",
+          "pass": true,
+          "evidence": {
+            "slider": {
+              "max": 5,
+              "disabled": false
+            }
+          }
+        },
+        {
+          "name": "Shared seek reaches1.25seconds in both actual decoders",
+          "pass": true,
+          "evidence": [
+            {
+              "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/59bf50e7-823e-4ed9-ba74-f430ac5edeac.mp4",
+              "time": 1.25,
+              "paused": true,
+              "ready": 4,
+              "duration": 5.291667,
+              "error": null
+            },
+            {
+              "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/0396db74-e1b3-4ad6-8814-dfb305de8fbf.mp4",
+              "time": 1.25,
+              "paused": true,
+              "ready": 3,
+              "duration": 5,
+              "error": null
+            }
+          ]
+        },
+        {
+          "name": "Replay restarts both near zero",
+          "pass": true,
+          "evidence": [
+            {
+              "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/59bf50e7-823e-4ed9-ba74-f430ac5edeac.mp4",
+              "time": 0.0924,
+              "paused": true,
+              "ready": 4,
+              "duration": 5.291667,
+              "error": null
+            },
+            {
+              "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/0396db74-e1b3-4ad6-8814-dfb305de8fbf.mp4",
+              "time": 0.0924,
+              "paused": true,
+              "ready": 3,
+              "duration": 5,
+              "error": null
+            }
+          ]
+        },
+        {
+          "name": "Direct-file recovery links remain accessible",
+          "pass": true,
+          "evidence": {
+            "links": [
+              {
+                "text": "Open video",
+                "href": "https://d2ol7oe51mr4n9.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/59bf50e7-823e-4ed9-ba74-f430ac5edeac.mp4"
+              },
+              {
+                "text": "Full-body source · 2160×2880",
+                "href": "https://d8j0ntlcm91z4.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/hf_20261207_171805_22d10e3b-1980-4de1-961f-e24001542681.mp4"
+              },
+              {
+                "text": "Open video",
+                "href": "https://d2ol7oe51mr4n9.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/0396db74-e1b3-4ad6-8814-dfb305de8fbf.mp4"
+              }
+            ]
+          }
+        },
+        {
+          "name": "No JavaScript page errors or horizontal overflow",
+          "pass": true,
+          "evidence": {
+            "errors": []
+          }
+        }
+      ],
+      "errors": [],
+      "http": 200,
+      "htmlSHA256": "94af1cb75e88a33ffafc677569f915fb3a1c1fc3f5fd827105aecbfec45a0a22",
+      "passed": true
+    },
+    {
+      "locale": "es",
+      "width": 1440,
+      "height": 1000,
+      "checks": [
+        {
+          "name": "New route and full catalogue present",
+          "pass": true,
+          "evidence": {
+            "http": 200,
+            "htmlSHA256": "9a49bd4580b15c1b68833a8f85b7785cb2274f2c1386437dfd0a22adb06c9b08",
+            "records": 26,
+            "playable": 23
+          }
+        },
+        {
+          "name": "Initial shared range reflects decoded metadata before playback",
+          "pass": true,
+          "evidence": {
+            "slider": {
+              "max": 5,
+              "disabled": false,
+              "value": 0
+            },
+            "films": [
+              {
+                "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/59bf50e7-823e-4ed9-ba74-f430ac5edeac.mp4",
+                "time": 0,
+                "paused": true,
+                "ready": 4,
+                "duration": 5.291667,
+                "error": null
+              },
+              {
+                "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/0396db74-e1b3-4ad6-8814-dfb305de8fbf.mp4",
+                "time": 0,
+                "paused": true,
+                "ready": 4,
+                "duration": 5,
+                "error": null
+              }
+            ]
+          }
+        },
+        {
+          "name": "Both selected primary movies now use verified external CDN",
+          "pass": true,
+          "evidence": {
+            "films": [
+              {
+                "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/59bf50e7-823e-4ed9-ba74-f430ac5edeac.mp4",
+                "time": 0,
+                "paused": true,
+                "ready": 4,
+                "duration": 5.291667,
+                "error": null
+              },
+              {
+                "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/0396db74-e1b3-4ad6-8814-dfb305de8fbf.mp4",
+                "time": 0,
+                "paused": true,
+                "ready": 4,
+                "duration": 5,
+                "error": null
+              }
+            ]
+          }
+        },
+        {
+          "name": "Shared play advances both after preparation",
+          "pass": true,
+          "evidence": {
+            "films": [
+              {
+                "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/59bf50e7-823e-4ed9-ba74-f430ac5edeac.mp4",
+                "time": 0.1739,
+                "paused": false,
+                "ready": 4,
+                "duration": 5.291667,
+                "error": null
+              },
+              {
+                "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/0396db74-e1b3-4ad6-8814-dfb305de8fbf.mp4",
+                "time": 0.205,
+                "paused": false,
+                "ready": 3,
+                "duration": 5,
+                "error": null
+              }
+            ],
+            "skew": 0.03109999999999999
+          }
+        },
+        {
+          "name": "Pause stops both",
+          "pass": true,
+          "evidence": [
+            {
+              "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/59bf50e7-823e-4ed9-ba74-f430ac5edeac.mp4",
+              "time": 0.2558,
+              "paused": true,
+              "ready": 4,
+              "duration": 5.291667,
+              "error": null
+            },
+            {
+              "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/0396db74-e1b3-4ad6-8814-dfb305de8fbf.mp4",
+              "time": 0.287,
+              "paused": true,
+              "ready": 3,
+              "duration": 5,
+              "error": null
+            }
+          ]
+        },
+        {
+          "name": "Metadata remains synchronized after warmup",
+          "pass": true,
+          "evidence": {
+            "slider": {
+              "max": 5,
+              "disabled": false
+            }
+          }
+        },
+        {
+          "name": "Shared seek reaches1.25seconds in both actual decoders",
+          "pass": true,
+          "evidence": [
+            {
+              "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/59bf50e7-823e-4ed9-ba74-f430ac5edeac.mp4",
+              "time": 1.25,
+              "paused": true,
+              "ready": 4,
+              "duration": 5.291667,
+              "error": null
+            },
+            {
+              "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/0396db74-e1b3-4ad6-8814-dfb305de8fbf.mp4",
+              "time": 1.25,
+              "paused": true,
+              "ready": 4,
+              "duration": 5,
+              "error": null
+            }
+          ]
+        },
+        {
+          "name": "Replay restarts both near zero",
+          "pass": true,
+          "evidence": [
+            {
+              "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/59bf50e7-823e-4ed9-ba74-f430ac5edeac.mp4",
+              "time": 0.1047,
+              "paused": true,
+              "ready": 4,
+              "duration": 5.291667,
+              "error": null
+            },
+            {
+              "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/0396db74-e1b3-4ad6-8814-dfb305de8fbf.mp4",
+              "time": 0.1047,
+              "paused": true,
+              "ready": 4,
+              "duration": 5,
+              "error": null
+            }
+          ]
+        },
+        {
+          "name": "Direct-file recovery links remain accessible",
+          "pass": true,
+          "evidence": {
+            "links": [
+              {
+                "text": "Abrir vídeo",
+                "href": "https://d2ol7oe51mr4n9.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/59bf50e7-823e-4ed9-ba74-f430ac5edeac.mp4"
+              },
+              {
+                "text": "Fuente de cuerpo completo · 2160×2880",
+                "href": "https://d8j0ntlcm91z4.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/hf_20261207_171805_22d10e3b-1980-4de1-961f-e24001542681.mp4"
+              },
+              {
+                "text": "Abrir vídeo",
+                "href": "https://d2ol7oe51mr4n9.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/0396db74-e1b3-4ad6-8814-dfb305de8fbf.mp4"
+              }
+            ]
+          }
+        },
+        {
+          "name": "No JavaScript page errors or horizontal overflow",
+          "pass": true,
+          "evidence": {
+            "errors": []
+          }
+        }
+      ],
+      "errors": [],
+      "http": 200,
+      "htmlSHA256": "9a49bd4580b15c1b68833a8f85b7785cb2274f2c1386437dfd0a22adb06c9b08",
+      "passed": true
+    }
+  ],
+  "sourceHashes": [
+    {
+      "file": "RunnerVersionsReview.tsx",
+      "sha256": "91d91b86b9465e893ea4d0d1a1495efc989f25384e94e4292245d25605289db5"
+    },
+    {
+      "file": "runner-versions-catalogue.json",
+      "sha256": "eabe94f6ee44322e76ab4e56b1dde4628ce7bec7588cee52ed4a002ee633f004"
+    },
+    {
+      "file": "runner-versions-review.css",
+      "sha256": "465e18bbaf3d11049e7a52c4c5f2651b417f72a809b4285981780d59aee5f6c9"
+    }
+  ],
+  "passed": true
+}

@@ -65,7 +65,7 @@ export default function RunnerVersionsReview(){
     if(qa&&qb&&qa!==qb&&playable.some(v=>v.id===qa)&&playable.some(v=>v.id===qb))setPair([qa,qb]);
     return ()=>{action.current++;a.current?.pause();b.current?.pause();};
   },[]);
-  useEffect(()=>{setTime(0);setDuration(0);setNotice('');setPreparing(false);action.current++;},[pair]);
+  useEffect(()=>{setTime(0);setDuration(0);setNotice('');setPreparing(false);action.current++;updateDuration();},[pair]);
   const elements=()=>[a.current,b.current].filter((video):video is HTMLVideoElement=>Boolean(video));
   const updateDuration=()=>{
     const lengths=elements().map(v=>v.duration).filter(v=>Number.isFinite(v)&&v>0);
@@ -94,6 +94,7 @@ export default function RunnerVersionsReview(){
       if(films.length!==2)throw new Error('Choose two videos');
       await Promise.all(films.map(video=>waitForVideo(video,()=>video.readyState>=1&&Number.isFinite(video.duration)&&video.duration>0,deadline,current)));
       if(!current())return;
+      updateDuration();
       const target=Math.min(requestedStart,...films.map(video=>Math.max(0,video.duration-.05)));
       films.forEach(video=>{video.pause();if(Math.abs(video.currentTime-target)>.001)video.currentTime=target;});
       await Promise.all(films.map(video=>waitForVideo(video,()=>!video.seeking&&Math.abs(video.currentTime-target)<.04&&hasFuture(video),deadline,current)));

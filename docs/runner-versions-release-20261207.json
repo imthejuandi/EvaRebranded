@@ -1,5 +1,5 @@
 {
-  "state": "GALLERY_FINAL_CHECKS_PASS_AWAITING_PUBLICATION",
+  "state": "GALLERY_DELIVERY_REPAIR_VERIFIED_LOCAL_AWAITING_NATIVE",
   "scope": "Additive review page only; owner requested all recoverable earlier runner zoom scenes to compare after one full-clip upscale. No new landing runner selected.",
   "projectId": "appgprj_6ae2409926cc819180f1453af398551d",
   "audience": "public, preserved",
@@ -81,10 +81,33 @@
     ]
   },
   "candidateHashes": {
-    "components/review/RunnerVersionsReview.tsx": "5a47074f1503e8774ee02336c85f19325fe447f5c4bcbed98985ac6a7a1cce9e",
+    "components/review/RunnerVersionsReview.tsx": "91d91b86b9465e893ea4d0d1a1495efc989f25384e94e4292245d25605289db5",
     "components/review/runner-versions-review.css": "465e18bbaf3d11049e7a52c4c5f2651b417f72a809b4285981780d59aee5f6c9",
-    "components/review/runner-versions-catalogue.json": "23e4b4c375deedae50fea5c5e8775b67e1fb0b545cf8fb74bb1edfdbd97467b7",
-    "dist/client/en/review/runner-versions.html": "53f4d71045673b581426788e67715615a804b7ee615963c2beb9bb10d6fd6dd5",
-    "dist/client/es/review/runner-versions.html": "7a3b7c63320095d39b7c8bad141a266ab496942634646c16562bff02fbfca923"
+    "components/review/runner-versions-catalogue.json": "eabe94f6ee44322e76ab4e56b1dde4628ce7bec7588cee52ed4a002ee633f004",
+    "dist/client/en/review/runner-versions.html": "94af1cb75e88a33ffafc677569f915fb3a1c1fc3f5fd827105aecbfec45a0a22",
+    "dist/client/es/review/runner-versions.html": "9a49bd4580b15c1b68833a8f85b7785cb2274f2c1386437dfd0a22adb06c9b08"
+  },
+  "uiCommit": "730a66227fd3647e9ef1f3bc525b0bd6c07301cf",
+  "savedVersionId": "appgprj_6ae2409926cc819180f1453af398551d~appgver_7d47e41814bc8191bc7b07129b45b5bf",
+  "versionNumber": 108,
+  "deploymentId": "appgdep_6b16f3e3b1c0819185ccd91ba23b46fa",
+  "deploymentStatus": "succeeded",
+  "liveRoot": "https://eva-content-review.jdlagop.chatgpt.site",
+  "spanishUrl": "https://eva-content-review.jdlagop.chatgpt.site/es/review/runner-versions",
+  "previousPublication": {
+    "uiCommit": "730a66227fd3647e9ef1f3bc525b0bd6c07301cf",
+    "savedVersionId": "appgprj_6ae2409926cc819180f1453af398551d~appgver_7d47e41814bc8191bc7b07129b45b5bf",
+    "versionNumber": 108,
+    "deploymentId": "appgdep_6b16f3e3b1c0819185ccd91ba23b46fa",
+    "deploymentStatus": "succeeded"
+  },
+  "thirdRoundLiveRepair": {
+    "reason": "Sites ignored MP4 byte ranges, causing6olderprimaryfilms toseekbackto0. Nativeprehydrationmetadata couldleave sharedrangeuninitialized.",
+    "fix": "All7remainingprimaryfilms mirroredbyteidenticallytoRange-capableCDN; DOMdurationssynchronizedafterpairmountandwarmmetadata. No film/lighting/camera/style/body edits.",
+    "independentMirrorHashes": "7/7 PASS",
+    "independentAffectedUIControls": "20/20 PASS ENphone/ESdesktop",
+    "rangeSeeksBothDecodersToSeconds": 1.25,
+    "newGenerationOrUpscaleCredits": 0,
+    "nativeRecheck": "Pendingrepublish"
   }
 }

@@ -1,0 +1,535 @@
+{
+  "judge": 6,
+  "scope": "Live Site108 gallery smoke; full bounded controls suite already passed exact source locally. No physicalSafari/source-HD/frame-lock claim.",
+  "nativeUICommitReportedByOwner": "730a662",
+  "origin": "https://eva-content-review.jdlagop.chatgpt.site",
+  "cases": [
+    {
+      "locale": "en",
+      "width": 393,
+      "height": 844,
+      "checks": [
+        {
+          "name": "Published route and catalogue 26 records /23 playable",
+          "pass": true,
+          "evidence": {
+            "http": 200,
+            "records": 26,
+            "playable": 23,
+            "h1": "The runner, through the versions.",
+            "htmlSHA256": "53f4d71045673b581426788e67715615a804b7ee615963c2beb9bb10d6fd6dd5"
+          }
+        },
+        {
+          "name": "Default selected pair and confirmed CDN film",
+          "pass": true,
+          "evidence": {
+            "pair": [
+              "latest-4k",
+              "current-approved"
+            ],
+            "videos": [
+              {
+                "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/59bf50e7-823e-4ed9-ba74-f430ac5edeac.mp4",
+                "time": 0,
+                "paused": true,
+                "ready": 4,
+                "duration": 5.291667,
+                "error": null
+              },
+              {
+                "src": "https://eva-content-review.jdlagop.chatgpt.site/art/runner-scroll/original-approved-20261207/approach-complete-60-desktop.mp4",
+                "time": 0,
+                "paused": true,
+                "ready": 4,
+                "duration": 5,
+                "error": null
+              }
+            ]
+          }
+        },
+        {
+          "name": "No horizontal overflow",
+          "pass": true,
+          "evidence": {
+            "width": 393,
+            "scroll": 393
+          }
+        },
+        {
+          "name": "Selected sources expose accessible direct links",
+          "pass": true,
+          "evidence": {
+            "links": [
+              {
+                "text": "Open video",
+                "href": "https://d2ol7oe51mr4n9.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/59bf50e7-823e-4ed9-ba74-f430ac5edeac.mp4"
+              },
+              {
+                "text": "Full-body source · 2160×2880",
+                "href": "https://d8j0ntlcm91z4.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/hf_20261207_171805_22d10e3b-1980-4de1-961f-e24001542681.mp4"
+              },
+              {
+                "text": "Open video",
+                "href": "https://eva-content-review.jdlagop.chatgpt.site/art/runner-scroll/original-approved-20261207/approach-complete-60-desktop.mp4"
+              }
+            ]
+          }
+        },
+        {
+          "name": "Live shared play advances both",
+          "pass": true,
+          "evidence": [
+            {
+              "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/59bf50e7-823e-4ed9-ba74-f430ac5edeac.mp4",
+              "time": 0.1883,
+              "paused": false,
+              "ready": 4,
+              "duration": 5.291667,
+              "error": null
+            },
+            {
+              "src": "https://eva-content-review.jdlagop.chatgpt.site/art/runner-scroll/original-approved-20261207/approach-complete-60-desktop.mp4",
+              "time": 0.1752,
+              "paused": false,
+              "ready": 4,
+              "duration": 5,
+              "error": null
+            }
+          ]
+        },
+        {
+          "name": "Live pause stops both",
+          "pass": true,
+          "evidence": [
+            {
+              "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/59bf50e7-823e-4ed9-ba74-f430ac5edeac.mp4",
+              "time": 0.2832,
+              "paused": true,
+              "ready": 4,
+              "duration": 5.291667,
+              "error": null
+            },
+            {
+              "src": "https://eva-content-review.jdlagop.chatgpt.site/art/runner-scroll/original-approved-20261207/approach-complete-60-desktop.mp4",
+              "time": 0.2701,
+              "paused": true,
+              "ready": 4,
+              "duration": 5,
+              "error": null
+            }
+          ]
+        },
+        {
+          "name": "Live shared seek reaches1.25s while paused",
+          "pass": false,
+          "evidence": [
+            {
+              "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/59bf50e7-823e-4ed9-ba74-f430ac5edeac.mp4",
+              "time": 1.25,
+              "paused": true,
+              "ready": 4,
+              "duration": 5.291667,
+              "error": null
+            },
+            {
+              "src": "https://eva-content-review.jdlagop.chatgpt.site/art/runner-scroll/original-approved-20261207/approach-complete-60-desktop.mp4",
+              "time": 0,
+              "paused": true,
+              "ready": 4,
+              "duration": 5,
+              "error": null
+            }
+          ]
+        },
+        {
+          "name": "Live replay restarts both near zero",
+          "pass": true,
+          "evidence": [
+            {
+              "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/59bf50e7-823e-4ed9-ba74-f430ac5edeac.mp4",
+              "time": 0.1048,
+              "paused": true,
+              "ready": 4,
+              "duration": 5.291667,
+              "error": null
+            },
+            {
+              "src": "https://eva-content-review.jdlagop.chatgpt.site/art/runner-scroll/original-approved-20261207/approach-complete-60-desktop.mp4",
+              "time": 0.1051,
+              "paused": true,
+              "ready": 4,
+              "duration": 5,
+              "error": null
+            }
+          ]
+        },
+        {
+          "name": "No JavaScript page errors",
+          "pass": true,
+          "evidence": {
+            "errors": []
+          }
+        }
+      ],
+      "errors": [],
+      "http": 200,
+      "htmlSHA256": "53f4d71045673b581426788e67715615a804b7ee615963c2beb9bb10d6fd6dd5",
+      "initial": [
+        {
+          "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/59bf50e7-823e-4ed9-ba74-f430ac5edeac.mp4",
+          "time": 0,
+          "paused": true,
+          "ready": 4,
+          "duration": 5.291667,
+          "error": null
+        },
+        {
+          "src": "https://eva-content-review.jdlagop.chatgpt.site/art/runner-scroll/original-approved-20261207/approach-complete-60-desktop.mp4",
+          "time": 0,
+          "paused": true,
+          "ready": 4,
+          "duration": 5,
+          "error": null
+        }
+      ],
+      "play": [
+        {
+          "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/59bf50e7-823e-4ed9-ba74-f430ac5edeac.mp4",
+          "time": 0.1883,
+          "paused": false,
+          "ready": 4,
+          "duration": 5.291667,
+          "error": null
+        },
+        {
+          "src": "https://eva-content-review.jdlagop.chatgpt.site/art/runner-scroll/original-approved-20261207/approach-complete-60-desktop.mp4",
+          "time": 0.1752,
+          "paused": false,
+          "ready": 4,
+          "duration": 5,
+          "error": null
+        }
+      ],
+      "pause": [
+        {
+          "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/59bf50e7-823e-4ed9-ba74-f430ac5edeac.mp4",
+          "time": 0.2832,
+          "paused": true,
+          "ready": 4,
+          "duration": 5.291667,
+          "error": null
+        },
+        {
+          "src": "https://eva-content-review.jdlagop.chatgpt.site/art/runner-scroll/original-approved-20261207/approach-complete-60-desktop.mp4",
+          "time": 0.2701,
+          "paused": true,
+          "ready": 4,
+          "duration": 5,
+          "error": null
+        }
+      ],
+      "seek": [
+        {
+          "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/59bf50e7-823e-4ed9-ba74-f430ac5edeac.mp4",
+          "time": 1.25,
+          "paused": true,
+          "ready": 4,
+          "duration": 5.291667,
+          "error": null
+        },
+        {
+          "src": "https://eva-content-review.jdlagop.chatgpt.site/art/runner-scroll/original-approved-20261207/approach-complete-60-desktop.mp4",
+          "time": 0,
+          "paused": true,
+          "ready": 4,
+          "duration": 5,
+          "error": null
+        }
+      ],
+      "replay": [
+        {
+          "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/59bf50e7-823e-4ed9-ba74-f430ac5edeac.mp4",
+          "time": 0.1048,
+          "paused": true,
+          "ready": 4,
+          "duration": 5.291667,
+          "error": null
+        },
+        {
+          "src": "https://eva-content-review.jdlagop.chatgpt.site/art/runner-scroll/original-approved-20261207/approach-complete-60-desktop.mp4",
+          "time": 0.1051,
+          "paused": true,
+          "ready": 4,
+          "duration": 5,
+          "error": null
+        }
+      ],
+      "passed": false
+    },
+    {
+      "locale": "es",
+      "width": 1440,
+      "height": 1000,
+      "checks": [
+        {
+          "name": "Published route and catalogue 26 records /23 playable",
+          "pass": true,
+          "evidence": {
+            "http": 200,
+            "records": 26,
+            "playable": 23,
+            "h1": "La evolución de la corredora.",
+            "htmlSHA256": "7a3b7c63320095d39b7c8bad141a266ab496942634646c16562bff02fbfca923"
+          }
+        },
+        {
+          "name": "Default selected pair and confirmed CDN film",
+          "pass": true,
+          "evidence": {
+            "pair": [
+              "latest-4k",
+              "current-approved"
+            ],
+            "videos": [
+              {
+                "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/59bf50e7-823e-4ed9-ba74-f430ac5edeac.mp4",
+                "time": 0,
+                "paused": true,
+                "ready": 4,
+                "duration": 5.291667,
+                "error": null
+              },
+              {
+                "src": "https://eva-content-review.jdlagop.chatgpt.site/art/runner-scroll/original-approved-20261207/approach-complete-60-desktop.mp4",
+                "time": 0,
+                "paused": true,
+                "ready": 4,
+                "duration": 5,
+                "error": null
+              }
+            ]
+          }
+        },
+        {
+          "name": "No horizontal overflow",
+          "pass": true,
+          "evidence": {
+            "width": 1440,
+            "scroll": 1440
+          }
+        },
+        {
+          "name": "Selected sources expose accessible direct links",
+          "pass": true,
+          "evidence": {
+            "links": [
+              {
+                "text": "Abrir vídeo",
+                "href": "https://d2ol7oe51mr4n9.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/59bf50e7-823e-4ed9-ba74-f430ac5edeac.mp4"
+              },
+              {
+                "text": "Fuente de cuerpo completo · 2160×2880",
+                "href": "https://d8j0ntlcm91z4.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/hf_20261207_171805_22d10e3b-1980-4de1-961f-e24001542681.mp4"
+              },
+              {
+                "text": "Abrir vídeo",
+                "href": "https://eva-content-review.jdlagop.chatgpt.site/art/runner-scroll/original-approved-20261207/approach-complete-60-desktop.mp4"
+              }
+            ]
+          }
+        },
+        {
+          "name": "Live shared play advances both",
+          "pass": true,
+          "evidence": [
+            {
+              "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/59bf50e7-823e-4ed9-ba74-f430ac5edeac.mp4",
+              "time": 0.1894,
+              "paused": false,
+              "ready": 3,
+              "duration": 5.291667,
+              "error": null
+            },
+            {
+              "src": "https://eva-content-review.jdlagop.chatgpt.site/art/runner-scroll/original-approved-20261207/approach-complete-60-desktop.mp4",
+              "time": 0.1773,
+              "paused": false,
+              "ready": 4,
+              "duration": 5,
+              "error": null
+            }
+          ]
+        },
+        {
+          "name": "Live pause stops both",
+          "pass": true,
+          "evidence": [
+            {
+              "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/59bf50e7-823e-4ed9-ba74-f430ac5edeac.mp4",
+              "time": 0.232,
+              "paused": true,
+              "ready": 3,
+              "duration": 5.291667,
+              "error": null
+            },
+            {
+              "src": "https://eva-content-review.jdlagop.chatgpt.site/art/runner-scroll/original-approved-20261207/approach-complete-60-desktop.mp4",
+              "time": 0.22,
+              "paused": true,
+              "ready": 4,
+              "duration": 5,
+              "error": null
+            }
+          ]
+        },
+        {
+          "name": "Live shared seek reaches1.25s while paused",
+          "pass": false,
+          "evidence": [
+            {
+              "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/59bf50e7-823e-4ed9-ba74-f430ac5edeac.mp4",
+              "time": 1,
+              "paused": true,
+              "ready": 4,
+              "duration": 5.291667,
+              "error": null
+            },
+            {
+              "src": "https://eva-content-review.jdlagop.chatgpt.site/art/runner-scroll/original-approved-20261207/approach-complete-60-desktop.mp4",
+              "time": 0,
+              "paused": true,
+              "ready": 4,
+              "duration": 5,
+              "error": null
+            }
+          ]
+        },
+        {
+          "name": "Live replay restarts both near zero",
+          "pass": true,
+          "evidence": [
+            {
+              "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/59bf50e7-823e-4ed9-ba74-f430ac5edeac.mp4",
+              "time": 0.1002,
+              "paused": true,
+              "ready": 4,
+              "duration": 5.291667,
+              "error": null
+            },
+            {
+              "src": "https://eva-content-review.jdlagop.chatgpt.site/art/runner-scroll/original-approved-20261207/approach-complete-60-desktop.mp4",
+              "time": 0.1003,
+              "paused": true,
+              "ready": 4,
+              "duration": 5,
+              "error": null
+            }
+          ]
+        },
+        {
+          "name": "No JavaScript page errors",
+          "pass": true,
+          "evidence": {
+            "errors": []
+          }
+        }
+      ],
+      "errors": [],
+      "http": 200,
+      "htmlSHA256": "7a3b7c63320095d39b7c8bad141a266ab496942634646c16562bff02fbfca923",
+      "initial": [
+        {
+          "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/59bf50e7-823e-4ed9-ba74-f430ac5edeac.mp4",
+          "time": 0,
+          "paused": true,
+          "ready": 4,
+          "duration": 5.291667,
+          "error": null
+        },
+        {
+          "src": "https://eva-content-review.jdlagop.chatgpt.site/art/runner-scroll/original-approved-20261207/approach-complete-60-desktop.mp4",
+          "time": 0,
+          "paused": true,
+          "ready": 4,
+          "duration": 5,
+          "error": null
+        }
+      ],
+      "play": [
+        {
+          "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/59bf50e7-823e-4ed9-ba74-f430ac5edeac.mp4",
+          "time": 0.1894,
+          "paused": false,
+          "ready": 3,
+          "duration": 5.291667,
+          "error": null
+        },
+        {
+          "src": "https://eva-content-review.jdlagop.chatgpt.site/art/runner-scroll/original-approved-20261207/approach-complete-60-desktop.mp4",
+          "time": 0.1773,
+          "paused": false,
+          "ready": 4,
+          "duration": 5,
+          "error": null
+        }
+      ],
+      "pause": [
+        {
+          "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/59bf50e7-823e-4ed9-ba74-f430ac5edeac.mp4",
+          "time": 0.232,
+          "paused": true,
+          "ready": 3,
+          "duration": 5.291667,
+          "error": null
+        },
+        {
+          "src": "https://eva-content-review.jdlagop.chatgpt.site/art/runner-scroll/original-approved-20261207/approach-complete-60-desktop.mp4",
+          "time": 0.22,
+          "paused": true,
+          "ready": 4,
+          "duration": 5,
+          "error": null
+        }
+      ],
+      "seek": [
+        {
+          "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/59bf50e7-823e-4ed9-ba74-f430ac5edeac.mp4",
+          "time": 1,
+          "paused": true,
+          "ready": 4,
+          "duration": 5.291667,
+          "error": null
+        },
+        {
+          "src": "https://eva-content-review.jdlagop.chatgpt.site/art/runner-scroll/original-approved-20261207/approach-complete-60-desktop.mp4",
+          "time": 0,
+          "paused": true,
+          "ready": 4,
+          "duration": 5,
+          "error": null
+        }
+      ],
+      "replay": [
+        {
+          "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/59bf50e7-823e-4ed9-ba74-f430ac5edeac.mp4",
+          "time": 0.1002,
+          "paused": true,
+          "ready": 4,
+          "duration": 5.291667,
+          "error": null
+        },
+        {
+          "src": "https://eva-content-review.jdlagop.chatgpt.site/art/runner-scroll/original-approved-20261207/approach-complete-60-desktop.mp4",
+          "time": 0.1003,
+          "paused": true,
+          "ready": 4,
+          "duration": 5,
+          "error": null
+        }
+      ],
+      "passed": false
+    }
+  ],
+  "passed": false
+}

@@ -2,7 +2,7 @@
   "judge": "04 independent source/provenance and resolution honesty",
   "verdict": "PASS_BOUNDED_PROVENANCE_RESOLUTION_COMPATIBILITY",
   "scope": "Source identity/raster/frame-rate/approval-state audit only; no visual motion or physical-device verdict.",
-  "catalogueSHA256": "23e4b4c375deedae50fea5c5e8775b67e1fb0b545cf8fb74bb1edfdbd97467b7",
+  "catalogueSHA256": "eabe94f6ee44322e76ab4e56b1dde4628ce7bec7588cee52ed4a002ee633f004",
   "catalogueEntries": 26,
   "playableEntries": 23,
   "unavailableRecords": [
@@ -18,7 +18,8 @@
     "rawVsWebsiteScene": "PASS: catalogue disclosesclean sourcefootage vs owner15.37s composedrecording and newbakedcomparisoncamera;historical60/24/mobile deliveries groupedasrelated.",
     "B02AndRejectedRunnerBoundary": "PASS: originaldarkB02 current;brightB07 andwrongproportionc786 rejected; no claim thatc786isnewupscaleinput.",
     "archiveBoundary": "PASS:26records/23playable;two unfinishedquarantinedresearchfamilies andonemissingB-R3 clearly unplayable; no silent recreation.",
-    "compatibleCopies": "PASS: independently downloaded bothactualprimaryCDNfiles withHTTP200; SHA2471cd8d\u2026 and0fb38833\u2026 matchcatalogue. Actualremoteffprobe524bH264HighL4.2/1920x1080/145frames24fps; c786H264L5.1/2160x3840/121frames24fps. OriginalHEVCsourceURLs retained inrelated links; resolution/framecount/cadence preservation stated withoutpixel-identityclaim."
+    "compatibleCopies": "PASS: independently downloaded bothactualprimaryCDNfiles withHTTP200; SHA2471cd8d\u2026 and0fb38833\u2026 matchcatalogue. Actualremoteffprobe524bH264HighL4.2/1920x1080/145frames24fps; c786H264L5.1/2160x3840/121frames24fps. OriginalHEVCsourceURLs retained inrelated links; resolution/framecount/cadence preservation stated withoutpixel-identityclaim.",
+    "deliveryMirrors": "PASS:independentfulldownloadall7CDNs; exactsourceSHAandfilesize matchlocalmediaandcatalogue; onlysrcURLs changed."
   },
   "findings": [],
   "limits": [
@@ -84,5 +85,63 @@
       "fps": 24,
       "seconds": 5.041667
     }
-  ]
+  ],
+  "catalogueSHA256BeforeDeliveryMirrors": "23e4b4c375deedae50fea5c5e8775b67e1fb0b545cf8fb74bb1edfdbd97467b7",
+  "deliveryOnlyRecheck": {
+    "status": "PASS",
+    "scope": "Only7primarysrcURLschange fromprevioussealedcatalogue; allothercataloguebytessemanticsdecodedJSON unchanged. OriginalstaticassetsremaininSitespackage.",
+    "independentFreshRemoteHashReceipts": [
+      {
+        "id": "fullbody-espcn",
+        "http": 200,
+        "bytes": 3563261,
+        "sha256": "ee1371fa6243e78bd4f9205f8bc803dd95189f86e6351e97920e37f189c36567",
+        "remoteMatchesLocalAndCatalogue": true
+      },
+      {
+        "id": "current-approved",
+        "http": 200,
+        "bytes": 3213348,
+        "sha256": "7067088f38a8a9107c616af01fe27bb1b6ca20162fa3e55417c18af7d6015efc",
+        "remoteMatchesLocalAndCatalogue": true
+      },
+      {
+        "id": "original-clean-stop-preview",
+        "http": 200,
+        "bytes": 1555197,
+        "sha256": "344e5fdba55022dfea793588f4a6e91f109a80bbbe644df04e0c2fcf2963bafc",
+        "remoteMatchesLocalAndCatalogue": true
+      },
+      {
+        "id": "original-local24",
+        "http": 200,
+        "bytes": 2317630,
+        "sha256": "1f1f6516d598061ac6093e5e26cc50d3422ba6d96c8c61b2a0a1fba541dc3a00",
+        "remoteMatchesLocalAndCatalogue": true
+      },
+      {
+        "id": "unpaced60",
+        "http": 200,
+        "bytes": 2858626,
+        "sha256": "cc4aef11e207d178ad5f69a4950f45f7915375610767b714f6fba4d343e473e0",
+        "remoteMatchesLocalAndCatalogue": true
+      },
+      {
+        "id": "approved-dark-b02",
+        "http": 200,
+        "bytes": 1886556,
+        "sha256": "f006bf1d6a44edfb4c39a9278a2ce9e0cf216838b5fc4e650bc57f33c62f7584",
+        "remoteMatchesLocalAndCatalogue": true
+      },
+      {
+        "id": "backlight-rounded-mobile",
+        "http": 200,
+        "bytes": 1273114,
+        "sha256": "7ab2a7f4792258d60b2311c7d6cf758d7ea1e75c63848aad89cbdb8f9f39d234",
+        "remoteMatchesLocalAndCatalogue": true
+      }
+    ],
+    "referencePlaySeekReport": "QA/runner-versions-20261207/media-cdn-seek-repair.json",
+    "frameRasterCadenceClaim": "Reusedexactbyteidentitiesfrompriorsealedffprobechecks; no media re-encode."
+  }
 }
