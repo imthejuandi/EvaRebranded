@@ -1,0 +1,170 @@
+{
+  "judge": "zoom_archive_accessibility_judge",
+  "lens": 10,
+  "type": "delivery-only affected-check supplement to round3",
+  "verdict": "BOUNDED_PASS",
+  "checksPassed": 6,
+  "checksTotal": 6,
+  "checks": [
+    {
+      "id": "EN_ES_no_autoplay_or_initial_motion",
+      "pass": true
+    },
+    {
+      "id": "EN_ES_range_uses_actual_minimum_duration",
+      "pass": true
+    },
+    {
+      "id": "EN_ES_cold_preHTML_error_visible",
+      "pass": true
+    },
+    {
+      "id": "EN_ES_error_fallback_links_focusable",
+      "pass": true
+    },
+    {
+      "id": "CSS_identity_allows_prior_text200_focus_geometry_reuse",
+      "pass": true
+    },
+    {
+      "id": "catalogue_human_copy_identity_excluding_delivery_URLs",
+      "pass": true
+    }
+  ],
+  "scope": "Actual replacement productionexport4318, EN/ES393x844 headlessChromium with reducedmotion. Not physicalSafari, screenreader, video-artistry or universalaccessibility claim.",
+  "observations": [
+    {
+      "locale": "en",
+      "normal": {
+        "locale": "en",
+        "videos": [
+          {
+            "label": "A: Latest Higgsfield Pro \u2014 matched zoom",
+            "paused": true,
+            "autoplay": false,
+            "currentTime": 0,
+            "duration": 5.291667,
+            "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/59bf50e7-823e-4ed9-ba74-f430ac5edeac.mp4",
+            "controls": true
+          },
+          {
+            "label": "B: Current landing \u2014 original source",
+            "paused": true,
+            "autoplay": false,
+            "currentTime": 0,
+            "duration": 5,
+            "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/0396db74-e1b3-4ad6-8814-dfb305de8fbf.mp4",
+            "controls": true
+          }
+        ],
+        "range": {
+          "disabled": false,
+          "max": 5,
+          "name": "Seek both videos"
+        }
+      },
+      "coldError": {
+        "error": "This file could not play here. Try opening the video directly or choose another version.",
+        "role": "status",
+        "code": 4,
+        "links": [
+          {
+            "text": "Open video",
+            "focusable": true
+          },
+          {
+            "text": "Full-body source \u00b7 2160\u00d72880",
+            "focusable": true
+          },
+          {
+            "text": "Open video",
+            "focusable": true
+          }
+        ],
+        "videos": [
+          {
+            "paused": true,
+            "time": 0
+          },
+          {
+            "paused": true,
+            "time": 0
+          }
+        ]
+      }
+    },
+    {
+      "locale": "es",
+      "normal": {
+        "locale": "es",
+        "videos": [
+          {
+            "label": "A: \u00daltima Higgsfield Pro \u2014 zoom comparable",
+            "paused": true,
+            "autoplay": false,
+            "currentTime": 0,
+            "duration": 5.291667,
+            "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/59bf50e7-823e-4ed9-ba74-f430ac5edeac.mp4",
+            "controls": true
+          },
+          {
+            "label": "B: Portada actual \u2014 fuente original",
+            "paused": true,
+            "autoplay": false,
+            "currentTime": 0,
+            "duration": 5,
+            "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/0396db74-e1b3-4ad6-8814-dfb305de8fbf.mp4",
+            "controls": true
+          }
+        ],
+        "range": {
+          "disabled": false,
+          "max": 5,
+          "name": "Desplazar ambos v\u00eddeos"
+        }
+      },
+      "coldError": {
+        "error": "Este archivo no se ha podido reproducir aqu\u00ed. \u00c1brelo directamente o elige otra versi\u00f3n.",
+        "role": "status",
+        "code": 4,
+        "links": [
+          {
+            "text": "Abrir v\u00eddeo",
+            "focusable": true
+          },
+          {
+            "text": "Fuente de cuerpo completo \u00b7 2160\u00d72880",
+            "focusable": true
+          },
+          {
+            "text": "Abrir v\u00eddeo",
+            "focusable": true
+          }
+        ],
+        "videos": [
+          {
+            "paused": true,
+            "time": 0
+          },
+          {
+            "paused": true,
+            "time": 0
+          }
+        ]
+      }
+    }
+  ],
+  "reuse": "Prior finalround3 CSS/text200/focus geometry reused through exactCSSidentity and human-copyidentity excludingdeliveryURLs. Primarysourcebytes/content mirrored ratherthannewmedia.",
+  "sourceHashes": {
+    "components/review/RunnerVersionsReview.tsx": "91d91b86b9465e893ea4d0d1a1495efc989f25384e94e4292245d25605289db5",
+    "components/review/runner-versions-review.css": "465e18bbaf3d11049e7a52c4c5f2651b417f72a809b4285981780d59aee5f6c9",
+    "components/review/runner-versions-catalogue.json": "eabe94f6ee44322e76ab4e56b1dde4628ce7bec7588cee52ed4a002ee633f004"
+  },
+  "buildArtifactHashes": {
+    "dist/client/en/review/runner-versions.html": "94af1cb75e88a33ffafc677569f915fb3a1c1fc3f5fd827105aecbfec45a0a22",
+    "dist/client/es/review/runner-versions.html": "9a49bd4580b15c1b68833a8f85b7785cb2274f2c1386437dfd0a22adb06c9b08"
+  },
+  "artifact": "judge10-delivery-observations.json",
+  "noAppMutations": true,
+  "ownedBrowsers": "Allclosed"
+}

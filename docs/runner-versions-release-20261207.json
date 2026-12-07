@@ -1,5 +1,5 @@
 {
-  "state": "GALLERY_DELIVERY_REPAIR_VERIFIED_LOCAL_AWAITING_NATIVE",
+  "state": "PUBLISHED_NATIVE109_VERIFIED",
   "scope": "Additive review page only; owner requested all recoverable earlier runner zoom scenes to compare after one full-clip upscale. No new landing runner selected.",
   "projectId": "appgprj_6ae2409926cc819180f1453af398551d",
   "audience": "public, preserved",
@@ -55,8 +55,8 @@
     "Upscaling does not establish newly captured photographic detail."
   ],
   "reviewUrl": "https://eva-content-review.jdlagop.chatgpt.site/en/review/runner-versions",
-  "archiveBytes": 248263406,
-  "archiveSHA256": "6bce90c6161aa6311f82e782a2bb6dd2adf31e4399b323b0c775e572877982f5",
+  "archiveBytes": 248263103,
+  "archiveSHA256": "a94bad3df69a547a8b6fe6fd2bb242e11c9b087923ff1fba58f38d57d49f08f7",
   "galleryChecks": {
     "browserMediaPlayback": "23/23 source entries play/advance/seek,21initial+2codec-repair",
     "functionalControls": 18,
@@ -87,10 +87,10 @@
     "dist/client/en/review/runner-versions.html": "94af1cb75e88a33ffafc677569f915fb3a1c1fc3f5fd827105aecbfec45a0a22",
     "dist/client/es/review/runner-versions.html": "9a49bd4580b15c1b68833a8f85b7785cb2274f2c1386437dfd0a22adb06c9b08"
   },
-  "uiCommit": "730a66227fd3647e9ef1f3bc525b0bd6c07301cf",
-  "savedVersionId": "appgprj_6ae2409926cc819180f1453af398551d~appgver_7d47e41814bc8191bc7b07129b45b5bf",
-  "versionNumber": 108,
-  "deploymentId": "appgdep_6b16f3e3b1c0819185ccd91ba23b46fa",
+  "uiCommit": "4878b5632d5485c278604eff53e24509f75c31bf",
+  "savedVersionId": "appgprj_6ae2409926cc819180f1453af398551d~appgver_e87641d2eaa08191b115875d70720aff",
+  "versionNumber": 109,
+  "deploymentId": "appgdep_6b16f5eaae8c8191a2d4bd43af706809",
   "deploymentStatus": "succeeded",
   "liveRoot": "https://eva-content-review.jdlagop.chatgpt.site",
   "spanishUrl": "https://eva-content-review.jdlagop.chatgpt.site/es/review/runner-versions",
@@ -108,6 +108,12 @@
     "independentAffectedUIControls": "20/20 PASS ENphone/ESdesktop",
     "rangeSeeksBothDecodersToSeconds": 1.25,
     "newGenerationOrUpscaleCredits": 0,
-    "nativeRecheck": "Pendingrepublish"
+    "nativeRecheck": "PASS20/20 ENphone/ESdesktop; actualENESHTMLbytes match builtcandidate"
+  },
+  "liveVerification": {
+    "all23FilmsPlayAdvanceAndSeek": true,
+    "nativeControlChecks": 20,
+    "source": "docs/runner-versions-qa-20261207/judge06-live109.json",
+    "allOwnedBrowsersClosed": true
   }
 }

@@ -2,6 +2,8 @@
 
 ## Runner version comparison — current continuation
 
+Published public review Site109, UI `4878b5632d5485c278604eff53e24509f75c31bf`: https://eva-content-review.jdlagop.chatgpt.site/en/review/runner-versions . All23films now play and seek; native20/20controlsmoke passes. Later documentation commits do not change this deployedUI. Read `docs/runner-versions-release-20261207.json`.
+
 The owner requested a page comparing all recoverable runner zoom versions after the full-clip upscale. Additive routes are `/en/review/runner-versions` and `/es/review/runner-versions` on branch `review/hd-runner-completion-20261207`. Preserve the actual landing, original centred dark B02, all389protected files and176existing runner assets. The ONE paid full-clip job22d10e3b is completed, not pending: requested4K preset, delivered2160×2880/24fps/121frames. All121frames/120pairs were inspected; anatomy/cadence/field pass bounded checks but photographic-HD/halo-free detail FAIL. Treat it as an explicitly labelled comparison candidate, not an accepted landing replacement or unanimous10-judge pass. No additional paid generation/upscaling is authorized. Read docs/runner-hf-detail-upscale-20261207.json and the comparison release record. Keep old films/rejected looks available for owner selection.
 
 ## Latest owner-authorized full Higgsfield detail upscale
