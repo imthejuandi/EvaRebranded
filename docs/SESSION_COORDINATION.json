@@ -2,13 +2,48 @@
   "current_runner_original_integration": {
     "document": "docs/runner-original-integration-20261207.md",
     "record": "docs/runner-original-integration-20261207.json",
-    "status": "LOCAL_REVIEW_COMPLETE_PUBLICATION_PENDING",
+    "status": "PUBLISHED_AND_LIVE_VERIFIED_BOTH_MAIN_HOSTS",
     "approvedSource": "public/art/runner-scroll/approach-unpaced-60-desktop.mp4",
     "activeBase": "/art/runner-scroll/original-approved-20261207/",
     "reviewRounds": 3,
     "creditSpend": 0,
     "uiFingerprint": "1933cf78a20b328d468fb41269477deb4f653a412dc68fd5e50524ec5ec50ff3",
-    "next": "Publish the exact reviewed candidate and record provider receipts plus live checks; customer-domain cutover remains on hold."
+    "next": "Owner review on phone and Mac; do not generate or spend credits. Preserve this original-source release and all later content. Physical Safari smoothness is not certified by software browser emulation.",
+    "deployedUICommit": "6f8bc7ec98af1a2bcf61700764caf02e1acb018c",
+    "publication": {
+      "uiCommit": "6f8bc7ec98af1a2bcf61700764caf02e1acb018c",
+      "vercel": {
+        "status": "READY",
+        "deploymentId": "dpl_J6t9ihRUFsiFHufDdPH2SqoPHWrP",
+        "sourceCommit": "6f8bc7ec98af1a2bcf61700764caf02e1acb018c",
+        "english": "https://eva-rebranded.vercel.app/en",
+        "spanish": "https://eva-rebranded.vercel.app/es",
+        "liveChecksPassed": 48,
+        "pageErrors": 0,
+        "videoRanges": "206 byte-range responses verified"
+      },
+      "sites": {
+        "status": "succeeded",
+        "deploymentId": "appgdep_6b16899c6d5881918eaaacb30b391bb1",
+        "version": 104,
+        "versionId": "appgprj_6ae2409926cc819180f1453af398551d~appgver_228fffb5b6b48191a341693da2d769e4",
+        "sourceCommit": "6f8bc7ec98af1a2bcf61700764caf02e1acb018c",
+        "publishedUTC": "2026-12-07T10:25:48.852902+00:00",
+        "audience": "public preserved",
+        "english": "https://eva-content-review.jdlagop.chatgpt.site/en",
+        "spanish": "https://eva-content-review.jdlagop.chatgpt.site/es",
+        "liveChecksPassed": 37,
+        "pageErrors": 0,
+        "videoRanges": "200 full-body response; canonical Vercel preferred for Safari playback"
+      },
+      "assetChecks": {
+        "liveAssetsHashMatched": 14,
+        "allCorrect": true
+      },
+      "customerDomainCutover": "ON_HOLD",
+      "creditSpend": 0,
+      "documentationFollowup": "A later documentation-only commit does not change or republish the reviewed UI."
+    }
   },
   "current_runner_preview_delivery": {
     "document": "docs/runner-preview-playback-20261207.md",

@@ -1,5 +1,5 @@
 {
-  "status": "LOCAL_REVIEW_COMPLETE_PUBLICATION_PENDING",
+  "status": "PUBLISHED_AND_LIVE_VERIFIED_BOTH_MAIN_HOSTS",
   "ownerApprovedSource": true,
   "source": "public/art/runner-scroll/approach-unpaced-60-desktop.mp4",
   "sourceSHA256": "cc4aef11e207d178ad5f69a4950f45f7915375610767b714f6fba4d343e473e0",
@@ -53,8 +53,39 @@
   ],
   "customerDomainCutover": "ON_HOLD",
   "publication": {
-    "status": "PENDING",
-    "vercel": "https://eva-rebranded.vercel.app/en",
-    "site": "https://eva-content-review.jdlagop.chatgpt.site/en"
-  }
+    "uiCommit": "6f8bc7ec98af1a2bcf61700764caf02e1acb018c",
+    "vercel": {
+      "status": "READY",
+      "deploymentId": "dpl_J6t9ihRUFsiFHufDdPH2SqoPHWrP",
+      "sourceCommit": "6f8bc7ec98af1a2bcf61700764caf02e1acb018c",
+      "english": "https://eva-rebranded.vercel.app/en",
+      "spanish": "https://eva-rebranded.vercel.app/es",
+      "liveChecksPassed": 48,
+      "pageErrors": 0,
+      "videoRanges": "206 byte-range responses verified"
+    },
+    "sites": {
+      "status": "succeeded",
+      "deploymentId": "appgdep_6b16899c6d5881918eaaacb30b391bb1",
+      "version": 104,
+      "versionId": "appgprj_6ae2409926cc819180f1453af398551d~appgver_228fffb5b6b48191a341693da2d769e4",
+      "sourceCommit": "6f8bc7ec98af1a2bcf61700764caf02e1acb018c",
+      "publishedUTC": "2026-12-07T10:25:48.852902+00:00",
+      "audience": "public preserved",
+      "english": "https://eva-content-review.jdlagop.chatgpt.site/en",
+      "spanish": "https://eva-content-review.jdlagop.chatgpt.site/es",
+      "liveChecksPassed": 37,
+      "pageErrors": 0,
+      "videoRanges": "200 full-body response; canonical Vercel preferred for Safari playback"
+    },
+    "assetChecks": {
+      "liveAssetsHashMatched": 14,
+      "allCorrect": true
+    },
+    "customerDomainCutover": "ON_HOLD",
+    "creditSpend": 0,
+    "documentationFollowup": "A later documentation-only commit does not change or republish the reviewed UI."
+  },
+  "deployedUICommit": "6f8bc7ec98af1a2bcf61700764caf02e1acb018c",
+  "verifiedUTC": "2026-12-07T10:28:14.394404+00:00"
 }

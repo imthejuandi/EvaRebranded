@@ -195,5 +195,43 @@
     "components/story/runner-scroll-arc.css": "55be468315bba7addfac001cc478dd8547784e95a22e7b4c34211d7ea5c2c201",
     "components/story/runner-support-layout.json": "932e7a78f5d7b57127294a795f35620b43417c7380dba9ea36acde879eda1b5d",
     "components/story/runner-original-handoff.json": "62acf42ee27c40720804ac3ca30fd9665583a352881648b53f6a7f3ef66011ee"
+  },
+  "postPublicationVerification": {
+    "verifiedUTC": "2026-12-07T10:28:14.394404+00:00",
+    "publication": {
+      "uiCommit": "6f8bc7ec98af1a2bcf61700764caf02e1acb018c",
+      "vercel": {
+        "status": "READY",
+        "deploymentId": "dpl_J6t9ihRUFsiFHufDdPH2SqoPHWrP",
+        "sourceCommit": "6f8bc7ec98af1a2bcf61700764caf02e1acb018c",
+        "english": "https://eva-rebranded.vercel.app/en",
+        "spanish": "https://eva-rebranded.vercel.app/es",
+        "liveChecksPassed": 48,
+        "pageErrors": 0,
+        "videoRanges": "206 byte-range responses verified"
+      },
+      "sites": {
+        "status": "succeeded",
+        "deploymentId": "appgdep_6b16899c6d5881918eaaacb30b391bb1",
+        "version": 104,
+        "versionId": "appgprj_6ae2409926cc819180f1453af398551d~appgver_228fffb5b6b48191a341693da2d769e4",
+        "sourceCommit": "6f8bc7ec98af1a2bcf61700764caf02e1acb018c",
+        "publishedUTC": "2026-12-07T10:25:48.852902+00:00",
+        "audience": "public preserved",
+        "english": "https://eva-content-review.jdlagop.chatgpt.site/en",
+        "spanish": "https://eva-content-review.jdlagop.chatgpt.site/es",
+        "liveChecksPassed": 37,
+        "pageErrors": 0,
+        "videoRanges": "200 full-body response; canonical Vercel preferred for Safari playback"
+      },
+      "assetChecks": {
+        "liveAssetsHashMatched": 14,
+        "allCorrect": true
+      },
+      "customerDomainCutover": "ON_HOLD",
+      "creditSpend": 0,
+      "documentationFollowup": "A later documentation-only commit does not change or republish the reviewed UI."
+    },
+    "requirement25": "PASS: exact reviewed UI on both existing hosts, fresh EN/ES phone/desktop and review-site checks, GitHub/Site sources synchronized."
   }
 }
