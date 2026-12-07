@@ -1,0 +1,60 @@
+{
+  "status": "LOCAL_REVIEW_COMPLETE_PUBLICATION_PENDING",
+  "ownerApprovedSource": true,
+  "source": "public/art/runner-scroll/approach-unpaced-60-desktop.mp4",
+  "sourceSHA256": "cc4aef11e207d178ad5f69a4950f45f7915375610767b714f6fba4d343e473e0",
+  "sourceMap": "Original frames 0\u2013255, then frame255 held through299.",
+  "activeBase": "/art/runner-scroll/original-approved-20261207/",
+  "sourcePlane": [
+    1920,
+    1080
+  ],
+  "uiFingerprint": "1933cf78a20b328d468fb41269477deb4f653a412dc68fd5e50524ec5ec50ff3",
+  "reviewRounds": 3,
+  "reviewCap": 3,
+  "lastFeedback": "The remaining 4.5 px desktop B top strip was fixed by extending the current B02 wall row; final pixel and reset checks pass.",
+  "noOutstandingScopedBlockers": true,
+  "independentJudgeCount": 10,
+  "reviewers": [
+    "independent_acceptance",
+    "judge_camera",
+    "judge_shading",
+    "judge_content_recovery",
+    "judge_codec",
+    "judge_anatomy",
+    "judge_responsive",
+    "judge_controls",
+    "judge_continuity",
+    "judge_release"
+  ],
+  "checks": {
+    "logic": 46,
+    "typescript": "PASS",
+    "build": "PASS",
+    "sourceFramesIndividuallyDecoded": 300,
+    "sourceAdjacentPairs": 299,
+    "normalENESPhoneDesktop": 48,
+    "responsiveENES": 50,
+    "skipReducedMotionENES": 48,
+    "injectedMediaFaultCases": 4,
+    "finalEdgeContinuity": 12,
+    "finalEdgeIndependent": 6,
+    "shading": 10,
+    "protectedFilesUnchanged": 389
+  },
+  "creditSpend": 0,
+  "newGenerationJobs": 0,
+  "limits": [
+    "The approved original uses authored upper-body framing; it contains no complete uncropped stopped elbow.",
+    "Reverse initially holds the pose for 0.67\u20130.80 seconds while words retract, matching the preserved 300-frame clock.",
+    "All 300 source frames and 299 adjacent pairs were decoded. Browser recordings contain capture gaps and are not every 60 Hz display frame.",
+    "Chromium viewport checks do not certify physical iPhone or Safari performance.",
+    "Fallback WebP photography has bounded compression differences and is not pixel-identical."
+  ],
+  "customerDomainCutover": "ON_HOLD",
+  "publication": {
+    "status": "PENDING",
+    "vercel": "https://eva-rebranded.vercel.app/en",
+    "site": "https://eva-content-review.jdlagop.chatgpt.site/en"
+  }
+}

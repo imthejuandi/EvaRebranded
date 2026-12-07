@@ -1,5 +1,9 @@
 # EVA landing refinement
 
+## Active owner-approved original-source integration — 7 December 2026
+
+The owner has now approved the recovered original at `/review/runner-original` and instructed us to integrate it while meeting the full25-point acceptance list. The historical analysis-only direction below is superseded for implementation/publication. Use original unpaced60 footage, clean sourceframe255, on its authored1920×1080 plane; keep its natural upperbody framing. Do not retain the malformed expanded arm, invent missing anatomy, use new generation or spend credits. Preserve centred dark HD B02, native1× cadence, straight shared camera, independent text/shade, input/recovery behavior, EN/ES and all lower content. Clamp neutral camera samples at the held sourceframe so stopping cannot cause later drift. Read `docs/runner-original-integration-20261207.md` for the active brief and evidence ledger. Publish the exact checked candidate to existing Vercel/main and review Site; customer-domain/account/payment cutover stays on hold. Historical release PASS labels are not fresh evidence for this candidate.
+
 ## Runner source preview delivery — 7 December 2026
 
 Read [the playback delivery repair](docs/runner-preview-playback-20261207.md) for the replacement source-review link. The prior uploaded derivative used Level6.2 and irregular terminaltiming; the new isolated `/review/runner-original.html` page uses supported1080p60 and720p30 exports with play/replay/fallback/download controls. This changes review delivery only; landing anatomy and source selection remain unchanged. No generation/credits are authorized or spent. Use fresh publicHTTPS functional evidence; softwareChrome success is not a physicalSafari guarantee.

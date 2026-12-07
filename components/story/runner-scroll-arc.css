@@ -17,7 +17,7 @@
 .runner-arc[data-arc-light-ready="false"] .runner-arc-backlight-end{opacity:var(--arc-b)}
 .runner-arc-copy{position:absolute;inset:0 max(5.2vw,28px) 0 51.7%;z-index:3;display:grid;align-items:center}
 .runner-arc-copy>*{grid-area:1/1;min-width:0}
-.runner-arc-ink{display:none;pointer-events:none}
+.runner-arc-ink,.runner-arc-photo-field{display:none;pointer-events:none}
 .runner-arc h2{margin:0;font-weight:400;text-wrap:balance}
 .runner-arc-question{
   opacity:var(--arc-title);font-size:clamp(38px,min(5.25vw,9.2svh),92px);
@@ -190,20 +190,33 @@
 
 /* Both halves of the lighting shot share the registered portrait's crop and
    foreground plane. Native decoders paint into this single visible surface. */
+/* Copy only B's current source-wall top row into its small registration gap.
+   The canvas is hidden with B and never participates in the moving approach. */
+.runner-arc-lit-top-edge{
+  position:absolute;left:0;top:calc(-100% * 8 / 1080);width:100%;height:calc(100% * 16 / 1080);
+  z-index:3;pointer-events:none;transform-origin:0 0;
+  transform:translateX(calc(100% * 4.5514396127318895 / 1920)) scaleX(.9892525531658858);
+}
+.runner-arc-lit-top-edge[hidden]{display:none}
 .runner-arc-lit-portrait{z-index:4}
 .runner-arc[data-arc-mode="trigger"] .runner-arc-approach[data-backlight-active="true"]>.runner-arc-a-surface{
   filter:brightness(var(--runner-support-exposure,1));
 }
-/* B's authored photo ends at1080px. Its matching full A support continues
-   beneath it with the same exposure, so this photographic edge has no cut. */
+/* Only the post-question lighting photo carries this edge feather. The
+   original A photo beneath shares its measured light, without extra anatomy.
+   A's close-up stays entirely unmasked until the independent words arrive. */
 .runner-arc[data-arc-mode="trigger"] .runner-arc-lit-portrait{
   mask-image:linear-gradient(to bottom,#000 92.5%,transparent 100%);
+  transform-origin:0 0;
+  transform:translate(calc(100% * 4.5514396127318895 / 1920),calc(100% * 2.2566841537042945 / 1080)) matrix(.9892525531658858,-.0012024420495555233,.0012024420495555233,.9892525531658858,0,0);
 }
-.runner-arc[data-arc-mode="trigger"] .runner-arc-approach>.runner-arc-arm-lighting{
+/* Original A255 hand pixels, bounded by the original1080px photograph.
+   This only retains the filmed fist during B; no extended elbow is present. */
+.runner-arc[data-arc-mode="trigger"] .runner-arc-approach>.runner-arc-original-hand{
   display:none;position:absolute;inset:auto;height:auto;max-width:none;max-height:none;
-  z-index:6;object-fit:contain;mask-image:none;opacity:var(--arc-arm-visibility,1);pointer-events:none;
+  z-index:6;object-fit:contain;mask-image:none;opacity:var(--arc-hand-visibility,1);pointer-events:none;
 }
-.runner-arc-lit-portrait:not([hidden])~.runner-arc-arm-lighting[data-arm-ready="true"]{display:block!important}
+.runner-arc-lit-portrait:not([hidden])~.runner-arc-original-hand[data-arm-ready="true"]{display:block!important}
 .runner-arc-lit-field{display:none}
 /* A narrow desktop can fit the complete head without making the source wall
    tall enough to reach the viewport bottom. Extend only the lit field after
@@ -220,6 +233,11 @@
 /* Beside-copy contrast lives outside the protected profile. It arrives with
    the first words and stays unchanged between question and evidence. */
 @media(width > 720px){
+  .runner-arc[data-arc-mode="trigger"] .runner-arc-photo-field{
+    display:block;position:absolute;inset:0;z-index:2;
+    opacity:var(--arc-ink-alpha,0);
+    background:linear-gradient(to bottom,transparent var(--arc-photo-edge-start,100%),var(--runner-field,#0b1010) var(--arc-photo-edge-end,100%));
+  }
   .runner-arc[data-arc-mode="trigger"] .runner-arc-ink{
     display:block;position:absolute;inset:0;z-index:2;
     opacity:var(--arc-ink-alpha,0);
@@ -236,15 +254,14 @@
 .runner-arc[data-arc-mode="trigger"] .runner-arc-focus-frames[hidden]{display:block!important;opacity:0}
 .runner-arc[data-arc-mode="trigger"][data-arc-cut="original"] .runner-arc-focus-frames[hidden]{opacity:.001}
 
-/* A gains real source support without changing its original camera plane.
-   B remains on the protected 1920x1080 plane. Caption arrival never changes
-   the runner's projection or intrinsic aspect ratio. */
+/* The approved original take and every A surface use the same authored
+   1920x1080 plane. Caption arrival never changes its intrinsic proportions. */
 .runner-arc[data-arc-mode="trigger"] .runner-arc-approach>.runner-arc-a-surface,
 .runner-arc[data-arc-mode="trigger"] .runner-arc-reading-boundary{
   position:absolute;inset:auto;
-  left:calc(-100% * var(--runner-a-left,960) / 1920);top:0;
-  width:calc(100% * var(--runner-a-width,2880) / 1920);
-  height:calc(100% * var(--runner-a-height,3072) / 1080);
+  left:calc(-100% * var(--runner-a-left,0) / 1920);top:0;
+  width:calc(100% * var(--runner-a-width,1920) / 1920);
+  height:calc(100% * var(--runner-a-height,1080) / 1080);
   max-width:none;max-height:none;
   object-fit:fill;object-position:0 0;mask-image:none;
 }

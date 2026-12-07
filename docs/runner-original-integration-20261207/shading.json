@@ -1,0 +1,238 @@
+{
+  "judge": "independent shading and backlight spatial continuity",
+  "status": "PASS_WITHIN_TESTED_SCOPE",
+  "scope": [
+    "A unmasked source plane",
+    "reading-owned mobile/desktop ink",
+    "original dark HD B02 source/centering",
+    "static/Skip B02 parity",
+    "constant A/B registration"
+  ],
+  "staticFindings": [
+    {
+      "check": "A runner has no CSS mask in trigger closeup",
+      "result": "PASS_STATIC",
+      "evidence": "runner-scroll-arc.css trigger approach and A surface mask-image:none"
+    },
+    {
+      "check": "reading shade follows actual first-words reveal",
+      "result": "PASS_STATIC",
+      "evidence": "RunnerScrollArc readingFade = reading.first; runnerQuestionReading(-1).first=0"
+    },
+    {
+      "check": "B02 bank and static portrait are approved original",
+      "result": "PASS_STATIC",
+      "evidence": "review-b02/lighting-hd.pack and review-b02/hold-native.png"
+    },
+    {
+      "check": "Q/E use shared parent camera",
+      "result": "PASS_STATIC",
+      "evidence": "Bcanvas constant affine; no additional Q/E camera movement"
+    }
+  ],
+  "pending": [],
+  "limits": [
+    "Original approved source is an authored upperbody crop; no full uncropped lower elbow exists in this source. No anatomy was invented.",
+    "Physical iPhone/Safari/Mac performance remains unverified.",
+    "Shading review uses actual rendered captures and telemetry from independent capture agents; source/native complete-frame audit is a separate judge responsibility."
+  ],
+  "candidate": "loop3 final production export",
+  "renderedEvidence": [
+    "judges/continuity/candidate3-desktop-Q.png",
+    "judges/continuity/candidate3-desktop-B.png",
+    "judges/continuity/candidate3-mobile-Q.png",
+    "judges/continuity/candidate3-mobile-B.png",
+    "judges/continuity/FINAL-RENDERED.json",
+    "independent/loop2/393x844-es/question.png",
+    "independent/loop2/393x844-es/evidence.png"
+  ],
+  "renderedFindings": [
+    {
+      "check": "Initial closeup has no reading shade or wall helper",
+      "result": "PASS_BOUNDED"
+    },
+    {
+      "check": "Reading field follows actual projected source edge and words",
+      "result": "PASS_BOUNDED"
+    },
+    {
+      "check": "Mobile EN/ES Q/E keep reading-owned edge blend",
+      "result": "PASS_BOUNDED"
+    },
+    {
+      "check": "Desktop B wall reaches viewport top without black strip",
+      "result": "PASS_BOUNDED"
+    },
+    {
+      "check": "B edge helper resets with reverse and system top",
+      "result": "PASS_BOUNDED"
+    },
+    {
+      "check": "Q/E use identical portrait projection",
+      "result": "PASS_BOUNDED"
+    },
+    {
+      "check": "Approved dark HD B02 photography retained",
+      "result": "PASS_BOUNDED"
+    },
+    {
+      "check": "Rounded lilac halo remains coherent",
+      "result": "PASS_BOUNDED"
+    },
+    {
+      "check": "Desktop second reading adds no new runner shade",
+      "result": "PASS_BOUNDED"
+    },
+    {
+      "check": "No synthetic elongated arm support remains",
+      "result": "PASS_BOUNDED"
+    }
+  ],
+  "history": [
+    {
+      "candidate": "loop1",
+      "status": "LOOP1_REVISE_READING_EDGE",
+      "findings": [
+        {
+          "check": "Approved dark HD B02 silhouette and lilac halo retained",
+          "result": "PASS_RENDERED",
+          "detail": "Phone and1440desktop evidence captures keep natural head/ponytail photographicdetail and broadlilacwall."
+        },
+        {
+          "check": "No preword CSS shade",
+          "result": "PASS_BOUNDED",
+          "detail": "Independenttelemetry254initialforwardpreF255samples ink0; sourcephotoauthoredcropstillvisible."
+        },
+        {
+          "check": "Reading-owned authoredphotoedge",
+          "result": "FAIL_LOOP1",
+          "detail": "PhoneQ photoendswithhardtorsoedge aty510; questionbeginsy694. Existinginkbasedoncovergeometrymissesactualtransformednativeedge. Root/integrationagentimplementingprojectededge+wordownedfeather."
+        },
+        {
+          "check": "DesktopQ framing",
+          "result": "PASS_RENDERED_1440",
+          "detail": "Actualnativephotoedgefallsoutsideviewport; nohardbottomedge at1440x900. Narrowdesktopneedscheck."
+        },
+        {
+          "check": "B02 transformedtopedge",
+          "result": "MINOR_CONCERN",
+          "detail": "1440desktopBcanvasconstantaffineleaves~5pxblacktopstripabovewall; consideredgeextensionifstrictseamgate."
+        }
+      ],
+      "evidence": [
+        "independent/loop1/393x844-en/question.png",
+        "independent/loop1/393x844-en/evidence.png",
+        "independent/loop1/1440x900-en/question.png",
+        "independent/loop1/1440x900-en/evidence.png",
+        "judges/shading-approach-contact.jpg",
+        "judges/shading-backlight-contact.jpg"
+      ]
+    },
+    {
+      "candidate": "loop2",
+      "status": "LOOP2_MOBILE_PASS_DESKTOP_TOP_EDGE_REVISE",
+      "findings": [
+        {
+          "check": "MobileQ originalphotoedge blend",
+          "result": "PASS_RENDERED",
+          "detail": "EN/ESoriginalupperbodyphotoedgesoftensonlywithvisiblewords; hardtorso boundarygone."
+        },
+        {
+          "check": "No preword CSS shade",
+          "result": "PASS_BOUNDED",
+          "detail": "FreshphoneEN265initialforwardpreF255RAFs ink0. Actualsourcecropboundsremainauthored."
+        },
+        {
+          "check": "Approved dark HD B02 and shared Q/E camera",
+          "result": "PASS_RENDERED",
+          "detail": "FreshphoneEN/ESanddesktopENkeepapproveddarkbacklight,roundedhaloandmatchingcamera."
+        },
+        {
+          "check": "B02 transformedtopedge",
+          "result": "FAIL_LOOP2_MINOR_SEAM",
+          "detail": "4pxparentplane gapremainsat1440desktopE. x100 rows0..3(9,14,15);row4partialwall;row5(230,216,247). Tinytoprowcanvasmustextendaboveparenttop,notjustfillitsinside."
+        }
+      ],
+      "evidence": [
+        "independent/loop2/393x844-en/question.png",
+        "independent/loop2/393x844-en/evidence.png",
+        "independent/loop2/393x844-es/question.png",
+        "independent/loop2/393x844-es/evidence.png",
+        "independent/loop2/1440x900-en/question.png",
+        "independent/loop2/1440x900-en/evidence.png",
+        "independent/loop2/393x844-en/report.json"
+      ]
+    }
+  ],
+  "pass": true,
+  "uiFingerprint": "1933cf78a20b328d468fb41269477deb4f653a412dc68fd5e50524ec5ec50ff3",
+  "roundsUsed": 3,
+  "roundCap": 3,
+  "lastFeedback": "Loop2 remaining4px top strip resolved by extending the actual painted B wall row above its parent plane; no character pixels or camera changed.",
+  "checks": [
+    {
+      "name": "Initial closeup has no reading shade or wall helper",
+      "pass": true,
+      "evidence": [
+        {
+          "profile": "desktop",
+          "details": {
+            "frames": 254
+          }
+        },
+        {
+          "profile": "mobile",
+          "details": {
+            "frames": 257
+          }
+        }
+      ]
+    },
+    {
+      "name": "Reading field follows actual projected source edge and words",
+      "pass": true,
+      "evidence": "Static source inspection plus final mobileQ screenshot; no hardtorso boundary after words."
+    },
+    {
+      "name": "Mobile EN/ES Q/E keep reading-owned edge blend",
+      "pass": true,
+      "evidence": "Fresh C2 EN/ES views; C3 only changed Bwall top-row CSS, fresh C3mobileQ/B visually unchanged."
+    },
+    {
+      "name": "Desktop B wall reaches viewport top without black strip",
+      "pass": true,
+      "evidence": "Fresh C3desktopB x100 rows0..8 all RGB230,216,247; old4px gap absent."
+    },
+    {
+      "name": "B edge helper resets with reverse and system top",
+      "pass": true,
+      "evidence": "Fresh C3desktop/mobile actual E\u2192Q and top reset."
+    },
+    {
+      "name": "Q/E use identical portrait projection",
+      "pass": true,
+      "evidence": "Fresh C3desktop/mobile actual camera matrices."
+    },
+    {
+      "name": "Approved dark HD B02 photography retained",
+      "pass": true,
+      "evidence": "Final Q/B visual review and original immutable B02 hashes."
+    },
+    {
+      "name": "Rounded lilac halo remains coherent",
+      "pass": true,
+      "evidence": "Final desktop/mobile B screenshots preserve photographic ponytail/profile detail and broadwall."
+    },
+    {
+      "name": "Desktop second reading adds no new runner shade",
+      "pass": true,
+      "evidence": "Desktop reading-owned field uses same readingFade and fixed photoedge in Q/E; actual views no E-only bodymask."
+    },
+    {
+      "name": "No synthetic elongated arm support remains",
+      "pass": true,
+      "evidence": "Active A native1920x1080original plane; only original-source hand pixels used during B. Original authored upperbody crop acknowledged."
+    }
+  ],
+  "blocks": []
+}

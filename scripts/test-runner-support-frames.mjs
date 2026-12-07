@@ -6,7 +6,7 @@ import supportLayout from '../components/story/runner-support-layout.json' with 
 const flush=()=>new Promise(resolve=>setImmediate(resolve));
 const assetPath=path=>new URL(path,'https://eva.test').pathname;
 
-test('extended support keeps compact entry geometry, serial preparation and fresh opaque fields',async()=>{
+test('original source support keeps native entry geometry, serial preparation and fresh opaque fields',async()=>{
   const previousWorker=globalThis.Worker;
   const requests=[],bitmaps=[],ops=[];
   let worker,active=0,peak=0;
@@ -29,7 +29,7 @@ test('extended support keeps compact entry geometry, serial preparation and fres
   const sampler=createRunnerFocusFrames(canvas,'desktop',()=>registration,true);
   try{
     await flush();
-    assert.deepEqual([canvas.width,canvas.height],[960,1024]);
+    assert.deepEqual([canvas.width,canvas.height],[640,360]);
     assert.equal(requests.length,1,'Only one large sheet may be preparing at once.');
     assert.equal(new URL(requests[0].path,'https://eva.test').searchParams.get('v'),supportLayout.assetVersion,
       'Repaired photography must not reuse an older cached frame bank.');
@@ -38,18 +38,18 @@ test('extended support keeps compact entry geometry, serial preparation and fres
     assert.equal(requests.length,2);
     assert.deepEqual([requests[1].width,requests[1].height,requests[1].count],[640,360,27]);
     await worker.finish('native-release');
-    assert.deepEqual([requests[2].width,requests[2].height],[960,1024]);
+    assert.deepEqual([requests[2].width,requests[2].height],[640,360]);
     await worker.finish('00',[{x:186,y:29}]);
     assert.equal(sampler.ready(),true);
     assert.equal(peak,1);
     assert.equal(sampler.gate(2,8,true),true);
-    assert.deepEqual(ops.at(-1),['draw','native-release:26',320,0],
+    assert.deepEqual(ops.at(-1),['draw','native-release:26',0,0],
       'The original 640px photograph keeps its physical source origin.');
     assert.equal(sampler.render(0,false),'ready');
-    assert.deepEqual(ops.slice(-2),[['fill','rgb(9 14 15)',0,0,960,1024],['draw','00:0',186,29]]);
+    assert.deepEqual(ops.slice(-2),[['fill','rgb(9 14 15)',0,0,640,360],['draw','00:0',186,29]]);
     registration.field='rgb(10 15 16)';
     assert.equal(sampler.render(0,false),'ready');
-    assert.deepEqual(ops.slice(-2),[['fill','rgb(10 15 16)',0,0,960,1024],['draw','00:0',186,29]],
+    assert.deepEqual(ops.slice(-2),[['fill','rgb(10 15 16)',0,0,640,360],['draw','00:0',186,29]],
       'A later native-field measurement must repaint even the same frame.');
     const before=ops.length;
     await flush();

@@ -1,0 +1,88 @@
+{
+  "judge": "independent recovery and content preservation",
+  "status": "PASS_WITHIN_BOUNDED_SCOPE",
+  "timestampUTC": "2026-12-07T10:16:48.959846+00:00",
+  "origin": "http://127.0.0.1:4333",
+  "baselineCommit": "e21ab33a98778907910e36a5862debbdf91cd376",
+  "protectedFiles": 389,
+  "protectedDifferences": [],
+  "protectedPass": true,
+  "staticAndSkip": {
+    "profiles": 8,
+    "assertions": 48,
+    "passed": 48,
+    "errors": 0,
+    "pass": true,
+    "evidence": "judges/recovery/report.json"
+  },
+  "B02": {
+    "hold-native.png": "4ce20dce98f0c7c179631c640361f903eaa96cb386cf2ff915805b878da297af",
+    "native-first.png": "6771c806d74c15d7031031584e807a53f2aa93dcb825e2b2c83d41d2656ec52a",
+    "lighting-hd.pack": "2ed5cc9e178104b79d0a366626fd5955060cb401a969693a5c930356e87e33de"
+  },
+  "runtimeIdentity": {
+    "components/story/RunnerScrollArc.tsx": "0ae39aa96253218ce122f7711d0fa4d2c325ff9262dbc9d35776ac7fc6197afe",
+    "components/story/ReportUnderstanding.tsx": "6448bd750f86476f2dcd0d9718d31ff445ad972950102cf190a64f5b8a9a2589",
+    "components/story/runner-scene-review.ts": "8051e2a0d2e9eaaf1bab4c6e50a14607474d0d343a24a22c04af18592821d75f",
+    "components/story/runner-trigger-player.ts": "51c4b98056e18200f1a4db530504cea43bc275d46a2220f0404825c5999e10d4",
+    "components/story/runner-camera.ts": "74db2bff5db9aa2497b9e3e08556eb53f966497dbc6efe2d504f7e861f7dd075",
+    "components/story/runner-scroll-arc.css": "16723158c942614bfc2675b75167f2ee0f0d6c4d4e62193a317647ffc3f19d8b"
+  },
+  "sourceReview": "Input capture/release, Skip, direct system-top, reverse and stall clocks are unmodified; no lower-content, medical claims, pricing, Alex or Tasso files changed. Static original B02 is HD1920x1080 and retains original proportions. ActualSkip and reduced cases all scroll beyond opening/static explanation.",
+  "limits": [
+    "Browser viewport emulation with software Chromium, not physical iPhone/Safari/Mac performance.",
+    "Natural normal-animation reverse/top/exit and full literal motion frame coverage belong to independent motion judge, not inferred from static tests."
+  ],
+  "faults": [
+    {
+      "file": "judges/recovery/metadata-phone-en.json",
+      "fault": "metadata",
+      "mobile": true,
+      "locale": "en",
+      "pass": true,
+      "recovered": true,
+      "scrolledBeyondOpening": true,
+      "recovery": "frames",
+      "errors": []
+    },
+    {
+      "file": "judges/recovery/metadata-desktop-es.json",
+      "fault": "metadata",
+      "mobile": false,
+      "locale": "es",
+      "pass": true,
+      "recovered": true,
+      "scrolledBeyondOpening": true,
+      "recovery": "frames",
+      "errors": []
+    },
+    {
+      "file": "judges/recovery/unavailable-phone-en.json",
+      "fault": "all-unavailable",
+      "mobile": true,
+      "locale": "en",
+      "pass": true,
+      "recovered": true,
+      "scrolledBeyondOpening": true,
+      "recovery": "static",
+      "errors": []
+    },
+    {
+      "file": "judges/recovery/unavailable-desktop-es.json",
+      "fault": "all-unavailable",
+      "mobile": false,
+      "locale": "es",
+      "pass": true,
+      "recovered": true,
+      "scrolledBeyondOpening": true,
+      "recovery": "static",
+      "errors": []
+    }
+  ],
+  "pass": true,
+  "freshCoverage": "8 actual Skip/reduced profiles (EN/ES,phone393x844/desktop1440x900),48 assertions;4 genuine injectedfault cases (metadata-only/error-null with moving fallback; unavailable forwardvideo+allfallbacks with staticrecovery), all native scrolling beyond opening; sourcecheck389 protected files,3 exact originalB02 hashes.",
+  "reviewedScreenshots": [
+    "judges/recovery/skip-mobile-en.png",
+    "judges/recovery/reduced-desktop-es.png"
+  ]
+}

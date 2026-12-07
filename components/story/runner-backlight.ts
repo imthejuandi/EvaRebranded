@@ -14,13 +14,15 @@ type Source = 'video' | 'frames' | 'still';
 export function createRunnerBacklight(
   canvas: HTMLCanvasElement, forward: HTMLVideoElement, backward: HTMLVideoElement,
   final: HTMLImageElement, format: 'desktop' | 'mobile',
-  options:{bankURL?:string;sheetBase?:string;entryRepair?:{image:HTMLImageElement;exposures:readonly number[]}}={},
+  options:{bankURL?:string;sheetBase?:string;edgeCanvas?:HTMLCanvasElement;supportExposure?:readonly number[];entryRepair?:{image:HTMLImageElement;exposures:readonly number[]}}={},
 ) {
   for (const video of [forward, backward]) {
     video.defaultPlaybackRate = RUNNER_CAMERA_PLAYBACK_RATE;
     video.playbackRate = RUNNER_CAMERA_PLAYBACK_RATE;
   }
   const ctx = canvas.getContext('2d', {alpha: false});
+  const edgeCanvas=options.edgeCanvas;
+  const edgeContext=edgeCanvas?.getContext('2d',{alpha:false});
   const hdFrames=format==='desktop' && ctx ? createRunnerLightingKeyframes(canvas,ctx,options.bankURL) : undefined;
   const cellWidth = format === 'desktop' ? 640 : 366;
   const cellHeight = format === 'desktop' ? 360 : 405;
@@ -45,15 +47,16 @@ export function createRunnerBacklight(
     void repair.image.decode().then(repairLoaded,repairError);
   }
   function repairEntry(frame:number){
-    if(!ctx||!repair||repairFailed||!repair.image.complete||!repair.image.naturalWidth)return;
+    if(!ctx)return;
     const index=Math.max(0,Math.min(LAST,Math.round(frame)));
-    const gain=repair.exposures[index]??1;
-    // Keep the entire anatomical foreground opaque on its own full-height
-    // plane. Only measured photographic exposure changes with the backlight.
-    // A1080px canvas or a local opacity fade would sever the connecting arm.
+    const gain=options.supportExposure?.[index]??repair?.exposures[index]??1;
+    if(!options.supportExposure&&(!repair||repairFailed||!repair.image.complete||!repair.image.naturalWidth))return;
+    // The original authored A photo remains beneath B's edge feather. Match
+    // that original photo's exposure as the light turns; no generated limb or
+    // separate anatomical layer participates in this handoff.
     const value=gain.toFixed(6);
     if(canvas.dataset.backlightArmExposure!==value){
-      repair.image.style.filter=`brightness(${value})`;
+      if(repair)repair.image.style.filter=`brightness(${value})`;
       canvas.parentElement?.style.setProperty('--runner-support-exposure',value);
       if(canvas.parentElement)canvas.parentElement.dataset.backlightActive='true';
       canvas.dataset.backlightArmExposure=value;
@@ -206,6 +209,14 @@ export function createRunnerBacklight(
     canvas.dataset.backlightSource=kind;
     canvas.dataset.backlightDirection=direction;
     canvas.hidden=false;
+    // The tiny fixed B→A registration exposes a few source pixels above B's
+    // tilted top edge. Extend only its actual current wall row beneath it;
+    // no subject pixel or portrait geometry changes, in either direction.
+    if(edgeCanvas&&edgeContext&&canvas.width&&canvas.height){
+      if(edgeCanvas.width!==canvas.width||edgeCanvas.height!==1){edgeCanvas.width=canvas.width;edgeCanvas.height=1;}
+      edgeContext.drawImage(canvas,0,0,canvas.width,1,0,0,canvas.width,1);
+      edgeCanvas.hidden=false;
+    }
     if(direction==='reverse'?frame<LAST:frame>0)movedSinceChoice=true;
   }
 
@@ -311,6 +322,7 @@ export function createRunnerBacklight(
     lastDrawn=-1;
     drawnFrom=undefined;
     canvas.hidden=true;
+    if(edgeCanvas)edgeCanvas.hidden=true;
     if(canvas.parentElement){delete canvas.parentElement.dataset.backlightActive;canvas.parentElement.style.removeProperty('--runner-support-exposure');}
   }
   return {advance, pause, reset, prefetch:()=>{prepareRepair();hdFrames?.prefetch();}, isReady,

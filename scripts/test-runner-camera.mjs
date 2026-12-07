@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import {runnerCameraPose,runnerCameraTravel,runnerSceneEndpoint,RUNNER_CAMERA_ARRIVAL_FRAME} from '../components/story/runner-camera.ts';
+import sourceCamera from '../components/story/runner-camera-data.json' with {type:'json'};
 
 const cases=[
  {width:390,height:844,mobile:true,nativeScale:.5474247685,nativeLeft:-41.4875,nativeTop:126.375},
@@ -39,7 +40,9 @@ test('protected profile fits the art rectangle and pickup avoids a sudden enlarg
  {width:721,height:844,mobile:false,copyLeft:721*.517,artBottom:812}]){
   const layout={nativeScale:.5474247685,nativeLeft:-41.4875,nativeTop:126.375,artTop:64,...c};
   const a=runnerCameraPose(0,layout),b=runnerCameraPose(1,layout),half=runnerCameraPose(30/299,layout);
-  const point=(x,y)=>[b.x+b.rawScale*x,b.y+b.rawScale*y];
+  const [s,cx,cy]=sourceCamera.delivery300[RUNNER_CAMERA_ARRIVAL_FRAME];
+  const [ax,ay]=sourceCamera.canonicalAnchor;
+  const point=(x,y)=>[b.x+b.rawScale*(cx+s*(x-ax)),b.y+b.rawScale*(cy+s*(y-ay))];
   const [left,top]=point(145,155),[right,bottom]=point(805,805);
   assert.ok(left>=15);assert.ok(right<=(layout.mobile?layout.width:layout.copyLeft-20)-15);
   assert.ok(top>=layout.artTop);assert.ok(bottom<=layout.artBottom);
@@ -55,9 +58,10 @@ test('both B02 compositions are already reached in A and retain the same source 
  ])for(const scenePosition of ['reference','centered']){
   const layout={nativeScale:.5474247685,nativeLeft:-41.4875,nativeTop:126.375,...dimensions,scenePosition};
   const endpoint=runnerSceneEndpoint(layout),held=runnerCameraPose(1,layout);
-  assert.ok(Math.abs(held.rawScale-endpoint.scale)<1e-12);
-  assert.ok(Math.abs(held.x-endpoint.x)<1e-10);
-  assert.ok(Math.abs(held.y-endpoint.y)<1e-10);
+  const [s,cx,cy]=sourceCamera.delivery300[RUNNER_CAMERA_ARRIVAL_FRAME];
+  assert.ok(Math.abs(held.rawScale*s-endpoint.scale)<1e-12);
+  assert.ok(Math.abs(held.x+held.rawScale*cx-endpoint.anchorX)<1e-10);
+  assert.ok(Math.abs(held.y+held.rawScale*cy-endpoint.anchorY)<1e-10);
   assert.ok(endpoint.y+170*endpoint.scale>=layout.artTop-1e-10);
   assert.ok(endpoint.y+690*endpoint.scale<=layout.artBottom+1e-10);
   for(const progress of [1,1.04,1.8,2])assert.deepEqual(runnerCameraPose(progress,layout),held);
@@ -76,5 +80,20 @@ test('B02 review changes horizontal destination only and preserves native regist
   assert.equal(a.scale,b.scale);assert.equal(a.y,b.y);
   assert.ok(Math.abs((b.x-a.x)-(layout.mobile?layout.width*.206:b.artWidth*.065))<1e-10);
   assert.ok(Math.abs(b.headCenterX-(layout.mobile?layout.width:layout.copyLeft)/2)<1e-10);
+ }
+});
+
+
+test('original stopped source keeps one exact affine from frame255 through299 and throughout both readings',()=>{
+ for(const c of cases){
+  const layout={...c,scenePosition:'centered'},start=runnerCameraPose(255/299,layout);
+  for(let f=255;f<=299;f++){
+   const pose=runnerCameraPose(f/299,layout);
+   for(const key of ['rawScale','x','y','neutralScale','neutralX','neutralY'])assert.equal(pose[key],start[key],key+' must not drift after source stop');
+  }
+  for(const progress of [1,1.04,1.8,2]){
+   const pose=runnerCameraPose(progress,layout);
+   for(const key of ['rawScale','x','y'])assert.equal(pose[key],start[key]);
+  }
  }
 });

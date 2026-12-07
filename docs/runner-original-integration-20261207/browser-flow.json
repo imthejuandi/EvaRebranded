@@ -1,0 +1,569 @@
+{
+  "pass": true,
+  "profiles": [
+    {
+      "name": "1440x900-en",
+      "pass": true,
+      "checks": [
+        {
+          "name": "centered composition",
+          "pass": true
+        },
+        {
+          "name": "approved B02 source",
+          "pass": true
+        },
+        {
+          "name": "genuine reverse restores hero",
+          "pass": true
+        },
+        {
+          "name": "Q and E identical camera",
+          "pass": true,
+          "details": {
+            "Q": "matrix(1.00599, 0, 0, 1.00599, -75.2129, 4.5025)",
+            "E": "matrix(1.00599, 0, 0, 1.00599, -75.2129, 4.5025)"
+          }
+        },
+        {
+          "name": "no overflow",
+          "pass": true
+        },
+        {
+          "name": "natural exit no teleport",
+          "pass": true,
+          "details": {
+            "delta": 120
+          }
+        },
+        {
+          "name": "continued below whole opening",
+          "pass": true,
+          "details": {
+            "y": 972,
+            "phase": "evidence",
+            "arc": {
+              "arcBeat": "evidence",
+              "arcMode": "trigger",
+              "runnerScene": "centered",
+              "runnerRefinement": "review-b02",
+              "arcLightStillReady": "false",
+              "arcApproachReady": "true",
+              "arcLightReady": "false",
+              "arcCut": "live",
+              "cameraFrame": "299",
+              "cameraTravel": "1.000000",
+              "arcDirection": "forward",
+              "returnFromPortrait": "false",
+              "paintedCut": "true",
+              "arcLightHold": "true",
+              "arcProgress": "1.880",
+              "arcInput": "0.013",
+              "arcMediaPosition": "4.97/0.00",
+              "focusStage": "approach",
+              "arcIntent": "2",
+              "approachSource": "video",
+              "heldApproach": "true",
+              "endpointSurface": "video",
+              "arcHandoff": "2.703",
+              "arcScrollReleased": "true"
+            },
+            "style": "--runner-a-width: 1920; --runner-a-height: 1080; --runner-a-left: 0; --arc-media-width: 1600.0000px; --arc-media-height: 900.0000px; --arc-media-left: 0.0000px; --arc-media-top: 0.0000px; --arc-shift-x: -75.2129px; --arc-shift-y: 4.5025px; --arc-scale: 1.0059924; --arc-portrait-x: 0px; --arc-show: 1.0000; --arc-hand-visibility: 1.0000; --arc-photo-edge-start: 860.40px; --arc-photo-edge-end: 909.90px; --arc-ink-alpha: 1.0000; --arc-copy-feather: 104.00px; --arc-edge-clear: 1.0000; --arc-title: 0.0000; --arc-title-first: 1.0000; --arc-title-second: 1.0000; --arc-title-em: 1.0000; --arc-data: 1.0000; --arc-a: 1.0000; --arc-b: 0.0000; --arc-still: 0.0000; --arc-final: 1.0000; --arc-frame-use: 0.0000; --arc-mobile-height: 0.5000; --arc-row-1: 1.0000; --arc-row-2: 1.0000;",
+            "camera": "matrix(1.00599, 0, 0, 1.00599, -75.2129, 4.5025)",
+            "openingBottom": -60,
+            "overflow": false,
+            "Bsrc": "/art/runner-scroll/light-60-desktop.mp4"
+          }
+        },
+        {
+          "name": "system top resets hero",
+          "pass": true
+        },
+        {
+          "name": "first forward closeup: no shade before F255",
+          "pass": true,
+          "details": {
+            "actualRAFSamples": 223,
+            "maxInk": 0.0,
+            "classification": "Original broad assertion included legitimate reverse fade; this check selects firstforward segment only from same unchanged raw telemetry."
+          }
+        },
+        {
+          "name": "observed firstforward movie configured at1x",
+          "pass": true,
+          "details": {
+            "samples": 251,
+            "rates": [
+              1
+            ],
+            "mediaRange": [
+              0,
+              5
+            ]
+          }
+        },
+        {
+          "name": "no camera settling after native stop",
+          "pass": true,
+          "details": {
+            "samples": 78,
+            "transforms": [
+              "matrix(1.00599, 0, 0, 1.00599, -75.2129, 4.5025)"
+            ]
+          }
+        },
+        {
+          "name": "actual browser motion capture exceeds10fps",
+          "pass": true,
+          "details": {
+            "approach": {
+              "frames": 312,
+              "durationSeconds": 7.316373825073242,
+              "actualFPS": 42.507396072929154,
+              "gapsOver100ms": 2
+            },
+            "reverse": {
+              "frames": 266,
+              "durationSeconds": 5.643648862838745,
+              "actualFPS": 46.955437242902015,
+              "gapsOver100ms": 3
+            },
+            "backlight": {
+              "frames": 35,
+              "durationSeconds": 2.5219950675964355,
+              "actualFPS": 13.481390363068153,
+              "gapsOver100ms": 3
+            }
+          }
+        }
+      ],
+      "errors": [],
+      "failure": null,
+      "rawEvidence": "report.json unchanged. Supplemental stationary-hold metric ends at explicit reverse intent. Primary shade scope is documented by the recorded harness; loop1 broad classification is corrected separately.",
+      "source": "No runtime/media edits by this reviewer. Browser emulatedviewports, notphysicaldevicecertification. FinalCSS-onlyedgefollowup is recorded separately from candidate2 fullflows."
+    },
+    {
+      "name": "1440x900-es",
+      "pass": true,
+      "checks": [
+        {
+          "name": "centered composition",
+          "pass": true
+        },
+        {
+          "name": "approved B02 source",
+          "pass": true
+        },
+        {
+          "name": "genuine reverse restores hero",
+          "pass": true
+        },
+        {
+          "name": "Q and E identical camera",
+          "pass": true,
+          "details": {
+            "Q": "matrix(1.00599, 0, 0, 1.00599, -75.2129, 4.5025)",
+            "E": "matrix(1.00599, 0, 0, 1.00599, -75.2129, 4.5025)"
+          }
+        },
+        {
+          "name": "no overflow",
+          "pass": true
+        },
+        {
+          "name": "natural exit no teleport",
+          "pass": true,
+          "details": {
+            "delta": 120
+          }
+        },
+        {
+          "name": "continued below whole opening",
+          "pass": true,
+          "details": {
+            "y": 972,
+            "phase": "evidence",
+            "arc": {
+              "arcBeat": "evidence",
+              "arcMode": "trigger",
+              "runnerScene": "centered",
+              "runnerRefinement": "review-b02",
+              "arcLightStillReady": "false",
+              "arcApproachReady": "true",
+              "arcLightReady": "false",
+              "arcCut": "live",
+              "cameraFrame": "299",
+              "cameraTravel": "1.000000",
+              "arcDirection": "forward",
+              "returnFromPortrait": "false",
+              "paintedCut": "true",
+              "arcLightHold": "true",
+              "arcProgress": "1.880",
+              "arcInput": "0.013",
+              "arcMediaPosition": "5.00/0.00",
+              "focusStage": "approach",
+              "approachSource": "video",
+              "arcIntent": "2",
+              "heldApproach": "true",
+              "endpointSurface": "video",
+              "arcHandoff": "1.213",
+              "arcScrollReleased": "true"
+            },
+            "style": "--runner-a-width: 1920; --runner-a-height: 1080; --runner-a-left: 0; --arc-media-width: 1600.0000px; --arc-media-height: 900.0000px; --arc-media-left: 0.0000px; --arc-media-top: 0.0000px; --arc-shift-x: -75.2129px; --arc-shift-y: 4.5025px; --arc-scale: 1.0059924; --arc-portrait-x: 0px; --arc-show: 1.0000; --arc-hand-visibility: 1.0000; --arc-photo-edge-start: 860.40px; --arc-photo-edge-end: 909.90px; --arc-ink-alpha: 1.0000; --arc-copy-feather: 104.00px; --arc-edge-clear: 1.0000; --arc-title: 0.0000; --arc-title-first: 1.0000; --arc-title-second: 1.0000; --arc-title-em: 1.0000; --arc-data: 1.0000; --arc-a: 1.0000; --arc-b: 0.0000; --arc-still: 0.0000; --arc-final: 1.0000; --arc-frame-use: 0.0000; --arc-mobile-height: 0.5000; --arc-row-1: 1.0000; --arc-row-2: 1.0000;",
+            "camera": "matrix(1.00599, 0, 0, 1.00599, -75.2129, 4.5025)",
+            "openingBottom": -60,
+            "overflow": false,
+            "Bsrc": "/art/runner-scroll/light-60-desktop.mp4"
+          }
+        },
+        {
+          "name": "system top resets hero",
+          "pass": true
+        },
+        {
+          "name": "first forward closeup: no shade before F255",
+          "pass": true,
+          "details": {
+            "actualRAFSamples": 235,
+            "maxInk": 0.0,
+            "classification": "Original broad assertion included legitimate reverse fade; this check selects firstforward segment only from same unchanged raw telemetry."
+          }
+        },
+        {
+          "name": "observed firstforward movie configured at1x",
+          "pass": true,
+          "details": {
+            "samples": 271,
+            "rates": [
+              1
+            ],
+            "mediaRange": [
+              0.0145,
+              4.9869
+            ]
+          }
+        },
+        {
+          "name": "no camera settling after native stop",
+          "pass": true,
+          "details": {
+            "samples": 93,
+            "transforms": [
+              "matrix(1.00599, 0, 0, 1.00599, -75.2129, 4.5025)"
+            ]
+          }
+        },
+        {
+          "name": "actual browser motion capture exceeds10fps",
+          "pass": true,
+          "details": {
+            "approach": {
+              "frames": 309,
+              "durationSeconds": 5.999759912490845,
+              "actualFPS": 51.33538749755264,
+              "gapsOver100ms": 3
+            },
+            "reverse": {
+              "frames": 13,
+              "durationSeconds": 0.5635161399841309,
+              "actualFPS": 21.294864775901416,
+              "gapsOver100ms": 0
+            },
+            "backlight": {
+              "frames": 38,
+              "durationSeconds": 2.2955398559570312,
+              "actualFPS": 16.118212848268918,
+              "gapsOver100ms": 1
+            }
+          }
+        }
+      ],
+      "errors": [],
+      "failure": null,
+      "rawEvidence": "report.json unchanged. Supplemental stationary-hold metric ends at explicit reverse intent. Primary shade scope is documented by the recorded harness; loop1 broad classification is corrected separately.",
+      "source": "No runtime/media edits by this reviewer. Browser emulatedviewports, notphysicaldevicecertification. FinalCSS-onlyedgefollowup is recorded separately from candidate2 fullflows."
+    },
+    {
+      "name": "393x844-en",
+      "pass": true,
+      "checks": [
+        {
+          "name": "centered composition",
+          "pass": true
+        },
+        {
+          "name": "approved B02 source",
+          "pass": true
+        },
+        {
+          "name": "genuine reverse restores hero",
+          "pass": true
+        },
+        {
+          "name": "Q and E identical camera",
+          "pass": true,
+          "details": {
+            "Q": "matrix(0.62219, 0, 0, 0.62219, -63.0227, -15.5552)",
+            "E": "matrix(0.62219, 0, 0, 0.62219, -63.0227, -15.5552)"
+          }
+        },
+        {
+          "name": "no overflow",
+          "pass": true
+        },
+        {
+          "name": "natural exit no teleport",
+          "pass": true,
+          "details": {
+            "delta": 105
+          }
+        },
+        {
+          "name": "continued below whole opening",
+          "pass": true,
+          "details": {
+            "y": 968,
+            "phase": "evidence",
+            "arc": {
+              "arcBeat": "evidence",
+              "arcMode": "trigger",
+              "runnerScene": "centered",
+              "runnerRefinement": "review-b02",
+              "arcLightStillReady": "false",
+              "arcApproachReady": "true",
+              "arcLightReady": "false",
+              "arcCut": "live",
+              "cameraFrame": "299",
+              "cameraTravel": "1.000000",
+              "arcDirection": "forward",
+              "returnFromPortrait": "false",
+              "paintedCut": "true",
+              "arcLightHold": "true",
+              "arcProgress": "1.880",
+              "arcInput": "0.014",
+              "arcMediaPosition": "4.98/0.00",
+              "focusStage": "approach",
+              "arcIntent": "2",
+              "approachSource": "video",
+              "heldApproach": "true",
+              "endpointSurface": "video",
+              "arcHandoff": "4.883",
+              "arcScrollReleased": "true"
+            },
+            "style": "--runner-a-width: 1920; --runner-a-height: 1080; --runner-a-left: 0; --arc-media-width: 1500.4444px; --arc-media-height: 844.0000px; --arc-media-left: 0.0000px; --arc-media-top: 0.0000px; --arc-shift-x: -63.0227px; --arc-shift-y: -15.5552px; --arc-scale: 0.6221896; --arc-portrait-x: 0px; --arc-show: 1.0000; --arc-ink-start: 446.58px; --arc-ink-end: 493.00px; --arc-ink-alpha: 1.0000; --arc-hand-visibility: 0.0000; --arc-aperture-end: 100%; --arc-aperture-solid: 100%; --arc-portrait-height: 1.0000; --arc-edge-clear: 1.0000; --arc-title: 0.0000; --arc-title-first: 1.0000; --arc-title-second: 1.0000; --arc-title-em: 1.0000; --arc-data: 1.0000; --arc-a: 1.0000; --arc-b: 0.0000; --arc-still: 0.0000; --arc-final: 1.0000; --arc-frame-use: 0.0000; --arc-mobile-height: 1.0000; --arc-row-1: 1.0000; --arc-row-2: 1.0000;",
+            "camera": "matrix(0.62219, 0, 0, 0.62219, -63.0227, -15.5552)",
+            "openingBottom": -112,
+            "overflow": false,
+            "Bsrc": "/art/runner-scroll/light-60-desktop.mp4"
+          }
+        },
+        {
+          "name": "system top resets hero",
+          "pass": true
+        },
+        {
+          "name": "first forward closeup: no shade before F255",
+          "pass": true,
+          "details": {
+            "actualRAFSamples": 265,
+            "maxInk": 0.0,
+            "classification": "Original broad assertion included legitimate reverse fade; this check selects firstforward segment only from same unchanged raw telemetry."
+          }
+        },
+        {
+          "name": "observed firstforward movie configured at1x",
+          "pass": true,
+          "details": {
+            "samples": 310,
+            "rates": [
+              1
+            ],
+            "mediaRange": [
+              0,
+              4.9886
+            ]
+          }
+        },
+        {
+          "name": "no camera settling after native stop",
+          "pass": true,
+          "details": {
+            "samples": 93,
+            "transforms": [
+              "matrix(0.62219, 0, 0, 0.62219, -63.0227, -15.5552)"
+            ]
+          }
+        },
+        {
+          "name": "actual browser motion capture exceeds10fps",
+          "pass": true,
+          "details": {
+            "approach": {
+              "frames": 453,
+              "durationSeconds": 7.533031940460205,
+              "actualFPS": 60.00240057025254,
+              "gapsOver100ms": 0
+            },
+            "reverse": {
+              "frames": 407,
+              "durationSeconds": 6.971967935562134,
+              "actualFPS": 58.233199543145226,
+              "gapsOver100ms": 0
+            },
+            "backlight": {
+              "frames": 107,
+              "durationSeconds": 2.215479850769043,
+              "actualFPS": 47.8451654449509,
+              "gapsOver100ms": 1
+            }
+          }
+        }
+      ],
+      "errors": [],
+      "failure": null,
+      "rawEvidence": "report.json unchanged. Supplemental stationary-hold metric ends at explicit reverse intent. Primary shade scope is documented by the recorded harness; loop1 broad classification is corrected separately.",
+      "source": "No runtime/media edits by this reviewer. Browser emulatedviewports, notphysicaldevicecertification. FinalCSS-onlyedgefollowup is recorded separately from candidate2 fullflows."
+    },
+    {
+      "name": "393x844-es",
+      "pass": true,
+      "checks": [
+        {
+          "name": "centered composition",
+          "pass": true
+        },
+        {
+          "name": "approved B02 source",
+          "pass": true
+        },
+        {
+          "name": "genuine reverse restores hero",
+          "pass": true
+        },
+        {
+          "name": "Q and E identical camera",
+          "pass": true,
+          "details": {
+            "Q": "matrix(0.62219, 0, 0, 0.62219, -63.0227, -15.5552)",
+            "E": "matrix(0.62219, 0, 0, 0.62219, -63.0227, -15.5552)"
+          }
+        },
+        {
+          "name": "no overflow",
+          "pass": true
+        },
+        {
+          "name": "natural exit no teleport",
+          "pass": true,
+          "details": {
+            "delta": 197
+          }
+        },
+        {
+          "name": "continued below whole opening",
+          "pass": true,
+          "details": {
+            "y": 1007,
+            "phase": "evidence",
+            "arc": {
+              "arcBeat": "evidence",
+              "arcMode": "trigger",
+              "runnerScene": "centered",
+              "runnerRefinement": "review-b02",
+              "arcLightStillReady": "false",
+              "arcApproachReady": "true",
+              "arcLightReady": "false",
+              "arcCut": "live",
+              "cameraFrame": "299",
+              "cameraTravel": "1.000000",
+              "arcDirection": "forward",
+              "returnFromPortrait": "false",
+              "paintedCut": "true",
+              "arcLightHold": "true",
+              "arcProgress": "1.880",
+              "arcInput": "0.014",
+              "arcMediaPosition": "4.99/0.00",
+              "focusStage": "approach",
+              "arcIntent": "2",
+              "approachSource": "video",
+              "heldApproach": "true",
+              "endpointSurface": "video",
+              "arcHandoff": "4.883",
+              "arcScrollReleased": "true"
+            },
+            "style": "--runner-a-width: 1920; --runner-a-height: 1080; --runner-a-left: 0; --arc-media-width: 1500.4444px; --arc-media-height: 844.0000px; --arc-media-left: 0.0000px; --arc-media-top: 0.0000px; --arc-shift-x: -63.0227px; --arc-shift-y: -15.5552px; --arc-scale: 0.6221896; --arc-portrait-x: 0px; --arc-show: 1.0000; --arc-ink-start: 446.58px; --arc-ink-end: 493.00px; --arc-ink-alpha: 1.0000; --arc-hand-visibility: 0.0000; --arc-aperture-end: 100%; --arc-aperture-solid: 100%; --arc-portrait-height: 1.0000; --arc-edge-clear: 1.0000; --arc-title: 0.0000; --arc-title-first: 1.0000; --arc-title-second: 1.0000; --arc-title-em: 1.0000; --arc-data: 1.0000; --arc-a: 1.0000; --arc-b: 0.0000; --arc-still: 0.0000; --arc-final: 1.0000; --arc-frame-use: 0.0000; --arc-mobile-height: 1.0000; --arc-row-1: 1.0000; --arc-row-2: 1.0000;",
+            "camera": "matrix(0.62219, 0, 0, 0.62219, -63.0227, -15.5552)",
+            "openingBottom": -151,
+            "overflow": false,
+            "Bsrc": "/art/runner-scroll/light-60-desktop.mp4"
+          }
+        },
+        {
+          "name": "system top resets hero",
+          "pass": true
+        },
+        {
+          "name": "first forward closeup: no shade before F255",
+          "pass": true,
+          "details": {
+            "actualRAFSamples": 260,
+            "maxInk": 0.0,
+            "classification": "Original broad assertion included legitimate reverse fade; this check selects firstforward segment only from same unchanged raw telemetry."
+          }
+        },
+        {
+          "name": "observed firstforward movie configured at1x",
+          "pass": true,
+          "details": {
+            "samples": 305,
+            "rates": [
+              1
+            ],
+            "mediaRange": [
+              0,
+              4.9839
+            ]
+          }
+        },
+        {
+          "name": "no camera settling after native stop",
+          "pass": true,
+          "details": {
+            "samples": 91,
+            "transforms": [
+              "matrix(0.62219, 0, 0, 0.62219, -63.0227, -15.5552)"
+            ]
+          }
+        },
+        {
+          "name": "actual browser motion capture exceeds10fps",
+          "pass": true,
+          "details": {
+            "approach": {
+              "frames": 443,
+              "durationSeconds": 7.5663628578186035,
+              "actualFPS": 58.41644239190366,
+              "gapsOver100ms": 0
+            },
+            "reverse": {
+              "frames": 411,
+              "durationSeconds": 6.953287124633789,
+              "actualFPS": 58.96491726157412,
+              "gapsOver100ms": 0
+            },
+            "backlight": {
+              "frames": 100,
+              "durationSeconds": 2.209786891937256,
+              "actualFPS": 44.800700176662545,
+              "gapsOver100ms": 1
+            }
+          }
+        }
+      ],
+      "errors": [],
+      "failure": null,
+      "rawEvidence": "report.json unchanged. Supplemental stationary-hold metric ends at explicit reverse intent. Primary shade scope is documented by the recorded harness; loop1 broad classification is corrected separately.",
+      "source": "No runtime/media edits by this reviewer. Browser emulatedviewports, notphysicaldevicecertification. FinalCSS-onlyedgefollowup is recorded separately from candidate2 fullflows."
+    }
+  ]
+}

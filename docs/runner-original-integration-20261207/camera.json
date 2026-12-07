@@ -1,0 +1,92 @@
+{
+  "scope": "Camera/source-clock math only; actual rendered source motion and physical devices require separate evidence.",
+  "holdSourceFrame": 255,
+  "deliveryFrames": 300,
+  "checks": [
+    {
+      "width": 320,
+      "height": 568,
+      "mobile": true,
+      "rawHoldDelta": 0,
+      "neutralPathResidual": 2.7755575615628914e-17,
+      "monotone": true,
+      "projectedFinalAnchorDelta": 0,
+      "finalScaleDelta": 0,
+      "arrivalEqualsHeld": true,
+      "progressClamps": true
+    },
+    {
+      "width": 393,
+      "height": 844,
+      "mobile": true,
+      "rawHoldDelta": 0,
+      "neutralPathResidual": 5.551115123125783e-17,
+      "monotone": true,
+      "projectedFinalAnchorDelta": 0,
+      "finalScaleDelta": 0,
+      "arrivalEqualsHeld": true,
+      "progressClamps": true
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "mobile": true,
+      "rawHoldDelta": 0,
+      "neutralPathResidual": 5.551115123125783e-17,
+      "monotone": true,
+      "projectedFinalAnchorDelta": 0,
+      "finalScaleDelta": 0,
+      "arrivalEqualsHeld": true,
+      "progressClamps": true
+    },
+    {
+      "width": 721,
+      "height": 844,
+      "mobile": false,
+      "rawHoldDelta": 0,
+      "neutralPathResidual": 5.551115123125783e-17,
+      "monotone": true,
+      "projectedFinalAnchorDelta": 0,
+      "finalScaleDelta": 0,
+      "arrivalEqualsHeld": true,
+      "progressClamps": true
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "mobile": false,
+      "rawHoldDelta": 0,
+      "neutralPathResidual": 1.1102230246251565e-16,
+      "monotone": true,
+      "projectedFinalAnchorDelta": 0,
+      "finalScaleDelta": 0,
+      "arrivalEqualsHeld": true,
+      "progressClamps": true
+    }
+  ],
+  "pass": true,
+  "reviewer": "Independent camera/cadence judge",
+  "reviewedUTC": "2026-12-07T10:11:46.119703+00:00",
+  "tests": {
+    "command": "node --test scripts/test-runner-camera.mjs scripts/test-runner-trigger-player.mjs scripts/test-runner-reading-clock.mjs scripts/test-runner-scroll-clock.mjs scripts/test-runner-signal-clock.mjs",
+    "passed": 40,
+    "failed": 0
+  },
+  "hashes": {
+    "components/story/runner-camera.ts": "74db2bff5db9aa2497b9e3e08556eb53f966497dbc6efe2d504f7e861f7dd075",
+    "components/story/runner-camera-data.json": "4c616fb2e81873a9a7d5b510aad50ed738b40f63d1f7853b41feb5049eb2405a",
+    "components/story/runner-trigger-player.ts": "51c4b98056e18200f1a4db530504cea43bc275d46a2220f0404825c5999e10d4",
+    "components/story/runner-approach-clock.ts": "ed3626d6f4fcd1f77b00c21d568d35ee99d783f65f4a317a575eaaad7392f635",
+    "components/story/runner-reading-clock.ts": "ba89cce4df43ba420aa17d6ec95c63cae15edc63cd7ab7d0c029d06360353176",
+    "components/story/runner-signal-clock.ts": "6f8b2fb3fd914ec9cee855a74280e2639b5b3fefadadbfafa8e003602da097c9"
+  },
+  "notes": [
+    "Constant B-to-A source affine correctly composes inside parent source-camera; no animated separate camera is introduced.",
+    "Adapter reverse begins with44repeated255frames (~733ms); actual browser responsiveness must be reviewed separately.",
+    "Original1\u00d7 cadence and no-debt native presentation clock remain unchanged."
+  ],
+  "limitations": [
+    "Mathematical/logic verification, not physical-device or all rendered-frame certification.",
+    "Source anatomy, actual browser seam, decoding, and end-to-end gesture flow require other judges."
+  ]
+}

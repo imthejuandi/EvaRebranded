@@ -1,0 +1,394 @@
+{
+  "judge": "independent8 controls/input/reverse/replay/scroll",
+  "status": "PASS_WITH_BOUNDED_REVERSE_HOLD_ADVISORY",
+  "utc": "2026-12-07T10:19:01.032662+00:00",
+  "scope": "Independent analysis of all captured candidate1 RAF/screencast metadata across4 EN/ES phone/desktop paths; no new browser execution or physical-device certification. Candidate2 changes only reading-edge/wall pixels; input/clock identity gates below must still matchfinalcandidate.",
+  "pass": true,
+  "profiles": [
+    {
+      "profile": "1440x900-en",
+      "metrics": {
+        "firstForwardCameraFramesPerSecond": 59.032185881398085,
+        "firstForwardObservedMediaSecondsPerWallSecond": 0.9965643864356817,
+        "observedConfiguredRates": [
+          1
+        ],
+        "reverseMovingCameraFramesPerSecond": 59.69994516563079,
+        "reverseHeldPoseBeforeCameraMovementSeconds": 0.672199951171875,
+        "reverseHeldPoseCameraCount": 1,
+        "reverseHoldInkFirst": "1.0000",
+        "reverseHoldInkLast": "0.8912",
+        "trueGestureExitDeltaPx": 120,
+        "capturedActualFrames": {
+          "approach": 331,
+          "reverse": 235,
+          "backlight": 31
+        }
+      },
+      "checks": [
+        {
+          "name": "centered composition",
+          "pass": true
+        },
+        {
+          "name": "approved B02 source",
+          "pass": true
+        },
+        {
+          "name": "genuine reverse restores hero",
+          "pass": true
+        },
+        {
+          "name": "Q and E identical camera",
+          "pass": true
+        },
+        {
+          "name": "no overflow",
+          "pass": true
+        },
+        {
+          "name": "natural exit no teleport",
+          "pass": true
+        },
+        {
+          "name": "continued below whole opening",
+          "pass": true
+        },
+        {
+          "name": "system top resets hero",
+          "pass": true
+        },
+        {
+          "name": "first forward closeup: no shade before F255",
+          "pass": true
+        },
+        {
+          "name": "observed firstforward movie configured at1x",
+          "pass": true
+        },
+        {
+          "name": "no camera settling after native stop",
+          "pass": true
+        },
+        {
+          "name": "actual browser motion capture exceeds10fps",
+          "pass": true
+        },
+        {
+          "name": "independent measured native source speed within1percentof1x",
+          "pass": true
+        },
+        {
+          "name": "forward camera source frame clock monotone",
+          "pass": true
+        },
+        {
+          "name": "new held original source has no reverse camera drift",
+          "pass": true
+        }
+      ],
+      "pass": true,
+      "errors": []
+    },
+    {
+      "profile": "1440x900-es",
+      "metrics": {
+        "firstForwardCameraFramesPerSecond": 59.48378270083196,
+        "firstForwardObservedMediaSecondsPerWallSecond": 1.0021871326187384,
+        "observedConfiguredRates": [
+          1
+        ],
+        "reverseMovingCameraFramesPerSecond": 57.165682014674886,
+        "reverseHeldPoseBeforeCameraMovementSeconds": 0.67660009765625,
+        "reverseHeldPoseCameraCount": 1,
+        "reverseHoldInkFirst": "1.0000",
+        "reverseHoldInkLast": "0.8709",
+        "trueGestureExitDeltaPx": 120,
+        "capturedActualFrames": {
+          "approach": 359,
+          "reverse": 281,
+          "backlight": 35
+        }
+      },
+      "checks": [
+        {
+          "name": "centered composition",
+          "pass": true
+        },
+        {
+          "name": "approved B02 source",
+          "pass": true
+        },
+        {
+          "name": "genuine reverse restores hero",
+          "pass": true
+        },
+        {
+          "name": "Q and E identical camera",
+          "pass": true
+        },
+        {
+          "name": "no overflow",
+          "pass": true
+        },
+        {
+          "name": "natural exit no teleport",
+          "pass": true
+        },
+        {
+          "name": "continued below whole opening",
+          "pass": true
+        },
+        {
+          "name": "system top resets hero",
+          "pass": true
+        },
+        {
+          "name": "first forward closeup: no shade before F255",
+          "pass": true
+        },
+        {
+          "name": "observed firstforward movie configured at1x",
+          "pass": true
+        },
+        {
+          "name": "no camera settling after native stop",
+          "pass": true
+        },
+        {
+          "name": "actual browser motion capture exceeds10fps",
+          "pass": true
+        },
+        {
+          "name": "independent measured native source speed within1percentof1x",
+          "pass": true
+        },
+        {
+          "name": "forward camera source frame clock monotone",
+          "pass": true
+        },
+        {
+          "name": "new held original source has no reverse camera drift",
+          "pass": true
+        }
+      ],
+      "pass": true,
+      "errors": []
+    },
+    {
+      "profile": "393x844-en",
+      "metrics": {
+        "firstForwardCameraFramesPerSecond": 60.20154430048423,
+        "firstForwardObservedMediaSecondsPerWallSecond": 1.0067204759677901,
+        "observedConfiguredRates": [
+          1
+        ],
+        "reverseMovingCameraFramesPerSecond": 59.62720339251242,
+        "reverseHeldPoseBeforeCameraMovementSeconds": 0.695699951171875,
+        "reverseHeldPoseCameraCount": 1,
+        "reverseHoldInkFirst": "1.0000",
+        "reverseHoldInkLast": "0.8709",
+        "trueGestureExitDeltaPx": 105,
+        "capturedActualFrames": {
+          "approach": 358,
+          "reverse": 307,
+          "backlight": 91
+        }
+      },
+      "checks": [
+        {
+          "name": "centered composition",
+          "pass": true
+        },
+        {
+          "name": "approved B02 source",
+          "pass": true
+        },
+        {
+          "name": "genuine reverse restores hero",
+          "pass": true
+        },
+        {
+          "name": "Q and E identical camera",
+          "pass": true
+        },
+        {
+          "name": "no overflow",
+          "pass": true
+        },
+        {
+          "name": "natural exit no teleport",
+          "pass": true
+        },
+        {
+          "name": "continued below whole opening",
+          "pass": true
+        },
+        {
+          "name": "system top resets hero",
+          "pass": true
+        },
+        {
+          "name": "first forward closeup: no shade before F255",
+          "pass": true
+        },
+        {
+          "name": "observed firstforward movie configured at1x",
+          "pass": true
+        },
+        {
+          "name": "no camera settling after native stop",
+          "pass": true
+        },
+        {
+          "name": "actual browser motion capture exceeds10fps",
+          "pass": true
+        },
+        {
+          "name": "independent measured native source speed within1percentof1x",
+          "pass": true
+        },
+        {
+          "name": "forward camera source frame clock monotone",
+          "pass": true
+        },
+        {
+          "name": "new held original source has no reverse camera drift",
+          "pass": true
+        }
+      ],
+      "pass": true,
+      "errors": []
+    },
+    {
+      "profile": "393x844-es",
+      "metrics": {
+        "firstForwardCameraFramesPerSecond": 59.46970756064983,
+        "firstForwardObservedMediaSecondsPerWallSecond": 0.9975191886213957,
+        "observedConfiguredRates": [
+          1
+        ],
+        "reverseMovingCameraFramesPerSecond": 59.48993919217376,
+        "reverseHeldPoseBeforeCameraMovementSeconds": 0.796099853515625,
+        "reverseHeldPoseCameraCount": 1,
+        "reverseHoldInkFirst": "1.0000",
+        "reverseHoldInkLast": "0.8709",
+        "trueGestureExitDeltaPx": 105,
+        "capturedActualFrames": {
+          "approach": 422,
+          "reverse": 396,
+          "backlight": 96
+        }
+      },
+      "checks": [
+        {
+          "name": "centered composition",
+          "pass": true
+        },
+        {
+          "name": "approved B02 source",
+          "pass": true
+        },
+        {
+          "name": "genuine reverse restores hero",
+          "pass": true
+        },
+        {
+          "name": "Q and E identical camera",
+          "pass": true
+        },
+        {
+          "name": "no overflow",
+          "pass": true
+        },
+        {
+          "name": "natural exit no teleport",
+          "pass": true
+        },
+        {
+          "name": "continued below whole opening",
+          "pass": true
+        },
+        {
+          "name": "system top resets hero",
+          "pass": true
+        },
+        {
+          "name": "first forward closeup: no shade before F255",
+          "pass": true
+        },
+        {
+          "name": "observed firstforward movie configured at1x",
+          "pass": true
+        },
+        {
+          "name": "no camera settling after native stop",
+          "pass": true
+        },
+        {
+          "name": "actual browser motion capture exceeds10fps",
+          "pass": true
+        },
+        {
+          "name": "independent measured native source speed within1percentof1x",
+          "pass": true
+        },
+        {
+          "name": "forward camera source frame clock monotone",
+          "pass": true
+        },
+        {
+          "name": "new held original source has no reverse camera drift",
+          "pass": true
+        }
+      ],
+      "pass": true,
+      "errors": []
+    }
+  ],
+  "preservedClockHashes": [
+    {
+      "path": "components/story/runner-trigger-player.ts",
+      "sha256": "51c4b98056e18200f1a4db530504cea43bc275d46a2220f0404825c5999e10d4",
+      "identicalToPreIntegration": true
+    },
+    {
+      "path": "components/story/runner-reading-clock.ts",
+      "sha256": "ba89cce4df43ba420aa17d6ec95c63cae15edc63cd7ab7d0c029d06360353176",
+      "identicalToPreIntegration": true
+    },
+    {
+      "path": "components/story/runner-signal-clock.ts",
+      "sha256": "6f8b2fb3fd914ec9cee855a74280e2639b5b3fefadadbfafa8e003602da097c9",
+      "identicalToPreIntegration": true
+    },
+    {
+      "path": "components/story/runner-approach-clock.ts",
+      "sha256": "ed3626d6f4fcd1f77b00c21d568d35ee99d783f65f4a317a575eaaad7392f635",
+      "identicalToPreIntegration": true
+    },
+    {
+      "path": "components/story/runner-scroll-clock.ts",
+      "sha256": "eba5e66c4323adb1d57c9d5c93373a5988f16b7dc079d4f194349878d7e8160e",
+      "identicalToPreIntegration": true
+    }
+  ],
+  "advisory": {
+    "name": "Original source stops255 but existing reverse transport still has300 deliveryframes",
+    "expectedInitialPoseHoldSeconds": 0.7333333333333333,
+    "observedInitialFixedCameraRangeSeconds": [
+      0.672199951171875,
+      0.796099853515625
+    ],
+    "assessment": "A real bounded pause precedes reverse camera movement while reading ink retracts. No loading deadlock, input trap or rate acceleration is observed. Keep as an explicit responsiveness limit rather than claiming instantaneousreverse or universal buttery smoothness. Altering it requires a coordinated reverse clock/media seek change; not requested by this bounded original-source integration.",
+    "blocking": false
+  },
+  "evidence": [
+    "independent/loop1/CLASSIFIED-REPORT.json",
+    "independent/loop1/*/report.json"
+  ],
+  "counts": {
+    "classifiedAssertions": 48,
+    "independentAdditionalAssertions": 12
+  }
+}

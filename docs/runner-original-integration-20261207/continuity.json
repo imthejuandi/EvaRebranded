@@ -1,0 +1,609 @@
+{
+  "reviewer": "Independent judge9 source/B seam continuity",
+  "candidate": 3,
+  "UIsha256": "1933cf78a20b328d468fb41269477deb4f653a412dc68fd5e50524ec5ec50ff3",
+  "status": "PASS_WITH_EXPLICIT_SOURCE_AND_CAPTURE_LIMITS",
+  "pass": true,
+  "UTC": "2026-12-07T10:22:22.579788+00:00",
+  "sourceAudit": {
+    "frames": 300,
+    "indicesContiguous": true,
+    "mappingCorrect": true,
+    "adjacentPairCount": 299,
+    "allFieldExact": true,
+    "maxMeanSourceError": 1.3842950246383723,
+    "maxP99Error": 5.0
+  },
+  "originalHandHandoff": {
+    "sourceOnlyRect": [
+      1000,
+      760,
+      400,
+      320
+    ],
+    "withinNative1080": true,
+    "exposureFrames": 148,
+    "allFiniteBounded": true,
+    "maxAdjacentExposureChange": 0.022666289999999978
+  },
+  "baselineRenderedAnalysis": {
+    "allActualFramesNumericallyAnalyzed": 2942,
+    "allAdjacentActualPairsNumericallyAnalyzed": 2930,
+    "source": "continuity/BASELINE-ANALYSIS.json",
+    "note": "Candidate1source/camera/mediaareidenticaltofinal; finalreadingedge/topfield are newlyverifiedseparately."
+  },
+  "candidate2Finding": "Four dark top rows remained because the underlay began at parent y4.5025px. Finalcandidate3extends actual B row above parent; no portrait movement.",
+  "finalBrowser": {
+    "origin": "http://127.0.0.1:4333",
+    "profiles": 2,
+    "assertionsPassed": 12,
+    "assertionsFailed": 0,
+    "pageErrors": 0,
+    "pre255FirstForwardRAFFrames": 511,
+    "checks": [
+      {
+        "name": "desktop",
+        "errors": [],
+        "checks": [
+          {
+            "name": "edge fills above positive parent top",
+            "pass": true
+          },
+          {
+            "name": "edge copies actual one-pixel wall row",
+            "pass": true
+          },
+          {
+            "name": "same Q/E portrait projection",
+            "pass": true
+          },
+          {
+            "name": "lighting reverse resets wall together with B",
+            "pass": true
+          },
+          {
+            "name": "system top keeps wall and B hidden",
+            "pass": true
+          },
+          {
+            "name": "no edge wall or shade during initial moving close-up",
+            "pass": true,
+            "data": {
+              "frames": 254
+            }
+          }
+        ],
+        "Q": {
+          "phase": "question",
+          "parent": {
+            "x": -75.21289825439453,
+            "y": 4.502500057220459,
+            "width": 1609.587890625,
+            "height": 905.3931884765625,
+            "top": 4.502500057220459,
+            "right": 1534.3749923706055,
+            "bottom": 909.895688533783,
+            "left": -75.21289825439453
+          },
+          "parentTransform": "matrix(1.00599, 0, 0, 1.00599, -75.2129, 4.5025)",
+          "edge": {
+            "hidden": true,
+            "box": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "top": 0,
+              "right": 0,
+              "bottom": 0,
+              "left": 0
+            },
+            "width": 300,
+            "height": 150,
+            "cssTop": "-0.740741%",
+            "cssHeight": "1.48148%"
+          },
+          "B": {
+            "hidden": true,
+            "box": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "top": 0,
+              "right": 0,
+              "bottom": 0,
+              "left": 0
+            }
+          },
+          "ink": "1.0000"
+        },
+        "E": {
+          "phase": "evidence",
+          "parent": {
+            "x": -75.21289825439453,
+            "y": 4.502500057220459,
+            "width": 1609.587890625,
+            "height": 905.3931884765625,
+            "top": 4.502500057220459,
+            "right": 1534.3749923706055,
+            "bottom": 909.895688533783,
+            "left": -75.21289825439453
+          },
+          "parentTransform": "matrix(1.00599, 0, 0, 1.00599, -75.2129, 4.5025)",
+          "edge": {
+            "hidden": false,
+            "box": {
+              "x": -71.39730834960938,
+              "y": -2.193636894226074,
+              "width": 1592.2896728515625,
+              "height": 13.407992362976074,
+              "top": -2.193636894226074,
+              "right": 1520.8923645019531,
+              "bottom": 11.21435546875,
+              "left": -71.39730834960938
+            },
+            "width": 1920,
+            "height": 1,
+            "cssTop": "-6.65625px",
+            "cssHeight": "13.3281px"
+          },
+          "B": {
+            "hidden": false,
+            "box": {
+              "x": -71.39730834960938,
+              "y": 4.458904266357422,
+              "width": 1593.3782958984375,
+              "height": 897.5983276367188,
+              "top": 4.458904266357422,
+              "right": 1521.9809875488281,
+              "bottom": 902.0572319030762,
+              "left": -71.39730834960938
+            },
+            "frame": "147"
+          },
+          "ink": "1.0000"
+        },
+        "returnQ": {
+          "phase": "question",
+          "parent": {
+            "x": -75.21289825439453,
+            "y": 4.502500057220459,
+            "width": 1609.587890625,
+            "height": 905.3931884765625,
+            "top": 4.502500057220459,
+            "right": 1534.3749923706055,
+            "bottom": 909.895688533783,
+            "left": -75.21289825439453
+          },
+          "parentTransform": "matrix(1.00599, 0, 0, 1.00599, -75.2129, 4.5025)",
+          "edge": {
+            "hidden": true,
+            "box": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "top": 0,
+              "right": 0,
+              "bottom": 0,
+              "left": 0
+            },
+            "width": 1920,
+            "height": 1,
+            "cssTop": "-0.740741%",
+            "cssHeight": "1.48148%"
+          },
+          "B": {
+            "hidden": true,
+            "box": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "top": 0,
+              "right": 0,
+              "bottom": 0,
+              "left": 0
+            },
+            "frame": "3"
+          },
+          "ink": "1.0000"
+        },
+        "top": {
+          "phase": "hero",
+          "parent": {
+            "x": -75.23780059814453,
+            "y": 9.092599868774414,
+            "width": 1617.919921875,
+            "height": 910.0799560546875,
+            "top": 9.092599868774414,
+            "right": 1542.6821212768555,
+            "bottom": 919.1725559234619,
+            "left": -75.23780059814453
+          },
+          "parentTransform": "matrix(1.0112, 0, 0, 1.0112, -75.2378, 9.0926)",
+          "edge": {
+            "hidden": true,
+            "box": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "top": 0,
+              "right": 0,
+              "bottom": 0,
+              "left": 0
+            },
+            "width": 1920,
+            "height": 1,
+            "cssTop": "-0.740741%",
+            "cssHeight": "1.48148%"
+          },
+          "B": {
+            "hidden": true,
+            "box": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "top": 0,
+              "right": 0,
+              "bottom": 0,
+              "left": 0
+            },
+            "frame": "3"
+          },
+          "ink": "0.0000"
+        },
+        "pass": true
+      },
+      {
+        "name": "mobile",
+        "errors": [],
+        "checks": [
+          {
+            "name": "edge fills above positive parent top",
+            "pass": true
+          },
+          {
+            "name": "edge copies actual one-pixel wall row",
+            "pass": true
+          },
+          {
+            "name": "same Q/E portrait projection",
+            "pass": true
+          },
+          {
+            "name": "lighting reverse resets wall together with B",
+            "pass": true
+          },
+          {
+            "name": "system top keeps wall and B hidden",
+            "pass": true
+          },
+          {
+            "name": "no edge wall or shade during initial moving close-up",
+            "pass": true,
+            "data": {
+              "frames": 257
+            }
+          }
+        ],
+        "Q": {
+          "phase": "question",
+          "parent": {
+            "x": -63.022701263427734,
+            "y": -15.55519962310791,
+            "width": 933.5565795898438,
+            "height": 525.1279907226562,
+            "top": -15.55519962310791,
+            "right": 870.533878326416,
+            "bottom": 509.57279109954834,
+            "left": -63.022701263427734
+          },
+          "parentTransform": "matrix(0.62219, 0, 0, 0.62219, -63.0227, -15.5552)",
+          "edge": {
+            "hidden": true,
+            "box": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "top": 0,
+              "right": 0,
+              "bottom": 0,
+              "left": 0
+            },
+            "width": 300,
+            "height": 150,
+            "cssTop": "-0.740741%",
+            "cssHeight": "1.48148%"
+          },
+          "B": {
+            "hidden": true,
+            "box": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "top": 0,
+              "right": 0,
+              "bottom": 0,
+              "left": 0
+            }
+          },
+          "ink": "1.0000"
+        },
+        "E": {
+          "phase": "evidence",
+          "parent": {
+            "x": -63.022701263427734,
+            "y": -15.55519962310791,
+            "width": 933.5565795898438,
+            "height": 525.1279907226562,
+            "top": -15.55519962310791,
+            "right": 870.533878326416,
+            "bottom": 509.57279109954834,
+            "left": -63.022701263427734
+          },
+          "parentTransform": "matrix(0.62219, 0, 0, 0.62219, -63.0227, -15.5552)",
+          "edge": {
+            "hidden": false,
+            "box": {
+              "x": -60.809669494628906,
+              "y": -19.443883895874023,
+              "width": 923.523681640625,
+              "height": 7.777369499206543,
+              "top": -19.443883895874023,
+              "right": 862.7140121459961,
+              "bottom": -11.66651439666748,
+              "left": -60.809669494628906
+            },
+            "width": 1920,
+            "height": 1,
+            "cssTop": "-6.25px",
+            "cssHeight": "12.5px"
+          },
+          "B": {
+            "hidden": false,
+            "box": {
+              "x": -60.809669494628906,
+              "y": -15.580479621887207,
+              "width": 924.1550903320312,
+              "height": 520.6069946289062,
+              "top": -15.580479621887207,
+              "right": 863.3454208374023,
+              "bottom": 505.02651500701904,
+              "left": -60.809669494628906
+            },
+            "frame": "147"
+          },
+          "ink": "1.0000"
+        },
+        "returnQ": {
+          "phase": "question",
+          "parent": {
+            "x": -63.022701263427734,
+            "y": -15.55519962310791,
+            "width": 933.5565795898438,
+            "height": 525.1279907226562,
+            "top": -15.55519962310791,
+            "right": 870.533878326416,
+            "bottom": 509.57279109954834,
+            "left": -63.022701263427734
+          },
+          "parentTransform": "matrix(0.62219, 0, 0, 0.62219, -63.0227, -15.5552)",
+          "edge": {
+            "hidden": true,
+            "box": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "top": 0,
+              "right": 0,
+              "bottom": 0,
+              "left": 0
+            },
+            "width": 1920,
+            "height": 1,
+            "cssTop": "-0.740741%",
+            "cssHeight": "1.48148%"
+          },
+          "B": {
+            "hidden": true,
+            "box": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "top": 0,
+              "right": 0,
+              "bottom": 0,
+              "left": 0
+            },
+            "frame": "0"
+          },
+          "ink": "1.0000"
+        },
+        "top": {
+          "phase": "hero",
+          "parent": {
+            "x": -439.1076965332031,
+            "y": 69.58920288085938,
+            "width": 1293.1446533203125,
+            "height": 727.397216796875,
+            "top": 69.58920288085938,
+            "right": 854.0369567871094,
+            "bottom": 796.9864196777344,
+            "left": -439.1076965332031
+          },
+          "parentTransform": "matrix(0.861845, 0, 0, 0.861845, -439.108, 69.5892)",
+          "edge": {
+            "hidden": true,
+            "box": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "top": 0,
+              "right": 0,
+              "bottom": 0,
+              "left": 0
+            },
+            "width": 1920,
+            "height": 1,
+            "cssTop": "-0.740741%",
+            "cssHeight": "1.48148%"
+          },
+          "B": {
+            "hidden": true,
+            "box": {
+              "x": 0,
+              "y": 0,
+              "width": 0,
+              "height": 0,
+              "top": 0,
+              "right": 0,
+              "bottom": 0,
+              "left": 0
+            },
+            "frame": "0"
+          },
+          "ink": "0.0000"
+        },
+        "pass": true
+      }
+    ],
+    "pixels": {
+      "desktop": {
+        "top10RowMeans": [
+          [
+            194.498,
+            183.17,
+            229.037
+          ],
+          [
+            194.498,
+            183.17,
+            229.037
+          ],
+          [
+            194.498,
+            183.17,
+            229.037
+          ],
+          [
+            194.498,
+            183.17,
+            229.037
+          ],
+          [
+            194.498,
+            183.17,
+            229.037
+          ],
+          [
+            194.478,
+            183.147,
+            228.928
+          ],
+          [
+            194.682,
+            183.358,
+            229.227
+          ],
+          [
+            194.69,
+            183.365,
+            229.233
+          ],
+          [
+            195.093,
+            183.787,
+            229.65
+          ],
+          [
+            195.69,
+            184.362,
+            230.237
+          ]
+        ],
+        "exactDarkPixelsFirst5x100": 0,
+        "maxAdjacentRowMAE": 0.586111111111118
+      },
+      "mobile": {
+        "top10RowMeans": [
+          [
+            177.763,
+            169.321,
+            209.659
+          ],
+          [
+            178.089,
+            169.603,
+            209.845
+          ],
+          [
+            178.567,
+            170.023,
+            210.28
+          ],
+          [
+            178.962,
+            170.372,
+            210.575
+          ],
+          [
+            179.267,
+            170.723,
+            210.501
+          ],
+          [
+            179.712,
+            171.209,
+            210.763
+          ],
+          [
+            180.142,
+            171.641,
+            211.122
+          ],
+          [
+            180.552,
+            172.051,
+            211.473
+          ],
+          [
+            180.87,
+            172.486,
+            211.511
+          ],
+          [
+            181.232,
+            172.926,
+            211.672
+          ]
+        ],
+        "exactDarkPixelsFirst5x100": 0,
+        "maxAdjacentRowMAE": 0.4444444444444571
+      }
+    }
+  },
+  "opticalReview": "Freshfinaldesktop/mobileQ/Eimagesviewed. Desktopthinblacktopstripremoved (zeroexactdarkpixelsinthefirst5x100patch; maxrowmeanstep0.586RGB). ApproveddarkB02 naturalprofile androundedglowretained; Qbustedgefeatherswithwords. No wall appears duringinitialcloseup; E\u2192QandtopresethideB/edge together.",
+  "hashes": {
+    "components/story/RunnerScrollArc.tsx": "fc4c48143bd38185b472ee974f6ab0711ec4663312d71ae5196c910bdf629d3d",
+    "components/story/runner-backlight.ts": "d1694c70e0f3501d2179b4d2f0e4aefe3b8ade130bab15511fab5e1bfb1e8705",
+    "components/story/runner-scroll-arc.css": "55be468315bba7addfac001cc478dd8547784e95a22e7b4c34211d7ea5c2c201",
+    "components/story/runner-original-handoff.json": "62acf42ee27c40720804ac3ca30fd9665583a352881648b53f6a7f3ef66011ee",
+    "components/story/runner-camera.ts": "74db2bff5db9aa2497b9e3e08556eb53f966497dbc6efe2d504f7e861f7dd075",
+    "components/story/runner-support-layout.json": "932e7a78f5d7b57127294a795f35620b43417c7380dba9ea36acde879eda1b5d"
+  },
+  "limitations": [
+    "Approvedoriginal1920x1080sourcehasauthoredupperbodycrop; itdoesnotincludeacomplete stopped lowerelbow. Nativecropduringzoomisretainedunderlatestoriginal-onlyapproval,notmistakenfornewCSSshade.",
+    "Source300frames/299pairsarefullynumericallyaudited; browserrecordingisnotliterallyeverydisplayframe. Candidate1meanrecordingfps>10butseveralcapturegapsreached0.267s; CDPcapture/CPUtimingcannotcertifyeveryphysicalframe.",
+    "PhysicalSafari/iPhone/Macperformanceunverified.",
+    "Finalfunctional/pixelchecksareboundedtests,notauniversal100%opticalguarantee."
+  ]
+}

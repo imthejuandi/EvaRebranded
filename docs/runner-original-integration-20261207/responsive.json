@@ -1,0 +1,61 @@
+{
+  "judge": "Independent judge7 \u2014 responsive composition",
+  "candidate": "Candidate2, approved original source integration",
+  "reviewedUTC": "2026-12-07T10:20:08.046980+00:00",
+  "status": "PASS_WITHIN_RENDERED_SCOPE",
+  "origin": "http://127.0.0.1:4333",
+  "profiles": 6,
+  "checksPassed": 50,
+  "checksTotal": 50,
+  "allProfilesPass": true,
+  "pageErrors": 0,
+  "profileResults": [
+    {
+      "name": "320x568-en",
+      "pass": true,
+      "checks": 9
+    },
+    {
+      "name": "320x568-es",
+      "pass": true,
+      "checks": 9
+    },
+    {
+      "name": "430x932-en",
+      "pass": true,
+      "checks": 9
+    },
+    {
+      "name": "430x932-es",
+      "pass": true,
+      "checks": 9
+    },
+    {
+      "name": "721x844-en",
+      "pass": true,
+      "checks": 7
+    },
+    {
+      "name": "721x844-es",
+      "pass": true,
+      "checks": 7
+    }
+  ],
+  "visualInspection": "All12 actual Q/E viewport images inspected, including English/Spanish at320\u00d7568,430\u00d7932 and721\u00d7844. Natural HD photographic proportions, rounded original dark B02 backlight, same Q/E camera, smooth postword source-edge blending. No overflow or clipped copy.",
+  "mobileGeometry": "Q and E bottom exactly14px from viewport, including small320\u00d7568; evidence fully readable without inner scroll in tested profiles. Native overflow-y:auto remains available.",
+  "desktopGeometry": "721px breakpoint retains sidecopy at51.7% and uniform unstretched image affine; no mobile second-reading shade over face.",
+  "limits": [
+    "This is headless Chromium viewport emulation, not physicaliPhone/Safari/Macperformance certification.",
+    "Original accepted source is an authored upperbody photograph; no complete stopped elbow exists outside1080bounds. TallphoneQ retains negative space above bottomquestion because source/camera and naturalbody proportions are preserved.",
+    "Wholemotion frame-by-frame and input recovery are separately owned by independentmotion/recoveryjudges; this report assesses responsive endpoints."
+  ],
+  "evidence": "/workspace/eva-runner-final/QA/approved-original-20261207/judges/responsive/report.json",
+  "sourceHashes": {
+    "components/story/RunnerScrollArc.tsx": "fc4c48143bd38185b472ee974f6ab0711ec4663312d71ae5196c910bdf629d3d",
+    "components/story/runner-scroll-arc.css": "ce26fdb9072dd6cdd80e5ce965ad0274cc4a5adc9d5e0e197e376421448bde00",
+    "components/story/runner-camera.ts": "74db2bff5db9aa2497b9e3e08556eb53f966497dbc6efe2d504f7e861f7dd075",
+    "components/story/runner-backlight.ts": "d1694c70e0f3501d2179b4d2f0e4aefe3b8ade130bab15511fab5e1bfb1e8705",
+    "components/story/runner-support-layout.json": "932e7a78f5d7b57127294a795f35620b43417c7380dba9ea36acde879eda1b5d",
+    "components/story/runner-original-handoff.json": "62acf42ee27c40720804ac3ca30fd9665583a352881648b53f6a7f3ef66011ee"
+  }
+}

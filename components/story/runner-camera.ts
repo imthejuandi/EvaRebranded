@@ -63,7 +63,10 @@ export function runnerCameraTravel(seconds:number) {
 
 export function runnerCameraPose(progress:number,layout:RunnerCameraLayout) {
   const frame=Math.max(0,Math.min(RUNNER_APPROACH_LAST_FRAME,Math.round(progress*RUNNER_APPROACH_LAST_FRAME)));
-  const [scale,cx,cy]=data.delivery300[frame];
+  // The approved original take stops before its authored late hand fade.
+  // Its last 44 delivery frames repeat F255, so the inverse photographed
+  // camera must hold that same frame instead of drifting toward old F299.
+  const [scale,cx,cy]=data.delivery300[Math.min(frame,RUNNER_CAMERA_ARRIVAL_FRAME)];
   const [s0,cx0,cy0]=data.delivery300[0];
   // One wide photographed plane preserves the complete ponytail on narrow
   // displays. Compose the protected profile in the space above/beside copy.

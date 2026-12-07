@@ -1,5 +1,7 @@
 # EVA runner — consolidated acceptance checklist
 
+> **Current approved-source integration (7 December):** The owner approved the recovered original at `/review/runner-original`. Active requirements remain the25 rows below; their prior PASS receipts/fingerprints are historical, not evidence for the new candidate. Read [the current integration ledger](runner-original-integration-20261207.md) and its matching JSON for current source, exact checks, independent judgments and publication. The selected original has authored upperbody framing; do not restore an invented lower arm to hide that photographic crop.
+
 > Latest owner selection: the centred original dark HD B02 composition is now
 > published on both main hosts. Read [the current centred release](runner-centered-release-20261205.md)
 > and its JSON ledger first. The25 requirements below remain active; older
