@@ -1,0 +1,593 @@
+[
+  {
+    "id": "latest-4k",
+    "title": {
+      "en": "Latest Higgsfield Pro — matched zoom",
+      "es": "Última Higgsfield Pro — zoom comparable"
+    },
+    "date": "2026-12-07",
+    "source": "Bytedance Video Upscale Pro; job22d10e3b. Native source2160×2880,121frames/24fps.",
+    "status": "pending",
+    "category": "approach",
+    "difference": {
+      "en": "New detail upscale of the entire matte-corrected ce771 donor, rendered through the comparison camera. Review candidate, not approved for the landing. The model’s “4K” setting returned a2880px portrait long edge.",
+      "es": "Nueva mejora de detalle del donante ce771 completo con fondo corregido, mostrada con la cámara de comparación. Candidato de revisión, sin aprobación para la portada. El ajuste «4K» devolvió un lado largo vertical de2880px."
+    },
+    "src": "/review/runner-versions/higgsfield-pro-zoom.mp4",
+    "resolution": "1080×2320 matched zoom · source2160×2880",
+    "fps": 24,
+    "related": [
+      {
+        "label": "Full-body source ·2160×2880",
+        "src": "https://d8j0ntlcm91z4.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/hf_20261207_171805_22d10e3b-1980-4de1-961f-e24001542681.mp4"
+      }
+    ],
+    "sourceSHA256": "a932d077143ab09647c8ef64d3070cd27c1f09d2560e9f21220623935377df5b",
+    "poster": "/review/runner-versions/higgsfield-pro-zoom-F015.jpg",
+    "playbackSHA256": "0657e4a5b85459ca321c80902517c0acb0fe5e12a45f69d95335a447ca394701"
+  },
+  {
+    "id": "fullbody-original",
+    "title": {
+      "en": "Earlier clear full-body source",
+      "es": "Fuente anterior de cuerpo entero nítido"
+    },
+    "date": "2026-12-02",
+    "source": "Recovered ce771 motion-transfer donor; not the exact approved524b approach.",
+    "status": "historical",
+    "category": "fullbody",
+    "difference": {
+      "en": "Original121-frame full-body take, native24fps, no upscale. Keeps its floor, limited facial detail and slight head-yaw differences. Source footage; no website camera or copy is baked in.",
+      "es": "Toma original de cuerpo entero de121fotogramas a24fps, sin ampliación. Conserva su suelo, el detalle facial limitado y leves diferencias de giro de cabeza. Fuente sin cámara ni textos de la web."
+    },
+    "src": "https://d8j0ntlcm91z4.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/hf_20261202_143947_ce771e95-cce3-4c99-9822-231851ed4752.mp4",
+    "resolution": "834×1112",
+    "fps": 24,
+    "related": [
+      {
+        "label": "Published original copy",
+        "src": "/art/runner-scroll/original-fullbody-upscale-20261207/fullbody-original.mp4"
+      }
+    ],
+    "sourceSHA256": "a00c478ebd16bfaf67878f8859ee9604af32c0ea2bfbbc7af0c68e3c19c16f28"
+  },
+  {
+    "id": "fullbody-espcn",
+    "title": {
+      "en": "Earlier local ESPCN upscale",
+      "es": "Ampliación local anterior ESPCN"
+    },
+    "date": "2026-12-07",
+    "source": "Same ce771 take;75%ESPCN×4 +25%bicubic, then uniform3× resampling.",
+    "status": "historical",
+    "category": "fullbody",
+    "difference": {
+      "en": "Earlier source-preserving upscale used by the isolated runner-upscale study. Original24fps and floor retained. Browser delivery1080×1440; master2502×3336. Source footage, not a recording of its zoom.",
+      "es": "Ampliación anterior usada en el estudio aislado runner-upscale. Conserva24fps y el suelo originales. Reproducción1080×1440; máster2502×3336. Fuente, sin el zoom de la web."
+    },
+    "src": "/art/runner-scroll/original-fullbody-upscale-20261207/fullbody-review.mp4",
+    "resolution": "1080×1440 playback;2502×3336 master",
+    "fps": 24,
+    "poster": "/art/runner-scroll/original-fullbody-upscale-20261207/poster.jpg",
+    "related": [
+      {
+        "label": "Master ·2502×3336",
+        "src": "/art/runner-scroll/original-fullbody-upscale-20261207/fullbody-master.mp4"
+      }
+    ],
+    "sourceSHA256": "ee1371fa6243e78bd4f9205f8bc803dd95189f86e6351e97920e37f189c36567"
+  },
+  {
+    "id": "fullbody-fsrcnn-4k",
+    "title": {
+      "en": "Earlier FSRCNN export — matched zoom",
+      "es": "Exportación anterior FSRCNN — zoom comparable"
+    },
+    "date": "2026-12-07",
+    "source": "Same ce771 take;85%FSRCNN×4 +15%Lanczos, uniform2880×3840.",
+    "status": "historical",
+    "category": "fullbody",
+    "difference": {
+      "en": "Previously shared local FSRCNN4K export, rendered through the same comparison camera at native24fps. Original proportions and source floor remain. A larger raster does not establish newly captured detail; full-body playback and unchanged4K master are linked.",
+      "es": "Exportación4K local FSRCNN compartida antes, mostrada con la misma cámara de comparación a24fps. Conserva las proporciones y el suelo originales. Más píxeles no equivalen a detalle capturado nuevo; se enlazan el clip de cuerpo entero y el máster4K sin cambios."
+    },
+    "src": "/review/runner-versions/fsrcnn-zoom.mp4",
+    "resolution": "1080×2320 matched zoom",
+    "fps": 24,
+    "poster": "/review/runner-versions/fsrcnn-zoom-F015.jpg",
+    "related": [
+      {
+        "label": "Full-body playback ·1080×1440",
+        "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/fcdf2876-3388-46f0-828f-5cb471962b32.mp4"
+      },
+      {
+        "label": "4K master ·2880×3840",
+        "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/5007cc2e-97e3-4105-a756-a1c4d4b2faf8.mp4"
+      },
+      {
+        "label": "4K master ZIP",
+        "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/7f06725c-67d2-435c-841e-010e691ad7a2.zip"
+      }
+    ],
+    "sourceSHA256": "2706eec34af864fc937bbc5bc0f66e97870c27fa3b3ae88db71f006928b9f7c4",
+    "playbackSHA256": "3204d0fdbd8ae7352797f8c1fa2c64b5654d45631204792a176bcbe6c74dbcf0"
+  },
+  {
+    "id": "current-approved",
+    "title": {
+      "en": "Current landing — approved original source",
+      "es": "Portada actual — fuente original aprobada"
+    },
+    "date": "2026-12-07",
+    "source": "Original unpaced60 approach;F0–255 then sameF255 held through299. Published UI6f8bc7e.",
+    "status": "current",
+    "category": "approach",
+    "difference": {
+      "en": "Current accepted source movie. Restores natural original upper-body bounds without the later reconstructed long arm. Five-second source film; website positioning, zoom and text are separate.",
+      "es": "Película fuente aceptada actualmente. Recupera el encuadre original del torso sin el brazo alargado reconstruido después. Clip de cinco segundos; posición, zoom y texto se aplican aparte en la web."
+    },
+    "src": "/art/runner-scroll/original-approved-20261207/approach-complete-60-desktop.mp4",
+    "resolution": "1920×1080",
+    "fps": 60,
+    "poster": "/art/runner-scroll/original-approved-20261207/approach-complete-hold-60-desktop.png",
+    "sourceSHA256": "7067088f38a8a9107c616af01fe27bb1b6ca20162fa3e55417c18af7d6015efc"
+  },
+  {
+    "id": "original-clean-stop-preview",
+    "title": {
+      "en": "Original — clean stop review",
+      "es": "Original — revisión de parada limpia"
+    },
+    "date": "2026-12-07",
+    "source": "Compatible preview derived from original unpaced60, ending atF255.",
+    "status": "historical",
+    "category": "approach",
+    "difference": {
+      "en": "Earlier source-selection preview, stopping at4.25seconds before the authored hand fade.1080p60 and720p30 are delivery alternatives of this same edit.",
+      "es": "Revisión anterior de selección de fuente, detenida a4,25segundos antes del desvanecimiento de la mano.1080p60 y720p30 son entregas del mismo montaje."
+    },
+    "src": "/review/runner-original/runner-1080.mp4",
+    "resolution": "1920×1080",
+    "fps": 60,
+    "poster": "/review/runner-original/poster.jpg",
+    "related": [
+      {
+        "label": "720p30 alternative",
+        "src": "/review/runner-original/runner-720.mp4"
+      }
+    ],
+    "sourceSHA256": "344e5fdba55022dfea793588f4a6e91f109a80bbbe644df04e0c2fcf2963bafc"
+  },
+  {
+    "id": "original-raw-524b",
+    "title": {
+      "en": "Recovered original generated approach",
+      "es": "Toma original de acercamiento recuperada"
+    },
+    "date": "2026-12-02",
+    "source": "Exact524b generation; matched to local approach by source-frame correlations.",
+    "status": "historical",
+    "category": "approach",
+    "difference": {
+      "en": "Native145-frame source before local trimming. Its baked camera move crops the shoe by frame7; later frames are a head-and-torso view. Includes original hair trail and uneven dark field.",
+      "es": "Fuente nativa de145fotogramas antes del recorte local. Su cámara integrada recorta el pie desde el fotograma7; después muestra cabeza y torso. Incluye la estela de pelo y el fondo oscuro irregular originales."
+    },
+    "src": "https://d8j0ntlcm91z4.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/hf_20261202_160749_524b2e75-6a0e-4cc1-9565-d8ac39d1a0c2.mp4",
+    "resolution": "1920×1080",
+    "fps": 24,
+    "sourceSHA256": "79bc94ca4ec2700637bbe2b4e151e6b1f57fb166921d93f797df6e5bdd392ce8"
+  },
+  {
+    "id": "original-local24",
+    "title": {
+      "en": "Original local approach —24fps",
+      "es": "Acercamiento local original —24fps"
+    },
+    "date": "2026-12-03",
+    "source": "Original119-frame local trim of524b, before60fps retimes and expanded anatomy.",
+    "status": "historical",
+    "category": "approach",
+    "difference": {
+      "en": "Earliest retained local approach. Same source family as the accepted runner, with its original slowdown, late hand fade and long hair trail. Mobile and scrub encodes are alternate deliveries, not new scenes.",
+      "es": "Primer acercamiento local conservado. Misma familia de fuente del corredor aceptado, con desaceleración, desvanecimiento final de mano y estela larga del pelo. Las versiones móvil y scrub son entregas de la misma escena."
+    },
+    "src": "/art/runner-scroll/approach-desktop.mp4",
+    "resolution": "1920×1080",
+    "fps": 24,
+    "related": [
+      {
+        "label": "Mobile framing",
+        "src": "/art/runner-scroll/approach-mobile.mp4"
+      },
+      {
+        "label": "Scrub encoding",
+        "src": "/art/runner-scrub/desktop/approach.mp4"
+      }
+    ],
+    "sourceSHA256": "1f1f6516d598061ac6093e5e26cc50d3422ba6d96c8c61b2a0a1fba541dc3a00"
+  },
+  {
+    "id": "unpaced60",
+    "title": {
+      "en": "Original unpaced —60fps",
+      "es": "Original sin aceleración —60fps"
+    },
+    "date": "2026-12-03",
+    "source": "300-frame60fps derivative of the original approach; no later extended body.",
+    "status": "historical",
+    "category": "approach",
+    "difference": {
+      "en": "Original five-second60fps approach before the clean-stop hold. This retains the late authored hand fade; the current landing uses only its earlier clean stop.",
+      "es": "Acercamiento original de cinco segundos a60fps, anterior a la parada limpia. Conserva el desvanecimiento final de mano; la portada actual se detiene antes."
+    },
+    "src": "/art/runner-scroll/approach-unpaced-60-desktop.mp4",
+    "resolution": "1920×1080",
+    "fps": 60,
+    "poster": "/art/runner-scroll/approach-unpaced-hold-60-desktop.png",
+    "related": [
+      {
+        "label": "Mobile framing",
+        "src": "/art/runner-scroll/approach-unpaced-60-mobile.mp4"
+      }
+    ],
+    "sourceSHA256": "cc4aef11e207d178ad5f69a4950f45f7915375610767b714f6fba4d343e473e0"
+  },
+  {
+    "id": "paced60",
+    "title": {
+      "en": "Earlier accelerated approach",
+      "es": "Acercamiento anterior acelerado"
+    },
+    "date": "2026-12-03",
+    "source": "Paced275-frame60fps export; same underlying original shot.",
+    "status": "rejected",
+    "category": "approach",
+    "difference": {
+      "en": "Earlier4.58second retime. Rejected for reuse because its acceleration risks restoring the speed-up the owner asked to remove.",
+      "es": "Versión anterior de4,58segundos. Descartada para reutilización porque su aceleración puede recuperar el cambio de velocidad que se pidió eliminar."
+    },
+    "src": "/art/runner-scroll/approach-paced-60-desktop.mp4",
+    "resolution": "1920×1080",
+    "fps": 60,
+    "poster": "/art/runner-scroll/approach-hold-60-desktop.png",
+    "related": [
+      {
+        "label": "Mobile delivery",
+        "src": "/art/runner-scroll/approach-paced-60-mobile.mp4"
+      }
+    ],
+    "sourceSHA256": "ac6736a37b50a020b64b9e82375b1449246ccd2ab92728d3058176e4fc4e728b"
+  },
+  {
+    "id": "reframed60",
+    "title": {
+      "en": "Earlier reframed approach",
+      "es": "Acercamiento anterior reencuadrado"
+    },
+    "date": "2026-12-03",
+    "source": "Responsive-era300-frame original portrait; pre-extension.",
+    "status": "historical",
+    "category": "approach",
+    "difference": {
+      "en": "Tidier hair/portrait framing, with a baked bottom/inset feather. That premature source shading conflicts with the later requirement for shade to appear only with text.",
+      "es": "Encuadre de retrato y pelo más limpio, con un degradado inferior integrado. Esa sombra temprana entra en conflicto con la petición posterior de mostrarla solo junto al texto."
+    },
+    "src": "/art/runner-scroll/approach-reframed-60-desktop.mp4",
+    "resolution": "1920×1080",
+    "fps": 60,
+    "poster": "/art/runner-scroll/approach-reframed-hold-60-desktop.png",
+    "sourceSHA256": "f420394376b5c5053838b1785e76485b699d7d1775cc9be05f373d1066121538"
+  },
+  {
+    "id": "extended-arm-v4",
+    "title": {
+      "en": "Expanded arm — earlyv4",
+      "es": "Brazo ampliado — versión4"
+    },
+    "date": "2026-12-04",
+    "source": "Preserved local delivery-final-v4; expanded2880×3072support.",
+    "status": "rejected",
+    "category": "approach",
+    "difference": {
+      "en": "Early reconstructed lower-arm extension. The elongated elbow and disappearing endpoint fist were later rejected. Archived source movie, without website camera or text.",
+      "es": "Extensión temprana del antebrazo reconstruido. El codo alargado y la desaparición del puño se rechazaron después. Película fuente archivada, sin cámara ni texto de la web."
+    },
+    "src": "/review/runner-versions/history/expanded-approach-v4-20261204.mp4",
+    "resolution": "2880×3072",
+    "fps": 60,
+    "sourceSHA256": "3299c60c8b1c8af13e8b43d7c9ff2125690c6003220360f49f4bb3899d448aab"
+  },
+  {
+    "id": "extended-arm-v5",
+    "title": {
+      "en": "Expanded arm —v5",
+      "es": "Brazo ampliado — versión5"
+    },
+    "date": "2026-12-04",
+    "source": "Preserved local delivery-final-v5; historical A04 catalogue.",
+    "status": "rejected",
+    "category": "approach",
+    "difference": {
+      "en": "Later expanded plane; still contains the reconstructed long lower arm and fading fist at the stop. Distinct from the December5 delivery below.",
+      "es": "Plano ampliado posterior; conserva el antebrazo reconstruido largo y el puño que se desvanece al detenerse. Diferente de la entrega del5de diciembre."
+    },
+    "src": "/review/runner-versions/history/expanded-approach-v5-20261204.mp4",
+    "resolution": "2880×3072",
+    "fps": 60,
+    "sourceSHA256": "d0e40003ef68042aabb63f31379e68e52443888cbfbcf7fb5822bc8aeb1780ea"
+  },
+  {
+    "id": "extended-arm-dec5",
+    "title": {
+      "en": "Expanded arm — December5 repair",
+      "es": "Brazo ampliado — reparación del5de diciembre"
+    },
+    "date": "2026-12-05",
+    "source": "Recorded right-arm repair; same expanded plane, later retained fist.",
+    "status": "rejected",
+    "category": "approach",
+    "difference": {
+      "en": "Later attempt to keep the fist connected and visible. The owner subsequently rejected the elongated stopped arm; the current landing restored the original source instead.",
+      "es": "Intento posterior de mantener el puño conectado y visible. Después se rechazó el brazo alargado en la parada y la portada recuperó la fuente original."
+    },
+    "src": "/art/runner-scroll/final-20261204/approach-complete-60-desktop.mp4",
+    "resolution": "2880×3072",
+    "fps": 60,
+    "poster": "/art/runner-scroll/final-20261204/approach-complete-hold-60-desktop.png",
+    "sourceSHA256": "8a7728e92a4848d51f35b25c4e3f079555c5c443e21ffe64390e53caed95e605"
+  },
+  {
+    "id": "hero-raw",
+    "title": {
+      "en": "Original hero full-body master",
+      "es": "Máster original del corredor de cuerpo entero"
+    },
+    "date": "2026-09-09",
+    "source": "Original1440×1440Kling hero master, job8c476530.",
+    "status": "historical",
+    "category": "fullbody",
+    "difference": {
+      "en": "Full body across all121frames; recorded optical ghost trail and uneven facial sharpness remain. This is the original hero motion source, not the clean close-up shot.",
+      "es": "Cuerpo entero en los121fotogramas; conserva la estela óptica y la nitidez facial desigual. Fuente original del movimiento del hero, diferente de la toma limpia de acercamiento."
+    },
+    "src": "https://d8j0ntlcm91z4.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/hf_20260909_085332_8c476530-69f0-42b7-97e0-99b603d13d70.mp4",
+    "resolution": "1440×1440",
+    "fps": 24,
+    "related": [
+      {
+        "label": "Website hero loop",
+        "src": "/art/runner-athletic-loop.mp4"
+      },
+      {
+        "label": "60fps hero delivery",
+        "src": "/art/runner-athletic-60-desktop.mp4"
+      }
+    ]
+  },
+  {
+    "id": "d80-reconstruction",
+    "title": {
+      "en": "Earlier full-body reconstruction",
+      "es": "Reconstrucción anterior de cuerpo entero"
+    },
+    "date": "2026-12-02",
+    "source": "Recovered d80f Seedance2.5 reconstruction from the blurred hero.",
+    "status": "historical",
+    "category": "fullbody",
+    "difference": {
+      "en": "Earlier full-body alternative with softer facial detail. No retained owner approval or rejection was found; it is not the exact approved approach.",
+      "es": "Alternativa anterior de cuerpo entero con detalle facial más suave. No se encontró aprobación ni rechazo del propietario; no es el acercamiento exacto aprobado."
+    },
+    "src": "https://d8j0ntlcm91z4.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/hf_20261202_150746_d80f3391-ceb8-484f-9364-12cac29e8404.mp4",
+    "resolution": "860×1076",
+    "fps": 24,
+    "sourceSHA256": "395ff54560ac392dc560e89dcbf40d5087ca6c3e602d245a67c09247073bc8c2"
+  },
+  {
+    "id": "rejected-new-runner",
+    "title": {
+      "en": "Rejected new full-body generation",
+      "es": "Nueva generación de cuerpo entero rechazada"
+    },
+    "date": "2026-12-07",
+    "source": "Generated c786be53source; explicit owner rejection.",
+    "status": "rejected",
+    "category": "fullbody",
+    "difference": {
+      "en": "The owner rejected this result because the runner’s body proportions changed. Historical comparison only; never a candidate for the landing or the new upscale input.",
+      "es": "Se rechazó porque cambiaron las proporciones del cuerpo. Solo comparación histórica; no se usa como candidato de portada ni como entrada de la nueva ampliación."
+    },
+    "src": "https://d8j0ntlcm91z4.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/hf_20261207_133542_c786be53-89bc-4aad-a3f4-098fa97b5049.mp4",
+    "resolution": "Source delivery; unapproved",
+    "fps": 24,
+    "sourceSHA256": "2c0b83a925d3d61f1fc36135282ae6b70c7ee88da6a24b78a2c63d390d191904"
+  },
+  {
+    "id": "hf-input-matte",
+    "title": {
+      "en": "Prepared full-body input — repaired field",
+      "es": "Entrada de cuerpo entero — fondo reparado"
+    },
+    "date": "2026-12-07",
+    "source": "ce771 protected050 source-backed matte; exact full input to22d10upscale.",
+    "status": "historical",
+    "category": "fullbody",
+    "difference": {
+      "en": "Entire original121-frame donor with its floor removed from a source-backed matte. This is the native834×1112 input, before paid detail upscaling.",
+      "es": "Donante completo de121fotogramas con el suelo eliminado mediante una máscara apoyada en la fuente. Entrada nativa834×1112 anterior a la mejora de detalle."
+    },
+    "src": "/review/runner-definition-test/fullbody-hf-upscale-input.mp4",
+    "resolution": "834×1112",
+    "fps": 24,
+    "sourceSHA256": "be58f273783f6bf9df96e2dcda0d578afb5ddb609228138ec3ef50b3ddb57095"
+  },
+  {
+    "id": "floor-repair-quarantined",
+    "title": {
+      "en": "Local floor-cleanup experiments",
+      "es": "Experimentos locales de limpieza del suelo"
+    },
+    "date": "2026-12-07",
+    "source": "Two quarantined local floor-cleanup iterations; maximum3review rounds reached.",
+    "status": "rejected",
+    "category": "fullbody",
+    "difference": {
+      "en": "Earlier cleanup tests retained grey/green tabs beneath the shoes. Both were quarantined; they were not presented as a passed full-body repair.",
+      "es": "Las pruebas anteriores conservaron restos grises/verdes bajo los zapatos. Se aislaron y no se presentaron como una reparación aprobada de cuerpo entero."
+    },
+    "src": null,
+    "resolution": "1080×1440 delivery family",
+    "fps": 24,
+    "reason": "Recoverable local research files; deliberately unpublished because the source-field gate failed."
+  },
+  {
+    "id": "wdn-maxzoom-study",
+    "title": {
+      "en": "Real-ESRGAN — short maximum-zoom test",
+      "es": "Real-ESRGAN — prueba corta de zoom máximo"
+    },
+    "date": "2026-12-07",
+    "source": "WDN100 / general-x4v3 measured test;12nativeframes only.",
+    "status": "rejected",
+    "category": "approach",
+    "difference": {
+      "en": "Half-second detail study, not a completed film. Two independent reviews found the enlarged face still soft/waxy; full-clip processing was stopped.",
+      "es": "Estudio de detalle de medio segundo, no un vídeo completo. Dos revisiones encontraron la cara ampliada aún suave/artificial; se detuvo el procesamiento completo."
+    },
+    "src": null,
+    "resolution": "1080×2320",
+    "fps": 24,
+    "reason": "Local12-frame candidate-maxzoom and FSRCNN reference clips retained; no full film was rendered or published.",
+    "sourceSHA256": "77d2f4a2fd60fdd3969c612c2db7f782db7851c020eb340a2e9c98cec029d4d9"
+  },
+  {
+    "id": "approved-dark-b02",
+    "title": {
+      "en": "Approved dark backlight —B02",
+      "es": "Contraluz oscuro aprobado —B02"
+    },
+    "date": "2026-12-03",
+    "source": "Original dark HD B02, selected centred by the owner on December5.",
+    "status": "current",
+    "category": "backlight",
+    "difference": {
+      "en": "Approved dark face and broad lilac wall. This lighting movie is fixed in source geometry; website framing remains separate.24fps/mobile versions are delivery companions of the same scene.",
+      "es": "Rostro oscuro y pared lila amplia aprobados. La geometría de esta película de iluminación es fija; el encuadre de la web se aplica aparte. Las versiones24fps/móvil son entregas de la misma escena."
+    },
+    "src": "/art/runner-scroll/light-60-desktop.mp4",
+    "resolution": "1920×1080",
+    "fps": 60,
+    "poster": "/art/runner-scroll/review-b02/hold-native.png",
+    "related": [
+      {
+        "label": "Original24fps",
+        "src": "/art/runner-scroll/light-desktop.mp4"
+      },
+      {
+        "label": "Mobile60fps crop",
+        "src": "/art/runner-scroll/light-60-mobile.mp4"
+      },
+      {
+        "label": "Native endpoint",
+        "src": "/art/runner-scroll/review-b02/hold-native.png"
+      }
+    ],
+    "sourceSHA256": "f006bf1d6a44edfb4c39a9278a2ce9e0cf216838b5fc4e650bc57f33c62f7584"
+  },
+  {
+    "id": "backlight-rounded-mobile",
+    "title": {
+      "en": "Earlier rounded mobile backlight",
+      "es": "Contraluz móvil redondeado anterior"
+    },
+    "date": "2026-12-03",
+    "source": "Historical B05; rounded halo baked into the mobile crop.",
+    "status": "historical",
+    "category": "backlight",
+    "difference": {
+      "en": "Mobile-only rounded halo repair. Same dark source family, but a different light boundary from the approved broad-wall reference.",
+      "es": "Reparación del halo redondeado solo para móvil. Misma familia de fuente oscura, con un límite de luz distinto de la referencia aprobada de pared amplia."
+    },
+    "src": "/art/runner-scroll/light-60-rounded-mobile.mp4",
+    "resolution": "976×1080",
+    "fps": 60,
+    "poster": "/art/runner-scroll/backlight-60-rounded-mobile.png",
+    "sourceSHA256": "7ab2a7f4792258d60b2311c7d6cf758d7ea1e75c63848aad89cbdb8f9f39d234"
+  },
+  {
+    "id": "backlight-reframed",
+    "title": {
+      "en": "Earlier reframed backlight —B06",
+      "es": "Contraluz reencuadrado anterior —B06"
+    },
+    "date": "2026-12-03",
+    "source": "Historical B06, responsive-era source.",
+    "status": "historical",
+    "category": "backlight",
+    "difference": {
+      "en": "Rounded light island and an unwanted teal region around the neck. This differs from the approved broad-wall dark B02.",
+      "es": "Isla de luz redondeada y zona azul verdosa no deseada en el cuello. Diferente del B02oscuro aprobado con pared amplia."
+    },
+    "src": "/art/runner-scroll/light-reframed-60-desktop.mp4",
+    "resolution": "1920×1080",
+    "fps": 60,
+    "poster": "/art/runner-scroll/backlight-reframed-60-desktop.png",
+    "sourceSHA256": "365dab8e8f37147d5abf8c59e6ce892796f457f4b8ad46276825cb7e974dd7dc"
+  },
+  {
+    "id": "backlight-brighter-rejected",
+    "title": {
+      "en": "Rejected brighter backlight —B07",
+      "es": "Contraluz más luminoso rechazado —B07"
+    },
+    "date": "2026-12-04",
+    "source": "Later photographic relighting; explicit owner rejection.",
+    "status": "rejected",
+    "category": "backlight",
+    "difference": {
+      "en": "Brighter face/neck and isolated rounded halo. The owner identified this as the wrong silhouette; it must not replace approved B02.",
+      "es": "Rostro/cuello más luminosos y halo redondeado aislado. Se indicó que era la silueta incorrecta; no debe sustituir el B02aprobado."
+    },
+    "src": "/art/runner-scroll/final-20261204/light-photographic-60-desktop.mp4",
+    "resolution": "1920×1080",
+    "fps": 60,
+    "poster": "/art/runner-scroll/final-20261204/backlight-photographic-60-desktop.png",
+    "sourceSHA256": "e06f8cf61307026d20c25e21557c0825cc502c25df234285f3b082ec53bd0a38"
+  },
+  {
+    "id": "matched-portrait-recording",
+    "title": {
+      "en": "Owner’s Matched Portrait reference recording",
+      "es": "Grabación de referencia Matched Portrait"
+    },
+    "date": "2026-12-03",
+    "source": "Owner-uploaded EVA Runner — Matched Portrait.mp4; composed recording.",
+    "status": "historical",
+    "category": "approach",
+    "difference": {
+      "en": "A15.37second reference recording with website text and the older scene composition, rather than clean source footage. Later browser reviews were retained as frame sequences, not films.",
+      "es": "Grabación de referencia de15,37segundos con texto de la web y la composición anterior, no fuente limpia. Las revisiones posteriores del navegador se conservaron como secuencias de imágenes."
+    },
+    "src": "/review/runner-versions/history/owner-matched-portrait-recording.mp4",
+    "resolution": "1280×720",
+    "fps": 30,
+    "sourceSHA256": "da007d4b506b09b0ced11697b2a32fdc5a590960d9dd51aa1a7657720bbf4f70"
+  },
+  {
+    "id": "missing-r3-backlight",
+    "title": {
+      "en": "Unrecoverable intermediate backlight",
+      "es": "Contraluz intermedio no recuperable"
+    },
+    "date": null,
+    "source": "B-R3-skin source identified in old records; actual binary assets unavailable.",
+    "status": "historical",
+    "category": "backlight",
+    "difference": {
+      "en": "The old record names this intermediate treatment, but its movies, hold and fallback bank could not be recovered. It is listed to make the archive boundary explicit, not recreated.",
+      "es": "Los registros nombran este tratamiento intermedio, pero no se recuperaron vídeos, imagen final ni banco de respaldo. Se incluye para aclarar el límite del archivo, sin recrearlo."
+    },
+    "src": null,
+    "reason": "Missing source bytes; old SHA records alone do not provide a playable scene."
+  }
+]

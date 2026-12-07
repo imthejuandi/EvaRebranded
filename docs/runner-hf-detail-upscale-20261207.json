@@ -1,5 +1,5 @@
 {
-  "status": "SUBMITTED_FULL_CLIP_AWAITING_RESULT",
+  "status": "COMPLETED_SOURCE_REVIEW_PENDING_NOT_PRODUCTION_ACCEPTED",
   "jobId": "22d10e3b-1980-4de1-961f-e24001542681",
   "model": "bytedance_video_upscale",
   "modelVersion": "pro",
@@ -14,7 +14,10 @@
   "inputMediaId": "7b33e9e1-8e38-4447-a862-597a9927edeb",
   "inputUrl": "https://d2ol7oe51mr4n9.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/7b33e9e1-8e38-4447-a862-597a9927edeb.mp4",
   "inputSHA256": "be58f273783f6bf9df96e2dcda0d578afb5ddb609228138ec3ef50b3ddb57095",
-  "inputRaster": [834, 1112],
+  "inputRaster": [
+    834,
+    1112
+  ],
   "inputFrames": 121,
   "inputSeconds": 5.041666666666667,
   "inputSource": "Full earlier ce771 clear full-body clip, native protected050 RGB frames with source-backed matte; not the FSRCNN4K export or a cropped test.",
@@ -22,5 +25,16 @@
   "acceptance": "Inspect every returned source frame/pair and actual maximum zoom at1080wide; source dimensions alone do not establish photographicHD. Preserve all25requirements including originalB02/camera/cadence/independentink/scrollrecovery.",
   "mainChanged": false,
   "productionAccepted": false,
-  "resubmissionPolicy": "Reuse this job ID and jobs_wait. Unknown transport outcome is not permission to submit again."
+  "resubmissionPolicy": "Reuse this job ID and jobs_wait. Unknown transport outcome is not permission to submit again.",
+  "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/hf_20261207_171805_22d10e3b-1980-4de1-961f-e24001542681.mp4",
+  "resultSHA256": "a932d077143ab09647c8ef64d3070cd27c1f09d2560e9f21220623935377df5b",
+  "resultRaster": [
+    2160,
+    2880
+  ],
+  "resultFrames": 121,
+  "resultFPS": 24,
+  "resultSeconds": 5.041666666666667,
+  "resolutionQualification": "Requested4K model preset; delivered2160x2880. Actualmaximum1080widezoomcontainsabout558x1197codedsourcepixels before enlargement. No nativeHD claim from preset or raster alone.",
+  "additionalPaidJobsSubmitted": 0
 }
