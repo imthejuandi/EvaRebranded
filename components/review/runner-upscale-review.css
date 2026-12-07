@@ -9,6 +9,8 @@
 .upscale-review-ink{opacity:0;background:linear-gradient(to right,transparent 41%,#090e0f 51.7%);transition:opacity 500ms ease}
 .upscale-review-stage:is([data-review-phase="question"],[data-review-phase="backlight"],[data-review-phase="evidence"]) .upscale-review-ink{opacity:1}
 .upscale-review-stage:is([data-review-phase="ready"],[data-review-phase="playing"],[data-review-phase="paused"],[data-review-phase="held"],[data-review-phase="error"]) :is(.upscale-review-ink,.upscale-review-evidence-ink){opacity:0;transition:none}
+.upscale-review-stage:is([data-review-phase="ready"],[data-review-phase="playing"],[data-review-phase="paused"],[data-review-phase="held"],[data-review-phase="error"]) .upscale-review-backlight{opacity:0;transition:none}
+.upscale-review-stage:is([data-review-phase="ready"],[data-review-phase="playing"],[data-review-phase="paused"],[data-review-phase="held"],[data-review-phase="error"]) .upscale-review-plane{opacity:1;transition:none}
 .upscale-review-stage:is([data-review-phase="backlight"],[data-review-phase="evidence"]) .upscale-review-backlight{opacity:1}
 .upscale-review-stage:is([data-review-phase="backlight"],[data-review-phase="evidence"]) .upscale-review-plane{opacity:0}
 .upscale-review-header{position:absolute;inset:0 0 auto;z-index:5;display:flex;align-items:center;gap:20px;padding:18px clamp(20px,4vw,48px);font-size:14px}
