@@ -12,3 +12,7 @@ Saved asset: `public/art/runner-scroll/original-fullbody-upscale-20261207/fullbo
 The paired `fullbody-4k-poster.jpg` and `fullbody-4k-manifest.json` record the source and output hashes, method and validation. Every frame decodes and retains the original timestamps/durations. The encoded file plays to completion in software Chromium. Fine-edge LK differences are recorded separately from uniform pose/framing preservation; do not claim identical interpolated edge pixels or physical Safari verification.
 
 QA: `/workspace/eva-runner-final/QA/runner-4k-asset-20261207/`. The current landing and public review are not redeployed for this asset-only request. The additional master is unreferenced by the player; a future Sites package must account for its256MiB archive limit rather than silently bundling this larger asset.
+
+## Playback and download repair
+
+The original handoff linked a workspace file path. The asset now has verified public HTTPS links, recorded in `fullbody-4k-access.json`. Use the hosted1080×1440 HighLevel4.0 preview for browser playback; download the ZIP for the unchanged2880×3840 master. Both have121frames at24fps. All three hosted file hashes match, the ZIP extracts the exact master, and the hosted preview plays to completion in software Chromium. Physical Safari remains untested. No video generation or landing change was made.
