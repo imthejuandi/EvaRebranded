@@ -1,43 +1,39 @@
-# Owner-uploaded Topaz runner: acceptance checklist
+# Owner-uploaded Topaz runner: final acceptance checklist
 
-The owner's uploaded Topaz video is the selected landing zoom source. Its original bytes are preserved as `public/art/runner-scroll/owner-topaz-20261207/master-topaz-original.mp4`, SHA256 `9c3e3d825d132f8bd135a423e5b9e1f383aaee0c0699885fcd4f2c23d60afd06`. No replacement generation, synthetic limb or additional paid upscale was used.
+The owner-selected 2160×2880 Topaz master is preserved unchanged: SHA256 `9c3e3d825d132f8bd135a423e5b9e1f383aaee0c0699885fcd4f2c23d60afd06`. No additional generation/upscale credits were used. See [the release record](runner-owner-topaz-20261207.json).
 
-This checklist supersedes earlier source-specific runner receipts, while preserving the accumulated 25 requirements. It records the current second review round of a maximum of three. The first round found an obsolete torso fade, a stale entry repaint and an abrupt B0 handoff; those were corrected in the current candidate. Final isolated desktop frame/cadence checks are still pending at this draft stage. Publication is a separate gate.
+All three permitted implementation review rounds were used. Round 1 found an obsolete torso fade, a stale entry repaint and abrupt backlight promotion. Round 2 corrected those, then live phone checks exposed a permanent low-resolution downgrade after a brief decoder callback gap. Round 3 gives only this Topaz source 400 ms of native grace; legacy callers keep 100 ms. Actual presented frames still own the camera, and explicit errors recover immediately. There are no remaining confirmed implementation defects within the completed checks.
 
-The owner source has 121 genuine frames at 24 fps and a 2160×2880 raster. The zoom uses source frames 15–117 at normal 1× speed. Its 300-frame/60 fps delivery repeats genuine source poses at a 3:2 cadence; it does not invent 60 new poses per second. Frame117 remains held after delivery frame 255.
+The matching startup bridge uses lower-resolution frames while the full body remains small. Native HD owns before 1.25×opening magnification and 15% lens travel, then stays through the close-up and held endpoint. Four ordinary EN/ES phone/desktop runs claimed native at frames 9/32/13/17 and never returned to the bank. An invented 24-frame QA threshold was corrected transparently; its original failure is archived. Native 24 fps poses repeat on 60 Hz delivery; no new motion poses were generated.
 
-`PASS` means the bounded checks stated here passed. `IDENTITY` means unchanged dependencies were rechecked by exact hash, rather than presenting their old motion audit as a new capture. `PENDING` is not a pass. Software Chromium viewport tests do not certify physical iPhone/Safari or Mac performance.
+Ten independent review roles covered source anatomy, registration, cadence, code/projection, actual frames, responsive design, controls, recovery, regression and overall acceptance. Source 121 frames/120 pairs, delivery 300 forward + 300 reverse frames,600 camera samples and 905 actual presented frames/903 pairs were checked. Browser captures ran at 37.48 fps phone/23.24 fps desktop. These bounded software Chromium checks do not certify physical iPhone/Safari performance or always-HD failed-decoder recovery.
 
-| # | Requirement | Current evidence |
-| --- | --- | --- |
-| 1 | Keep the same approved runner and photographic style; no rightward exit. | **PASS + IDENTITY.** The exact owner upload is the new A source. The rejected `bc2d1462` generation is excluded. Hero and original B02 assets remain unchanged. |
-| 2 | Skip and media recovery show the approved dark backlit runner. | **PASS.** EN/ES phone/desktop static, Skip and unavailable-media views decode original centred `review-b02/hold-native.png`. |
-| 3 | Retain photographic detail and natural face, shoulder and arm proportions. | **PASS within source/rendered scope.** All 121 source frames and 120 adjacent pairs were examined; the owner source is uniformly projected, with no generated arm or local anatomical warp. Native witnesses and actual Q/E views were inspected. Upscaling is not a claim of uncaptured optical detail. |
-| 4 | Keep the coherent lilac halo and attached hair edge. | **PASS + IDENTITY.** Original dark B02 first/hold/bank hashes match. Phone evidence and static views retain the broad lilac backlight; the source's moving ponytail strands are preserved. |
-| 5 | Match the near-black field without rectangles or double backgrounds. | **PASS within inspected scope.** The viewport uses RGB 9/14/15 with a deep-black floor, not a body mask. Actual phone/desktop endpoints and phone transition frames are coherent; the final desktop dense capture remains pending. |
-| 6 | Keep the moving runner visible; shade arrives only with the words. | **PASS.** Responsive profiles show actual source pixels and zero preword reading ink. Mobile Q shade now follows the text top minus 10px, removing the old torso cutoff. |
-| 7 | Retract biomarkers along the reverse entrance, at the same speed. | **IDENTITY + rendered return.** Signal clock/renderer and hero assets are unchanged. True reverse restores advancing native hero time and tracked signals. |
-| 8 | Remove headline, CTAs, navigation and labels before zoom begins. | **IDENTITY + phone frame review.** Existing outro sequencing is unchanged. Actual phone captures retain the intended order. |
-| 9 | Align the blurred and clear runner's position, scale and stride. | **PASS within registration/phone scope.** New source frame 15 maps to actual hero frame 35; alternate gates 143/238 and fallback predicates use the same authority. All entry preroll frames now repaint the visible viewport. Registration is bounded photographic alignment, not literal source-pixel identity. |
-| 10 | Keep normal 1× running speed without catch-up acceleration. | **Source/delivery PASS; isolated desktop browser check PENDING.** All 300 forward and 300 reverse samples map to the expected genuine owner frames. Concurrent desktop load produced an inconclusive wall-time ratio and is being repeated alone. |
-| 11 | Use one smooth straight zoom; no wiggle or settling movement. | **Code/phone PASS.** The existing 350 ms camera ramps remain. Fresh 600-sample projection checks confirm a straight anchor and exact entry/endpoint matrices; the camera clamps at frame 255. Isolated desktop dense review remains pending. |
-| 12 | Contract the blur trail without detached reflections, shoes or limbs. | **Source/bank/phone PASS.** All source frames and exact gate/release endpoints were checked. No hair trimming, reconstructed limb or optical-flow anatomy was introduced. Native early low-motion source pairs remain intact. |
-| 13 | Hold the actual last video pose without a picture flash. | **PASS.** Source 117 repeats through delivery 299. The healthy path retains the actual presented video/captured decoder frame; it does not promote an unrelated portrait. Phone consecutive captures show a stable hold. |
-| 14 | Keep Q and E at the same position and scale. | **PASS.** All 17 responsive profiles have identical Q/E projection and camera. Lighting changes with actual B frames 0–18 across all three lighting layers, without a new camera transform. |
-| 15 | Separate runner and copy; use bottom-aligned responsive mobile text. | **PASS within 17 profiles.** Twelve ordinary EN/ES sizes, four enlarged-font cases and one DPR3 case pass 213 assertions. Mobile copy keeps 14px bottom clearance. Long or enlarged evidence remains accessible through native internal scrolling. |
-| 16 | Keep desktop side copy and avoid mobile shading over the second view. | **PASS + IDENTITY.** Desktop copy begins at 51.7%; no extra evidence shade is added. The obsolete lower photo-edge gradient sits outside the Topaz viewport. |
-| 17 | Natural forward scrolling must pass the entire opening into the next section. | **Functional PASS; controls aggregate pending the separate cadence retry.** Trusted touch/wheel flows reach the real next chapter, including gestures beginning over evidence text. Failure/static routes also release ordinary scrolling. |
-| 18 | Loading or failed media cannot trap page input indefinitely. | **PASS.** Six actual CDN/network/metadata fault profiles pass 32 assertions: metadata-only or unavailable native media uses moving banks; unavailable native media plus all 12 banks reaches readable approved B02. All six exit by trusted scrolling. |
-| 19 | True reverse returns to the moving blurred hero. | **PASS.** Phone EN and desktop ES gesture tests observe native hero time and tracked signals advancing after reversal; no stale held plate remains. |
-| 20 | System top returns immediately; replay starts correctly. | **PASS.** Mid-zoom system-top tests return to hero within 140 ms without forcing reverse; subsequent replay reaches Q. |
-| 21 | Skip, Next, Back, keyboard, focus and modest touch drift remain usable. | **PASS within tested controls.** Actual normal controls and Skip focus work; four keyboard/Space calm-switch profiles pass. Full controls aggregate still awaits its isolated cadence repeat. |
-| 22 | Reduced-motion, calm, Skip and recovery preserve B02, meaning and citations. | **PASS.** The final accessibility review passes 18 cases and 106 assertions, including reduced/Skip, keyboard calm and fault paths. Longer static explanations remain ordinarily scrollable. |
-| 23 | Preserve EN/ES claims, clinical qualifications, LDL label and CTAs. | **IDENTITY + rendered checks.** All 389 protected files match. No clinical or marketing copy was edited; citations and approved free-interpretation-first CTAs remain. |
-| 24 | Preserve every accepted section below the runner. | **IDENTITY + through-page smoke.** All 389 protected files and 176 pre-existing runner assets match. Natural exit reaches real lower content; the existing kit/reveal/narrative checks pass. |
-| 25 | Publish the exact checked candidate to GitHub, Vercel main and public review with durable receipts. | **PENDING RELEASE.** Root owns the deployment/live verification and release/handoff records. A source commit alone does not establish publication. |
+| # | Requirement | Verdict | Evidence |
+| --- | --- | --- | --- |
+| 1 | Same runner; no rightward exit | PASS / IDENTITY | Exact owner upload and original hero retained; rejected generation excluded. |
+| 2 | Approved backlight after Skip or failure | PASS | EN/ES phone/desktop Skip, calm and recovery retain original centred dark B02. |
+| 3 | Natural anatomy and photographic detail | PASS within scope | 121 source frames/120pairs;905native browser frames. No local warp, synthetic arm or old fist patch. |
+| 4 | Rounded lilac backlight and attached hair | PASS / IDENTITY | Original B02 assets unchanged; actual backlight/halo inspected. |
+| 5 | Consistent near-black field | PASS | Canonical RGB9/14/15; all actual transition frames checked for rectangles and overlaps. |
+| 6 | No moving-body cutoff before words | PASS | 178 R3 preword captures have zero reading ink. Mobile shade follows actual words. |
+| 7 | Biomarkers retract at entrance speed | IDENTITY / PASS | Original signal renderer and clock unchanged; true return inspected. |
+| 8 | Hero furniture exits before zoom | IDENTITY / PASS | Original outro sequence unchanged; actual entry frames reviewed. |
+| 9 | Registered blur-to-clear stride and position | PASS | Measured entry registration plus actual consecutive startup frames; no new positional jump. |
+| 10 | Normal 1× running cadence | PASS | Native media/wall ratios approximately1.0; no catchup speed or wall-time debt added. |
+| 11 | One straight smooth camera | PASS | 600projection samples; original350 ms ramps and clamped endpoint unchanged. |
+| 12 | Coherent contracting trail and limbs | PASS | All source/bank mappings and 905 actual browser frames; no reconstructed anatomy. |
+| 13 | Actual-video endpoint; no unrelated still flash | PASS | All4ordinary profiles reach nativeheld299, video time>=4.9733s; zero later bank reversion. |
+| 14 | Same Q/E runner position and scale | PASS | Identical Q/E projection, actual video hold and approved B0–18 lighting handoff. |
+| 15 | Independent responsive runner and bottom copy | PASS within17 profiles | 213responsive assertions, enlarged text and1179×2532 DPR3 canvas;14 px mobile clearance. |
+| 16 | Desktop side copy without mobile shading | PASS / IDENTITY | Accepted 51.7% side-copy geometry; no added evidence shade. |
+| 17 | Natural scroll into the next section | PASS | Trusted touch/wheel flows exit the entire opening without teleport or input trap. |
+| 18 | Bounded loading and failure recovery | PASS | 106recovery/static/calm assertions plus31 player tests including persistent stall and immediate error. |
+| 19 | True reverse to the moving blurred hero | PASS | Fresh actual native reverse, advancing hero time and tracked signals; mirroredstartupgate allowed. |
+| 20 | Immediate system top and working replay | PASS | Mid-zoom top reset and subsequent replay pass; no forced reverse stop. |
+| 21 | Usable Next/Back/Skip/focus/keyboard | PASS | 72 R3 controls assertions; existing touch-drift, keyboard and focus recovery checks retained. |
+| 22 | Calm/reduced/Skip meaning and citations | PASS | 18 cases/106 assertions retain the same dark B02 and readable explanations. |
+| 23 | Preserve EN/ES facts and calls to action | IDENTITY / PASS | No copy change; all 389 protected files match. |
+| 24 | Preserve all accepted lower sections | IDENTITY / PASS | 389 protected files and176 old runner assets unchanged; narrative, kit and 500 ms reveal checks pass. |
+| 25 | Publish exact checked version on both hosts | PENDING FINAL RELEASE | Final GitHub/Sites/Vercel receipts and actual live-native checks belong in the release JSON. |
 
-The independent source/projection, anatomy, native-cadence, code, responsive, actual-frame, controls, recovery, regression and overall acceptance roles supply separate evidence. Their bounded passes are not a universal “100% perfect” hardware guarantee. The second round has not reached the three-round cap.
-
-Detailed current evidence is under `/workspace/eva-runner-final/QA/owner-topaz-runner-20261207/`, especially `judge-adjudication-round2.json`, `judge-adjudicator-protected-round2.json`, `judge-adjudicator-assets-round2.json`, `source-audit.json`, `registration.json` and `delivery-audit.json`. Browser summaries are `../owner-topaz-frame-review/ROUND2-REVIEW.json`, `../owner-topaz-integration-20261207/responsive/RESPONSIVE-R2.json`, `controls/round2/` and `accessibility/round2/ACCESSIBILITY-R2.json`. Remote media identities are retained in [the delivery receipt](owner-topaz-delivery-20261207.json).
-
-Customer-domain DNS, real account/upload/payment cutover and unrelated landing content remain outside this repair.
+The exact current runtime, source/media hashes, report identities and publication receipts are recorded in [the release JSON](runner-owner-topaz-20261207.json). The original master and all historical footage remain preserved. Customer-domain, DNS, real-account and payment migration remain on hold.

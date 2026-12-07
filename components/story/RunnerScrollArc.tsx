@@ -984,6 +984,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
       }, {
         reverseApproach:reverseA.current??undefined,
         backlight,
+        nativeStallGraceMs:topazActive?400:undefined,
         frameFallback:cameraFrames?(progress,reverse)=>{
           const cell=Math.round(progress*RUNNER_APPROACH_LAST_FRAME);
           // Registered release pixels belong to the renderer itself. Drawing

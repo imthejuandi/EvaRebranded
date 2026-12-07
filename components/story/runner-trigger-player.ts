@@ -30,8 +30,14 @@ const APERTURE_MS = 148 * 1000 / (60 * RUNNER_CAMERA_PLAYBACK_RATE);
 export function createRunnerTriggerPlayer(
   approach: HTMLVideoElement,
   onTick: (state: RunnerTriggerState) => void,
-  {reverseApproach, frameFallback, clockedEntry = false, onFramesUnavailable, backlight}: {reverseApproach?: HTMLVideoElement; frameFallback?: FrameFallback; clockedEntry?: boolean | (() => boolean); onFramesUnavailable?: () => void; backlight?: BacklightPlayback} = {},
+  {reverseApproach, frameFallback, clockedEntry = false, onFramesUnavailable, backlight, nativeStallGraceMs = 100}: {reverseApproach?: HTMLVideoElement; frameFallback?: FrameFallback; clockedEntry?: boolean | (() => boolean); onFramesUnavailable?: () => void; backlight?: BacklightPlayback; nativeStallGraceMs?: number} = {},
 ): {update(request: Request, visible: boolean, entry?: EntryClock): void; holdQuestion(): void; reset(): void; dispose(): void} {
+  // A high-resolution decoder can briefly miss a compositor callback while
+  // remaining healthy. Keep its actually presented frame on glass rather
+  // than permanently replacing it with the smaller recovery bank. Explicit
+  // media errors still recover immediately; real stalls remain bounded.
+  const nativeStallGrace = Number.isFinite(nativeStallGraceMs)
+    ? Math.max(100, Math.min(nativeStallGraceMs, STALLED_TRACK_MS)) : 100;
   const tracks: Array<readonly [Track, HTMLVideoElement]> = [['approach', approach]];
   if (reverseApproach) tracks.push(['approach-return', reverseApproach]);
   const clip = (track: Track) => track === 'approach' ? approach : reverseApproach!;
@@ -383,11 +389,11 @@ export function createRunnerTriggerPlayer(
         resume();
       }
       const awaitingFinal=frameClock&&nativeEnded&&!video.error&&video.readyState>=2
-        &&time>=(RUNNER_APPROACH_LAST_FRAME-1)/60-.002&&!complete&&stagnant<100;
+        &&time>=(RUNNER_APPROACH_LAST_FRAME-1)/60-.002&&!complete&&stagnant<nativeStallGrace;
       if ((frameClock&&complete)||((nativeEnded||video.ended)&&(!frameClock||complete))) finish(track);
       else if(awaitingFinal) schedule();
       else if (pendingFrames?.forced || nativeEnded || video.ended || video.error ||
-          (frameFallback && stagnant >= 100 && (typeof clockedEntry !== 'function' || clockedEntry()))) {
+          (frameFallback && stagnant >= nativeStallGrace && (typeof clockedEntry !== 'function' || clockedEntry()))) {
         useFrames(track, state.phase === 'approach' ? state.progress : pendingFrames?.from ?? state.progress,
           Boolean(pendingFrames?.forced || nativeEnded || video.ended || video.error));
         if (pendingFrames) {

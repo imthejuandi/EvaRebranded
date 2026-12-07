@@ -6,7 +6,7 @@ import {createRunnerTriggerPlayer, RUNNER_APPROACH_PLAYBACK_RATE, RUNNER_CAMERA_
 const duration = 148 * 1000 / (60 * RUNNER_CAMERA_PLAYBACK_RATE);
 const closeTo = (actual, expected) => assert.ok(Math.abs(actual - expected) < 1e-7, `${actual} should equal ${expected}`);
 
-function fixture({withReturn = false, frameFallback, clockedEntry, onFramesUnavailable} = {}) {
+function fixture({withReturn = false, frameFallback, clockedEntry, onFramesUnavailable, nativeStallGraceMs} = {}) {
   const originals = [globalThis.document, globalThis.requestAnimationFrame, globalThis.cancelAnimationFrame];
   const doc = Object.assign(new EventTarget(), {hidden: false});
   const pending = new Map();
@@ -40,7 +40,7 @@ function fixture({withReturn = false, frameFallback, clockedEntry, onFramesUnava
   const approach = new Video();
   const reverseApproach = withReturn ? new Video() : undefined;
   const states = [];
-  const player = createRunnerTriggerPlayer(approach, state => states.push(state), {reverseApproach, frameFallback, clockedEntry, onFramesUnavailable});
+  const player = createRunnerTriggerPlayer(approach, state => states.push(state), {reverseApproach, frameFallback, clockedEntry, onFramesUnavailable, nativeStallGraceMs});
   return {
     approach, reverseApproach, player, pending, states,
     state: () => states.at(-1),
@@ -497,6 +497,85 @@ test('native progress and a stall fallback stay at the presented pose when curre
     closeTo(draws.at(-1).progress, shown);
     f.frame();
     assert.ok(f.state().progress > shown && f.state().progress < shown + .005);
+  } finally {f.close();}
+});
+
+test('the HD grace keeps transient callback gaps on actual native frames through the endpoint', () => {
+  const draws = [];
+  const f = fixture({nativeStallGraceMs:400, frameFallback(progress) {draws.push(progress);return 'ready';}});
+  try {
+    f.player.update(1, true);f.frame();
+    f.approach.present(32 / 60);f.frame(0);
+    const held = f.state().progress;
+    // The media clock alone cannot move the displayed camera, even during
+    // a brief callback gap on a healthy high-resolution decoder.
+    f.approach.currentTime = 2;
+    for (let i = 0; i < 12; i++) f.frame(1000 / 60);
+    closeTo(f.state().progress, held);
+    assert.equal(f.state().sampled, undefined);
+    assert.equal(f.approach.paused, false);
+    assert.equal(draws.length, 0);
+    // Recovery advances only on the frame actually presented. It does not
+    // seek to the wall clock or increase playbackRate to catch up.
+    f.approach.present(33 / 60);f.frame(1000 / 60);
+    closeTo(f.state().progress, 33 / RUNNER_APPROACH_LAST_FRAME);
+    assert.equal(f.approach.currentTime, 33 / 60);
+    assert.equal(f.approach.playbackRate, 1);
+    for (let frame = 34; frame <= RUNNER_APPROACH_LAST_FRAME; frame++) {
+      f.approach.present(frame / 60);f.frame(1000 / 60);
+    }
+    assert.deepEqual(f.state(), {phase:'question', progress:1});
+    assert.equal(draws.length, 0, 'A transient gap cannot commit the healthy native shot to a lower-resolution bank.');
+  } finally {f.close();}
+});
+
+test('the HD grace still recovers a persistent native stall from the last presented pose', () => {
+  const draws = [];
+  const f = fixture({nativeStallGraceMs:400, frameFallback(progress) {draws.push(progress);return 'ready';}});
+  try {
+    f.player.update(1, true);f.frame();
+    f.approach.present(32 / 60);f.frame(0);
+    f.approach.currentTime = 3;
+    for (let i = 0; i < 7; i++) f.frame(50);
+    assert.equal(f.state().sampled, undefined);
+    f.frame(50);
+    assert.equal(f.state().sampled, true);
+    assert.equal(f.approach.paused, true);
+    closeTo(draws.at(-1), 32 / RUNNER_APPROACH_LAST_FRAME);
+    f.frame();
+    assert.ok(f.state().progress > 32 / RUNNER_APPROACH_LAST_FRAME);
+    assert.ok(f.state().progress < 34 / RUNNER_APPROACH_LAST_FRAME, 'Recovery does not spend stalled wall time.');
+  } finally {f.close();}
+});
+
+test('an explicit native error bypasses the HD grace immediately', () => {
+  const f = fixture({nativeStallGraceMs:400, frameFallback:()=>'ready'});
+  try {
+    f.player.update(1, true);f.frame();
+    f.approach.present(32 / 60);f.frame(0);
+    f.approach.error = new Error('Native decode failed');
+    f.approach.dispatchEvent(new Event('error'));
+    assert.equal(f.state().sampled, true);
+    closeTo(f.state().progress, 32 / RUNNER_APPROACH_LAST_FRAME);
+    assert.equal(f.approach.paused, true);
+  } finally {f.close();}
+});
+
+test('the HD final-frame grace keeps the actual native surface until its queued endpoint is presented', () => {
+  const draws = [];
+  const f = fixture({nativeStallGraceMs:400, frameFallback(progress) {draws.push(progress);return 'ready';}});
+  try {
+    f.player.update(1, true);f.frame();
+    f.approach.present((RUNNER_APPROACH_LAST_FRAME - 1) / 60);f.frame(0);
+    f.approach.ended = true;
+    f.approach.dispatchEvent(new Event('ended'));
+    for (let i = 0; i < 12; i++) f.frame(1000 / 60);
+    assert.equal(f.state().sampled, undefined);
+    assert.equal(f.state().phase, 'approach');
+    assert.equal(draws.length, 0);
+    f.approach.present(RUNNER_APPROACH_LAST_FRAME / 60);
+    assert.deepEqual(f.state(), {phase:'question', progress:1});
+    assert.equal(draws.length, 0);
   } finally {f.close();}
 });
 

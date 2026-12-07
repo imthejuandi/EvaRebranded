@@ -1,5 +1,11 @@
 # EVA landing refinement
 
+## Active owner-selected Topaz landing integration — 7 December 2026
+
+The owner supplied `ElevenLabs_video_topaz-video-upscale_2026-12-07T18_26_24.mp4` and explicitly instructed us to use it for the actual landing-page zoom. Its SHA256 is `9c3e3d825d132f8bd135a423e5b9e1f383aaee0c0699885fcd4f2c23d60afd06`; the unchanged original is `public/art/runner-scroll/owner-topaz-20261207/master-topaz-original.mp4`. This direction supersedes the historical source-selection and analysis-only instructions below. Use this owner-selected file, not any rejected generated take. No further generation/upscaling or credit spending is authorized or needed.
+
+Preserve all 25 accumulated requirements in `docs/runner-acceptance-checklist-20261204.md`, including complete unshaded moving support, the approved centred original dark B02, a straight registered camera and native 1× cadence, actual-video-frame hold, independent responsive reading ink, reverse/top/Skip/failure recovery, EN/ES and all lower content. The new canvas projects the full owner photograph uniformly; never trim its ponytail or paste the old A255 hand onto it. Original 24 fps footage is delivered on a 60 Hz timeline with genuine repeated frames, not invented motion. Read `docs/runner-owner-topaz-20261207.md` and its JSON release record for the current evidence and publication status. Historical PASS receipts below do not establish current rendering or physical Safari performance. Publish the exact checked candidate to the existing Vercel main and public review Site; customer-domain/account/payment cutover remains on hold.
+
 ## Rejected new runner generation — latest owner direction
 
 The owner explicitly rejected new master `bc2d1462-7b50-4aee-b0a4-06011e21a309`: “all your generations have sucked this one was the worst” and “dont use it”. **DO NOT USE this take, salvage it, integrate it, publish it, or select it again.** Work on it is stopped; no further paid generation follows from that rejected request. The unpublished new-review source was archived outside the product checkout; no new footage or route was published. Existing landing and comparison Site109 remain unchanged. Read `docs/runner-new-master-20261207.json`.
@@ -156,10 +162,3 @@ The established source helpers are `/workspace/eva-source-refresh.mjs` and `scri
 Commit and push the exact reviewed source, package its matching build output, save that version and deploy it through the native Sites tools. Refresh and preserve the Site's current audience. Reuse saved versions/deployments after uncertain outcomes; do not blindly duplicate publication. Poll only nonterminal deployments.
 
 Keep the **deployed UI commit** and any **later documentation-only commit** distinct. Record succeeded native receipts in `docs/SESSION_HANDOFF.json`. A newer Git HEAD or documentation commit alone does not prove the live UI changed.
-
-## Active owner-selected Topaz landing integration — 7 December 2026
-
-The owner supplied `ElevenLabs_video_topaz-video-upscale_2026-12-07T18_26_24.mp4` and explicitly instructed us to use it for the actual landing-page zoom. Its SHA256 is `9c3e3d825d132f8bd135a423e5b9e1f383aaee0c0699885fcd4f2c23d60afd06`; the unchanged original is `public/art/runner-scroll/owner-topaz-20261207/master-topaz-original.mp4`. This direction supersedes the historical source-selection and analysis-only instructions below. Use this owner-selected file, not any rejected generated take. No further generation/upscaling or credit spending is authorized or needed.
-
-Preserve all25 accumulated requirements in `docs/runner-acceptance-checklist-20261204.md`, including complete unshaded moving support, the approved centred original dark B02, a straight registered camera and native1× cadence, actual-video-frame hold, independent responsive reading ink, reverse/top/Skip/failure recovery, EN/ES and all lower content. The new canvas projects the full owner photograph uniformly; never trim its ponytail or paste the old A255 hand onto it. Original24fps footage is delivered on a60Hz timeline with genuine repeated frames, not invented motion. Read `docs/runner-owner-topaz-20261207.md` and its JSON release record for the current evidence and publication status. Historical PASS receipts below do not establish current rendering or physical Safari performance. Publish the exact checked candidate to the existing Vercel main and public review Site; customer-domain/account/payment cutover remains on hold.
-

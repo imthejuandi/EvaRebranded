@@ -1,5 +1,5 @@
 {
-  "status": "REVIEWED_ROUND2_AWAITING_PUBLICATION",
+  "status": "REVIEWED_ROUND3_AWAITING_FINAL_PUBLICATION",
   "date": "2026-12-07",
   "ownerInstruction": "Use owner-uploaded Topaz file for actual landing zoom and preserve all25 accumulated requirements. No new generation.",
   "source": {
@@ -23,16 +23,17 @@
     "inventedMotionFrames": false
   },
   "runtimeSHA256": {
-    "components/story/RunnerScrollArc.tsx": "84e76a2b1bfd6230b5cd1b5bf69d936b8e1662e02e049dbf56903483a2c5a4db",
+    "components/story/RunnerScrollArc.tsx": "1477eb1e1646ee3351f75ec80e5b98fc5e32919938e888dc6da3102386f38217",
     "components/story/runner-focus-frames.ts": "15e4c803b7023284e9a8f3e5dc88a883db3d048c88014c1dd10ffd95890fea26",
     "components/story/runner-topaz-renderer.ts": "d03fbe788ffca9ff62b44ef5cac26ae7238a8286140a87c474fb0980833fafd8",
-    "components/story/runner-topaz-source.json": "1df4ca585444853973a75386eed3741d5ff00bf1fe3ab9e2356d65c18b0eb8df"
+    "components/story/runner-topaz-source.json": "1df4ca585444853973a75386eed3741d5ff00bf1fe3ab9e2356d65c18b0eb8df",
+    "components/story/runner-trigger-player.ts": "29f7ab54c5ff50a88e844b8c0e2aec5646022f59e0685169021bbdd6a255de17"
   },
-  "runtimeFingerprint": "4e46f50c31896b608da0c8071a6aeca98baed8599a22e45cf2d8f2c375112a92",
+  "runtimeFingerprint": "23edfc08f8582250efed3516950ff70555fa3b36a3a52f05c686c94e982065a7",
   "generationCredits": 0,
   "generationJobs": [],
   "deliveryReceipt": "docs/owner-topaz-delivery-20261207.json",
-  "reviewRound": 2,
+  "reviewRound": 3,
   "maxRounds": 3,
   "round1Failures": [
     "Legacy bust fade shortened full-body runner before question copy",
@@ -57,7 +58,7 @@
     "Owner upload has native24fps gait;60Hz delivery repeats real poses rather than generating new ones."
   ],
   "customerDomainAccountPaymentDNSCutover": "ON_HOLD",
-  "roundLimitReached": false,
+  "roundLimitReached": true,
   "remainingImplementationFindings": [],
   "verification": {
     "tenIndependentRoles": [
@@ -77,13 +78,13 @@
     "forwardDeliveryFrames": 300,
     "reverseDeliveryFrames": 300,
     "cameraSamples": 600,
-    "normalActualViewportCasts": 695,
-    "normalActualAdjacentPairs": 693,
-    "mobileCastFPS": 23.55,
-    "desktopNativeCastFPS": 21.38,
+    "normalActualViewportCasts": 905,
+    "normalActualAdjacentPairs": 903,
+    "mobileCastFPS": 37.48,
+    "desktopNativeCastFPS": 23.24,
     "responsiveProfiles": 17,
     "responsiveAssertions": 213,
-    "controlsAssertions": 62,
+    "controlsAssertions": 72,
     "accessibilityAndRecoveryCases": 18,
     "accessibilityAndRecoveryAssertions": 106,
     "pageJavaScriptErrors": 0,
@@ -107,20 +108,20 @@
         "sha256": "2bdc614ff38796693e2d7c7e65ca9107b7103be20990db35e9f2f7b596e4f356"
       },
       "code": {
-        "path": "/workspace/eva-runner-final/QA/owner-topaz-runner-20261207/judge-code.json",
-        "sha256": "44a819346a2272ea6722390828615f803920a4bf2a2cc452dd18dde6de4c30c4"
+        "path": "/workspace/eva-runner-final/QA/owner-topaz-runner-20261207/judge-adjudication-round3-code.json",
+        "sha256": "805873b3cd38c5b6363424d55a7a896c2a6763586de217021e68f021139c5f65"
       },
       "actualFrames": {
-        "path": "/workspace/eva-runner-final/QA/owner-topaz-frame-review/ROUND2-REVIEW.json",
-        "sha256": "5c0cbfd7f825e9d3e6fd76c73349cb00e0ed39955ce8bdc2e602a7214995b3da"
+        "path": "/workspace/eva-runner-final/QA/owner-topaz-frame-review/ROUND3-REVIEW.json",
+        "sha256": "bbada2ff27369eefb9a48e25f0f3ef78ca6f3b694042de2b5419df24d47a622f"
       },
       "responsive": {
         "path": "/workspace/eva-runner-final/QA/owner-topaz-integration-20261207/responsive/RESPONSIVE-R2.json",
         "sha256": "7332c394660c3cc4ad2ca4b94b4d242f194d0d37c93cad3cba0dc4536097b05b"
       },
       "controls": {
-        "path": "/workspace/eva-runner-final/QA/owner-topaz-runner-20261207/controls/round2/FINAL-CONTROLS.json",
-        "sha256": "c2bd7b6f562923fda05956f223ea7242fd1d5971a3b117bb9755ba45f9d58c06"
+        "path": "/workspace/eva-runner-final/QA/owner-topaz-runner-20261207/controls/round3/FINAL-CONTROLS.json",
+        "sha256": "cb0b429974ec15eab812c1d6f2adbd9275bd7e4d2ae492325f876d9a96916818"
       },
       "recovery": {
         "path": "/workspace/eva-runner-final/QA/owner-topaz-runner-20261207/accessibility/round2/ACCESSIBILITY-R2.json",
@@ -136,8 +137,8 @@
       }
     },
     "overallAdjudication": {
-      "status": "PASS_BOUNDED_24_CONTENT_AND_INTERACTION_REQUIREMENTS__RELEASE_PENDING",
-      "reportSHA256": "0f8d8b21c34c8296f5efbe005c972a53cf2088856edad53f1062caa7358e4805",
+      "status": "ROUND3_PASS_BOUNDED_24_CONTENT_AND_INTERACTION_REQUIREMENTS__PUBLICATION_PENDING",
+      "reportSHA256": "3376d436892c7d81bea17d50fe925a48aa429afebea154d51675f589b26d10e3",
       "rows": [
         {
           "id": 1,
@@ -165,13 +166,16 @@
         {
           "id": 3,
           "requirement": "Photographic detail and natural anatomy",
-          "status": "PASS_OWNER_SOURCE_AND_RENDERED_ENDPOINT",
+          "status": "PASS_BOUNDED_CURRENT_R3",
           "evidence": [
             "source-audit.json",
             "judge-adjudicator-assets-round2.json",
-            "../owner-topaz-frame-review/ROUND2-REVIEW.json"
+            "../owner-topaz-frame-review/ROUND2-REVIEW.json",
+            "../owner-topaz-frame-review/ROUND3-REVIEW.json",
+            "controls/round3/FINAL-CONTROLS.json",
+            "judge-adjudication-round3-code.json"
           ],
-          "assessment": "Owner2160x2880 body/hair geometry is retained without generated anatomy, local warp or old fist overlay. All121 source frames and native witnesses plus695 normal viewport casts support current anatomy/detail. CPU/media-failure fallback can be lower-resolution; universal always-HD on every decoder is not claimed."
+          "assessment": "Owner2160x2880 source and anatomy are unchanged. Normal R3 native footage owns all meaningful closeup travel and actualvideoheld299. The matched417x556 photographic startup bridge is explicitly lower-resolution, used before appreciable enlargement; independent actualentry scale/pixel review finds no visible handoff jump. Native-first timing is disclosed; universal always-HD fault modes are not claimed."
         },
         {
           "id": 4,
@@ -231,37 +235,47 @@
         {
           "id": 9,
           "requirement": "Registered blurred/clear position, scale and stride",
-          "status": "PASS_BOUNDED_REGISTRATION_AND_RENDERED",
+          "status": "PASS_BOUNDED_CURRENT_R3",
           "evidence": [
             "registration.json",
             "../owner-topaz-integration-20261207/RENDERER-CHECK.json",
             "controls/round2/FINAL-CONTROLS.json",
-            "../owner-topaz-frame-review/ROUND2-REVIEW.json"
+            "../owner-topaz-frame-review/ROUND2-REVIEW.json",
+            "../owner-topaz-frame-review/ROUND3-REVIEW.json",
+            "controls/round3/FINAL-CONTROLS.json",
+            "judge-adjudication-round3-code.json",
+            "judge-r3-startup-criterion.json"
           ],
-          "assessment": "Uniform measured entry maps owner15 to actual hero35, with143/238 alternate gate authority. R2 actual preroll offsets advance0..9 at fixedcamera0, release continuously, and no stale viewport pose jump remains. Photographic source alignment is bounded, not literal pixel identity."
+          "assessment": "Same measured source15/hero35 entry and143/238 alternatives; no gait/position/source change. Actual905 viewport casts retain registeredstartup, corrected gate repaint and smooth uniform travel. Startup bank precedes HD before1.25x opening scale and.15 lens travel; continuousnative owns the rest of thezoom."
         },
         {
           "id": 10,
           "requirement": "Native1x cadence; no catch-up acceleration",
-          "status": "PASS_BOUNDED_SOURCE_DELIVERY_AND_NATIVE_BROWSER",
+          "status": "PASS_BOUNDED_CURRENT_R3",
           "evidence": [
             "delivery-audit.json",
             "controls/round2/NORMAL-RAW.json",
             "controls/round2/FINAL-CONTROLS.json",
-            "../owner-topaz-frame-review/ROUND2-REVIEW.json"
+            "../owner-topaz-frame-review/ROUND2-REVIEW.json",
+            "../owner-topaz-frame-review/ROUND3-REVIEW.json",
+            "controls/round3/FINAL-CONTROLS.json",
+            "judge-adjudication-round3-code.json"
           ],
-          "assessment": "All600 delivered samples preserve genuine24fps poses at1x. Controlled native ES desktop observes media/wall ratio1.000186, playbackRate1,43 native samples and full2160x2880 decoder. Earlier concurrent .7574 observation is retained as an inconclusive load-contended run; thresholds and product code were not changed."
+          "assessment": "Source24fps genuine poses retain1x motion in60fps delivery; no rate multiplier or catch-up retiming. R3dense native phone/desktop media-to-wall ratios.999975/1.00000003; all normal controls reach native299 and actualdecoderQtime4.9733/5/5/5 with no laterbank reversion. Topaz400ms callbackgrace removes the observed permanent downgrade; default100ms and true-failure bounds remain."
         },
         {
           "id": 11,
           "requirement": "Smooth straight camera with no extra settling",
-          "status": "PASS_BOUNDED_CODE_AND_NATIVE_RENDERED",
+          "status": "PASS_BOUNDED_CURRENT_R3",
           "evidence": [
             "judge-code.json",
             "../owner-topaz-integration-20261207/RENDERER-CHECK.json",
-            "../owner-topaz-frame-review/ROUND2-REVIEW.json"
+            "../owner-topaz-frame-review/ROUND2-REVIEW.json",
+            "../owner-topaz-frame-review/ROUND3-REVIEW.json",
+            "controls/round3/FINAL-CONTROLS.json",
+            "judge-adjudication-round3-code.json"
           ],
-          "assessment": "Fresh600-sample maths and native phone/desktop all-pair visual review support straight uniform camera travel with the existing350ms ramps and no post255 settling. No local anatomy transform is used."
+          "assessment": "Camera/renderer/source math unchanged by R3.600-sample exactentry/endpoint/straightanchor evidence rebinds through identical renderer/camera hashes;905 normal viewport casts/903 pairs support retained smoothcamera and no postfreeze adjustment."
         },
         {
           "id": 12,
@@ -278,25 +292,31 @@
         {
           "id": 13,
           "requirement": "Actual endpoint held without freeze-to-still jump",
-          "status": "PASS_BOUNDED_DELIVERY_AND_NATIVE_RENDERED",
+          "status": "PASS_BOUNDED_CURRENT_R3",
           "evidence": [
             "delivery-audit.json",
             "controls/round2/FINAL-CONTROLS.json",
-            "../owner-topaz-frame-review/ROUND2-REVIEW.json"
+            "../owner-topaz-frame-review/ROUND2-REVIEW.json",
+            "../owner-topaz-frame-review/ROUND3-REVIEW.json",
+            "controls/round3/FINAL-CONTROLS.json",
+            "judge-adjudication-round3-code.json"
           ],
-          "assessment": "Owner117 is held throughout delivery255..299. Native primary captures retain actual video at Q/E/reverseQ/replayE, with one exact endpoint projection and no unrelated portrait promotion."
+          "assessment": "Native actualmovie owns heldQ/E/reverseQ/replayE in both densecaptureprofiles; all4normal EN/ESphone/desktop nativeQtime>=4.95 and endpointSurface/video. Genuine owner117 actualendpoint is retained, no PNG promotion."
         },
         {
           "id": 14,
           "requirement": "Q/E identical runner position and scale",
-          "status": "PASS_BOUNDED_RENDERED_AND_CODE",
+          "status": "PASS_BOUNDED_CURRENT_R3",
           "evidence": [
             "../owner-topaz-frame-review/round2-all-frame-metrics.json",
             "../owner-topaz-integration-20261207/responsive/RESPONSIVE-R2.json",
             "controls/round2/FINAL-CONTROLS.json",
-            "../owner-topaz-frame-review/ROUND2-REVIEW.json"
+            "../owner-topaz-frame-review/ROUND2-REVIEW.json",
+            "../owner-topaz-frame-review/ROUND3-REVIEW.json",
+            "controls/round3/FINAL-CONTROLS.json",
+            "judge-adjudication-round3-code.json"
           ],
-          "assessment": "Q and E have the identical viewport projection and camera on all17 responsive profiles. B lighting blends actual frames0..18 across all three old layers; it does not change the camera."
+          "assessment": "One unchanged exact Q/E projection per nativecaptureprofile, sourceheld299; original darkB02 and actual0..18mix retained. R2responsive17profiles/213assertions rebind via identical renderer, readlayout and photographicassets; R3dense normal confirms no camera/lighting regression."
         },
         {
           "id": 15,
@@ -322,56 +342,69 @@
         {
           "id": 17,
           "requirement": "Natural scrolling passes entire opening to next chapter",
-          "status": "PASS_BOUNDED_TRUSTED_GESTURES",
+          "status": "PASS_BOUNDED_CURRENT_R3",
           "evidence": [
             "controls/round2/NORMAL-RAW.json",
             "accessibility/round2/FAULTS.json",
             "controls/round2/FINAL-CONTROLS.json",
-            "../owner-topaz-frame-review/ROUND2-REVIEW.json"
+            "../owner-topaz-frame-review/ROUND2-REVIEW.json",
+            "../owner-topaz-frame-review/ROUND3-REVIEW.json",
+            "controls/round3/FINAL-CONTROLS.json",
+            "judge-adjudication-round3-code.json"
           ],
-          "assessment": "Four final EN/ES phone/desktop normal profiles pass56 controls assertions; six supplemental reverse/top/replay assertions pass. Actual trusted touch/wheel gestures pass the complete opening into the real next chapter; no synthetic motion clock assignment."
+          "assessment": "R3 final72controls assertions pass across4normal and2supplemental profiles, with actualtouch/wheel/click/systemtop/replay and fullnative ownership through299. Tiny mirrored reverse registration bank atA<=8 is intentional low-magnification gate beforemovinghero, not permanentnative downgrade; originalfailednumericdiagnostic retained transparently."
         },
         {
           "id": 18,
           "requirement": "Bounded loading/failure escapes release input",
-          "status": "PASS_RENDERED",
+          "status": "PASS_BOUNDED_R2_RECOVERY_REBOUND_WITH_R3_STALL_TESTS",
           "evidence": [
             "accessibility/round2/FAULTS.json",
-            "accessibility/round2/ACCESSIBILITY-R2.json"
+            "accessibility/round2/ACCESSIBILITY-R2.json",
+            "judge-adjudication-round3-code.json"
           ],
-          "assessment": "Six final fault profiles pass32 assertions: metadata-readyState1 with null media error recovers to moving banks; unavailable native movies recover to moving banks; all A media/banks unavailable recover to approved static B02. Actual CDN network and fetch faults were injected. Trusted scrolling exits the full opening."
+          "assessment": "Reduced/static/Skip and unavailable/metadata-only entry flows do not enter the changed native-stagnation branch. R2final18case/106assertion evidence remains bound by unchanged component/entry paths. R3 separately tests persistent400ms native stall from lastpresented pose with no wall debt and immediate expliciterror recovery. Existing3.6s bank timeout and6.5s retry escape unchanged."
         },
         {
           "id": 19,
           "requirement": "True reverse restores actually moving blurred hero",
-          "status": "PASS_RENDERED",
+          "status": "PASS_BOUNDED_CURRENT_R3",
           "evidence": [
             "controls/round2/MOVING-RETURN.json",
-            "controls/round2/FINAL-CONTROLS.json"
+            "controls/round2/FINAL-CONTROLS.json",
+            "../owner-topaz-frame-review/ROUND3-REVIEW.json",
+            "controls/round3/FINAL-CONTROLS.json",
+            "judge-adjudication-round3-code.json"
           ],
-          "assessment": "2profiles actualtouch/wheel reverse; nativehero time and tracked signal advance, unpaused1x. No staleheldplate."
+          "assessment": "R3 final72controls assertions pass across4normal and2supplemental profiles, with actualtouch/wheel/click/systemtop/replay and fullnative ownership through299. Tiny mirrored reverse registration bank atA<=8 is intentional low-magnification gate beforemovinghero, not permanentnative downgrade; originalfailednumericdiagnostic retained transparently."
         },
         {
           "id": 20,
           "requirement": "Systemtop immediate, replay correctly registered",
-          "status": "PASS_RENDERED",
+          "status": "PASS_BOUNDED_CURRENT_R3",
           "evidence": [
             "controls/round2/MOVING-RETURN.json",
-            "controls/round2/FINAL-CONTROLS.json"
+            "controls/round2/FINAL-CONTROLS.json",
+            "../owner-topaz-frame-review/ROUND3-REVIEW.json",
+            "controls/round3/FINAL-CONTROLS.json",
+            "judge-adjudication-round3-code.json"
           ],
-          "assessment": "Systemtop duringAframe>30 returnshero\u2264140ms withoutreverse; replayreturnsQ."
+          "assessment": "R3 final72controls assertions pass across4normal and2supplemental profiles, with actualtouch/wheel/click/systemtop/replay and fullnative ownership through299. Tiny mirrored reverse registration bank atA<=8 is intentional low-magnification gate beforemovinghero, not permanentnative downgrade; originalfailednumericdiagnostic retained transparently."
         },
         {
           "id": 21,
           "requirement": "Actual Skip/Next/Back/focus/keyboard/drift",
-          "status": "PASS_BOUNDED_TRUSTED_CONTROLS",
+          "status": "PASS_BOUNDED_CURRENT_R3",
           "evidence": [
             "accessibility/round2/report.json",
             "controls/round2/NORMAL-RAW.json",
             "accessibility/round2/ACCESSIBILITY-R2.json",
-            "controls/round2/FINAL-CONTROLS.json"
+            "controls/round2/FINAL-CONTROLS.json",
+            "../owner-topaz-frame-review/ROUND3-REVIEW.json",
+            "controls/round3/FINAL-CONTROLS.json",
+            "judge-adjudication-round3-code.json"
           ],
-          "assessment": "Final controls62/62 and accessibility106/106 assertions pass. Actual normal Next/Back/Skip focus, reverse/top/replay and keyboard Space calm controls remain usable. Physical finger/safe-area behavior is not certified."
+          "assessment": "R3 final72controls assertions pass across4normal and2supplemental profiles, with actualtouch/wheel/click/systemtop/replay and fullnative ownership through299. Tiny mirrored reverse registration bank atA<=8 is intentional low-magnification gate beforemovinghero, not permanentnative downgrade; originalfailednumericdiagnostic retained transparently."
         },
         {
           "id": 22,
@@ -412,6 +445,44 @@
           "assessment": "Root must bind actualtestedruntimehashes toGitHubcommit, succeededVercel+Sitesreceipts, exactEN/ESlivechecks and durablehandoff. Do not markfromGitHEADalone."
         }
       ]
+    },
+    "round2PrepublicationStatus": "Passed bounded local checks but subsequent livephone native-coverage failure superseded its final HD acceptance.",
+    "round3PlayerTests": 31,
+    "round3NativeViewportCasts": 905,
+    "round3NativeViewportAdjacentPairs": 903,
+    "round3NativeContinuation": "Matched initialfull-body bridge, then uninterruptednative through299: ordinaryEN/ESphone/desktopclaims9/32/13/17; actualheldvideo>=4.9733s, zero laterlow-resolutionreversion.",
+    "round3ControlsAssertions": 72,
+    "nativeCoverageCriterion": {
+      "ownerRequirement": "A registered early blur-to-clear bridge, then full-resolution zoom and actual native hold without permanent fallback.",
+      "correctedGate": "Native owns by<=1.25xopeningmagnification and<=.15lens travel; allremainingcloseup throughheld299staysnative; reverse mirroredgate<=8isintentional.",
+      "supersededDiagnostic": "A newlyinventedfirstclaim<=24frames test was superseded; its rawfailure is preserved. It was not an owner requirement.",
+      "ordinaryFirstNativeFrames": [
+        9,
+        32,
+        13,
+        17
+      ],
+      "ordinaryNativeQTimes": [
+        4.9733,
+        5,
+        5,
+        5
+      ],
+      "lateLowResolutionSamples": 0,
+      "limit": "Startup417x556matchedframebank islowerresolution; healthy nativefullzoom and all-source/encoded-frame audits are separate from failed-decoder recovery."
     }
-  }
+  },
+  "liveRound2Finding": "Both live phone profiles abandoned native after camera32 due unchanged100ms stall policy. R2 functionalpass is not normal-HD acceptance.",
+  "round3Changes": [
+    "Only Topaz uses400ms native transient-stall grace; legacy100ms staysdefault",
+    "Actual presentation owns camera and hold; true error/failure escape remains bounded"
+  ],
+  "provisionalRound2Publication": {
+    "uiCommit": "9c290dc61fe58460d1ecade3c147513a724140c4",
+    "siteVersion": 110,
+    "siteDeployment": "appgdep_6b170ba001808191a37fa84a0e4a3738",
+    "vercelDeployment": "dpl_7qkcdF4DVtDdRFPzaDfG7HRYozFE",
+    "liveNativeQuality": "FAILED_PHONE_BOTH_HOSTS__NOT_FINAL_RELEASE"
+  },
+  "lastReviewFeedback": "The100ms native callback-gap policy could permanently downgrade a healthy mobile source. Topaz-only400ms grace resolves this; alltested normalprofiles retain native through299 and actualheldendpoint."
 }
