@@ -1,0 +1,4682 @@
+{
+  "source": "/workspace/eva-runner-final/QA/original-fullbody-upscale-20261207/source-recovery/ce771-motion-transfer.mp4",
+  "sourceSHA256": "a00c478ebd16bfaf67878f8859ee9604af32c0ea2bfbbc7af0c68e3c19c16f28",
+  "sourceSize": [
+    834,
+    1112
+  ],
+  "sourceFPS": 24,
+  "frames": 121,
+  "duration": "121/24",
+  "method": "Every original donor frame is passed through OpenCV4.11 ESPCNx4 in BGR; output is blended globally75% with25% bicubicx4, then uniformly resampled byLanczos to3x native dimensions. No facial restoration, local warp, new anatomy, crop, matte, floor cleanup, frame interpolation, loop, camera animation or retiming.",
+  "modelSHA256": "e403f06309229cf36009cd8fb0da032ba7643fae9f15cf94fe562e8edf8fef47",
+  "modelBlend": 0.75,
+  "master": "/workspace/eva-runner-final/QA/original-fullbody-upscale-20261207/upscale-film/ce771-faithful-espcn-3x-master.mp4",
+  "review": "/workspace/eva-runner-final/QA/original-fullbody-upscale-20261207/upscale-film/ce771-faithful-espcn-1080-review.mp4",
+  "maxBodyBBoxDeltaNativePx": 11,
+  "minBodyMarginsNative": [
+    0,
+    91,
+    136,
+    0
+  ],
+  "maximumActorRoundtripMAE": 0.734035168641709,
+  "elapsedSeconds": 157.6612383959873,
+  "nativeSourceUnchanged": true,
+  "outputs": [
+    {
+      "path": "/workspace/eva-runner-final/QA/original-fullbody-upscale-20261207/upscale-film/ce771-faithful-espcn-3x-master.mp4",
+      "sha256": "8154be2a106f4a11cf24f0ccc785c39153580eafba39effcb011c7d1f9f06aaf",
+      "bytes": 10459010,
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "profile": "High",
+            "width": 2502,
+            "height": 3336,
+            "pix_fmt": "yuv420p",
+            "level": 52,
+            "color_range": "tv",
+            "color_space": "bt709",
+            "r_frame_rate": "24/1",
+            "nb_frames": "121"
+          }
+        ],
+        "format": {
+          "duration": "5.041667"
+        }
+      }
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/original-fullbody-upscale-20261207/upscale-film/ce771-faithful-espcn-1080-review.mp4",
+      "sha256": "6ee6891767c97697dc32d77d8a6c6c8cfe5fc02a48b67ce57eb673641b6f5f11",
+      "bytes": 3563225,
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "profile": "High",
+            "width": 1080,
+            "height": 1440,
+            "pix_fmt": "yuv420p",
+            "level": 52,
+            "color_range": "tv",
+            "color_space": "bt709",
+            "r_frame_rate": "24/1",
+            "nb_frames": "121"
+          }
+        ],
+        "format": {
+          "duration": "5.041667"
+        }
+      }
+    }
+  ],
+  "rows": [
+    {
+      "outputFrame": 0,
+      "sourceFrame": 0,
+      "PTS": "0/24",
+      "sourceNativeBGRSHA256": "021c51707436f279c558b7ef937502068d81c2685d17ffe12c87dfd02c7a055b",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        106,
+        105,
+        698,
+        990
+      ],
+      "roundtripBodyBBox": [
+        106,
+        105,
+        698,
+        990
+      ],
+      "bodyBBoxMaxDeltaNativePx": 0,
+      "bodyMarginsNative": [
+        106,
+        105,
+        136,
+        122
+      ],
+      "roundtripMAE": 0.5433667454525588,
+      "actorRoundtripMAE": 0.6758456676755367,
+      "inferenceSeconds": 2.5680073670082493
+    },
+    {
+      "outputFrame": 1,
+      "sourceFrame": 1,
+      "PTS": "1/24",
+      "sourceNativeBGRSHA256": "e8d61deea6964e5d5cccb69b053af1324b567e3295d4e535b4f8484b0d75da32",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        110,
+        109,
+        682,
+        1004
+      ],
+      "roundtripBodyBBox": [
+        110,
+        109,
+        682,
+        1004
+      ],
+      "bodyBBoxMaxDeltaNativePx": 0,
+      "bodyMarginsNative": [
+        110,
+        109,
+        152,
+        108
+      ],
+      "roundtripMAE": 0.5175108114946891,
+      "actorRoundtripMAE": 0.6361002698976719,
+      "inferenceSeconds": 2.2675848840008257,
+      "originalAdjacentMeanRGB": 5.158706128622282
+    },
+    {
+      "outputFrame": 2,
+      "sourceFrame": 2,
+      "PTS": "2/24",
+      "sourceNativeBGRSHA256": "e702bd8ae7456a04fea18e33a2e6a8a92c9c8ddc4c74591691a32f0512583fc5",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        119,
+        114,
+        657,
+        1020
+      ],
+      "roundtripBodyBBox": [
+        119,
+        114,
+        657,
+        1020
+      ],
+      "bodyBBoxMaxDeltaNativePx": 0,
+      "bodyMarginsNative": [
+        119,
+        114,
+        177,
+        92
+      ],
+      "roundtripMAE": 0.5187774241038824,
+      "actorRoundtripMAE": 0.6334676123378941,
+      "inferenceSeconds": 1.1949974540038966,
+      "originalAdjacentMeanRGB": 5.484503045045978
+    },
+    {
+      "outputFrame": 3,
+      "sourceFrame": 3,
+      "PTS": "3/24",
+      "sourceNativeBGRSHA256": "e652a377ee0d8ed30a1c0a173017772aa92832d90aee50fe0b4d9e5faff606ed",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        131,
+        121,
+        651,
+        1026
+      ],
+      "roundtripBodyBBox": [
+        131,
+        121,
+        651,
+        1024
+      ],
+      "bodyBBoxMaxDeltaNativePx": 2,
+      "bodyMarginsNative": [
+        131,
+        121,
+        183,
+        86
+      ],
+      "roundtripMAE": 0.5066637337611924,
+      "actorRoundtripMAE": 0.6177938649671586,
+      "inferenceSeconds": 0.9585462440008996,
+      "originalAdjacentMeanRGB": 5.779634206304022
+    },
+    {
+      "outputFrame": 4,
+      "sourceFrame": 4,
+      "PTS": "4/24",
+      "sourceNativeBGRSHA256": "e1cf4688f0ac510c6c4c7afb1bfb99ac23d816b86fcf2acfffeec929793cb1bf",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        151,
+        130,
+        644,
+        1025
+      ],
+      "roundtripBodyBBox": [
+        151,
+        130,
+        644,
+        1026
+      ],
+      "bodyBBoxMaxDeltaNativePx": 1,
+      "bodyMarginsNative": [
+        151,
+        130,
+        190,
+        87
+      ],
+      "roundtripMAE": 0.517236929880556,
+      "actorRoundtripMAE": 0.6280032242928812,
+      "inferenceSeconds": 0.9317084710055497,
+      "originalAdjacentMeanRGB": 5.932584867357912
+    },
+    {
+      "outputFrame": 5,
+      "sourceFrame": 5,
+      "PTS": "5/24",
+      "sourceNativeBGRSHA256": "d257071bbfb5b4731f6f3386e7282eb98e99620778d4c1c705c0e644067c32d2",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        175,
+        140,
+        633,
+        1021
+      ],
+      "roundtripBodyBBox": [
+        175,
+        140,
+        633,
+        1021
+      ],
+      "bodyBBoxMaxDeltaNativePx": 0,
+      "bodyMarginsNative": [
+        175,
+        140,
+        201,
+        91
+      ],
+      "roundtripMAE": 0.5163031445347319,
+      "actorRoundtripMAE": 0.6095888976829692,
+      "inferenceSeconds": 0.9893619629874593,
+      "originalAdjacentMeanRGB": 6.672442980867105
+    },
+    {
+      "outputFrame": 6,
+      "sourceFrame": 6,
+      "PTS": "6/24",
+      "sourceNativeBGRSHA256": "66e1c2455f7ed9e1f8836810ab0ae7a2b26265fcfb1cca2160eda0f71c926118",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        200,
+        148,
+        620,
+        1021
+      ],
+      "roundtripBodyBBox": [
+        200,
+        148,
+        620,
+        1021
+      ],
+      "bodyBBoxMaxDeltaNativePx": 0,
+      "bodyMarginsNative": [
+        200,
+        148,
+        214,
+        91
+      ],
+      "roundtripMAE": 0.498416374813818,
+      "actorRoundtripMAE": 0.6260941667049529,
+      "inferenceSeconds": 0.9447502729890402,
+      "originalAdjacentMeanRGB": 6.347567629349758
+    },
+    {
+      "outputFrame": 7,
+      "sourceFrame": 7,
+      "PTS": "7/24",
+      "sourceNativeBGRSHA256": "b3ebaf7ce3778568f62d492b85c6de638dc63e9959a997693921cf3aeed4ff97",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        0,
+        152,
+        601,
+        1112
+      ],
+      "roundtripBodyBBox": [
+        0,
+        152,
+        601,
+        1112
+      ],
+      "bodyBBoxMaxDeltaNativePx": 0,
+      "bodyMarginsNative": [
+        0,
+        152,
+        233,
+        0
+      ],
+      "roundtripMAE": 0.49485807037822976,
+      "actorRoundtripMAE": 0.6290808016429431,
+      "inferenceSeconds": 0.9263579459948232,
+      "originalAdjacentMeanRGB": 5.4988473250176835
+    },
+    {
+      "outputFrame": 8,
+      "sourceFrame": 8,
+      "PTS": "8/24",
+      "sourceNativeBGRSHA256": "56f05b884e5a9221785ab76119f58d417dbf7d7c451db07154e194329b7bb83d",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        0,
+        155,
+        581,
+        1112
+      ],
+      "roundtripBodyBBox": [
+        0,
+        155,
+        581,
+        1112
+      ],
+      "bodyBBoxMaxDeltaNativePx": 0,
+      "bodyMarginsNative": [
+        0,
+        155,
+        253,
+        0
+      ],
+      "roundtripMAE": 0.5095765114527083,
+      "actorRoundtripMAE": 0.6563734575025887,
+      "inferenceSeconds": 1.4668903989950195,
+      "originalAdjacentMeanRGB": 5.405100380127553
+    },
+    {
+      "outputFrame": 9,
+      "sourceFrame": 9,
+      "PTS": "9/24",
+      "sourceNativeBGRSHA256": "890ff3f6c384b67f332a086ce47fb59486f6cc25b5f9dece6dddb16c55309dde",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        264,
+        153,
+        583,
+        1020
+      ],
+      "roundtripBodyBBox": [
+        264,
+        153,
+        583,
+        1020
+      ],
+      "bodyBBoxMaxDeltaNativePx": 0,
+      "bodyMarginsNative": [
+        264,
+        153,
+        251,
+        92
+      ],
+      "roundtripMAE": 0.49009713092835083,
+      "actorRoundtripMAE": 0.6359963069338809,
+      "inferenceSeconds": 1.0532992599910358,
+      "originalAdjacentMeanRGB": 5.975987555279517
+    },
+    {
+      "outputFrame": 10,
+      "sourceFrame": 10,
+      "PTS": "10/24",
+      "sourceNativeBGRSHA256": "84dfd1142b62e18a24f09c5999847e9c3481c8f7e22312c899407593277ddf53",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        232,
+        148,
+        595,
+        1020
+      ],
+      "roundtripBodyBBox": [
+        232,
+        148,
+        595,
+        1020
+      ],
+      "bodyBBoxMaxDeltaNativePx": 0,
+      "bodyMarginsNative": [
+        232,
+        148,
+        239,
+        92
+      ],
+      "roundtripMAE": 0.4925279201099552,
+      "actorRoundtripMAE": 0.6425277306314183,
+      "inferenceSeconds": 1.1818229820055421,
+      "originalAdjacentMeanRGB": 6.281361601366389
+    },
+    {
+      "outputFrame": 11,
+      "sourceFrame": 11,
+      "PTS": "11/24",
+      "sourceNativeBGRSHA256": "32a8c858386fb825f723277f82333e5efd4326661d1e5a87e6aa7d740f0b9493",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        0,
+        140,
+        603,
+        1112
+      ],
+      "roundtripBodyBBox": [
+        0,
+        140,
+        603,
+        1112
+      ],
+      "bodyBBoxMaxDeltaNativePx": 0,
+      "bodyMarginsNative": [
+        0,
+        140,
+        231,
+        0
+      ],
+      "roundtripMAE": 0.49205132297040066,
+      "actorRoundtripMAE": 0.6456747656514057,
+      "inferenceSeconds": 1.255877376999706,
+      "originalAdjacentMeanRGB": 6.102684399243195
+    },
+    {
+      "outputFrame": 12,
+      "sourceFrame": 12,
+      "PTS": "12/24",
+      "sourceNativeBGRSHA256": "5284838d4a0a66a78deb2cc76d8e937637c5c984e386d5cc1df92610b9fcdb6e",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        0,
+        140,
+        603,
+        1112
+      ],
+      "roundtripBodyBBox": [
+        0,
+        140,
+        603,
+        1112
+      ],
+      "bodyBBoxMaxDeltaNativePx": 0,
+      "bodyMarginsNative": [
+        0,
+        140,
+        231,
+        0
+      ],
+      "roundtripMAE": 0.5000833865281875,
+      "actorRoundtripMAE": 0.6500078085054949,
+      "inferenceSeconds": 1.2134265850036172,
+      "originalAdjacentMeanRGB": 0.2195204268240084
+    },
+    {
+      "outputFrame": 13,
+      "sourceFrame": 13,
+      "PTS": "13/24",
+      "sourceNativeBGRSHA256": "89d1e7e1f5093b47ead890eb607c88c6167755d52e2c0e037926ba74b196f586",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        155,
+        121,
+        608,
+        1016
+      ],
+      "roundtripBodyBBox": [
+        155,
+        121,
+        608,
+        1016
+      ],
+      "bodyBBoxMaxDeltaNativePx": 0,
+      "bodyMarginsNative": [
+        155,
+        121,
+        226,
+        96
+      ],
+      "roundtripMAE": 0.4865715341395948,
+      "actorRoundtripMAE": 0.6315574569367928,
+      "inferenceSeconds": 1.0241756019968307,
+      "originalAdjacentMeanRGB": 11.287472180528958
+    },
+    {
+      "outputFrame": 14,
+      "sourceFrame": 14,
+      "PTS": "14/24",
+      "sourceNativeBGRSHA256": "c75bc4ee3153ccb589568bc58405076370311de97c239f5cfbf0f91f7e37f211",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        145,
+        113,
+        610,
+        1012
+      ],
+      "roundtripBodyBBox": [
+        145,
+        113,
+        610,
+        1011
+      ],
+      "bodyBBoxMaxDeltaNativePx": 1,
+      "bodyMarginsNative": [
+        145,
+        113,
+        224,
+        100
+      ],
+      "roundtripMAE": 0.4945770002702874,
+      "actorRoundtripMAE": 0.6475131730089237,
+      "inferenceSeconds": 0.999541916011367,
+      "originalAdjacentMeanRGB": 7.205731457999068
+    },
+    {
+      "outputFrame": 15,
+      "sourceFrame": 15,
+      "PTS": "15/24",
+      "sourceNativeBGRSHA256": "db3bd4325f44a49a27a2b370d39825b4a1030f48bca4721d0c40597037f0b46c",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        145,
+        113,
+        610,
+        1011
+      ],
+      "roundtripBodyBBox": [
+        145,
+        113,
+        610,
+        1011
+      ],
+      "bodyBBoxMaxDeltaNativePx": 0,
+      "bodyMarginsNative": [
+        145,
+        113,
+        224,
+        101
+      ],
+      "roundtripMAE": 0.49126633944642845,
+      "actorRoundtripMAE": 0.6418515005965675,
+      "inferenceSeconds": 1.1099675549921812,
+      "originalAdjacentMeanRGB": 0.26631105187792214
+    },
+    {
+      "outputFrame": 16,
+      "sourceFrame": 16,
+      "PTS": "16/24",
+      "sourceNativeBGRSHA256": "eb837e7863ab9a93e8b80fb43fd81440a55b98534846183d150636b878ccceb4",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        108,
+        104,
+        603,
+        969
+      ],
+      "roundtripBodyBBox": [
+        108,
+        104,
+        603,
+        968
+      ],
+      "bodyBBoxMaxDeltaNativePx": 1,
+      "bodyMarginsNative": [
+        108,
+        104,
+        231,
+        143
+      ],
+      "roundtripMAE": 0.5035536319146122,
+      "actorRoundtripMAE": 0.6490715842251265,
+      "inferenceSeconds": 1.0939337279996835,
+      "originalAdjacentMeanRGB": 9.47443951313769
+    },
+    {
+      "outputFrame": 17,
+      "sourceFrame": 17,
+      "PTS": "17/24",
+      "sourceNativeBGRSHA256": "0838b110c3536b8e1dc191be20f203cead519421e1796b8e2c2b35ecca6406ec",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        92,
+        96,
+        621,
+        952
+      ],
+      "roundtripBodyBBox": [
+        92,
+        97,
+        621,
+        951
+      ],
+      "bodyBBoxMaxDeltaNativePx": 1,
+      "bodyMarginsNative": [
+        92,
+        96,
+        213,
+        160
+      ],
+      "roundtripMAE": 0.4947624634105665,
+      "actorRoundtripMAE": 0.6500758173106084,
+      "inferenceSeconds": 0.9600273560063215,
+      "originalAdjacentMeanRGB": 5.843988478282123
+    },
+    {
+      "outputFrame": 18,
+      "sourceFrame": 18,
+      "PTS": "18/24",
+      "sourceNativeBGRSHA256": "16bda0a27ffdbed1953f5e3bc6ff07558d6c810c0b6424d4bb3dccbb861e036a",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        92,
+        96,
+        621,
+        952
+      ],
+      "roundtripBodyBBox": [
+        92,
+        96,
+        621,
+        952
+      ],
+      "bodyBBoxMaxDeltaNativePx": 0,
+      "bodyMarginsNative": [
+        92,
+        96,
+        213,
+        160
+      ],
+      "roundtripMAE": 0.5003867409669387,
+      "actorRoundtripMAE": 0.6563495042192816,
+      "inferenceSeconds": 1.2388907190033933,
+      "originalAdjacentMeanRGB": 0.316763855102968
+    },
+    {
+      "outputFrame": 19,
+      "sourceFrame": 19,
+      "PTS": "19/24",
+      "sourceNativeBGRSHA256": "66d02a915ab7a8bf7a94f481bc775aa2345d7f90036aa657bd858f58f0021b00",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        78,
+        92,
+        651,
+        953
+      ],
+      "roundtripBodyBBox": [
+        78,
+        94,
+        651,
+        953
+      ],
+      "bodyBBoxMaxDeltaNativePx": 2,
+      "bodyMarginsNative": [
+        78,
+        92,
+        183,
+        159
+      ],
+      "roundtripMAE": 0.4955664964431333,
+      "actorRoundtripMAE": 0.6543484171526197,
+      "inferenceSeconds": 1.1684377409983426,
+      "originalAdjacentMeanRGB": 4.620620410146703
+    },
+    {
+      "outputFrame": 20,
+      "sourceFrame": 20,
+      "PTS": "20/24",
+      "sourceNativeBGRSHA256": "f8d87cb6de295befc0e7dc6b31ffe45f78150d2dc57c7264e23027a9f6cbc7ee",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        59,
+        92,
+        688,
+        952
+      ],
+      "roundtripBodyBBox": [
+        59,
+        92,
+        688,
+        952
+      ],
+      "bodyBBoxMaxDeltaNativePx": 0,
+      "bodyMarginsNative": [
+        59,
+        92,
+        146,
+        160
+      ],
+      "roundtripMAE": 0.506039053649167,
+      "actorRoundtripMAE": 0.6922305983739431,
+      "inferenceSeconds": 1.4653588630026206,
+      "originalAdjacentMeanRGB": 6.767188048122653
+    },
+    {
+      "outputFrame": 21,
+      "sourceFrame": 21,
+      "PTS": "21/24",
+      "sourceNativeBGRSHA256": "2eee2b0c9304bfcf20e5d558bf7557533d4abbfd9598d24e149171e06b788775",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        59,
+        92,
+        688,
+        952
+      ],
+      "roundtripBodyBBox": [
+        59,
+        94,
+        688,
+        952
+      ],
+      "bodyBBoxMaxDeltaNativePx": 2,
+      "bodyMarginsNative": [
+        59,
+        92,
+        146,
+        160
+      ],
+      "roundtripMAE": 0.4975530367073248,
+      "actorRoundtripMAE": 0.6800130249101406,
+      "inferenceSeconds": 1.063287915996625,
+      "originalAdjacentMeanRGB": 0.4613758633381065
+    },
+    {
+      "outputFrame": 22,
+      "sourceFrame": 22,
+      "PTS": "22/24",
+      "sourceNativeBGRSHA256": "31286ac5b83a8c7cc8cb28d03f736a2061cb8c30527e9db3611c91576e2821de",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        58,
+        96,
+        691,
+        954
+      ],
+      "roundtripBodyBBox": [
+        59,
+        100,
+        691,
+        954
+      ],
+      "bodyBBoxMaxDeltaNativePx": 4,
+      "bodyMarginsNative": [
+        58,
+        96,
+        143,
+        158
+      ],
+      "roundtripMAE": 0.5016202865046092,
+      "actorRoundtripMAE": 0.6853315948809394,
+      "inferenceSeconds": 1.1511053729918785,
+      "originalAdjacentMeanRGB": 4.05047940065214
+    },
+    {
+      "outputFrame": 23,
+      "sourceFrame": 23,
+      "PTS": "23/24",
+      "sourceNativeBGRSHA256": "52f791ef915e003aa39940e5bc62d2d5f50341a1c7e9a9aabace9648c3285e0e",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        68,
+        104,
+        664,
+        980
+      ],
+      "roundtripBodyBBox": [
+        68,
+        106,
+        664,
+        980
+      ],
+      "bodyBBoxMaxDeltaNativePx": 2,
+      "bodyMarginsNative": [
+        68,
+        104,
+        170,
+        132
+      ],
+      "roundtripMAE": 0.4962073506662296,
+      "actorRoundtripMAE": 0.6847364385166804,
+      "inferenceSeconds": 0.9899646789999679,
+      "originalAdjacentMeanRGB": 7.809083308892454
+    },
+    {
+      "outputFrame": 24,
+      "sourceFrame": 24,
+      "PTS": "24/24",
+      "sourceNativeBGRSHA256": "22038a54cb4d929ddb7a5d979fc4787b4740ed0490c27b1369b04a0f2085f554",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        68,
+        104,
+        664,
+        980
+      ],
+      "roundtripBodyBBox": [
+        68,
+        106,
+        664,
+        980
+      ],
+      "bodyBBoxMaxDeltaNativePx": 2,
+      "bodyMarginsNative": [
+        68,
+        104,
+        170,
+        132
+      ],
+      "roundtripMAE": 0.5008446480225891,
+      "actorRoundtripMAE": 0.6900180604226742,
+      "inferenceSeconds": 1.2046071959921392,
+      "originalAdjacentMeanRGB": 0.1797673372093692
+    },
+    {
+      "outputFrame": 25,
+      "sourceFrame": 25,
+      "PTS": "25/24",
+      "sourceNativeBGRSHA256": "88debe8873441cb02f81624a257147387406457e155be61817c2f06d189fc695",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        82,
+        114,
+        636,
+        1001
+      ],
+      "roundtripBodyBBox": [
+        82,
+        114,
+        636,
+        1001
+      ],
+      "bodyBBoxMaxDeltaNativePx": 0,
+      "bodyMarginsNative": [
+        82,
+        114,
+        198,
+        111
+      ],
+      "roundtripMAE": 0.4810288459879578,
+      "actorRoundtripMAE": 0.649140317344345,
+      "inferenceSeconds": 0.9512366159906378,
+      "originalAdjacentMeanRGB": 6.422852006164852
+    },
+    {
+      "outputFrame": 26,
+      "sourceFrame": 26,
+      "PTS": "26/24",
+      "sourceNativeBGRSHA256": "71d174f16965d05d8d65c5cd39ea0a55d0bce9577d7908c3416a98fef3f103ab",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        100,
+        124,
+        601,
+        1012
+      ],
+      "roundtripBodyBBox": [
+        100,
+        124,
+        601,
+        1012
+      ],
+      "bodyBBoxMaxDeltaNativePx": 0,
+      "bodyMarginsNative": [
+        100,
+        124,
+        233,
+        100
+      ],
+      "roundtripMAE": 0.48904078176307875,
+      "actorRoundtripMAE": 0.6524620773218743,
+      "inferenceSeconds": 1.3660761750070378,
+      "originalAdjacentMeanRGB": 6.776024863562387
+    },
+    {
+      "outputFrame": 27,
+      "sourceFrame": 27,
+      "PTS": "27/24",
+      "sourceNativeBGRSHA256": "a541d33ee8612564208ef4b8752438b6d319ac0bcfbdba438438e3d4dcf6de54",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        122,
+        134,
+        588,
+        1015
+      ],
+      "roundtripBodyBBox": [
+        122,
+        134,
+        588,
+        1015
+      ],
+      "bodyBBoxMaxDeltaNativePx": 0,
+      "bodyMarginsNative": [
+        122,
+        134,
+        246,
+        97
+      ],
+      "roundtripMAE": 0.48470324459856573,
+      "actorRoundtripMAE": 0.6544065267939947,
+      "inferenceSeconds": 1.1157127340120496,
+      "originalAdjacentMeanRGB": 7.172705720315833
+    },
+    {
+      "outputFrame": 28,
+      "sourceFrame": 28,
+      "PTS": "28/24",
+      "sourceNativeBGRSHA256": "18e238814fd8aeefee9b108061f85a20dc07a23873a971504de2ae24f2d91fb3",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        146,
+        143,
+        577,
+        1025
+      ],
+      "roundtripBodyBBox": [
+        146,
+        143,
+        577,
+        1028
+      ],
+      "bodyBBoxMaxDeltaNativePx": 3,
+      "bodyMarginsNative": [
+        146,
+        143,
+        257,
+        87
+      ],
+      "roundtripMAE": 0.4951714887083139,
+      "actorRoundtripMAE": 0.6589230009571349,
+      "inferenceSeconds": 1.038900064988411,
+      "originalAdjacentMeanRGB": 6.61871797526008
+    },
+    {
+      "outputFrame": 29,
+      "sourceFrame": 29,
+      "PTS": "29/24",
+      "sourceNativeBGRSHA256": "a4db75d41d75e415bfe62a87a6892023c935dd3013b1a51c619d9e51a0ea753c",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        173,
+        150,
+        563,
+        1024
+      ],
+      "roundtripBodyBBox": [
+        173,
+        150,
+        563,
+        1024
+      ],
+      "bodyBBoxMaxDeltaNativePx": 0,
+      "bodyMarginsNative": [
+        173,
+        150,
+        271,
+        88
+      ],
+      "roundtripMAE": 0.47820664331843876,
+      "actorRoundtripMAE": 0.646365166537663,
+      "inferenceSeconds": 1.262932350000483,
+      "originalAdjacentMeanRGB": 6.137172276567235
+    },
+    {
+      "outputFrame": 30,
+      "sourceFrame": 30,
+      "PTS": "30/24",
+      "sourceNativeBGRSHA256": "09e5a291797e29d208bdc979b89322e9fb1b83e7d644fde7a5e58fc210b14210",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        201,
+        153,
+        582,
+        1031
+      ],
+      "roundtripBodyBBox": [
+        201,
+        153,
+        582,
+        1031
+      ],
+      "bodyBBoxMaxDeltaNativePx": 0,
+      "bodyMarginsNative": [
+        201,
+        153,
+        252,
+        81
+      ],
+      "roundtripMAE": 0.48754880987296495,
+      "actorRoundtripMAE": 0.6627789095847885,
+      "inferenceSeconds": 1.025682442006655,
+      "originalAdjacentMeanRGB": 6.088776460845712
+    },
+    {
+      "outputFrame": 31,
+      "sourceFrame": 31,
+      "PTS": "31/24",
+      "sourceNativeBGRSHA256": "622d74bfcfec9efb2fd0b2e2dec96005b2232bf031f3aaa1a24edfd74f9e91cf",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        230,
+        154,
+        599,
+        1012
+      ],
+      "roundtripBodyBBox": [
+        230,
+        154,
+        599,
+        1013
+      ],
+      "bodyBBoxMaxDeltaNativePx": 1,
+      "bodyMarginsNative": [
+        230,
+        154,
+        235,
+        100
+      ],
+      "roundtripMAE": 0.48401494631632824,
+      "actorRoundtripMAE": 0.657580566605378,
+      "inferenceSeconds": 1.25514846900478,
+      "originalAdjacentMeanRGB": 6.211868994013423
+    },
+    {
+      "outputFrame": 32,
+      "sourceFrame": 32,
+      "PTS": "32/24",
+      "sourceNativeBGRSHA256": "9690a5bc6be332f04c54e74c36ec65e20596c316bb8576ca291865cf65560f85",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        242,
+        150,
+        612,
+        1010
+      ],
+      "roundtripBodyBBox": [
+        242,
+        151,
+        612,
+        1012
+      ],
+      "bodyBBoxMaxDeltaNativePx": 2,
+      "bodyMarginsNative": [
+        242,
+        150,
+        222,
+        102
+      ],
+      "roundtripMAE": 0.49811625519728103,
+      "actorRoundtripMAE": 0.6674810503519221,
+      "inferenceSeconds": 1.4153202979941852,
+      "originalAdjacentMeanRGB": 6.572622477557522
+    },
+    {
+      "outputFrame": 33,
+      "sourceFrame": 33,
+      "PTS": "33/24",
+      "sourceNativeBGRSHA256": "d680e7ccb859ace9e62fd4bb83547770d9cb1e18b9ebe52e910789c37509a2e0",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        212,
+        144,
+        624,
+        1008
+      ],
+      "roundtripBodyBBox": [
+        212,
+        144,
+        624,
+        1008
+      ],
+      "bodyBBoxMaxDeltaNativePx": 0,
+      "bodyMarginsNative": [
+        212,
+        144,
+        210,
+        104
+      ],
+      "roundtripMAE": 0.4831419037431925,
+      "actorRoundtripMAE": 0.6497073469801825,
+      "inferenceSeconds": 1.9643377809989033,
+      "originalAdjacentMeanRGB": 6.9502696404027855
+    },
+    {
+      "outputFrame": 34,
+      "sourceFrame": 34,
+      "PTS": "34/24",
+      "sourceNativeBGRSHA256": "c858d41c8f7ec0197445e11148a35b25b5b6120bc0480ddd4f9cff6c1801ee7b",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        184,
+        136,
+        632,
+        1008
+      ],
+      "roundtripBodyBBox": [
+        184,
+        136,
+        632,
+        1008
+      ],
+      "bodyBBoxMaxDeltaNativePx": 0,
+      "bodyMarginsNative": [
+        184,
+        136,
+        202,
+        104
+      ],
+      "roundtripMAE": 0.488881197200513,
+      "actorRoundtripMAE": 0.6515215166693596,
+      "inferenceSeconds": 1.0924404350080295,
+      "originalAdjacentMeanRGB": 6.390761132101513
+    },
+    {
+      "outputFrame": 35,
+      "sourceFrame": 35,
+      "PTS": "35/24",
+      "sourceNativeBGRSHA256": "7f8ad4d1936094112d8833fc387c3f34b87b1faebb84d68a972150db7aad47b3",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        163,
+        127,
+        636,
+        1006
+      ],
+      "roundtripBodyBBox": [
+        163,
+        127,
+        636,
+        1006
+      ],
+      "bodyBBoxMaxDeltaNativePx": 0,
+      "bodyMarginsNative": [
+        163,
+        127,
+        198,
+        106
+      ],
+      "roundtripMAE": 0.484149730575252,
+      "actorRoundtripMAE": 0.648012503643795,
+      "inferenceSeconds": 1.0494532199954847,
+      "originalAdjacentMeanRGB": 7.085696550673131
+    },
+    {
+      "outputFrame": 36,
+      "sourceFrame": 36,
+      "PTS": "36/24",
+      "sourceNativeBGRSHA256": "4ceabc946e4ff6df5495b5268f84a077eecc302a5f98337b79f1c043b02081b7",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        152,
+        120,
+        637,
+        1004
+      ],
+      "roundtripBodyBBox": [
+        152,
+        121,
+        637,
+        1004
+      ],
+      "bodyBBoxMaxDeltaNativePx": 1,
+      "bodyMarginsNative": [
+        152,
+        120,
+        197,
+        108
+      ],
+      "roundtripMAE": 0.49876717331171033,
+      "actorRoundtripMAE": 0.6715460876723776,
+      "inferenceSeconds": 1.1556320779927773,
+      "originalAdjacentMeanRGB": 6.942255188654832
+    },
+    {
+      "outputFrame": 37,
+      "sourceFrame": 37,
+      "PTS": "37/24",
+      "sourceNativeBGRSHA256": "5d1fc7f6950c01ec6ca322695c4800b3ad0453d76bd47822f0d069d87da5a73a",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        144,
+        113,
+        639,
+        995
+      ],
+      "roundtripBodyBBox": [
+        144,
+        113,
+        639,
+        995
+      ],
+      "bodyBBoxMaxDeltaNativePx": 0,
+      "bodyMarginsNative": [
+        144,
+        113,
+        195,
+        117
+      ],
+      "roundtripMAE": 0.48654170189028634,
+      "actorRoundtripMAE": 0.6582165957165957,
+      "inferenceSeconds": 1.1131011830002535,
+      "originalAdjacentMeanRGB": 6.885956342839398
+    },
+    {
+      "outputFrame": 38,
+      "sourceFrame": 38,
+      "PTS": "38/24",
+      "sourceNativeBGRSHA256": "47642e87eba2ee7ff2a79b063f034e0e12282952140e3d54236bd42079641a11",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        133,
+        108,
+        640,
+        976
+      ],
+      "roundtripBodyBBox": [
+        133,
+        108,
+        640,
+        975
+      ],
+      "bodyBBoxMaxDeltaNativePx": 1,
+      "bodyMarginsNative": [
+        133,
+        108,
+        194,
+        136
+      ],
+      "roundtripMAE": 0.49805766897273546,
+      "actorRoundtripMAE": 0.683604302358342,
+      "inferenceSeconds": 1.2543836929980898,
+      "originalAdjacentMeanRGB": 5.730061993570611
+    },
+    {
+      "outputFrame": 39,
+      "sourceFrame": 39,
+      "PTS": "39/24",
+      "sourceNativeBGRSHA256": "69518338e7d899d203d743f6b94b2b94ced85d76aa3c3e059305dd394aaa98de",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        122,
+        104,
+        642,
+        968
+      ],
+      "roundtripBodyBBox": [
+        122,
+        104,
+        642,
+        968
+      ],
+      "bodyBBoxMaxDeltaNativePx": 0,
+      "bodyMarginsNative": [
+        122,
+        104,
+        192,
+        144
+      ],
+      "roundtripMAE": 0.49297791982241546,
+      "actorRoundtripMAE": 0.6845839316070044,
+      "inferenceSeconds": 1.1967240480007604,
+      "originalAdjacentMeanRGB": 4.764785653491595
+    },
+    {
+      "outputFrame": 40,
+      "sourceFrame": 40,
+      "PTS": "40/24",
+      "sourceNativeBGRSHA256": "0f74fc552104dc3a2c8020d41c053a364d3ca7420307825eef0643f6cf500bf3",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        110,
+        102,
+        644,
+        974
+      ],
+      "roundtripBodyBBox": [
+        110,
+        102,
+        644,
+        974
+      ],
+      "bodyBBoxMaxDeltaNativePx": 0,
+      "bodyMarginsNative": [
+        110,
+        102,
+        190,
+        138
+      ],
+      "roundtripMAE": 0.5078128144966042,
+      "actorRoundtripMAE": 0.7219828442286906,
+      "inferenceSeconds": 1.3112327559938421,
+      "originalAdjacentMeanRGB": 4.1069195003709265
+    },
+    {
+      "outputFrame": 41,
+      "sourceFrame": 41,
+      "PTS": "41/24",
+      "sourceNativeBGRSHA256": "5e3a474d84f8370c3e94b21bb7fca3c1efbc088358d03e0e793cfba5a6883f53",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        101,
+        100,
+        663,
+        975
+      ],
+      "roundtripBodyBBox": [
+        101,
+        100,
+        663,
+        975
+      ],
+      "bodyBBoxMaxDeltaNativePx": 0,
+      "bodyMarginsNative": [
+        101,
+        100,
+        171,
+        137
+      ],
+      "roundtripMAE": 0.487528682090299,
+      "actorRoundtripMAE": 0.6788563718341966,
+      "inferenceSeconds": 1.2525698609970277,
+      "originalAdjacentMeanRGB": 4.643722432126242
+    },
+    {
+      "outputFrame": 42,
+      "sourceFrame": 42,
+      "PTS": "42/24",
+      "sourceNativeBGRSHA256": "0ff11b932e0b68a3e0258cf3ad37419bd8e30451cb0d134e1673bd4e96c9feda",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        93,
+        99,
+        686,
+        975
+      ],
+      "roundtripBodyBBox": [
+        93,
+        99,
+        686,
+        975
+      ],
+      "bodyBBoxMaxDeltaNativePx": 0,
+      "bodyMarginsNative": [
+        93,
+        99,
+        148,
+        137
+      ],
+      "roundtripMAE": 0.49188239336588285,
+      "actorRoundtripMAE": 0.6940985114136413,
+      "inferenceSeconds": 1.2126574879948748,
+      "originalAdjacentMeanRGB": 4.428796171695737
+    },
+    {
+      "outputFrame": 43,
+      "sourceFrame": 43,
+      "PTS": "43/24",
+      "sourceNativeBGRSHA256": "93ac2871e0a86fee595aae589f9cd703a3dc5653c98b87ed75c125cb54bf1af8",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        89,
+        101,
+        694,
+        977
+      ],
+      "roundtripBodyBBox": [
+        89,
+        101,
+        694,
+        977
+      ],
+      "bodyBBoxMaxDeltaNativePx": 0,
+      "bodyMarginsNative": [
+        89,
+        101,
+        140,
+        135
+      ],
+      "roundtripMAE": 0.48413966668391906,
+      "actorRoundtripMAE": 0.6917555475825478,
+      "inferenceSeconds": 1.0809050789976027,
+      "originalAdjacentMeanRGB": 4.2047728723496025
+    },
+    {
+      "outputFrame": 44,
+      "sourceFrame": 44,
+      "PTS": "44/24",
+      "sourceNativeBGRSHA256": "707f3a574f136f6698c2fa736bd48183ecb89a29de2c329dcad2ad0451f0d346",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        91,
+        103,
+        690,
+        985
+      ],
+      "roundtripBodyBBox": [
+        91,
+        103,
+        690,
+        985
+      ],
+      "bodyBBoxMaxDeltaNativePx": 0,
+      "bodyMarginsNative": [
+        91,
+        103,
+        144,
+        127
+      ],
+      "roundtripMAE": 0.4958932134867646,
+      "actorRoundtripMAE": 0.7128944301515051,
+      "inferenceSeconds": 1.131319234991679,
+      "originalAdjacentMeanRGB": 4.14935174162828
+    },
+    {
+      "outputFrame": 45,
+      "sourceFrame": 45,
+      "PTS": "45/24",
+      "sourceNativeBGRSHA256": "41f66b5c8a05834470a5cf100a73b2c406444533cf7a2aaba78a647148937c84",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        98,
+        108,
+        672,
+        999
+      ],
+      "roundtripBodyBBox": [
+        98,
+        108,
+        672,
+        999
+      ],
+      "bodyBBoxMaxDeltaNativePx": 0,
+      "bodyMarginsNative": [
+        98,
+        108,
+        162,
+        113
+      ],
+      "roundtripMAE": 0.4753355588910167,
+      "actorRoundtripMAE": 0.6656040187412452,
+      "inferenceSeconds": 1.2425658339925576,
+      "originalAdjacentMeanRGB": 5.219941672561232
+    },
+    {
+      "outputFrame": 46,
+      "sourceFrame": 46,
+      "PTS": "46/24",
+      "sourceNativeBGRSHA256": "fdf5339646198b037bf43467f490fbb68df1c545e9cf1e2b29e9f0be7512406d",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        110,
+        114,
+        643,
+        1015
+      ],
+      "roundtripBodyBBox": [
+        110,
+        114,
+        643,
+        1015
+      ],
+      "bodyBBoxMaxDeltaNativePx": 0,
+      "bodyMarginsNative": [
+        110,
+        114,
+        191,
+        97
+      ],
+      "roundtripMAE": 0.4760630344645147,
+      "actorRoundtripMAE": 0.6530024882437722,
+      "inferenceSeconds": 1.249567933002254,
+      "originalAdjacentMeanRGB": 5.7705583734451285
+    },
+    {
+      "outputFrame": 47,
+      "sourceFrame": 47,
+      "PTS": "47/24",
+      "sourceNativeBGRSHA256": "c00f9bcf72a463ac20dfa647efb6de47969a0e75559d1e6d60b2ed6b8f690c6c",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        127,
+        122,
+        634,
+        1022
+      ],
+      "roundtripBodyBBox": [
+        127,
+        122,
+        634,
+        1022
+      ],
+      "bodyBBoxMaxDeltaNativePx": 0,
+      "bodyMarginsNative": [
+        127,
+        122,
+        200,
+        90
+      ],
+      "roundtripMAE": 0.46733764067882383,
+      "actorRoundtripMAE": 0.6382802236480458,
+      "inferenceSeconds": 1.4081205780094024,
+      "originalAdjacentMeanRGB": 6.001503832904899
+    },
+    {
+      "outputFrame": 48,
+      "sourceFrame": 48,
+      "PTS": "48/24",
+      "sourceNativeBGRSHA256": "7fb465548355054587e1541a5d3a6a19d4c5af3bbc6220f1b53084dbd7656001",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        151,
+        131,
+        623,
+        1020
+      ],
+      "roundtripBodyBBox": [
+        151,
+        131,
+        623,
+        1024
+      ],
+      "bodyBBoxMaxDeltaNativePx": 4,
+      "bodyMarginsNative": [
+        151,
+        131,
+        211,
+        92
+      ],
+      "roundtripMAE": 0.47670209156415877,
+      "actorRoundtripMAE": 0.6402308337899607,
+      "inferenceSeconds": 1.3938017129985383,
+      "originalAdjacentMeanRGB": 6.031761641046875
+    },
+    {
+      "outputFrame": 49,
+      "sourceFrame": 49,
+      "PTS": "49/24",
+      "sourceNativeBGRSHA256": "5f9c5fc340327e842184f1dbd8869d969c2748265bcd1857936103aef4339133",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        177,
+        138,
+        607,
+        1020
+      ],
+      "roundtripBodyBBox": [
+        177,
+        138,
+        607,
+        1021
+      ],
+      "bodyBBoxMaxDeltaNativePx": 1,
+      "bodyMarginsNative": [
+        177,
+        138,
+        227,
+        92
+      ],
+      "roundtripMAE": 0.4637786173938547,
+      "actorRoundtripMAE": 0.6361732011524938,
+      "inferenceSeconds": 1.762437100012903,
+      "originalAdjacentMeanRGB": 6.03645752462778
+    },
+    {
+      "outputFrame": 50,
+      "sourceFrame": 50,
+      "PTS": "50/24",
+      "sourceNativeBGRSHA256": "e4e9ffe5a5e7adcf82bc46e4ebbe75bece84c1c6cc85c27ab8fbc579e8f4ed58",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        205,
+        143,
+        586,
+        1023
+      ],
+      "roundtripBodyBBox": [
+        205,
+        143,
+        586,
+        1023
+      ],
+      "bodyBBoxMaxDeltaNativePx": 0,
+      "bodyMarginsNative": [
+        205,
+        143,
+        248,
+        89
+      ],
+      "roundtripMAE": 0.4731707439803553,
+      "actorRoundtripMAE": 0.6558479219768312,
+      "inferenceSeconds": 1.071792821996496,
+      "originalAdjacentMeanRGB": 5.635247557349803
+    },
+    {
+      "outputFrame": 51,
+      "sourceFrame": 51,
+      "PTS": "51/24",
+      "sourceNativeBGRSHA256": "172a8218e59f3c7f93c9c90857094f9a8e66887bc8c728a37404c10ce94f05f7",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        231,
+        145,
+        581,
+        1024
+      ],
+      "roundtripBodyBBox": [
+        231,
+        145,
+        581,
+        1025
+      ],
+      "bodyBBoxMaxDeltaNativePx": 1,
+      "bodyMarginsNative": [
+        231,
+        145,
+        253,
+        88
+      ],
+      "roundtripMAE": 0.471310002357826,
+      "actorRoundtripMAE": 0.6706811687437352,
+      "inferenceSeconds": 1.568608180998126,
+      "originalAdjacentMeanRGB": 5.504347241631155
+    },
+    {
+      "outputFrame": 52,
+      "sourceFrame": 52,
+      "PTS": "52/24",
+      "sourceNativeBGRSHA256": "9e0bd81a42d60737ef0d9884c274d25d3f16aded22bfd048eaac17f23d2e4ec6",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        257,
+        144,
+        596,
+        1026
+      ],
+      "roundtripBodyBBox": [
+        257,
+        144,
+        596,
+        1026
+      ],
+      "bodyBBoxMaxDeltaNativePx": 0,
+      "bodyMarginsNative": [
+        257,
+        144,
+        238,
+        86
+      ],
+      "roundtripMAE": 0.4866434190776875,
+      "actorRoundtripMAE": 0.6888395506803544,
+      "inferenceSeconds": 1.073821311001666,
+      "originalAdjacentMeanRGB": 5.610106878525956
+    },
+    {
+      "outputFrame": 53,
+      "sourceFrame": 53,
+      "PTS": "53/24",
+      "sourceNativeBGRSHA256": "d42d3d8b32fcc71674886e3474c0389d250e7be891c63f0fd837dc620c163133",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        0,
+        137,
+        606,
+        1112
+      ],
+      "roundtripBodyBBox": [
+        0,
+        137,
+        606,
+        1112
+      ],
+      "bodyBBoxMaxDeltaNativePx": 0,
+      "bodyMarginsNative": [
+        0,
+        137,
+        228,
+        0
+      ],
+      "roundtripMAE": 0.47567916889509976,
+      "actorRoundtripMAE": 0.6617523435458007,
+      "inferenceSeconds": 1.121335123985773,
+      "originalAdjacentMeanRGB": 6.879742249365975
+    },
+    {
+      "outputFrame": 54,
+      "sourceFrame": 54,
+      "PTS": "54/24",
+      "sourceNativeBGRSHA256": "14a801289432f403b890bf08e434fac920b5274db965b3d7c8a7b57cffafa80a",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        0,
+        130,
+        611,
+        1112
+      ],
+      "roundtripBodyBBox": [
+        0,
+        130,
+        611,
+        1112
+      ],
+      "bodyBBoxMaxDeltaNativePx": 0,
+      "bodyMarginsNative": [
+        0,
+        130,
+        223,
+        0
+      ],
+      "roundtripMAE": 0.4803103560317214,
+      "actorRoundtripMAE": 0.6551739517240246,
+      "inferenceSeconds": 1.0580607669980964,
+      "originalAdjacentMeanRGB": 6.418776130174996
+    },
+    {
+      "outputFrame": 55,
+      "sourceFrame": 55,
+      "PTS": "55/24",
+      "sourceNativeBGRSHA256": "c77ab1db3eab8d8813812dced39e2f3cfd0824d0fd0c059abc16fb852e48f6e0",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        0,
+        121,
+        612,
+        1112
+      ],
+      "roundtripBodyBBox": [
+        0,
+        121,
+        612,
+        1112
+      ],
+      "bodyBBoxMaxDeltaNativePx": 0,
+      "bodyMarginsNative": [
+        0,
+        121,
+        222,
+        0
+      ],
+      "roundtripMAE": 0.47712980694581025,
+      "actorRoundtripMAE": 0.6462340432094685,
+      "inferenceSeconds": 1.113449602999026,
+      "originalAdjacentMeanRGB": 6.5416238951285015
+    },
+    {
+      "outputFrame": 56,
+      "sourceFrame": 56,
+      "PTS": "56/24",
+      "sourceNativeBGRSHA256": "0e3507160ea5a87376e0670c4b480ef800d95fc201d3d5b4f76941ba0b0f038a",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        0,
+        115,
+        610,
+        1112
+      ],
+      "roundtripBodyBBox": [
+        0,
+        115,
+        610,
+        1112
+      ],
+      "bodyBBoxMaxDeltaNativePx": 0,
+      "bodyMarginsNative": [
+        0,
+        115,
+        224,
+        0
+      ],
+      "roundtripMAE": 0.4877044407639356,
+      "actorRoundtripMAE": 0.6707042229009493,
+      "inferenceSeconds": 1.1355528899875935,
+      "originalAdjacentMeanRGB": 7.054021171551967
+    },
+    {
+      "outputFrame": 57,
+      "sourceFrame": 57,
+      "PTS": "57/24",
+      "sourceNativeBGRSHA256": "563d4ca2a25883f4879fad923cb38eaff486b6b63b82d7a559e4321bcd22347e",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        152,
+        108,
+        607,
+        1007
+      ],
+      "roundtripBodyBBox": [
+        152,
+        108,
+        607,
+        1007
+      ],
+      "bodyBBoxMaxDeltaNativePx": 0,
+      "bodyMarginsNative": [
+        152,
+        108,
+        227,
+        105
+      ],
+      "roundtripMAE": 0.4785470185003077,
+      "actorRoundtripMAE": 0.6650514046231419,
+      "inferenceSeconds": 1.1207747220032616,
+      "originalAdjacentMeanRGB": 7.133471280529533
+    },
+    {
+      "outputFrame": 58,
+      "sourceFrame": 58,
+      "PTS": "58/24",
+      "sourceNativeBGRSHA256": "eb7d384dbafd7f2b7af293a2667a37d441d5924c4bfbbbf8330aa67e7c606974",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        136,
+        104,
+        603,
+        990
+      ],
+      "roundtripBodyBBox": [
+        136,
+        104,
+        603,
+        990
+      ],
+      "bodyBBoxMaxDeltaNativePx": 0,
+      "bodyMarginsNative": [
+        136,
+        104,
+        231,
+        122
+      ],
+      "roundtripMAE": 0.48533439435501957,
+      "actorRoundtripMAE": 0.6788154897494305,
+      "inferenceSeconds": 1.3398362660082057,
+      "originalAdjacentMeanRGB": 6.1701491324925675
+    },
+    {
+      "outputFrame": 59,
+      "sourceFrame": 59,
+      "PTS": "59/24",
+      "sourceNativeBGRSHA256": "19b96a9b903dcd5a7a5c2544f4e24952a11dbaa70420128c29eeac04013ea6f4",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        115,
+        100,
+        601,
+        964
+      ],
+      "roundtripBodyBBox": [
+        115,
+        94,
+        601,
+        964
+      ],
+      "bodyBBoxMaxDeltaNativePx": 6,
+      "bodyMarginsNative": [
+        115,
+        100,
+        233,
+        148
+      ],
+      "roundtripMAE": 0.48201726388673233,
+      "actorRoundtripMAE": 0.6814383185768053,
+      "inferenceSeconds": 1.0623915669857524,
+      "originalAdjacentMeanRGB": 5.583109411751175
+    },
+    {
+      "outputFrame": 60,
+      "sourceFrame": 60,
+      "PTS": "60/24",
+      "sourceNativeBGRSHA256": "ef2f26e08c29c531074d3c3ee00c5a20e4e96c9eddddf5ccc24fa4a980b6eb0f",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        99,
+        92,
+        624,
+        960
+      ],
+      "roundtripBodyBBox": [
+        99,
+        92,
+        624,
+        960
+      ],
+      "bodyBBoxMaxDeltaNativePx": 0,
+      "bodyMarginsNative": [
+        99,
+        92,
+        210,
+        152
+      ],
+      "roundtripMAE": 0.4904996865816699,
+      "actorRoundtripMAE": 0.694733436853002,
+      "inferenceSeconds": 1.1584915449930122,
+      "originalAdjacentMeanRGB": 5.110849809361144
+    },
+    {
+      "outputFrame": 61,
+      "sourceFrame": 61,
+      "PTS": "61/24",
+      "sourceNativeBGRSHA256": "dd3a066da07a0f6464b36653d2548cc13f654db47675f29ed19ce16d8c150224",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        89,
+        91,
+        655,
+        959
+      ],
+      "roundtripBodyBBox": [
+        89,
+        91,
+        655,
+        959
+      ],
+      "bodyBBoxMaxDeltaNativePx": 0,
+      "bodyMarginsNative": [
+        89,
+        91,
+        179,
+        153
+      ],
+      "roundtripMAE": 0.48043687352276454,
+      "actorRoundtripMAE": 0.6761649236875432,
+      "inferenceSeconds": 1.3343927320092916,
+      "originalAdjacentMeanRGB": 4.925039105406323
+    },
+    {
+      "outputFrame": 62,
+      "sourceFrame": 62,
+      "PTS": "62/24",
+      "sourceNativeBGRSHA256": "4e9200ccc6e39dcc7a8adf6bc5c6bc0c6cee744e6ba33e77f5a77466b9c5070c",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        80,
+        92,
+        676,
+        957
+      ],
+      "roundtripBodyBBox": [
+        80,
+        91,
+        676,
+        957
+      ],
+      "bodyBBoxMaxDeltaNativePx": 1,
+      "bodyMarginsNative": [
+        80,
+        92,
+        158,
+        155
+      ],
+      "roundtripMAE": 0.48488295694379746,
+      "actorRoundtripMAE": 0.6852316463137347,
+      "inferenceSeconds": 1.4921645809954498,
+      "originalAdjacentMeanRGB": 4.644438406109645
+    },
+    {
+      "outputFrame": 63,
+      "sourceFrame": 63,
+      "PTS": "63/24",
+      "sourceNativeBGRSHA256": "54237df00f8c0d6ce437e08443fabfacf8dd0beb3fe4d930eb4450914095be8b",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        77,
+        92,
+        682,
+        958
+      ],
+      "roundtripBodyBBox": [
+        77,
+        92,
+        682,
+        958
+      ],
+      "bodyBBoxMaxDeltaNativePx": 0,
+      "bodyMarginsNative": [
+        77,
+        92,
+        152,
+        154
+      ],
+      "roundtripMAE": 0.48095947702269837,
+      "actorRoundtripMAE": 0.6919215484731887,
+      "inferenceSeconds": 1.2724476459989091,
+      "originalAdjacentMeanRGB": 4.2640660852612875
+    },
+    {
+      "outputFrame": 64,
+      "sourceFrame": 64,
+      "PTS": "64/24",
+      "sourceNativeBGRSHA256": "6ffdef246daa412caa62463f32da9af23613c10445451245b73c3f0cf9033c80",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        79,
+        95,
+        676,
+        966
+      ],
+      "roundtripBodyBBox": [
+        79,
+        97,
+        676,
+        966
+      ],
+      "bodyBBoxMaxDeltaNativePx": 2,
+      "bodyMarginsNative": [
+        79,
+        95,
+        158,
+        146
+      ],
+      "roundtripMAE": 0.4899903817952832,
+      "actorRoundtripMAE": 0.7041031669106982,
+      "inferenceSeconds": 1.243314734994783,
+      "originalAdjacentMeanRGB": 4.688670286792149
+    },
+    {
+      "outputFrame": 65,
+      "sourceFrame": 65,
+      "PTS": "65/24",
+      "sourceNativeBGRSHA256": "d8bfd682641f88d32f82c9e174a2291e1a002b717236afe60e73eec9e4eb0583",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        89,
+        108,
+        656,
+        979
+      ],
+      "roundtripBodyBBox": [
+        90,
+        108,
+        656,
+        979
+      ],
+      "bodyBBoxMaxDeltaNativePx": 1,
+      "bodyMarginsNative": [
+        89,
+        108,
+        178,
+        133
+      ],
+      "roundtripMAE": 0.46750585143396073,
+      "actorRoundtripMAE": 0.67077381324046,
+      "inferenceSeconds": 1.2289894279965665,
+      "originalAdjacentMeanRGB": 5.836407133286177
+    },
+    {
+      "outputFrame": 66,
+      "sourceFrame": 66,
+      "PTS": "66/24",
+      "sourceNativeBGRSHA256": "123353b6413eecf398349a46e4c68974860cb7c7640201a182454e4badeadf52",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        105,
+        116,
+        625,
+        1000
+      ],
+      "roundtripBodyBBox": [
+        105,
+        116,
+        624,
+        1000
+      ],
+      "bodyBBoxMaxDeltaNativePx": 1,
+      "bodyMarginsNative": [
+        105,
+        116,
+        209,
+        112
+      ],
+      "roundtripMAE": 0.47016631299277123,
+      "actorRoundtripMAE": 0.6648912811191504,
+      "inferenceSeconds": 1.2834411360090598,
+      "originalAdjacentMeanRGB": 6.662765830501066
+    },
+    {
+      "outputFrame": 67,
+      "sourceFrame": 67,
+      "PTS": "67/24",
+      "sourceNativeBGRSHA256": "24a717d6ddbf6ad1c981f6d6eb2c3ebbcc8cc932359c3b674ca5176a664aff6f",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        126,
+        126,
+        595,
+        1007
+      ],
+      "roundtripBodyBBox": [
+        126,
+        126,
+        595,
+        1007
+      ],
+      "bodyBBoxMaxDeltaNativePx": 0,
+      "bodyMarginsNative": [
+        126,
+        126,
+        239,
+        105
+      ],
+      "roundtripMAE": 0.4631453110892581,
+      "actorRoundtripMAE": 0.6591191838765862,
+      "inferenceSeconds": 1.579807575995801,
+      "originalAdjacentMeanRGB": 7.139824111933475
+    },
+    {
+      "outputFrame": 68,
+      "sourceFrame": 68,
+      "PTS": "68/24",
+      "sourceNativeBGRSHA256": "18dfb874998565f6fae792b1858905a4332aaf6ee5c8728d3e2be7c01d527674",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        154,
+        136,
+        584,
+        1021
+      ],
+      "roundtripBodyBBox": [
+        154,
+        136,
+        584,
+        1023
+      ],
+      "bodyBBoxMaxDeltaNativePx": 2,
+      "bodyMarginsNative": [
+        154,
+        136,
+        250,
+        91
+      ],
+      "roundtripMAE": 0.47103072937333584,
+      "actorRoundtripMAE": 0.668484731234002,
+      "inferenceSeconds": 1.2377630030096043,
+      "originalAdjacentMeanRGB": 6.8956899228818385
+    },
+    {
+      "outputFrame": 69,
+      "sourceFrame": 69,
+      "PTS": "69/24",
+      "sourceNativeBGRSHA256": "fb728e100f53090cabbce0f78632e8735b3d8ba028ddc177086294c5009d4d10",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        184,
+        144,
+        570,
+        1038
+      ],
+      "roundtripBodyBBox": [
+        184,
+        144,
+        570,
+        1027
+      ],
+      "bodyBBoxMaxDeltaNativePx": 11,
+      "bodyMarginsNative": [
+        184,
+        144,
+        264,
+        74
+      ],
+      "roundtripMAE": 0.4522180816497881,
+      "actorRoundtripMAE": 0.6563493185471415,
+      "inferenceSeconds": 1.14183223398868,
+      "originalAdjacentMeanRGB": 6.510291766586731
+    },
+    {
+      "outputFrame": 70,
+      "sourceFrame": 70,
+      "PTS": "70/24",
+      "sourceNativeBGRSHA256": "281c7f6f170768bc4d9ce2ae617926bb9b26c314ce02fdc57f02d11f20bb2054",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        215,
+        149,
+        592,
+        1023
+      ],
+      "roundtripBodyBBox": [
+        215,
+        149,
+        592,
+        1025
+      ],
+      "bodyBBoxMaxDeltaNativePx": 2,
+      "bodyMarginsNative": [
+        215,
+        149,
+        242,
+        89
+      ],
+      "roundtripMAE": 0.460756574596438,
+      "actorRoundtripMAE": 0.6669399849291799,
+      "inferenceSeconds": 1.1532698920054827,
+      "originalAdjacentMeanRGB": 6.3898985128444
+    },
+    {
+      "outputFrame": 71,
+      "sourceFrame": 71,
+      "PTS": "71/24",
+      "sourceNativeBGRSHA256": "b5a2348e15798ea644d6952aef08c90cbbd45223b22eb3842132de888dce2438",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        247,
+        150,
+        608,
+        1008
+      ],
+      "roundtripBodyBBox": [
+        247,
+        150,
+        608,
+        1008
+      ],
+      "bodyBBoxMaxDeltaNativePx": 0,
+      "bodyMarginsNative": [
+        247,
+        150,
+        226,
+        104
+      ],
+      "roundtripMAE": 0.4565160820983501,
+      "actorRoundtripMAE": 0.6533738569017622,
+      "inferenceSeconds": 1.3278967009973712,
+      "originalAdjacentMeanRGB": 6.493871809027598
+    },
+    {
+      "outputFrame": 72,
+      "sourceFrame": 72,
+      "PTS": "72/24",
+      "sourceNativeBGRSHA256": "2f593210d87446609b3bdeb8fb9ba2e4f21284aa183a994710e2713622e936d8",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        252,
+        148,
+        622,
+        1008
+      ],
+      "roundtripBodyBBox": [
+        252,
+        148,
+        622,
+        1008
+      ],
+      "bodyBBoxMaxDeltaNativePx": 0,
+      "bodyMarginsNative": [
+        252,
+        148,
+        212,
+        104
+      ],
+      "roundtripMAE": 0.4706105619101841,
+      "actorRoundtripMAE": 0.6760564740187168,
+      "inferenceSeconds": 1.1989416989963502,
+      "originalAdjacentMeanRGB": 6.629902912202612
+    },
+    {
+      "outputFrame": 73,
+      "sourceFrame": 73,
+      "PTS": "73/24",
+      "sourceNativeBGRSHA256": "6f0a65b0e0d896b68868f078ec8c429722ed1655c7ca42d31bf8f523d4d7aa79",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        219,
+        142,
+        632,
+        1008
+      ],
+      "roundtripBodyBBox": [
+        219,
+        142,
+        632,
+        1008
+      ],
+      "bodyBBoxMaxDeltaNativePx": 0,
+      "bodyMarginsNative": [
+        219,
+        142,
+        202,
+        104
+      ],
+      "roundtripMAE": 0.46145313964655615,
+      "actorRoundtripMAE": 0.6429841871421685,
+      "inferenceSeconds": 1.078495533001842,
+      "originalAdjacentMeanRGB": 6.746713061205711
+    },
+    {
+      "outputFrame": 74,
+      "sourceFrame": 74,
+      "PTS": "74/24",
+      "sourceNativeBGRSHA256": "57228a790fef541f8d38e11df9d4a8297ad0353a355b24cab18062b99918fc3e",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        192,
+        133,
+        637,
+        1008
+      ],
+      "roundtripBodyBBox": [
+        191,
+        133,
+        637,
+        1008
+      ],
+      "bodyBBoxMaxDeltaNativePx": 1,
+      "bodyMarginsNative": [
+        192,
+        133,
+        197,
+        104
+      ],
+      "roundtripMAE": 0.4732925889504224,
+      "actorRoundtripMAE": 0.6578544447807032,
+      "inferenceSeconds": 1.0991543989948696,
+      "originalAdjacentMeanRGB": 6.8955727504327475
+    },
+    {
+      "outputFrame": 75,
+      "sourceFrame": 75,
+      "PTS": "75/24",
+      "sourceNativeBGRSHA256": "9c10e8165cf90a42c0bfcef709d7d020325c9e8a8c69a75627bca7f1904dd1d4",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        170,
+        126,
+        638,
+        1006
+      ],
+      "roundtripBodyBBox": [
+        170,
+        126,
+        639,
+        1006
+      ],
+      "bodyBBoxMaxDeltaNativePx": 1,
+      "bodyMarginsNative": [
+        170,
+        126,
+        196,
+        106
+      ],
+      "roundtripMAE": 0.47145736648091596,
+      "actorRoundtripMAE": 0.6509310407427579,
+      "inferenceSeconds": 1.5160896800080081,
+      "originalAdjacentMeanRGB": 7.468999261022836
+    },
+    {
+      "outputFrame": 76,
+      "sourceFrame": 76,
+      "PTS": "76/24",
+      "sourceNativeBGRSHA256": "cc3c064eed62a1d06bc12c88be39604755da7eac1c6825238cc0fc3b01d1120b",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        159,
+        120,
+        638,
+        1003
+      ],
+      "roundtripBodyBBox": [
+        159,
+        120,
+        638,
+        1003
+      ],
+      "bodyBBoxMaxDeltaNativePx": 0,
+      "bodyMarginsNative": [
+        159,
+        120,
+        196,
+        109
+      ],
+      "roundtripMAE": 0.4843517272512925,
+      "actorRoundtripMAE": 0.6696840093777027,
+      "inferenceSeconds": 1.4465281750017311,
+      "originalAdjacentMeanRGB": 6.852506484021416
+    },
+    {
+      "outputFrame": 77,
+      "sourceFrame": 77,
+      "PTS": "77/24",
+      "sourceNativeBGRSHA256": "d3ff5b6508702d313a4e55f8a0e506f99cc3cfce0b4fa8028840c21b84178f05",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        148,
+        113,
+        639,
+        987
+      ],
+      "roundtripBodyBBox": [
+        148,
+        113,
+        639,
+        987
+      ],
+      "bodyBBoxMaxDeltaNativePx": 0,
+      "bodyMarginsNative": [
+        148,
+        113,
+        195,
+        125
+      ],
+      "roundtripMAE": 0.4707029340556332,
+      "actorRoundtripMAE": 0.6519928665420043,
+      "inferenceSeconds": 1.1719125989911845,
+      "originalAdjacentMeanRGB": 6.481983837390519
+    },
+    {
+      "outputFrame": 78,
+      "sourceFrame": 78,
+      "PTS": "78/24",
+      "sourceNativeBGRSHA256": "e2486c7cd3e7545a11ade204eab2ab4e42c0f316b38e4ec6854ccdae2584d5b8",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        135,
+        108,
+        640,
+        969
+      ],
+      "roundtripBodyBBox": [
+        135,
+        108,
+        640,
+        969
+      ],
+      "bodyBBoxMaxDeltaNativePx": 0,
+      "bodyMarginsNative": [
+        135,
+        108,
+        194,
+        143
+      ],
+      "roundtripMAE": 0.47761503027793595,
+      "actorRoundtripMAE": 0.6806825504641483,
+      "inferenceSeconds": 1.0801606939930934,
+      "originalAdjacentMeanRGB": 5.434968931329756
+    },
+    {
+      "outputFrame": 79,
+      "sourceFrame": 79,
+      "PTS": "79/24",
+      "sourceNativeBGRSHA256": "e7152c0551878355ac9006c0cd721926c8bba9c754aff2c58343c671b15e8adc",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        122,
+        105,
+        642,
+        977
+      ],
+      "roundtripBodyBBox": [
+        122,
+        105,
+        642,
+        977
+      ],
+      "bodyBBoxMaxDeltaNativePx": 0,
+      "bodyMarginsNative": [
+        122,
+        105,
+        192,
+        135
+      ],
+      "roundtripMAE": 0.4728088033170586,
+      "actorRoundtripMAE": 0.6804943471610139,
+      "inferenceSeconds": 1.2314995449996786,
+      "originalAdjacentMeanRGB": 4.729388791125373
+    },
+    {
+      "outputFrame": 80,
+      "sourceFrame": 80,
+      "PTS": "80/24",
+      "sourceNativeBGRSHA256": "fbb3edaa679faab04ed0e97438172cc58575abb960dca718585d3dd28c67c30c",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        111,
+        103,
+        663,
+        979
+      ],
+      "roundtripBodyBBox": [
+        111,
+        103,
+        663,
+        979
+      ],
+      "bodyBBoxMaxDeltaNativePx": 0,
+      "bodyMarginsNative": [
+        111,
+        103,
+        171,
+        133
+      ],
+      "roundtripMAE": 0.4824191006906705,
+      "actorRoundtripMAE": 0.7061570210153729,
+      "inferenceSeconds": 1.254368252994027,
+      "originalAdjacentMeanRGB": 4.173557197407542
+    },
+    {
+      "outputFrame": 81,
+      "sourceFrame": 81,
+      "PTS": "81/24",
+      "sourceNativeBGRSHA256": "33a6d3ee019a8ea580721de3537b8dbf6d0919f88d8dcc87ae642c017e184da0",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        101,
+        102,
+        681,
+        979
+      ],
+      "roundtripBodyBBox": [
+        101,
+        102,
+        681,
+        979
+      ],
+      "bodyBBoxMaxDeltaNativePx": 0,
+      "bodyMarginsNative": [
+        101,
+        102,
+        153,
+        133
+      ],
+      "roundtripMAE": 0.4707302503321084,
+      "actorRoundtripMAE": 0.6776700089564629,
+      "inferenceSeconds": 1.0848863029968925,
+      "originalAdjacentMeanRGB": 4.593032049180799
+    },
+    {
+      "outputFrame": 82,
+      "sourceFrame": 82,
+      "PTS": "82/24",
+      "sourceNativeBGRSHA256": "16bbae026ac318e5adc76f03b918cbbb6a6918d90ffc96a0cb99efd2e3c49198",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        96,
+        103,
+        685,
+        982
+      ],
+      "roundtripBodyBBox": [
+        96,
+        103,
+        685,
+        982
+      ],
+      "bodyBBoxMaxDeltaNativePx": 0,
+      "bodyMarginsNative": [
+        96,
+        103,
+        149,
+        130
+      ],
+      "roundtripMAE": 0.47540780325379983,
+      "actorRoundtripMAE": 0.6874587723520708,
+      "inferenceSeconds": 1.5646888820047025,
+      "originalAdjacentMeanRGB": 4.330843598502493
+    },
+    {
+      "outputFrame": 83,
+      "sourceFrame": 83,
+      "PTS": "83/24",
+      "sourceNativeBGRSHA256": "4637fc16238ee612252263f86d346e9d0bc7861181fc3ae10a329659a978fd4b",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        98,
+        105,
+        675,
+        994
+      ],
+      "roundtripBodyBBox": [
+        98,
+        105,
+        675,
+        994
+      ],
+      "bodyBBoxMaxDeltaNativePx": 0,
+      "bodyMarginsNative": [
+        98,
+        105,
+        159,
+        118
+      ],
+      "roundtripMAE": 0.4678009391048312,
+      "actorRoundtripMAE": 0.6691117419539574,
+      "inferenceSeconds": 1.100624204002088,
+      "originalAdjacentMeanRGB": 4.7315155070188455
+    },
+    {
+      "outputFrame": 84,
+      "sourceFrame": 84,
+      "PTS": "84/24",
+      "sourceNativeBGRSHA256": "bef7b64cfa8a81e78a54a977722d28e0ba857f3856a936827d113d28c613e611",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        108,
+        109,
+        648,
+        1011
+      ],
+      "roundtripBodyBBox": [
+        108,
+        109,
+        648,
+        1011
+      ],
+      "bodyBBoxMaxDeltaNativePx": 0,
+      "bodyMarginsNative": [
+        108,
+        109,
+        186,
+        101
+      ],
+      "roundtripMAE": 0.47359594338917355,
+      "actorRoundtripMAE": 0.6808140977910151,
+      "inferenceSeconds": 1.2554882989934413,
+      "originalAdjacentMeanRGB": 5.362442779589278
+    },
+    {
+      "outputFrame": 85,
+      "sourceFrame": 85,
+      "PTS": "85/24",
+      "sourceNativeBGRSHA256": "714fae54d1f0d6d61887e0c68aa035431465dac3745cd4c7b12f42622573c40b",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        126,
+        116,
+        641,
+        1020
+      ],
+      "roundtripBodyBBox": [
+        126,
+        116,
+        641,
+        1020
+      ],
+      "bodyBBoxMaxDeltaNativePx": 0,
+      "bodyMarginsNative": [
+        126,
+        116,
+        193,
+        92
+      ],
+      "roundtripMAE": 0.4587290599175336,
+      "actorRoundtripMAE": 0.6492624593965434,
+      "inferenceSeconds": 1.1430279720079852,
+      "originalAdjacentMeanRGB": 6.001395646073069
+    },
+    {
+      "outputFrame": 86,
+      "sourceFrame": 86,
+      "PTS": "86/24",
+      "sourceNativeBGRSHA256": "108dbc9dbc4c63294ed141b57690de9d45911e47d27029f14d03b9be6ff1d74c",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        147,
+        124,
+        633,
+        1031
+      ],
+      "roundtripBodyBBox": [
+        147,
+        124,
+        633,
+        1031
+      ],
+      "bodyBBoxMaxDeltaNativePx": 0,
+      "bodyMarginsNative": [
+        147,
+        124,
+        201,
+        81
+      ],
+      "roundtripMAE": 0.4594439556268654,
+      "actorRoundtripMAE": 0.6376326036406665,
+      "inferenceSeconds": 1.335859265003819,
+      "originalAdjacentMeanRGB": 6.268878781866593
+    },
+    {
+      "outputFrame": 87,
+      "sourceFrame": 87,
+      "PTS": "87/24",
+      "sourceNativeBGRSHA256": "aa2a38d82a6915d5c2895004f4b1de8ca7f3c650401d124b459d4a8838d60514",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        172,
+        126,
+        622,
+        1036
+      ],
+      "roundtripBodyBBox": [
+        172,
+        127,
+        622,
+        1047
+      ],
+      "bodyBBoxMaxDeltaNativePx": 11,
+      "bodyMarginsNative": [
+        172,
+        126,
+        212,
+        76
+      ],
+      "roundtripMAE": 0.4554245093134126,
+      "actorRoundtripMAE": 0.6294400242694861,
+      "inferenceSeconds": 1.2033129170013126,
+      "originalAdjacentMeanRGB": 6.211018235771095
+    },
+    {
+      "outputFrame": 88,
+      "sourceFrame": 88,
+      "PTS": "88/24",
+      "sourceNativeBGRSHA256": "8852a7522bd66719bccb391d8ad404d990c6194143a7f219bb96e1835ad3347c",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        199,
+        140,
+        606,
+        1031
+      ],
+      "roundtripBodyBBox": [
+        199,
+        140,
+        606,
+        1030
+      ],
+      "bodyBBoxMaxDeltaNativePx": 1,
+      "bodyMarginsNative": [
+        199,
+        140,
+        228,
+        81
+      ],
+      "roundtripMAE": 0.46689806428238706,
+      "actorRoundtripMAE": 0.6484140504583434,
+      "inferenceSeconds": 1.2920465849892935,
+      "originalAdjacentMeanRGB": 6.0115425645095435
+    },
+    {
+      "outputFrame": 89,
+      "sourceFrame": 89,
+      "PTS": "89/24",
+      "sourceNativeBGRSHA256": "23049b31b5bab684b2818a844ff3bff09ee3e19aed77eb4350e77e40d27ab836",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        228,
+        140,
+        585,
+        1056
+      ],
+      "roundtripBodyBBox": [
+        228,
+        140,
+        585,
+        1056
+      ],
+      "bodyBBoxMaxDeltaNativePx": 0,
+      "bodyMarginsNative": [
+        228,
+        140,
+        249,
+        56
+      ],
+      "roundtripMAE": 0.45662067468327494,
+      "actorRoundtripMAE": 0.6368496858077355,
+      "inferenceSeconds": 1.3612829960038653,
+      "originalAdjacentMeanRGB": 6.297871055673447
+    },
+    {
+      "outputFrame": 90,
+      "sourceFrame": 90,
+      "PTS": "90/24",
+      "sourceNativeBGRSHA256": "bc89bdf346b7cfa9d82451c65e2a8a2808dc4e2b31cb2b441d62a57cbe14a791",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        256,
+        141,
+        578,
+        1020
+      ],
+      "roundtripBodyBBox": [
+        256,
+        141,
+        578,
+        1020
+      ],
+      "bodyBBoxMaxDeltaNativePx": 0,
+      "bodyMarginsNative": [
+        256,
+        141,
+        256,
+        92
+      ],
+      "roundtripMAE": 0.4600100495143454,
+      "actorRoundtripMAE": 0.6414949753618128,
+      "inferenceSeconds": 1.2749997889914084,
+      "originalAdjacentMeanRGB": 5.922891183456112
+    },
+    {
+      "outputFrame": 91,
+      "sourceFrame": 91,
+      "PTS": "91/24",
+      "sourceNativeBGRSHA256": "4839afeb9920d6422317a72d5016f7823c21f0dba4d498f46d83d3dbdc13851d",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        0,
+        144,
+        592,
+        1112
+      ],
+      "roundtripBodyBBox": [
+        0,
+        144,
+        592,
+        1112
+      ],
+      "bodyBBoxMaxDeltaNativePx": 0,
+      "bodyMarginsNative": [
+        0,
+        144,
+        242,
+        0
+      ],
+      "roundtripMAE": 0.46142438567131905,
+      "actorRoundtripMAE": 0.6607616740304025,
+      "inferenceSeconds": 1.3988728170079412,
+      "originalAdjacentMeanRGB": 6.397223228611356
+    },
+    {
+      "outputFrame": 92,
+      "sourceFrame": 92,
+      "PTS": "92/24",
+      "sourceNativeBGRSHA256": "50a02c87c3dda17f74145a7d8210c2b63970767b6a48494b99fe1f6156754f02",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        0,
+        139,
+        602,
+        1112
+      ],
+      "roundtripBodyBBox": [
+        0,
+        139,
+        602,
+        1112
+      ],
+      "bodyBBoxMaxDeltaNativePx": 0,
+      "bodyMarginsNative": [
+        0,
+        139,
+        232,
+        0
+      ],
+      "roundtripMAE": 0.46718919828166244,
+      "actorRoundtripMAE": 0.6655867453872442,
+      "inferenceSeconds": 1.3080290939979022,
+      "originalAdjacentMeanRGB": 6.380577911771303
+    },
+    {
+      "outputFrame": 93,
+      "sourceFrame": 93,
+      "PTS": "93/24",
+      "sourceNativeBGRSHA256": "4ed2f57dba0a92fbe583004fc1d956eea37231c31f3e189e01a14ddc1d9c5463",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        0,
+        124,
+        608,
+        1112
+      ],
+      "roundtripBodyBBox": [
+        0,
+        124,
+        608,
+        1112
+      ],
+      "bodyBBoxMaxDeltaNativePx": 0,
+      "bodyMarginsNative": [
+        0,
+        124,
+        226,
+        0
+      ],
+      "roundtripMAE": 0.45986340424063626,
+      "actorRoundtripMAE": 0.6512652618580564,
+      "inferenceSeconds": 1.2607528139924398,
+      "originalAdjacentMeanRGB": 6.877081428382474
+    },
+    {
+      "outputFrame": 94,
+      "sourceFrame": 94,
+      "PTS": "94/24",
+      "sourceNativeBGRSHA256": "7d5861c75e0f19aad69f697218b3b7010886d768e260250541836bf94664e499",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        150,
+        115,
+        610,
+        1020
+      ],
+      "roundtripBodyBBox": [
+        150,
+        115,
+        610,
+        1020
+      ],
+      "bodyBBoxMaxDeltaNativePx": 0,
+      "bodyMarginsNative": [
+        150,
+        115,
+        224,
+        92
+      ],
+      "roundtripMAE": 0.4669340067514334,
+      "actorRoundtripMAE": 0.6583621252319503,
+      "inferenceSeconds": 1.223562918996322,
+      "originalAdjacentMeanRGB": 7.527829894357895
+    },
+    {
+      "outputFrame": 95,
+      "sourceFrame": 95,
+      "PTS": "95/24",
+      "sourceNativeBGRSHA256": "290fd31bcd0db06a9a76dbaa428f3325ebecf7ea3e9e1ecd2f68838cf0d7bc70",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        137,
+        107,
+        609,
+        1014
+      ],
+      "roundtripBodyBBox": [
+        137,
+        107,
+        609,
+        1014
+      ],
+      "bodyBBoxMaxDeltaNativePx": 0,
+      "bodyMarginsNative": [
+        137,
+        107,
+        225,
+        98
+      ],
+      "roundtripMAE": 0.4660900775782252,
+      "actorRoundtripMAE": 0.6641363696897057,
+      "inferenceSeconds": 1.1780447589990217,
+      "originalAdjacentMeanRGB": 7.33947338532052
+    },
+    {
+      "outputFrame": 96,
+      "sourceFrame": 96,
+      "PTS": "96/24",
+      "sourceNativeBGRSHA256": "31ca92f8d65bd0b7f85e0f93ebeab626ffcd8f2518de8072dfd6af1fc400c31e",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        121,
+        103,
+        607,
+        996
+      ],
+      "roundtripBodyBBox": [
+        121,
+        103,
+        607,
+        996
+      ],
+      "bodyBBoxMaxDeltaNativePx": 0,
+      "bodyMarginsNative": [
+        121,
+        103,
+        227,
+        116
+      ],
+      "roundtripMAE": 0.47679338543553645,
+      "actorRoundtripMAE": 0.6779584993576763,
+      "inferenceSeconds": 1.3572396859963192,
+      "originalAdjacentMeanRGB": 6.41358280282249
+    },
+    {
+      "outputFrame": 97,
+      "sourceFrame": 97,
+      "PTS": "97/24",
+      "sourceNativeBGRSHA256": "ade980b74d83f7d3c94f771d660124a6afc35622c65f64b9aa280970c5709f36",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        104,
+        98,
+        604,
+        969
+      ],
+      "roundtripBodyBBox": [
+        104,
+        98,
+        604,
+        969
+      ],
+      "bodyBBoxMaxDeltaNativePx": 0,
+      "bodyMarginsNative": [
+        104,
+        98,
+        230,
+        143
+      ],
+      "roundtripMAE": 0.464670709475585,
+      "actorRoundtripMAE": 0.6552835929340175,
+      "inferenceSeconds": 1.137919956992846,
+      "originalAdjacentMeanRGB": 6.187456150187764
+    },
+    {
+      "outputFrame": 98,
+      "sourceFrame": 98,
+      "PTS": "98/24",
+      "sourceNativeBGRSHA256": "e2614ca3fd929544f0ebeeb5abbf091b4efc74e681a30dbdbbc1014f6513131d",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        89,
+        94,
+        601,
+        957
+      ],
+      "roundtripBodyBBox": [
+        89,
+        95,
+        601,
+        957
+      ],
+      "bodyBBoxMaxDeltaNativePx": 1,
+      "bodyMarginsNative": [
+        89,
+        94,
+        233,
+        155
+      ],
+      "roundtripMAE": 0.47588404096866394,
+      "actorRoundtripMAE": 0.6800608907332729,
+      "inferenceSeconds": 1.5723974340071436,
+      "originalAdjacentMeanRGB": 5.620937422723691
+    },
+    {
+      "outputFrame": 99,
+      "sourceFrame": 99,
+      "PTS": "99/24",
+      "sourceNativeBGRSHA256": "8b69aa217c49a6ba7e4244574a95ba34b97bf516e7f08128b65435f7cb1432da",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        74,
+        92,
+        630,
+        962
+      ],
+      "roundtripBodyBBox": [
+        74,
+        92,
+        630,
+        962
+      ],
+      "bodyBBoxMaxDeltaNativePx": 0,
+      "bodyMarginsNative": [
+        74,
+        92,
+        204,
+        150
+      ],
+      "roundtripMAE": 0.47339646268596636,
+      "actorRoundtripMAE": 0.6714680001298828,
+      "inferenceSeconds": 1.1198100119945593,
+      "originalAdjacentMeanRGB": 5.077306140698951
+    },
+    {
+      "outputFrame": 100,
+      "sourceFrame": 100,
+      "PTS": "100/24",
+      "sourceNativeBGRSHA256": "3d5e029d892e68c6d5dd722b5d2ae36710ea2ca3541e6d305b4be4cbbc8dcd69",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        63,
+        91,
+        655,
+        962
+      ],
+      "roundtripBodyBBox": [
+        63,
+        91,
+        655,
+        962
+      ],
+      "bodyBBoxMaxDeltaNativePx": 0,
+      "bodyMarginsNative": [
+        63,
+        91,
+        179,
+        150
+      ],
+      "roundtripMAE": 0.4809278476499376,
+      "actorRoundtripMAE": 0.7010633823181471,
+      "inferenceSeconds": 1.117633214002126,
+      "originalAdjacentMeanRGB": 4.578923551806037
+    },
+    {
+      "outputFrame": 101,
+      "sourceFrame": 101,
+      "PTS": "101/24",
+      "sourceNativeBGRSHA256": "de3aa9122d8d7eaffd04a52804904826351065044011eefbb6b6ee5df1359a00",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        59,
+        92,
+        668,
+        962
+      ],
+      "roundtripBodyBBox": [
+        59,
+        92,
+        668,
+        962
+      ],
+      "bodyBBoxMaxDeltaNativePx": 0,
+      "bodyMarginsNative": [
+        59,
+        92,
+        166,
+        150
+      ],
+      "roundtripMAE": 0.4697763372036184,
+      "actorRoundtripMAE": 0.668074371504479,
+      "inferenceSeconds": 1.223189537995495,
+      "originalAdjacentMeanRGB": 4.662118866058233
+    },
+    {
+      "outputFrame": 102,
+      "sourceFrame": 102,
+      "PTS": "102/24",
+      "sourceNativeBGRSHA256": "0802b773b04a447ba83f2dd828e6210bf1f5888dad638ba7b558647ab67762c9",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        60,
+        94,
+        668,
+        966
+      ],
+      "roundtripBodyBBox": [
+        60,
+        94,
+        668,
+        966
+      ],
+      "bodyBBoxMaxDeltaNativePx": 0,
+      "bodyMarginsNative": [
+        60,
+        94,
+        166,
+        146
+      ],
+      "roundtripMAE": 0.4705731817423759,
+      "actorRoundtripMAE": 0.6833625574953622,
+      "inferenceSeconds": 1.0794479359901743,
+      "originalAdjacentMeanRGB": 4.53604634278189
+    },
+    {
+      "outputFrame": 103,
+      "sourceFrame": 103,
+      "PTS": "103/24",
+      "sourceNativeBGRSHA256": "2ebc8f969f755e20eaeb5a3e9021f55a09115c32d21bcdac61acaf9ea16e7136",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        66,
+        98,
+        654,
+        978
+      ],
+      "roundtripBodyBBox": [
+        66,
+        98,
+        654,
+        979
+      ],
+      "bodyBBoxMaxDeltaNativePx": 1,
+      "bodyMarginsNative": [
+        66,
+        98,
+        180,
+        134
+      ],
+      "roundtripMAE": 0.46509411176095095,
+      "actorRoundtripMAE": 0.6747260891757154,
+      "inferenceSeconds": 1.188547711004503,
+      "originalAdjacentMeanRGB": 5.277156691912657
+    },
+    {
+      "outputFrame": 104,
+      "sourceFrame": 104,
+      "PTS": "104/24",
+      "sourceNativeBGRSHA256": "a95252444e81664612e0ae9cc1043b24ace094e19d025f1f4ca4dfacf7584880",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        79,
+        103,
+        625,
+        1001
+      ],
+      "roundtripBodyBBox": [
+        79,
+        103,
+        625,
+        1001
+      ],
+      "bodyBBoxMaxDeltaNativePx": 0,
+      "bodyMarginsNative": [
+        79,
+        103,
+        209,
+        111
+      ],
+      "roundtripMAE": 0.46846731248095047,
+      "actorRoundtripMAE": 0.6794689129674291,
+      "inferenceSeconds": 1.0578451129986206,
+      "originalAdjacentMeanRGB": 6.034508723956087
+    },
+    {
+      "outputFrame": 105,
+      "sourceFrame": 105,
+      "PTS": "105/24",
+      "sourceNativeBGRSHA256": "e85145f8931e8c8b877a7dd85fd88944c5924c8e757ed874ccd5eac2f5c51521",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        100,
+        112,
+        593,
+        1014
+      ],
+      "roundtripBodyBBox": [
+        100,
+        112,
+        593,
+        1014
+      ],
+      "bodyBBoxMaxDeltaNativePx": 0,
+      "bodyMarginsNative": [
+        100,
+        112,
+        241,
+        98
+      ],
+      "roundtripMAE": 0.45394475786277455,
+      "actorRoundtripMAE": 0.6503409591880763,
+      "inferenceSeconds": 1.062576597003499,
+      "originalAdjacentMeanRGB": 6.90322130784581
+    },
+    {
+      "outputFrame": 106,
+      "sourceFrame": 106,
+      "PTS": "106/24",
+      "sourceNativeBGRSHA256": "8fa3d0c069458ecf15f7b18b9f77a7aafbb94a4173b6fb0546ae92ced4700f01",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        126,
+        122,
+        586,
+        1018
+      ],
+      "roundtripBodyBBox": [
+        126,
+        122,
+        587,
+        1018
+      ],
+      "bodyBBoxMaxDeltaNativePx": 1,
+      "bodyMarginsNative": [
+        126,
+        122,
+        248,
+        94
+      ],
+      "roundtripMAE": 0.45656101018465806,
+      "actorRoundtripMAE": 0.6586047619047619,
+      "inferenceSeconds": 1.0519291059899842,
+      "originalAdjacentMeanRGB": 7.265973552093577
+    },
+    {
+      "outputFrame": 107,
+      "sourceFrame": 107,
+      "PTS": "107/24",
+      "sourceNativeBGRSHA256": "a9016337e74293f99592fb5779234676292a38ab6919685bb7130c589ca531f1",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        154,
+        139,
+        574,
+        1025
+      ],
+      "roundtripBodyBBox": [
+        154,
+        139,
+        574,
+        1026
+      ],
+      "bodyBBoxMaxDeltaNativePx": 1,
+      "bodyMarginsNative": [
+        154,
+        139,
+        260,
+        87
+      ],
+      "roundtripMAE": 0.4532036241510389,
+      "actorRoundtripMAE": 0.6573720645988619,
+      "inferenceSeconds": 1.1423943469999358,
+      "originalAdjacentMeanRGB": 6.827842042912432
+    },
+    {
+      "outputFrame": 108,
+      "sourceFrame": 108,
+      "PTS": "108/24",
+      "sourceNativeBGRSHA256": "04893599ba73439e40d8d247db397765c03c8a0facabed57501da26d7598861e",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        185,
+        146,
+        560,
+        1027
+      ],
+      "roundtripBodyBBox": [
+        185,
+        146,
+        560,
+        1030
+      ],
+      "bodyBBoxMaxDeltaNativePx": 3,
+      "bodyMarginsNative": [
+        185,
+        146,
+        274,
+        85
+      ],
+      "roundtripMAE": 0.4592779014198713,
+      "actorRoundtripMAE": 0.6643340792341733,
+      "inferenceSeconds": 0.9692236600094475,
+      "originalAdjacentMeanRGB": 6.184574642444318
+    },
+    {
+      "outputFrame": 109,
+      "sourceFrame": 109,
+      "PTS": "109/24",
+      "sourceNativeBGRSHA256": "97b7e9483665f8695abf05bb253fd32aacde51c29a1c4d846968e4aecac84520",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        220,
+        150,
+        584,
+        1030
+      ],
+      "roundtripBodyBBox": [
+        220,
+        150,
+        584,
+        1030
+      ],
+      "bodyBBoxMaxDeltaNativePx": 0,
+      "bodyMarginsNative": [
+        220,
+        150,
+        250,
+        82
+      ],
+      "roundtripMAE": 0.4469021904778336,
+      "actorRoundtripMAE": 0.6515623127888628,
+      "inferenceSeconds": 1.050036012995406,
+      "originalAdjacentMeanRGB": 6.646013405103256
+    },
+    {
+      "outputFrame": 110,
+      "sourceFrame": 110,
+      "PTS": "110/24",
+      "sourceNativeBGRSHA256": "0e2e4156b9cc5349dab84638f5186934def96d1a455142cc45c7fe0ddd62a12f",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        251,
+        151,
+        601,
+        1020
+      ],
+      "roundtripBodyBBox": [
+        251,
+        151,
+        601,
+        1020
+      ],
+      "bodyBBoxMaxDeltaNativePx": 0,
+      "bodyMarginsNative": [
+        251,
+        151,
+        233,
+        92
+      ],
+      "roundtripMAE": 0.4549461150504057,
+      "actorRoundtripMAE": 0.656261667191309,
+      "inferenceSeconds": 1.1038002590066753,
+      "originalAdjacentMeanRGB": 6.439131788094704
+    },
+    {
+      "outputFrame": 111,
+      "sourceFrame": 111,
+      "PTS": "111/24",
+      "sourceNativeBGRSHA256": "63f3ae4d4a143976358ab33928902a602cf6996ed1ce9922d13f0bf42b4a1898",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        220,
+        148,
+        615,
+        1019
+      ],
+      "roundtripBodyBBox": [
+        220,
+        148,
+        615,
+        1019
+      ],
+      "bodyBBoxMaxDeltaNativePx": 0,
+      "bodyMarginsNative": [
+        220,
+        148,
+        219,
+        93
+      ],
+      "roundtripMAE": 0.451097395464923,
+      "actorRoundtripMAE": 0.6335866466669984,
+      "inferenceSeconds": 1.2344572419970063,
+      "originalAdjacentMeanRGB": 6.5893166761554784
+    },
+    {
+      "outputFrame": 112,
+      "sourceFrame": 112,
+      "PTS": "112/24",
+      "sourceNativeBGRSHA256": "4df6f6cfaa21cc4d4aca9f48868fc13a0cc6302870b35a1a45d77134081a523b",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        192,
+        142,
+        626,
+        1018
+      ],
+      "roundtripBodyBBox": [
+        192,
+        142,
+        625,
+        1018
+      ],
+      "bodyBBoxMaxDeltaNativePx": 1,
+      "bodyMarginsNative": [
+        192,
+        142,
+        208,
+        94
+      ],
+      "roundtripMAE": 0.45831931577040524,
+      "actorRoundtripMAE": 0.6436433907219076,
+      "inferenceSeconds": 1.6531189909874229,
+      "originalAdjacentMeanRGB": 6.07047275848386
+    },
+    {
+      "outputFrame": 113,
+      "sourceFrame": 113,
+      "PTS": "113/24",
+      "sourceNativeBGRSHA256": "ecfdf65f24691eeb58dcc3505c9675bee05297695ade5fd143da8c648260fd6d",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        167,
+        134,
+        632,
+        1012
+      ],
+      "roundtripBodyBBox": [
+        167,
+        134,
+        632,
+        1012
+      ],
+      "bodyBBoxMaxDeltaNativePx": 0,
+      "bodyMarginsNative": [
+        167,
+        134,
+        202,
+        100
+      ],
+      "roundtripMAE": 0.4556268654141435,
+      "actorRoundtripMAE": 0.6307470507689067,
+      "inferenceSeconds": 1.308391639002366,
+      "originalAdjacentMeanRGB": 7.303250205590923
+    },
+    {
+      "outputFrame": 114,
+      "sourceFrame": 114,
+      "PTS": "114/24",
+      "sourceNativeBGRSHA256": "acb6704c33e41dcaa5317e8038f0d9ce343424a13904c6b9394955077c6f83a6",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        151,
+        126,
+        636,
+        1011
+      ],
+      "roundtripBodyBBox": [
+        151,
+        126,
+        636,
+        1011
+      ],
+      "bodyBBoxMaxDeltaNativePx": 0,
+      "bodyMarginsNative": [
+        151,
+        126,
+        198,
+        101
+      ],
+      "roundtripMAE": 0.46529467073822955,
+      "actorRoundtripMAE": 0.654253796100186,
+      "inferenceSeconds": 1.7792831279948587,
+      "originalAdjacentMeanRGB": 7.306488622051999
+    },
+    {
+      "outputFrame": 115,
+      "sourceFrame": 115,
+      "PTS": "115/24",
+      "sourceNativeBGRSHA256": "81c1dc4f56ce0b6f19d71edbc2f9dd1632701b5bea2d76d7fda45907b7b50527",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        142,
+        119,
+        637,
+        1007
+      ],
+      "roundtripBodyBBox": [
+        142,
+        119,
+        637,
+        1007
+      ],
+      "bodyBBoxMaxDeltaNativePx": 0,
+      "bodyMarginsNative": [
+        142,
+        119,
+        197,
+        105
+      ],
+      "roundtripMAE": 0.46338864160470183,
+      "actorRoundtripMAE": 0.6506460820657314,
+      "inferenceSeconds": 1.35643450099451,
+      "originalAdjacentMeanRGB": 6.829477425254042
+    },
+    {
+      "outputFrame": 116,
+      "sourceFrame": 116,
+      "PTS": "116/24",
+      "sourceNativeBGRSHA256": "d32912ea198091992481210cd14bc5eda6496e25544e0e0af39df68bf2578f44",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        133,
+        114,
+        638,
+        995
+      ],
+      "roundtripBodyBBox": [
+        133,
+        114,
+        638,
+        995
+      ],
+      "bodyBBoxMaxDeltaNativePx": 0,
+      "bodyMarginsNative": [
+        133,
+        114,
+        196,
+        117
+      ],
+      "roundtripMAE": 0.479340628216851,
+      "actorRoundtripMAE": 0.6889036889036889,
+      "inferenceSeconds": 1.185527050998644,
+      "originalAdjacentMeanRGB": 5.734315065932865
+    },
+    {
+      "outputFrame": 117,
+      "sourceFrame": 117,
+      "PTS": "117/24",
+      "sourceNativeBGRSHA256": "e51c6e4b339caca147e1dfda017eff571077747ff43ca2be08d4245d90397d1d",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        120,
+        109,
+        640,
+        972
+      ],
+      "roundtripBodyBBox": [
+        120,
+        109,
+        640,
+        972
+      ],
+      "bodyBBoxMaxDeltaNativePx": 0,
+      "bodyMarginsNative": [
+        120,
+        109,
+        194,
+        140
+      ],
+      "roundtripMAE": 0.4669537751094089,
+      "actorRoundtripMAE": 0.6674256272809477,
+      "inferenceSeconds": 0.9576767329999711,
+      "originalAdjacentMeanRGB": 5.631663733761193
+    },
+    {
+      "outputFrame": 118,
+      "sourceFrame": 118,
+      "PTS": "118/24",
+      "sourceNativeBGRSHA256": "f2d88d6abf94941e7fce13c89cd26026cb108bb5f3f011df46ce3d69b1382d9c",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        110,
+        106,
+        642,
+        972
+      ],
+      "roundtripBodyBBox": [
+        110,
+        106,
+        641,
+        972
+      ],
+      "bodyBBoxMaxDeltaNativePx": 1,
+      "bodyMarginsNative": [
+        110,
+        106,
+        192,
+        140
+      ],
+      "roundtripMAE": 0.4750562859065266,
+      "actorRoundtripMAE": 0.7002023648916753,
+      "inferenceSeconds": 1.3078897420055,
+      "originalAdjacentMeanRGB": 4.85662800694696
+    },
+    {
+      "outputFrame": 119,
+      "sourceFrame": 119,
+      "PTS": "119/24",
+      "sourceNativeBGRSHA256": "d66e05cfc797baf0875b5cab623468e134a3edbe53d7f0d79e314ee81b80c040",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        103,
+        104,
+        664,
+        974
+      ],
+      "roundtripBodyBBox": [
+        103,
+        104,
+        664,
+        974
+      ],
+      "bodyBBoxMaxDeltaNativePx": 0,
+      "bodyMarginsNative": [
+        103,
+        104,
+        170,
+        138
+      ],
+      "roundtripMAE": 0.4775639919718901,
+      "actorRoundtripMAE": 0.6918173709268284,
+      "inferenceSeconds": 1.2722485489939572,
+      "originalAdjacentMeanRGB": 4.659960520792
+    },
+    {
+      "outputFrame": 120,
+      "sourceFrame": 120,
+      "PTS": "120/24",
+      "sourceNativeBGRSHA256": "8a8ac474153d5a8f909cbe26ffc450b8f4c77e51bdd799a921c90444bcf67be7",
+      "outputGeometry": [
+        3,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      "sourceBodyBBox": [
+        94,
+        102,
+        684,
+        975
+      ],
+      "roundtripBodyBBox": [
+        94,
+        102,
+        684,
+        975
+      ],
+      "bodyBBoxMaxDeltaNativePx": 0,
+      "bodyMarginsNative": [
+        94,
+        102,
+        150,
+        137
+      ],
+      "roundtripMAE": 0.48118483630361897,
+      "actorRoundtripMAE": 0.734035168641709,
+      "inferenceSeconds": 1.0592744070017943,
+      "originalAdjacentMeanRGB": 4.227519782734963
+    }
+  ],
+  "authority": "Historical full-body motion-transfer donor, ce771, from the existing project. This is not the exact524b approved close-up source and is not yet an approved landing-page replacement.",
+  "allFrameThresholdBoundsWithin1NativePixelPass": false,
+  "thresholdBoundsCaveat": "Brightness>55 can connect the studiofloor to the runner mask, so this mechanical bounding-box metric is not a reliable anatomy or complete-body measurement. Maxdelta11px and apparentzero margins are retained as instrument limitations, not a geometry PASS. Independent fixed-grid decoded feature registration is required.",
+  "productionIntegration": "Isolated review only. Original landing-page blurry entry, zoom, freeze and B02 handoffs are not proved by this standalone upscale.",
+  "sourceDonorOriginalBytesRetained": true,
+  "publishedOutputs": [
+    {
+      "name": "fullbody-master.mp4",
+      "sha256": "880ceac757c2239cb06f86f7dc4c8fe79431aa0a25198f7ac8ffa00be1610f73",
+      "bytes": 10459046,
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "profile": "High",
+            "width": 2502,
+            "height": 3336,
+            "sample_aspect_ratio": "1:1",
+            "display_aspect_ratio": "3:4",
+            "pix_fmt": "yuv420p",
+            "level": 51,
+            "color_range": "tv",
+            "color_space": "bt709",
+            "color_transfer": "bt709",
+            "color_primaries": "bt709",
+            "r_frame_rate": "24/1",
+            "avg_frame_rate": "24/1",
+            "nb_frames": "121"
+          }
+        ],
+        "format": {
+          "duration": "5.041667"
+        }
+      },
+      "packets121": true,
+      "PTSExactlySourceGridWithinMicrosecond": true,
+      "allDurations1over24WithinMicrosecond": true,
+      "PTSCheckOrder": "Presentation-orderPTSsorted; originalsourcehasB-framepacketdecodeorder."
+    },
+    {
+      "name": "fullbody-review.mp4",
+      "sha256": "ee1371fa6243e78bd4f9205f8bc803dd95189f86e6351e97920e37f189c36567",
+      "bytes": 3563261,
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "profile": "High",
+            "width": 1080,
+            "height": 1440,
+            "sample_aspect_ratio": "1:1",
+            "display_aspect_ratio": "3:4",
+            "pix_fmt": "yuv420p",
+            "level": 40,
+            "color_range": "tv",
+            "color_space": "bt709",
+            "color_transfer": "bt709",
+            "color_primaries": "bt709",
+            "r_frame_rate": "24/1",
+            "avg_frame_rate": "24/1",
+            "nb_frames": "121"
+          }
+        ],
+        "format": {
+          "duration": "5.041667"
+        }
+      },
+      "packets121": true,
+      "PTSExactlySourceGridWithinMicrosecond": true,
+      "allDurations1over24WithinMicrosecond": true,
+      "PTSCheckOrder": "Presentation-orderPTSsorted; originalsourcehasB-framepacketdecodeorder."
+    },
+    {
+      "name": "fullbody-original.mp4",
+      "sha256": "a00c478ebd16bfaf67878f8859ee9604af32c0ea2bfbbc7af0c68e3c19c16f28",
+      "bytes": 2254469,
+      "ffprobe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "profile": "High",
+            "width": 834,
+            "height": 1112,
+            "sample_aspect_ratio": "1:1",
+            "display_aspect_ratio": "3:4",
+            "pix_fmt": "yuv420p",
+            "level": 32,
+            "r_frame_rate": "24/1",
+            "avg_frame_rate": "24/1",
+            "nb_frames": "121"
+          }
+        ],
+        "format": {
+          "duration": "5.041667"
+        }
+      },
+      "packets121": true,
+      "PTSExactlySourceGridWithinMicrosecond": true,
+      "allDurations1over24WithinMicrosecond": true,
+      "PTSCheckOrder": "Presentation-orderPTSsorted; originalsourcehasB-framepacketdecodeorder."
+    },
+    {
+      "name": "poster.jpg",
+      "sha256": "252ea579bfdf70af2e1a92fc10c0be81b526d6245c02862fb207f011d9d22cba",
+      "bytes": 165110
+    }
+  ],
+  "metadataOnlyCorrections": [
+    {
+      "name": "fullbody-master.mp4",
+      "previousSHA256": "e3280aa4b74c2eefb31cda9238a5ec852f72b1ce46efd6fd19db5624719c2d43",
+      "finalSHA256": "880ceac757c2239cb06f86f7dc4c8fe79431aa0a25198f7ac8ffa00be1610f73",
+      "level_idc": 51,
+      "metadataOnlyNoPixelReencode": true
+    },
+    {
+      "name": "fullbody-review.mp4",
+      "previousSHA256": "ecbdeeec6bb73876261dba3c001b744f3e60c540e1b800578575fc4fafb88579",
+      "finalSHA256": "ee1371fa6243e78bd4f9205f8bc803dd95189f86e6351e97920e37f189c36567",
+      "level_idc": 40,
+      "metadataOnlyNoPixelReencode": true
+    }
+  ]
+}

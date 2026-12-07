@@ -1,0 +1,63 @@
+.runner-upscale-study{background:#090e0f;color:#f3f0e8;min-height:100svh;font-family:inherit}
+.upscale-review-stage{height:100svh;min-height:480px;position:relative;overflow:hidden;background:#090e0f;outline-offset:-4px}
+.upscale-review-art,.upscale-review-backlight,.upscale-review-ink,.upscale-review-evidence-ink{position:absolute;inset:0;pointer-events:none}
+.upscale-review-plane{position:absolute;left:0;top:0;width:834px;height:1112px;transform-origin:0 0;will-change:transform;opacity:1;transition:opacity 440ms linear}
+.upscale-review-plane video{display:block;width:834px;height:1112px;max-width:none;max-height:none;object-fit:fill}
+.upscale-review-backlight{background:#090e0f;opacity:0;transition:opacity 440ms linear}
+.upscale-review-backlight img{position:absolute;left:var(--review-b-x,0px);top:var(--review-b-y,0px);width:var(--review-b-width,1920px);height:var(--review-b-height,1080px);max-width:none;object-fit:fill;mask-image:linear-gradient(to bottom,#000 92.5%,transparent 100%)}
+.upscale-review-evidence-ink{display:none}
+.upscale-review-ink{opacity:0;background:linear-gradient(to right,transparent 41%,#090e0f 51.7%);transition:opacity 500ms ease}
+.upscale-review-stage:is([data-review-phase="question"],[data-review-phase="backlight"],[data-review-phase="evidence"]) .upscale-review-ink{opacity:1}
+.upscale-review-stage:is([data-review-phase="ready"],[data-review-phase="playing"],[data-review-phase="paused"],[data-review-phase="held"],[data-review-phase="error"]) :is(.upscale-review-ink,.upscale-review-evidence-ink){opacity:0;transition:none}
+.upscale-review-stage:is([data-review-phase="backlight"],[data-review-phase="evidence"]) .upscale-review-backlight{opacity:1}
+.upscale-review-stage:is([data-review-phase="backlight"],[data-review-phase="evidence"]) .upscale-review-plane{opacity:0}
+.upscale-review-header{position:absolute;inset:0 0 auto;z-index:5;display:flex;align-items:center;gap:20px;padding:18px clamp(20px,4vw,48px);font-size:14px}
+.upscale-review-header p{margin-left:auto;opacity:.65;font-size:13px}
+.upscale-review-wordmark{font-size:42px;letter-spacing:-.08em;line-height:1}.upscale-review-wordmark sup{font-size:10px;vertical-align:top;line-height:1;margin:5px 0 0 4px;display:inline-block;letter-spacing:0}
+.upscale-review-modes{display:flex;gap:5px;max-width:100%;padding:4px;border:1px solid #f3f0e830;border-radius:30px;background:#142021b3;backdrop-filter:blur(12px)}
+.upscale-review-modes button{min-height:38px;padding:8px 15px;border-radius:24px;white-space:nowrap;font-size:14px;line-height:1.2}
+.upscale-review-modes button[aria-pressed="true"]{background:#f3f0e8;color:#111817}
+.upscale-review-notebar{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;margin-bottom:27px}
+.upscale-review-notebar .upscale-review-download{margin:0;padding:12px 4px;font-size:14px}
+.upscale-review-stage:is([data-review-phase="question"],[data-review-phase="backlight"],[data-review-phase="evidence"]) .upscale-review-header{visibility:hidden}
+.upscale-review-stage:is([data-review-phase="question"],[data-review-phase="backlight"],[data-review-phase="evidence"]) .upscale-review-actions{top:max(8px,env(safe-area-inset-top,0px));bottom:auto;left:auto;right:clamp(20px,4vw,48px)}
+.upscale-review-question,.upscale-review-evidence{position:absolute;left:51.7%;right:clamp(28px,5.2vw,76px);top:50%;transform:translateY(-50%);z-index:3;opacity:0;visibility:hidden;pointer-events:none;transition:opacity 500ms ease;min-width:0}
+.upscale-review-question h1{margin:0;font-size:clamp(38px,5.3vw,88px);font-weight:400;letter-spacing:-.06em;line-height:1.02;text-wrap:balance}
+.upscale-review-question em{display:block;color:#e9bf9b}
+.upscale-review-stage:is([data-review-phase="question"],[data-review-phase="backlight"]) .upscale-review-question{opacity:1;visibility:visible}
+.upscale-review-stage[data-review-phase="evidence"] .upscale-review-evidence{opacity:1;visibility:visible;pointer-events:auto}
+.upscale-review-kicker,.upscale-review-source{font-size:14px;color:#c0c6bf;line-height:1.35}
+.upscale-review-evidence h2{font-size:clamp(26px,3.2vw,48px);font-weight:400;letter-spacing:-.045em;line-height:1.08;margin:18px 0 25px;text-wrap:balance}
+.upscale-review-lead{font-size:clamp(16px,1.6vw,23px);line-height:1.35;margin-bottom:16px}
+.upscale-review-evidence ul{padding:0;margin:0 0 20px;list-style:none}
+.upscale-review-evidence li{display:grid;grid-template-columns:118px 1fr;align-items:center;gap:18px;padding:13px 0;border-top:1px solid #f3f0e847}
+.upscale-review-evidence li:last-child{border-bottom:1px solid #f3f0e847}
+.upscale-review-evidence strong{font-size:clamp(44px,4.8vw,70px);font-weight:400;letter-spacing:-.07em;line-height:1;color:#e9bf9b}
+.upscale-review-evidence li span{font-size:clamp(15px,1.6vw,21px);line-height:1.25}
+.upscale-review-evidence li a{display:block;font-size:14px;text-decoration:underline;text-underline-offset:3px;margin-top:9px;color:#c9cec6}
+.upscale-review-actions{position:absolute;z-index:6;bottom:20px;left:clamp(20px,4vw,48px);display:flex;align-items:center;flex-wrap:wrap;gap:12px;font-size:14px;max-width:calc(100% - 40px)}
+.upscale-review-actions button{min-height:42px;padding:9px 15px;border:1px solid #f3f0e847;border-radius:24px;background:#0e1719c9;backdrop-filter:blur(10px)}
+.upscale-review-actions a{padding:12px 5px;text-decoration:underline;text-underline-offset:4px;color:#c7cdc7}
+.upscale-review-progress{position:absolute;z-index:6;left:0;bottom:0;width:100%;height:2px;appearance:none;border:0;background:#ffffff15;pointer-events:none}
+.upscale-review-progress::-webkit-progress-bar{background:#ffffff15}.upscale-review-progress::-webkit-progress-value{background:#e9bf9b}.upscale-review-progress::-moz-progress-bar{background:#e9bf9b}
+.upscale-review-message{position:absolute;left:24px;right:24px;bottom:85px;z-index:6;max-width:440px;padding:14px;background:#142021e8;border:1px solid #f3f0e840;border-radius:14px;font-size:15px;line-height:1.35}
+.upscale-review-note{padding:35px clamp(24px,5vw,72px) 54px;max-width:840px;font-size:16px;line-height:1.5;color:#c6cec7}
+.upscale-review-note p+p{margin-top:16px}.upscale-review-note a{display:inline-block;margin-top:24px;text-decoration:underline;text-underline-offset:5px}
+@media(max-width:720px){
+ .upscale-review-header{padding:15px 22px}.upscale-review-header p{font-size:12px}.upscale-review-wordmark{font-size:38px}
+ .upscale-review-modes button{padding:8px 12px;font-size:13px;min-height:36px}
+ .upscale-review-question,.upscale-review-evidence{left:24px;right:24px;top:auto;bottom:calc(14px + env(safe-area-inset-bottom,0px));transform:none}
+ .upscale-review-question{text-align:center}.upscale-review-question h1{font-size:clamp(33px,8.9vw,49px);line-height:1.04}
+ .upscale-review-evidence{max-height:calc(100svh - 132px);overflow:auto;overscroll-behavior:auto;scrollbar-width:thin}
+ .upscale-review-evidence h2{font-size:clamp(25px,7vw,35px);margin:14px 0 18px}.upscale-review-lead{font-size:16px;margin-bottom:13px}
+ .upscale-review-evidence li{grid-template-columns:81px 1fr;gap:12px;padding:12px 0}.upscale-review-evidence strong{font-size:48px}.upscale-review-evidence li span{font-size:15px}
+ .upscale-review-evidence li a{font-size:13px;margin-top:8px}.upscale-review-kicker,.upscale-review-source{font-size:12px}
+ .upscale-review-evidence ul{margin-bottom:15px}
+ .upscale-review-ink{background:linear-gradient(to bottom,transparent var(--review-ink-start,100%),#090e0f var(--review-ink-end,100%))}
+ .upscale-review-evidence-ink{display:block;opacity:0;background:linear-gradient(to bottom,transparent var(--review-evidence-ink-start,100%),#090e0f var(--review-evidence-ink-end,100%));transition:opacity 500ms ease}
+ .upscale-review-stage[data-review-phase="evidence"] .upscale-review-evidence-ink{opacity:1}
+ .upscale-review-stage:is([data-review-phase="question"],[data-review-phase="backlight"],[data-review-phase="evidence"]) .upscale-review-actions{top:max(6px,env(safe-area-inset-top,0px));left:auto;right:22px;gap:7px}
+ .upscale-review-actions{bottom:18px;font-size:13px}.upscale-review-actions button{min-height:38px;padding:8px 12px}
+ .upscale-review-message{bottom:85px}
+}
+@media(prefers-reduced-motion:reduce){.upscale-review-plane,.upscale-review-backlight,.upscale-review-ink,.upscale-review-evidence-ink,.upscale-review-question,.upscale-review-evidence{transition:none}}

@@ -1,5 +1,9 @@
 # EVA landing refinement
 
+## Latest owner direction — original full-body footage and local upscale
+
+The new generated runner was rejected because her proportions changed. Do not use that result, its still, its loop, or any generated limbs. No more credits or paid generation are authorized for this repair. Recover the original clear full-body video and its original reference, enlarge existing pixels locally without changing body geometry, and extend the zoom from that photographic support. Preserve the published landing until a coherent original-source candidate passes the accumulated checks. The current working brief is `docs/runner-original-fullbody-upscale-20261207.md`; earlier source choices below are historical and do not waive the owner's current full-body requirement. Do not describe upscaling alone as restoring anatomy that was cropped out of a source.
+
 ## Published approved original runner — 7 December 2026
 
 The approved original-source integration is live on Vercel/main and public review Site104, UI commit `6f8bc7ec98af1a2bcf61700764caf02e1acb018c`. Read [the current completed checklist and release](docs/runner-original-integration-20261207.md) first. It supersedes the older analysis-only, extended-arm and preview-only directions below. Ten independent lenses completed three review rounds; the last desktop wall-edge seam is resolved. Fresh live checks pass 48/48 on Vercel and 37/37 on the Site. Source assets and all 389 protected application/lower-content files are recorded. No new generation or credits were used. Preserve authored original upper-body framing, natural proportions and original dark centred B02; do not restore the synthetic extended arm. Physical iPhone/Safari timing remains unverified. Customer-domain/account/payment cutover stays on hold. Later documentation-only HEAD differs from the deployed UI SHA.
