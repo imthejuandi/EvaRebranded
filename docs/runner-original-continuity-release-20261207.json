@@ -1,0 +1,330 @@
+{
+  "status": "PUBLISHED_ISOLATED_WIP_NOT_ACCEPTED",
+  "ownerRequest": "Use original runner footage, match the held runner to the approved backlight, add same-runner and no-cut gates; create a separate version.",
+  "recordDate": "2026-12-07",
+  "publication": {
+    "status": "succeeded",
+    "reviewOnly": true,
+    "mainPromotion": false,
+    "siteVersion": 112,
+    "siteVersionId": "appgprj_6ae2409926cc819180f1453af398551d~appgver_1e01fca157cc819188b2c5a260037cd0",
+    "deploymentId": "appgdep_6b172c09d2c08191a4a656108835b0c9",
+    "deployedUICommit": "e6d59ad672eae7461dbfc8a1c19a1775869f38aa",
+    "english": "https://eva-content-review.jdlagop.chatgpt.site/en/review/runner-original-continuity",
+    "spanish": "https://eva-content-review.jdlagop.chatgpt.site/es/review/runner-original-continuity",
+    "audience": "existing public audience preserved",
+    "mainGitHubCommitPreserved": "fd177e2261e3d745dfee2adeca5693de2373c2a8",
+    "mainVercelUICommitPreserved": "ec96cb44f01e2e58d73546637bfa795ccae534b8"
+  },
+  "branch": "review/original-runner-continuity-20261207",
+  "runtimeFingerprint": "2dce40eb52464045f830ddc903952663b2d15c5e3558a4c4c6a9bac99528cdfa",
+  "source": {
+    "originalVideoSHA256": "cc4aef11e207d178ad5f69a4950f45f7915375610767b714f6fba4d343e473e0",
+    "nativeRaster": [
+      1920,
+      1080
+    ],
+    "fps": 60,
+    "frames": 300,
+    "heldActualFrame": 299,
+    "backlight": "Original approved centred dark B02, identity registration",
+    "heldHeadNCC": 0.9977889,
+    "sameHeldPortraitToBacklight": "Bounded actual-phone/desktop pass; no Topaz runner or A255 hand overlay in this route",
+    "historicalOriginalAndB02AssetsPreserved": true
+  },
+  "creditSpend": 0,
+  "review": {
+    "feedbackRoundsUsed": 3,
+    "limitReached": true,
+    "originalFailedRunsRetained": true,
+    "unanimousApproval": false,
+    "all27Passed": false,
+    "actualCaptures": 1091,
+    "adjacentPairsAnalyzed": 1089,
+    "sourceFramesReviewed": 448,
+    "sourceAdjacentPairsReviewed": 446,
+    "cameraSamples": 4200,
+    "cameraLayouts": 14,
+    "prewordCapturesWithZeroReadingInk": 372,
+    "normalReverseTestsFailed": 4,
+    "responsiveAttempts": 9,
+    "staticPortraitVisualFailures": 3,
+    "physicalSafariVerified": false
+  },
+  "preservation": {
+    "GitHubMainReportedByRoot": "fd177 unchanged",
+    "publishedDefaultUI": "ec96cb44f01e2e58d73546637bfa795ccae534b8",
+    "freshProtectedCounts": {
+      "total": 389,
+      "identical": 388,
+      "intentionalModified": [
+        "components/story/ReportUnderstanding.tsx"
+      ]
+    },
+    "oldRunnerAssetsIdentical": 176,
+    "defaultSSR": {
+      "cases": 22,
+      "passed": 22
+    },
+    "actualDefaultNavigation": {
+      "cases": 2,
+      "assertions": 8,
+      "pass": true,
+      "report": "../controls/round3/DEFAULTS.json",
+      "boundary": "Actual wordmark navigation in the same browser; observed document reload, not same-document SPA proof."
+    }
+  },
+  "remainingFindings": [
+    {
+      "id": "D-F01",
+      "finding": "Early blurred-hero to original A handoff visibly changes forearm pose, drops the trail and becomes briefly more defocused/darker."
+    },
+    {
+      "id": "D-F02",
+      "finding": "A thin cleanup-edge fringe remains on some late desktop frames."
+    },
+    {
+      "id": "C-F01",
+      "finding": "Full reverse into the blurred hero falls into static recovery in all4 normal EN/ES mobile/desktop flow tests."
+    },
+    {
+      "id": "C-F02",
+      "finding": "Ordinary desktop forward entry can intermittently recover to static before the first question."
+    },
+    {
+      "id": "R-F01",
+      "finding": "All3 static short/reduced views obscure the nose and mouth beneath text; enlarged text mostly hides the portrait."
+    }
+  ],
+  "requirements": [
+    {
+      "id": 1,
+      "requirement": "Same approved runner and photographic style",
+      "verdict": "PASS_SOURCE_SELECTION",
+      "assessment": "Exact original A movie and approved B02 are used; Topaz and rejected generated takes are excluded from this route. This does not waive the handoff failure in26."
+    },
+    {
+      "id": 2,
+      "requirement": "Approved backlight after Skip or recovery",
+      "verdict": "FAIL_STATIC_FRAMING",
+      "assessment": "Approved B02 is selected after Skip/fault/reduced motion, but all3 newly inspected static views obscure the nose and lower face beneath the text."
+    },
+    {
+      "id": 3,
+      "requirement": "HD photographic detail and natural proportions",
+      "verdict": "PARTIAL_NATIVE_HD_PASS",
+      "assessment": "Actual1920×1080 native video reaches held299 in two final captures. The changed focus/handoff still has a visible regression; no universal HD/detail guarantee."
+    },
+    {
+      "id": 4,
+      "requirement": "Rounded lilac backlight and coherent hair edge",
+      "verdict": "PASS_BOUNDED_ORIGINAL_B02",
+      "assessment": "Original B02 assets are unchanged; final A299→B0 and Q/E portrait/backlight are coherent in phone and desktop captures."
+    },
+    {
+      "id": 5,
+      "requirement": "Consistent scene field without hard overlaps",
+      "verdict": "FAIL_MASK_FRINGE",
+      "assessment": "Final desktop captures retain an approximately30DN horizontal mask fringe on the blank field."
+    },
+    {
+      "id": 6,
+      "requirement": "No premature reading shade or moving-source cut",
+      "verdict": "PASS_BOUNDED_PREWORD_SHADE",
+      "assessment": "All372 captured preword frames have zero independent reading ink. Other source-edge findings remain in27."
+    },
+    {
+      "id": 7,
+      "requirement": "Equal-speed reverse biomarker animation",
+      "verdict": "PARTIAL_SOURCE_PRESERVED_REVERSE_INCOMPLETE",
+      "assessment": "Signal dependencies remain unchanged, but full reverse fails in four new-route profiles, so end-to-end reverse acceptance is not granted."
+    },
+    {
+      "id": 8,
+      "requirement": "Hero furniture exits before zoom",
+      "verdict": "PASS_BOUNDED_FORWARD_OUTRO",
+      "assessment": "The final captured forward sequence removes surrounding hero furniture before the zoom; default sequencing is preserved."
+    },
+    {
+      "id": 9,
+      "requirement": "Registered blur-to-clear pose and position",
+      "verdict": "FAIL_HANDOFF_POSE_JUMP",
+      "assessment": "At the exclusive hero→A handoff the phone forearm/fist shifts about50–70px, with a focus/trail change."
+    },
+    {
+      "id": 10,
+      "requirement": "Normal1× cadence without catch-up",
+      "verdict": "PARTIAL_NATIVE_RATE_PASS",
+      "assessment": "Native playback remains1×, with final media/wall ratios near1.0; visible gait/pose handoff is not seamless."
+    },
+    {
+      "id": 11,
+      "requirement": "Smooth straight zoom without abrupt settling",
+      "verdict": "PARTIAL_CAMERA_MATH_PASS",
+      "assessment": "Support-aware C2 camera mathematics passes; the visible source/focus seam prevents whole-animation smoothness acceptance."
+    },
+    {
+      "id": 12,
+      "requirement": "Smooth contraction of blur trail/reflection",
+      "verdict": "FAIL_FOCUS_TRAIL_SEAM",
+      "assessment": "Final phone witnesses show an abrupt forearm/focus/trail change and transient extra defocus/darkness."
+    },
+    {
+      "id": 13,
+      "requirement": "Hold the actual final video frame",
+      "verdict": "PASS_BOUNDED_ACTUAL_299_HOLD",
+      "assessment": "Both final profiles hold native source299 through Q/E; no oldA255 hand patch or unrelated still promotion."
+    },
+    {
+      "id": 14,
+      "requirement": "Q/E runner position and scale remain identical",
+      "verdict": "PASS_BOUNDED_QE_GEOMETRY",
+      "assessment": "Each final captured profile has one exact Q/E camera matrix and coherent A299/B0 registration."
+    },
+    {
+      "id": 15,
+      "requirement": "Independent responsive text and maximum useful runner area",
+      "verdict": "FAIL_STATIC_AND_LARGE_TEXT_COMPOSITION",
+      "assessment": "Two ordinary mobile animated layouts keep the face and bottom copy readable. Static portraits overlap text, and200% text mostly obscures the portrait. Desktop ordinary entry can recover before its layout is presented."
+    },
+    {
+      "id": 16,
+      "requirement": "Desktop side copy without extra evidence shade",
+      "verdict": "PASS_BOUNDED_DESKTOP_PROFILE",
+      "assessment": "The captured1440×900 profile retains side copy and the approved original backlight; broader devices remain limited to separate math/responsive evidence."
+    },
+    {
+      "id": 17,
+      "requirement": "Natural forward exit into the real next chapter",
+      "verdict": "PARTIAL_FINAL_FORWARD_FLOW_PASS",
+      "assessment": "Two final captures pass the entire opening naturally. The preserved intermittent forward static-recovery observation prevents an always-normal claim."
+    },
+    {
+      "id": 18,
+      "requirement": "Bounded failure recovery without input traps",
+      "verdict": "PARTIAL_BOUNDED_RECOVERY_HEALTHY_FLOW_UNRELIABLE",
+      "assessment": "Both injected faults recover readably and release scrolling in3.479s/9.648s after retry. Intermittent ordinary desktop entry also falls back, so recovery success is not normal-animation acceptance."
+    },
+    {
+      "id": 19,
+      "requirement": "True reverse restores the moving hero",
+      "verdict": "FAIL_FOUR_PROFILES",
+      "assessment": "All four separate EN/ES phone/desktop full-reverse checks time out in approach. E→Q is not the same as full reverse to hero."
+    },
+    {
+      "id": 20,
+      "requirement": "Immediate system top and correct full replay",
+      "verdict": "NOT_VERIFIED_ON_FINAL_CANDIDATE",
+      "assessment": "The full-flow test stops on the true-reverse failure before reaching system-top/replay assertions. Existing implementation is preserved; it is not a fresh pass."
+    },
+    {
+      "id": 21,
+      "requirement": "Trusted Skip/Next/Back/keyboard/drift controls",
+      "verdict": "PARTIAL_CONTROLS",
+      "assessment": "Next/back between question and lighting are captured; phone Skip passes5/5. Desktop Skip prerequisite can recover early; keyboard and complete reverse navigation are not newly accepted."
+    },
+    {
+      "id": 22,
+      "requirement": "Calm/reduced/static keep B02 and the same meaning",
+      "verdict": "FAIL_STATIC_PORTRAIT_COMPOSITION",
+      "assessment": "Sources/citations remain readable, but all3 short/reduced static views hide the nose and mouth beneath the poster. Font200 text is readable while most portrait detail is hidden."
+    },
+    {
+      "id": 23,
+      "requirement": "Preserve EN/ES copy, clinical qualifications and CTAs",
+      "verdict": "PASS_EXACT_CONTENT_IDENTITY",
+      "assessment": "388/389 protected files match; the sole intentional change is guarded ReportUnderstanding framing, whose16 default SSR combinations match. Copy data remains unchanged."
+    },
+    {
+      "id": 24,
+      "requirement": "Preserve all accepted lower landing chapters",
+      "verdict": "PASS_EXACT_SOURCE_IDENTITY",
+      "assessment": "All other protected source and176 existing runner assets match; the original review context does not modify lower content."
+    },
+    {
+      "id": 25,
+      "requirement": "Deliver a separate version while preserving main",
+      "verdict": "PASS_ISOLATED_WIP_DELIVERY_ONLY",
+      "assessment": "Public Site112 publishes only additive EN/ES review routes. UIe6d59ad matches the checked build. GitHub/mainfd177 and Vercel/main UIec96 remain unchanged. Default landing passes22SSR and8 browser assertions."
+    },
+    {
+      "id": 26,
+      "requirement": "Same appearance/pose/clothing from zoom through hold/backlight",
+      "verdict": "FAIL_WHOLE_CHAIN__FINAL_BACKLIGHT_MATCH_PASS",
+      "assessment": "Original A299/B0 identity passes source and captured endpoint checks. The earlier hero→A handoff remains visibly discontinuous, so the whole requirement fails."
+    },
+    {
+      "id": 27,
+      "requirement": "No hard asset edge or accidentally truncated visible limb",
+      "verdict": "FAIL_STRICT_NO_EDGE_AND_RESPONSIVE_VISIBILITY",
+      "assessment": "A thin1px late desktop cleanup fringe remains visible. Static portraits are partly hidden by text.4200 camera-bound samples in14 layouts and two ordinary mobile layouts do not establish universal no-cut acceptance."
+    }
+  ],
+  "delivery": {
+    "all16ImmutableMediaHTTP200CORSAndSHA": true,
+    "mediaReceipt": "docs/runner-original-continuity-media-20261207.json",
+    "package": {
+      "archive": "/workspace/eva-runner-final/QA/original-continuity-20261207/original-continuity-site.tar.gz",
+      "compressedBytes": 248321257,
+      "expandedTarBytes": 259266560,
+      "sha256": "7835b9fd96d6fcb8029567781f48fce7c1a2fe54c46e9b1d0975db42e0b6bb21",
+      "files": 971,
+      "ownerAssetsExternallyMapped": 15,
+      "originalAssetsExternallyMapped": 16,
+      "all38HistoricalArchiveDownloadsIncluded": true,
+      "originalLandingAndB02Included": true,
+      "scope": "Complete landing and all prior routes. Only verified externally hosted duplicate media omitted from Site archive; repository originals retained."
+    },
+    "liveHTTP": [
+      {
+        "path": "/en/review/runner-original-continuity",
+        "httpStatus": 200,
+        "bytes": 181220,
+        "sha256": "0a6b0876c947c90f1e80a9d786ae5f65c5d75794b701c7a583c98717ac40aa7a",
+        "originalBridgeSSR": false,
+        "topazViewportSSR": false
+      },
+      {
+        "path": "/es/review/runner-original-continuity",
+        "httpStatus": 200,
+        "bytes": 186634,
+        "sha256": "d7b582fbb7417ac351fee6c40cfe7ea5b9d0c5cd2252a0bcc4c09c66eef29724",
+        "originalBridgeSSR": false,
+        "topazViewportSSR": false
+      },
+      {
+        "path": "/en",
+        "httpStatus": 200,
+        "bytes": 180732,
+        "sha256": "0c64172541bdc4070972c9d701ab010d0dea20884c5967c1523e33a43c054b8c",
+        "originalBridgeSSR": false,
+        "topazViewportSSR": false
+      },
+      {
+        "path": "/es",
+        "httpStatus": 200,
+        "bytes": 186123,
+        "sha256": "edf681ef9a4f27e0bae18719ed9257c5670a822647bc9a67c34256e145eaac1e",
+        "originalBridgeSSR": false,
+        "topazViewportSSR": false
+      },
+      {
+        "path": "/_next/static/chunks/ScrollStory-DnADBgfd.js",
+        "httpStatus": 200,
+        "bytes": 206414,
+        "sha256": "c80947d89dbd32013c036f27f87c3969204c722a5ed711cb6b1df908fe861379",
+        "matchesCheckedBuild": true
+      }
+    ],
+    "livePhoneOriginalNativeBlobDecoded": true,
+    "livePhoneScope": "Asset decoding/source selection only; no live end-to-end acceptance claim."
+  },
+  "evidenceRoot": "/workspace/eva-runner-final/QA/original-continuity-20261207",
+  "finalReports": [
+    "frames/DELIVERY-REVIEW.json",
+    "controls/round3/FINAL-CONTROLS-WIP.json",
+    "responsive/round3/RESPONSIVE-WIP-R3.json",
+    "adjudication/FINAL-SOURCE-DEFAULT-AUDIT.json"
+  ],
+  "next": "Owner review only. Do not merge or promote this candidate into main, claim100% acceptance, spend generation credits or silently reopen the capped design campaign."
+}

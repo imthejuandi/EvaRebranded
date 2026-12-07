@@ -3,7 +3,7 @@
 
 ## Active owner direction: original runner continuity review — 7 December 2026
 
-**Candidate is NOT accepted:** final forward playback reaches original frame299 and the matching B02, but the three-round review cap is reached with an early pose/focus cut, a thin desktop cleanup fringe and normal reverse falling back to static. Publish only the isolated review routes with these limits disclosed; preserve main and do not claim27/27, ten unanimous judges or perfect transitions.
+**Published only as public review Site112, UIe6d59ad; candidate is NOT accepted:** final forward playback reaches original frame299 and the matching B02, but the three-round review cap is reached with an early pose/focus cut, a thin desktop cleanup fringe normal reverse falling back to static, intermittent desktop entry recovery, and obscured static portraits. Publish only the isolated review routes with these limits disclosed; preserve main and do not claim27/27, ten unanimous judges or perfect transitions.
 
 The owner rejects the Topaz source for this transition because its runner visibly changes appearance when switching into the original backlit portrait. Create a NEW isolated review version using the original footage that actually matches the approved B02 runner. Preserve the published main and existing review landing while preparing the new version. The new branch is `review/original-runner-continuity-20261207`.
 
