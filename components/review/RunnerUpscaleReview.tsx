@@ -5,6 +5,7 @@ import {useSiteLanguage} from '@/components/site/SiteLanguage';
 import {reportUnderstanding} from '@/lib/site-content/report-understanding';
 import {runnerCameraTravel,runnerSceneEndpoint} from '@/components/story/runner-camera';
 import {RUNNER_REFERENCE_PORTRAIT} from '@/components/story/runner-scene-review';
+import {useRunnerVideoSource} from '@/components/story/use-runner-video-source';
 import './runner-upscale-review.css';
 
 const BASE='/art/runner-scroll/original-fullbody-upscale-20261207/';
@@ -37,6 +38,9 @@ export default function RunnerUpscaleReview(){
   const focusFrame=useRef(0);
   const transition=useRef(0),afterHold=useRef(0),layout=useRef<Layout>({width:393,height:844,questionTop:690,evidenceTop:430});
   const src=BASE+(mode==='earlier'||smallSource?'fullbody-original.mp4':'fullbody-review.mp4');
+  // Sites can answer a byte-range request with 200/full content. Resolve the
+  // complete short film to a seekable Blob before choosing its first frame.
+  const playableSrc=useRunnerVideoSource(src,true);
   const changePhase=useCallback((value:Phase)=>{phaseRef.current=value;if(root.current)root.current.dataset.reviewPhase=value;setPhase(value);},[]);
   const focusControl=useCallback((name:string)=>{
     cancelAnimationFrame(focusFrame.current);
@@ -88,7 +92,7 @@ export default function RunnerUpscaleReview(){
     }else fail();
   },[smallSource,es,changePhase,fail]);
   // A fast 404 can arrive before hydration attaches the React error handler.
-  useEffect(()=>{if(film.current?.error)mediaError();},[src,mediaError]);
+  useEffect(()=>{if(film.current?.error)mediaError();},[src,playableSrc,mediaError]);
   const start=useCallback(async(restart=false)=>{
     const video=film.current;if(!video)return;
     root.current?.scrollIntoView({block:'start',behavior:'instant'});
@@ -100,9 +104,11 @@ export default function RunnerUpscaleReview(){
       await waitFor(video,'loadedmetadata',()=>video.readyState>=1);
       if(token!==serial.current)return;
       if(restart||['ready','held','question','backlight','evidence','error'].includes(phaseRef.current)){
-        video.currentTime=modeRef.current==='zoom'?SOURCE.start:0;
+        const target=modeRef.current==='zoom'?SOURCE.start:0;
+        video.currentTime=target;
         await waitFor(video,'seeked',()=>!video.seeking);
         if(token!==serial.current)return;
+        if(Math.abs(video.currentTime-target)>.025)throw new Error('Opening frame unavailable');
         elapsed.current=0;paint(0);
       }
       video.defaultPlaybackRate=1;video.playbackRate=1;await video.play();
@@ -169,7 +175,7 @@ export default function RunnerUpscaleReview(){
     <section ref={root} className="upscale-review-stage" data-review-phase={phase} data-review-mode={mode} data-reduced-motion={reduced} data-source-family="ce771-existing" tabIndex={0} onKeyDown={keyboard} aria-label={es?'Estudio del vídeo anterior con zoom':'Earlier footage zoom study'}>
       <div className="upscale-review-art" aria-hidden="true">
         <div ref={surface} className="upscale-review-plane">
-          <video key={src} ref={film} data-runner-review-film src={src} poster={BASE+'poster.jpg'} width={SOURCE.width} height={SOURCE.height} muted playsInline preload="auto" disablePictureInPicture disableRemotePlayback
+          <video key={src} ref={film} data-runner-review-film data-runner-review-source={src} src={playableSrc} poster={BASE+'poster.jpg'} width={SOURCE.width} height={SOURCE.height} muted playsInline preload="auto" disablePictureInPicture disableRemotePlayback
             onLoadedData={()=>{const v=film.current;if(!v)return;if(phaseRef.current==='ready'){v.currentTime=modeRef.current==='zoom'?SOURCE.start:0;paint(0);}}}
             onError={mediaError}
             onEnded={()=>{if(modeRef.current==='zoom')hold();else changePhase('held');}}/>
