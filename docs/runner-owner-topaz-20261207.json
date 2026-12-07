@@ -1,0 +1,417 @@
+{
+  "status": "REVIEWED_ROUND2_AWAITING_PUBLICATION",
+  "date": "2026-12-07",
+  "ownerInstruction": "Use owner-uploaded Topaz file for actual landing zoom and preserve all25 accumulated requirements. No new generation.",
+  "source": {
+    "filename": "ElevenLabs_video_topaz-video-upscale_2026-12-07T18_26_24.mp4",
+    "sha256": "9c3e3d825d132f8bd135a423e5b9e1f383aaee0c0699885fcd4f2c23d60afd06",
+    "repositoryPath": "public/art/runner-scroll/owner-topaz-20261207/master-topaz-original.mp4",
+    "originalURL": "https://d2ol7oe51mr4n9.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/5195801d-406c-46cd-8acf-6cf02e83bb8b.mp4",
+    "raster": [
+      2160,
+      2880
+    ],
+    "nativeFPS": 24,
+    "nativeFrames": 121,
+    "usedFrames": [
+      15,
+      117
+    ],
+    "playbackRate": 1,
+    "deliveryFPS": 60,
+    "deliveryFrames": 300,
+    "inventedMotionFrames": false
+  },
+  "runtimeSHA256": {
+    "components/story/RunnerScrollArc.tsx": "84e76a2b1bfd6230b5cd1b5bf69d936b8e1662e02e049dbf56903483a2c5a4db",
+    "components/story/runner-focus-frames.ts": "15e4c803b7023284e9a8f3e5dc88a883db3d048c88014c1dd10ffd95890fea26",
+    "components/story/runner-topaz-renderer.ts": "d03fbe788ffca9ff62b44ef5cac26ae7238a8286140a87c474fb0980833fafd8",
+    "components/story/runner-topaz-source.json": "1df4ca585444853973a75386eed3741d5ff00bf1fe3ab9e2356d65c18b0eb8df"
+  },
+  "runtimeFingerprint": "4e46f50c31896b608da0c8071a6aeca98baed8599a22e45cf2d8f2c375112a92",
+  "generationCredits": 0,
+  "generationJobs": [],
+  "deliveryReceipt": "docs/owner-topaz-delivery-20261207.json",
+  "reviewRound": 2,
+  "maxRounds": 3,
+  "round1Failures": [
+    "Legacy bust fade shortened full-body runner before question copy",
+    "Entry preroll hidden frames were not repainting the visible viewport at camera0",
+    "Original B0 lighting promoted abruptly"
+  ],
+  "round2Changes": [
+    "Reading shade follows actual incoming mobile words; no old torso edge",
+    "Every gate sample repaints while the camera remains at its entry pose",
+    "All3 original B layers enter together according to actually presented frames0\u201318"
+  ],
+  "protectedBaselineUI": "6f8bc7ec98af1a2bcf61700764caf02e1acb018c",
+  "protectedFiles": 389,
+  "existingRunnerAssets": 176,
+  "physicalSafariVerified": false,
+  "publications": {
+    "vercel": "PENDING",
+    "site": "PENDING"
+  },
+  "limitations": [
+    "Software Chromium viewport and all-frame checks do not certify physical iPhone/Safari performance.",
+    "Owner upload has native24fps gait;60Hz delivery repeats real poses rather than generating new ones."
+  ],
+  "customerDomainAccountPaymentDNSCutover": "ON_HOLD",
+  "roundLimitReached": false,
+  "remainingImplementationFindings": [],
+  "verification": {
+    "tenIndependentRoles": [
+      "source anatomy",
+      "source registration",
+      "native cadence and all-frame delivery",
+      "code and projection math",
+      "actual presented-frame review",
+      "responsive design",
+      "controls and ordinary scrolling",
+      "media recovery and accessibility",
+      "protected-content regression",
+      "overall25-point adjudication"
+    ],
+    "sourceFrames": 121,
+    "sourceAdjacentPairs": 120,
+    "forwardDeliveryFrames": 300,
+    "reverseDeliveryFrames": 300,
+    "cameraSamples": 600,
+    "normalActualViewportCasts": 695,
+    "normalActualAdjacentPairs": 693,
+    "mobileCastFPS": 23.55,
+    "desktopNativeCastFPS": 21.38,
+    "responsiveProfiles": 17,
+    "responsiveAssertions": 213,
+    "controlsAssertions": 62,
+    "accessibilityAndRecoveryCases": 18,
+    "accessibilityAndRecoveryAssertions": 106,
+    "pageJavaScriptErrors": 0,
+    "protectedFilesUnchanged": 389,
+    "oldRunnerAssetsUnchanged": 176,
+    "round1CorrectedFindings": 3,
+    "remainingConfirmedFindings": 0,
+    "mode": "Installed Chromium, actual trusted touch/wheel/control interactions and all actual captured frames; not physical Safari certification",
+    "observerStressRecord": "Earlier high-quality screencast caused existing decoder fallback; retained separately as fallback evidence. Normal native desktop captured at lighter JPEG80, everyNthFrame1 unchanged, with no product/threshold changes.",
+    "reports": {
+      "source": {
+        "path": "/workspace/eva-runner-final/QA/owner-topaz-runner-20261207/source-audit.json",
+        "sha256": "dc0a301e4a4e0ac9d898ac0772b23b0d6be14328ccb830dbbbe7c1dd995cc9ee"
+      },
+      "registration": {
+        "path": "/workspace/eva-runner-final/QA/owner-topaz-runner-20261207/registration.json",
+        "sha256": "5427a239ba5f36a0a6fa3df6820bebcb8758388b3135d14b695c0af0c78c0fd1"
+      },
+      "delivery": {
+        "path": "/workspace/eva-runner-final/QA/owner-topaz-runner-20261207/delivery-audit.json",
+        "sha256": "2bdc614ff38796693e2d7c7e65ca9107b7103be20990db35e9f2f7b596e4f356"
+      },
+      "code": {
+        "path": "/workspace/eva-runner-final/QA/owner-topaz-runner-20261207/judge-code.json",
+        "sha256": "44a819346a2272ea6722390828615f803920a4bf2a2cc452dd18dde6de4c30c4"
+      },
+      "actualFrames": {
+        "path": "/workspace/eva-runner-final/QA/owner-topaz-frame-review/ROUND2-REVIEW.json",
+        "sha256": "5c0cbfd7f825e9d3e6fd76c73349cb00e0ed39955ce8bdc2e602a7214995b3da"
+      },
+      "responsive": {
+        "path": "/workspace/eva-runner-final/QA/owner-topaz-integration-20261207/responsive/RESPONSIVE-R2.json",
+        "sha256": "7332c394660c3cc4ad2ca4b94b4d242f194d0d37c93cad3cba0dc4536097b05b"
+      },
+      "controls": {
+        "path": "/workspace/eva-runner-final/QA/owner-topaz-runner-20261207/controls/round2/FINAL-CONTROLS.json",
+        "sha256": "c2bd7b6f562923fda05956f223ea7242fd1d5971a3b117bb9755ba45f9d58c06"
+      },
+      "recovery": {
+        "path": "/workspace/eva-runner-final/QA/owner-topaz-runner-20261207/accessibility/round2/ACCESSIBILITY-R2.json",
+        "sha256": "885d10e31f06966546530b63bf1248ea9d8f9d35bf4b18f9f36a6becd45396ba"
+      },
+      "protection": {
+        "path": "/workspace/eva-runner-final/QA/owner-topaz-runner-20261207/judge-adjudicator-protected-round2.json",
+        "sha256": "db9f6cb02c42464894750eb4a915a1d4f7840da5fb6d6d768688a566fd8fad6a"
+      },
+      "assetBinding": {
+        "path": "/workspace/eva-runner-final/QA/owner-topaz-runner-20261207/judge-adjudicator-assets-round2.json",
+        "sha256": "6b538ec06e905a8939a0e9e1b060b7352988a3181208e71847be3220ffb2fd47"
+      }
+    },
+    "overallAdjudication": {
+      "status": "PASS_BOUNDED_24_CONTENT_AND_INTERACTION_REQUIREMENTS__RELEASE_PENDING",
+      "reportSHA256": "0f8d8b21c34c8296f5efbe005c972a53cf2088856edad53f1062caa7358e4805",
+      "rows": [
+        {
+          "id": 1,
+          "requirement": "Approved same runner; no rightward exit",
+          "status": "PASS_SOURCE_AND_PRESERVATION",
+          "evidence": [
+            "source-audit.json",
+            "judge-adjudicator-assets-round2.json",
+            "judge-adjudicator-protected-round2.json",
+            "../owner-topaz-frame-review/ROUND2-REVIEW.json"
+          ],
+          "assessment": "Owner9c3e original retained; only its uniformly projected A scene replaces the active zoom. Rejectedbc2d absent."
+        },
+        {
+          "id": 2,
+          "requirement": "Approved backlit endpoint after Skip and recovery",
+          "status": "PASS_RENDERED",
+          "evidence": [
+            "accessibility/round2/report.json",
+            "accessibility/round2/FAULTS.json",
+            "accessibility/round2/ACCESSIBILITY-R2.json"
+          ],
+          "assessment": "Approved original dark centred B02 in8static/Skip and6fault profiles, not unlit A portrait."
+        },
+        {
+          "id": 3,
+          "requirement": "Photographic detail and natural anatomy",
+          "status": "PASS_OWNER_SOURCE_AND_RENDERED_ENDPOINT",
+          "evidence": [
+            "source-audit.json",
+            "judge-adjudicator-assets-round2.json",
+            "../owner-topaz-frame-review/ROUND2-REVIEW.json"
+          ],
+          "assessment": "Owner2160x2880 body/hair geometry is retained without generated anatomy, local warp or old fist overlay. All121 source frames and native witnesses plus695 normal viewport casts support current anatomy/detail. CPU/media-failure fallback can be lower-resolution; universal always-HD on every decoder is not claimed."
+        },
+        {
+          "id": 4,
+          "requirement": "Rounded purple halo and hair edge",
+          "status": "PASS_BOUNDED_RENDERED_AND_CODE",
+          "evidence": [
+            "judge-adjudicator-protected-round2.json",
+            "accessibility/round2/report.json",
+            "../owner-topaz-integration-20261207/responsive/RESPONSIVE-R2.json",
+            "../owner-topaz-frame-review/ROUND2-REVIEW.json"
+          ],
+          "assessment": "OriginalB02 hold/first/bank exact hashes; phoneE broad lilac backlight inspected. Actual all-frame verdict pending separate gate."
+        },
+        {
+          "id": 5,
+          "requirement": "Consistent near-black field",
+          "status": "PASS_BOUNDED_SOURCE_CODE_AND_NATIVE_RENDERED",
+          "evidence": [
+            "source-audit.json",
+            "judge-adjudicator-assets-round2.json",
+            "../owner-topaz-frame-review/ROUND2-REVIEW.json"
+          ],
+          "assessment": "Normal native phone and desktop captures show one consistent near-black field without a visible source rectangle. The renderer floors only deep blacks to RGB9/14/15 and introduces no body alpha mask."
+        },
+        {
+          "id": 6,
+          "requirement": "Full moving support; shade only arrives with words",
+          "status": "PASS_BOUNDED_RENDERED",
+          "evidence": [
+            "../owner-topaz-frame-review/round2-all-frame-metrics.json",
+            "../owner-topaz-integration-20261207/responsive/RESPONSIVE-R2.json",
+            "../owner-topaz-frame-review/ROUND2-REVIEW.json"
+          ],
+          "assessment": "All199 preword native casts have zero reading ink. Mobile Q shade follows its actual text top minus10px, retaining body support until the words arrive. Phone and desktop normal source frames are visible throughout the zoom."
+        },
+        {
+          "id": 7,
+          "requirement": "Callouts reverse along same entrance at same speed",
+          "status": "PASS_EXACT_PRESERVATION",
+          "evidence": [
+            "judge-adjudicator-protected-round2.json",
+            "controls/round2/FINAL-CONTROLS.json"
+          ],
+          "assessment": "Protected signalclock/renderer unchanged; controls true return restores trackedmovinghero."
+        },
+        {
+          "id": 8,
+          "requirement": "Hero furniture gone before zoom",
+          "status": "PASS_BOUNDED_RENDERED_AND_IDENTITY",
+          "evidence": [
+            "judge-adjudicator-protected-round2.json",
+            "controls/round2/FINAL-CONTROLS.json",
+            "../owner-topaz-frame-review/ROUND2-REVIEW.json"
+          ],
+          "assessment": "All surrounding hero furniture and markers retract before the close-up in both primary native captures; unchanged sequencing dependencies are exact by hash."
+        },
+        {
+          "id": 9,
+          "requirement": "Registered blurred/clear position, scale and stride",
+          "status": "PASS_BOUNDED_REGISTRATION_AND_RENDERED",
+          "evidence": [
+            "registration.json",
+            "../owner-topaz-integration-20261207/RENDERER-CHECK.json",
+            "controls/round2/FINAL-CONTROLS.json",
+            "../owner-topaz-frame-review/ROUND2-REVIEW.json"
+          ],
+          "assessment": "Uniform measured entry maps owner15 to actual hero35, with143/238 alternate gate authority. R2 actual preroll offsets advance0..9 at fixedcamera0, release continuously, and no stale viewport pose jump remains. Photographic source alignment is bounded, not literal pixel identity."
+        },
+        {
+          "id": 10,
+          "requirement": "Native1x cadence; no catch-up acceleration",
+          "status": "PASS_BOUNDED_SOURCE_DELIVERY_AND_NATIVE_BROWSER",
+          "evidence": [
+            "delivery-audit.json",
+            "controls/round2/NORMAL-RAW.json",
+            "controls/round2/FINAL-CONTROLS.json",
+            "../owner-topaz-frame-review/ROUND2-REVIEW.json"
+          ],
+          "assessment": "All600 delivered samples preserve genuine24fps poses at1x. Controlled native ES desktop observes media/wall ratio1.000186, playbackRate1,43 native samples and full2160x2880 decoder. Earlier concurrent .7574 observation is retained as an inconclusive load-contended run; thresholds and product code were not changed."
+        },
+        {
+          "id": 11,
+          "requirement": "Smooth straight camera with no extra settling",
+          "status": "PASS_BOUNDED_CODE_AND_NATIVE_RENDERED",
+          "evidence": [
+            "judge-code.json",
+            "../owner-topaz-integration-20261207/RENDERER-CHECK.json",
+            "../owner-topaz-frame-review/ROUND2-REVIEW.json"
+          ],
+          "assessment": "Fresh600-sample maths and native phone/desktop all-pair visual review support straight uniform camera travel with the existing350ms ramps and no post255 settling. No local anatomy transform is used."
+        },
+        {
+          "id": 12,
+          "requirement": "Blur trail contracts without new detached anatomy",
+          "status": "PASS_SOURCE_AND_PHONE_RENDERED",
+          "evidence": [
+            "source-audit.json",
+            "MEDIA-BANK-INTEGRITY.json",
+            "registration.json",
+            "../owner-topaz-frame-review/ROUND2-REVIEW.json"
+          ],
+          "assessment": "Allsource121/120pairs and exactgate/releasebank endpoints reviewed; no hair trim or synthetic anatomy. Earlylowmotion sourcepairs retained honestly."
+        },
+        {
+          "id": 13,
+          "requirement": "Actual endpoint held without freeze-to-still jump",
+          "status": "PASS_BOUNDED_DELIVERY_AND_NATIVE_RENDERED",
+          "evidence": [
+            "delivery-audit.json",
+            "controls/round2/FINAL-CONTROLS.json",
+            "../owner-topaz-frame-review/ROUND2-REVIEW.json"
+          ],
+          "assessment": "Owner117 is held throughout delivery255..299. Native primary captures retain actual video at Q/E/reverseQ/replayE, with one exact endpoint projection and no unrelated portrait promotion."
+        },
+        {
+          "id": 14,
+          "requirement": "Q/E identical runner position and scale",
+          "status": "PASS_BOUNDED_RENDERED_AND_CODE",
+          "evidence": [
+            "../owner-topaz-frame-review/round2-all-frame-metrics.json",
+            "../owner-topaz-integration-20261207/responsive/RESPONSIVE-R2.json",
+            "controls/round2/FINAL-CONTROLS.json",
+            "../owner-topaz-frame-review/ROUND2-REVIEW.json"
+          ],
+          "assessment": "Q and E have the identical viewport projection and camera on all17 responsive profiles. B lighting blends actual frames0..18 across all three old layers; it does not change the camera."
+        },
+        {
+          "id": 15,
+          "requirement": "Independent responsive copy at bottom/safe area",
+          "status": "PASS_BOUNDED_RENDERED_AND_CODE",
+          "evidence": [
+            "../owner-topaz-integration-20261207/responsive/round2/results.json",
+            "../owner-topaz-integration-20261207/responsive/RESPONSIVE-R2.json"
+          ],
+          "assessment": "All17 responsive profiles pass213 assertions:12 English/Spanish ordinary viewports,4 enlarged-font profiles and one actual DPR3 1179x2532 raster. Mobile copy sits14px above viewport bottom. Enlarged/short-screen copy keeps accessible native scrolling; not everything is claimed to fit one viewport."
+        },
+        {
+          "id": 16,
+          "requirement": "Desktop side-copy ratio and no extra E shade",
+          "status": "PASS_BOUNDED_RENDERED_AND_CODE",
+          "evidence": [
+            "judge-adjudicator-protected-round2.json",
+            "../owner-topaz-integration-20261207/responsive/RESPONSIVE-R2.json",
+            "../owner-topaz-frame-review/ROUND2-REVIEW.json"
+          ],
+          "assessment": "All desktop ordinary profiles retain the51.7% side-copy boundary and add no mobile evidence shade. The obsolete bottom photo edge lies outside the Topaz viewport. Actual1440 Q and endpoint screenshots were inspected."
+        },
+        {
+          "id": 17,
+          "requirement": "Natural scrolling passes entire opening to next chapter",
+          "status": "PASS_BOUNDED_TRUSTED_GESTURES",
+          "evidence": [
+            "controls/round2/NORMAL-RAW.json",
+            "accessibility/round2/FAULTS.json",
+            "controls/round2/FINAL-CONTROLS.json",
+            "../owner-topaz-frame-review/ROUND2-REVIEW.json"
+          ],
+          "assessment": "Four final EN/ES phone/desktop normal profiles pass56 controls assertions; six supplemental reverse/top/replay assertions pass. Actual trusted touch/wheel gestures pass the complete opening into the real next chapter; no synthetic motion clock assignment."
+        },
+        {
+          "id": 18,
+          "requirement": "Bounded loading/failure escapes release input",
+          "status": "PASS_RENDERED",
+          "evidence": [
+            "accessibility/round2/FAULTS.json",
+            "accessibility/round2/ACCESSIBILITY-R2.json"
+          ],
+          "assessment": "Six final fault profiles pass32 assertions: metadata-readyState1 with null media error recovers to moving banks; unavailable native movies recover to moving banks; all A media/banks unavailable recover to approved static B02. Actual CDN network and fetch faults were injected. Trusted scrolling exits the full opening."
+        },
+        {
+          "id": 19,
+          "requirement": "True reverse restores actually moving blurred hero",
+          "status": "PASS_RENDERED",
+          "evidence": [
+            "controls/round2/MOVING-RETURN.json",
+            "controls/round2/FINAL-CONTROLS.json"
+          ],
+          "assessment": "2profiles actualtouch/wheel reverse; nativehero time and tracked signal advance, unpaused1x. No staleheldplate."
+        },
+        {
+          "id": 20,
+          "requirement": "Systemtop immediate, replay correctly registered",
+          "status": "PASS_RENDERED",
+          "evidence": [
+            "controls/round2/MOVING-RETURN.json",
+            "controls/round2/FINAL-CONTROLS.json"
+          ],
+          "assessment": "Systemtop duringAframe>30 returnshero\u2264140ms withoutreverse; replayreturnsQ."
+        },
+        {
+          "id": 21,
+          "requirement": "Actual Skip/Next/Back/focus/keyboard/drift",
+          "status": "PASS_BOUNDED_TRUSTED_CONTROLS",
+          "evidence": [
+            "accessibility/round2/report.json",
+            "controls/round2/NORMAL-RAW.json",
+            "accessibility/round2/ACCESSIBILITY-R2.json",
+            "controls/round2/FINAL-CONTROLS.json"
+          ],
+          "assessment": "Final controls62/62 and accessibility106/106 assertions pass. Actual normal Next/Back/Skip focus, reverse/top/replay and keyboard Space calm controls remain usable. Physical finger/safe-area behavior is not certified."
+        },
+        {
+          "id": 22,
+          "requirement": "Reduced/calm/static/Skip same approved B02 meaning",
+          "status": "PASS_BOUNDED_RENDERED",
+          "evidence": [
+            "accessibility/round2/report.json",
+            "accessibility/round2/ACCESSIBILITY-R2.json"
+          ],
+          "assessment": "Eight English/Spanish reduced-motion and Skip profiles plus four keyboard-activated calm profiles retain approved dark centred B02, natural aspect ratio, citations and ordinary scroll exit. No unlit portrait fallback."
+        },
+        {
+          "id": 23,
+          "requirement": "EN/ES claims, citations, LDL and CTAs preserved",
+          "status": "PASS_EXACT_PRESERVATION",
+          "evidence": [
+            "judge-adjudicator-protected-round2.json"
+          ],
+          "assessment": "389/389protectedapp/sourcefilesexact; no marketingmedicalcopy edits."
+        },
+        {
+          "id": 24,
+          "requirement": "All accepted lower landing chapters preserved",
+          "status": "PASS_EXACT_PRESERVATION",
+          "evidence": [
+            "judge-adjudicator-protected-round2.json"
+          ],
+          "assessment": "389/389protectedfiles+176/176oldassets exact. Lowerchapter story/kit logic checks rootPASS; natural exit reachesrealnextchapter."
+        },
+        {
+          "id": 25,
+          "requirement": "Exact reviewed candidate live on main/Site with receipts",
+          "status": "PENDING_PUBLICATION",
+          "evidence": [
+            "judge-adjudicator-protected-round2.json",
+            "judge-adjudicator-assets-round2.json"
+          ],
+          "assessment": "Root must bind actualtestedruntimehashes toGitHubcommit, succeededVercel+Sitesreceipts, exactEN/ESlivechecks and durablehandoff. Do not markfromGitHEADalone."
+        }
+      ]
+    }
+  }
+}

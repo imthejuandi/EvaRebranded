@@ -19,6 +19,8 @@ import {scrollArcSample, scrollArcTrack} from './runner-scroll-clock';
 import {createRunnerVideoScrubber} from './runner-video-scrubber';
 import {createRunnerTriggerPlayer, RUNNER_APPROACH_PLAYBACK_RATE, type RunnerTriggerState} from './runner-trigger-player';
 import {useRunnerVideoSource} from './use-runner-video-source';
+import {createRunnerTopazRenderer,type RunnerTopazSource} from './runner-topaz-renderer';
+import topazSource from './runner-topaz-source.json' with {type:'json'};
 import './runner-scroll-arc.css';
 
 const base = '/art/runner-scroll';
@@ -41,6 +43,10 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
   const {scenePosition}=useRunnerSceneReview();
   const copy = reportUnderstanding[locale];
   const layer = useRef<HTMLDivElement>(null);
+  const topazViewport=useRef<HTMLCanvasElement>(null);
+  const topazActive=mode==='trigger'&&topazSource.enabled;
+  const hiddenTopazSource=topazActive?{visibility:'hidden' as const}:undefined;
+  const topazLightingStyle=topazActive?{opacity:'var(--arc-topaz-b-mix,0)'}:undefined;
   const a = useRef<HTMLVideoElement>(null);
   const b = useRef<HTMLVideoElement>(null);
   const forwardLight = useRef<HTMLVideoElement>(null);
@@ -65,9 +71,13 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
   const [lightingFormat,setLightingFormat] = useState<string|null>(null);
   const [lightingReturnFormat,setLightingReturnFormat] = useState<string|null>(null);
   const [needsApproachPlate,setNeedsApproachPlate] = useState(false);
-  const cameraFile=(name:string,extension='mp4')=>format?name.includes('approach-complete')
-    ? `${supportLayout.assetBase}${name.split('/').pop()}-desktop.${extension}?v=${supportLayout.assetVersion}`
-    : `${base}/${name}-desktop.${extension}`:undefined;
+  const cameraFile=(name:string,extension='mp4')=>{
+    if(!format)return undefined;
+    if(!name.includes('approach-complete'))return `${base}/${name}-desktop.${extension}`;
+    const filename=`${name.split('/').pop()}-desktop.${extension}`;
+    if(topazActive)return (topazSource as RunnerTopazSource).assetFiles?.[filename]??`${topazSource.assetBase}${filename}?v=${topazSource.assetVersion}`;
+    return `${supportLayout.assetBase}${filename}?v=${supportLayout.assetVersion}`;
+  };
   const approachPath=mode!=='scroll'?(mode==='trigger'?cameraFile('final-20261204/approach-complete-60'):file('approach','mp4')):undefined;
   const lightPath=mode==='legacy'?file('light','mp4'):undefined;
   const returnPath=(name:string)=>mode==='trigger'&&returnFormat===format
@@ -95,16 +105,24 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
     const inputSurface=root.parentElement??stage;
     let registrationMask:RunnerRegistrationMask|undefined;
     let cameraPresentedProgress=0;
-    const cameraFrames = mode === 'trigger' && focusFrames.current ? createRunnerFocusFrames(focusFrames.current,'desktop',()=>registrationMask,true) : null;
+    const topazRenderer=topazActive&&topazViewport.current?createRunnerTopazRenderer(topazViewport.current,topazSource,originalHandoff.bToA):undefined;
+    const bankLayout=topazActive?{...supportLayout,sourceWidth:topazSource.nativeWidth,sourceHeight:topazSource.nativeHeight,sourceLeft:0,originalWidth:topazSource.nativeWidth,originalHeight:topazSource.nativeHeight,cellWidth:topazSource.cellWidth,cellHeight:topazSource.cellHeight,field:topazSource.field,assetBase:topazSource.assetBase,assetVersion:topazSource.assetVersion,assetFiles:(topazSource as RunnerTopazSource).assetFiles}:supportLayout;
+    const decodedFrames = mode === 'trigger' && focusFrames.current ? createRunnerFocusFrames(focusFrames.current,'desktop',topazActive?undefined:()=>registrationMask,true,bankLayout) : null;
+    const cameraFrames=decodedFrames&&topazRenderer?{
+      ...decodedFrames,
+      render(progress:number,reverse:boolean){const status=decodedFrames.render(progress,reverse);if(status==='ready')topazRenderer.use(focusFrames.current??undefined);return status;},
+      gate(index:number,offset:number,entering=false){const ready=decodedFrames.gate(index,offset,entering);if(ready){topazRenderer.use(focusFrames.current??undefined);paintCameraAt(cameraPresentedProgress,false);}return ready;},
+      hide(){decodedFrames.hide();topazRenderer.use(nativeState.direction==='reverse'?reverseA.current??approach:approach);}
+    }:decodedFrames;
     const mobileFocus = format === 'mobile' ? cameraFrames : null;
     const backlight = mode==='trigger' && litPortrait.current && forwardLight.current && reverseLight.current && litEndpoint.current
-      ? createRunnerBacklight(litPortrait.current,forwardLight.current,reverseLight.current,litEndpoint.current,'desktop',{bankURL:`${base}/review-b02/lighting-hd.pack`,sheetBase:`${base}/backlight-frames/desktop`,supportExposure:originalHandoff.exposures,edgeCanvas:litTopEdge.current??undefined,entryRepair:originalHand.current?{image:originalHand.current,exposures:originalHandoff.exposures}:undefined}) : undefined;
+      ? createRunnerBacklight(litPortrait.current,forwardLight.current,reverseLight.current,litEndpoint.current,'desktop',{bankURL:`${base}/review-b02/lighting-hd.pack`,sheetBase:`${base}/backlight-frames/desktop`,supportExposure:originalHandoff.exposures,edgeCanvas:litTopEdge.current??undefined,entryRepair:!topazActive&&originalHand.current?{image:originalHand.current,exposures:originalHandoff.exposures}:undefined}) : undefined;
     let warmedBacklight=false;
     let prefetchedBacklight=false;
     let preparedLighting=false, preparedLightingReturn=false;
     const visual = el.querySelector<HTMLElement>('.runner-arc-visual');
     let staticTransfer = false;
-    const gateFrames = [3,111,207];
+    const gateFrames = topazActive?('gateFrames' in topazSource?topazSource.gateFrames as number[]:[35,143,238]):[3,111,207];
     let gateRun: {index:number;offset:number;start:number;backFrom?:number;backAt?:number} | null = null;
     let activeGate = -1, lastNativeSample = -1, lastNativeAt = 0, closingShutterAt = 0;
     let leadSeconds = 0, leadStart = 0, leadReturnStart = 0, leadReturnFrom = 0;
@@ -133,9 +151,9 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
     let framePlayer: ReturnType<typeof createRunnerVideoScrubber> | undefined;
     let trigger: ReturnType<typeof createRunnerTriggerPlayer> | undefined;
     // In these phases the original narrow running source matches the incoming stride.
-    const matchPhases = [1/24, 44/24, 83/24];
+    const matchPhases = topazActive?gateFrames.map(frame=>frame/60):[1/24, 44/24, 83/24];
     const matched = (time: number) => matchPhases.some(t => Math.abs(time-t) <= 1.15/24);
-    const poseFrames = new Set([3,4,111,112,207,208]);
+    const poseFrames = new Set(topazActive?gateFrames.flatMap(frame=>[frame,frame+1]):[3,4,111,112,207,208]);
     const nativeRun=stage.querySelector<HTMLVideoElement>('[data-tracked-runner] video');
     const fullyBuffered=(video:HTMLVideoElement|null)=>{
       if(!video||video.error||!Number.isFinite(video.duration)||video.duration<=0)return false;
@@ -191,6 +209,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
           if(ctx){
             canvas.width=video.videoWidth;canvas.height=video.videoHeight;
             ctx.drawImage(video,0,0);el.dataset[key]='true';
+            if(key==='heldApproach')topazRenderer?.endpoint(canvas);
             return;
           }
         }
@@ -229,6 +248,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
       const present=(_:number,meta:VideoFrameCallbackMetadata)=>{
         if(cut && !nativeState.sampled && (nativeState.direction==='reverse')===reversing && (nativeState.phase==='hero'||nativeState.phase==='approach')){
           const time = reversing ? Math.max(0,video.duration-1/60-meta.mediaTime) : meta.mediaTime;
+          if(focusFrames.current?.hidden!==false)topazRenderer?.use(video);
           paintCameraAt(time/(RUNNER_APPROACH_LAST_FRAME/60),!reversing);
         }
         callback=video.requestVideoFrameCallback(present);
@@ -264,12 +284,18 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
       plate.width=approach.videoWidth;
       plate.height=approach.videoHeight;
       try{ctx.drawImage(approach,0,0);}catch{return;}
-      try{
+      topazRenderer?.use(plate);
+      if(topazActive){
+        field='rgb('+topazSource.field.join(' ')+')';stage.style.setProperty('--runner-field',field);topazRenderer?.field(field);
+        if(registrationMask)registrationMask.field=field;
+      }
+      if(!topazActive)try{
         const pixel=ctx.getImageData(plate.width-4,3,1,1).data;
         if(Math.max(pixel[0],pixel[1],pixel[2])<35){
           field='rgb('+pixel[0]+' '+pixel[1]+' '+pixel[2]+')';
           stage.style.setProperty('--runner-field',field);
           if(registrationMask)registrationMask.field=field;
+          topazRenderer?.field(field);
         }
       }catch{/* The authored ink also works when readback is restricted. */}
       entryPresented=true;
@@ -570,6 +596,13 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
       el.style.setProperty('--arc-portrait-x','0px');
       el.dataset.cameraFrame=String(pose.frame);
       el.dataset.cameraTravel=pose.travel.toFixed(6);
+      const exposed=nativeState.phase==='backlight'||nativeState.phase==='evidence';
+      if(topazActive){
+        const lightingFrame=exposed?Number(litPortrait.current?.dataset.backlightFrame??0):0;
+        el.style.setProperty('--arc-topaz-b-mix',step(lightingFrame,0,18).toFixed(7));
+      }
+      const supportGain=Number(approach.parentElement?.style.getPropertyValue('--runner-support-exposure')||1);
+      topazRenderer?.project(pose,layout.w,layout.h,exposed&&Number.isFinite(supportGain)?supportGain:1,layout,runnerCameraPose(1,cameraLayout()));
       if(allowReading&&cut&&!readingAt&&pose.frame>=RUNNER_CAMERA_ARRIVAL_FRAME){readingAt=performance.now();schedule();}
     };
     const measure = () => {
@@ -790,7 +823,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
           // plane, not the old cover-video rectangle. Fade that edge only
           // once the independent reading's first words become visible.
           const picturePose=runnerCameraPose(cameraPresentedProgress,cameraLayout());
-          const pictureBottom=picturePose.y+picturePose.rawScale*1080;
+          const pictureBottom=topazActive?layout.h:picturePose.y+picturePose.rawScale*1080;
           // Move the reading field with the incoming evidence words. Moving
           // it while those words are still invisible cuts through the elbow
           // and leaves the raised fist disconnected from the visible body.
@@ -813,8 +846,8 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
           // The original bust photograph has an authored lower edge. Its
           // separate reading field arrives with Q, then stays identical in E.
           const picturePose=runnerCameraPose(cameraPresentedProgress,cameraLayout());
-          const pictureBottom=picturePose.y+picturePose.rawScale*1080;
           const feather=Math.min(64,Math.max(32,layout.h*.055));
+          const pictureBottom=topazActive?layout.h+feather:picturePose.y+picturePose.rawScale*1080;
           el.style.setProperty('--arc-photo-edge-start',Math.max(0,pictureBottom-feather).toFixed(2)+'px');
           el.style.setProperty('--arc-photo-edge-end',Math.max(0,pictureBottom).toFixed(2)+'px');
           // Protect only the adjacent text column; the face is outside this fade.
@@ -1198,7 +1231,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
       const native=stage.querySelector<HTMLVideoElement>('[data-tracked-runner] video');
       if(nativeCb)native?.cancelVideoFrameCallback?.(nativeCb);
 
-      restoredFocus();restoredReverseFocus();stopHoldA();
+      restoredFocus();restoredReverseFocus();stopHoldA();topazRenderer?.dispose();
       stage.style.removeProperty('--runner-field');
       stage.style.removeProperty('--run-foreground');
       if(mode==='trigger')foregroundControls.forEach(node=>{node.inert=false;node.removeAttribute('aria-hidden');});
@@ -1226,17 +1259,18 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
 
   return <><div className="runner-arc" ref={layer} data-arc-beat="hero" data-arc-mode={mode} data-runner-scene={scenePosition} data-runner-refinement={mode==='trigger'?'review-b02':undefined} style={mode==='trigger'?{'--runner-a-width':supportLayout.sourceWidth,'--runner-a-height':supportLayout.sourceHeight,'--runner-a-left':supportLayout.sourceLeft} as CSSProperties:undefined}>
     <div className="runner-arc-visual" aria-hidden="true">
+      {topazActive&&<canvas ref={topazViewport} data-runner-topaz-viewport style={{position:'absolute',inset:0,width:'100%',height:'100%',pointerEvents:'none'}}/>}
       <div className="runner-arc-approach">
-        {mode==='trigger'?<canvas className="runner-arc-entry runner-arc-a-surface" ref={entryPlate}/>:<img alt="" src={file('entry')}/>}
-        <video className={mode==='trigger'?'runner-arc-a-surface':undefined} ref={a} data-runner-source={approachPath} src={approachSrc} preload="auto" muted playsInline disablePictureInPicture disableRemotePlayback/>
-        {mode==='trigger'&&<video className="runner-arc-approach-return runner-arc-a-surface" ref={reverseA} data-runner-source={returnPath('approach-unpaced-reverse-60')} src={returnASrc} preload="metadata" muted playsInline disablePictureInPicture disableRemotePlayback/>}
-        {mode==='trigger' && <canvas hidden className="runner-arc-entry runner-arc-focus-frames runner-arc-a-surface" ref={focusFrames} style={{zIndex:2}}/>}
-        {mode==='trigger'&&<canvas className="runner-arc-entry runner-held-approach runner-arc-a-surface" ref={approachHold}/>}
-        <img className={'runner-arc-settle'+(mode==='trigger'?' runner-arc-a-surface':'')} alt="" src={mode==='trigger'?(needsApproachPlate?cameraFile('final-20261204/approach-complete-hold-60','png'):undefined):file('portrait')}/>
-        {mode==='trigger' && <canvas ref={litTopEdge} hidden className="runner-arc-lit-top-edge"/>}
-        {mode==='trigger' && <canvas ref={litPortrait} hidden className="runner-arc-entry runner-arc-lit-portrait"/>}
-        {mode==='trigger' && <div className="runner-arc-lit-field"/>}
-        {mode==='trigger' && <img ref={originalHand} className="runner-arc-original-hand" alt="" data-runner-arm-handoff={`${supportLayout.assetBase}hand-handoff.png?v=${originalHandoff.assetVersion}`} style={{left:`${originalHandoff.x/1920*100}%`,top:`${originalHandoff.y/1080*100}%`,width:`${originalHandoff.width/1920*100}%`}}/>}
+        {mode==='trigger'?<canvas className="runner-arc-entry runner-arc-a-surface" ref={entryPlate} style={hiddenTopazSource}/>:<img alt="" src={file('entry')}/>}
+        <video className={mode==='trigger'?'runner-arc-a-surface':undefined} ref={a} style={hiddenTopazSource} data-runner-source={approachPath} src={approachSrc} preload="auto" muted playsInline disablePictureInPicture disableRemotePlayback/>
+        {mode==='trigger'&&<video className="runner-arc-approach-return runner-arc-a-surface" ref={reverseA} style={hiddenTopazSource} data-runner-source={returnPath('approach-unpaced-reverse-60')} src={returnASrc} preload="metadata" muted playsInline disablePictureInPicture disableRemotePlayback/>}
+        {mode==='trigger' && <canvas hidden className="runner-arc-entry runner-arc-focus-frames runner-arc-a-surface" ref={focusFrames} style={{zIndex:2,...hiddenTopazSource}}/>}
+        {mode==='trigger'&&<canvas className="runner-arc-entry runner-held-approach runner-arc-a-surface" ref={approachHold} style={hiddenTopazSource}/>}
+        <img className={'runner-arc-settle'+(mode==='trigger'?' runner-arc-a-surface':'')} alt="" style={hiddenTopazSource} src={mode==='trigger'?(needsApproachPlate?cameraFile('final-20261204/approach-complete-hold-60','png'):undefined):file('portrait')}/>
+        {mode==='trigger' && <canvas ref={litTopEdge} hidden className="runner-arc-lit-top-edge" style={topazLightingStyle}/>}
+        {mode==='trigger' && <canvas ref={litPortrait} hidden className="runner-arc-entry runner-arc-lit-portrait" style={topazLightingStyle}/>}
+        {mode==='trigger' && <div className="runner-arc-lit-field" style={topazLightingStyle}/>}
+        {mode==='trigger' && !topazActive && <img ref={originalHand} className="runner-arc-original-hand" alt="" data-runner-arm-handoff={`${supportLayout.assetBase}hand-handoff.png?v=${originalHandoff.assetVersion}`} style={{left:`${originalHandoff.x/1920*100}%`,top:`${originalHandoff.y/1080*100}%`,width:`${originalHandoff.width/1920*100}%`}}/>}
       </div>
       {mode==='trigger' && <div className="runner-light-decoders" aria-hidden="true">
         <video ref={forwardLight} data-light-track="forward" src={lightingFormat===format?cameraFile('light-60'):undefined} preload="auto" muted playsInline disablePictureInPicture disableRemotePlayback/>

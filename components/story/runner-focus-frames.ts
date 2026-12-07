@@ -13,12 +13,13 @@ type Offset = {x:number; y:number};
 type DecodedCells = {frames: ImageBitmap[]; offsets?: Offset[]};
 type Cells = {frames: Frame[]; offsets: Offset[]; ready: boolean; failed: boolean; disposed: boolean; compact: boolean; offsetX: number};
 
-export function createRunnerFocusFrames(canvas: HTMLCanvasElement, format: 'mobile' | 'desktop' = 'mobile', registration?:()=>RunnerRegistrationMask|undefined, extended = false) {
-  const WIDTH = extended ? supportLayout.cellWidth : format === 'mobile' ? 366 : 640, HEIGHT = extended ? supportLayout.cellHeight : format === 'mobile' ? 405 : 360;
+export function createRunnerFocusFrames(canvas: HTMLCanvasElement, format: 'mobile' | 'desktop' = 'mobile', registration?:()=>RunnerRegistrationMask|undefined, extended = false, sourceLayout:typeof supportLayout&{assetFiles?:Record<string,string>}=supportLayout) {
+  const layout=sourceLayout;
+  const WIDTH = extended ? layout.cellWidth : format === 'mobile' ? 366 : 640, HEIGHT = extended ? layout.cellHeight : format === 'mobile' ? 405 : 360;
   const context = canvas.getContext('2d', {alpha: false});
   const cache = new Map<number, Cells>();
   let drawn = -1, drawnField = '', alive = true, presented = false;
-  const currentField=()=>registration?.()?.field??'rgb('+supportLayout.field.join(' ')+')';
+  const currentField=()=>registration?.()?.field??'rgb('+layout.field.join(' ')+')';
   let worker: Worker | undefined, requestId = 0;
   let preparation = Promise.resolve();
   let overlay:HTMLCanvasElement|null=null,overlayKey='';
@@ -30,8 +31,8 @@ export function createRunnerFocusFrames(canvas: HTMLCanvasElement, format: 'mobi
         // The photographed 1920x1080 plane keeps its original coordinates
         // inside the extended source and its reduced-raster cells.
         // Keep the old registration in its original pixel coordinate system.
-        const ratio=supportLayout.sourceWidth/supportLayout.cellWidth;
-        const original=runnerRegistrationOverlay(supportLayout.originalWidth/ratio,supportLayout.originalHeight/ratio,mask);
+        const ratio=layout.sourceWidth/layout.cellWidth;
+        const original=runnerRegistrationOverlay(layout.originalWidth/ratio,layout.originalHeight/ratio,mask);
         overlay=document.createElement('canvas');overlay.width=WIDTH;overlay.height=HEIGHT;
         const padded=overlay.getContext('2d');
         if(padded){
@@ -39,7 +40,7 @@ export function createRunnerFocusFrames(canvas: HTMLCanvasElement, format: 'mobi
           if(original){
             // Preserve the original overlay's transparent runner aperture.
             // Source-over cannot clear the opaque extended field beneath it.
-            const left=supportLayout.sourceLeft/ratio;
+            const left=layout.sourceLeft/ratio;
             padded.clearRect(left,0,original.width,original.height);
             padded.drawImage(original,left,0);
           }
@@ -98,12 +99,12 @@ export function createRunnerFocusFrames(canvas: HTMLCanvasElement, format: 'mobi
     // The blurred entry/release needs only the original photographed area.
     // Keeping those cells compact avoids retaining 60 mostly empty tall rasters.
     const compact=extended&&path.startsWith('native-');
-    const ratio=supportLayout.sourceWidth/supportLayout.cellWidth;
-    const sourceWidth=compact?supportLayout.originalWidth/ratio:WIDTH;
-    const sourceHeight=compact?supportLayout.originalHeight/ratio:HEIGHT;
-    const cells: Cells = {frames: [], offsets: [], ready: false, failed: false, disposed: false, compact, offsetX:compact?supportLayout.sourceLeft/ratio:0};
+    const ratio=layout.sourceWidth/layout.cellWidth;
+    const sourceWidth=compact?layout.originalWidth/ratio:WIDTH;
+    const sourceHeight=compact?layout.originalHeight/ratio:HEIGHT;
+    const cells: Cells = {frames: [], offsets: [], ready: false, failed: false, disposed: false, compact, offsetX:compact?layout.sourceLeft/ratio:0};
     const source = extended
-      ? supportLayout.assetBase + 'focus-complete-desktop/' + path + '.webp?v=' + supportLayout.assetVersion
+      ? layout.assetFiles?.['focus-complete-desktop/'+path+'.webp']??layout.assetBase + 'focus-complete-desktop/' + path + '.webp?v=' + layout.assetVersion
       : '/art/runner-scroll/focus-reframed-' + format + '/' + path + '.webp';
     const bounds=extended&&!compact&&supportBounds.version===1&&supportBounds.columns===COLUMNS&&sourceWidth===supportBounds.cellWidth&&sourceHeight===supportBounds.cellHeight
       ? (supportBounds.sheets as Record<string,number[][]>)[path]:undefined;

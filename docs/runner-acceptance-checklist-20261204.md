@@ -1,5 +1,7 @@
 # EVA runner — consolidated acceptance checklist
 
+> **Active owner-upload integration (7 December):** The owner selected their own Topaz-upscaled full-body file, SHA256 `9c3e3d825d132f8bd135a423e5b9e1f383aaee0c0699885fcd4f2c23d60afd06`, for the actual landing zoom. The25 requirements below remain active. Their historical receipt column and older source-specific frame/gate numbers are not current acceptance evidence. The current source uses owner frames15–117, hero gait gates35/143/238 and the same approved centred dark B02. Read [the owner Topaz integration record](runner-owner-topaz-20261207.md) for current checks and release status. This supersedes older upperbody-framing exceptions; do not invent or patch anatomy.
+
 > **Current approved-source integration (7 December):** The owner approved the recovered original at `/review/runner-original`. Active requirements remain the25 rows below; their prior PASS receipts/fingerprints are historical, not evidence for the new candidate. Read [the current integration ledger](runner-original-integration-20261207.md) and its matching JSON for current source, exact checks, independent judgments and publication. The selected original has authored upperbody framing; do not restore an invented lower arm to hide that photographic crop.
 
 > Latest owner selection: the centred original dark HD B02 composition is now
