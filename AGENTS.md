@@ -1,5 +1,9 @@
 # EVA landing refinement
 
+## Rejected new runner generation — latest owner direction
+
+The owner explicitly rejected new master `bc2d1462-7b50-4aee-b0a4-06011e21a309`: “all your generations have sucked this one was the worst” and “dont use it”. **DO NOT USE this take, salvage it, integrate it, publish it, or select it again.** Work on it is stopped; no further paid generation follows from that rejected request. The unpublished new-review source was archived outside the product checkout; no new footage or route was published. Existing landing and comparison Site109 remain unchanged. Read `docs/runner-new-master-20261207.json`.
+
 ## Runner version comparison — current continuation
 
 Published public review Site109, UI `4878b5632d5485c278604eff53e24509f75c31bf`: https://eva-content-review.jdlagop.chatgpt.site/en/review/runner-versions . All23films now play and seek; native20/20controlsmoke passes. Later documentation commits do not change this deployedUI. Read `docs/runner-versions-release-20261207.json`.
