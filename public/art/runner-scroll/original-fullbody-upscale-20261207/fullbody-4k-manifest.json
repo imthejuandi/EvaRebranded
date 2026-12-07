@@ -1,0 +1,76 @@
+{
+  "asset": "fullbody-4k-master.mp4",
+  "status": "SAVED_4K_PORTRAIT_MASTER_ASSET_ONLY",
+  "dimensions": [
+    2880,
+    3840
+  ],
+  "resolution": "3840px portrait long edge; original3:4 aspect",
+  "source": "fullbody-original.mp4",
+  "sourceSHA256": "a00c478ebd16bfaf67878f8859ee9604af32c0ea2bfbbc7af0c68e3c19c16f28",
+  "sourceDimensions": [
+    834,
+    1112
+  ],
+  "sourceFPS": 24,
+  "frames": 121,
+  "durationSeconds": 5.041666666666667,
+  "sourceQualification": "Earlier ce771 motion-transfer donor tied to the original clear fullbody reference; not the definitive approved524b approach.",
+  "method": "FSRCNNx4 85percent plus15percent Lanczos, uniform Lanczos resampling to2880x3840 directlyfromoriginal; no crop,pad,posechanges,bodygeneration,retime,interpolation,floorrepairorfacerestoration.",
+  "modelSHA256": "5c68d18db561aed8ead4ffedf1b897ea615baaf60ebf6c35f8e641f8fa4a21bf",
+  "uniformScale": "480/139",
+  "newCapturedDetailClaimed": false,
+  "newGeneration": false,
+  "HiggsfieldCreditsSpent": 0,
+  "codec": {
+    "codec": "h264",
+    "profile": "High",
+    "level": 60,
+    "pixelFormat": "yuv420p",
+    "color": "BT709 limited range",
+    "faststart": true,
+    "audio": false
+  },
+  "purpose": "Highresolution reusable zoom source; not automatically loaded by the current landing/review player.",
+  "unchanged": [
+    "Existing preview and landing",
+    "Original runner proportions and timing",
+    "Earlier master/review media",
+    "ApprovedB02",
+    "Sourcefloor retained"
+  ],
+  "validation": {
+    "all121FramesDecoded": true,
+    "all121PTSMatchSource24Hz": true,
+    "all121FrameDurationsMatch": true,
+    "aspectPreserved": true,
+    "allFramesResampledWithSameUniformMatrix": true,
+    "featureMatches": 24308,
+    "nativePixelShiftP95": 0.7906169414520262,
+    "nativePixelShiftP99": 1.2153165018558507,
+    "faststartVerified": true,
+    "geometryVerdict": "REVIEW",
+    "recordedPoseRegistration": {
+      "head": {
+        "nativeShiftP95": 0.054601067394586734,
+        "maxNativeShift": 0.05883584663641398,
+        "minimumResponse": 0.9052517425160349
+      },
+      "torso": {
+        "nativeShiftP95": 0.04613734218006249,
+        "maxNativeShift": 0.05629227794336147,
+        "minimumResponse": 0.9380617280801137
+      },
+      "legs": {
+        "nativeShiftP95": 0.557275168124262,
+        "maxNativeShift": 0.5670652219467697,
+        "minimumResponse": 0.9711614465124813
+      }
+    },
+    "browserFullPlayback": "PASS softwareChromium:2880x3840, ended5.041667s, no errors"
+  },
+  "sha256": "92a7e3ebc12fd0cf962ec47884d1440c24c9b0d82a3e1036e62bbc68cbec83d5",
+  "bytes": 22455039,
+  "poster": "fullbody-4k-poster.jpg",
+  "elapsedSeconds": 155.8833610550064
+}
