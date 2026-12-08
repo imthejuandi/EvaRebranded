@@ -1,6 +1,6 @@
 /* Selected A is its own photographed plane. Only these DOM reading layers
    darken the picture, at the same time as their actual words appear. */
-.runner-arc.selected-runner-arc{--selected-q:0;--selected-e:0;background:#0b0f11;opacity:0}
+.runner-arc.selected-runner-arc{--selected-q:0;--selected-e:0;background:#09100f;opacity:0}
 .selected-runner-arc>video{position:absolute;left:0;top:0;max-width:none;max-height:none;display:block;object-fit:fill;transform-origin:0 0;will-change:transform,filter;pointer-events:none}
 .selected-runner-copy{position:absolute;inset:0;z-index:3;pointer-events:none}
 .runner-arc.selected-runner-arc[data-arc-mode="trigger"] .runner-arc-question,.runner-arc.selected-runner-arc[data-arc-mode="trigger"] .runner-arc-evidence{position:absolute;left:51.7%;right:max(5.2vw,28px);top:50%;margin:0!important;transform:translateY(-50%)!important;max-width:none;max-height:calc(100% - 110px);overflow:auto;overscroll-behavior:auto}
@@ -8,7 +8,7 @@
  .runner-arc.selected-runner-arc[data-arc-mode="trigger"] .runner-arc-question em{opacity:1;transform:none;display:block}
 .runner-arc.selected-runner-arc[data-arc-mode="trigger"] .runner-arc-evidence{opacity:var(--selected-e);pointer-events:auto}
 .runner-arc.selected-runner-arc[data-arc-mode="trigger"] .runner-arc-evidence[inert]{pointer-events:none}
-.selected-reading-ink{position:absolute;inset:0;z-index:2;pointer-events:none;opacity:max(var(--selected-q),var(--selected-e));background:linear-gradient(to right,transparent 45%,#0b0f11 52%)}
+.selected-reading-ink{position:absolute;inset:0;z-index:2;pointer-events:none;opacity:max(var(--selected-q),var(--selected-e));background:linear-gradient(to right,transparent 45%,#09100f 52%)}
 .selected-runner-controls button:disabled{visibility:hidden}
 .selected-runner-controls{font-size:14px}
 @media(max-width:720px){
@@ -25,9 +25,9 @@
  .runner-arc.selected-runner-arc[data-arc-mode="trigger"] .runner-arc-evidence li p{font-size:17px;line-height:1.2}
  .runner-arc.selected-runner-arc[data-arc-mode="trigger"] .runner-arc-evidence li a{font-size:13px}
  .runner-arc.selected-runner-arc[data-arc-mode="trigger"] .runner-arc-source{font-size:12px;margin:14px 0 0}
- .selected-reading-ink{background:linear-gradient(to bottom,transparent 58%,#0b0f11 82%)}
- .selected-reading-ink::before{content:'';position:absolute;inset:0;background:linear-gradient(to bottom,#0b0f11 195px,transparent 230px);opacity:var(--selected-e)}
- .selected-runner-arc[data-arc-beat="evidence"] .selected-reading-ink,.selected-runner-arc[data-arc-beat="backlight"] .selected-reading-ink{background:linear-gradient(to bottom,transparent 65%,#0b0f11 78%)}
+ .selected-reading-ink{background:linear-gradient(to bottom,transparent 58%,#09100f 82%)}
+ .selected-reading-ink::before{content:'';position:absolute;inset:0;background:linear-gradient(to bottom,#09100f 195px,transparent 230px);opacity:var(--selected-e)}
+ .selected-runner-arc[data-arc-beat="evidence"] .selected-reading-ink,.selected-runner-arc[data-arc-beat="backlight"] .selected-reading-ink{background:linear-gradient(to bottom,transparent 65%,#09100f 78%)}
 }
 @media(min-width:360px) and (max-width:720px) and (min-height:720px){
  .runner-arc.selected-runner-arc[data-arc-mode="trigger"] .runner-arc-evidence{inset:64px 6% max(14px,env(safe-area-inset-bottom));display:flex;flex-direction:column;max-height:none;overflow:visible}

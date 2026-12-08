@@ -1,0 +1,223 @@
+{
+  "status": "BOUNDED_OWNER_REVIEW_ACCEPTANCE_WITH_EXPLICIT_LIMITS",
+  "createdUTC": "2026-12-08T18:14:50.329971+00:00",
+  "scope": "Fresh two-homepage browser flows and four new-source fallback cases for the NEW845-frame looped-original transport. This does not reuse old49/62 counts or certify all32 requirements on all devices. Source/math audits, native clocks, actual pixels and presentation limits remain separate.",
+  "source": {
+    "movieSHA256": "7b6d48e775374e47a6ba6e63c054f371f37ecd021e4197588adfde64c816d776",
+    "frames": 845,
+    "fps": 60,
+    "dimensions": [
+      1920,
+      2104
+    ],
+    "logicalPhoto": [
+      0,
+      512,
+      1920,
+      1080
+    ],
+    "prefix": 397,
+    "timeline": "raw0..396 original blurredH; raw397..696 approvedA0..299; raw697..844 originalB02 lighting continuation0..147",
+    "logicalAOffset": 397,
+    "oneVisibleSelectedDecoder": true,
+    "playbackRate": 1,
+    "sourceProof": {
+      "path": "/workspace/eva-runner-final/QA/runner-loop-pickup-20261208/DECODED-FIELD-AND-SOURCE-PROOF.json",
+      "sha256": "9b3e1173c4d39739163a2ca9ea56a3fc4dd05344cc3380af34926a916bf431e1"
+    },
+    "manifest": {
+      "path": "/workspace/eva-runner-final/QA/runner-loop-pickup-20261208/SOURCE-MANIFEST.json",
+      "sha256": "f600b181911e23af511085824b57bb7ec8b2579a9b04b21ad8bc6510a418c5b4"
+    },
+    "cameraAudit": {
+      "path": "/workspace/eva-runner-final/QA/runner-loop-pickup-20261208/LOOPED-CAMERA-ALL-ENTRIES-AUDIT.json",
+      "sha256": "9b1a3239d32175287a6581fda106dd59e28bf686f64e2366e73f07a489e23d82"
+    },
+    "cameraAuditScope": {
+      "layouts": 15,
+      "admissions": 4500,
+      "nativeSamples": 3129750,
+      "failures": 0
+    },
+    "protectedBodyScope": "Background cleanup protects photographed foreground byte-identically before codec; delivered nativeA8..299 aftercodec is measured minimumPSNR42.63dB, not byte-identical pixels."
+  },
+  "binding": {
+    "mainStable": true,
+    "peripheralStable": true,
+    "mainBefore": {
+      "path": "/workspace/eva-runner-final/QA/runner-loop-pickup-20261208/browser-round2/BINDING-BEFORE.json",
+      "sha256": "1e94d7b01586721854870e0d18e5f16ac0c91638fd594e2713b236170049e4de"
+    },
+    "mainAfter": {
+      "path": "/workspace/eva-runner-final/QA/runner-loop-pickup-20261208/browser-round2/BINDING-AFTER.json",
+      "sha256": "1e94d7b01586721854870e0d18e5f16ac0c91638fd594e2713b236170049e4de"
+    },
+    "peripheralBefore": {
+      "path": "/workspace/eva-runner-final/QA/runner-loop-pickup-20261208/browser-peripherals-newsource/BINDING-BEFORE.json",
+      "sha256": "1fca16bf50c719d6c61d28ca7e2f09712e3954a6e86c53bb57b01eddd51b4016"
+    },
+    "peripheralAfter": {
+      "path": "/workspace/eva-runner-final/QA/runner-loop-pickup-20261208/browser-peripherals-newsource/BINDING-AFTER.json",
+      "sha256": "1fca16bf50c719d6c61d28ca7e2f09712e3954a6e86c53bb57b01eddd51b4016"
+    }
+  },
+  "freshCriticalChecks": {
+    "mainPassed": 60,
+    "mainTotal": 60,
+    "peripheralMeasuredPassed": 12,
+    "peripheralTotal": 12,
+    "totalPassed": 72,
+    "total": 72,
+    "strictCadencePassed": 0,
+    "strictCadenceTotal": 2,
+    "originalPeripheralExactZeroPredicateFailuresRetained": 2
+  },
+  "mainCases": [
+    {
+      "name": "393x844-en",
+      "route": "/en",
+      "criticalPassed": 30,
+      "criticalTotal": 30,
+      "timelineCriticalCount": 25,
+      "routeChecks": 2,
+      "widgetChecks": 3,
+      "entryPhase": 108,
+      "preparedPrefixPhase": 108,
+      "phaseToleranceFrames": 0,
+      "initialCoverMaxErrorCSSPX": 0.012369583515634908,
+      "captureFrames": 337,
+      "captureBudgetReached": false,
+      "errors": [],
+      "missing": [],
+      "cadence": [
+        {
+          "name": "Strict raw callback cadence\u226437.5ms",
+          "pass": false,
+          "data": {
+            "maxMS": 50,
+            "over37_5": 1
+          },
+          "scope": "presentation-limit"
+        }
+      ],
+      "result": {
+        "path": "/workspace/eva-runner-final/QA/runner-loop-pickup-20261208/browser-round2/393x844-en-RESULT.json",
+        "sha256": "04e06ed0e006bf33020a328209b9e2a3ce9c76fb332929802397d3445b46a714"
+      },
+      "raw": {
+        "path": "/workspace/eva-runner-final/QA/runner-loop-pickup-20261208/browser-round2/393x844-en-RAW.json",
+        "sha256": "6d12542cd0bf0f6c8c582adeeef5b901dfbd08e299c4185177a586ee0cb1ed05"
+      }
+    },
+    {
+      "name": "1440x900-es",
+      "route": "/es",
+      "criticalPassed": 30,
+      "criticalTotal": 30,
+      "timelineCriticalCount": 25,
+      "routeChecks": 2,
+      "widgetChecks": 3,
+      "entryPhase": 169,
+      "preparedPrefixPhase": 169,
+      "phaseToleranceFrames": 0,
+      "initialCoverMaxErrorCSSPX": 0.0002479888707966893,
+      "captureFrames": 179,
+      "captureBudgetReached": false,
+      "errors": [],
+      "missing": [],
+      "cadence": [
+        {
+          "name": "Strict raw callback cadence\u226437.5ms",
+          "pass": false,
+          "data": {
+            "maxMS": 100,
+            "over37_5": 40
+          },
+          "scope": "presentation-limit"
+        }
+      ],
+      "result": {
+        "path": "/workspace/eva-runner-final/QA/runner-loop-pickup-20261208/browser-round2/1440x900-es-RESULT.json",
+        "sha256": "fab0597ff060f66eea132e9030be299f5f74ce0f9f033846d6b4c82c9b1d4520"
+      },
+      "raw": {
+        "path": "/workspace/eva-runner-final/QA/runner-loop-pickup-20261208/browser-round2/1440x900-es-RAW.json",
+        "sha256": "e53cb957af654dc81079d35b6b32b7588c97c1338a5d394e702441e6ecab3e37"
+      }
+    }
+  ],
+  "peripherals": {
+    "cases": [
+      "skip",
+      "error",
+      "reduced",
+      "calm"
+    ],
+    "sourceErrorAbortMatches": "looped-original .mp4",
+    "actualSelectedErrorEventObserved": true,
+    "originalResults": {
+      "path": "/workspace/eva-runner-final/QA/runner-loop-pickup-20261208/browser-peripherals-newsource/RESULTS.json",
+      "sha256": "44651ca6b9512c3a176629fbb846681b80ed95987a53018578030472d9a8af06"
+    },
+    "measuredReanalysis": {
+      "path": "/workspace/eva-runner-final/QA/runner-loop-pickup-20261208/browser-peripherals-newsource/MEASURED-REANALYSIS.json",
+      "sha256": "c4b8fa01ccc15883747c46d7440e19560fdad88ad5d93d42efd7c86e06578565"
+    },
+    "visibilityClassification": "Two original fallback failures used stale arc.opacity!=0 logic. Actual six final meter samples in Skip/error each show alpha0.001, paused=true, visible=false, no scroll lock; static B02/copy pass. No source edit or extra browser was used for reanalysis."
+  },
+  "pixelReview": {
+    "allRetainedActualPaints": 516,
+    "allPaintIndependentReview": {
+      "path": "/workspace/eva-runner-final/QA/runner-loop-pickup-20261208/browser-round2/INDEPENDENT-ROUND2-FINAL-REVIEW.json",
+      "sha256": "ce3d56c66b977f5b18b36846ff4b7cbd0dff2fdf6892d49152f02b3b8afe5f46"
+    },
+    "criticalPhoneReview": {
+      "path": "/workspace/eva-runner-final/QA/runner-loop-pickup-20261208/browser-round2/INDEPENDENT-PHONE-CRITICAL-VISUAL-REVIEW.json",
+      "sha256": "d4bdb6c701214c2d66203e70cd7eeed78599a4920a5c80aeac7a1238c4a1e057"
+    },
+    "criticalPhoneWitnesses": 77,
+    "criticalDesktopWitnesses": 43,
+    "criticalContactPages": 14,
+    "desktopInsetPixelWitness": {
+      "path": "/workspace/eva-runner-final/QA/runner-loop-pickup-20261208/browser-round2/DESKTOP-INSET-FIELD-WITNESSES.json",
+      "sha256": "47d389ec6002b502639e381d7a177974fd5220cbfc5b9c0ebbd1dd24f33ca61b"
+    },
+    "background": "Visible physical movie insets are native blank field, not an automatic geometry failure. Actual browser arc RGB9,16,15 matches decoded solid field; finite three-desktop-witness strips across both rectangle edges differ at most1DN. Independent retained-paint review found no rectangular background seam. Native fullframe sourcefield proof is separate."
+  },
+  "functionalCoverage": [
+    "Actual /en393x844 and/es1440x900 homepages mount newfilm/originalH; no rejected clearH",
+    "Exact nativeH108/prefix108 andH169/prefix169 admission",
+    "Outgoing H remains moving until computed selected opacity1",
+    "Single newfilm decoder visible prefix throughA at1x; hidden prep seeks not visible forward seeks",
+    "Baked H299\u21920 loop and H396\u2192A0 move without rawclockreset",
+    "Initial measured H cover error below0.02CSSpx; uniform affine geometry",
+    "No reading ink before words; hero furniture gone before clearA",
+    "Qlogical299/raw696 and E447/raw844 holds with samecamera",
+    "Trusted Next and Back, actual E\u2192Q reverse presentedframes",
+    "Evidence copy/statistics/citations fit",
+    "Natural exit reaches actual nextwidget, approved fixed widgetdata intact",
+    "Systemtop restores original movingH",
+    "Fresh Skip/error/reduced/calm retain originalB02/staticcopy and unlockedinput"
+  ],
+  "limits": [
+    "Phone trailing/backshoe leaves LEFT viewport during first-clear A6\u2013A17 after prefix zoom. This is intentional screen framing distinct from an internal sourcecutoff; full-body-at-clear is NOT passed.",
+    "Strict rawcallback cadence\u226437.5ms fails under actual CDPcapture: phone max50ms/1over; desktop max100ms/40over. No universal60fps or physicalSafari claim.",
+    "All retained516 actual entry/focus/pickup paints end aroundA40; laterQ/E endpoints separately reviewed. This is not every possible displayframe for845nativeframes.",
+    "H\u2192A is an eight-native-frame photographic softmatch of original blurredH and approvedA; no exact pixelidentity across two different photographs, no clearH exposure.",
+    "Initial exact nativepacket phase and mathematical C1 camera are distinct from every physical displayed gaitlandmark; callbacks can arrive late.",
+    "Fresh reverse coverage is E\u2192Q and systemtop reset; no fresh continuous Q\u2192hero reverse pixelcapture or every intermediate fallback/device combination is certified.",
+    "Only two targetlayouts received fresh full browser flows;15-layout4500-admission camera audit is mathematical support, not15-device rendering."
+  ],
+  "history": {
+    "pilot": {
+      "path": "/workspace/eva-runner-final/QA/runner-loop-pickup-20261208/browser-pilot/RESULTS.json",
+      "sha256": "a61a069a98aca4f764fcfc241fa3768cbe93d46d8d99e55d900441e4031f7cda"
+    },
+    "pilotNotAcceptedReasons": [
+      "Hpaused beforeactualoverlayopacity1",
+      "DesktopH196/prefix195phase mismatch"
+    ],
+    "oldFailuresPreserved": true
+  },
+  "noProductEditsByQA": true
+}

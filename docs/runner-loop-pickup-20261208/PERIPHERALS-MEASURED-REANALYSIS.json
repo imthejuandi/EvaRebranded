@@ -1,0 +1,796 @@
+{
+  "scope": "Fresh four fallback interactions on NEW845-frame media. Original failures preserved; only stale exact-zero opacity predicate is classified using actual final meter samples. No browser rerun or product changes.",
+  "bindingStable": true,
+  "originalResultsSHA256": "44651ca6b9512c3a176629fbb846681b80ed95987a53018578030472d9a8af06",
+  "effectiveVisibilityThreshold": 0.001,
+  "sourceFailureAbortPattern": "/selected-a|option-a-continuous|looped-original/ && .mp4",
+  "criticalPassed": 12,
+  "criticalTotal": 12,
+  "cases": [
+    {
+      "name": "393x844-en-skip",
+      "checks": [
+        {
+          "name": "ApprovedB02 static portrait retained",
+          "pass": true,
+          "data": {
+            "phase": "exit",
+            "selectedVideos": 1,
+            "selectedVideoStates": [
+              {
+                "paused": true,
+                "visible": true,
+                "time": 6.8716
+              }
+            ],
+            "calm": false,
+            "y": 820,
+            "report": {
+              "y": 24,
+              "bottom": 966.15625
+            },
+            "cinematic": "false",
+            "portraitIdentity": "approved-B02-backlight",
+            "images": [
+              {
+                "src": "http://127.0.0.1:4318/art/runner-scroll/review-b02/hold-native.png",
+                "natural": [
+                  1920,
+                  1080
+                ],
+                "complete": true,
+                "visible": true,
+                "localSHA256": "4ce20dce98f0c7c179631c640361f903eaa96cb386cf2ff915805b878da297af"
+              }
+            ],
+            "words": "What does \u201chealthy\u201d\nreally mean?\n\nAmong adults who rated their health as good or very good:\n\n10%\nhad prediabetes.\nONS study\n\n46%\nof those with type 2 diabetes were undiagnosed.\nONS data tables\n\nHealth Survey for England \u00b7 2013\u20132019\n\nUnderstand what your body\u2019s data means\u2014and follow how it changes.\n\nStart for free\n\n5 free report uploads per account",
+            "citations": [
+              {
+                "text": "ONS study",
+                "href": "https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/healthinequalities/bulletins/riskfactorsforprediabetesandundiagnosedtype2diabetesinengland/2013to2019",
+                "visible": true
+              },
+              {
+                "text": "ONS data tables",
+                "href": "https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/healthinequalities/datasets/riskfactorsforprediabetesandundiagnosedtype2diabetesinengland",
+                "visible": true
+              },
+              {
+                "text": "Start for free",
+                "href": "http://127.0.0.1:4318/en/signup?plan=free&redirect=%2Fes%2Fupload",
+                "visible": true
+              }
+            ],
+            "focusId": "runner-motion-static",
+            "scrollLocked": false
+          }
+        },
+        {
+          "name": "Copy and citations survive without input lock",
+          "pass": true,
+          "data": {
+            "phase": "exit",
+            "selectedVideos": 1,
+            "selectedVideoStates": [
+              {
+                "paused": true,
+                "visible": true,
+                "time": 6.8716
+              }
+            ],
+            "calm": false,
+            "y": 820,
+            "report": {
+              "y": 24,
+              "bottom": 966.15625
+            },
+            "cinematic": "false",
+            "portraitIdentity": "approved-B02-backlight",
+            "images": [
+              {
+                "src": "http://127.0.0.1:4318/art/runner-scroll/review-b02/hold-native.png",
+                "natural": [
+                  1920,
+                  1080
+                ],
+                "complete": true,
+                "visible": true,
+                "localSHA256": "4ce20dce98f0c7c179631c640361f903eaa96cb386cf2ff915805b878da297af"
+              }
+            ],
+            "words": "What does \u201chealthy\u201d\nreally mean?\n\nAmong adults who rated their health as good or very good:\n\n10%\nhad prediabetes.\nONS study\n\n46%\nof those with type 2 diabetes were undiagnosed.\nONS data tables\n\nHealth Survey for England \u00b7 2013\u20132019\n\nUnderstand what your body\u2019s data means\u2014and follow how it changes.\n\nStart for free\n\n5 free report uploads per account",
+            "citations": [
+              {
+                "text": "ONS study",
+                "href": "https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/healthinequalities/bulletins/riskfactorsforprediabetesandundiagnosedtype2diabetesinengland/2013to2019",
+                "visible": true
+              },
+              {
+                "text": "ONS data tables",
+                "href": "https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/healthinequalities/datasets/riskfactorsforprediabetesandundiagnosedtype2diabetesinengland",
+                "visible": true
+              },
+              {
+                "text": "Start for free",
+                "href": "http://127.0.0.1:4318/en/signup?plan=free&redirect=%2Fes%2Fupload",
+                "visible": true
+              }
+            ],
+            "focusId": "runner-motion-static",
+            "scrollLocked": false
+          }
+        },
+        {
+          "name": "Selected cinematic absent or hidden and paused after bypass",
+          "pass": false,
+          "data": [
+            {
+              "paused": true,
+              "visible": true,
+              "time": 6.8716
+            }
+          ],
+          "passAfterMeasuredReanalysis": true,
+          "originalPass": false,
+          "classification": "OBSOLETE_EXACT_ZERO_VISIBILITY_PREDICATE",
+          "measuredFinalSamples": [
+            {
+              "t": 8529.7,
+              "phase": "exit",
+              "composedOpacity": 0.001,
+              "paused": true,
+              "meterVisible": false
+            },
+            {
+              "t": 8629.7,
+              "phase": "exit",
+              "composedOpacity": 0.001,
+              "paused": true,
+              "meterVisible": false
+            },
+            {
+              "t": 8729.7,
+              "phase": "exit",
+              "composedOpacity": 0.001,
+              "paused": true,
+              "meterVisible": false
+            },
+            {
+              "t": 8846.3,
+              "phase": "exit",
+              "composedOpacity": 0.001,
+              "paused": true,
+              "meterVisible": false
+            },
+            {
+              "t": 8946.3,
+              "phase": "exit",
+              "composedOpacity": 0.001,
+              "paused": true,
+              "meterVisible": false
+            },
+            {
+              "t": 9046.4,
+              "phase": "exit",
+              "composedOpacity": 0.001,
+              "paused": true,
+              "meterVisible": false
+            }
+          ],
+          "criterion": "Prewarm is intentionally opacity0.001. Meter effective visibility uses alpha>0.001. Retained decoder must be paused and <=0.001, static report remains cinematic=false. Original receipt retained."
+        }
+      ],
+      "pass": true,
+      "errors": [],
+      "missing": [],
+      "static": {
+        "phase": "exit",
+        "selectedVideos": 1,
+        "selectedVideoStates": [
+          {
+            "paused": true,
+            "visible": true,
+            "time": 6.8716
+          }
+        ],
+        "calm": false,
+        "y": 820,
+        "report": {
+          "y": 24,
+          "bottom": 966.15625
+        },
+        "cinematic": "false",
+        "portraitIdentity": "approved-B02-backlight",
+        "images": [
+          {
+            "src": "http://127.0.0.1:4318/art/runner-scroll/review-b02/hold-native.png",
+            "natural": [
+              1920,
+              1080
+            ],
+            "complete": true,
+            "visible": true,
+            "localSHA256": "4ce20dce98f0c7c179631c640361f903eaa96cb386cf2ff915805b878da297af"
+          }
+        ],
+        "words": "What does \u201chealthy\u201d\nreally mean?\n\nAmong adults who rated their health as good or very good:\n\n10%\nhad prediabetes.\nONS study\n\n46%\nof those with type 2 diabetes were undiagnosed.\nONS data tables\n\nHealth Survey for England \u00b7 2013\u20132019\n\nUnderstand what your body\u2019s data means\u2014and follow how it changes.\n\nStart for free\n\n5 free report uploads per account",
+        "citations": [
+          {
+            "text": "ONS study",
+            "href": "https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/healthinequalities/bulletins/riskfactorsforprediabetesandundiagnosedtype2diabetesinengland/2013to2019",
+            "visible": true
+          },
+          {
+            "text": "ONS data tables",
+            "href": "https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/healthinequalities/datasets/riskfactorsforprediabetesandundiagnosedtype2diabetesinengland",
+            "visible": true
+          },
+          {
+            "text": "Start for free",
+            "href": "http://127.0.0.1:4318/en/signup?plan=free&redirect=%2Fes%2Fupload",
+            "visible": true
+          }
+        ],
+        "focusId": "runner-motion-static",
+        "scrollLocked": false
+      },
+      "actualSelectedErrorEvents": []
+    },
+    {
+      "name": "393x844-en-error",
+      "checks": [
+        {
+          "name": "ApprovedB02 static portrait retained",
+          "pass": true,
+          "data": {
+            "phase": "exit",
+            "selectedVideos": 1,
+            "selectedVideoStates": [
+              {
+                "paused": true,
+                "visible": true,
+                "time": 0
+              }
+            ],
+            "calm": false,
+            "y": 117,
+            "report": {
+              "y": 727,
+              "bottom": 1669.15625
+            },
+            "cinematic": "false",
+            "portraitIdentity": "approved-B02-backlight",
+            "images": [
+              {
+                "src": "http://127.0.0.1:4318/art/runner-scroll/review-b02/hold-native.png",
+                "natural": [
+                  1920,
+                  1080
+                ],
+                "complete": true,
+                "visible": true,
+                "localSHA256": "4ce20dce98f0c7c179631c640361f903eaa96cb386cf2ff915805b878da297af"
+              }
+            ],
+            "words": "What does \u201chealthy\u201d\nreally mean?\n\nAmong adults who rated their health as good or very good:\n\n10%\nhad prediabetes.\nONS study\n\n46%\nof those with type 2 diabetes were undiagnosed.\nONS data tables\n\nHealth Survey for England \u00b7 2013\u20132019\n\nUnderstand what your body\u2019s data means\u2014and follow how it changes.\n\nStart for free\n\n5 free report uploads per account",
+            "citations": [
+              {
+                "text": "ONS study",
+                "href": "https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/healthinequalities/bulletins/riskfactorsforprediabetesandundiagnosedtype2diabetesinengland/2013to2019",
+                "visible": true
+              },
+              {
+                "text": "ONS data tables",
+                "href": "https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/healthinequalities/datasets/riskfactorsforprediabetesandundiagnosedtype2diabetesinengland",
+                "visible": true
+              },
+              {
+                "text": "Start for free",
+                "href": "http://127.0.0.1:4318/en/signup?plan=free&redirect=%2Fes%2Fupload",
+                "visible": true
+              }
+            ],
+            "focusId": "",
+            "scrollLocked": false
+          }
+        },
+        {
+          "name": "Copy and citations survive without input lock",
+          "pass": true,
+          "data": {
+            "phase": "exit",
+            "selectedVideos": 1,
+            "selectedVideoStates": [
+              {
+                "paused": true,
+                "visible": true,
+                "time": 0
+              }
+            ],
+            "calm": false,
+            "y": 117,
+            "report": {
+              "y": 727,
+              "bottom": 1669.15625
+            },
+            "cinematic": "false",
+            "portraitIdentity": "approved-B02-backlight",
+            "images": [
+              {
+                "src": "http://127.0.0.1:4318/art/runner-scroll/review-b02/hold-native.png",
+                "natural": [
+                  1920,
+                  1080
+                ],
+                "complete": true,
+                "visible": true,
+                "localSHA256": "4ce20dce98f0c7c179631c640361f903eaa96cb386cf2ff915805b878da297af"
+              }
+            ],
+            "words": "What does \u201chealthy\u201d\nreally mean?\n\nAmong adults who rated their health as good or very good:\n\n10%\nhad prediabetes.\nONS study\n\n46%\nof those with type 2 diabetes were undiagnosed.\nONS data tables\n\nHealth Survey for England \u00b7 2013\u20132019\n\nUnderstand what your body\u2019s data means\u2014and follow how it changes.\n\nStart for free\n\n5 free report uploads per account",
+            "citations": [
+              {
+                "text": "ONS study",
+                "href": "https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/healthinequalities/bulletins/riskfactorsforprediabetesandundiagnosedtype2diabetesinengland/2013to2019",
+                "visible": true
+              },
+              {
+                "text": "ONS data tables",
+                "href": "https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/healthinequalities/datasets/riskfactorsforprediabetesandundiagnosedtype2diabetesinengland",
+                "visible": true
+              },
+              {
+                "text": "Start for free",
+                "href": "http://127.0.0.1:4318/en/signup?plan=free&redirect=%2Fes%2Fupload",
+                "visible": true
+              }
+            ],
+            "focusId": "",
+            "scrollLocked": false
+          }
+        },
+        {
+          "name": "Selected cinematic absent or hidden and paused after bypass",
+          "pass": false,
+          "data": [
+            {
+              "paused": true,
+              "visible": true,
+              "time": 0
+            }
+          ],
+          "passAfterMeasuredReanalysis": true,
+          "originalPass": false,
+          "classification": "OBSOLETE_EXACT_ZERO_VISIBILITY_PREDICATE",
+          "measuredFinalSamples": [
+            {
+              "t": 1057,
+              "phase": "exit",
+              "composedOpacity": 0.001,
+              "paused": true,
+              "meterVisible": false
+            },
+            {
+              "t": 1157,
+              "phase": "exit",
+              "composedOpacity": 0.001,
+              "paused": true,
+              "meterVisible": false
+            },
+            {
+              "t": 1257,
+              "phase": "exit",
+              "composedOpacity": 0.001,
+              "paused": true,
+              "meterVisible": false
+            },
+            {
+              "t": 1357,
+              "phase": "exit",
+              "composedOpacity": 0.001,
+              "paused": true,
+              "meterVisible": false
+            },
+            {
+              "t": 1457,
+              "phase": "exit",
+              "composedOpacity": 0.001,
+              "paused": true,
+              "meterVisible": false
+            },
+            {
+              "t": 1557,
+              "phase": "exit",
+              "composedOpacity": 0.001,
+              "paused": true,
+              "meterVisible": false
+            }
+          ],
+          "criterion": "Prewarm is intentionally opacity0.001. Meter effective visibility uses alpha>0.001. Retained decoder must be paused and <=0.001, static report remains cinematic=false. Original receipt retained."
+        }
+      ],
+      "pass": true,
+      "errors": [],
+      "missing": [],
+      "static": {
+        "phase": "exit",
+        "selectedVideos": 1,
+        "selectedVideoStates": [
+          {
+            "paused": true,
+            "visible": true,
+            "time": 0
+          }
+        ],
+        "calm": false,
+        "y": 117,
+        "report": {
+          "y": 727,
+          "bottom": 1669.15625
+        },
+        "cinematic": "false",
+        "portraitIdentity": "approved-B02-backlight",
+        "images": [
+          {
+            "src": "http://127.0.0.1:4318/art/runner-scroll/review-b02/hold-native.png",
+            "natural": [
+              1920,
+              1080
+            ],
+            "complete": true,
+            "visible": true,
+            "localSHA256": "4ce20dce98f0c7c179631c640361f903eaa96cb386cf2ff915805b878da297af"
+          }
+        ],
+        "words": "What does \u201chealthy\u201d\nreally mean?\n\nAmong adults who rated their health as good or very good:\n\n10%\nhad prediabetes.\nONS study\n\n46%\nof those with type 2 diabetes were undiagnosed.\nONS data tables\n\nHealth Survey for England \u00b7 2013\u20132019\n\nUnderstand what your body\u2019s data means\u2014and follow how it changes.\n\nStart for free\n\n5 free report uploads per account",
+        "citations": [
+          {
+            "text": "ONS study",
+            "href": "https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/healthinequalities/bulletins/riskfactorsforprediabetesandundiagnosedtype2diabetesinengland/2013to2019",
+            "visible": true
+          },
+          {
+            "text": "ONS data tables",
+            "href": "https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/healthinequalities/datasets/riskfactorsforprediabetesandundiagnosedtype2diabetesinengland",
+            "visible": true
+          },
+          {
+            "text": "Start for free",
+            "href": "http://127.0.0.1:4318/en/signup?plan=free&redirect=%2Fes%2Fupload",
+            "visible": true
+          }
+        ],
+        "focusId": "",
+        "scrollLocked": false
+      },
+      "actualSelectedErrorEvents": [
+        {
+          "kind": "selected",
+          "id": "selected-4",
+          "event": "error",
+          "t": 747.5,
+          "time": 0,
+          "source": "https://raw.githubusercontent.com/imthejuandi/EvaRebranded/3297067c52a2872bac1fb822bf6ba28f58edecf3/public/art/runner-scroll/looped-original-20261208/continuous-845.mp4",
+          "rate": 1,
+          "paused": true,
+          "seeking": false,
+          "phase": "exit"
+        }
+      ]
+    },
+    {
+      "name": "393x844-en-reduced",
+      "checks": [
+        {
+          "name": "ApprovedB02 static portrait retained",
+          "pass": true,
+          "data": {
+            "phase": "unmounted",
+            "selectedVideos": 0,
+            "selectedVideoStates": [],
+            "calm": true,
+            "y": 893,
+            "report": {
+              "y": -49,
+              "bottom": 893.15625
+            },
+            "cinematic": "false",
+            "portraitIdentity": "approved-B02-backlight",
+            "images": [
+              {
+                "src": "http://127.0.0.1:4318/art/runner-scroll/review-b02/hold-native.png",
+                "natural": [
+                  1920,
+                  1080
+                ],
+                "complete": true,
+                "visible": true,
+                "localSHA256": "4ce20dce98f0c7c179631c640361f903eaa96cb386cf2ff915805b878da297af"
+              }
+            ],
+            "words": "What does \u201chealthy\u201d\nreally mean?\n\nAmong adults who rated their health as good or very good:\n\n10%\nhad prediabetes.\nONS study\n\n46%\nof those with type 2 diabetes were undiagnosed.\nONS data tables\n\nHealth Survey for England \u00b7 2013\u20132019\n\nUnderstand what your body\u2019s data means\u2014and follow how it changes.\n\nStart for free\n\n5 free report uploads per account",
+            "citations": [
+              {
+                "text": "ONS study",
+                "href": "https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/healthinequalities/bulletins/riskfactorsforprediabetesandundiagnosedtype2diabetesinengland/2013to2019",
+                "visible": true
+              },
+              {
+                "text": "ONS data tables",
+                "href": "https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/healthinequalities/datasets/riskfactorsforprediabetesandundiagnosedtype2diabetesinengland",
+                "visible": true
+              },
+              {
+                "text": "Start for free",
+                "href": "http://127.0.0.1:4318/en/signup?plan=free&redirect=%2Fes%2Fupload",
+                "visible": true
+              }
+            ],
+            "focusId": "",
+            "scrollLocked": false
+          }
+        },
+        {
+          "name": "Copy and citations survive without input lock",
+          "pass": true,
+          "data": {
+            "phase": "unmounted",
+            "selectedVideos": 0,
+            "selectedVideoStates": [],
+            "calm": true,
+            "y": 893,
+            "report": {
+              "y": -49,
+              "bottom": 893.15625
+            },
+            "cinematic": "false",
+            "portraitIdentity": "approved-B02-backlight",
+            "images": [
+              {
+                "src": "http://127.0.0.1:4318/art/runner-scroll/review-b02/hold-native.png",
+                "natural": [
+                  1920,
+                  1080
+                ],
+                "complete": true,
+                "visible": true,
+                "localSHA256": "4ce20dce98f0c7c179631c640361f903eaa96cb386cf2ff915805b878da297af"
+              }
+            ],
+            "words": "What does \u201chealthy\u201d\nreally mean?\n\nAmong adults who rated their health as good or very good:\n\n10%\nhad prediabetes.\nONS study\n\n46%\nof those with type 2 diabetes were undiagnosed.\nONS data tables\n\nHealth Survey for England \u00b7 2013\u20132019\n\nUnderstand what your body\u2019s data means\u2014and follow how it changes.\n\nStart for free\n\n5 free report uploads per account",
+            "citations": [
+              {
+                "text": "ONS study",
+                "href": "https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/healthinequalities/bulletins/riskfactorsforprediabetesandundiagnosedtype2diabetesinengland/2013to2019",
+                "visible": true
+              },
+              {
+                "text": "ONS data tables",
+                "href": "https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/healthinequalities/datasets/riskfactorsforprediabetesandundiagnosedtype2diabetesinengland",
+                "visible": true
+              },
+              {
+                "text": "Start for free",
+                "href": "http://127.0.0.1:4318/en/signup?plan=free&redirect=%2Fes%2Fupload",
+                "visible": true
+              }
+            ],
+            "focusId": "",
+            "scrollLocked": false
+          }
+        },
+        {
+          "name": "Selected cinematic absent or hidden and paused after bypass",
+          "pass": true,
+          "data": []
+        }
+      ],
+      "pass": true,
+      "errors": [],
+      "missing": [],
+      "static": {
+        "phase": "unmounted",
+        "selectedVideos": 0,
+        "selectedVideoStates": [],
+        "calm": true,
+        "y": 893,
+        "report": {
+          "y": -49,
+          "bottom": 893.15625
+        },
+        "cinematic": "false",
+        "portraitIdentity": "approved-B02-backlight",
+        "images": [
+          {
+            "src": "http://127.0.0.1:4318/art/runner-scroll/review-b02/hold-native.png",
+            "natural": [
+              1920,
+              1080
+            ],
+            "complete": true,
+            "visible": true,
+            "localSHA256": "4ce20dce98f0c7c179631c640361f903eaa96cb386cf2ff915805b878da297af"
+          }
+        ],
+        "words": "What does \u201chealthy\u201d\nreally mean?\n\nAmong adults who rated their health as good or very good:\n\n10%\nhad prediabetes.\nONS study\n\n46%\nof those with type 2 diabetes were undiagnosed.\nONS data tables\n\nHealth Survey for England \u00b7 2013\u20132019\n\nUnderstand what your body\u2019s data means\u2014and follow how it changes.\n\nStart for free\n\n5 free report uploads per account",
+        "citations": [
+          {
+            "text": "ONS study",
+            "href": "https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/healthinequalities/bulletins/riskfactorsforprediabetesandundiagnosedtype2diabetesinengland/2013to2019",
+            "visible": true
+          },
+          {
+            "text": "ONS data tables",
+            "href": "https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/healthinequalities/datasets/riskfactorsforprediabetesandundiagnosedtype2diabetesinengland",
+            "visible": true
+          },
+          {
+            "text": "Start for free",
+            "href": "http://127.0.0.1:4318/en/signup?plan=free&redirect=%2Fes%2Fupload",
+            "visible": true
+          }
+        ],
+        "focusId": "",
+        "scrollLocked": false
+      },
+      "actualSelectedErrorEvents": []
+    },
+    {
+      "name": "393x844-en-calm",
+      "checks": [
+        {
+          "name": "ApprovedB02 static portrait retained",
+          "pass": true,
+          "data": {
+            "phase": "unmounted",
+            "selectedVideos": 0,
+            "selectedVideoStates": [],
+            "calm": true,
+            "y": 893,
+            "report": {
+              "y": -49,
+              "bottom": 893.15625
+            },
+            "cinematic": "false",
+            "portraitIdentity": "approved-B02-backlight",
+            "images": [
+              {
+                "src": "http://127.0.0.1:4318/art/runner-scroll/review-b02/hold-native.png",
+                "natural": [
+                  1920,
+                  1080
+                ],
+                "complete": true,
+                "visible": true,
+                "localSHA256": "4ce20dce98f0c7c179631c640361f903eaa96cb386cf2ff915805b878da297af"
+              }
+            ],
+            "words": "What does \u201chealthy\u201d\nreally mean?\n\nAmong adults who rated their health as good or very good:\n\n10%\nhad prediabetes.\nONS study\n\n46%\nof those with type 2 diabetes were undiagnosed.\nONS data tables\n\nHealth Survey for England \u00b7 2013\u20132019\n\nUnderstand what your body\u2019s data means\u2014and follow how it changes.\n\nStart for free\n\n5 free report uploads per account",
+            "citations": [
+              {
+                "text": "ONS study",
+                "href": "https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/healthinequalities/bulletins/riskfactorsforprediabetesandundiagnosedtype2diabetesinengland/2013to2019",
+                "visible": true
+              },
+              {
+                "text": "ONS data tables",
+                "href": "https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/healthinequalities/datasets/riskfactorsforprediabetesandundiagnosedtype2diabetesinengland",
+                "visible": true
+              },
+              {
+                "text": "Start for free",
+                "href": "http://127.0.0.1:4318/en/signup?plan=free&redirect=%2Fes%2Fupload",
+                "visible": true
+              }
+            ],
+            "focusId": "base-ui-_R_2tumi_",
+            "scrollLocked": false
+          }
+        },
+        {
+          "name": "Copy and citations survive without input lock",
+          "pass": true,
+          "data": {
+            "phase": "unmounted",
+            "selectedVideos": 0,
+            "selectedVideoStates": [],
+            "calm": true,
+            "y": 893,
+            "report": {
+              "y": -49,
+              "bottom": 893.15625
+            },
+            "cinematic": "false",
+            "portraitIdentity": "approved-B02-backlight",
+            "images": [
+              {
+                "src": "http://127.0.0.1:4318/art/runner-scroll/review-b02/hold-native.png",
+                "natural": [
+                  1920,
+                  1080
+                ],
+                "complete": true,
+                "visible": true,
+                "localSHA256": "4ce20dce98f0c7c179631c640361f903eaa96cb386cf2ff915805b878da297af"
+              }
+            ],
+            "words": "What does \u201chealthy\u201d\nreally mean?\n\nAmong adults who rated their health as good or very good:\n\n10%\nhad prediabetes.\nONS study\n\n46%\nof those with type 2 diabetes were undiagnosed.\nONS data tables\n\nHealth Survey for England \u00b7 2013\u20132019\n\nUnderstand what your body\u2019s data means\u2014and follow how it changes.\n\nStart for free\n\n5 free report uploads per account",
+            "citations": [
+              {
+                "text": "ONS study",
+                "href": "https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/healthinequalities/bulletins/riskfactorsforprediabetesandundiagnosedtype2diabetesinengland/2013to2019",
+                "visible": true
+              },
+              {
+                "text": "ONS data tables",
+                "href": "https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/healthinequalities/datasets/riskfactorsforprediabetesandundiagnosedtype2diabetesinengland",
+                "visible": true
+              },
+              {
+                "text": "Start for free",
+                "href": "http://127.0.0.1:4318/en/signup?plan=free&redirect=%2Fes%2Fupload",
+                "visible": true
+              }
+            ],
+            "focusId": "base-ui-_R_2tumi_",
+            "scrollLocked": false
+          }
+        },
+        {
+          "name": "Selected cinematic absent or hidden and paused after bypass",
+          "pass": true,
+          "data": []
+        }
+      ],
+      "pass": true,
+      "errors": [],
+      "missing": [],
+      "static": {
+        "phase": "unmounted",
+        "selectedVideos": 0,
+        "selectedVideoStates": [],
+        "calm": true,
+        "y": 893,
+        "report": {
+          "y": -49,
+          "bottom": 893.15625
+        },
+        "cinematic": "false",
+        "portraitIdentity": "approved-B02-backlight",
+        "images": [
+          {
+            "src": "http://127.0.0.1:4318/art/runner-scroll/review-b02/hold-native.png",
+            "natural": [
+              1920,
+              1080
+            ],
+            "complete": true,
+            "visible": true,
+            "localSHA256": "4ce20dce98f0c7c179631c640361f903eaa96cb386cf2ff915805b878da297af"
+          }
+        ],
+        "words": "What does \u201chealthy\u201d\nreally mean?\n\nAmong adults who rated their health as good or very good:\n\n10%\nhad prediabetes.\nONS study\n\n46%\nof those with type 2 diabetes were undiagnosed.\nONS data tables\n\nHealth Survey for England \u00b7 2013\u20132019\n\nUnderstand what your body\u2019s data means\u2014and follow how it changes.\n\nStart for free\n\n5 free report uploads per account",
+        "citations": [
+          {
+            "text": "ONS study",
+            "href": "https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/healthinequalities/bulletins/riskfactorsforprediabetesandundiagnosedtype2diabetesinengland/2013to2019",
+            "visible": true
+          },
+          {
+            "text": "ONS data tables",
+            "href": "https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/healthinequalities/datasets/riskfactorsforprediabetesandundiagnosedtype2diabetesinengland",
+            "visible": true
+          },
+          {
+            "text": "Start for free",
+            "href": "http://127.0.0.1:4318/en/signup?plan=free&redirect=%2Fes%2Fupload",
+            "visible": true
+          }
+        ],
+        "focusId": "base-ui-_R_2tumi_",
+        "scrollLocked": false
+      },
+      "actualSelectedErrorEvents": []
+    }
+  ]
+}
