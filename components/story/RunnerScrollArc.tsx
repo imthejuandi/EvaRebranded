@@ -490,12 +490,12 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
       next(committed);
     };
     const finishHeroReturnCover=()=>{
-      const pending=heroReturnPendingIntent,freshStarted=triggerAt!==0&&triggerAt>=heroReturnAt;
+      const returnAt=heroReturnAt||performance.now(),pending=heroReturnPendingIntent,freshStarted=triggerAt!==0&&triggerAt>=heroReturnAt;
       cancelHeroReturnCover();
       if((pending||freshStarted)&&onPinnedStage()&&!location.hash){
         rearmAfter=signalReturnAt=0;delete el.dataset.arcReturned;
         if(pending&&!freshStarted)intent(pending.amount,pending.began);
-      }else{rearmAfter=performance.now();signalReturnAt=rearmAfter;}
+      }else{rearmAfter=returnAt;signalReturnAt=performance.now();}
       el.dataset.nativeHeroReturnStatus='presented';last=-1;schedule();
     };
     const settleHeroReturnCover=()=>{
