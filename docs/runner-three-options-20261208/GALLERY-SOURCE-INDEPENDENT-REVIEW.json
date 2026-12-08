@@ -1,0 +1,72 @@
+{
+  "reviewer": "owner_clip_framing_judge",
+  "scope": "Read-only source review of separate gallery. No browser run and no runtime edits by reviewer. Parent runs build/browser validation.",
+  "verdict": "NO_LANDING_SCOPE_LEAK_FOUND_WITH_MINOR_GALLERY_ISSUES",
+  "sourceBindings": {
+    "components/review/RunnerThreeOptions.tsx": "389b051e20982899281d9727114ea8e487bce3e680d523b5bb3a3144aa19a018",
+    "components/review/runner-three-options.css": "61ff683935f46f7d752cb192d5572d0a5f6a288970c1069104fa2a5d2579ca59",
+    "components/review/runner-three-options.json": "6b6a0feb9a3ca8bf7880fee407cd0ef0712603e80abbb860bd12e0537950772e",
+    "app/(english)/en/review/runner-three-options/page.tsx": "2c46913f0dd4c1d7377cd7f7dc9a81641a4dd682cc97a20b356e01eb554d0b25",
+    "app/(spanish)/es/review/runner-three-options/page.tsx": "2c46913f0dd4c1d7377cd7f7dc9a81641a4dd682cc97a20b356e01eb554d0b25"
+  },
+  "definitiveMediaManifest": {
+    "path": "/workspace/eva-runner-final/QA/runner-three-options-20261208/EXPORT-MANIFEST-FINAL.json",
+    "sha256": "41d7f4031703658327f54fb2097a2d3e8a8e52cb514ffff0c2a29e9c554bcbaf",
+    "allSixStagedPublicMovieHashesMatch": true
+  },
+  "acceptedFromSource": [
+    "Only new review components/routes in git status; no existing landing/runtime source modified.",
+    "Gallery scopes itself as motion proposals separated from landing; no autoplay or captured page scrolling.",
+    "Phone/desktop explicit format controls; portrait grid becomes one-column on small screens; landscape formats use side metadata on wide screens and stack on small screens.",
+    "object-fit:contain and bounded height avoid image cropping in review players.",
+    "Native button/range elements, aria-pressed formats, labeled seek inputs, existing global focus-visible outlines.",
+    "Clicking another film pauses the others; format switch/unmount pauses active film.",
+    "Direct movie links remain available; native/iOS fullscreen attempted from direct user gesture.",
+    "New routes are noindex,nofollow."
+  ],
+  "findings": [
+    {
+      "id": "scope-labels",
+      "severity": "minor",
+      "file": "components/review/runner-three-options.json",
+      "detail": "Requirements15,24,30 are Video checked despite their full wording requiring responsive landing layers, preserved lower chapters and exact original-hero integration. Current standalone movie proves only the film portions.",
+      "recommendation": "Mark those full rows Integration pending or split film evidence from integration acceptance. Preserve per-film motion acceptance."
+    },
+    {
+      "id": "back-link",
+      "severity": "minor",
+      "file": "components/review/RunnerThreeOptions.tsx:22",
+      "detail": "Back to the landing links to /review/runner-original-continuity, not locale root.",
+      "recommendation": "Use locale root if the intended destination is the actual landing, or name the review destination accurately."
+    },
+    {
+      "id": "silent-video-transcript",
+      "severity": "minor-accessibility",
+      "file": "components/review/RunnerThreeOptions.tsx:28",
+      "detail": "Silent films carry Q/evidence text but no textual alternative/transcript; aria-label only gives film title and format.",
+      "recommendation": "Add one shared transcript details with actual question, evidence denominator/statistics and citations."
+    },
+    {
+      "id": "play-error",
+      "severity": "minor-usability",
+      "file": "components/review/RunnerThreeOptions.tsx:15",
+      "detail": "play errors are caught without visible loading/error feedback. Direct file link exists so this does not trap page scrolling.",
+      "recommendation": "Provide compact visible retry/open-video status on actual failure."
+    },
+    {
+      "id": "screenreader-context",
+      "severity": "polish",
+      "detail": "Format aria-label is on generic div; repeated action labels lack option names. Checklist/film checks remain English on Spanish route.",
+      "recommendation": "Optional role=group, per-option aria labels and localized checklist."
+    }
+  ],
+  "pending": [
+    "Actual build/type/lint/browser checks by parent",
+    "Physical Safari playback/fullscreen and network failures",
+    "Main landing selected animation integration"
+  ],
+  "limits": [
+    "No broad all32/100% whole-site pass from a source-only gallery review.",
+    "Source bindings describe this read revision; parent may close listed issues in a later build."
+  ]
+}

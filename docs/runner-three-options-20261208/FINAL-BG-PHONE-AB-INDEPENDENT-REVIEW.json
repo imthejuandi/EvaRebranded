@@ -1,0 +1,175 @@
+{
+  "reviewer": "owner_clip_framing_judge",
+  "scope": "Final-bg A/B phone motion-study acceptance. Previous actual all-frame motion review rebound only after exact source/300 camera poses/copy/FPS equality. New full-resolution F0/Q/E images visually inspected for both outputs; final every-frame decoder receipts independently checked. No landing/browser runtime edits or tests by reviewer.",
+  "verdict": "ACCEPT_FOR_OWNER_VIDEO_REVIEW",
+  "outputs": [
+    {
+      "option": "a",
+      "video": "/workspace/eva-runner-final/QA/runner-three-options-20261208/option-a-phone-final-bg.mp4",
+      "sha256": "9afafe53866783df0ed61bf7aff5d48583fa7797f1068994c0ae839440c02933",
+      "dimensions": [
+        1080,
+        2320
+      ],
+      "frames": 658,
+      "fps": 60,
+      "sourceA": {
+        "path": "/workspace/eva-runner-final/hd-runner-completion/public/art/runner-scroll/owner-524b-restored-20261208/approach-complete-60-desktop.mp4",
+        "sha256": "ee38ce4d69f4f37be2910a5c938fc6b2d1fa52d12c6787cf167e838ae33fe15a"
+      },
+      "sourceB02": {
+        "path": "/workspace/eva-runner-final/hd-runner-completion/public/art/runner-scroll/light-60-desktop.mp4",
+        "sha256": "f006bf1d6a44edfb4c39a9278a2ce9e0cf216838b5fc4e650bc57f33c62f7584"
+      },
+      "receiptSHA256": "3b0838b2dfa48516128aee82535f76711339eb6baadb0591f5991d205cf565a7",
+      "qaSHA256": "530365bc654cd2b410a0bc47f991c95f04f389c8cc60b28251e03655766f05dc",
+      "unchangedComparedWithMotionReview": {
+        "sourceA": true,
+        "sourceB02": true,
+        "all300CameraPoses": true,
+        "copyBounds": true,
+        "frameCountFPS": true
+      },
+      "finalQA": {
+        "all658Decoded": true,
+        "exact60HzPTS": true,
+        "all300PhotoTopBoundariesMeasured": true,
+        "maximumTopFieldMedianDeltaDN": 2,
+        "originalFieldGateDN": 2,
+        "allFrameGeometry": {
+          "all300LowerSourceEdgesOffscreen": true,
+          "all300SideSourceEdgesOffscreen": true,
+          "post275CameraExactlyHeld": true
+        },
+        "colorTags": {
+          "color_range": "tv",
+          "color_space": "bt709",
+          "color_transfer": "bt709",
+          "color_primaries": "bt709"
+        }
+      },
+      "newManualWitnesses": [
+        {
+          "name": "0000-A.jpg",
+          "sha256": "eb78a0cae4e7e3945d1b1f0410280d584bedd56f2001385dff34f8060a0b2e73"
+        },
+        {
+          "name": "0389-Q.jpg",
+          "sha256": "d30765cab0baad87719c9517d96ab2784f9ce81c212ed956fdeef3b84a7bad87"
+        },
+        {
+          "name": "0657-E.jpg",
+          "sha256": "7a19986b2ea7e69703e6b0459dee987e34af631fef07efb3621c7a2c69db700b"
+        }
+      ],
+      "manualMotionReviewReused": {
+        "AframeCoverage": [
+          0,
+          299
+        ],
+        "priorAllOtherTemporalCoverage": "A-phone all658 actual images manually reviewed; B post300 inherits exact source/endpoint/copy proof with separate newQ/E witnesses."
+      }
+    },
+    {
+      "option": "b",
+      "video": "/workspace/eva-runner-final/QA/runner-three-options-20261208/option-b-phone-final-bg.mp4",
+      "sha256": "3add00c7033364f54bf84ffb327c0bae610963ca5ee4b261f9bc4d978ce414e5",
+      "dimensions": [
+        1080,
+        2320
+      ],
+      "frames": 658,
+      "fps": 60,
+      "sourceA": {
+        "path": "/workspace/eva-runner-final/hd-runner-completion/public/art/runner-scroll/owner-524b-restored-20261208/approach-complete-60-desktop.mp4",
+        "sha256": "ee38ce4d69f4f37be2910a5c938fc6b2d1fa52d12c6787cf167e838ae33fe15a"
+      },
+      "sourceB02": {
+        "path": "/workspace/eva-runner-final/hd-runner-completion/public/art/runner-scroll/light-60-desktop.mp4",
+        "sha256": "f006bf1d6a44edfb4c39a9278a2ce9e0cf216838b5fc4e650bc57f33c62f7584"
+      },
+      "receiptSHA256": "18cfaf39d9db7312d0beae49db4dbc3e39e10109910c8dca0f8cbcc5389a0647",
+      "qaSHA256": "ac0fb4f048255311a43dae63087a6b83584f519adfdbb7a73fa9eeff2180a043",
+      "unchangedComparedWithMotionReview": {
+        "sourceA": true,
+        "sourceB02": true,
+        "all300CameraPoses": true,
+        "copyBounds": true,
+        "frameCountFPS": true
+      },
+      "finalQA": {
+        "all658Decoded": true,
+        "exact60HzPTS": true,
+        "all300PhotoTopBoundariesMeasured": true,
+        "maximumTopFieldMedianDeltaDN": 0,
+        "originalFieldGateDN": 2,
+        "allFrameGeometry": {
+          "all300LowerSourceEdgesOffscreen": true,
+          "all300SideSourceEdgesOffscreen": true,
+          "post275CameraExactlyHeld": true
+        },
+        "colorTags": {
+          "color_range": "tv",
+          "color_space": "bt709",
+          "color_transfer": "bt709",
+          "color_primaries": "bt709"
+        }
+      },
+      "newManualWitnesses": [
+        {
+          "name": "0000-A.jpg",
+          "sha256": "9640c650ad2198184e95595899bbec34856576eaef1164da1447f5a980bc1f02"
+        },
+        {
+          "name": "0389-Q.jpg",
+          "sha256": "d30765cab0baad87719c9517d96ab2784f9ce81c212ed956fdeef3b84a7bad87"
+        },
+        {
+          "name": "0657-E.jpg",
+          "sha256": "7a19986b2ea7e69703e6b0459dee987e34af631fef07efb3621c7a2c69db700b"
+        }
+      ],
+      "manualMotionReviewReused": {
+        "AframeCoverage": [
+          0,
+          299
+        ],
+        "priorAllOtherTemporalCoverage": "A-phone all658 actual images manually reviewed; B post300 inherits exact source/endpoint/copy proof with separate newQ/E witnesses."
+      }
+    }
+  ],
+  "historicalReports": [
+    {
+      "path": "OPTION-A-PHONE-INDEPENDENT-REVIEW.json",
+      "sha256": "d4066c8c75b0e09626a88290ecbae00dfc253e149f8b314c2d1571f99ab74ff7"
+    },
+    {
+      "path": "OPTION-B-PHONE-INDEPENDENT-REVIEW.json",
+      "sha256": "519211eca1a1d5121d17c6b2509d72524088443b221d7e70cdf8ca90f021c1c8"
+    }
+  ],
+  "historicalFailuresRetained": [
+    "Round2 HD field seam ~3DN",
+    "Round3 fixedRGB final export failed original \u22642DN field gate; not delivered as a pass"
+  ],
+  "visualAcceptance": [
+    "Only approved A actor through initial blur/focus/clear running/zoom. No rejected clearH or generated actor.",
+    "Same300 native source frames/1x timing and all300 camera poses as the independently reviewed movement. No new mesh or actor relighting.",
+    "Reading shade appears with actual text on held source275. No premature dark cut in new F0 images, no extra Q pose adjustment.",
+    "Final photographed field extends upward from actual blank source pixels; no visible horizontal photo-plane black cutoff in new full-resolution F0 witnesses.",
+    "Approved B02 retains high contrast dark silhouette, complete visible face/halo spacing, original photographed anatomy and unchanged camera.",
+    "Phone question remains bottom-centered; evidence intro above head, separate readable percentage rows and source pinned to bottom."
+  ],
+  "pending": [
+    "Actual hero/biomarker outro and current landing integration",
+    "Scroll/reverse/Skip/top/reentry/recovery/lower-page preservation and final deployment",
+    "Physical mobile/desktop browser playback validation and owner selection"
+  ],
+  "limits": [
+    "This accepts two standalone portrait motion studies, not all30 whole-site requirements.",
+    "Encoded top-boundary criterion is original maximum2DN, not identical RGB at every pixel.",
+    "Focus uses four frames (~67ms) then six clear running frames (100ms), so it is brief.",
+    "Native A contains optical zoom and photographed gait; later portrait framing naturally places limbs beyond viewport. Opening full-body proof covers frames0..9.",
+    "No claim of100% perceptual perfection, newly photographed60fps detail or physical Safari testing."
+  ]
+}

@@ -1,3 +1,7 @@
+# Active owner direction: three approved-source proposals, Site117 rejected
+
+The owner rejects Site117’s sharp-H clear runner. NEVER reveal that rejected take in a new motion proposal. The current work adds only `/en/review/runner-three-options` and Spanish UI, with six approved-A524b→exact-original-B02 videos. Landing/core files remain unchanged until owner selects A/B/C. Read `docs/runner-three-options-20261208.md` and its complete32-item ledger. All3 share all requirements; interactive/hero/responsive-layer/ES/device checks remain pending. Final source-motion/framing review is bounded video acceptance, not32/32 live acceptance or ten unanimous whole-site judges. Generated images are reference-only; no generated actor film or credits. Preserve every original source and accepted lower chapter. No new Vercel/main/customer-domain promotion. Existing public review publication remains authorised. Historical acceptance below does NOT override the owner rejection.
+
 # Published runner: clear before zoom — Site117
 
 UI `cfe0a4f99ceeae27e0a473ba7612cd0b9114aecf` is published to the existing public review Site117; both live review routes/compiled references, the new sharp media hash and12 live browser checks pass. Later documentation-only commits are separate. Read `docs/runner-clear-before-zoom-release-20261208.json`.
