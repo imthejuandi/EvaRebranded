@@ -1,0 +1,63 @@
+{
+  "status": "BOUNDED_HANDOFF_FRAMING_AND_FLOW_PASS__STRICT_ZERO_DROP_LIMIT",
+  "flowChecks": 36,
+  "earlyReverseChecks": 15,
+  "profiles": [
+    {
+      "viewport": {
+        "w": 393,
+        "h": 844,
+        "l": "en"
+      },
+      "pass": true,
+      "quality": {
+        "total": 300,
+        "dropped": 1,
+        "time": 4.9951,
+        "playbackRate": 1
+      },
+      "maxPresentationGapMS": 33.399999999999636
+    },
+    {
+      "viewport": {
+        "w": 393,
+        "h": 724,
+        "l": "es"
+      },
+      "pass": true,
+      "quality": {
+        "total": 300,
+        "dropped": 4,
+        "time": 4.988,
+        "playbackRate": 1
+      },
+      "maxPresentationGapMS": 83.39999999999964
+    },
+    {
+      "viewport": {
+        "w": 1440,
+        "h": 900,
+        "l": "en"
+      },
+      "pass": true,
+      "quality": {
+        "total": 300,
+        "dropped": 6,
+        "time": 5,
+        "playbackRate": 1
+      },
+      "maxPresentationGapMS": 50
+    }
+  ],
+  "entryStillUsed": false,
+  "heroPausesAtEntry": false,
+  "approvedB02Changed": false,
+  "creditsSpent": 0,
+  "physicalSafariVerified": false,
+  "reviewRounds": 3,
+  "strictZeroDropPassed": false,
+  "timingCaveat": "Cloud native callback gaps previously83.4ms shortES/66.7ms desktop; local200ms source/wall speed windows pass. Actual displayed frame-drop counters retained.",
+  "sourceAndCompiledBound": true,
+  "capturedForwardFrames": 860,
+  "forwardFrameReviewScope": "All860capturedframes reviewed; sameforwardcamera/CSS/media retained through reverse-only proof refinement"
+}

@@ -28,9 +28,17 @@ const ownerHeadStart=ownerSource.ownerHeadStart??{x:976,y:184};
 function ownerEndpoint(layout:SceneLayout){
   const width=Math.max(1,layout.width),height=Math.max(1,layout.height);
   const artWidth=layout.mobile?width:(layout.copyLeft??width*.517);
-  const scale=Math.max((height+24)/1080,width/1920);
-  const x=Math.max(width-1920*scale,Math.min(0,artWidth/2-530*scale,artWidth-24-775*scale));
-  const y=Math.max(height+12-1080*scale,Math.min(-12,height-14-610*scale));
+  // Phone portraits need breathing space around the full head. Keep uniform
+  // anatomy and put the lower photographic edge beyond the screen; the
+  // existing B02 top-row extension supplies only genuine background above.
+  const scale=layout.mobile
+    ?Math.min(.88*(height+24)/1080,Math.max(1,width-48)/500)
+    :Math.max((height+24)/1080,width/1920);
+  const x=Math.max(width-1920*scale,Math.min(0,artWidth/2-530*scale,artWidth-24-(layout.mobile?790:775)*scale));
+  const bottomLocked=height+12-1080*scale;
+  const y=layout.mobile
+    ?Math.max(bottomLocked,width>=360&&height>=720?230-170*scale:bottomLocked)
+    :Math.max(bottomLocked,Math.min(-12,height-14-610*scale));
   return {scale,x,y,artWidth,artTop:0,artBottom:y+1080*scale,headCenterX:x+530*scale,
     anchorX:x+SOURCE_ANCHOR[0]*scale,anchorY:y+SOURCE_ANCHOR[1]*scale};
 }

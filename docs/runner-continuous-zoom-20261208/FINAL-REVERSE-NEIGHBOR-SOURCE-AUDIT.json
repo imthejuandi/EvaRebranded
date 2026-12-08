@@ -1,0 +1,68 @@
+{
+  "reviewer": "approved_reference_source",
+  "sealedAtUTC": "2026-12-08T13:29:33.698483+00:00",
+  "scope": "Independent source-only audit of the new bounded reverse neighbor search. No new browser, source edits or publication. Final build/flow/early-return rebinding remains required.",
+  "verdict": "PASS_BOUNDED_SEARCH_SOURCE",
+  "runtimeSHA256": "354bcbc0a6d375dc8b9abfc0ad5416f7b2d11dc463f7c0ffa7aed4ea6f849bf8",
+  "findings": [
+    {
+      "test": "Immutable entry proof",
+      "result": "PASS_SOURCE",
+      "evidence": "ownerHeroFingerprint.pixels is copied from the one unmasked captured bitmap. The fingerprint source and frame hint are not rewritten by candidate search. A separate ownerHeroVerifiedFrame starts null and is assigned only after full equality."
+    },
+    {
+      "test": "Bounded source candidates",
+      "result": "PASS_SOURCE",
+      "evidence": "Candidates use the immutable canonicalHintFrame/fingerprint.frame and offsets[0,1,-1], wrapped only within300nativeHframes. canonicalSeekCount is bounded to3cycles; each cycle requires a different-frame away hop then the requested candidate."
+    },
+    {
+      "test": "Genuine owned seek provenance",
+      "result": "PASS_SOURCE",
+      "evidence": "Each hop registers a real seeked listener, updates the owner lock/epoch, keeps source identity and paused state, rejects still-seeking/replaced/source-changed states, and retains synchronous pause reclaim for the known queued-play race. An event cannot self-declare equality."
+    },
+    {
+      "test": "No clock-only or metadata-only owner admission",
+      "result": "PASS_SOURCE",
+      "evidence": "acceptPose requires settled canonical seek, nonnull ownerHeroVerifiedFrame and receipt.pixelFrame===ownerHeroVerifiedFrame. The rVFC callback alone writes no verified frame and therefore cannot satisfy owner admission."
+    },
+    {
+      "test": "Exact actual-pixel comparison",
+      "result": "PASS_SOURCE",
+      "evidence": "proveOwnerRaster reads actual paused native video, compares all20,480RGBAbytes with exact length and value equality, and only then writes a pixel-verified receipt. A mismatch requests the next genuine candidate or performs bounded static bypass; no tolerance/image synthesis/fake epoch shortcut is present."
+    },
+    {
+      "test": "Warm-settlement proof",
+      "result": "PASS_SOURCE",
+      "evidence": "After2warm paints the source/lock/paused/seeking checks and exact bytes are rechecked. A changed texture retries within the same bounded search/deadline or bypasses; the cover cannot be released from a stale receipt alone."
+    },
+    {
+      "test": "Frame-label refinement",
+      "result": "PASS_SOURCE_WITH_NAMING_NOTE",
+      "evidence": "ownerHeroVerifiedFrame and receipt.pixelFrame identify the candidate whose actual pixels matched. ownerHeroCapturedFrame/dataset labels are also refined after equality; the original immutable fingerprint.frame and canonicalHintFrame remain unchanged. This is content-backed candidate verification rather than a claimed new presentation timestamp."
+    },
+    {
+      "test": "Forward visual behavior",
+      "result": "PRESERVED_IN_REVIEWED_BRANCHES",
+      "evidence": "The reviewed new logic is confined to paused reverse acquisition/verification and associated labels. Forward liveH clock, no-pause entry capture, gate selection, optical path, shade/framing and immutable media are unchanged in the inspected source. The previous860frame visual report is historical binding for that unchanged forward behavior, not a fresh entire-runtime PASS."
+    }
+  ],
+  "limits": [
+    "Source audit is not a successful browser/seek race reproduction. Bind fresh full-flow and early-return tests to this runtime and final compiled build.",
+    "The20KiB proof establishes equality at the established diagnostic raster; it does not mean a new fullHDpixel equality audit.",
+    "Threecycles/sixseeks are bounded per owned lock with the existing1600msacquisition deadline. Replacement/source-change guards and timeout remain relevant."
+  ],
+  "requiredValidation": [
+    "Canonical97reverse/replay across all3layouts.",
+    "Canonical195early-return including a real neighbor-match branch if reproduced.",
+    "Exact20KiB return/settlement proof, actual seek event count and bounded cycles/deadline.",
+    "No fallback/scroll trap, immediate system-top, Skip and natural exit.",
+    "Rebind final source/build/media receipts; no need to repeat all unchanged forward image extraction without new forward changes."
+  ],
+  "actions": {
+    "runtimeEdits": 0,
+    "mediaEdits": 0,
+    "browserRuns": 0,
+    "spending": 0,
+    "publication": 0
+  }
+}

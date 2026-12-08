@@ -176,7 +176,7 @@ export function ScrollStory({tassoVariant = 'clean'}: {tassoVariant?: 'clean' | 
             const p = Math.max(0, Math.min(1, (window.scrollY - size.top) / size.height));
             const f = hasArc ? 0 : runnerExitFrameAtProgress(p);
             const arcState = stage.current.querySelector<HTMLElement>('.runner-arc')?.dataset;
-            const covered = hasArc && arcState?.arcCut === 'live';
+            const covered = hasArc && arcState?.arcCut === 'live' && arcState?.ownerLiveHandoff !== 'true';
             if (covered !== previouslyCovered) {
                 previouslyCovered = covered;
                 setArcCovered(covered);

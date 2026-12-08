@@ -141,7 +141,10 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
     let originalPreparedGate=-1,originalBridgeBlocked=false,originalBridgeWaitAt=0;
     const topazRenderer=topazActive&&topazViewport.current?createRunnerTopazRenderer(topazViewport.current,topazSource,originalHandoff.bToA):undefined;
     const bankLayout=originalActive?{...supportLayout,...originalSource,originalWidth:1920,originalHeight:1080,sourceLeft:0}:topazActive?{...supportLayout,sourceWidth:topazSource.nativeWidth,sourceHeight:topazSource.nativeHeight,sourceLeft:0,originalWidth:topazSource.nativeWidth,originalHeight:topazSource.nativeHeight,cellWidth:topazSource.cellWidth,cellHeight:topazSource.cellHeight,field:topazSource.field,assetBase:topazSource.assetBase,assetVersion:topazSource.assetVersion,assetFiles:(topazSource as RunnerTopazSource).assetFiles}:supportLayout;
-    const decodedFrames = mode === 'trigger' && focusFrames.current ? createRunnerFocusFrames(focusFrames.current,'desktop',topazActive?undefined:()=>registrationMask,true,bankLayout) : null;
+    // This owner path requires proven native frames; a sampled-bank fallback
+    // is already rejected into bounded static recovery. Do not decode unused
+    // moving atlases alongside the full-HD primary movie.
+    const decodedFrames = mode === 'trigger' && !ownerNativeZoom && focusFrames.current ? createRunnerFocusFrames(focusFrames.current,'desktop',topazActive?undefined:()=>registrationMask,true,bankLayout) : null;
     const cameraFrames=decodedFrames&&topazRenderer?{
       ...decodedFrames,
       render(progress:number,reverse:boolean){const status=decodedFrames.render(progress,reverse);if(status==='ready')topazRenderer.use(focusFrames.current??undefined);return status;},
@@ -173,12 +176,12 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
     let heroReturnFadeTimer:ReturnType<typeof setTimeout>|undefined,heroReturnFadeAt=0;
     let heroReturnPendingIntent:{amount:number;began:number}|null=null;
     type HeroPoseReceipt={mediaTime:number;pausedTime:number;proof:string;pixelFrame?:number;pixelSource?:string};
-    type HeroPoseLock={video:HTMLVideoElement;source:string;epoch:number;ownedPause:boolean;pausedTime:number;receipt:HeroPoseReceipt|null;holdPlay:()=>void;canonicalSeekCount?:number;canonicalSeekSettled?:boolean;stopCanonicalSeek?:()=>void};
+    type HeroPoseLock={video:HTMLVideoElement;source:string;epoch:number;ownedPause:boolean;pausedTime:number;receipt:HeroPoseReceipt|null;holdPlay:()=>void;canonicalSeekCount?:number;canonicalSeekSettled?:boolean;canonicalHintFrame?:number;canonicalFrameCandidate?:number;stopCanonicalSeek?:()=>void};
     let heroReturnPoseLock:HeroPoseLock|null=null;
     const heroReturnPaints=new Set<number>();
     // One real gate photograph, never a moving-frame canvas compositor.
     const ownerHeroPlate=ownerNativeZoom?document.createElement('canvas'):null;
-    let ownerHeroCapture=0,ownerHeroCapturedFrame:number|null=null;
+    let ownerHeroCapture=0,ownerHeroCapturedFrame:number|null=null,ownerHeroVerifiedFrame:number|null=null;
     // This tiny fingerprint is sampled only at entry and a paused return pose.
     // It proves an unchanged decoded texture when a redundant same-frame seek
     // produces no new rVFC; the ordinary moving movie is never canvas-rendered.
@@ -189,7 +192,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
     let ownerHeroFingerprint:{pixels:Uint8ClampedArray;source:string;width:number;height:number;frame:number}|null=null;
     let ownerRasterAttemptKey='',ownerRasterReads=0;
     function readOwnerRaster(video:HTMLVideoElement,entryBitmap?:HTMLCanvasElement){
-      if(!ownerRasterContext||!video.paused||video.seeking||video.readyState<2||!video.videoWidth||!video.videoHeight)return null;
+      if(!ownerRasterContext||(!entryBitmap&&!video.paused)||video.seeking||video.readyState<2||!video.videoWidth||!video.videoHeight)return null;
       try{
         let bitmap=entryBitmap;
         if(!bitmap){
@@ -206,19 +209,33 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
       }catch(error){el.dataset.ownerHeroRasterError=error instanceof Error?`${error.name}: ${error.message}`:'native-raster-read-failed';return null;}
     }
     function captureOwnerFingerprint(video:HTMLVideoElement,entryBitmap:HTMLCanvasElement,frame:number){
-      ownerHeroFingerprint=null;ownerRasterAttemptKey='';
+      ownerHeroFingerprint=null;ownerHeroVerifiedFrame=null;ownerRasterAttemptKey='';
       const pixels=readOwnerRaster(video,entryBitmap);if(!pixels)return;
       let subjectPixels=0;
       for(let i=0;i<pixels.length;i+=4)if(Math.max(pixels[i],pixels[i+1],pixels[i+2])>48)++subjectPixels;
       if(subjectPixels<32){el.dataset.ownerHeroRasterError='fingerprint-has-no-photographed-subject';return;}
       ownerHeroFingerprint={pixels:new Uint8ClampedArray(pixels),source:heroSourceIdentity(video),width:video.videoWidth,height:video.videoHeight,frame};
-      el.dataset.ownerHeroRasterCapturedFrame=String(frame);el.dataset.ownerHeroRasterSubjectPixels=String(subjectPixels);
+      el.dataset.ownerHeroRasterCapturedFrame=String(frame);el.dataset.ownerHeroRasterHintFrame=String(frame);el.dataset.ownerHeroRasterVerifiedFrame='';el.dataset.ownerHeroRasterSubjectPixels=String(subjectPixels);
     }
     let ownerPrimaryAdmission=false,ownerAdmissionAttemptKey='';
     let ownerCapturePending:{at:number;start:number}|null=null,ownerCaptureCallback=0;
     let ownerCaptureVideo:HTMLVideoElement|null=null;
     const ownerHeroVisual=ownerNativeZoom?stage.querySelector<HTMLElement>('[data-tracked-runner]'):null;
     const ownerHeroStyle={transform:ownerHeroVisual?.style.transform??'',origin:ownerHeroVisual?.style.transformOrigin??''};
+    const ownerFilm=ownerNativeZoom?stage.querySelector<HTMLElement>(':scope > .film'):null;
+    const ownerFilmStyle={zIndex:ownerFilm?.style.zIndex??'',opacity:ownerFilm?.style.opacity??''};
+    let ownerLiveHandoff=false;
+    let ownerLiveCallback=0,ownerLiveVideo:HTMLVideoElement|null=null,ownerLiveStartMedia=0,ownerLiveMedia=0;
+    // Measured from the photographed A0..12, rather than a playback-rate flag.
+    const ownerOpticalVelocity=.38,ownerPickupSeconds=.35,ownerOverlapFrames=12;
+    function finishOwnerLiveHandoff(){
+      if(!ownerLiveHandoff)return;
+      if(ownerLiveCallback)ownerLiveVideo?.cancelVideoFrameCallback?.(ownerLiveCallback);
+      ownerLiveCallback=0;ownerLiveVideo=null;
+      ownerLiveHandoff=false;el.dataset.ownerLiveHandoff='false';
+      if(ownerFilm){ownerFilm.style.zIndex=ownerFilmStyle.zIndex;ownerFilm.style.opacity=ownerFilmStyle.opacity;}
+      stage!.dispatchEvent(new Event('eva-arc-cut'));
+    }
     const ownerPreludeEnabled=ownerNativeZoom&&Boolean(ownerSource.ownerHeroFits);
     type HeroProjection={scale:number;left:number;top:number};
     let ownerHeroProjection:HeroProjection|null=null;
@@ -226,6 +243,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
     let ownerPrelude:{index:number;phase:'waiting'|'growing'|'grown'|'returning';startFrame:number;span:number;fraction:number;returnAt:number}|null=null;
     let ownerPreludeIntent:{amount:number;began:number}|null=null;
     function clearOwnerPrelude(){
+      finishOwnerLiveHandoff();
       ownerPrelude=null;ownerHeroProjection=null;ownerPreludeIntent=null;
       if(ownerHeroVisual){ownerHeroVisual.style.transform=ownerHeroStyle.transform;ownerHeroVisual.style.transformOrigin=ownerHeroStyle.origin;}
       el.dataset.ownerHeroPrelude='idle';el.dataset.ownerHeroPreludeMix='0';
@@ -236,26 +254,36 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
       const pose=runnerOriginalCameraPose(0,cameraLayout());
       return {scale:pose.rawScale*fit.scale,left:pose.x+pose.rawScale*fit.x,top:pose.y+pose.rawScale*fit.y};
     }
-    function paintOwnerPrelude(fraction:number){
-      if(!ownerPrelude||!ownerHeroVisual)return;
-      const target=targetHeroProjection(ownerPrelude.index);if(!target)return;
-      const start=baseHeroProjection(),u=clamp(fraction);
-      ownerHeroProjection={scale:start.scale+(target.scale-start.scale)*u,left:start.left+(target.left-start.left)*u,top:start.top+(target.top-start.top)*u};
+    function projectOwnerHero(projection:HeroProjection){
+      if(!ownerHeroVisual)return;
+      const start=baseHeroProjection();ownerHeroProjection=projection;
       const k=ownerHeroProjection.scale/start.scale;
       const dx=(ownerHeroProjection.left-k*start.left+(k-1)*ownerHeroBox.left)/ownerHeroBox.parentScale;
       const dy=(ownerHeroProjection.top-k*start.top+(k-1)*ownerHeroBox.top)/ownerHeroBox.parentScale;
       ownerHeroVisual.style.transformOrigin='0 0';
       ownerHeroVisual.style.transform=`matrix(${k.toFixed(8)},0,0,${k.toFixed(8)},${dx.toFixed(5)},${dy.toFixed(5)})`;
+      el.dataset.ownerHeroProjection=JSON.stringify(ownerHeroProjection);
+    }
+    function paintOwnerPrelude(fraction:number){
+      if(!ownerPrelude||!ownerHeroVisual)return;
+      const target=targetHeroProjection(ownerPrelude.index);if(!target)return;
+      const start=baseHeroProjection(),u=clamp(fraction);
+      projectOwnerHero({scale:start.scale+(target.scale-start.scale)*u,left:start.left+(target.left-start.left)*u,top:start.top+(target.top-start.top)*u});
       ownerPrelude.fraction=u;el.dataset.ownerHeroPrelude=ownerPrelude.phase;el.dataset.ownerHeroPreludeMix=u.toFixed(6);
       el.dataset.ownerHeroPreludeGate=String(gateFrames[ownerPrelude.index]);
-      el.dataset.ownerHeroProjection=JSON.stringify(ownerHeroProjection);
     }
     function advanceOwnerPrelude(time:number,takePose:(time:number)=>void){
       const frame=((Math.round(time*60)%300)+300)%300;
-      const leadFrames=Math.max(12,Math.min(60,Math.round((ownerSource.ownerHeroPreludeMs??600)*.06)));
+      const leadFor=(index:number)=>{
+        const target=targetHeroProjection(index),start=baseHeroProjection();
+        const distance=Math.max(0,Math.log((target?.scale??start.scale)/start.scale));
+        return Math.max(24,Math.min(240,Math.ceil((distance/ownerOpticalVelocity+ownerPickupSeconds/2)*60)));
+      };
       if(!ownerPrelude){
-        const choices=gateFrames.map((gate,index)=>({index,remaining:(gate-frame+300)%300}))
-          .filter(choice=>choice.remaining>=leadFrames&&ownerSource.ownerHeroFits?.[String(gateFrames[choice.index])])
+        const choices=gateFrames.map((gate,index)=>({index,remaining:(gate-frame+300)%300,leadFrames:leadFor(index)}))
+          .filter(choice=>choice.remaining>=choice.leadFrames
+            &&gateFrames[choice.index]+ownerOverlapFrames+6<300
+            &&ownerSource.ownerHeroFits?.[String(gateFrames[choice.index])])
           .sort((a,b)=>a.remaining-b.remaining);
         const choice=choices[0];if(!choice)return;
         ownerPrelude={index:choice.index,phase:'waiting',startFrame:frame,span:choice.remaining,fraction:0,returnAt:0};
@@ -266,13 +294,24 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
       }
       if(ownerPrelude.phase==='grown'){takePose(time);return;}
       if(ownerPrelude.phase==='returning')return;
+      const leadFrames=leadFor(ownerPrelude.index);
       const remaining=(gateFrames[ownerPrelude.index]-frame+300)%300;
       if(ownerPrelude.phase==='waiting'){
         if(remaining>leadFrames+2)return;
         ownerPrelude.phase='growing';ownerPrelude.startFrame=frame;ownerPrelude.span=Math.max(1,remaining);
       }
       const elapsed=(frame-ownerPrelude.startFrame+300)%300;
-      const fraction=step(elapsed,0,ownerPrelude.span);
+      const target=targetHeroProjection(ownerPrelude.index),start=baseHeroProjection();
+      const ratio=(target?.scale??start.scale)/start.scale,distance=Math.log(ratio);
+      const seconds=ownerPrelude.span/60,t=Math.min(seconds,elapsed/60),ramp=Math.min(ownerPickupSeconds,seconds/2);
+      const velocity=distance/Math.max(.001,seconds-ramp/2);
+      const u=Math.min(1,t/ramp);
+      const traveled=t<ramp?velocity*ramp*(u*u*u-.5*u*u*u*u):velocity*(t-ramp/2);
+      // Ramp into the measured optical speed, then carry that speed THROUGH
+      // the handoff. Easing to rest here created the reported stop/start.
+      const fraction=Math.abs(ratio-1)<1e-6?clamp(elapsed/ownerPrelude.span):(Math.exp(traveled)-1)/(ratio-1);
+      el.dataset.ownerPreludeLogVelocity=velocity.toFixed(6);
+      el.dataset.ownerPreludeSeconds=seconds.toFixed(4);
       paintOwnerPrelude(fraction);
       if(elapsed>=ownerPrelude.span){
         ownerPrelude.phase='grown';paintOwnerPrelude(1);takePose(time);
@@ -289,9 +328,9 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
       }
       const ctx=ownerHeroPlate.getContext('2d');if(!ctx){el.dataset.ownerHeroCaptureFailure='native-canvas-context-unavailable';return false;}
       try{
-      // Freeze once, then derive cover and fingerprint from this SAME actual
-      // unmasked bitmap. No second moving exposure can change their pose.
-      video.pause();
+      // Copy one genuine presented gate, then fingerprint this SAME immutable
+      // bitmap. The visible H movie keeps playing: pause/play at this point
+      // flushed its presentation queue and caused the reported tiny stop.
       ownerHeroPlate.width=video.videoWidth;ownerHeroPlate.height=video.videoHeight;
       ctx.drawImage(video,0,0);
       captureOwnerFingerprint(video,ownerHeroPlate,((Math.round(time*60)%300)+300)%300);
@@ -306,9 +345,10 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
       ++ownerHeroCapture;heroReturnCacheKey='';
       el.dataset.ownerHeroCaptureFrame=String(ownerHeroCapturedFrame);
       el.dataset.ownerHeroCaptureProof='actual-native-video-raster';
-      const prepared=prepareHeroReturnCover();
-      el.dataset.ownerHeroCaptureFailure=prepared?'':'viewport-cover-not-prepared';
-      return prepared;
+      // Full-viewport reverse covers are prepared by their actual transaction.
+      // Rasterizing two invisible covers at this gate delayed the native play.
+      el.dataset.ownerHeroCaptureFailure='';
+      return true;
       }catch(error){el.dataset.ownerHeroCaptureFailure=error instanceof Error?`${error.name}: ${error.message}`:'native-canvas-capture-exception';return false;}
     };
     let internalTopScroll = false;
@@ -360,9 +400,9 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
         preparedApproachReturn=true;setReturnFormat(format);
         if(reverseA.current)reverseA.current.preload='auto';
       }
-      const ready=afterApproach||
+      const ready=afterApproach||(!ownerNativeZoom&&
         (fullyBuffered(approach)&&(nativeState.phase==='approach'||
-          (nativeState.phase==='hero'&&fullyBuffered(nativeRun))));
+          (nativeState.phase==='hero'&&fullyBuffered(nativeRun)))));
       if(!ready)return;
       if(!preparedLighting){preparedLighting=true;setLightingFormat(format);}
       const forward=forwardLight.current, backward=reverseLight.current;
@@ -630,14 +670,19 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
       const video=lock.video,fingerprint=ownerHeroFingerprint;
       if(!ownerNativeZoom||!heroReturnCover||!fingerprint||lock!==heroReturnPoseLock
         ||lock.epoch!==heroReturnEpoch||heroSourceIdentity(video)!==lock.source||fingerprint.source!==lock.source
-        ||!video.paused||performance.now()-heroReturnAt>=1600||(lock.canonicalSeekCount??0)>=2)return false;
+        ||!video.paused||performance.now()-heroReturnAt>=1600||(lock.canonicalSeekCount??0)>=3)return false;
+      const hint=lock.canonicalHintFrame??fingerprint.frame;
+      lock.canonicalHintFrame=hint;
+      const offset=[0,1,-1][lock.canonicalSeekCount??0];
+      const candidate=ownerHeroVerifiedFrame??(hint+offset+300)%300;
+      lock.canonicalFrameCandidate=candidate;
       lock.canonicalSeekCount=(lock.canonicalSeekCount??0)+1;
-      el.dataset.ownerHeroCanonicalSeekCycles=String(lock.canonicalSeekCount);
+      el.dataset.ownerHeroCanonicalSeekCycles=String(lock.canonicalSeekCount);el.dataset.ownerHeroCanonicalCandidateFrame=String(candidate);
       const cover=heroReturnViewport.current;if(cover){cover.style.transition='none';cover.style.opacity='.999';}
       const source=lock.source,current=((Math.round(video.currentTime*60)%300)+300)%300;
-      let away=(fingerprint.frame+15)%300;
+      let away=(candidate+15)%300;
       const distance=Math.min((away-current+300)%300,(current-away+300)%300);
-      if(distance<4)away=(fingerprint.frame+30)%300;
+      if(distance<4)away=(candidate+30)%300;
       const seekHop=(frame:number,final:boolean):boolean=>{
         if(heroReturnPoseLock!==lock||heroSourceIdentity(video)!==source||!video.paused
           ||performance.now()-heroReturnAt>=1600)return false;
@@ -670,7 +715,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
           video.removeEventListener('seeked',settled);lock.stopCanonicalSeek=undefined;
           if(!final){
             el.dataset.ownerHeroCanonicalAwaySettled='true';
-            if(!seekHop(fingerprint.frame,true))bypassUnreadyEntry('native-hero-canonical-seek-unavailable');
+            if(!seekHop(candidate,true))bypassUnreadyEntry('native-hero-canonical-seek-unavailable');
             return;
           }
           lock.canonicalSeekSettled=true;el.dataset.ownerHeroCanonicalSeekSettled='true';schedule();
@@ -745,7 +790,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
         const fingerprint=ownerHeroFingerprint,receipt=lock.receipt,video=lock.video;
         const eligibleOwnerReceipt=ownerNativeZoom&&receipt&&fingerprint
           &&(receipt.proof==='native-raster-byte-identical-paused'||receipt.proof.startsWith('native-rvfc'))
-          &&(receipt.pixelFrame??Math.round(receipt.mediaTime*60)%300)===fingerprint.frame
+          &&(receipt.pixelFrame??Math.round(receipt.mediaTime*60)%300)===(ownerHeroVerifiedFrame??fingerprint.frame)
           &&fingerprint.source===lock.source&&fingerprint.width===video.videoWidth&&fingerprint.height===video.videoHeight;
         if(eligibleOwnerReceipt){
           // The explicit paused seek flushes queued playback. Check actual
@@ -761,8 +806,8 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
           if(Math.abs(video.currentTime-lock.pausedTime)>.001){
             if(performance.now()-heroReturnAt>=1600){bypassUnreadyEntry('native-hero-pose-settlement-timeout');return;}
             lock.pausedTime=video.currentTime;receipt.pausedTime=video.currentTime;
-            receipt.proof='native-raster-byte-identical-paused';receipt.pixelFrame=fingerprint.frame;receipt.pixelSource=fingerprint.source;
-            el.dataset.nativeHeroReturnPoseProof=receipt.proof;el.dataset.nativeHeroReturnPoseActualFrame=String(fingerprint.frame);
+            receipt.proof='native-raster-byte-identical-paused';receipt.pixelFrame=ownerHeroVerifiedFrame??fingerprint.frame;receipt.pixelSource=fingerprint.source;
+            el.dataset.nativeHeroReturnPoseProof=receipt.proof;el.dataset.nativeHeroReturnPoseActualFrame=String(receipt.pixelFrame);
             el.dataset.ownerHeroRasterSettlementRetries=String(Number(el.dataset.ownerHeroRasterSettlementRetries??0)+1);
             heroReturnStage='native';settleHeroReturnCover();return;
           }
@@ -819,7 +864,8 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
       const ownerPaused=Boolean(stage.querySelector('.runner-pause[aria-pressed="true"]'));
       const locked=heroReturnPoseLock?.video===video;
       if(!video||video.error||video.readyState<2&&!video.seeking||!ownerNativeZoom&&video.paused&&!ownerPaused&&!locked)return;
-      const gate=ownerNativeZoom?(ownerHeroCapturedFrame??gateFrames[Math.max(0,activeGate)]):gateFrames[Math.max(0,activeGate)],opacity=Number(getComputedStyle(video).opacity);
+      let gate=ownerNativeZoom?(heroReturnPoseLock?.canonicalFrameCandidate??ownerHeroVerifiedFrame??ownerHeroCapturedFrame??gateFrames[Math.max(0,activeGate)]):gateFrames[Math.max(0,activeGate)];
+      const opacity=Number(getComputedStyle(video).opacity);
       if(opacity!==1)return;
       const acceptPose=()=>{
         const lock=heroReturnPoseLock,receipt=lock?.receipt;
@@ -827,9 +873,9 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
           ||stage.querySelector('[data-tracked-runner] video')!==video||heroSourceIdentity(video)!==lock.source
           ||video.seeking||!video.paused||(receipt.pixelFrame??Math.round(receipt.mediaTime*60)%300)!==gate
           ||Number(getComputedStyle(video).opacity)!==1)return false;
-        if(ownerNativeZoom&&(!(lock.canonicalSeekCount??0)||!lock.canonicalSeekSettled))return false;
+        if(ownerNativeZoom&&(!(lock.canonicalSeekCount??0)||!lock.canonicalSeekSettled||ownerHeroVerifiedFrame===null||receipt.pixelFrame!==ownerHeroVerifiedFrame))return false;
         if(receipt.pixelFrame!==undefined&&(!ownerNativeZoom||receipt.pixelSource!==lock.source
-          ||ownerHeroFingerprint?.source!==lock.source||ownerHeroFingerprint.frame!==receipt.pixelFrame))return false;
+          ||ownerHeroFingerprint?.source!==lock.source||ownerHeroVerifiedFrame!==receipt.pixelFrame))return false;
         const pausedTime=video.currentTime,lower=Math.ceil(gate*1e6/60)/1e6,upper=Math.floor((gate+1)*1e6/60)/1e6;
         // A genuine16 can precede seeked. Its official paused clock may settle
         // inside that same frame; the warm paints still require 1 ms stability.
@@ -841,7 +887,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
         el.dataset.nativeHeroReturnPoseActualFrame=String(receipt.pixelFrame??Math.round(receipt.mediaTime*60)%300);el.dataset.nativeHeroReturnPoseProof=receipt.proof;
         settleHeroReturnCover();return true;
       };
-      if(acceptPose()||heroReturnPoseLock?.receipt)return;
+      if(acceptPose()||(!ownerNativeZoom&&heroReturnPoseLock?.receipt))return;
       const ownPause=()=>{
         const owned:HeroPoseLock={video,source:heroSourceIdentity(video),epoch:++heroReturnEpoch,ownedPause:!video.paused||ownerNativeZoom&&!ownerPaused,pausedTime:video.currentTime,receipt:null as HeroPoseReceipt|null,holdPlay:()=>{}};
         owned.holdPlay=()=>{
@@ -854,7 +900,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
       const proveOwnerRaster=()=>{
         const fingerprint=ownerHeroFingerprint;
         if(!ownerNativeZoom||!fingerprint||video.seeking||video.readyState<2
-          ||fingerprint.frame!==gate||fingerprint.source!==heroSourceIdentity(video)
+          ||fingerprint.source!==heroSourceIdentity(video)
           ||fingerprint.width!==video.videoWidth||fingerprint.height!==video.videoHeight)return false;
         const lock=heroReturnPoseLock;
         if(!lock||!(lock.canonicalSeekCount??0)||!lock.canonicalSeekSettled
@@ -865,11 +911,21 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
         const pixels=readOwnerRaster(video);
         const identical=Boolean(pixels&&pixels.length===fingerprint.pixels.length&&pixels.every((value,index)=>value===fingerprint.pixels[index]));
         el.dataset.ownerHeroRasterReturnMatch=String(identical);
-        if(!identical)return false;
-        // pixelFrame is identified by the immutable entry raster, not an
-        // invented media timestamp or a metadata-only readiness assertion.
-        lock.receipt={mediaTime:video.currentTime,pausedTime:video.currentTime,proof:'native-raster-byte-identical-paused',pixelFrame:fingerprint.frame,pixelSource:fingerprint.source};
-        el.dataset.nativeHeroReturnAcquireFrame=String(fingerprint.frame);
+        if(!identical){
+          // A live draw can expose the neighboring decoded texture to the
+          // rVFC hint. Search only actual paused source frames; no pixel
+          // tolerance, generated image or relabeled metadata can admit it.
+          if(requestOwnerCanonicalSeek(lock))return true;
+          bypassUnreadyEntry('native-hero-canonical-pixels-unmatched');return true;
+        }
+        const verified=lock.canonicalFrameCandidate??gate;
+        ownerHeroVerifiedFrame=verified;ownerHeroCapturedFrame=verified;gate=verified;
+        el.dataset.ownerHeroRasterVerifiedFrame=String(verified);el.dataset.ownerHeroCaptureFrame=String(verified);
+        if(heroReturnViewport.current)heroReturnViewport.current.dataset.source=`actual-hero-frame-${verified}-pixel-verified`;
+        // The source frame label is refined ONLY after its actual paused
+        // texture matches all immutable entry bytes, never from its clock.
+        lock.receipt={mediaTime:video.currentTime,pausedTime:video.currentTime,proof:'native-raster-byte-identical-paused',pixelFrame:verified,pixelSource:fingerprint.source};
+        el.dataset.nativeHeroReturnAcquireFrame=String(verified);
         return acceptPose();
       };
       if(proveOwnerRaster())return;
@@ -941,10 +997,23 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
           schedule();return;
         }
         clearOwnerCapturePending();el.dataset.ownerHeroCaptureWaiting='false';
-        native.pause();
+        // The single gate bitmap is only reverse/recovery evidence. Forward
+        // focus resolves between TWO MOVING native surfaces, never this still.
+        ownerLiveHandoff=true;el.dataset.ownerLiveHandoff='true';
+        if(ownerFilm){ownerFilm.style.zIndex='11';ownerFilm.style.opacity='1';}
+        ownerLiveVideo=native;ownerLiveStartMedia=ownerLiveMedia=time??native.currentTime;
+        const watchLive=()=>{
+          if(!ownerLiveHandoff||!ownerLiveVideo)return;
+          ownerLiveCallback=ownerLiveVideo.requestVideoFrameCallback((_,meta)=>{
+            ownerLiveCallback=0;ownerLiveMedia=meta.mediaTime;
+            if(ownerLiveHandoff){paintOwnerLiveProjection();watchLive();}
+          });
+        };
+        if(typeof native.requestVideoFrameCallback==='function')watchLive();
+        if(native.paused)void native.play().catch(()=>{finishOwnerLiveHandoff();});
       }
       cut=on;
-      if(!on&&ownerEntryViewport.current)ownerEntryViewport.current.style.opacity='0';
+      if(!on){finishOwnerLiveHandoff();if(ownerEntryViewport.current)ownerEntryViewport.current.style.opacity='0';}
       if(mode==='trigger'&&!on){
         // The return lead can leave update() before its normal paint. Release
         // this opaque surface with the cut so it cannot hide the running hero.
@@ -1092,7 +1161,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
         // A metadata-only decoder or a pending fetch can have error=null
         // forever. Never let it keep the document's gestures indefinitely.
         // Prefer the existing moving frames after a short native grace period.
-        if(!approach.error&&!nativeReady&&(wait<1600||(frameStatus==='loading'&&wait<3600)))return;
+        if(!approach.error&&!nativeReady&&(wait<1600||((ownerNativeZoom||frameStatus==='loading')&&wait<3600)))return;
         if (frameStatus==='loading' && wait<3600) return;
         if(!nativeReady&&frameStatus!=='ready'){
           bypassUnreadyEntry('native-and-frame-entry-unavailable');return;
@@ -1265,6 +1334,29 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
       }
       el.style.setProperty(name,value);
     };
+    function paintOwnerLiveProjection(){
+      if(!ownerLiveHandoff)return;
+      const fit=ownerSource.ownerHeroFits?.[String(gateFrames[Math.max(0,activeGate)])];if(!fit)return;
+      const seconds=((ownerLiveMedia-ownerLiveStartMedia+5)%5);
+      const liveFrame=Math.min(30,seconds*60);
+      const pose=runnerOriginalCameraPose(liveFrame/299,cameraLayout());
+      const start=baseHeroProjection(),target=targetHeroProjection(Math.max(0,activeGate));
+      const duration=(ownerPrelude?.span??60)/60,ramp=Math.min(ownerPickupSeconds,duration/2);
+      const velocity=target?Math.log(target.scale/start.scale)/Math.max(.001,duration-ramp/2):ownerOpticalVelocity;
+      const deltaScale=(target?.scale??start.scale)-start.scale;
+      const initial=runnerOriginalCameraPose(0,cameraLayout()),next=runnerOriginalCameraPose(1/299,cameraLayout());
+      const preX=target&&Math.abs(deltaScale)>1e-6?(target.left-start.left)/deltaScale*target.scale*velocity:0;
+      const preY=target&&Math.abs(deltaScale)>1e-6?(target.top-start.top)/deltaScale*target.scale*velocity:0;
+      const nativeX=(next.x-initial.x)*60+initial.rawScale*ownerOpticalVelocity*(fit.x-993);
+      const nativeY=(next.y-initial.y)*60+initial.rawScale*ownerOpticalVelocity*(fit.y-500);
+      const tangent=seconds*(1-step(liveFrame,0,ownerOverlapFrames));
+      const optical=Math.exp(ownerOpticalVelocity*seconds+tangent*(velocity-ownerOpticalVelocity));
+      projectOwnerHero({scale:pose.rawScale*fit.scale*optical,
+        left:pose.x+pose.rawScale*(optical*fit.x-(optical-1)*993)+tangent*(preX-nativeX),
+        top:pose.y+pose.rawScale*(optical*fit.y-(optical-1)*500)+tangent*(preY-nativeY)});
+      el.dataset.ownerLivePresentedMedia=ownerLiveMedia.toFixed(6);
+      el.dataset.ownerLiveElapsed=seconds.toFixed(6);
+    }
     let cameraGeometryKey='';
     let cameraGeometry:ReturnType<typeof runnerOriginalCameraPose>|ReturnType<typeof runnerCameraPose>|null=null;
     const paintCameraAt=(progress:number,allowReading=true)=>{
@@ -1307,9 +1399,22 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
       if(!ownerNativeZoom||el.dataset.cameraFrame!==String(pose.frame))el.dataset.cameraFrame=String(pose.frame);
       if(!ownerNativeZoom||el.dataset.cameraTravel!==pose.travel.toFixed(6))el.dataset.cameraTravel=pose.travel.toFixed(6);
       if(ownerNativeZoom&&ownerEntryViewport.current){
-        const opacity=cut&&nativeState.phase==='approach'?(1-step(pose.frame,0,18)).toFixed(6):'0';
-        if(ownerEntryViewport.current.style.opacity!==opacity)ownerEntryViewport.current.style.opacity=opacity;
+        // Do not put the paused reverse-evidence photograph over moving A.
+        if(ownerEntryViewport.current.style.opacity!=='0')ownerEntryViewport.current.style.opacity='0';
         if(ownerEntryViewport.current.dataset.nativeFrame!==String(pose.frame))ownerEntryViewport.current.dataset.nativeFrame=String(pose.frame);
+      }
+      if(ownerLiveHandoff&&nativeState.phase==='approach'){
+        if(pose.frame<ownerOverlapFrames&&nativeState.direction!=='reverse'){
+          // H retains its own genuine presentation clock through A's decoder
+          // startup. A0 may wait briefly; the visible zoom must keep moving.
+          paintOwnerLiveProjection();
+          if(ownerFilm)ownerFilm.style.opacity=(1-step(pose.frame,0,ownerOverlapFrames)).toFixed(6);
+        }else{
+          finishOwnerLiveHandoff();
+          stage.querySelector<HTMLVideoElement>('[data-tracked-runner] video')?.pause();
+          // Reverse owns the exact captured gate, not the end of the overlap.
+          if(ownerPrelude)paintOwnerPrelude(1);
+        }
       }
       const exposed=nativeState.phase==='backlight'||nativeState.phase==='evidence';
       if(topazActive){
@@ -1364,7 +1469,8 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
         const endpoint=runnerOriginalSceneEndpoint({width:box.width,height:box.height,mobile:true,scenePosition});
         // Reserve the photographed chin and its surrounding light. Larger
         // type scrolls within its own lower reading area; the runner stays put.
-        const reserve=Math.max(160,Math.min(box.height-130,endpoint.y+endpoint.scale*630+12));
+        const inkFeather=Math.min(48,Math.max(32,box.height*.055));
+        const reserve=Math.max(160,Math.min(box.height-130,endpoint.y+endpoint.scale*630+inkFeather+22));
         el.style.setProperty('--arc-original-reading-reserve',`${reserve.toFixed(3)}px`);
       }
       if(originalActive){
@@ -1379,7 +1485,14 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
       }
       const copyBox=el.querySelector<HTMLElement>('.runner-arc-copy');
       const captionTop=(caption:HTMLElement|null)=>copyBox&&caption?copyBox.offsetTop+caption.offsetTop:box.height;
-      layout={questionTop:captionTop(mobileQuestion),evidenceTop:captionTop(evidence),
+      const mobileEvidenceStats=ownerNativeZoom&&format==='mobile'?evidence.querySelector<HTMLElement>('ul'):null;
+      const mobileEvidenceIntro=ownerNativeZoom&&format==='mobile'?evidence.querySelector<HTMLElement>('.runner-arc-evidence-intro'):null;
+      if(mobileEvidenceIntro&&box.width>=360&&box.height>=720){
+        const introBottom=captionTop(evidence)+mobileEvidenceIntro.offsetTop+mobileEvidenceIntro.offsetHeight;
+        el.style.setProperty('--arc-intro-ink-end',`${introBottom-14}px`);
+        el.style.setProperty('--arc-intro-ink-clear',`${introBottom+26}px`);
+      }
+      layout={questionTop:captionTop(mobileQuestion),evidenceTop:captionTop(evidence)+(box.width>=360&&box.height>=720?(mobileEvidenceStats?.offsetTop??0):0),
         top:section.top+scrollY,w:box.width||1,h:box.height||1,span:releasedSpan??(section.height||1),
         nativeScale,nativeLeft:runner?runner.left-box.left+(runner.width-nativeWidth*nativeScale)/2:0,
         nativeTop:runner?runner.top-box.top+(runner.height-nativeHeight*nativeScale)/2:0,
@@ -1612,7 +1725,9 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
           const mix=step(p,1.31,1.55);
           const questionEnd=Math.min(pictureBottom,layout.questionTop-10);
           const end=questionEnd+(layout.evidenceTop-10-questionEnd)*mix;
-          const feather=Math.min(48,Math.max(32,layout.h*.055));
+          const normalPhone=ownerNativeZoom&&layout.w>=360&&layout.h>=720;
+          const baseFeather=Math.min(48,Math.max(32,layout.h*.055));
+          const feather=normalPhone?baseFeather+(16-baseFeather)*mix:baseFeather;
           el.style.setProperty('--arc-ink-start',Math.max(0,end-feather).toFixed(2)+'px');
           el.style.setProperty('--arc-ink-end',Math.max(0,end).toFixed(2)+'px');
           set('--arc-ink-alpha',readingFade);
@@ -1720,7 +1835,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
           if(state.phase!==nativeState.phase||state.direction!==nativeState.direction)transitionAt=performance.now();
         }else transitionAt=0;
         if(state.phase==='approach'&&state.direction==='reverse'&&nativeState.direction!=='reverse')reverseReading=presentedReading;
-        if (backlight && !warmedBacklight && (state.phase==='question' || (state.phase==='approach' && state.progress>.62))) {
+        if (backlight && !warmedBacklight && (state.phase==='question' || (!ownerNativeZoom&&state.phase==='approach' && state.progress>.62))) {
           warmedBacklight=true;
           backlight.warm();
         }
@@ -2141,9 +2256,11 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
         </> : <>{locale==='es'?<>¿Qué significa<br/>estar «sano»</>:copy.heading[0]} <em>{copy.heading[1]}</em></>}
       </h2>
       <div className="runner-arc-evidence" ref={report} aria-hidden="true">
+        <div className="runner-arc-evidence-intro">
         <p className="runner-arc-kicker">{copy.heading.join(' ')}</p>
         <h2>{copy.takeaway}</h2>
         <p className="runner-arc-lead">{copy.lead}</p>
+        </div>
         <ul>
           {copy.statistics.map((stat, index) => <li key={stat.value} data-arc-row={index + 1}>
             <span className="runner-arc-value">{stat.value}</span>

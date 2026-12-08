@@ -1,0 +1,338 @@
+{
+  "reviewer": "approved_reference_source",
+  "sealedAtUTC": "2026-12-08T13:36:03.996657+00:00",
+  "verdict": "PASS_REBOUND_BOUNDED_SOURCE_FLOW_AND_REUSED_FORWARD_VISUAL_SCOPE",
+  "scope": "Final current runtime source and compiled-byte rebinding, independent review of fresh verified full-flow/early-return receipts, and explicit reuse of the860previously inspected forward captures because forward math/CSS/media are unchanged. No new browser, media generation, runtime edits or publication performed by this reviewer.",
+  "sourceCompiledBinding": {
+    "reference": "verified-early/BINDING-AFTER.json",
+    "beforeAfterIdentical": true,
+    "sourceMatches": {
+      "components/story/ReportUnderstanding.tsx": true,
+      "components/story/RunnerScrollArc.tsx": true,
+      "components/story/report-understanding.css": true,
+      "components/story/runner-backlight.ts": true,
+      "components/story/runner-camera-data.json": true,
+      "components/story/runner-focus-frames.ts": true,
+      "components/story/runner-original-bridge.ts": true,
+      "components/story/runner-original-camera.ts": true,
+      "components/story/runner-original-handoff.json": true,
+      "components/story/runner-original-review.tsx": true,
+      "components/story/runner-original-source.json": true,
+      "components/story/runner-original-support.json": true,
+      "components/story/runner-reading-clock.ts": true,
+      "components/story/runner-scroll-arc.css": true,
+      "components/story/runner-trigger-player.ts": true,
+      "components/story/use-runner-video-source.ts": true,
+      "lib/hero-layout.ts": true,
+      "public/art/runner-scroll/light-60-desktop.mp4": true,
+      "public/art/runner-scroll/owner-524b-restored-20261208/approach-complete-60-desktop.mp4": true,
+      "public/art/runner-scroll/owner-524b-restored-20261208/approach-complete-hold-60-desktop.png": true,
+      "public/art/runner-scroll/owner-524b-restored-20261208/approach-complete-reverse-60-desktop.mp4": true,
+      "public/art/runner-scroll/owner-524b-restored-20261208/focus-complete-desktop/00.webp": true,
+      "public/art/runner-scroll/owner-524b-restored-20261208/focus-complete-desktop/01.webp": true,
+      "public/art/runner-scroll/owner-524b-restored-20261208/focus-complete-desktop/02.webp": true,
+      "public/art/runner-scroll/owner-524b-restored-20261208/focus-complete-desktop/03.webp": true,
+      "public/art/runner-scroll/owner-524b-restored-20261208/focus-complete-desktop/04.webp": true,
+      "public/art/runner-scroll/owner-524b-restored-20261208/focus-complete-desktop/05.webp": true,
+      "public/art/runner-scroll/owner-524b-restored-20261208/focus-complete-desktop/06.webp": true,
+      "public/art/runner-scroll/owner-524b-restored-20261208/focus-complete-desktop/07.webp": true,
+      "public/art/runner-scroll/owner-524b-restored-20261208/focus-complete-desktop/08.webp": true,
+      "public/art/runner-scroll/owner-524b-restored-20261208/focus-complete-desktop/09.webp": true,
+      "public/art/runner-scroll/owner-524b-restored-20261208/focus-complete-desktop/native-preroll.webp": true,
+      "public/art/runner-scroll/owner-524b-restored-20261208/focus-complete-desktop/native-release.webp": true,
+      "public/art/runner-scroll/review-b02/hold-native.png": true,
+      "components/story/ScrollStory.tsx": true
+    },
+    "compiledMatches": {
+      "_next/static/chunks/ScrollStory-DWU-wZvR.js": true,
+      "_next/static/css/AboutPage.Be8-cOQV.css": true,
+      "_next/static/css/AdminPage.5lzKqAIC.css": true,
+      "_next/static/css/ArchivePage.CWkr5rv8.css": true,
+      "_next/static/css/BetaPage.K_3bIwkj.css": true,
+      "_next/static/css/ContactPage.Df4KjPcp.css": true,
+      "_next/static/css/DashboardPage.BXM3EAxk.css": true,
+      "_next/static/css/DeletionPage.BFmvd4n7.css": true,
+      "_next/static/css/EditorialReveal.BXzJO1JE.css": true,
+      "_next/static/css/JournalPage.CbE9saou.css": true,
+      "_next/static/css/LabsPage.BGP4a0zF.css": true,
+      "_next/static/css/MethodPage.BMaUmCux.css": true,
+      "_next/static/css/PricingPage.D684tf9j.css": true,
+      "_next/static/css/RestoredContent.BOzw_eQe.css": true,
+      "_next/static/css/RunnerUpscaleReview.CxoVunAS.css": true,
+      "_next/static/css/RunnerVersionsReview.DKBflmJ6.css": true,
+      "_next/static/css/SciencePage.wy0NCIyX.css": true,
+      "_next/static/css/ScrollStory.CAwBrHTC.css": true,
+      "_next/static/css/SourceStory.aYBhwOWN.css": true,
+      "_next/static/css/TassoFilmOptions._dBTAgc4.css": true,
+      "_next/static/css/TassoFilmProcess.BKC_v_n0.css": true,
+      "_next/static/css/TassoScrollReview.DBthtNTB.css": true,
+      "_next/static/css/TassoVideoProcess.x5jaZuYt.css": true,
+      "_next/static/css/index.DZyaUZYb.css": true,
+      "_next/static/css/panel-choice-playback.BUHKfrGM.css": true
+    },
+    "allCurrentMatches": true,
+    "runtimeSHA256": "354bcbc0a6d375dc8b9abfc0ad5416f7b2d11dc463f7c0ffa7aed4ea6f849bf8",
+    "changedSourceFilesSince860FrameVisualBinding": [
+      "components/story/RunnerScrollArc.tsx"
+    ],
+    "compiledRoot": "/workspace/eva-runner-final/hd-runner-completion/dist/client"
+  },
+  "finalReverseSourceFinding": {
+    "status": "PASS_SOURCE",
+    "candidateExpression": "ownerHeroVerifiedFrame ?? (hint+offset+300)%300",
+    "interpretation": "Before any match, request only genuine hint,+1,\u22121paused source candidates. Once exact20KiB equality identifies a verified frame, a warm-texture retry seeks that known frame again rather than changing the known match. The immutable original fingerprint/source/hint remains unchanged.",
+    "guardsPreserved": [
+      "Actual paused source raster equality across all20,480bytes.",
+      "Genuine different-frame away\u2192candidate seeks and real owned seeked events.",
+      "Source/video/lock/epoch ownership and pause race reclaim.",
+      "Maximum3cycles/sixseeks perlock and1600msacquisition bounds.",
+      "Owner admission requires a pixel-verified receipt; rVFC/clockmetadata alone cannot admit it.",
+      "Two warm paints and repeated exact bytes before cover release."
+    ],
+    "newForwardChanges": "None in the final search refinement. Forward no-pause capture/liveH clock, zoom/gate selection, shade and camera remain as inspected."
+  },
+  "freshBrowserReceipts": {
+    "verified-early": {
+      "path": "verified-early/EARLY-REVERSE.json",
+      "sha256": "7b0931518e18338c8abada793bba6bf83a05197f12751c1bf4769aadff1a7120",
+      "rows": [
+        {
+          "cfg": {
+            "w": 393,
+            "h": 844,
+            "l": "en",
+            "startFrame": 30
+          },
+          "passed": 5,
+          "total": 5,
+          "pass": true,
+          "errors": [],
+          "actualVerifiedFrame": "196",
+          "pixelProof": "native-raster-byte-identical-paused",
+          "exactReturnMatch": "true",
+          "exactWarmMatch": "true",
+          "canonicalCycles": "1",
+          "genuineSeekCount": "2"
+        },
+        {
+          "cfg": {
+            "w": 393,
+            "h": 844,
+            "l": "en",
+            "startFrame": 30
+          },
+          "passed": 5,
+          "total": 5,
+          "pass": true,
+          "errors": [],
+          "actualVerifiedFrame": "195",
+          "pixelProof": "native-raster-byte-identical-paused",
+          "exactReturnMatch": "true",
+          "exactWarmMatch": "true",
+          "canonicalCycles": "1",
+          "genuineSeekCount": "2"
+        },
+        {
+          "cfg": {
+            "w": 1440,
+            "h": 900,
+            "l": "en",
+            "startFrame": 30
+          },
+          "passed": 5,
+          "total": 5,
+          "pass": true,
+          "errors": [],
+          "actualVerifiedFrame": "195",
+          "pixelProof": "native-raster-byte-identical-paused",
+          "exactReturnMatch": "true",
+          "exactWarmMatch": "true",
+          "canonicalCycles": "1",
+          "genuineSeekCount": "2"
+        }
+      ],
+      "passed": 15,
+      "total": 15
+    },
+    "verified-flow": {
+      "path": "verified-flow/BROWSER.json",
+      "sha256": "3ee05c165b1fd0ab6aa6a6b04659d1cafcb8df2ead027111b69413084ab84c90",
+      "rows": [
+        {
+          "cfg": {
+            "w": 393,
+            "h": 844,
+            "l": "en"
+          },
+          "passed": 12,
+          "total": 12,
+          "pass": true,
+          "errors": [],
+          "actualVerifiedFrame": "97",
+          "pixelProof": "native-raster-byte-identical-paused",
+          "exactReturnMatch": "true",
+          "exactWarmMatch": "true",
+          "canonicalCycles": "1",
+          "genuineSeekCount": "2"
+        },
+        {
+          "cfg": {
+            "w": 393,
+            "h": 724,
+            "l": "es"
+          },
+          "passed": 12,
+          "total": 12,
+          "pass": true,
+          "errors": [],
+          "actualVerifiedFrame": "97",
+          "pixelProof": "native-raster-byte-identical-paused",
+          "exactReturnMatch": "true",
+          "exactWarmMatch": "true",
+          "canonicalCycles": "1",
+          "genuineSeekCount": "2"
+        },
+        {
+          "cfg": {
+            "w": 1440,
+            "h": 900,
+            "l": "en"
+          },
+          "passed": 12,
+          "total": 12,
+          "pass": true,
+          "errors": [],
+          "actualVerifiedFrame": "97",
+          "pixelProof": "native-raster-byte-identical-paused",
+          "exactReturnMatch": "true",
+          "exactWarmMatch": "true",
+          "canonicalCycles": "1",
+          "genuineSeekCount": "2"
+        }
+      ],
+      "passed": 36,
+      "total": 36
+    }
+  },
+  "forwardVisualReuse": {
+    "priorReport": "FINAL-INDEPENDENT-MOTION-SOURCE.json",
+    "priorReportSHA256": "1bd8a44b672d09ae19abc4e8b7c3a577349937239fce691642724b0ce4caf01d",
+    "allPriorCapturedFramesInspected": 860,
+    "contactSheetsInspected": 14,
+    "profiles": [
+      "EN393x844",
+      "ES393x724",
+      "EN1440x900"
+    ],
+    "fullResolutionWitnessCount": 6,
+    "reuseReason": "The sole source binding delta is RunnerScrollArc.tsx reverse acquisition/verification. The camera module, source manifest, ScrollStory ownership and CSS hashes are unchanged, and approved media are unchanged. The one-line verified-candidate preference is reverse-only.",
+    "scope": "This reuses the prior actual forward image inspection. It is not a claim that all860frames were recaptured on the final reverse-only runtime.",
+    "limits": "The contacts contain all frames retained by the browser screencast, not every60Hznative presentation. Mean capture23.47\u201328.10fps; individual capture gaps reach116.7ms desktop,150.0ms Spanish phone and283.3ms English phone. Source/actual native timing receipts remain necessary for performance conclusions."
+  },
+  "approvedMediaReuse": {
+    "B02AssetHashes": [
+      {
+        "path": "public/art/runner-scroll/light-60-desktop.mp4",
+        "expectedSHA256": "f006bf1d6a44edfb4c39a9278a2ce9e0cf216838b5fc4e650bc57f33c62f7584",
+        "actualSHA256": "f006bf1d6a44edfb4c39a9278a2ce9e0cf216838b5fc4e650bc57f33c62f7584",
+        "unchanged": true
+      },
+      {
+        "path": "public/art/runner-scroll/light-reverse-60-desktop.mp4",
+        "expectedSHA256": "c5cfa753d73bda06b01e3e5059e13726c359d5ef9a5641264d246f665851fdda",
+        "actualSHA256": "c5cfa753d73bda06b01e3e5059e13726c359d5ef9a5641264d246f665851fdda",
+        "unchanged": true
+      },
+      {
+        "path": "public/art/runner-scroll/review-b02/lighting-hd.pack",
+        "expectedSHA256": "2ed5cc9e178104b79d0a366626fd5955060cb401a969693a5c930356e87e33de",
+        "actualSHA256": "2ed5cc9e178104b79d0a366626fd5955060cb401a969693a5c930356e87e33de",
+        "unchanged": true
+      },
+      {
+        "path": "public/art/runner-scroll/review-b02/hold-native.png",
+        "expectedSHA256": "4ce20dce98f0c7c179631c640361f903eaa96cb386cf2ff915805b878da297af",
+        "actualSHA256": "4ce20dce98f0c7c179631c640361f903eaa96cb386cf2ff915805b878da297af",
+        "unchanged": true
+      },
+      {
+        "path": "public/art/runner-scroll/review-b02/native-first.png",
+        "expectedSHA256": "6771c806d74c15d7031031584e807a53f2aa93dcb825e2b2c83d41d2656ec52a",
+        "actualSHA256": "6771c806d74c15d7031031584e807a53f2aa93dcb825e2b2c83d41d2656ec52a",
+        "unchanged": true
+      }
+    ],
+    "referencesUnchanged": "components/story/runner-original-source.json source hash unchanged versus the860frame candidate; exactB02 remains selected."
+  },
+  "retainedCloudTimingLimits": [
+    {
+      "cfg": {
+        "w": 393,
+        "h": 844,
+        "l": "en",
+        "startFrame": 30
+      },
+      "quantitativePass": true,
+      "failedChecks": []
+    },
+    {
+      "cfg": {
+        "w": 393,
+        "h": 724,
+        "l": "es",
+        "startFrame": 130
+      },
+      "quantitativePass": false,
+      "failedChecks": [
+        {
+          "name": "Active A presentation has no gap over 37.5ms",
+          "pass": false,
+          "data": {
+            "count": 222,
+            "maxMS": 83.39999999999782,
+            "p95MS": 33.399999999999636,
+            "over25": 41,
+            "over33": 10,
+            "over50": 3
+          }
+        }
+      ]
+    },
+    {
+      "cfg": {
+        "w": 1440,
+        "h": 900,
+        "l": "en",
+        "startFrame": 230
+      },
+      "quantitativePass": false,
+      "failedChecks": [
+        {
+          "name": "Active A presentation has no gap over 37.5ms",
+          "pass": false,
+          "data": {
+            "count": 228,
+            "maxMS": 66.69999999999891,
+            "p95MS": 33.399999999999636,
+            "over25": 37,
+            "over33": 2,
+            "over50": 1
+          }
+        }
+      ]
+    }
+  ],
+  "limits": [
+    "Fresh36/36full-flow and15/15early-return tests pass in emulated Chromium, including exact195/196return raster and warm equality. This is bounded test acceptance, not physicalSafari/device certification.",
+    "Prior fine-grained Cloud timing still reports ES83.4ms and desktop66.7ms callback gaps below the full-flow100msstall threshold. Do not call every displayed frame perfect60fps.",
+    "The860frame visual review covers all retained screencast frames at roughly23\u201328fps; capture gaps remain and are not native frame audits.",
+    "Preserved original motion trails and faint native trail banding remain. The final reverse correction does not retouch the owner footage or approvedB02."
+  ],
+  "actions": {
+    "sourceEdits": 0,
+    "mediaEdits": 0,
+    "browserRuns": 0,
+    "paidCalls": 0,
+    "publication": 0
+  }
+}

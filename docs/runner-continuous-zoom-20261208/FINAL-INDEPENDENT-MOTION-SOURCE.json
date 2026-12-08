@@ -1,0 +1,336 @@
+{
+  "reviewer": "approved_reference_source",
+  "sealedAtUTC": "2026-12-08T13:25:00.237483+00:00",
+  "candidate": "Amended final C3 (no gate pause; unsafe292 excluded)",
+  "verdict": "PASS_BOUNDED_SOURCE_AND_CAPTURED_VISUAL_SCOPE",
+  "scope": "Fresh source review and all860 supplied captured browser frames across14contact sheets, with six additional full-resolution captured witnesses. No independent browser, source/media edit, generation or publication. This is not an all-native-60fps or physical-device certification.",
+  "binding": {
+    "reference": "final-timing/BINDING-BEFORE.json and BINDING-AFTER.json",
+    "beforeAfterIdentical": true,
+    "currentSourceMatches": {
+      "components/story/ReportUnderstanding.tsx": true,
+      "components/story/RunnerScrollArc.tsx": true,
+      "components/story/report-understanding.css": true,
+      "components/story/runner-backlight.ts": true,
+      "components/story/runner-camera-data.json": true,
+      "components/story/runner-focus-frames.ts": true,
+      "components/story/runner-original-bridge.ts": true,
+      "components/story/runner-original-camera.ts": true,
+      "components/story/runner-original-handoff.json": true,
+      "components/story/runner-original-review.tsx": true,
+      "components/story/runner-original-source.json": true,
+      "components/story/runner-original-support.json": true,
+      "components/story/runner-reading-clock.ts": true,
+      "components/story/runner-scroll-arc.css": true,
+      "components/story/runner-trigger-player.ts": true,
+      "components/story/use-runner-video-source.ts": true,
+      "lib/hero-layout.ts": true,
+      "public/art/runner-scroll/light-60-desktop.mp4": true,
+      "public/art/runner-scroll/owner-524b-restored-20261208/approach-complete-60-desktop.mp4": true,
+      "public/art/runner-scroll/owner-524b-restored-20261208/approach-complete-hold-60-desktop.png": true,
+      "public/art/runner-scroll/owner-524b-restored-20261208/approach-complete-reverse-60-desktop.mp4": true,
+      "public/art/runner-scroll/owner-524b-restored-20261208/focus-complete-desktop/00.webp": true,
+      "public/art/runner-scroll/owner-524b-restored-20261208/focus-complete-desktop/01.webp": true,
+      "public/art/runner-scroll/owner-524b-restored-20261208/focus-complete-desktop/02.webp": true,
+      "public/art/runner-scroll/owner-524b-restored-20261208/focus-complete-desktop/03.webp": true,
+      "public/art/runner-scroll/owner-524b-restored-20261208/focus-complete-desktop/04.webp": true,
+      "public/art/runner-scroll/owner-524b-restored-20261208/focus-complete-desktop/05.webp": true,
+      "public/art/runner-scroll/owner-524b-restored-20261208/focus-complete-desktop/06.webp": true,
+      "public/art/runner-scroll/owner-524b-restored-20261208/focus-complete-desktop/07.webp": true,
+      "public/art/runner-scroll/owner-524b-restored-20261208/focus-complete-desktop/08.webp": true,
+      "public/art/runner-scroll/owner-524b-restored-20261208/focus-complete-desktop/09.webp": true,
+      "public/art/runner-scroll/owner-524b-restored-20261208/focus-complete-desktop/native-preroll.webp": true,
+      "public/art/runner-scroll/owner-524b-restored-20261208/focus-complete-desktop/native-release.webp": true,
+      "public/art/runner-scroll/review-b02/hold-native.png": true,
+      "components/story/ScrollStory.tsx": true
+    },
+    "allCurrentSourceMatch": true,
+    "criticalSourceHashes": {
+      "components/story/RunnerScrollArc.tsx": "33d722717a289595acc022ad08b251d59eb9fcfdb90e128522fae67b8f3579eb",
+      "components/story/runner-original-camera.ts": "2451aa79f950db475d9c057d5683ed763388b9fd40096dcc955d6e9b767e06e1",
+      "components/story/runner-original-source.json": "a6ad9c69e9b11ee8f89d5c152a8c6121bf0b9be0f5b62c05e8faa11081758297",
+      "components/story/runner-scroll-arc.css": "97779a625a689c220664ef6d44e433594a5117390c0e5e3c20197b08c91261de",
+      "components/story/ScrollStory.tsx": "2b0da024dce8f13eee96d0184e48ceaeb409801d58fef82e852a03f14a8fddf3"
+    },
+    "fullFlowReceiptSHA256": "4bbfe666c7e8689ec5b6ffece166f4e7f52391784b4d17c16839ebc3c553e234"
+  },
+  "capturedCoverage": {
+    "totalFrames": 860,
+    "contactSheets": [
+      "/workspace/eva-runner-final/QA/runner-continuous-zoom-20261208/rendered-1440x900-en-ALL-0000.jpg",
+      "/workspace/eva-runner-final/QA/runner-continuous-zoom-20261208/rendered-1440x900-en-ALL-0072.jpg",
+      "/workspace/eva-runner-final/QA/runner-continuous-zoom-20261208/rendered-1440x900-en-ALL-0144.jpg",
+      "/workspace/eva-runner-final/QA/runner-continuous-zoom-20261208/rendered-1440x900-en-ALL-0216.jpg",
+      "/workspace/eva-runner-final/QA/runner-continuous-zoom-20261208/rendered-393x724-es-ALL-0000.jpg",
+      "/workspace/eva-runner-final/QA/runner-continuous-zoom-20261208/rendered-393x724-es-ALL-0072.jpg",
+      "/workspace/eva-runner-final/QA/runner-continuous-zoom-20261208/rendered-393x724-es-ALL-0144.jpg",
+      "/workspace/eva-runner-final/QA/runner-continuous-zoom-20261208/rendered-393x724-es-ALL-0216.jpg",
+      "/workspace/eva-runner-final/QA/runner-continuous-zoom-20261208/rendered-393x724-es-ALL-0288.jpg",
+      "/workspace/eva-runner-final/QA/runner-continuous-zoom-20261208/rendered-393x844-en-ALL-0000.jpg",
+      "/workspace/eva-runner-final/QA/runner-continuous-zoom-20261208/rendered-393x844-en-ALL-0072.jpg",
+      "/workspace/eva-runner-final/QA/runner-continuous-zoom-20261208/rendered-393x844-en-ALL-0144.jpg",
+      "/workspace/eva-runner-final/QA/runner-continuous-zoom-20261208/rendered-393x844-en-ALL-0216.jpg",
+      "/workspace/eva-runner-final/QA/runner-continuous-zoom-20261208/rendered-393x844-en-ALL-0288.jpg"
+    ],
+    "allListedSheetsVisuallyInspected": true,
+    "allCapturedFramesRepresented": true,
+    "captureProfiles": [
+      {
+        "folder": "/workspace/eva-runner-final/QA/runner-continuous-zoom-20261208/final-flow/rendered-1440x900-en",
+        "frames": 258,
+        "allFramesInContactSheets": [
+          "/workspace/eva-runner-final/QA/runner-continuous-zoom-20261208/rendered-1440x900-en-ALL-0000.jpg",
+          "/workspace/eva-runner-final/QA/runner-continuous-zoom-20261208/rendered-1440x900-en-ALL-0072.jpg",
+          "/workspace/eva-runner-final/QA/runner-continuous-zoom-20261208/rendered-1440x900-en-ALL-0144.jpg",
+          "/workspace/eva-runner-final/QA/runner-continuous-zoom-20261208/rendered-1440x900-en-ALL-0216.jpg"
+        ],
+        "minCaptureFPS": 8.57176957221918,
+        "meanCaptureFPS": 23.47126037336583
+      },
+      {
+        "folder": "/workspace/eva-runner-final/QA/runner-continuous-zoom-20261208/final-flow/rendered-393x724-es",
+        "frames": 311,
+        "allFramesInContactSheets": [
+          "/workspace/eva-runner-final/QA/runner-continuous-zoom-20261208/rendered-393x724-es-ALL-0000.jpg",
+          "/workspace/eva-runner-final/QA/runner-continuous-zoom-20261208/rendered-393x724-es-ALL-0072.jpg",
+          "/workspace/eva-runner-final/QA/runner-continuous-zoom-20261208/rendered-393x724-es-ALL-0144.jpg",
+          "/workspace/eva-runner-final/QA/runner-continuous-zoom-20261208/rendered-393x724-es-ALL-0216.jpg",
+          "/workspace/eva-runner-final/QA/runner-continuous-zoom-20261208/rendered-393x724-es-ALL-0288.jpg"
+        ],
+        "minCaptureFPS": 6.666884959268826,
+        "meanCaptureFPS": 28.097800677825923
+      },
+      {
+        "folder": "/workspace/eva-runner-final/QA/runner-continuous-zoom-20261208/final-flow/rendered-393x844-en",
+        "frames": 291,
+        "allFramesInContactSheets": [
+          "/workspace/eva-runner-final/QA/runner-continuous-zoom-20261208/rendered-393x844-en-ALL-0000.jpg",
+          "/workspace/eva-runner-final/QA/runner-continuous-zoom-20261208/rendered-393x844-en-ALL-0072.jpg",
+          "/workspace/eva-runner-final/QA/runner-continuous-zoom-20261208/rendered-393x844-en-ALL-0144.jpg",
+          "/workspace/eva-runner-final/QA/runner-continuous-zoom-20261208/rendered-393x844-en-ALL-0216.jpg",
+          "/workspace/eva-runner-final/QA/runner-continuous-zoom-20261208/rendered-393x844-en-ALL-0288.jpg"
+        ],
+        "minCaptureFPS": 3.529551752488137,
+        "meanCaptureFPS": 26.647313752389767
+      }
+    ],
+    "fullResolutionWitnesses": [
+      "final-flow/rendered-393x844-en/0106.jpg",
+      "final-flow/rendered-393x844-en/0107.jpg",
+      "final-flow/rendered-393x844-en/0245.jpg",
+      "final-flow/rendered-393x724-es/0148.jpg",
+      "final-flow/rendered-393x724-es/0310.jpg",
+      "final-flow/rendered-1440x900-en/0075.jpg"
+    ],
+    "captureScopeLimit": "The contacts contain all frames retained by the browser screencast, not every60Hznative presentation. Mean capture23.47\u201328.10fps; individual capture gaps reach116.7ms desktop,150.0ms Spanish phone and283.3ms English phone. Source/actual native timing receipts remain necessary for performance conclusions."
+  },
+  "sourceFindings": [
+    {
+      "test": "No forward capture pause/resume churn",
+      "result": "PASS_SOURCE",
+      "evidence": "captureOwnerHero copies one actual native gate bitmap without calling video.pause. setCut only calls play if H is actually paused. readOwnerRaster allows the immutable provided bitmap while the video runs; direct-native reverse reads still require paused video."
+    },
+    {
+      "test": "Single-source exact reverse fingerprint",
+      "result": "PASS_SOURCE_AND_EXISTING_FLOW",
+      "evidence": "The unmasked gate bitmap is fingerprinted before adding its display feather. Current canonical seek and copied20KiB comparison remain strict. The fresh full-flow receipt reports genuine reverse/replay and matching canonical97 for all3layouts."
+    },
+    {
+      "test": "Native live camera clock and gated overlap",
+      "result": "PASS_SOURCE",
+      "evidence": "Live H continues from actual rVFCmedia time during A0 startup. Scale velocity is not eased to zero at cut; outgoing projection has bounded tangent correction. Unsafe292forward selection is excluded, retaining97/195fits. No extra magnification was added to A."
+    },
+    {
+      "test": "Source cadence and exact approvedB02",
+      "result": "PASS_IDENTITY",
+      "evidence": "Approach source playback remains1x. All5approved original B02 video/bank/endpoint hashes freshly rechecked unchanged."
+    }
+  ],
+  "visualFindings": [
+    {
+      "test": "Blur-to-clear identity, size and moving stride",
+      "result": "PASS_CAPTURED_SCOPE",
+      "evidence": "All14sheets show one coherent runner with progressive size/focus. Full-resolution EN0106\u21920107 and desktop0075 retain connected photographed shoulders, arms, wrists and shoes. No new replacement person, wide double-scale silhouette or forward snapshot plateau is visible in the retained entry frames."
+    },
+    {
+      "test": "Moving support and independent reading shade",
+      "result": "PASS_CAPTURED_SCOPE",
+      "evidence": "Before words, the body remains visible without a lower reading veil. Legs and arms leave at physical viewport borders as the crop closes in, rather than ending at a black photo edge inside the scene. Reading shade appears with the question; full-resolution EN0245 confirms the independent lower copy field."
+    },
+    {
+      "test": "Zoom and final hold progression",
+      "result": "PASS_CAPTURED_SCOPE",
+      "evidence": "Consecutive retained frames grow toward the same photographed endpoint without a visible reset to a differently sized still or an added frozen-frame move after arrival. The still tail is the intended endpoint; camera-stop performance between retained captures cannot be certified from contacts alone."
+    },
+    {
+      "test": "Original dark HD backlight",
+      "result": "PASS_CAPTURED_SCOPE_AND_ASSET_IDENTITY",
+      "evidence": "All3finalprofile sheets retain the dark high-contrast profile against the broad original lilac wall. Full-resolution Spanish0310 confirms the approved photographic face/hair geometry and backlight rather than the rejected custom brighter/rounded replacement."
+    },
+    {
+      "test": "Background and native motion trail",
+      "result": "PASS_NO_NEW_UI_SEAM_WITH_NATIVE_SOURCE_LIMIT",
+      "evidence": "No new page/video rectangular field seam is apparent in the retained handoff. The uploaded photograph still contains native optical motion trails and faint horizontal trail banding (visible behind the waist in ES0148 and existing native delivery witness QA/runner-restored-b02-20261208/witness/080.jpg). Those are part of the preserved source, not a newly added UI shade or an invented limb; this review does not call the source entirely artifact-free."
+    }
+  ],
+  "approvedB02Hashes": [
+    {
+      "path": "public/art/runner-scroll/light-60-desktop.mp4",
+      "expectedSHA256": "f006bf1d6a44edfb4c39a9278a2ce9e0cf216838b5fc4e650bc57f33c62f7584",
+      "actualSHA256": "f006bf1d6a44edfb4c39a9278a2ce9e0cf216838b5fc4e650bc57f33c62f7584",
+      "unchanged": true
+    },
+    {
+      "path": "public/art/runner-scroll/light-reverse-60-desktop.mp4",
+      "expectedSHA256": "c5cfa753d73bda06b01e3e5059e13726c359d5ef9a5641264d246f665851fdda",
+      "actualSHA256": "c5cfa753d73bda06b01e3e5059e13726c359d5ef9a5641264d246f665851fdda",
+      "unchanged": true
+    },
+    {
+      "path": "public/art/runner-scroll/review-b02/lighting-hd.pack",
+      "expectedSHA256": "2ed5cc9e178104b79d0a366626fd5955060cb401a969693a5c930356e87e33de",
+      "actualSHA256": "2ed5cc9e178104b79d0a366626fd5955060cb401a969693a5c930356e87e33de",
+      "unchanged": true
+    },
+    {
+      "path": "public/art/runner-scroll/review-b02/hold-native.png",
+      "expectedSHA256": "4ce20dce98f0c7c179631c640361f903eaa96cb386cf2ff915805b878da297af",
+      "actualSHA256": "4ce20dce98f0c7c179631c640361f903eaa96cb386cf2ff915805b878da297af",
+      "unchanged": true
+    },
+    {
+      "path": "public/art/runner-scroll/review-b02/native-first.png",
+      "expectedSHA256": "6771c806d74c15d7031031584e807a53f2aa93dcb825e2b2c83d41d2656ec52a",
+      "actualSHA256": "6771c806d74c15d7031031584e807a53f2aa93dcb825e2b2c83d41d2656ec52a",
+      "unchanged": true
+    }
+  ],
+  "freshFullFlowReceipt": {
+    "profiles": [
+      {
+        "cfg": {
+          "w": 393,
+          "h": 844,
+          "l": "en"
+        },
+        "pass": true,
+        "checks": 12,
+        "passed": 12,
+        "returnProof": {
+          "nativeHeroReturnPoseActualFrame": "97",
+          "nativeHeroReturnPoseProof": "native-raster-byte-identical-paused",
+          "ownerHeroRasterReturnMatch": "true",
+          "ownerHeroRasterSettlementMatch": "true",
+          "nativeHeroReturnResumeRequested": "true"
+        }
+      },
+      {
+        "cfg": {
+          "w": 393,
+          "h": 724,
+          "l": "es"
+        },
+        "pass": true,
+        "checks": 12,
+        "passed": 12,
+        "returnProof": {
+          "nativeHeroReturnPoseActualFrame": "97",
+          "nativeHeroReturnPoseProof": "native-rvfc-seek97-paused",
+          "ownerHeroRasterReturnMatch": null,
+          "ownerHeroRasterSettlementMatch": "true",
+          "nativeHeroReturnResumeRequested": "true"
+        }
+      },
+      {
+        "cfg": {
+          "w": 1440,
+          "h": 900,
+          "l": "en"
+        },
+        "pass": true,
+        "checks": 12,
+        "passed": 12,
+        "returnProof": {
+          "nativeHeroReturnPoseActualFrame": "97",
+          "nativeHeroReturnPoseProof": "native-raster-byte-identical-paused",
+          "ownerHeroRasterReturnMatch": "true",
+          "ownerHeroRasterSettlementMatch": "true",
+          "nativeHeroReturnResumeRequested": "true"
+        }
+      }
+    ],
+    "passed": 36,
+    "total": 36
+  },
+  "separateTimingLimits": [
+    {
+      "cfg": {
+        "w": 393,
+        "h": 844,
+        "l": "en",
+        "startFrame": 30
+      },
+      "quantitativePass": true,
+      "failedChecks": []
+    },
+    {
+      "cfg": {
+        "w": 393,
+        "h": 724,
+        "l": "es",
+        "startFrame": 130
+      },
+      "quantitativePass": false,
+      "failedChecks": [
+        {
+          "name": "Active A presentation has no gap over 37.5ms",
+          "pass": false,
+          "data": {
+            "count": 222,
+            "maxMS": 83.39999999999782,
+            "p95MS": 33.399999999999636,
+            "over25": 41,
+            "over33": 10,
+            "over50": 3
+          }
+        }
+      ]
+    },
+    {
+      "cfg": {
+        "w": 1440,
+        "h": 900,
+        "l": "en",
+        "startFrame": 230
+      },
+      "quantitativePass": false,
+      "failedChecks": [
+        {
+          "name": "Active A presentation has no gap over 37.5ms",
+          "pass": false,
+          "data": {
+            "count": 228,
+            "maxMS": 66.69999999999891,
+            "p95MS": 33.399999999999636,
+            "over25": 37,
+            "over33": 2,
+            "over50": 1
+          }
+        }
+      ]
+    }
+  ],
+  "limits": [
+    "No hardware-perfect60fps assertion. Final-timing native callback gaps still include83.4ms in the Spanish short-phone context and66.7ms desktop in this software-browser run; EN tall phone passes its14targeted timing checks.",
+    "All860captured frames were inspected in contact sheets, with selected full-resolution witnesses. The860frames are not all native frames and missing capture intervals cannot establish an invisible stop never occurred.",
+    "Existing uploaded-source motion trails/banding remain, deliberately preserving the owner source and exact approved B02.",
+    "Current source, capture and receipt binding is recorded; no deployment acceptance or physical iPhone/Safari judgment is implied."
+  ],
+  "actions": {
+    "browserRuns": 0,
+    "runtimeEdits": 0,
+    "mediaEdits": 0,
+    "paidCalls": 0,
+    "publication": 0
+  }
+}

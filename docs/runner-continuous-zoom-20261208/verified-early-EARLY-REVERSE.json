@@ -1,0 +1,5355 @@
+{
+  "scope": "Actual bounded early live-overlap reverse and replay",
+  "physicalSafari": false,
+  "rows": [
+    {
+      "cfg": {
+        "w": 393,
+        "h": 844,
+        "l": "en",
+        "startFrame": 30
+      },
+      "checks": [
+        {
+          "name": "Reverse gesture entered during live overlap",
+          "pass": true,
+          "data": {
+            "type": "touchmove",
+            "t": 9330.40000000596,
+            "arc": {
+              "arcBeat": "approach",
+              "arcMode": "trigger",
+              "runnerScene": "centered",
+              "runnerSourceProfile": "original-continuity",
+              "originalRunnerPacked": "true",
+              "originalNativeComposite": "true",
+              "nativeADirection": "forward",
+              "runnerRefinement": "review-b02",
+              "arcLightStillReady": "false",
+              "arcApproachReady": "true",
+              "arcLightReady": "false",
+              "arcCut": "live",
+              "arcStatLayout": "columns",
+              "nativeAHeld": "false",
+              "cameraFrame": "3",
+              "cameraTravel": "0.010909",
+              "originalSourceBottom": "856.02073",
+              "originalSourceLeft": "-457.41987",
+              "arcDirection": "forward",
+              "returnFromPortrait": "false",
+              "paintedCut": "true",
+              "arcLightHold": "false",
+              "arcProgress": "0.247",
+              "arcInput": "0.014",
+              "arcMediaPosition": "0.05/0.00",
+              "ownerPrimaryEntryPixelReady": "true",
+              "ownerPreludeLogVelocity": "0.370910",
+              "ownerPreludeSeconds": "0.9667",
+              "ownerHeroProjection": "{\"scale\":0.7510290899336554,\"left\":-136.60443324115914,\"top\":82.7865299190935}",
+              "ownerHeroPrelude": "grown",
+              "ownerHeroPreludeMix": "1.000000",
+              "ownerHeroPreludeGate": "195",
+              "ownerHeroCaptureState": "{\"width\":864,\"height\":1080,\"ready\":4,\"seeking\":false,\"paused\":false,\"time\":3.2503}",
+              "ownerHeroRasterReads": "1",
+              "ownerHeroRasterCapturedFrame": "196",
+              "ownerHeroRasterHintFrame": "196",
+              "ownerHeroRasterVerifiedFrame": "",
+              "ownerHeroRasterSubjectPixels": "1403",
+              "ownerHeroCaptureFrame": "196",
+              "ownerHeroCaptureProof": "actual-native-video-raster",
+              "ownerHeroCaptureFailure": "",
+              "ownerHeroCaptureWaiting": "false",
+              "ownerLiveHandoff": "true",
+              "arcHandoff": "3.267",
+              "arcIntent": "1",
+              "ownerLivePresentedMedia": "3.333333",
+              "ownerLiveElapsed": "0.066666",
+              "approachSource": "video",
+              "originalBridgeClockBlocked": "false"
+            }
+          }
+        },
+        {
+          "name": "Early reverse clears live overlap",
+          "pass": true,
+          "data": {
+            "arcBeat": "hero",
+            "arcMode": "trigger",
+            "runnerScene": "centered",
+            "runnerSourceProfile": "original-continuity",
+            "originalRunnerPacked": "true",
+            "originalNativeComposite": "true",
+            "nativeADirection": "reverse",
+            "runnerRefinement": "review-b02",
+            "arcLightStillReady": "false",
+            "arcApproachReady": "true",
+            "arcLightReady": "false",
+            "arcCut": "original",
+            "arcStatLayout": "columns",
+            "nativeAHeld": "false",
+            "cameraFrame": "0",
+            "cameraTravel": "0.000000",
+            "originalSourceBottom": "856.00000",
+            "originalSourceLeft": "-460.52266",
+            "arcDirection": "forward",
+            "returnFromPortrait": "false",
+            "paintedCut": "false",
+            "arcLightHold": "false",
+            "arcProgress": "0.000",
+            "arcInput": "0.014",
+            "arcMediaPosition": "0.00/0.00",
+            "ownerPrimaryEntryPixelReady": "true",
+            "ownerPreludeLogVelocity": "0.370910",
+            "ownerPreludeSeconds": "0.9667",
+            "ownerHeroProjection": "{\"scale\":0.546166087962963,\"left\":-39.443749999999994,\"top\":127.0625}",
+            "ownerHeroPrelude": "idle",
+            "ownerHeroPreludeMix": "0",
+            "ownerHeroPreludeGate": "195",
+            "ownerHeroCaptureState": "{\"width\":864,\"height\":1080,\"ready\":4,\"seeking\":false,\"paused\":false,\"time\":3.2503}",
+            "ownerHeroRasterReads": "3",
+            "ownerHeroRasterCapturedFrame": "196",
+            "ownerHeroRasterHintFrame": "196",
+            "ownerHeroRasterVerifiedFrame": "196",
+            "ownerHeroRasterSubjectPixels": "1403",
+            "ownerHeroCaptureFrame": "196",
+            "ownerHeroCaptureProof": "actual-native-video-raster",
+            "ownerHeroCaptureFailure": "",
+            "ownerHeroCaptureWaiting": "false",
+            "ownerLiveHandoff": "false",
+            "arcIntent": "1",
+            "ownerLivePresentedMedia": "3.433333",
+            "ownerLiveElapsed": "0.166666",
+            "approachSource": "video",
+            "originalBridgeClockBlocked": "false",
+            "arcPixelVerifiedEndpoint": "reverse:0",
+            "nativeHeroReturnCover": "false",
+            "nativeHeroReturnStatus": "presented",
+            "nativeHeroReturnKind": "reverse",
+            "nativeHeroReturnPresentedFrame": "196",
+            "nativeHeroReturnAcquireFrame": "196",
+            "ownerHeroCanonicalSeeks": "2",
+            "ownerHeroCanonicalSeekCycles": "1",
+            "ownerHeroCanonicalAwaySettled": "true",
+            "nativeHeroReturnNativeReady": "true",
+            "nativeHeroReturnCoverCommitted": "true",
+            "nativeHeroReturnPoseLocked": "false",
+            "nativeHeroReturnPoseActualFrame": "196",
+            "nativeHeroReturnPoseProof": "native-raster-byte-identical-paused",
+            "nativeHeroReturnResumeRequested": "true",
+            "arcReturned": "true",
+            "ownerHeroCanonicalCandidateFrame": "196",
+            "ownerHeroCanonicalSeekSettled": "true",
+            "ownerHeroSeekEventCount": "2",
+            "ownerHeroSeekEventState": "{\"epoch\":5,\"lockEpoch\":5,\"currentEpoch\":5,\"sameLock\":true,\"sourceSame\":true,\"pausedBefore\":true,\"paused\":true,\"seeking\":false,\"currentTime\":3.270833,\"requestedFrame\":196,\"final\":true,\"reclaimedPause\":false}",
+            "ownerHeroSeekEventIgnoredReason": "",
+            "ownerHeroRasterReturnMatch": "true",
+            "ownerHeroRasterSettlementMatch": "true"
+          }
+        },
+        {
+          "name": "Film stacking and opacity restored",
+          "pass": true,
+          "data": {
+            "z": "auto",
+            "opacity": 1,
+            "visible": "visible",
+            "paused": false,
+            "time": 3.9123
+          }
+        },
+        {
+          "name": "Hero is genuinely advancing again",
+          "pass": true,
+          "data": {
+            "time1": 3.9123,
+            "time2": 4.0657
+          }
+        },
+        {
+          "name": "Replay after early reverse reaches real299",
+          "pass": true,
+          "data": {
+            "arcBeat": "question",
+            "arcMode": "trigger",
+            "runnerScene": "centered",
+            "runnerSourceProfile": "original-continuity",
+            "originalRunnerPacked": "true",
+            "originalNativeComposite": "true",
+            "nativeADirection": "forward",
+            "runnerRefinement": "review-b02",
+            "arcLightStillReady": "false",
+            "arcApproachReady": "true",
+            "arcLightReady": "false",
+            "arcCut": "live",
+            "arcStatLayout": "columns",
+            "nativeAHeld": "true",
+            "cameraFrame": "299",
+            "cameraTravel": "1.000000",
+            "originalSourceBottom": "857.90000",
+            "originalSourceLeft": "-176.10000",
+            "arcDirection": "forward",
+            "returnFromPortrait": "false",
+            "paintedCut": "true",
+            "arcLightHold": "false",
+            "arcProgress": "0.910",
+            "arcInput": "0.014",
+            "arcMediaPosition": "4.98/0.00",
+            "ownerPrimaryEntryPixelReady": "true",
+            "ownerPreludeLogVelocity": "0.363262",
+            "ownerPreludeSeconds": "0.9833",
+            "ownerHeroProjection": "{\"scale\":0.7325709480721803,\"left\":-128.95929924293114,\"top\":87.95972023347096}",
+            "ownerHeroPrelude": "grown",
+            "ownerHeroPreludeMix": "1.000000",
+            "ownerHeroPreludeGate": "195",
+            "ownerHeroCaptureState": "{\"width\":864,\"height\":1080,\"ready\":4,\"seeking\":false,\"paused\":false,\"time\":3.2616}",
+            "ownerHeroRasterReads": "4",
+            "ownerHeroRasterCapturedFrame": "195",
+            "ownerHeroRasterHintFrame": "195",
+            "ownerHeroRasterVerifiedFrame": "",
+            "ownerHeroRasterSubjectPixels": "1389",
+            "ownerHeroCaptureFrame": "195",
+            "ownerHeroCaptureProof": "actual-native-video-raster",
+            "ownerHeroCaptureFailure": "",
+            "ownerHeroCaptureWaiting": "false",
+            "ownerLiveHandoff": "false",
+            "arcIntent": "1",
+            "ownerLivePresentedMedia": "3.433333",
+            "ownerLiveElapsed": "0.183333",
+            "approachSource": "video",
+            "originalBridgeClockBlocked": "false",
+            "arcPixelVerifiedEndpoint": "forward:299",
+            "nativeHeroReturnCover": "false",
+            "nativeHeroReturnStatus": "presented",
+            "nativeHeroReturnKind": "reverse",
+            "nativeHeroReturnPresentedFrame": "196",
+            "nativeHeroReturnAcquireFrame": "196",
+            "ownerHeroCanonicalSeeks": "2",
+            "ownerHeroCanonicalSeekCycles": "1",
+            "ownerHeroCanonicalAwaySettled": "true",
+            "nativeHeroReturnNativeReady": "true",
+            "nativeHeroReturnCoverCommitted": "true",
+            "nativeHeroReturnPoseLocked": "false",
+            "nativeHeroReturnPoseActualFrame": "196",
+            "nativeHeroReturnPoseProof": "native-raster-byte-identical-paused",
+            "nativeHeroReturnResumeRequested": "true",
+            "ownerHeroCanonicalCandidateFrame": "196",
+            "ownerHeroCanonicalSeekSettled": "true",
+            "ownerHeroSeekEventCount": "2",
+            "ownerHeroSeekEventState": "{\"epoch\":5,\"lockEpoch\":5,\"currentEpoch\":5,\"sameLock\":true,\"sourceSame\":true,\"pausedBefore\":true,\"paused\":true,\"seeking\":false,\"currentTime\":3.270833,\"requestedFrame\":196,\"final\":true,\"reclaimedPause\":false}",
+            "ownerHeroSeekEventIgnoredReason": "",
+            "ownerHeroRasterReturnMatch": "true",
+            "ownerHeroRasterSettlementMatch": "true",
+            "arcHandoff": "3.250",
+            "heldApproach": "true",
+            "endpointSurface": "video"
+          }
+        }
+      ],
+      "errors": [],
+      "beforeReverse": {
+        "t": 9260,
+        "ts": 1796736624889,
+        "url": "https://eva-content-review.jdlagop.chatgpt.site/en/review/runner-original-continuity",
+        "y": 12,
+        "phase": "approach",
+        "arc": {
+          "arcBeat": "approach",
+          "arcMode": "trigger",
+          "runnerScene": "centered",
+          "runnerSourceProfile": "original-continuity",
+          "originalRunnerPacked": "true",
+          "originalNativeComposite": "true",
+          "nativeADirection": "forward",
+          "runnerRefinement": "review-b02",
+          "arcLightStillReady": "false",
+          "arcApproachReady": "true",
+          "arcLightReady": "false",
+          "arcCut": "live",
+          "arcStatLayout": "columns",
+          "nativeAHeld": "false",
+          "cameraFrame": "0",
+          "cameraTravel": "0.000000",
+          "originalSourceBottom": "856.00000",
+          "originalSourceLeft": "-460.52266",
+          "arcDirection": "forward",
+          "returnFromPortrait": "false",
+          "paintedCut": "true",
+          "arcLightHold": "false",
+          "arcProgress": "0.240",
+          "arcInput": "0.014",
+          "arcMediaPosition": "0.00/0.00",
+          "ownerPrimaryEntryPixelReady": "true",
+          "ownerPreludeLogVelocity": "0.370910",
+          "ownerPreludeSeconds": "0.9667",
+          "ownerHeroProjection": "{\"scale\":0.7325709480721803,\"left\":-128.95929924293114,\"top\":87.95972023347096}",
+          "ownerHeroPrelude": "grown",
+          "ownerHeroPreludeMix": "1.000000",
+          "ownerHeroPreludeGate": "195",
+          "ownerHeroCaptureState": "{\"width\":864,\"height\":1080,\"ready\":4,\"seeking\":false,\"paused\":false,\"time\":3.2503}",
+          "ownerHeroRasterReads": "1",
+          "ownerHeroRasterCapturedFrame": "196",
+          "ownerHeroRasterHintFrame": "196",
+          "ownerHeroRasterVerifiedFrame": "",
+          "ownerHeroRasterSubjectPixels": "1403",
+          "ownerHeroCaptureFrame": "196",
+          "ownerHeroCaptureProof": "actual-native-video-raster",
+          "ownerHeroCaptureFailure": "",
+          "ownerHeroCaptureWaiting": "false",
+          "ownerLiveHandoff": "true",
+          "arcHandoff": "3.267",
+          "arcIntent": "1"
+        },
+        "camera": "matrix(0.882938, 0, 0, 0.882938, -460.523, 110.8)",
+        "cameraMatrix": {
+          "a": 0.882938,
+          "b": 0,
+          "c": 0,
+          "d": 0.882938,
+          "e": -460.523,
+          "f": 110.8
+        },
+        "cameraScale": 0.882938,
+        "filterBlurCSS": 0,
+        "filterBlurViewport": 0,
+        "ink": 0,
+        "inkBackground": "linear-gradient(rgba(0, 0, 0, 0) 632.58px, rgb(12, 16, 17) 679px)",
+        "questionLines": [
+          {
+            "text": "What does “healthy”",
+            "opacity": 0,
+            "rect": {
+              "x": 23.578125,
+              "y": 694.09375,
+              "w": 345.84375,
+              "h": 87.75,
+              "right": 369.421875,
+              "bottom": 781.84375
+            }
+          },
+          {
+            "text": "really mean?",
+            "opacity": 0,
+            "rect": {
+              "x": 23.578125,
+              "y": 781.84375,
+              "w": 345.84375,
+              "h": 53.15625,
+              "right": 369.421875,
+              "bottom": 835
+            }
+          }
+        ],
+        "evidenceOpacity": 0,
+        "qRect": {
+          "x": 23.578125,
+          "y": 689.09375,
+          "w": 345.84375,
+          "h": 140.90625,
+          "right": 369.421875,
+          "bottom": 830
+        },
+        "eRect": {
+          "x": 23.578125,
+          "y": 74,
+          "w": 345.84375,
+          "h": 766,
+          "right": 369.421875,
+          "bottom": 840
+        },
+        "copyRect": {
+          "x": 23.578125,
+          "y": 0,
+          "w": 345.84375,
+          "h": 844,
+          "right": 369.421875,
+          "bottom": 844
+        },
+        "nativePaint": {
+          "forward": {
+            "hidden": false,
+            "display": "block",
+            "visibility": "visible",
+            "opacity": 1,
+            "effectiveOpacity": 1,
+            "ancestorsVisible": true,
+            "rect": {
+              "x": -460.522705078125,
+              "y": 21.112777709960938,
+              "w": 1391.028076171875,
+              "h": 883.2005004882812,
+              "right": 930.50537109375,
+              "bottom": 904.3132781982422
+            },
+            "visibleRect": {
+              "x": 0,
+              "y": 21.112777709960938,
+              "right": 393,
+              "bottom": 844,
+              "w": 393,
+              "h": 822.8872222900391
+            },
+            "clipPath": "inset(0px 4.76191% 0px 0px)",
+            "currentSrc": "blob:https://eva-content-review.jdlagop.chatgpt.site/e223a36d-6e6c-4fd0-a345-c20c46f096a8",
+            "position": "absolute",
+            "zIndex": "1",
+            "filter": "none",
+            "maskImage": "none",
+            "mixBlendMode": "normal",
+            "opaquePrecomposedTransport": true,
+            "ancestors": [
+              {
+                "tag": "VIDEO",
+                "class": "runner-arc-a-surface",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "clip",
+                "overflowY": "clip",
+                "rect": {
+                  "x": -460.522705078125,
+                  "y": 21.112777709960938,
+                  "w": 1391.028076171875,
+                  "h": 883.2005004882812,
+                  "right": 930.50537109375,
+                  "bottom": 904.3132781982422
+                }
+              },
+              {
+                "tag": "DIV",
+                "class": "runner-arc-approach",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "visible",
+                "overflowY": "visible",
+                "rect": {
+                  "x": -460.522705078125,
+                  "y": 110.80000305175781,
+                  "w": 1324.7938232421875,
+                  "h": 745.2000122070312,
+                  "right": 864.2711181640625,
+                  "bottom": 856.0000152587891
+                }
+              },
+              {
+                "tag": "DIV",
+                "class": "runner-arc-visual",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "visible",
+                "overflowY": "visible",
+                "rect": {
+                  "x": 0,
+                  "y": 0,
+                  "w": 393,
+                  "h": 844,
+                  "right": 393,
+                  "bottom": 844
+                }
+              },
+              {
+                "tag": "DIV",
+                "class": "runner-arc",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "hidden",
+                "overflowY": "hidden",
+                "rect": {
+                  "x": 0,
+                  "y": 0,
+                  "w": 393,
+                  "h": 844,
+                  "right": 393,
+                  "bottom": 844
+                }
+              },
+              {
+                "tag": "DIV",
+                "class": "stage",
+                "display": "grid",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "hidden",
+                "overflowY": "hidden",
+                "rect": {
+                  "x": 0,
+                  "y": 0,
+                  "w": 393,
+                  "h": 844,
+                  "right": 393,
+                  "bottom": 844
+                }
+              },
+              {
+                "tag": "SECTION",
+                "class": "scroll-journey opening-runner",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "visible",
+                "overflowY": "visible",
+                "rect": {
+                  "x": 0,
+                  "y": -12,
+                  "w": 393,
+                  "h": 3089.03125,
+                  "right": 393,
+                  "bottom": 3077.03125
+                }
+              },
+              {
+                "tag": "MAIN",
+                "class": "hero-entrance",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "visible",
+                "overflowY": "visible",
+                "rect": {
+                  "x": 0,
+                  "y": -12,
+                  "w": 393,
+                  "h": 21603.5,
+                  "right": 393,
+                  "bottom": 21591.5
+                }
+              },
+              {
+                "tag": "BODY",
+                "class": "",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "visible",
+                "overflowY": "visible",
+                "rect": {
+                  "x": 0,
+                  "y": -12,
+                  "w": 393,
+                  "h": 21603.5,
+                  "right": 393,
+                  "bottom": 21591.5
+                }
+              },
+              {
+                "tag": "HTML",
+                "class": "",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "visible",
+                "overflowY": "visible",
+                "rect": {
+                  "x": 0,
+                  "y": -12,
+                  "w": 393,
+                  "h": 21603.5,
+                  "right": 393,
+                  "bottom": 21591.5
+                }
+              }
+            ]
+          },
+          "reverse": {
+            "hidden": false,
+            "display": "block",
+            "visibility": "hidden",
+            "opacity": 1,
+            "effectiveOpacity": 1,
+            "ancestorsVisible": false,
+            "rect": {
+              "x": -460.522705078125,
+              "y": 21.112777709960938,
+              "w": 1391.028076171875,
+              "h": 883.2005004882812,
+              "right": 930.50537109375,
+              "bottom": 904.3132781982422
+            },
+            "visibleRect": {
+              "x": 0,
+              "y": 21.112777709960938,
+              "right": 393,
+              "bottom": 844,
+              "w": 393,
+              "h": 822.8872222900391
+            },
+            "clipPath": "inset(0px 4.76191% 0px 0px)",
+            "currentSrc": "blob:https://eva-content-review.jdlagop.chatgpt.site/efa3a47d-d4a0-471c-a5e1-54137d339615",
+            "position": "absolute",
+            "zIndex": "1",
+            "filter": "none",
+            "maskImage": "none",
+            "mixBlendMode": "normal",
+            "opaquePrecomposedTransport": true,
+            "ancestors": [
+              {
+                "tag": "VIDEO",
+                "class": "runner-arc-approach-return runner-arc-a-surface",
+                "display": "block",
+                "visibility": "hidden",
+                "opacity": 1,
+                "overflowX": "clip",
+                "overflowY": "clip",
+                "rect": {
+                  "x": -460.522705078125,
+                  "y": 21.112777709960938,
+                  "w": 1391.028076171875,
+                  "h": 883.2005004882812,
+                  "right": 930.50537109375,
+                  "bottom": 904.3132781982422
+                }
+              },
+              {
+                "tag": "DIV",
+                "class": "runner-arc-approach",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "visible",
+                "overflowY": "visible",
+                "rect": {
+                  "x": -460.522705078125,
+                  "y": 110.80000305175781,
+                  "w": 1324.7938232421875,
+                  "h": 745.2000122070312,
+                  "right": 864.2711181640625,
+                  "bottom": 856.0000152587891
+                }
+              },
+              {
+                "tag": "DIV",
+                "class": "runner-arc-visual",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "visible",
+                "overflowY": "visible",
+                "rect": {
+                  "x": 0,
+                  "y": 0,
+                  "w": 393,
+                  "h": 844,
+                  "right": 393,
+                  "bottom": 844
+                }
+              },
+              {
+                "tag": "DIV",
+                "class": "runner-arc",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "hidden",
+                "overflowY": "hidden",
+                "rect": {
+                  "x": 0,
+                  "y": 0,
+                  "w": 393,
+                  "h": 844,
+                  "right": 393,
+                  "bottom": 844
+                }
+              },
+              {
+                "tag": "DIV",
+                "class": "stage",
+                "display": "grid",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "hidden",
+                "overflowY": "hidden",
+                "rect": {
+                  "x": 0,
+                  "y": 0,
+                  "w": 393,
+                  "h": 844,
+                  "right": 393,
+                  "bottom": 844
+                }
+              },
+              {
+                "tag": "SECTION",
+                "class": "scroll-journey opening-runner",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "visible",
+                "overflowY": "visible",
+                "rect": {
+                  "x": 0,
+                  "y": -12,
+                  "w": 393,
+                  "h": 3089.03125,
+                  "right": 393,
+                  "bottom": 3077.03125
+                }
+              },
+              {
+                "tag": "MAIN",
+                "class": "hero-entrance",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "visible",
+                "overflowY": "visible",
+                "rect": {
+                  "x": 0,
+                  "y": -12,
+                  "w": 393,
+                  "h": 21603.5,
+                  "right": 393,
+                  "bottom": 21591.5
+                }
+              },
+              {
+                "tag": "BODY",
+                "class": "",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "visible",
+                "overflowY": "visible",
+                "rect": {
+                  "x": 0,
+                  "y": -12,
+                  "w": 393,
+                  "h": 21603.5,
+                  "right": 393,
+                  "bottom": 21591.5
+                }
+              },
+              {
+                "tag": "HTML",
+                "class": "",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "visible",
+                "overflowY": "visible",
+                "rect": {
+                  "x": 0,
+                  "y": -12,
+                  "w": 393,
+                  "h": 21603.5,
+                  "right": 393,
+                  "bottom": 21591.5
+                }
+              }
+            ]
+          },
+          "stacking": {
+            "sameParent": true,
+            "reverseLaterSibling": true
+          }
+        },
+        "nativePresentationOwner": "forward",
+        "nativePresentations": null,
+        "nativePresentation": null,
+        "nativeConversions": {
+          "totalCopies": 3,
+          "midMovieCopies": 0,
+          "midEvents": []
+        },
+        "videoRect": {
+          "x": -460.522705078125,
+          "y": 21.112777709960938,
+          "w": 1391.028076171875,
+          "h": 883.2005004882812,
+          "right": 930.50537109375,
+          "bottom": 904.3132781982422
+        },
+        "pictureRect": {
+          "x": -460.522705078125,
+          "y": 110.81200881231399,
+          "w": 1324.7886439732142,
+          "h": 745.1936122349331,
+          "right": 864.2659388950892,
+          "bottom": 856.005621047247
+        },
+        "face": {
+          "nose": [
+            77.67268153599332,
+            424.75931767054965
+          ],
+          "chin": [
+            8.673272995721732,
+            535.1583713349842
+          ]
+        },
+        "native": {
+          "source": "https://raw.githubusercontent.com/imthejuandi/EvaRebranded/744858acfbf66e3dad1cc7ef9c2b91a8fcc72b73/public/art/runner-scroll/owner-524b-restored-20261208/approach-complete-60-desktop.mp4",
+          "current": "blob:https://eva-content-review.jdlagop.chatgpt.site/e223a36d-6e6c-4fd0-a345-c20c46f096a8",
+          "time": 0,
+          "width": 2016,
+          "height": 1280,
+          "rate": 1,
+          "ready": 4,
+          "error": null,
+          "paused": true,
+          "visibility": "visible",
+          "opacity": 1,
+          "filter": "none",
+          "clipPath": "inset(0px 4.76191% 0px 0px)",
+          "packed": true,
+          "precomposed": true,
+          "picture": {
+            "x": 0,
+            "y": 130,
+            "width": 1920,
+            "height": 1080
+          },
+          "encodedWidth": 2016,
+          "encodedHeight": 1280
+        },
+        "reverse": {
+          "source": "https://raw.githubusercontent.com/imthejuandi/EvaRebranded/744858acfbf66e3dad1cc7ef9c2b91a8fcc72b73/public/art/runner-scroll/owner-524b-restored-20261208/approach-complete-reverse-60-desktop.mp4",
+          "time": 0,
+          "width": 2016,
+          "height": 1280,
+          "rate": 1,
+          "current": "blob:https://eva-content-review.jdlagop.chatgpt.site/efa3a47d-d4a0-471c-a5e1-54137d339615",
+          "paused": true,
+          "visibility": "hidden",
+          "opacity": 1,
+          "clipPath": "inset(0px 4.76191% 0px 0px)",
+          "packed": true,
+          "precomposed": true,
+          "picture": {
+            "x": 0,
+            "y": 130,
+            "width": 1920,
+            "height": 1080
+          },
+          "encodedWidth": 2016,
+          "encodedHeight": 1280
+        },
+        "B": {
+          "src": null,
+          "hidden": true,
+          "opacity": 0
+        },
+        "edgeHidden": true,
+        "bridge": {
+          "originalRunnerBridge": "true",
+          "originalBridgeAlpha": "0",
+          "originalBridgeClock": "primary-a",
+          "originalBridgeSource": "native-precomposed",
+          "originalBridgeOwnership": "none",
+          "originalBridgePackedWidth": "2016",
+          "originalBridgePackedHeight": "1280",
+          "originalBridgePackedStampLeft": "1984",
+          "originalBridgePackedGuardWidth": "64",
+          "originalBridgePackedSnapshotBytes": "0",
+          "originalBridgePackedProbeBytes": "72",
+          "originalBridgeDecodedBytes": "0",
+          "originalBridgeDecodedSheets": "",
+          "originalBridgeStripCopies": "0",
+          "originalBridgeSampleReads": "0",
+          "originalBridgeProjectionDraws": "0",
+          "originalBridgeSnapshotKind": "native-precomposed",
+          "originalBridgeSnapshotSerial": "",
+          "originalBridgePaintedSnapshotSerial": "",
+          "originalBridgeStampValid": "not-sampled",
+          "originalBridgeSourceProvenance": "unavailable",
+          "originalBridgeAdmissionReads": "2",
+          "originalBridgeAdmissionReady": "true",
+          "originalBridgeAdmissionFrame": "0",
+          "originalBridgeAdmissionDirection": "forward"
+        },
+        "bridgeAlpha": 0,
+        "bridgeHidden": true,
+        "focusHidden": true,
+        "focus": {},
+        "noOldFist": true,
+        "topazCount": 0,
+        "originalCount": 1,
+        "openingBottom": 3077.03125,
+        "overflow": false,
+        "viewport": [
+          393,
+          844
+        ],
+        "devicePixelRatio": 1,
+        "focusId": "",
+        "hero": {
+          "time": 3.276,
+          "paused": false,
+          "rate": 1,
+          "signal": "3.267"
+        },
+        "returnCover": {
+          "hidden": false,
+          "width": 300,
+          "height": 150,
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 393,
+            "h": 844,
+            "right": 393,
+            "bottom": 844
+          },
+          "opacity": 0,
+          "display": "block",
+          "visibility": "visible",
+          "zIndex": "10"
+        },
+        "photoField": {
+          "opacity": 1,
+          "background": "none"
+        },
+        "controls": {
+          "rect": {
+            "x": 182.21875,
+            "y": 4,
+            "w": 186.78125,
+            "h": 44,
+            "right": 369,
+            "bottom": 48
+          },
+          "original": "true",
+          "background": "rgba(11, 16, 16, 0.82)",
+          "color": "rgb(243, 238, 229)",
+          "shadow": "none",
+          "visibility": "visible",
+          "children": [
+            {
+              "text": "See the data",
+              "rect": {
+                "x": 188.21875,
+                "y": 4,
+                "w": 78.0625,
+                "h": 44,
+                "right": 266.28125,
+                "bottom": 48
+              },
+              "color": "rgb(243, 238, 229)",
+              "fontSize": "12px",
+              "shadow": "rgb(11, 16, 16) 0px 1px 5px"
+            },
+            {
+              "text": "Skip animation",
+              "rect": {
+                "x": 274.28125,
+                "y": 4,
+                "w": 88.71875,
+                "h": 44,
+                "right": 363,
+                "bottom": 48
+              },
+              "color": "rgb(243, 238, 229)",
+              "fontSize": "12px",
+              "shadow": "rgb(11, 16, 16) 0px 1px 5px"
+            }
+          ]
+        },
+        "static": {
+          "cinematic": "true",
+          "image": null,
+          "portrait": null,
+          "poster": {
+            "x": 0,
+            "y": 3077.03125,
+            "w": 393,
+            "h": 181.78125,
+            "right": 393,
+            "bottom": 3258.8125
+          },
+          "nose": null,
+          "chin": null,
+          "text": "Understand what your body’s data means—and follow how it changes.\n\nStart for free\n\n5 free report uploads per account"
+        }
+      },
+      "afterReverse": {
+        "t": 10384.699999988079,
+        "ts": 1796736626013.7,
+        "url": "https://eva-content-review.jdlagop.chatgpt.site/en/review/runner-original-continuity",
+        "y": 12,
+        "phase": "hero",
+        "arc": {
+          "arcBeat": "hero",
+          "arcMode": "trigger",
+          "runnerScene": "centered",
+          "runnerSourceProfile": "original-continuity",
+          "originalRunnerPacked": "true",
+          "originalNativeComposite": "true",
+          "nativeADirection": "reverse",
+          "runnerRefinement": "review-b02",
+          "arcLightStillReady": "false",
+          "arcApproachReady": "true",
+          "arcLightReady": "false",
+          "arcCut": "original",
+          "arcStatLayout": "columns",
+          "nativeAHeld": "false",
+          "cameraFrame": "0",
+          "cameraTravel": "0.000000",
+          "originalSourceBottom": "856.00000",
+          "originalSourceLeft": "-460.52266",
+          "arcDirection": "forward",
+          "returnFromPortrait": "false",
+          "paintedCut": "false",
+          "arcLightHold": "false",
+          "arcProgress": "0.000",
+          "arcInput": "0.014",
+          "arcMediaPosition": "0.00/0.00",
+          "ownerPrimaryEntryPixelReady": "true",
+          "ownerPreludeLogVelocity": "0.370910",
+          "ownerPreludeSeconds": "0.9667",
+          "ownerHeroProjection": "{\"scale\":0.546166087962963,\"left\":-39.443749999999994,\"top\":127.0625}",
+          "ownerHeroPrelude": "idle",
+          "ownerHeroPreludeMix": "0",
+          "ownerHeroPreludeGate": "195",
+          "ownerHeroCaptureState": "{\"width\":864,\"height\":1080,\"ready\":4,\"seeking\":false,\"paused\":false,\"time\":3.2503}",
+          "ownerHeroRasterReads": "3",
+          "ownerHeroRasterCapturedFrame": "196",
+          "ownerHeroRasterHintFrame": "196",
+          "ownerHeroRasterVerifiedFrame": "196",
+          "ownerHeroRasterSubjectPixels": "1403",
+          "ownerHeroCaptureFrame": "196",
+          "ownerHeroCaptureProof": "actual-native-video-raster",
+          "ownerHeroCaptureFailure": "",
+          "ownerHeroCaptureWaiting": "false",
+          "ownerLiveHandoff": "false",
+          "arcIntent": "1",
+          "ownerLivePresentedMedia": "3.433333",
+          "ownerLiveElapsed": "0.166666",
+          "approachSource": "video",
+          "originalBridgeClockBlocked": "false",
+          "arcPixelVerifiedEndpoint": "reverse:0",
+          "nativeHeroReturnCover": "false",
+          "nativeHeroReturnStatus": "presented",
+          "nativeHeroReturnKind": "reverse",
+          "nativeHeroReturnPresentedFrame": "196",
+          "nativeHeroReturnAcquireFrame": "196",
+          "ownerHeroCanonicalSeeks": "2",
+          "ownerHeroCanonicalSeekCycles": "1",
+          "ownerHeroCanonicalAwaySettled": "true",
+          "nativeHeroReturnNativeReady": "true",
+          "nativeHeroReturnCoverCommitted": "true",
+          "nativeHeroReturnPoseLocked": "false",
+          "nativeHeroReturnPoseActualFrame": "196",
+          "nativeHeroReturnPoseProof": "native-raster-byte-identical-paused",
+          "nativeHeroReturnResumeRequested": "true",
+          "arcReturned": "true",
+          "ownerHeroCanonicalCandidateFrame": "196",
+          "ownerHeroCanonicalSeekSettled": "true",
+          "ownerHeroSeekEventCount": "2",
+          "ownerHeroSeekEventState": "{\"epoch\":5,\"lockEpoch\":5,\"currentEpoch\":5,\"sameLock\":true,\"sourceSame\":true,\"pausedBefore\":true,\"paused\":true,\"seeking\":false,\"currentTime\":3.270833,\"requestedFrame\":196,\"final\":true,\"reclaimedPause\":false}",
+          "ownerHeroSeekEventIgnoredReason": "",
+          "ownerHeroRasterReturnMatch": "true",
+          "ownerHeroRasterSettlementMatch": "true"
+        },
+        "camera": "matrix(0.882938, 0, 0, 0.882938, -460.523, 110.8)",
+        "cameraMatrix": {
+          "a": 0.882938,
+          "b": 0,
+          "c": 0,
+          "d": 0.882938,
+          "e": -460.523,
+          "f": 110.8
+        },
+        "cameraScale": 0.882938,
+        "filterBlurCSS": 0,
+        "filterBlurViewport": 0,
+        "ink": 0,
+        "inkBackground": "linear-gradient(rgba(0, 0, 0, 0) 632.58px, rgb(12, 16, 17) 679px)",
+        "questionLines": [
+          {
+            "text": "What does “healthy”",
+            "opacity": 0,
+            "rect": {
+              "x": 23.578125,
+              "y": 694.09375,
+              "w": 345.84375,
+              "h": 87.75,
+              "right": 369.421875,
+              "bottom": 781.84375
+            }
+          },
+          {
+            "text": "really mean?",
+            "opacity": 0,
+            "rect": {
+              "x": 23.578125,
+              "y": 781.84375,
+              "w": 345.84375,
+              "h": 53.15625,
+              "right": 369.421875,
+              "bottom": 835
+            }
+          }
+        ],
+        "evidenceOpacity": 0,
+        "qRect": {
+          "x": 23.578125,
+          "y": 689.09375,
+          "w": 345.84375,
+          "h": 140.90625,
+          "right": 369.421875,
+          "bottom": 830
+        },
+        "eRect": {
+          "x": 23.578125,
+          "y": 74,
+          "w": 345.84375,
+          "h": 766,
+          "right": 369.421875,
+          "bottom": 840
+        },
+        "copyRect": {
+          "x": 23.578125,
+          "y": 0,
+          "w": 345.84375,
+          "h": 844,
+          "right": 369.421875,
+          "bottom": 844
+        },
+        "nativePaint": {
+          "forward": {
+            "hidden": false,
+            "display": "block",
+            "visibility": "visible",
+            "opacity": 1,
+            "effectiveOpacity": 0.001,
+            "ancestorsVisible": true,
+            "rect": {
+              "x": -460.522705078125,
+              "y": 21.112777709960938,
+              "w": 1391.028076171875,
+              "h": 883.2005004882812,
+              "right": 930.50537109375,
+              "bottom": 904.3132781982422
+            },
+            "visibleRect": {
+              "x": 0,
+              "y": 21.112777709960938,
+              "right": 393,
+              "bottom": 844,
+              "w": 393,
+              "h": 822.8872222900391
+            },
+            "clipPath": "inset(0px 4.76191% 0px 0px)",
+            "currentSrc": "blob:https://eva-content-review.jdlagop.chatgpt.site/e223a36d-6e6c-4fd0-a345-c20c46f096a8",
+            "position": "absolute",
+            "zIndex": "1",
+            "filter": "none",
+            "maskImage": "none",
+            "mixBlendMode": "normal",
+            "opaquePrecomposedTransport": true,
+            "ancestors": [
+              {
+                "tag": "VIDEO",
+                "class": "runner-arc-a-surface",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "clip",
+                "overflowY": "clip",
+                "rect": {
+                  "x": -460.522705078125,
+                  "y": 21.112777709960938,
+                  "w": 1391.028076171875,
+                  "h": 883.2005004882812,
+                  "right": 930.50537109375,
+                  "bottom": 904.3132781982422
+                }
+              },
+              {
+                "tag": "DIV",
+                "class": "runner-arc-approach",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "visible",
+                "overflowY": "visible",
+                "rect": {
+                  "x": -460.522705078125,
+                  "y": 110.80000305175781,
+                  "w": 1324.7938232421875,
+                  "h": 745.2000122070312,
+                  "right": 864.2711181640625,
+                  "bottom": 856.0000152587891
+                }
+              },
+              {
+                "tag": "DIV",
+                "class": "runner-arc-visual",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "visible",
+                "overflowY": "visible",
+                "rect": {
+                  "x": 0,
+                  "y": 0,
+                  "w": 393,
+                  "h": 844,
+                  "right": 393,
+                  "bottom": 844
+                }
+              },
+              {
+                "tag": "DIV",
+                "class": "runner-arc",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 0.001,
+                "overflowX": "hidden",
+                "overflowY": "hidden",
+                "rect": {
+                  "x": 0,
+                  "y": 0,
+                  "w": 393,
+                  "h": 844,
+                  "right": 393,
+                  "bottom": 844
+                }
+              },
+              {
+                "tag": "DIV",
+                "class": "stage",
+                "display": "grid",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "hidden",
+                "overflowY": "hidden",
+                "rect": {
+                  "x": 0,
+                  "y": 0,
+                  "w": 393,
+                  "h": 844,
+                  "right": 393,
+                  "bottom": 844
+                }
+              },
+              {
+                "tag": "SECTION",
+                "class": "scroll-journey opening-runner",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "visible",
+                "overflowY": "visible",
+                "rect": {
+                  "x": 0,
+                  "y": -12,
+                  "w": 393,
+                  "h": 3089.03125,
+                  "right": 393,
+                  "bottom": 3077.03125
+                }
+              },
+              {
+                "tag": "MAIN",
+                "class": "hero-entrance",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "visible",
+                "overflowY": "visible",
+                "rect": {
+                  "x": 0,
+                  "y": -12,
+                  "w": 393,
+                  "h": 21603.5,
+                  "right": 393,
+                  "bottom": 21591.5
+                }
+              },
+              {
+                "tag": "BODY",
+                "class": "",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "visible",
+                "overflowY": "visible",
+                "rect": {
+                  "x": 0,
+                  "y": -12,
+                  "w": 393,
+                  "h": 21603.5,
+                  "right": 393,
+                  "bottom": 21591.5
+                }
+              },
+              {
+                "tag": "HTML",
+                "class": "",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "visible",
+                "overflowY": "visible",
+                "rect": {
+                  "x": 0,
+                  "y": -12,
+                  "w": 393,
+                  "h": 21603.5,
+                  "right": 393,
+                  "bottom": 21591.5
+                }
+              }
+            ]
+          },
+          "reverse": {
+            "hidden": false,
+            "display": "block",
+            "visibility": "visible",
+            "opacity": 1,
+            "effectiveOpacity": 0.001,
+            "ancestorsVisible": true,
+            "rect": {
+              "x": -460.522705078125,
+              "y": 21.112777709960938,
+              "w": 1391.028076171875,
+              "h": 883.2005004882812,
+              "right": 930.50537109375,
+              "bottom": 904.3132781982422
+            },
+            "visibleRect": {
+              "x": 0,
+              "y": 21.112777709960938,
+              "right": 393,
+              "bottom": 844,
+              "w": 393,
+              "h": 822.8872222900391
+            },
+            "clipPath": "inset(0px 4.76191% 0px 0px)",
+            "currentSrc": "blob:https://eva-content-review.jdlagop.chatgpt.site/efa3a47d-d4a0-471c-a5e1-54137d339615",
+            "position": "absolute",
+            "zIndex": "1",
+            "filter": "none",
+            "maskImage": "none",
+            "mixBlendMode": "normal",
+            "opaquePrecomposedTransport": true,
+            "ancestors": [
+              {
+                "tag": "VIDEO",
+                "class": "runner-arc-approach-return runner-arc-a-surface",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "clip",
+                "overflowY": "clip",
+                "rect": {
+                  "x": -460.522705078125,
+                  "y": 21.112777709960938,
+                  "w": 1391.028076171875,
+                  "h": 883.2005004882812,
+                  "right": 930.50537109375,
+                  "bottom": 904.3132781982422
+                }
+              },
+              {
+                "tag": "DIV",
+                "class": "runner-arc-approach",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "visible",
+                "overflowY": "visible",
+                "rect": {
+                  "x": -460.522705078125,
+                  "y": 110.80000305175781,
+                  "w": 1324.7938232421875,
+                  "h": 745.2000122070312,
+                  "right": 864.2711181640625,
+                  "bottom": 856.0000152587891
+                }
+              },
+              {
+                "tag": "DIV",
+                "class": "runner-arc-visual",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "visible",
+                "overflowY": "visible",
+                "rect": {
+                  "x": 0,
+                  "y": 0,
+                  "w": 393,
+                  "h": 844,
+                  "right": 393,
+                  "bottom": 844
+                }
+              },
+              {
+                "tag": "DIV",
+                "class": "runner-arc",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 0.001,
+                "overflowX": "hidden",
+                "overflowY": "hidden",
+                "rect": {
+                  "x": 0,
+                  "y": 0,
+                  "w": 393,
+                  "h": 844,
+                  "right": 393,
+                  "bottom": 844
+                }
+              },
+              {
+                "tag": "DIV",
+                "class": "stage",
+                "display": "grid",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "hidden",
+                "overflowY": "hidden",
+                "rect": {
+                  "x": 0,
+                  "y": 0,
+                  "w": 393,
+                  "h": 844,
+                  "right": 393,
+                  "bottom": 844
+                }
+              },
+              {
+                "tag": "SECTION",
+                "class": "scroll-journey opening-runner",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "visible",
+                "overflowY": "visible",
+                "rect": {
+                  "x": 0,
+                  "y": -12,
+                  "w": 393,
+                  "h": 3089.03125,
+                  "right": 393,
+                  "bottom": 3077.03125
+                }
+              },
+              {
+                "tag": "MAIN",
+                "class": "hero-entrance",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "visible",
+                "overflowY": "visible",
+                "rect": {
+                  "x": 0,
+                  "y": -12,
+                  "w": 393,
+                  "h": 21603.5,
+                  "right": 393,
+                  "bottom": 21591.5
+                }
+              },
+              {
+                "tag": "BODY",
+                "class": "",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "visible",
+                "overflowY": "visible",
+                "rect": {
+                  "x": 0,
+                  "y": -12,
+                  "w": 393,
+                  "h": 21603.5,
+                  "right": 393,
+                  "bottom": 21591.5
+                }
+              },
+              {
+                "tag": "HTML",
+                "class": "",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "visible",
+                "overflowY": "visible",
+                "rect": {
+                  "x": 0,
+                  "y": -12,
+                  "w": 393,
+                  "h": 21603.5,
+                  "right": 393,
+                  "bottom": 21591.5
+                }
+              }
+            ]
+          },
+          "stacking": {
+            "sameParent": true,
+            "reverseLaterSibling": true
+          }
+        },
+        "nativePresentationOwner": "unknown",
+        "nativePresentations": null,
+        "nativePresentation": null,
+        "nativeConversions": {
+          "totalCopies": 5,
+          "midMovieCopies": 0,
+          "midEvents": []
+        },
+        "videoRect": {
+          "x": -460.522705078125,
+          "y": 21.112777709960938,
+          "w": 1391.028076171875,
+          "h": 883.2005004882812,
+          "right": 930.50537109375,
+          "bottom": 904.3132781982422
+        },
+        "pictureRect": {
+          "x": -460.522705078125,
+          "y": 110.81200881231399,
+          "w": 1324.7886439732142,
+          "h": 745.1936122349331,
+          "right": 864.2659388950892,
+          "bottom": 856.005621047247
+        },
+        "face": {
+          "nose": [
+            77.67268153599332,
+            424.75931767054965
+          ],
+          "chin": [
+            8.673272995721732,
+            535.1583713349842
+          ]
+        },
+        "native": {
+          "source": "https://raw.githubusercontent.com/imthejuandi/EvaRebranded/744858acfbf66e3dad1cc7ef9c2b91a8fcc72b73/public/art/runner-scroll/owner-524b-restored-20261208/approach-complete-60-desktop.mp4",
+          "current": "blob:https://eva-content-review.jdlagop.chatgpt.site/e223a36d-6e6c-4fd0-a345-c20c46f096a8",
+          "time": 0,
+          "width": 2016,
+          "height": 1280,
+          "rate": 1,
+          "ready": 4,
+          "error": null,
+          "paused": true,
+          "visibility": "visible",
+          "opacity": 1,
+          "filter": "none",
+          "clipPath": "inset(0px 4.76191% 0px 0px)",
+          "packed": true,
+          "precomposed": true,
+          "picture": {
+            "x": 0,
+            "y": 130,
+            "width": 1920,
+            "height": 1080
+          },
+          "encodedWidth": 2016,
+          "encodedHeight": 1280
+        },
+        "reverse": {
+          "source": "https://raw.githubusercontent.com/imthejuandi/EvaRebranded/744858acfbf66e3dad1cc7ef9c2b91a8fcc72b73/public/art/runner-scroll/owner-524b-restored-20261208/approach-complete-reverse-60-desktop.mp4",
+          "time": 4.9875,
+          "width": 2016,
+          "height": 1280,
+          "rate": 1,
+          "current": "blob:https://eva-content-review.jdlagop.chatgpt.site/efa3a47d-d4a0-471c-a5e1-54137d339615",
+          "paused": true,
+          "visibility": "visible",
+          "opacity": 1,
+          "clipPath": "inset(0px 4.76191% 0px 0px)",
+          "packed": true,
+          "precomposed": true,
+          "picture": {
+            "x": 0,
+            "y": 130,
+            "width": 1920,
+            "height": 1080
+          },
+          "encodedWidth": 2016,
+          "encodedHeight": 1280
+        },
+        "B": {
+          "src": null,
+          "hidden": true,
+          "opacity": 0
+        },
+        "edgeHidden": true,
+        "bridge": {
+          "originalRunnerBridge": "true",
+          "originalBridgeAlpha": "0",
+          "originalBridgeClock": "primary-a",
+          "originalBridgeSource": "native-precomposed",
+          "originalBridgeOwnership": "none",
+          "originalBridgePackedWidth": "2016",
+          "originalBridgePackedHeight": "1280",
+          "originalBridgePackedStampLeft": "1984",
+          "originalBridgePackedGuardWidth": "64",
+          "originalBridgePackedSnapshotBytes": "0",
+          "originalBridgePackedProbeBytes": "72",
+          "originalBridgeDecodedBytes": "0",
+          "originalBridgeDecodedSheets": "",
+          "originalBridgeStripCopies": "0",
+          "originalBridgeSampleReads": "0",
+          "originalBridgeProjectionDraws": "0",
+          "originalBridgeSnapshotKind": "native-precomposed",
+          "originalBridgeSnapshotSerial": "",
+          "originalBridgePaintedSnapshotSerial": "",
+          "originalBridgeStampValid": "not-sampled",
+          "originalBridgeSourceProvenance": "native-presentation",
+          "originalBridgeAdmissionReads": "3",
+          "originalBridgeAdmissionReady": "true",
+          "originalBridgeAdmissionFrame": "5",
+          "originalBridgeAdmissionDirection": "reverse",
+          "originalBridgeSourceFrame": "0",
+          "originalBridgePresentationSerial": "5",
+          "originalBridgePrimaryDirection": "reverse",
+          "originalBridgePrimaryNativeFrame": "299",
+          "originalBridgeSourceEpoch": "5",
+          "originalBridgeError": "",
+          "originalBridgeStatus": "ready",
+          "originalBridgeCameraFrame": "0",
+          "originalBridgeLogicalFrame": "0",
+          "originalBridgeExpectedFrame": "0",
+          "originalBridgePresentedFrame": "0",
+          "originalBridgePhaseError": "0",
+          "originalBridgeDirection": "reverse",
+          "originalBridgePlaybackRate": "1",
+          "originalBridgeEndpointProbeSerial": "1",
+          "originalBridgeEndpointProbeDirection": "reverse",
+          "originalBridgeEndpointProbeFrame": "0",
+          "originalBridgeEndpointProbeValid": "true",
+          "originalBridgeEndpointProbeError": ""
+        },
+        "bridgeAlpha": 0,
+        "bridgeHidden": true,
+        "focusHidden": true,
+        "focus": {},
+        "noOldFist": true,
+        "topazCount": 0,
+        "originalCount": 1,
+        "openingBottom": 3077.03125,
+        "overflow": false,
+        "viewport": [
+          393,
+          844
+        ],
+        "devicePixelRatio": 1,
+        "focusId": "",
+        "hero": {
+          "time": 3.8936,
+          "paused": false,
+          "rate": 1,
+          "signal": "3.900"
+        },
+        "returnCover": {
+          "source": "actual-hero-frame-196-pixel-verified",
+          "projection": "-128.95929924293114,87.95972023347096,0.7325709480721803",
+          "backingBytes": "1326768",
+          "prepared": "true",
+          "hidden": false,
+          "width": 393,
+          "height": 844,
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 393,
+            "h": 844,
+            "right": 393,
+            "bottom": 844
+          },
+          "opacity": 0,
+          "display": "block",
+          "visibility": "visible",
+          "zIndex": "10"
+        },
+        "photoField": {
+          "opacity": 1,
+          "background": "none"
+        },
+        "controls": {
+          "rect": {
+            "x": 182.21875,
+            "y": 4,
+            "w": 186.78125,
+            "h": 44,
+            "right": 369,
+            "bottom": 48
+          },
+          "original": "true",
+          "background": "rgba(11, 16, 16, 0.82)",
+          "color": "rgb(243, 238, 229)",
+          "shadow": "none",
+          "visibility": "hidden",
+          "children": [
+            {
+              "text": "See the data",
+              "rect": {
+                "x": 188.21875,
+                "y": 4,
+                "w": 78.0625,
+                "h": 44,
+                "right": 266.28125,
+                "bottom": 48
+              },
+              "color": "rgb(243, 238, 229)",
+              "fontSize": "12px",
+              "shadow": "rgb(11, 16, 16) 0px 1px 5px"
+            },
+            {
+              "text": "Skip animation",
+              "rect": {
+                "x": 274.28125,
+                "y": 4,
+                "w": 88.71875,
+                "h": 44,
+                "right": 363,
+                "bottom": 48
+              },
+              "color": "rgb(243, 238, 229)",
+              "fontSize": "12px",
+              "shadow": "rgb(11, 16, 16) 0px 1px 5px"
+            }
+          ]
+        },
+        "static": {
+          "cinematic": "true",
+          "image": null,
+          "portrait": null,
+          "poster": {
+            "x": 0,
+            "y": 3077.03125,
+            "w": 393,
+            "h": 181.78125,
+            "right": 393,
+            "bottom": 3258.8125
+          },
+          "nose": null,
+          "chin": null,
+          "text": "Understand what your body’s data means—and follow how it changes.\n\nStart for free\n\n5 free report uploads per account"
+        }
+      },
+      "input": {
+        "type": "touchmove",
+        "t": 9330.40000000596,
+        "arc": {
+          "arcBeat": "approach",
+          "arcMode": "trigger",
+          "runnerScene": "centered",
+          "runnerSourceProfile": "original-continuity",
+          "originalRunnerPacked": "true",
+          "originalNativeComposite": "true",
+          "nativeADirection": "forward",
+          "runnerRefinement": "review-b02",
+          "arcLightStillReady": "false",
+          "arcApproachReady": "true",
+          "arcLightReady": "false",
+          "arcCut": "live",
+          "arcStatLayout": "columns",
+          "nativeAHeld": "false",
+          "cameraFrame": "3",
+          "cameraTravel": "0.010909",
+          "originalSourceBottom": "856.02073",
+          "originalSourceLeft": "-457.41987",
+          "arcDirection": "forward",
+          "returnFromPortrait": "false",
+          "paintedCut": "true",
+          "arcLightHold": "false",
+          "arcProgress": "0.247",
+          "arcInput": "0.014",
+          "arcMediaPosition": "0.05/0.00",
+          "ownerPrimaryEntryPixelReady": "true",
+          "ownerPreludeLogVelocity": "0.370910",
+          "ownerPreludeSeconds": "0.9667",
+          "ownerHeroProjection": "{\"scale\":0.7510290899336554,\"left\":-136.60443324115914,\"top\":82.7865299190935}",
+          "ownerHeroPrelude": "grown",
+          "ownerHeroPreludeMix": "1.000000",
+          "ownerHeroPreludeGate": "195",
+          "ownerHeroCaptureState": "{\"width\":864,\"height\":1080,\"ready\":4,\"seeking\":false,\"paused\":false,\"time\":3.2503}",
+          "ownerHeroRasterReads": "1",
+          "ownerHeroRasterCapturedFrame": "196",
+          "ownerHeroRasterHintFrame": "196",
+          "ownerHeroRasterVerifiedFrame": "",
+          "ownerHeroRasterSubjectPixels": "1403",
+          "ownerHeroCaptureFrame": "196",
+          "ownerHeroCaptureProof": "actual-native-video-raster",
+          "ownerHeroCaptureFailure": "",
+          "ownerHeroCaptureWaiting": "false",
+          "ownerLiveHandoff": "true",
+          "arcHandoff": "3.267",
+          "arcIntent": "1",
+          "ownerLivePresentedMedia": "3.333333",
+          "ownerLiveElapsed": "0.066666",
+          "approachSource": "video",
+          "originalBridgeClockBlocked": "false"
+        }
+      },
+      "pass": true
+    },
+    {
+      "cfg": {
+        "w": 393,
+        "h": 844,
+        "l": "en",
+        "startFrame": 30
+      },
+      "checks": [
+        {
+          "name": "Reverse gesture entered during live overlap",
+          "pass": true,
+          "data": {
+            "type": "touchmove",
+            "t": 9435.300000011921,
+            "arc": {
+              "arcBeat": "approach",
+              "arcMode": "trigger",
+              "runnerScene": "centered",
+              "runnerSourceProfile": "original-continuity",
+              "originalRunnerPacked": "true",
+              "originalNativeComposite": "true",
+              "nativeADirection": "forward",
+              "runnerRefinement": "review-b02",
+              "arcLightStillReady": "false",
+              "arcApproachReady": "true",
+              "arcLightReady": "false",
+              "arcCut": "live",
+              "arcStatLayout": "columns",
+              "nativeAHeld": "false",
+              "cameraFrame": "5",
+              "cameraTravel": "0.018182",
+              "originalSourceBottom": "856.03455",
+              "originalSourceLeft": "-455.35134",
+              "arcDirection": "forward",
+              "returnFromPortrait": "false",
+              "paintedCut": "true",
+              "arcLightHold": "false",
+              "arcProgress": "0.249",
+              "arcInput": "0.014",
+              "arcMediaPosition": "0.08/0.00",
+              "ownerPrimaryEntryPixelReady": "true",
+              "ownerPreludeLogVelocity": "0.363262",
+              "ownerPreludeSeconds": "0.9833",
+              "ownerHeroProjection": "{\"scale\":0.765216747992135,\"left\":-139.91205326663368,\"top\":75.28207484454896}",
+              "ownerHeroPrelude": "grown",
+              "ownerHeroPreludeMix": "1.000000",
+              "ownerHeroPreludeGate": "195",
+              "ownerHeroCaptureState": "{\"width\":864,\"height\":1080,\"ready\":4,\"seeking\":false,\"paused\":false,\"time\":3.2281}",
+              "ownerHeroRasterReads": "1",
+              "ownerHeroRasterCapturedFrame": "195",
+              "ownerHeroRasterHintFrame": "195",
+              "ownerHeroRasterVerifiedFrame": "",
+              "ownerHeroRasterSubjectPixels": "1389",
+              "ownerHeroCaptureFrame": "195",
+              "ownerHeroCaptureProof": "actual-native-video-raster",
+              "ownerHeroCaptureFailure": "",
+              "ownerHeroCaptureWaiting": "false",
+              "ownerLiveHandoff": "true",
+              "arcHandoff": "3.250",
+              "arcIntent": "1",
+              "ownerLivePresentedMedia": "3.366667",
+              "ownerLiveElapsed": "0.116667",
+              "approachSource": "video",
+              "originalBridgeClockBlocked": "false"
+            }
+          }
+        },
+        {
+          "name": "Early reverse clears live overlap",
+          "pass": true,
+          "data": {
+            "arcBeat": "hero",
+            "arcMode": "trigger",
+            "runnerScene": "centered",
+            "runnerSourceProfile": "original-continuity",
+            "originalRunnerPacked": "true",
+            "originalNativeComposite": "true",
+            "nativeADirection": "reverse",
+            "runnerRefinement": "review-b02",
+            "arcLightStillReady": "false",
+            "arcApproachReady": "true",
+            "arcLightReady": "false",
+            "arcCut": "original",
+            "arcStatLayout": "columns",
+            "nativeAHeld": "false",
+            "cameraFrame": "0",
+            "cameraTravel": "0.000000",
+            "originalSourceBottom": "856.00000",
+            "originalSourceLeft": "-460.52266",
+            "arcDirection": "forward",
+            "returnFromPortrait": "false",
+            "paintedCut": "false",
+            "arcLightHold": "false",
+            "arcProgress": "0.000",
+            "arcInput": "0.014",
+            "arcMediaPosition": "0.00/0.00",
+            "ownerPrimaryEntryPixelReady": "true",
+            "ownerPreludeLogVelocity": "0.363262",
+            "ownerPreludeSeconds": "0.9833",
+            "ownerHeroProjection": "{\"scale\":0.546166087962963,\"left\":-39.443749999999994,\"top\":127.0625}",
+            "ownerHeroPrelude": "idle",
+            "ownerHeroPreludeMix": "0",
+            "ownerHeroPreludeGate": "195",
+            "ownerHeroCaptureState": "{\"width\":864,\"height\":1080,\"ready\":4,\"seeking\":false,\"paused\":false,\"time\":3.2281}",
+            "ownerHeroRasterReads": "3",
+            "ownerHeroRasterCapturedFrame": "195",
+            "ownerHeroRasterHintFrame": "195",
+            "ownerHeroRasterVerifiedFrame": "195",
+            "ownerHeroRasterSubjectPixels": "1389",
+            "ownerHeroCaptureFrame": "195",
+            "ownerHeroCaptureProof": "actual-native-video-raster",
+            "ownerHeroCaptureFailure": "",
+            "ownerHeroCaptureWaiting": "false",
+            "ownerLiveHandoff": "false",
+            "arcIntent": "1",
+            "ownerLivePresentedMedia": "3.500000",
+            "ownerLiveElapsed": "0.250000",
+            "approachSource": "video",
+            "originalBridgeClockBlocked": "false",
+            "arcPixelVerifiedEndpoint": "reverse:0",
+            "nativeHeroReturnCover": "false",
+            "nativeHeroReturnStatus": "presented",
+            "nativeHeroReturnKind": "reverse",
+            "nativeHeroReturnPresentedFrame": "195",
+            "nativeHeroReturnAcquireFrame": "195",
+            "ownerHeroCanonicalSeeks": "2",
+            "ownerHeroCanonicalSeekCycles": "1",
+            "ownerHeroCanonicalAwaySettled": "true",
+            "nativeHeroReturnNativeReady": "true",
+            "nativeHeroReturnCoverCommitted": "true",
+            "nativeHeroReturnPoseLocked": "false",
+            "nativeHeroReturnPoseActualFrame": "195",
+            "nativeHeroReturnPoseProof": "native-raster-byte-identical-paused",
+            "nativeHeroReturnResumeRequested": "true",
+            "arcReturned": "true",
+            "ownerHeroCanonicalCandidateFrame": "195",
+            "ownerHeroCanonicalSeekSettled": "true",
+            "ownerHeroSeekEventCount": "2",
+            "ownerHeroSeekEventState": "{\"epoch\":5,\"lockEpoch\":5,\"currentEpoch\":5,\"sameLock\":true,\"sourceSame\":true,\"pausedBefore\":true,\"paused\":true,\"seeking\":false,\"currentTime\":3.254166,\"requestedFrame\":195,\"final\":true,\"reclaimedPause\":false}",
+            "ownerHeroSeekEventIgnoredReason": "",
+            "ownerHeroRasterReturnMatch": "true",
+            "ownerHeroRasterSettlementMatch": "true"
+          }
+        },
+        {
+          "name": "Film stacking and opacity restored",
+          "pass": true,
+          "data": {
+            "z": "auto",
+            "opacity": 1,
+            "visible": "visible",
+            "paused": false,
+            "time": 3.903
+          }
+        },
+        {
+          "name": "Hero is genuinely advancing again",
+          "pass": true,
+          "data": {
+            "time1": 3.903,
+            "time2": 4.0583
+          }
+        },
+        {
+          "name": "Replay after early reverse reaches real299",
+          "pass": true,
+          "data": {
+            "arcBeat": "question",
+            "arcMode": "trigger",
+            "runnerScene": "centered",
+            "runnerSourceProfile": "original-continuity",
+            "originalRunnerPacked": "true",
+            "originalNativeComposite": "true",
+            "nativeADirection": "forward",
+            "runnerRefinement": "review-b02",
+            "arcLightStillReady": "false",
+            "arcApproachReady": "true",
+            "arcLightReady": "false",
+            "arcCut": "live",
+            "arcStatLayout": "columns",
+            "nativeAHeld": "true",
+            "cameraFrame": "299",
+            "cameraTravel": "1.000000",
+            "originalSourceBottom": "857.90000",
+            "originalSourceLeft": "-176.10000",
+            "arcDirection": "forward",
+            "returnFromPortrait": "false",
+            "paintedCut": "true",
+            "arcLightHold": "false",
+            "arcProgress": "0.910",
+            "arcInput": "0.014",
+            "arcMediaPosition": "5.00/0.00",
+            "ownerPrimaryEntryPixelReady": "true",
+            "ownerPreludeLogVelocity": "0.363262",
+            "ownerPreludeSeconds": "0.9833",
+            "ownerHeroProjection": "{\"scale\":0.7325709480721803,\"left\":-128.95929924293114,\"top\":87.95972023347096}",
+            "ownerHeroPrelude": "grown",
+            "ownerHeroPreludeMix": "1.000000",
+            "ownerHeroPreludeGate": "195",
+            "ownerHeroCaptureState": "{\"width\":864,\"height\":1080,\"ready\":4,\"seeking\":false,\"paused\":false,\"time\":3.2435}",
+            "ownerHeroRasterReads": "4",
+            "ownerHeroRasterCapturedFrame": "195",
+            "ownerHeroRasterHintFrame": "195",
+            "ownerHeroRasterVerifiedFrame": "",
+            "ownerHeroRasterSubjectPixels": "1389",
+            "ownerHeroCaptureFrame": "195",
+            "ownerHeroCaptureProof": "actual-native-video-raster",
+            "ownerHeroCaptureFailure": "",
+            "ownerHeroCaptureWaiting": "false",
+            "ownerLiveHandoff": "false",
+            "arcIntent": "1",
+            "ownerLivePresentedMedia": "3.466667",
+            "ownerLiveElapsed": "0.216667",
+            "approachSource": "video",
+            "originalBridgeClockBlocked": "false",
+            "arcPixelVerifiedEndpoint": "forward:299",
+            "nativeHeroReturnCover": "false",
+            "nativeHeroReturnStatus": "presented",
+            "nativeHeroReturnKind": "reverse",
+            "nativeHeroReturnPresentedFrame": "195",
+            "nativeHeroReturnAcquireFrame": "195",
+            "ownerHeroCanonicalSeeks": "2",
+            "ownerHeroCanonicalSeekCycles": "1",
+            "ownerHeroCanonicalAwaySettled": "true",
+            "nativeHeroReturnNativeReady": "true",
+            "nativeHeroReturnCoverCommitted": "true",
+            "nativeHeroReturnPoseLocked": "false",
+            "nativeHeroReturnPoseActualFrame": "195",
+            "nativeHeroReturnPoseProof": "native-raster-byte-identical-paused",
+            "nativeHeroReturnResumeRequested": "true",
+            "ownerHeroCanonicalCandidateFrame": "195",
+            "ownerHeroCanonicalSeekSettled": "true",
+            "ownerHeroSeekEventCount": "2",
+            "ownerHeroSeekEventState": "{\"epoch\":5,\"lockEpoch\":5,\"currentEpoch\":5,\"sameLock\":true,\"sourceSame\":true,\"pausedBefore\":true,\"paused\":true,\"seeking\":false,\"currentTime\":3.254166,\"requestedFrame\":195,\"final\":true,\"reclaimedPause\":false}",
+            "ownerHeroSeekEventIgnoredReason": "",
+            "ownerHeroRasterReturnMatch": "true",
+            "ownerHeroRasterSettlementMatch": "true",
+            "arcHandoff": "3.250",
+            "heldApproach": "true",
+            "endpointSurface": "video"
+          }
+        }
+      ],
+      "errors": [],
+      "beforeReverse": {
+        "t": 9337.300000011921,
+        "ts": 1796736645811.4001,
+        "url": "https://eva-content-review.jdlagop.chatgpt.site/en/review/runner-original-continuity",
+        "y": 12,
+        "phase": "approach",
+        "arc": {
+          "arcBeat": "approach",
+          "arcMode": "trigger",
+          "runnerScene": "centered",
+          "runnerSourceProfile": "original-continuity",
+          "originalRunnerPacked": "true",
+          "originalNativeComposite": "true",
+          "nativeADirection": "forward",
+          "runnerRefinement": "review-b02",
+          "arcLightStillReady": "false",
+          "arcApproachReady": "true",
+          "arcLightReady": "false",
+          "arcCut": "live",
+          "arcStatLayout": "columns",
+          "nativeAHeld": "false",
+          "cameraFrame": "0",
+          "cameraTravel": "0.000000",
+          "originalSourceBottom": "856.00000",
+          "originalSourceLeft": "-460.52266",
+          "arcDirection": "forward",
+          "returnFromPortrait": "false",
+          "paintedCut": "true",
+          "arcLightHold": "false",
+          "arcProgress": "0.240",
+          "arcInput": "0.014",
+          "arcMediaPosition": "0.00/0.00",
+          "ownerPrimaryEntryPixelReady": "true",
+          "ownerPreludeLogVelocity": "0.363262",
+          "ownerPreludeSeconds": "0.9833",
+          "ownerHeroProjection": "{\"scale\":0.7325709480721803,\"left\":-128.95929924293114,\"top\":87.95972023347096}",
+          "ownerHeroPrelude": "grown",
+          "ownerHeroPreludeMix": "1.000000",
+          "ownerHeroPreludeGate": "195",
+          "ownerHeroCaptureState": "{\"width\":864,\"height\":1080,\"ready\":4,\"seeking\":false,\"paused\":false,\"time\":3.2281}",
+          "ownerHeroRasterReads": "1",
+          "ownerHeroRasterCapturedFrame": "195",
+          "ownerHeroRasterHintFrame": "195",
+          "ownerHeroRasterVerifiedFrame": "",
+          "ownerHeroRasterSubjectPixels": "1389",
+          "ownerHeroCaptureFrame": "195",
+          "ownerHeroCaptureProof": "actual-native-video-raster",
+          "ownerHeroCaptureFailure": "",
+          "ownerHeroCaptureWaiting": "false",
+          "ownerLiveHandoff": "true",
+          "arcHandoff": "3.250",
+          "arcIntent": "1"
+        },
+        "camera": "matrix(0.882938, 0, 0, 0.882938, -460.523, 110.8)",
+        "cameraMatrix": {
+          "a": 0.882938,
+          "b": 0,
+          "c": 0,
+          "d": 0.882938,
+          "e": -460.523,
+          "f": 110.8
+        },
+        "cameraScale": 0.882938,
+        "filterBlurCSS": 0,
+        "filterBlurViewport": 0,
+        "ink": 0,
+        "inkBackground": "linear-gradient(rgba(0, 0, 0, 0) 632.58px, rgb(12, 16, 17) 679px)",
+        "questionLines": [
+          {
+            "text": "What does “healthy”",
+            "opacity": 0,
+            "rect": {
+              "x": 23.578125,
+              "y": 694.09375,
+              "w": 345.84375,
+              "h": 87.75,
+              "right": 369.421875,
+              "bottom": 781.84375
+            }
+          },
+          {
+            "text": "really mean?",
+            "opacity": 0,
+            "rect": {
+              "x": 23.578125,
+              "y": 781.84375,
+              "w": 345.84375,
+              "h": 53.15625,
+              "right": 369.421875,
+              "bottom": 835
+            }
+          }
+        ],
+        "evidenceOpacity": 0,
+        "qRect": {
+          "x": 23.578125,
+          "y": 689.09375,
+          "w": 345.84375,
+          "h": 140.90625,
+          "right": 369.421875,
+          "bottom": 830
+        },
+        "eRect": {
+          "x": 23.578125,
+          "y": 74,
+          "w": 345.84375,
+          "h": 766,
+          "right": 369.421875,
+          "bottom": 840
+        },
+        "copyRect": {
+          "x": 23.578125,
+          "y": 0,
+          "w": 345.84375,
+          "h": 844,
+          "right": 369.421875,
+          "bottom": 844
+        },
+        "nativePaint": {
+          "forward": {
+            "hidden": false,
+            "display": "block",
+            "visibility": "visible",
+            "opacity": 1,
+            "effectiveOpacity": 1,
+            "ancestorsVisible": true,
+            "rect": {
+              "x": -460.522705078125,
+              "y": 21.112777709960938,
+              "w": 1391.028076171875,
+              "h": 883.2005004882812,
+              "right": 930.50537109375,
+              "bottom": 904.3132781982422
+            },
+            "visibleRect": {
+              "x": 0,
+              "y": 21.112777709960938,
+              "right": 393,
+              "bottom": 844,
+              "w": 393,
+              "h": 822.8872222900391
+            },
+            "clipPath": "inset(0px 4.76191% 0px 0px)",
+            "currentSrc": "blob:https://eva-content-review.jdlagop.chatgpt.site/3749bc0b-6e24-4cdb-84a2-2b25668e004e",
+            "position": "absolute",
+            "zIndex": "1",
+            "filter": "none",
+            "maskImage": "none",
+            "mixBlendMode": "normal",
+            "opaquePrecomposedTransport": true,
+            "ancestors": [
+              {
+                "tag": "VIDEO",
+                "class": "runner-arc-a-surface",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "clip",
+                "overflowY": "clip",
+                "rect": {
+                  "x": -460.522705078125,
+                  "y": 21.112777709960938,
+                  "w": 1391.028076171875,
+                  "h": 883.2005004882812,
+                  "right": 930.50537109375,
+                  "bottom": 904.3132781982422
+                }
+              },
+              {
+                "tag": "DIV",
+                "class": "runner-arc-approach",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "visible",
+                "overflowY": "visible",
+                "rect": {
+                  "x": -460.522705078125,
+                  "y": 110.80000305175781,
+                  "w": 1324.7938232421875,
+                  "h": 745.2000122070312,
+                  "right": 864.2711181640625,
+                  "bottom": 856.0000152587891
+                }
+              },
+              {
+                "tag": "DIV",
+                "class": "runner-arc-visual",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "visible",
+                "overflowY": "visible",
+                "rect": {
+                  "x": 0,
+                  "y": 0,
+                  "w": 393,
+                  "h": 844,
+                  "right": 393,
+                  "bottom": 844
+                }
+              },
+              {
+                "tag": "DIV",
+                "class": "runner-arc",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "hidden",
+                "overflowY": "hidden",
+                "rect": {
+                  "x": 0,
+                  "y": 0,
+                  "w": 393,
+                  "h": 844,
+                  "right": 393,
+                  "bottom": 844
+                }
+              },
+              {
+                "tag": "DIV",
+                "class": "stage",
+                "display": "grid",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "hidden",
+                "overflowY": "hidden",
+                "rect": {
+                  "x": 0,
+                  "y": 0,
+                  "w": 393,
+                  "h": 844,
+                  "right": 393,
+                  "bottom": 844
+                }
+              },
+              {
+                "tag": "SECTION",
+                "class": "scroll-journey opening-runner",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "visible",
+                "overflowY": "visible",
+                "rect": {
+                  "x": 0,
+                  "y": -12,
+                  "w": 393,
+                  "h": 3089.03125,
+                  "right": 393,
+                  "bottom": 3077.03125
+                }
+              },
+              {
+                "tag": "MAIN",
+                "class": "hero-entrance",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "visible",
+                "overflowY": "visible",
+                "rect": {
+                  "x": 0,
+                  "y": -12,
+                  "w": 393,
+                  "h": 21603.5,
+                  "right": 393,
+                  "bottom": 21591.5
+                }
+              },
+              {
+                "tag": "BODY",
+                "class": "",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "visible",
+                "overflowY": "visible",
+                "rect": {
+                  "x": 0,
+                  "y": -12,
+                  "w": 393,
+                  "h": 21603.5,
+                  "right": 393,
+                  "bottom": 21591.5
+                }
+              },
+              {
+                "tag": "HTML",
+                "class": "",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "visible",
+                "overflowY": "visible",
+                "rect": {
+                  "x": 0,
+                  "y": -12,
+                  "w": 393,
+                  "h": 21603.5,
+                  "right": 393,
+                  "bottom": 21591.5
+                }
+              }
+            ]
+          },
+          "reverse": {
+            "hidden": false,
+            "display": "block",
+            "visibility": "hidden",
+            "opacity": 1,
+            "effectiveOpacity": 1,
+            "ancestorsVisible": false,
+            "rect": {
+              "x": -460.522705078125,
+              "y": 21.112777709960938,
+              "w": 1391.028076171875,
+              "h": 883.2005004882812,
+              "right": 930.50537109375,
+              "bottom": 904.3132781982422
+            },
+            "visibleRect": {
+              "x": 0,
+              "y": 21.112777709960938,
+              "right": 393,
+              "bottom": 844,
+              "w": 393,
+              "h": 822.8872222900391
+            },
+            "clipPath": "inset(0px 4.76191% 0px 0px)",
+            "currentSrc": "blob:https://eva-content-review.jdlagop.chatgpt.site/001285e2-a47c-429d-a13c-48d28220de6a",
+            "position": "absolute",
+            "zIndex": "1",
+            "filter": "none",
+            "maskImage": "none",
+            "mixBlendMode": "normal",
+            "opaquePrecomposedTransport": true,
+            "ancestors": [
+              {
+                "tag": "VIDEO",
+                "class": "runner-arc-approach-return runner-arc-a-surface",
+                "display": "block",
+                "visibility": "hidden",
+                "opacity": 1,
+                "overflowX": "clip",
+                "overflowY": "clip",
+                "rect": {
+                  "x": -460.522705078125,
+                  "y": 21.112777709960938,
+                  "w": 1391.028076171875,
+                  "h": 883.2005004882812,
+                  "right": 930.50537109375,
+                  "bottom": 904.3132781982422
+                }
+              },
+              {
+                "tag": "DIV",
+                "class": "runner-arc-approach",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "visible",
+                "overflowY": "visible",
+                "rect": {
+                  "x": -460.522705078125,
+                  "y": 110.80000305175781,
+                  "w": 1324.7938232421875,
+                  "h": 745.2000122070312,
+                  "right": 864.2711181640625,
+                  "bottom": 856.0000152587891
+                }
+              },
+              {
+                "tag": "DIV",
+                "class": "runner-arc-visual",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "visible",
+                "overflowY": "visible",
+                "rect": {
+                  "x": 0,
+                  "y": 0,
+                  "w": 393,
+                  "h": 844,
+                  "right": 393,
+                  "bottom": 844
+                }
+              },
+              {
+                "tag": "DIV",
+                "class": "runner-arc",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "hidden",
+                "overflowY": "hidden",
+                "rect": {
+                  "x": 0,
+                  "y": 0,
+                  "w": 393,
+                  "h": 844,
+                  "right": 393,
+                  "bottom": 844
+                }
+              },
+              {
+                "tag": "DIV",
+                "class": "stage",
+                "display": "grid",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "hidden",
+                "overflowY": "hidden",
+                "rect": {
+                  "x": 0,
+                  "y": 0,
+                  "w": 393,
+                  "h": 844,
+                  "right": 393,
+                  "bottom": 844
+                }
+              },
+              {
+                "tag": "SECTION",
+                "class": "scroll-journey opening-runner",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "visible",
+                "overflowY": "visible",
+                "rect": {
+                  "x": 0,
+                  "y": -12,
+                  "w": 393,
+                  "h": 3089.03125,
+                  "right": 393,
+                  "bottom": 3077.03125
+                }
+              },
+              {
+                "tag": "MAIN",
+                "class": "hero-entrance",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "visible",
+                "overflowY": "visible",
+                "rect": {
+                  "x": 0,
+                  "y": -12,
+                  "w": 393,
+                  "h": 21603.5,
+                  "right": 393,
+                  "bottom": 21591.5
+                }
+              },
+              {
+                "tag": "BODY",
+                "class": "",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "visible",
+                "overflowY": "visible",
+                "rect": {
+                  "x": 0,
+                  "y": -12,
+                  "w": 393,
+                  "h": 21603.5,
+                  "right": 393,
+                  "bottom": 21591.5
+                }
+              },
+              {
+                "tag": "HTML",
+                "class": "",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "visible",
+                "overflowY": "visible",
+                "rect": {
+                  "x": 0,
+                  "y": -12,
+                  "w": 393,
+                  "h": 21603.5,
+                  "right": 393,
+                  "bottom": 21591.5
+                }
+              }
+            ]
+          },
+          "stacking": {
+            "sameParent": true,
+            "reverseLaterSibling": true
+          }
+        },
+        "nativePresentationOwner": "forward",
+        "nativePresentations": null,
+        "nativePresentation": null,
+        "nativeConversions": {
+          "totalCopies": 3,
+          "midMovieCopies": 0,
+          "midEvents": []
+        },
+        "videoRect": {
+          "x": -460.522705078125,
+          "y": 21.112777709960938,
+          "w": 1391.028076171875,
+          "h": 883.2005004882812,
+          "right": 930.50537109375,
+          "bottom": 904.3132781982422
+        },
+        "pictureRect": {
+          "x": -460.522705078125,
+          "y": 110.81200881231399,
+          "w": 1324.7886439732142,
+          "h": 745.1936122349331,
+          "right": 864.2659388950892,
+          "bottom": 856.005621047247
+        },
+        "face": {
+          "nose": [
+            77.67268153599332,
+            424.75931767054965
+          ],
+          "chin": [
+            8.673272995721732,
+            535.1583713349842
+          ]
+        },
+        "native": {
+          "source": "https://raw.githubusercontent.com/imthejuandi/EvaRebranded/744858acfbf66e3dad1cc7ef9c2b91a8fcc72b73/public/art/runner-scroll/owner-524b-restored-20261208/approach-complete-60-desktop.mp4",
+          "current": "blob:https://eva-content-review.jdlagop.chatgpt.site/3749bc0b-6e24-4cdb-84a2-2b25668e004e",
+          "time": 0,
+          "width": 2016,
+          "height": 1280,
+          "rate": 1,
+          "ready": 4,
+          "error": null,
+          "paused": true,
+          "visibility": "visible",
+          "opacity": 1,
+          "filter": "none",
+          "clipPath": "inset(0px 4.76191% 0px 0px)",
+          "packed": true,
+          "precomposed": true,
+          "picture": {
+            "x": 0,
+            "y": 130,
+            "width": 1920,
+            "height": 1080
+          },
+          "encodedWidth": 2016,
+          "encodedHeight": 1280
+        },
+        "reverse": {
+          "source": "https://raw.githubusercontent.com/imthejuandi/EvaRebranded/744858acfbf66e3dad1cc7ef9c2b91a8fcc72b73/public/art/runner-scroll/owner-524b-restored-20261208/approach-complete-reverse-60-desktop.mp4",
+          "time": 0,
+          "width": 2016,
+          "height": 1280,
+          "rate": 1,
+          "current": "blob:https://eva-content-review.jdlagop.chatgpt.site/001285e2-a47c-429d-a13c-48d28220de6a",
+          "paused": true,
+          "visibility": "hidden",
+          "opacity": 1,
+          "clipPath": "inset(0px 4.76191% 0px 0px)",
+          "packed": true,
+          "precomposed": true,
+          "picture": {
+            "x": 0,
+            "y": 130,
+            "width": 1920,
+            "height": 1080
+          },
+          "encodedWidth": 2016,
+          "encodedHeight": 1280
+        },
+        "B": {
+          "src": null,
+          "hidden": true,
+          "opacity": 0
+        },
+        "edgeHidden": true,
+        "bridge": {
+          "originalRunnerBridge": "true",
+          "originalBridgeAlpha": "0",
+          "originalBridgeClock": "primary-a",
+          "originalBridgeSource": "native-precomposed",
+          "originalBridgeOwnership": "none",
+          "originalBridgePackedWidth": "2016",
+          "originalBridgePackedHeight": "1280",
+          "originalBridgePackedStampLeft": "1984",
+          "originalBridgePackedGuardWidth": "64",
+          "originalBridgePackedSnapshotBytes": "0",
+          "originalBridgePackedProbeBytes": "72",
+          "originalBridgeDecodedBytes": "0",
+          "originalBridgeDecodedSheets": "",
+          "originalBridgeStripCopies": "0",
+          "originalBridgeSampleReads": "0",
+          "originalBridgeProjectionDraws": "0",
+          "originalBridgeSnapshotKind": "native-precomposed",
+          "originalBridgeSnapshotSerial": "",
+          "originalBridgePaintedSnapshotSerial": "",
+          "originalBridgeStampValid": "not-sampled",
+          "originalBridgeSourceProvenance": "unavailable",
+          "originalBridgeAdmissionReads": "2",
+          "originalBridgeAdmissionReady": "true",
+          "originalBridgeAdmissionFrame": "0",
+          "originalBridgeAdmissionDirection": "forward"
+        },
+        "bridgeAlpha": 0,
+        "bridgeHidden": true,
+        "focusHidden": true,
+        "focus": {},
+        "noOldFist": true,
+        "topazCount": 0,
+        "originalCount": 1,
+        "openingBottom": 3077.03125,
+        "overflow": false,
+        "viewport": [
+          393,
+          844
+        ],
+        "devicePixelRatio": 1,
+        "focusId": "",
+        "hero": {
+          "time": 3.2649,
+          "paused": false,
+          "rate": 1,
+          "signal": "3.250"
+        },
+        "returnCover": {
+          "hidden": false,
+          "width": 300,
+          "height": 150,
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 393,
+            "h": 844,
+            "right": 393,
+            "bottom": 844
+          },
+          "opacity": 0,
+          "display": "block",
+          "visibility": "visible",
+          "zIndex": "10"
+        },
+        "photoField": {
+          "opacity": 1,
+          "background": "none"
+        },
+        "controls": {
+          "rect": {
+            "x": 182.21875,
+            "y": 4,
+            "w": 186.78125,
+            "h": 44,
+            "right": 369,
+            "bottom": 48
+          },
+          "original": "true",
+          "background": "rgba(11, 16, 16, 0.82)",
+          "color": "rgb(243, 238, 229)",
+          "shadow": "none",
+          "visibility": "visible",
+          "children": [
+            {
+              "text": "See the data",
+              "rect": {
+                "x": 188.21875,
+                "y": 4,
+                "w": 78.0625,
+                "h": 44,
+                "right": 266.28125,
+                "bottom": 48
+              },
+              "color": "rgb(243, 238, 229)",
+              "fontSize": "12px",
+              "shadow": "rgb(11, 16, 16) 0px 1px 5px"
+            },
+            {
+              "text": "Skip animation",
+              "rect": {
+                "x": 274.28125,
+                "y": 4,
+                "w": 88.71875,
+                "h": 44,
+                "right": 363,
+                "bottom": 48
+              },
+              "color": "rgb(243, 238, 229)",
+              "fontSize": "12px",
+              "shadow": "rgb(11, 16, 16) 0px 1px 5px"
+            }
+          ]
+        },
+        "static": {
+          "cinematic": "true",
+          "image": null,
+          "portrait": null,
+          "poster": {
+            "x": 0,
+            "y": 3077.03125,
+            "w": 393,
+            "h": 181.78125,
+            "right": 393,
+            "bottom": 3258.8125
+          },
+          "nose": null,
+          "chin": null,
+          "text": "Understand what your body’s data means—and follow how it changes.\n\nStart for free\n\n5 free report uploads per account"
+        }
+      },
+      "afterReverse": {
+        "t": 10557.5,
+        "ts": 1796736647031.6,
+        "url": "https://eva-content-review.jdlagop.chatgpt.site/en/review/runner-original-continuity",
+        "y": 12,
+        "phase": "hero",
+        "arc": {
+          "arcBeat": "hero",
+          "arcMode": "trigger",
+          "runnerScene": "centered",
+          "runnerSourceProfile": "original-continuity",
+          "originalRunnerPacked": "true",
+          "originalNativeComposite": "true",
+          "nativeADirection": "reverse",
+          "runnerRefinement": "review-b02",
+          "arcLightStillReady": "false",
+          "arcApproachReady": "true",
+          "arcLightReady": "false",
+          "arcCut": "original",
+          "arcStatLayout": "columns",
+          "nativeAHeld": "false",
+          "cameraFrame": "0",
+          "cameraTravel": "0.000000",
+          "originalSourceBottom": "856.00000",
+          "originalSourceLeft": "-460.52266",
+          "arcDirection": "forward",
+          "returnFromPortrait": "false",
+          "paintedCut": "false",
+          "arcLightHold": "false",
+          "arcProgress": "0.000",
+          "arcInput": "0.014",
+          "arcMediaPosition": "0.00/0.00",
+          "ownerPrimaryEntryPixelReady": "true",
+          "ownerPreludeLogVelocity": "0.363262",
+          "ownerPreludeSeconds": "0.9833",
+          "ownerHeroProjection": "{\"scale\":0.546166087962963,\"left\":-39.443749999999994,\"top\":127.0625}",
+          "ownerHeroPrelude": "idle",
+          "ownerHeroPreludeMix": "0",
+          "ownerHeroPreludeGate": "195",
+          "ownerHeroCaptureState": "{\"width\":864,\"height\":1080,\"ready\":4,\"seeking\":false,\"paused\":false,\"time\":3.2281}",
+          "ownerHeroRasterReads": "3",
+          "ownerHeroRasterCapturedFrame": "195",
+          "ownerHeroRasterHintFrame": "195",
+          "ownerHeroRasterVerifiedFrame": "195",
+          "ownerHeroRasterSubjectPixels": "1389",
+          "ownerHeroCaptureFrame": "195",
+          "ownerHeroCaptureProof": "actual-native-video-raster",
+          "ownerHeroCaptureFailure": "",
+          "ownerHeroCaptureWaiting": "false",
+          "ownerLiveHandoff": "false",
+          "arcIntent": "1",
+          "ownerLivePresentedMedia": "3.500000",
+          "ownerLiveElapsed": "0.250000",
+          "approachSource": "video",
+          "originalBridgeClockBlocked": "false",
+          "arcPixelVerifiedEndpoint": "reverse:0",
+          "nativeHeroReturnCover": "false",
+          "nativeHeroReturnStatus": "presented",
+          "nativeHeroReturnKind": "reverse",
+          "nativeHeroReturnPresentedFrame": "195",
+          "nativeHeroReturnAcquireFrame": "195",
+          "ownerHeroCanonicalSeeks": "2",
+          "ownerHeroCanonicalSeekCycles": "1",
+          "ownerHeroCanonicalAwaySettled": "true",
+          "nativeHeroReturnNativeReady": "true",
+          "nativeHeroReturnCoverCommitted": "true",
+          "nativeHeroReturnPoseLocked": "false",
+          "nativeHeroReturnPoseActualFrame": "195",
+          "nativeHeroReturnPoseProof": "native-raster-byte-identical-paused",
+          "nativeHeroReturnResumeRequested": "true",
+          "arcReturned": "true",
+          "ownerHeroCanonicalCandidateFrame": "195",
+          "ownerHeroCanonicalSeekSettled": "true",
+          "ownerHeroSeekEventCount": "2",
+          "ownerHeroSeekEventState": "{\"epoch\":5,\"lockEpoch\":5,\"currentEpoch\":5,\"sameLock\":true,\"sourceSame\":true,\"pausedBefore\":true,\"paused\":true,\"seeking\":false,\"currentTime\":3.254166,\"requestedFrame\":195,\"final\":true,\"reclaimedPause\":false}",
+          "ownerHeroSeekEventIgnoredReason": "",
+          "ownerHeroRasterReturnMatch": "true",
+          "ownerHeroRasterSettlementMatch": "true"
+        },
+        "camera": "matrix(0.882938, 0, 0, 0.882938, -460.523, 110.8)",
+        "cameraMatrix": {
+          "a": 0.882938,
+          "b": 0,
+          "c": 0,
+          "d": 0.882938,
+          "e": -460.523,
+          "f": 110.8
+        },
+        "cameraScale": 0.882938,
+        "filterBlurCSS": 0,
+        "filterBlurViewport": 0,
+        "ink": 0,
+        "inkBackground": "linear-gradient(rgba(0, 0, 0, 0) 632.58px, rgb(12, 16, 17) 679px)",
+        "questionLines": [
+          {
+            "text": "What does “healthy”",
+            "opacity": 0,
+            "rect": {
+              "x": 23.578125,
+              "y": 694.09375,
+              "w": 345.84375,
+              "h": 87.75,
+              "right": 369.421875,
+              "bottom": 781.84375
+            }
+          },
+          {
+            "text": "really mean?",
+            "opacity": 0,
+            "rect": {
+              "x": 23.578125,
+              "y": 781.84375,
+              "w": 345.84375,
+              "h": 53.15625,
+              "right": 369.421875,
+              "bottom": 835
+            }
+          }
+        ],
+        "evidenceOpacity": 0,
+        "qRect": {
+          "x": 23.578125,
+          "y": 689.09375,
+          "w": 345.84375,
+          "h": 140.90625,
+          "right": 369.421875,
+          "bottom": 830
+        },
+        "eRect": {
+          "x": 23.578125,
+          "y": 74,
+          "w": 345.84375,
+          "h": 766,
+          "right": 369.421875,
+          "bottom": 840
+        },
+        "copyRect": {
+          "x": 23.578125,
+          "y": 0,
+          "w": 345.84375,
+          "h": 844,
+          "right": 369.421875,
+          "bottom": 844
+        },
+        "nativePaint": {
+          "forward": {
+            "hidden": false,
+            "display": "block",
+            "visibility": "visible",
+            "opacity": 1,
+            "effectiveOpacity": 0.001,
+            "ancestorsVisible": true,
+            "rect": {
+              "x": -460.522705078125,
+              "y": 21.112777709960938,
+              "w": 1391.028076171875,
+              "h": 883.2005004882812,
+              "right": 930.50537109375,
+              "bottom": 904.3132781982422
+            },
+            "visibleRect": {
+              "x": 0,
+              "y": 21.112777709960938,
+              "right": 393,
+              "bottom": 844,
+              "w": 393,
+              "h": 822.8872222900391
+            },
+            "clipPath": "inset(0px 4.76191% 0px 0px)",
+            "currentSrc": "blob:https://eva-content-review.jdlagop.chatgpt.site/3749bc0b-6e24-4cdb-84a2-2b25668e004e",
+            "position": "absolute",
+            "zIndex": "1",
+            "filter": "none",
+            "maskImage": "none",
+            "mixBlendMode": "normal",
+            "opaquePrecomposedTransport": true,
+            "ancestors": [
+              {
+                "tag": "VIDEO",
+                "class": "runner-arc-a-surface",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "clip",
+                "overflowY": "clip",
+                "rect": {
+                  "x": -460.522705078125,
+                  "y": 21.112777709960938,
+                  "w": 1391.028076171875,
+                  "h": 883.2005004882812,
+                  "right": 930.50537109375,
+                  "bottom": 904.3132781982422
+                }
+              },
+              {
+                "tag": "DIV",
+                "class": "runner-arc-approach",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "visible",
+                "overflowY": "visible",
+                "rect": {
+                  "x": -460.522705078125,
+                  "y": 110.80000305175781,
+                  "w": 1324.7938232421875,
+                  "h": 745.2000122070312,
+                  "right": 864.2711181640625,
+                  "bottom": 856.0000152587891
+                }
+              },
+              {
+                "tag": "DIV",
+                "class": "runner-arc-visual",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "visible",
+                "overflowY": "visible",
+                "rect": {
+                  "x": 0,
+                  "y": 0,
+                  "w": 393,
+                  "h": 844,
+                  "right": 393,
+                  "bottom": 844
+                }
+              },
+              {
+                "tag": "DIV",
+                "class": "runner-arc",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 0.001,
+                "overflowX": "hidden",
+                "overflowY": "hidden",
+                "rect": {
+                  "x": 0,
+                  "y": 0,
+                  "w": 393,
+                  "h": 844,
+                  "right": 393,
+                  "bottom": 844
+                }
+              },
+              {
+                "tag": "DIV",
+                "class": "stage",
+                "display": "grid",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "hidden",
+                "overflowY": "hidden",
+                "rect": {
+                  "x": 0,
+                  "y": 0,
+                  "w": 393,
+                  "h": 844,
+                  "right": 393,
+                  "bottom": 844
+                }
+              },
+              {
+                "tag": "SECTION",
+                "class": "scroll-journey opening-runner",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "visible",
+                "overflowY": "visible",
+                "rect": {
+                  "x": 0,
+                  "y": -12,
+                  "w": 393,
+                  "h": 3089.03125,
+                  "right": 393,
+                  "bottom": 3077.03125
+                }
+              },
+              {
+                "tag": "MAIN",
+                "class": "hero-entrance",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "visible",
+                "overflowY": "visible",
+                "rect": {
+                  "x": 0,
+                  "y": -12,
+                  "w": 393,
+                  "h": 21603.5,
+                  "right": 393,
+                  "bottom": 21591.5
+                }
+              },
+              {
+                "tag": "BODY",
+                "class": "",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "visible",
+                "overflowY": "visible",
+                "rect": {
+                  "x": 0,
+                  "y": -12,
+                  "w": 393,
+                  "h": 21603.5,
+                  "right": 393,
+                  "bottom": 21591.5
+                }
+              },
+              {
+                "tag": "HTML",
+                "class": "",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "visible",
+                "overflowY": "visible",
+                "rect": {
+                  "x": 0,
+                  "y": -12,
+                  "w": 393,
+                  "h": 21603.5,
+                  "right": 393,
+                  "bottom": 21591.5
+                }
+              }
+            ]
+          },
+          "reverse": {
+            "hidden": false,
+            "display": "block",
+            "visibility": "visible",
+            "opacity": 1,
+            "effectiveOpacity": 0.001,
+            "ancestorsVisible": true,
+            "rect": {
+              "x": -460.522705078125,
+              "y": 21.112777709960938,
+              "w": 1391.028076171875,
+              "h": 883.2005004882812,
+              "right": 930.50537109375,
+              "bottom": 904.3132781982422
+            },
+            "visibleRect": {
+              "x": 0,
+              "y": 21.112777709960938,
+              "right": 393,
+              "bottom": 844,
+              "w": 393,
+              "h": 822.8872222900391
+            },
+            "clipPath": "inset(0px 4.76191% 0px 0px)",
+            "currentSrc": "blob:https://eva-content-review.jdlagop.chatgpt.site/001285e2-a47c-429d-a13c-48d28220de6a",
+            "position": "absolute",
+            "zIndex": "1",
+            "filter": "none",
+            "maskImage": "none",
+            "mixBlendMode": "normal",
+            "opaquePrecomposedTransport": true,
+            "ancestors": [
+              {
+                "tag": "VIDEO",
+                "class": "runner-arc-approach-return runner-arc-a-surface",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "clip",
+                "overflowY": "clip",
+                "rect": {
+                  "x": -460.522705078125,
+                  "y": 21.112777709960938,
+                  "w": 1391.028076171875,
+                  "h": 883.2005004882812,
+                  "right": 930.50537109375,
+                  "bottom": 904.3132781982422
+                }
+              },
+              {
+                "tag": "DIV",
+                "class": "runner-arc-approach",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "visible",
+                "overflowY": "visible",
+                "rect": {
+                  "x": -460.522705078125,
+                  "y": 110.80000305175781,
+                  "w": 1324.7938232421875,
+                  "h": 745.2000122070312,
+                  "right": 864.2711181640625,
+                  "bottom": 856.0000152587891
+                }
+              },
+              {
+                "tag": "DIV",
+                "class": "runner-arc-visual",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "visible",
+                "overflowY": "visible",
+                "rect": {
+                  "x": 0,
+                  "y": 0,
+                  "w": 393,
+                  "h": 844,
+                  "right": 393,
+                  "bottom": 844
+                }
+              },
+              {
+                "tag": "DIV",
+                "class": "runner-arc",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 0.001,
+                "overflowX": "hidden",
+                "overflowY": "hidden",
+                "rect": {
+                  "x": 0,
+                  "y": 0,
+                  "w": 393,
+                  "h": 844,
+                  "right": 393,
+                  "bottom": 844
+                }
+              },
+              {
+                "tag": "DIV",
+                "class": "stage",
+                "display": "grid",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "hidden",
+                "overflowY": "hidden",
+                "rect": {
+                  "x": 0,
+                  "y": 0,
+                  "w": 393,
+                  "h": 844,
+                  "right": 393,
+                  "bottom": 844
+                }
+              },
+              {
+                "tag": "SECTION",
+                "class": "scroll-journey opening-runner",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "visible",
+                "overflowY": "visible",
+                "rect": {
+                  "x": 0,
+                  "y": -12,
+                  "w": 393,
+                  "h": 3089.03125,
+                  "right": 393,
+                  "bottom": 3077.03125
+                }
+              },
+              {
+                "tag": "MAIN",
+                "class": "hero-entrance",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "visible",
+                "overflowY": "visible",
+                "rect": {
+                  "x": 0,
+                  "y": -12,
+                  "w": 393,
+                  "h": 21603.5,
+                  "right": 393,
+                  "bottom": 21591.5
+                }
+              },
+              {
+                "tag": "BODY",
+                "class": "",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "visible",
+                "overflowY": "visible",
+                "rect": {
+                  "x": 0,
+                  "y": -12,
+                  "w": 393,
+                  "h": 21603.5,
+                  "right": 393,
+                  "bottom": 21591.5
+                }
+              },
+              {
+                "tag": "HTML",
+                "class": "",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "visible",
+                "overflowY": "visible",
+                "rect": {
+                  "x": 0,
+                  "y": -12,
+                  "w": 393,
+                  "h": 21603.5,
+                  "right": 393,
+                  "bottom": 21591.5
+                }
+              }
+            ]
+          },
+          "stacking": {
+            "sameParent": true,
+            "reverseLaterSibling": true
+          }
+        },
+        "nativePresentationOwner": "unknown",
+        "nativePresentations": null,
+        "nativePresentation": null,
+        "nativeConversions": {
+          "totalCopies": 5,
+          "midMovieCopies": 0,
+          "midEvents": []
+        },
+        "videoRect": {
+          "x": -460.522705078125,
+          "y": 21.112777709960938,
+          "w": 1391.028076171875,
+          "h": 883.2005004882812,
+          "right": 930.50537109375,
+          "bottom": 904.3132781982422
+        },
+        "pictureRect": {
+          "x": -460.522705078125,
+          "y": 110.81200881231399,
+          "w": 1324.7886439732142,
+          "h": 745.1936122349331,
+          "right": 864.2659388950892,
+          "bottom": 856.005621047247
+        },
+        "face": {
+          "nose": [
+            77.67268153599332,
+            424.75931767054965
+          ],
+          "chin": [
+            8.673272995721732,
+            535.1583713349842
+          ]
+        },
+        "native": {
+          "source": "https://raw.githubusercontent.com/imthejuandi/EvaRebranded/744858acfbf66e3dad1cc7ef9c2b91a8fcc72b73/public/art/runner-scroll/owner-524b-restored-20261208/approach-complete-60-desktop.mp4",
+          "current": "blob:https://eva-content-review.jdlagop.chatgpt.site/3749bc0b-6e24-4cdb-84a2-2b25668e004e",
+          "time": 0,
+          "width": 2016,
+          "height": 1280,
+          "rate": 1,
+          "ready": 4,
+          "error": null,
+          "paused": true,
+          "visibility": "visible",
+          "opacity": 1,
+          "filter": "none",
+          "clipPath": "inset(0px 4.76191% 0px 0px)",
+          "packed": true,
+          "precomposed": true,
+          "picture": {
+            "x": 0,
+            "y": 130,
+            "width": 1920,
+            "height": 1080
+          },
+          "encodedWidth": 2016,
+          "encodedHeight": 1280
+        },
+        "reverse": {
+          "source": "https://raw.githubusercontent.com/imthejuandi/EvaRebranded/744858acfbf66e3dad1cc7ef9c2b91a8fcc72b73/public/art/runner-scroll/owner-524b-restored-20261208/approach-complete-reverse-60-desktop.mp4",
+          "time": 4.993,
+          "width": 2016,
+          "height": 1280,
+          "rate": 1,
+          "current": "blob:https://eva-content-review.jdlagop.chatgpt.site/001285e2-a47c-429d-a13c-48d28220de6a",
+          "paused": true,
+          "visibility": "visible",
+          "opacity": 1,
+          "clipPath": "inset(0px 4.76191% 0px 0px)",
+          "packed": true,
+          "precomposed": true,
+          "picture": {
+            "x": 0,
+            "y": 130,
+            "width": 1920,
+            "height": 1080
+          },
+          "encodedWidth": 2016,
+          "encodedHeight": 1280
+        },
+        "B": {
+          "src": null,
+          "hidden": true,
+          "opacity": 0
+        },
+        "edgeHidden": true,
+        "bridge": {
+          "originalRunnerBridge": "true",
+          "originalBridgeAlpha": "0",
+          "originalBridgeClock": "primary-a",
+          "originalBridgeSource": "native-precomposed",
+          "originalBridgeOwnership": "none",
+          "originalBridgePackedWidth": "2016",
+          "originalBridgePackedHeight": "1280",
+          "originalBridgePackedStampLeft": "1984",
+          "originalBridgePackedGuardWidth": "64",
+          "originalBridgePackedSnapshotBytes": "0",
+          "originalBridgePackedProbeBytes": "72",
+          "originalBridgeDecodedBytes": "0",
+          "originalBridgeDecodedSheets": "",
+          "originalBridgeStripCopies": "0",
+          "originalBridgeSampleReads": "0",
+          "originalBridgeProjectionDraws": "0",
+          "originalBridgeSnapshotKind": "native-precomposed",
+          "originalBridgeSnapshotSerial": "",
+          "originalBridgePaintedSnapshotSerial": "",
+          "originalBridgeStampValid": "not-sampled",
+          "originalBridgeSourceProvenance": "native-presentation",
+          "originalBridgeAdmissionReads": "3",
+          "originalBridgeAdmissionReady": "true",
+          "originalBridgeAdmissionFrame": "6",
+          "originalBridgeAdmissionDirection": "reverse",
+          "originalBridgeSourceFrame": "0",
+          "originalBridgePresentationSerial": "3",
+          "originalBridgePrimaryDirection": "reverse",
+          "originalBridgePrimaryNativeFrame": "299",
+          "originalBridgeSourceEpoch": "5",
+          "originalBridgeError": "",
+          "originalBridgeStatus": "ready",
+          "originalBridgeCameraFrame": "0",
+          "originalBridgeLogicalFrame": "0",
+          "originalBridgeExpectedFrame": "0",
+          "originalBridgePresentedFrame": "0",
+          "originalBridgePhaseError": "0",
+          "originalBridgeDirection": "reverse",
+          "originalBridgePlaybackRate": "1",
+          "originalBridgeEndpointProbeSerial": "1",
+          "originalBridgeEndpointProbeDirection": "reverse",
+          "originalBridgeEndpointProbeFrame": "0",
+          "originalBridgeEndpointProbeValid": "true",
+          "originalBridgeEndpointProbeError": ""
+        },
+        "bridgeAlpha": 0,
+        "bridgeHidden": true,
+        "focusHidden": true,
+        "focus": {},
+        "noOldFist": true,
+        "topazCount": 0,
+        "originalCount": 1,
+        "openingBottom": 3077.03125,
+        "overflow": false,
+        "viewport": [
+          393,
+          844
+        ],
+        "devicePixelRatio": 1,
+        "focusId": "",
+        "hero": {
+          "time": 3.8786,
+          "paused": false,
+          "rate": 1,
+          "signal": "3.883"
+        },
+        "returnCover": {
+          "source": "actual-hero-frame-195-pixel-verified",
+          "projection": "-128.95929924293114,87.95972023347096,0.7325709480721803",
+          "backingBytes": "1326768",
+          "prepared": "true",
+          "hidden": false,
+          "width": 393,
+          "height": 844,
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 393,
+            "h": 844,
+            "right": 393,
+            "bottom": 844
+          },
+          "opacity": 0,
+          "display": "block",
+          "visibility": "visible",
+          "zIndex": "10"
+        },
+        "photoField": {
+          "opacity": 1,
+          "background": "none"
+        },
+        "controls": {
+          "rect": {
+            "x": 182.21875,
+            "y": 4,
+            "w": 186.78125,
+            "h": 44,
+            "right": 369,
+            "bottom": 48
+          },
+          "original": "true",
+          "background": "rgba(11, 16, 16, 0.82)",
+          "color": "rgb(243, 238, 229)",
+          "shadow": "none",
+          "visibility": "hidden",
+          "children": [
+            {
+              "text": "See the data",
+              "rect": {
+                "x": 188.21875,
+                "y": 4,
+                "w": 78.0625,
+                "h": 44,
+                "right": 266.28125,
+                "bottom": 48
+              },
+              "color": "rgb(243, 238, 229)",
+              "fontSize": "12px",
+              "shadow": "rgb(11, 16, 16) 0px 1px 5px"
+            },
+            {
+              "text": "Skip animation",
+              "rect": {
+                "x": 274.28125,
+                "y": 4,
+                "w": 88.71875,
+                "h": 44,
+                "right": 363,
+                "bottom": 48
+              },
+              "color": "rgb(243, 238, 229)",
+              "fontSize": "12px",
+              "shadow": "rgb(11, 16, 16) 0px 1px 5px"
+            }
+          ]
+        },
+        "static": {
+          "cinematic": "true",
+          "image": null,
+          "portrait": null,
+          "poster": {
+            "x": 0,
+            "y": 3077.03125,
+            "w": 393,
+            "h": 181.78125,
+            "right": 393,
+            "bottom": 3258.8125
+          },
+          "nose": null,
+          "chin": null,
+          "text": "Understand what your body’s data means—and follow how it changes.\n\nStart for free\n\n5 free report uploads per account"
+        }
+      },
+      "input": {
+        "type": "touchmove",
+        "t": 9435.300000011921,
+        "arc": {
+          "arcBeat": "approach",
+          "arcMode": "trigger",
+          "runnerScene": "centered",
+          "runnerSourceProfile": "original-continuity",
+          "originalRunnerPacked": "true",
+          "originalNativeComposite": "true",
+          "nativeADirection": "forward",
+          "runnerRefinement": "review-b02",
+          "arcLightStillReady": "false",
+          "arcApproachReady": "true",
+          "arcLightReady": "false",
+          "arcCut": "live",
+          "arcStatLayout": "columns",
+          "nativeAHeld": "false",
+          "cameraFrame": "5",
+          "cameraTravel": "0.018182",
+          "originalSourceBottom": "856.03455",
+          "originalSourceLeft": "-455.35134",
+          "arcDirection": "forward",
+          "returnFromPortrait": "false",
+          "paintedCut": "true",
+          "arcLightHold": "false",
+          "arcProgress": "0.249",
+          "arcInput": "0.014",
+          "arcMediaPosition": "0.08/0.00",
+          "ownerPrimaryEntryPixelReady": "true",
+          "ownerPreludeLogVelocity": "0.363262",
+          "ownerPreludeSeconds": "0.9833",
+          "ownerHeroProjection": "{\"scale\":0.765216747992135,\"left\":-139.91205326663368,\"top\":75.28207484454896}",
+          "ownerHeroPrelude": "grown",
+          "ownerHeroPreludeMix": "1.000000",
+          "ownerHeroPreludeGate": "195",
+          "ownerHeroCaptureState": "{\"width\":864,\"height\":1080,\"ready\":4,\"seeking\":false,\"paused\":false,\"time\":3.2281}",
+          "ownerHeroRasterReads": "1",
+          "ownerHeroRasterCapturedFrame": "195",
+          "ownerHeroRasterHintFrame": "195",
+          "ownerHeroRasterVerifiedFrame": "",
+          "ownerHeroRasterSubjectPixels": "1389",
+          "ownerHeroCaptureFrame": "195",
+          "ownerHeroCaptureProof": "actual-native-video-raster",
+          "ownerHeroCaptureFailure": "",
+          "ownerHeroCaptureWaiting": "false",
+          "ownerLiveHandoff": "true",
+          "arcHandoff": "3.250",
+          "arcIntent": "1",
+          "ownerLivePresentedMedia": "3.366667",
+          "ownerLiveElapsed": "0.116667",
+          "approachSource": "video",
+          "originalBridgeClockBlocked": "false"
+        }
+      },
+      "pass": true
+    },
+    {
+      "cfg": {
+        "w": 1440,
+        "h": 900,
+        "l": "en",
+        "startFrame": 30
+      },
+      "checks": [
+        {
+          "name": "Reverse gesture entered during live overlap",
+          "pass": true,
+          "data": {
+            "type": "wheel",
+            "t": 9268.90000000596,
+            "arc": {
+              "arcBeat": "approach",
+              "arcMode": "trigger",
+              "runnerScene": "centered",
+              "runnerSourceProfile": "original-continuity",
+              "originalRunnerPacked": "true",
+              "originalNativeComposite": "true",
+              "nativeADirection": "forward",
+              "runnerRefinement": "review-b02",
+              "arcLightStillReady": "false",
+              "arcApproachReady": "true",
+              "arcLightReady": "false",
+              "arcCut": "live",
+              "arcStatLayout": "columns",
+              "nativeAHeld": "false",
+              "cameraFrame": "3",
+              "cameraTravel": "0.010909",
+              "originalSourceBottom": "975.30392",
+              "originalSourceLeft": "-94.20403",
+              "arcDirection": "forward",
+              "returnFromPortrait": "false",
+              "paintedCut": "true",
+              "arcLightHold": "false",
+              "arcProgress": "0.240",
+              "arcInput": "0.013",
+              "arcMediaPosition": "0.01/0.00",
+              "ownerPrimaryEntryPixelReady": "true",
+              "ownerPreludeLogVelocity": "0.359541",
+              "ownerPreludeSeconds": "0.9667",
+              "ownerHeroProjection": "{\"scale\":0.9307053850043451,\"left\":306.50863017580167,\"top\":16.6610539835357}",
+              "ownerHeroPrelude": "grown",
+              "ownerHeroPreludeMix": "1.000000",
+              "ownerHeroPreludeGate": "195",
+              "ownerHeroCaptureState": "{\"width\":864,\"height\":1080,\"ready\":4,\"seeking\":false,\"paused\":false,\"time\":3.26}",
+              "ownerHeroRasterReads": "1",
+              "ownerHeroRasterCapturedFrame": "195",
+              "ownerHeroRasterHintFrame": "195",
+              "ownerHeroRasterVerifiedFrame": "",
+              "ownerHeroRasterSubjectPixels": "1389",
+              "ownerHeroCaptureFrame": "195",
+              "ownerHeroCaptureProof": "actual-native-video-raster",
+              "ownerHeroCaptureFailure": "",
+              "ownerHeroCaptureWaiting": "false",
+              "ownerLiveHandoff": "true",
+              "arcHandoff": "3.250",
+              "arcIntent": "1",
+              "ownerLivePresentedMedia": "3.316667",
+              "ownerLiveElapsed": "0.066667",
+              "approachSource": "video",
+              "originalBridgeClockBlocked": "false"
+            }
+          }
+        },
+        {
+          "name": "Early reverse clears live overlap",
+          "pass": true,
+          "data": {
+            "arcBeat": "hero",
+            "arcMode": "trigger",
+            "runnerScene": "centered",
+            "runnerSourceProfile": "original-continuity",
+            "originalRunnerPacked": "true",
+            "originalNativeComposite": "true",
+            "nativeADirection": "reverse",
+            "runnerRefinement": "review-b02",
+            "arcLightStillReady": "false",
+            "arcApproachReady": "true",
+            "arcLightReady": "false",
+            "arcCut": "original",
+            "arcStatLayout": "columns",
+            "nativeAHeld": "false",
+            "cameraFrame": "0",
+            "cameraTravel": "0.000000",
+            "originalSourceBottom": "976.00213",
+            "originalSourceLeft": "-94.34740",
+            "arcDirection": "forward",
+            "returnFromPortrait": "false",
+            "paintedCut": "false",
+            "arcLightHold": "false",
+            "arcProgress": "0.000",
+            "arcInput": "0.013",
+            "arcMediaPosition": "0.00/0.00",
+            "ownerPrimaryEntryPixelReady": "true",
+            "ownerPreludeLogVelocity": "0.359541",
+            "ownerPreludeSeconds": "0.9667",
+            "ownerHeroProjection": "{\"scale\":0.6833333333333333,\"left\":424.8,\"top\":81}",
+            "ownerHeroPrelude": "idle",
+            "ownerHeroPreludeMix": "0",
+            "ownerHeroPreludeGate": "195",
+            "ownerHeroCaptureState": "{\"width\":864,\"height\":1080,\"ready\":4,\"seeking\":false,\"paused\":false,\"time\":3.26}",
+            "ownerHeroRasterReads": "3",
+            "ownerHeroRasterCapturedFrame": "195",
+            "ownerHeroRasterHintFrame": "195",
+            "ownerHeroRasterVerifiedFrame": "195",
+            "ownerHeroRasterSubjectPixels": "1389",
+            "ownerHeroCaptureFrame": "195",
+            "ownerHeroCaptureProof": "actual-native-video-raster",
+            "ownerHeroCaptureFailure": "",
+            "ownerHeroCaptureWaiting": "false",
+            "ownerLiveHandoff": "false",
+            "arcIntent": "1",
+            "ownerLivePresentedMedia": "3.433333",
+            "ownerLiveElapsed": "0.183333",
+            "approachSource": "video",
+            "originalBridgeClockBlocked": "false",
+            "arcPixelVerifiedEndpoint": "reverse:0",
+            "nativeHeroReturnCover": "false",
+            "nativeHeroReturnStatus": "presented",
+            "nativeHeroReturnKind": "reverse",
+            "nativeHeroReturnPresentedFrame": "195",
+            "nativeHeroReturnAcquireFrame": "195",
+            "ownerHeroCanonicalSeeks": "2",
+            "ownerHeroCanonicalSeekCycles": "1",
+            "ownerHeroCanonicalAwaySettled": "true",
+            "nativeHeroReturnNativeReady": "true",
+            "nativeHeroReturnCoverCommitted": "true",
+            "nativeHeroReturnPoseLocked": "false",
+            "nativeHeroReturnPoseActualFrame": "195",
+            "nativeHeroReturnPoseProof": "native-raster-byte-identical-paused",
+            "nativeHeroReturnResumeRequested": "true",
+            "arcReturned": "true",
+            "ownerHeroCanonicalCandidateFrame": "195",
+            "ownerHeroCanonicalSeekSettled": "true",
+            "ownerHeroSeekReclaimedPause": "1",
+            "ownerHeroSeekEventCount": "2",
+            "ownerHeroSeekEventState": "{\"epoch\":5,\"lockEpoch\":5,\"currentEpoch\":5,\"sameLock\":true,\"sourceSame\":true,\"pausedBefore\":true,\"paused\":true,\"seeking\":false,\"currentTime\":3.254166,\"requestedFrame\":195,\"final\":true,\"reclaimedPause\":false}",
+            "ownerHeroSeekEventIgnoredReason": "",
+            "ownerHeroRasterReturnMatch": "true",
+            "ownerHeroRasterSettlementMatch": "true"
+          }
+        },
+        {
+          "name": "Film stacking and opacity restored",
+          "pass": true,
+          "data": {
+            "z": "auto",
+            "opacity": 1,
+            "visible": "visible",
+            "paused": false,
+            "time": 3.8958
+          }
+        },
+        {
+          "name": "Hero is genuinely advancing again",
+          "pass": true,
+          "data": {
+            "time1": 3.8958,
+            "time2": 4.051
+          }
+        },
+        {
+          "name": "Replay after early reverse reaches real299",
+          "pass": true,
+          "data": {
+            "arcBeat": "question",
+            "arcMode": "trigger",
+            "runnerScene": "centered",
+            "runnerSourceProfile": "original-continuity",
+            "originalRunnerPacked": "true",
+            "originalNativeComposite": "true",
+            "nativeADirection": "forward",
+            "runnerRefinement": "review-b02",
+            "arcLightStillReady": "false",
+            "arcApproachReady": "true",
+            "arcLightReady": "false",
+            "arcCut": "live",
+            "arcStatLayout": "columns",
+            "nativeAHeld": "true",
+            "cameraFrame": "299",
+            "cameraTravel": "1.000000",
+            "originalSourceBottom": "912.00000",
+            "originalSourceLeft": "-81.20444",
+            "arcDirection": "forward",
+            "returnFromPortrait": "false",
+            "paintedCut": "true",
+            "arcLightHold": "false",
+            "arcProgress": "0.910",
+            "arcInput": "0.013",
+            "arcMediaPosition": "5.00/0.00",
+            "ownerPrimaryEntryPixelReady": "true",
+            "ownerPreludeLogVelocity": "0.368391",
+            "ownerPreludeSeconds": "0.9667",
+            "ownerHeroProjection": "{\"scale\":0.9147271187128327,\"left\":318.7312942935708,\"top\":18.316981068613273}",
+            "ownerHeroPrelude": "grown",
+            "ownerHeroPreludeMix": "1.000000",
+            "ownerHeroPreludeGate": "97",
+            "ownerHeroCaptureState": "{\"width\":864,\"height\":1080,\"ready\":4,\"seeking\":false,\"paused\":false,\"time\":1.6045}",
+            "ownerHeroRasterReads": "4",
+            "ownerHeroRasterCapturedFrame": "97",
+            "ownerHeroRasterHintFrame": "97",
+            "ownerHeroRasterVerifiedFrame": "",
+            "ownerHeroRasterSubjectPixels": "1376",
+            "ownerHeroCaptureFrame": "97",
+            "ownerHeroCaptureProof": "actual-native-video-raster",
+            "ownerHeroCaptureFailure": "",
+            "ownerHeroCaptureWaiting": "false",
+            "ownerLiveHandoff": "false",
+            "arcIntent": "1",
+            "ownerLivePresentedMedia": "1.866667",
+            "ownerLiveElapsed": "0.250000",
+            "approachSource": "video",
+            "originalBridgeClockBlocked": "false",
+            "arcPixelVerifiedEndpoint": "forward:299",
+            "nativeHeroReturnCover": "false",
+            "nativeHeroReturnStatus": "presented",
+            "nativeHeroReturnKind": "reverse",
+            "nativeHeroReturnPresentedFrame": "195",
+            "nativeHeroReturnAcquireFrame": "195",
+            "ownerHeroCanonicalSeeks": "2",
+            "ownerHeroCanonicalSeekCycles": "1",
+            "ownerHeroCanonicalAwaySettled": "true",
+            "nativeHeroReturnNativeReady": "true",
+            "nativeHeroReturnCoverCommitted": "true",
+            "nativeHeroReturnPoseLocked": "false",
+            "nativeHeroReturnPoseActualFrame": "195",
+            "nativeHeroReturnPoseProof": "native-raster-byte-identical-paused",
+            "nativeHeroReturnResumeRequested": "true",
+            "ownerHeroCanonicalCandidateFrame": "195",
+            "ownerHeroCanonicalSeekSettled": "true",
+            "ownerHeroSeekReclaimedPause": "1",
+            "ownerHeroSeekEventCount": "2",
+            "ownerHeroSeekEventState": "{\"epoch\":5,\"lockEpoch\":5,\"currentEpoch\":5,\"sameLock\":true,\"sourceSame\":true,\"pausedBefore\":true,\"paused\":true,\"seeking\":false,\"currentTime\":3.254166,\"requestedFrame\":195,\"final\":true,\"reclaimedPause\":false}",
+            "ownerHeroSeekEventIgnoredReason": "",
+            "ownerHeroRasterReturnMatch": "true",
+            "ownerHeroRasterSettlementMatch": "true",
+            "arcHandoff": "1.617",
+            "heldApproach": "true",
+            "endpointSurface": "video"
+          }
+        }
+      ],
+      "errors": [],
+      "beforeReverse": {
+        "t": 9199.699999988079,
+        "ts": 1796736666485.2,
+        "url": "https://eva-content-review.jdlagop.chatgpt.site/en/review/runner-original-continuity",
+        "y": 12,
+        "phase": "approach",
+        "arc": {
+          "arcBeat": "approach",
+          "arcMode": "trigger",
+          "runnerScene": "centered",
+          "runnerSourceProfile": "original-continuity",
+          "originalRunnerPacked": "true",
+          "originalNativeComposite": "true",
+          "nativeADirection": "forward",
+          "runnerRefinement": "review-b02",
+          "arcLightStillReady": "false",
+          "arcApproachReady": "true",
+          "arcLightReady": "false",
+          "arcCut": "live",
+          "arcStatLayout": "columns",
+          "nativeAHeld": "false",
+          "cameraFrame": "0",
+          "cameraTravel": "0.000000",
+          "originalSourceBottom": "976.00213",
+          "originalSourceLeft": "-94.34740",
+          "arcDirection": "forward",
+          "returnFromPortrait": "false",
+          "paintedCut": "true",
+          "arcLightHold": "false",
+          "arcProgress": "0.240",
+          "arcInput": "0.013",
+          "arcMediaPosition": "0.00/0.00",
+          "ownerPrimaryEntryPixelReady": "true",
+          "ownerPreludeLogVelocity": "0.359541",
+          "ownerPreludeSeconds": "0.9667",
+          "ownerHeroProjection": "{\"scale\":0.9083407890750061,\"left\":316.7698058307665,\"top\":23.681649994543363}",
+          "ownerHeroPrelude": "grown",
+          "ownerHeroPreludeMix": "1.000000",
+          "ownerHeroPreludeGate": "195",
+          "ownerHeroCaptureState": "{\"width\":864,\"height\":1080,\"ready\":4,\"seeking\":false,\"paused\":false,\"time\":3.26}",
+          "ownerHeroRasterReads": "1",
+          "ownerHeroRasterCapturedFrame": "195",
+          "ownerHeroRasterHintFrame": "195",
+          "ownerHeroRasterVerifiedFrame": "",
+          "ownerHeroRasterSubjectPixels": "1389",
+          "ownerHeroCaptureFrame": "195",
+          "ownerHeroCaptureProof": "actual-native-video-raster",
+          "ownerHeroCaptureFailure": "",
+          "ownerHeroCaptureWaiting": "false",
+          "ownerLiveHandoff": "true",
+          "arcHandoff": "3.250",
+          "arcIntent": "1"
+        },
+        "camera": "matrix(1.02667, 0, 0, 1.02667, -94.3474, 52.0021)",
+        "cameraMatrix": {
+          "a": 1.02667,
+          "b": 0,
+          "c": 0,
+          "d": 1.02667,
+          "e": -94.3474,
+          "f": 52.0021
+        },
+        "cameraScale": 1.02667,
+        "filterBlurCSS": 0,
+        "filterBlurViewport": 0,
+        "ink": 0,
+        "inkBackground": "linear-gradient(to right, rgba(0, 0, 0, 0) calc(51.7% - 104px), rgb(12, 16, 17) 51.7%)",
+        "questionLines": [
+          {
+            "text": "What does “healthy”",
+            "opacity": 0,
+            "rect": {
+              "x": 744.46875,
+              "y": 370.15625,
+              "w": 620.65625,
+              "h": 76.71875,
+              "right": 1365.125,
+              "bottom": 446.875
+            }
+          },
+          {
+            "text": "really mean?",
+            "opacity": 0,
+            "rect": {
+              "x": 744.46875,
+              "y": 446.875,
+              "w": 620.65625,
+              "h": 92.953125,
+              "right": 1365.125,
+              "bottom": 539.828125
+            }
+          }
+        ],
+        "evidenceOpacity": 0,
+        "qRect": {
+          "x": 744.46875,
+          "y": 365.15625,
+          "w": 620.65625,
+          "h": 169.671875,
+          "right": 1365.125,
+          "bottom": 534.828125
+        },
+        "eRect": {
+          "x": 744.46875,
+          "y": 220.984375,
+          "w": 620.65625,
+          "h": 478.015625,
+          "right": 1365.125,
+          "bottom": 699
+        },
+        "copyRect": {
+          "x": 744.46875,
+          "y": 0,
+          "w": 620.65625,
+          "h": 900,
+          "right": 1365.125,
+          "bottom": 900
+        },
+        "nativePaint": {
+          "forward": {
+            "hidden": false,
+            "display": "block",
+            "visibility": "visible",
+            "opacity": 1,
+            "effectiveOpacity": 1,
+            "ancestorsVisible": true,
+            "rect": {
+              "x": -94.34739685058594,
+              "y": -59.21477127075195,
+              "w": 1724.7999267578125,
+              "h": 1095.100341796875,
+              "right": 1630.4525299072266,
+              "bottom": 1035.885570526123
+            },
+            "visibleRect": {
+              "x": 0,
+              "y": 0,
+              "right": 1440,
+              "bottom": 900,
+              "w": 1440,
+              "h": 900
+            },
+            "clipPath": "inset(0px 4.76191% 0px 0px)",
+            "currentSrc": "blob:https://eva-content-review.jdlagop.chatgpt.site/84618abc-ef2d-4985-9aff-ba55192fb361",
+            "position": "absolute",
+            "zIndex": "1",
+            "filter": "none",
+            "maskImage": "none",
+            "mixBlendMode": "normal",
+            "opaquePrecomposedTransport": true,
+            "ancestors": [
+              {
+                "tag": "VIDEO",
+                "class": "runner-arc-a-surface",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "clip",
+                "overflowY": "clip",
+                "rect": {
+                  "x": -94.34739685058594,
+                  "y": -59.21477127075195,
+                  "w": 1724.7999267578125,
+                  "h": 1095.100341796875,
+                  "right": 1630.4525299072266,
+                  "bottom": 1035.885570526123
+                }
+              },
+              {
+                "tag": "DIV",
+                "class": "runner-arc-approach",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "visible",
+                "overflowY": "visible",
+                "rect": {
+                  "x": -94.34739685058594,
+                  "y": 52.00210189819336,
+                  "w": 1642.6666259765625,
+                  "h": 924,
+                  "right": 1548.3192291259766,
+                  "bottom": 976.0021018981934
+                }
+              },
+              {
+                "tag": "DIV",
+                "class": "runner-arc-visual",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "visible",
+                "overflowY": "visible",
+                "rect": {
+                  "x": 0,
+                  "y": 0,
+                  "w": 1440,
+                  "h": 900,
+                  "right": 1440,
+                  "bottom": 900
+                }
+              },
+              {
+                "tag": "DIV",
+                "class": "runner-arc",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "hidden",
+                "overflowY": "hidden",
+                "rect": {
+                  "x": 0,
+                  "y": 0,
+                  "w": 1440,
+                  "h": 900,
+                  "right": 1440,
+                  "bottom": 900
+                }
+              },
+              {
+                "tag": "DIV",
+                "class": "stage",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "hidden",
+                "overflowY": "hidden",
+                "rect": {
+                  "x": 0,
+                  "y": 0,
+                  "w": 1440,
+                  "h": 900,
+                  "right": 1440,
+                  "bottom": 900
+                }
+              },
+              {
+                "tag": "SECTION",
+                "class": "scroll-journey opening-runner",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "visible",
+                "overflowY": "visible",
+                "rect": {
+                  "x": 0,
+                  "y": -12,
+                  "w": 1440,
+                  "h": 3078,
+                  "right": 1440,
+                  "bottom": 3066
+                }
+              },
+              {
+                "tag": "MAIN",
+                "class": "hero-entrance",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "visible",
+                "overflowY": "visible",
+                "rect": {
+                  "x": 0,
+                  "y": -12,
+                  "w": 1440,
+                  "h": 19679.75,
+                  "right": 1440,
+                  "bottom": 19667.75
+                }
+              },
+              {
+                "tag": "BODY",
+                "class": "",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "visible",
+                "overflowY": "visible",
+                "rect": {
+                  "x": 0,
+                  "y": -12,
+                  "w": 1440,
+                  "h": 19679.75,
+                  "right": 1440,
+                  "bottom": 19667.75
+                }
+              },
+              {
+                "tag": "HTML",
+                "class": "",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "visible",
+                "overflowY": "visible",
+                "rect": {
+                  "x": 0,
+                  "y": -12,
+                  "w": 1440,
+                  "h": 19679.75,
+                  "right": 1440,
+                  "bottom": 19667.75
+                }
+              }
+            ]
+          },
+          "reverse": {
+            "hidden": false,
+            "display": "block",
+            "visibility": "hidden",
+            "opacity": 1,
+            "effectiveOpacity": 1,
+            "ancestorsVisible": false,
+            "rect": {
+              "x": -94.34739685058594,
+              "y": -59.21477127075195,
+              "w": 1724.7999267578125,
+              "h": 1095.100341796875,
+              "right": 1630.4525299072266,
+              "bottom": 1035.885570526123
+            },
+            "visibleRect": {
+              "x": 0,
+              "y": 0,
+              "right": 1440,
+              "bottom": 900,
+              "w": 1440,
+              "h": 900
+            },
+            "clipPath": "inset(0px 4.76191% 0px 0px)",
+            "currentSrc": "blob:https://eva-content-review.jdlagop.chatgpt.site/5faa56c5-a1a2-4469-beb6-1b87c0f3d8b8",
+            "position": "absolute",
+            "zIndex": "1",
+            "filter": "none",
+            "maskImage": "none",
+            "mixBlendMode": "normal",
+            "opaquePrecomposedTransport": true,
+            "ancestors": [
+              {
+                "tag": "VIDEO",
+                "class": "runner-arc-approach-return runner-arc-a-surface",
+                "display": "block",
+                "visibility": "hidden",
+                "opacity": 1,
+                "overflowX": "clip",
+                "overflowY": "clip",
+                "rect": {
+                  "x": -94.34739685058594,
+                  "y": -59.21477127075195,
+                  "w": 1724.7999267578125,
+                  "h": 1095.100341796875,
+                  "right": 1630.4525299072266,
+                  "bottom": 1035.885570526123
+                }
+              },
+              {
+                "tag": "DIV",
+                "class": "runner-arc-approach",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "visible",
+                "overflowY": "visible",
+                "rect": {
+                  "x": -94.34739685058594,
+                  "y": 52.00210189819336,
+                  "w": 1642.6666259765625,
+                  "h": 924,
+                  "right": 1548.3192291259766,
+                  "bottom": 976.0021018981934
+                }
+              },
+              {
+                "tag": "DIV",
+                "class": "runner-arc-visual",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "visible",
+                "overflowY": "visible",
+                "rect": {
+                  "x": 0,
+                  "y": 0,
+                  "w": 1440,
+                  "h": 900,
+                  "right": 1440,
+                  "bottom": 900
+                }
+              },
+              {
+                "tag": "DIV",
+                "class": "runner-arc",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "hidden",
+                "overflowY": "hidden",
+                "rect": {
+                  "x": 0,
+                  "y": 0,
+                  "w": 1440,
+                  "h": 900,
+                  "right": 1440,
+                  "bottom": 900
+                }
+              },
+              {
+                "tag": "DIV",
+                "class": "stage",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "hidden",
+                "overflowY": "hidden",
+                "rect": {
+                  "x": 0,
+                  "y": 0,
+                  "w": 1440,
+                  "h": 900,
+                  "right": 1440,
+                  "bottom": 900
+                }
+              },
+              {
+                "tag": "SECTION",
+                "class": "scroll-journey opening-runner",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "visible",
+                "overflowY": "visible",
+                "rect": {
+                  "x": 0,
+                  "y": -12,
+                  "w": 1440,
+                  "h": 3078,
+                  "right": 1440,
+                  "bottom": 3066
+                }
+              },
+              {
+                "tag": "MAIN",
+                "class": "hero-entrance",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "visible",
+                "overflowY": "visible",
+                "rect": {
+                  "x": 0,
+                  "y": -12,
+                  "w": 1440,
+                  "h": 19679.75,
+                  "right": 1440,
+                  "bottom": 19667.75
+                }
+              },
+              {
+                "tag": "BODY",
+                "class": "",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "visible",
+                "overflowY": "visible",
+                "rect": {
+                  "x": 0,
+                  "y": -12,
+                  "w": 1440,
+                  "h": 19679.75,
+                  "right": 1440,
+                  "bottom": 19667.75
+                }
+              },
+              {
+                "tag": "HTML",
+                "class": "",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "visible",
+                "overflowY": "visible",
+                "rect": {
+                  "x": 0,
+                  "y": -12,
+                  "w": 1440,
+                  "h": 19679.75,
+                  "right": 1440,
+                  "bottom": 19667.75
+                }
+              }
+            ]
+          },
+          "stacking": {
+            "sameParent": true,
+            "reverseLaterSibling": true
+          }
+        },
+        "nativePresentationOwner": "forward",
+        "nativePresentations": null,
+        "nativePresentation": null,
+        "nativeConversions": {
+          "totalCopies": 3,
+          "midMovieCopies": 0,
+          "midEvents": []
+        },
+        "videoRect": {
+          "x": -94.34739685058594,
+          "y": -59.21477127075195,
+          "w": 1724.7999267578125,
+          "h": 1095.100341796875,
+          "right": 1630.4525299072266,
+          "bottom": 1035.885570526123
+        },
+        "pictureRect": {
+          "x": -94.34739685058594,
+          "y": 52.00744622851175,
+          "w": 1642.6665969122023,
+          "h": 923.9999607631139,
+          "right": 1548.3192000616164,
+          "bottom": 976.0074069916257
+        },
+        "face": {
+          "nose": [
+            572.9859081449963,
+            441.2852074759347
+          ],
+          "chin": [
+            487.4303562224858,
+            578.1740905519516
+          ]
+        },
+        "native": {
+          "source": "https://raw.githubusercontent.com/imthejuandi/EvaRebranded/744858acfbf66e3dad1cc7ef9c2b91a8fcc72b73/public/art/runner-scroll/owner-524b-restored-20261208/approach-complete-60-desktop.mp4",
+          "current": "blob:https://eva-content-review.jdlagop.chatgpt.site/84618abc-ef2d-4985-9aff-ba55192fb361",
+          "time": 0,
+          "width": 2016,
+          "height": 1280,
+          "rate": 1,
+          "ready": 4,
+          "error": null,
+          "paused": true,
+          "visibility": "visible",
+          "opacity": 1,
+          "filter": "none",
+          "clipPath": "inset(0px 4.76191% 0px 0px)",
+          "packed": true,
+          "precomposed": true,
+          "picture": {
+            "x": 0,
+            "y": 130,
+            "width": 1920,
+            "height": 1080
+          },
+          "encodedWidth": 2016,
+          "encodedHeight": 1280
+        },
+        "reverse": {
+          "source": "https://raw.githubusercontent.com/imthejuandi/EvaRebranded/744858acfbf66e3dad1cc7ef9c2b91a8fcc72b73/public/art/runner-scroll/owner-524b-restored-20261208/approach-complete-reverse-60-desktop.mp4",
+          "time": 0,
+          "width": 2016,
+          "height": 1280,
+          "rate": 1,
+          "current": "blob:https://eva-content-review.jdlagop.chatgpt.site/5faa56c5-a1a2-4469-beb6-1b87c0f3d8b8",
+          "paused": true,
+          "visibility": "hidden",
+          "opacity": 1,
+          "clipPath": "inset(0px 4.76191% 0px 0px)",
+          "packed": true,
+          "precomposed": true,
+          "picture": {
+            "x": 0,
+            "y": 130,
+            "width": 1920,
+            "height": 1080
+          },
+          "encodedWidth": 2016,
+          "encodedHeight": 1280
+        },
+        "B": {
+          "src": null,
+          "hidden": true,
+          "opacity": 0
+        },
+        "edgeHidden": true,
+        "bridge": {
+          "originalRunnerBridge": "true",
+          "originalBridgeAlpha": "0",
+          "originalBridgeClock": "primary-a",
+          "originalBridgeSource": "native-precomposed",
+          "originalBridgeOwnership": "none",
+          "originalBridgePackedWidth": "2016",
+          "originalBridgePackedHeight": "1280",
+          "originalBridgePackedStampLeft": "1984",
+          "originalBridgePackedGuardWidth": "64",
+          "originalBridgePackedSnapshotBytes": "0",
+          "originalBridgePackedProbeBytes": "72",
+          "originalBridgeDecodedBytes": "0",
+          "originalBridgeDecodedSheets": "",
+          "originalBridgeStripCopies": "0",
+          "originalBridgeSampleReads": "0",
+          "originalBridgeProjectionDraws": "0",
+          "originalBridgeSnapshotKind": "native-precomposed",
+          "originalBridgeSnapshotSerial": "",
+          "originalBridgePaintedSnapshotSerial": "",
+          "originalBridgeStampValid": "not-sampled",
+          "originalBridgeSourceProvenance": "unavailable",
+          "originalBridgeAdmissionReads": "2",
+          "originalBridgeAdmissionReady": "true",
+          "originalBridgeAdmissionFrame": "0",
+          "originalBridgeAdmissionDirection": "forward"
+        },
+        "bridgeAlpha": 0,
+        "bridgeHidden": true,
+        "focusHidden": true,
+        "focus": {},
+        "noOldFist": true,
+        "topazCount": 0,
+        "originalCount": 1,
+        "openingBottom": 3066,
+        "overflow": false,
+        "viewport": [
+          1440,
+          900
+        ],
+        "devicePixelRatio": 1,
+        "focusId": "",
+        "hero": {
+          "time": 3.288,
+          "paused": false,
+          "rate": 1,
+          "signal": "3.250"
+        },
+        "returnCover": {
+          "hidden": false,
+          "width": 300,
+          "height": 150,
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 900,
+            "right": 1440,
+            "bottom": 900
+          },
+          "opacity": 0,
+          "display": "block",
+          "visibility": "visible",
+          "zIndex": "10"
+        },
+        "photoField": {
+          "opacity": 0,
+          "background": "linear-gradient(rgba(0, 0, 0, 0) 900px, rgb(12, 16, 17) 949.5px)"
+        },
+        "controls": {
+          "rect": {
+            "x": 1186.984375,
+            "y": 12,
+            "w": 205.015625,
+            "h": 44,
+            "right": 1392,
+            "bottom": 56
+          },
+          "original": "true",
+          "background": "rgba(11, 16, 16, 0.82)",
+          "color": "rgb(243, 238, 229)",
+          "shadow": "none",
+          "visibility": "visible",
+          "children": [
+            {
+              "text": "See the data",
+              "rect": {
+                "x": 1192.984375,
+                "y": 12,
+                "w": 83.734375,
+                "h": 44,
+                "right": 1276.71875,
+                "bottom": 56
+              },
+              "color": "rgb(243, 238, 229)",
+              "fontSize": "13px",
+              "shadow": "rgb(11, 16, 16) 0px 1px 5px"
+            },
+            {
+              "text": "Skip animation",
+              "rect": {
+                "x": 1290.71875,
+                "y": 12,
+                "w": 95.28125,
+                "h": 44,
+                "right": 1386,
+                "bottom": 56
+              },
+              "color": "rgb(243, 238, 229)",
+              "fontSize": "13px",
+              "shadow": "rgb(11, 16, 16) 0px 1px 5px"
+            }
+          ]
+        },
+        "static": {
+          "cinematic": "true",
+          "image": null,
+          "portrait": null,
+          "poster": {
+            "x": 744.46875,
+            "y": 3066,
+            "w": 695.515625,
+            "h": 194.65625,
+            "right": 1439.984375,
+            "bottom": 3260.65625
+          },
+          "nose": null,
+          "chin": null,
+          "text": "Understand what your body’s data means—and follow how it changes.\n\nStart for free\n\n5 free report uploads per account"
+        }
+      },
+      "afterReverse": {
+        "t": 10346.5,
+        "ts": 1796736667631.9,
+        "url": "https://eva-content-review.jdlagop.chatgpt.site/en/review/runner-original-continuity",
+        "y": 12,
+        "phase": "hero",
+        "arc": {
+          "arcBeat": "hero",
+          "arcMode": "trigger",
+          "runnerScene": "centered",
+          "runnerSourceProfile": "original-continuity",
+          "originalRunnerPacked": "true",
+          "originalNativeComposite": "true",
+          "nativeADirection": "reverse",
+          "runnerRefinement": "review-b02",
+          "arcLightStillReady": "false",
+          "arcApproachReady": "true",
+          "arcLightReady": "false",
+          "arcCut": "original",
+          "arcStatLayout": "columns",
+          "nativeAHeld": "false",
+          "cameraFrame": "0",
+          "cameraTravel": "0.000000",
+          "originalSourceBottom": "976.00213",
+          "originalSourceLeft": "-94.34740",
+          "arcDirection": "forward",
+          "returnFromPortrait": "false",
+          "paintedCut": "false",
+          "arcLightHold": "false",
+          "arcProgress": "0.000",
+          "arcInput": "0.013",
+          "arcMediaPosition": "0.00/0.00",
+          "ownerPrimaryEntryPixelReady": "true",
+          "ownerPreludeLogVelocity": "0.359541",
+          "ownerPreludeSeconds": "0.9667",
+          "ownerHeroProjection": "{\"scale\":0.6833333333333333,\"left\":424.8,\"top\":81}",
+          "ownerHeroPrelude": "idle",
+          "ownerHeroPreludeMix": "0",
+          "ownerHeroPreludeGate": "195",
+          "ownerHeroCaptureState": "{\"width\":864,\"height\":1080,\"ready\":4,\"seeking\":false,\"paused\":false,\"time\":3.26}",
+          "ownerHeroRasterReads": "3",
+          "ownerHeroRasterCapturedFrame": "195",
+          "ownerHeroRasterHintFrame": "195",
+          "ownerHeroRasterVerifiedFrame": "195",
+          "ownerHeroRasterSubjectPixels": "1389",
+          "ownerHeroCaptureFrame": "195",
+          "ownerHeroCaptureProof": "actual-native-video-raster",
+          "ownerHeroCaptureFailure": "",
+          "ownerHeroCaptureWaiting": "false",
+          "ownerLiveHandoff": "false",
+          "arcIntent": "1",
+          "ownerLivePresentedMedia": "3.433333",
+          "ownerLiveElapsed": "0.183333",
+          "approachSource": "video",
+          "originalBridgeClockBlocked": "false",
+          "arcPixelVerifiedEndpoint": "reverse:0",
+          "nativeHeroReturnCover": "false",
+          "nativeHeroReturnStatus": "presented",
+          "nativeHeroReturnKind": "reverse",
+          "nativeHeroReturnPresentedFrame": "195",
+          "nativeHeroReturnAcquireFrame": "195",
+          "ownerHeroCanonicalSeeks": "2",
+          "ownerHeroCanonicalSeekCycles": "1",
+          "ownerHeroCanonicalAwaySettled": "true",
+          "nativeHeroReturnNativeReady": "true",
+          "nativeHeroReturnCoverCommitted": "true",
+          "nativeHeroReturnPoseLocked": "false",
+          "nativeHeroReturnPoseActualFrame": "195",
+          "nativeHeroReturnPoseProof": "native-raster-byte-identical-paused",
+          "nativeHeroReturnResumeRequested": "true",
+          "arcReturned": "true",
+          "ownerHeroCanonicalCandidateFrame": "195",
+          "ownerHeroCanonicalSeekSettled": "true",
+          "ownerHeroSeekReclaimedPause": "1",
+          "ownerHeroSeekEventCount": "2",
+          "ownerHeroSeekEventState": "{\"epoch\":5,\"lockEpoch\":5,\"currentEpoch\":5,\"sameLock\":true,\"sourceSame\":true,\"pausedBefore\":true,\"paused\":true,\"seeking\":false,\"currentTime\":3.254166,\"requestedFrame\":195,\"final\":true,\"reclaimedPause\":false}",
+          "ownerHeroSeekEventIgnoredReason": "",
+          "ownerHeroRasterReturnMatch": "true",
+          "ownerHeroRasterSettlementMatch": "true"
+        },
+        "camera": "matrix(1.02667, 0, 0, 1.02667, -94.3474, 52.0021)",
+        "cameraMatrix": {
+          "a": 1.02667,
+          "b": 0,
+          "c": 0,
+          "d": 1.02667,
+          "e": -94.3474,
+          "f": 52.0021
+        },
+        "cameraScale": 1.02667,
+        "filterBlurCSS": 0,
+        "filterBlurViewport": 0,
+        "ink": 0,
+        "inkBackground": "linear-gradient(to right, rgba(0, 0, 0, 0) calc(51.7% - 104px), rgb(12, 16, 17) 51.7%)",
+        "questionLines": [
+          {
+            "text": "What does “healthy”",
+            "opacity": 0,
+            "rect": {
+              "x": 744.46875,
+              "y": 370.15625,
+              "w": 620.65625,
+              "h": 76.71875,
+              "right": 1365.125,
+              "bottom": 446.875
+            }
+          },
+          {
+            "text": "really mean?",
+            "opacity": 0,
+            "rect": {
+              "x": 744.46875,
+              "y": 446.875,
+              "w": 620.65625,
+              "h": 92.953125,
+              "right": 1365.125,
+              "bottom": 539.828125
+            }
+          }
+        ],
+        "evidenceOpacity": 0,
+        "qRect": {
+          "x": 744.46875,
+          "y": 365.15625,
+          "w": 620.65625,
+          "h": 169.671875,
+          "right": 1365.125,
+          "bottom": 534.828125
+        },
+        "eRect": {
+          "x": 744.46875,
+          "y": 220.984375,
+          "w": 620.65625,
+          "h": 478.015625,
+          "right": 1365.125,
+          "bottom": 699
+        },
+        "copyRect": {
+          "x": 744.46875,
+          "y": 0,
+          "w": 620.65625,
+          "h": 900,
+          "right": 1365.125,
+          "bottom": 900
+        },
+        "nativePaint": {
+          "forward": {
+            "hidden": false,
+            "display": "block",
+            "visibility": "visible",
+            "opacity": 1,
+            "effectiveOpacity": 0.001,
+            "ancestorsVisible": true,
+            "rect": {
+              "x": -94.34739685058594,
+              "y": -59.21477127075195,
+              "w": 1724.7999267578125,
+              "h": 1095.100341796875,
+              "right": 1630.4525299072266,
+              "bottom": 1035.885570526123
+            },
+            "visibleRect": {
+              "x": 0,
+              "y": 0,
+              "right": 1440,
+              "bottom": 900,
+              "w": 1440,
+              "h": 900
+            },
+            "clipPath": "inset(0px 4.76191% 0px 0px)",
+            "currentSrc": "blob:https://eva-content-review.jdlagop.chatgpt.site/84618abc-ef2d-4985-9aff-ba55192fb361",
+            "position": "absolute",
+            "zIndex": "1",
+            "filter": "none",
+            "maskImage": "none",
+            "mixBlendMode": "normal",
+            "opaquePrecomposedTransport": true,
+            "ancestors": [
+              {
+                "tag": "VIDEO",
+                "class": "runner-arc-a-surface",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "clip",
+                "overflowY": "clip",
+                "rect": {
+                  "x": -94.34739685058594,
+                  "y": -59.21477127075195,
+                  "w": 1724.7999267578125,
+                  "h": 1095.100341796875,
+                  "right": 1630.4525299072266,
+                  "bottom": 1035.885570526123
+                }
+              },
+              {
+                "tag": "DIV",
+                "class": "runner-arc-approach",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "visible",
+                "overflowY": "visible",
+                "rect": {
+                  "x": -94.34739685058594,
+                  "y": 52.00210189819336,
+                  "w": 1642.6666259765625,
+                  "h": 924,
+                  "right": 1548.3192291259766,
+                  "bottom": 976.0021018981934
+                }
+              },
+              {
+                "tag": "DIV",
+                "class": "runner-arc-visual",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "visible",
+                "overflowY": "visible",
+                "rect": {
+                  "x": 0,
+                  "y": 0,
+                  "w": 1440,
+                  "h": 900,
+                  "right": 1440,
+                  "bottom": 900
+                }
+              },
+              {
+                "tag": "DIV",
+                "class": "runner-arc",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 0.001,
+                "overflowX": "hidden",
+                "overflowY": "hidden",
+                "rect": {
+                  "x": 0,
+                  "y": 0,
+                  "w": 1440,
+                  "h": 900,
+                  "right": 1440,
+                  "bottom": 900
+                }
+              },
+              {
+                "tag": "DIV",
+                "class": "stage",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "hidden",
+                "overflowY": "hidden",
+                "rect": {
+                  "x": 0,
+                  "y": 0,
+                  "w": 1440,
+                  "h": 900,
+                  "right": 1440,
+                  "bottom": 900
+                }
+              },
+              {
+                "tag": "SECTION",
+                "class": "scroll-journey opening-runner",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "visible",
+                "overflowY": "visible",
+                "rect": {
+                  "x": 0,
+                  "y": -12,
+                  "w": 1440,
+                  "h": 3078,
+                  "right": 1440,
+                  "bottom": 3066
+                }
+              },
+              {
+                "tag": "MAIN",
+                "class": "hero-entrance",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "visible",
+                "overflowY": "visible",
+                "rect": {
+                  "x": 0,
+                  "y": -12,
+                  "w": 1440,
+                  "h": 19679.75,
+                  "right": 1440,
+                  "bottom": 19667.75
+                }
+              },
+              {
+                "tag": "BODY",
+                "class": "",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "visible",
+                "overflowY": "visible",
+                "rect": {
+                  "x": 0,
+                  "y": -12,
+                  "w": 1440,
+                  "h": 19679.75,
+                  "right": 1440,
+                  "bottom": 19667.75
+                }
+              },
+              {
+                "tag": "HTML",
+                "class": "",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "visible",
+                "overflowY": "visible",
+                "rect": {
+                  "x": 0,
+                  "y": -12,
+                  "w": 1440,
+                  "h": 19679.75,
+                  "right": 1440,
+                  "bottom": 19667.75
+                }
+              }
+            ]
+          },
+          "reverse": {
+            "hidden": false,
+            "display": "block",
+            "visibility": "visible",
+            "opacity": 1,
+            "effectiveOpacity": 0.001,
+            "ancestorsVisible": true,
+            "rect": {
+              "x": -94.34739685058594,
+              "y": -59.21477127075195,
+              "w": 1724.7999267578125,
+              "h": 1095.100341796875,
+              "right": 1630.4525299072266,
+              "bottom": 1035.885570526123
+            },
+            "visibleRect": {
+              "x": 0,
+              "y": 0,
+              "right": 1440,
+              "bottom": 900,
+              "w": 1440,
+              "h": 900
+            },
+            "clipPath": "inset(0px 4.76191% 0px 0px)",
+            "currentSrc": "blob:https://eva-content-review.jdlagop.chatgpt.site/5faa56c5-a1a2-4469-beb6-1b87c0f3d8b8",
+            "position": "absolute",
+            "zIndex": "1",
+            "filter": "none",
+            "maskImage": "none",
+            "mixBlendMode": "normal",
+            "opaquePrecomposedTransport": true,
+            "ancestors": [
+              {
+                "tag": "VIDEO",
+                "class": "runner-arc-approach-return runner-arc-a-surface",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "clip",
+                "overflowY": "clip",
+                "rect": {
+                  "x": -94.34739685058594,
+                  "y": -59.21477127075195,
+                  "w": 1724.7999267578125,
+                  "h": 1095.100341796875,
+                  "right": 1630.4525299072266,
+                  "bottom": 1035.885570526123
+                }
+              },
+              {
+                "tag": "DIV",
+                "class": "runner-arc-approach",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "visible",
+                "overflowY": "visible",
+                "rect": {
+                  "x": -94.34739685058594,
+                  "y": 52.00210189819336,
+                  "w": 1642.6666259765625,
+                  "h": 924,
+                  "right": 1548.3192291259766,
+                  "bottom": 976.0021018981934
+                }
+              },
+              {
+                "tag": "DIV",
+                "class": "runner-arc-visual",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "visible",
+                "overflowY": "visible",
+                "rect": {
+                  "x": 0,
+                  "y": 0,
+                  "w": 1440,
+                  "h": 900,
+                  "right": 1440,
+                  "bottom": 900
+                }
+              },
+              {
+                "tag": "DIV",
+                "class": "runner-arc",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 0.001,
+                "overflowX": "hidden",
+                "overflowY": "hidden",
+                "rect": {
+                  "x": 0,
+                  "y": 0,
+                  "w": 1440,
+                  "h": 900,
+                  "right": 1440,
+                  "bottom": 900
+                }
+              },
+              {
+                "tag": "DIV",
+                "class": "stage",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "hidden",
+                "overflowY": "hidden",
+                "rect": {
+                  "x": 0,
+                  "y": 0,
+                  "w": 1440,
+                  "h": 900,
+                  "right": 1440,
+                  "bottom": 900
+                }
+              },
+              {
+                "tag": "SECTION",
+                "class": "scroll-journey opening-runner",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "visible",
+                "overflowY": "visible",
+                "rect": {
+                  "x": 0,
+                  "y": -12,
+                  "w": 1440,
+                  "h": 3078,
+                  "right": 1440,
+                  "bottom": 3066
+                }
+              },
+              {
+                "tag": "MAIN",
+                "class": "hero-entrance",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "visible",
+                "overflowY": "visible",
+                "rect": {
+                  "x": 0,
+                  "y": -12,
+                  "w": 1440,
+                  "h": 19679.75,
+                  "right": 1440,
+                  "bottom": 19667.75
+                }
+              },
+              {
+                "tag": "BODY",
+                "class": "",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "visible",
+                "overflowY": "visible",
+                "rect": {
+                  "x": 0,
+                  "y": -12,
+                  "w": 1440,
+                  "h": 19679.75,
+                  "right": 1440,
+                  "bottom": 19667.75
+                }
+              },
+              {
+                "tag": "HTML",
+                "class": "",
+                "display": "block",
+                "visibility": "visible",
+                "opacity": 1,
+                "overflowX": "visible",
+                "overflowY": "visible",
+                "rect": {
+                  "x": 0,
+                  "y": -12,
+                  "w": 1440,
+                  "h": 19679.75,
+                  "right": 1440,
+                  "bottom": 19667.75
+                }
+              }
+            ]
+          },
+          "stacking": {
+            "sameParent": true,
+            "reverseLaterSibling": true
+          }
+        },
+        "nativePresentationOwner": "unknown",
+        "nativePresentations": null,
+        "nativePresentation": null,
+        "nativeConversions": {
+          "totalCopies": 5,
+          "midMovieCopies": 0,
+          "midEvents": []
+        },
+        "videoRect": {
+          "x": -94.34739685058594,
+          "y": -59.21477127075195,
+          "w": 1724.7999267578125,
+          "h": 1095.100341796875,
+          "right": 1630.4525299072266,
+          "bottom": 1035.885570526123
+        },
+        "pictureRect": {
+          "x": -94.34739685058594,
+          "y": 52.00744622851175,
+          "w": 1642.6665969122023,
+          "h": 923.9999607631139,
+          "right": 1548.3192000616164,
+          "bottom": 976.0074069916257
+        },
+        "face": {
+          "nose": [
+            572.9859081449963,
+            441.2852074759347
+          ],
+          "chin": [
+            487.4303562224858,
+            578.1740905519516
+          ]
+        },
+        "native": {
+          "source": "https://raw.githubusercontent.com/imthejuandi/EvaRebranded/744858acfbf66e3dad1cc7ef9c2b91a8fcc72b73/public/art/runner-scroll/owner-524b-restored-20261208/approach-complete-60-desktop.mp4",
+          "current": "blob:https://eva-content-review.jdlagop.chatgpt.site/84618abc-ef2d-4985-9aff-ba55192fb361",
+          "time": 0,
+          "width": 2016,
+          "height": 1280,
+          "rate": 1,
+          "ready": 4,
+          "error": null,
+          "paused": true,
+          "visibility": "visible",
+          "opacity": 1,
+          "filter": "none",
+          "clipPath": "inset(0px 4.76191% 0px 0px)",
+          "packed": true,
+          "precomposed": true,
+          "picture": {
+            "x": 0,
+            "y": 130,
+            "width": 1920,
+            "height": 1080
+          },
+          "encodedWidth": 2016,
+          "encodedHeight": 1280
+        },
+        "reverse": {
+          "source": "https://raw.githubusercontent.com/imthejuandi/EvaRebranded/744858acfbf66e3dad1cc7ef9c2b91a8fcc72b73/public/art/runner-scroll/owner-524b-restored-20261208/approach-complete-reverse-60-desktop.mp4",
+          "time": 4.9816,
+          "width": 2016,
+          "height": 1280,
+          "rate": 1,
+          "current": "blob:https://eva-content-review.jdlagop.chatgpt.site/5faa56c5-a1a2-4469-beb6-1b87c0f3d8b8",
+          "paused": true,
+          "visibility": "visible",
+          "opacity": 1,
+          "clipPath": "inset(0px 4.76191% 0px 0px)",
+          "packed": true,
+          "precomposed": true,
+          "picture": {
+            "x": 0,
+            "y": 130,
+            "width": 1920,
+            "height": 1080
+          },
+          "encodedWidth": 2016,
+          "encodedHeight": 1280
+        },
+        "B": {
+          "src": null,
+          "hidden": true,
+          "opacity": 0
+        },
+        "edgeHidden": true,
+        "bridge": {
+          "originalRunnerBridge": "true",
+          "originalBridgeAlpha": "0",
+          "originalBridgeClock": "primary-a",
+          "originalBridgeSource": "native-precomposed",
+          "originalBridgeOwnership": "none",
+          "originalBridgePackedWidth": "2016",
+          "originalBridgePackedHeight": "1280",
+          "originalBridgePackedStampLeft": "1984",
+          "originalBridgePackedGuardWidth": "64",
+          "originalBridgePackedSnapshotBytes": "0",
+          "originalBridgePackedProbeBytes": "72",
+          "originalBridgeDecodedBytes": "0",
+          "originalBridgeDecodedSheets": "",
+          "originalBridgeStripCopies": "0",
+          "originalBridgeSampleReads": "0",
+          "originalBridgeProjectionDraws": "0",
+          "originalBridgeSnapshotKind": "native-precomposed",
+          "originalBridgeSnapshotSerial": "",
+          "originalBridgePaintedSnapshotSerial": "",
+          "originalBridgeStampValid": "not-sampled",
+          "originalBridgeSourceProvenance": "native-presentation",
+          "originalBridgeAdmissionReads": "3",
+          "originalBridgeAdmissionReady": "true",
+          "originalBridgeAdmissionFrame": "5",
+          "originalBridgeAdmissionDirection": "reverse",
+          "originalBridgeSourceFrame": "0",
+          "originalBridgePresentationSerial": "4",
+          "originalBridgePrimaryDirection": "reverse",
+          "originalBridgePrimaryNativeFrame": "299",
+          "originalBridgeSourceEpoch": "5",
+          "originalBridgeError": "",
+          "originalBridgeStatus": "ready",
+          "originalBridgeCameraFrame": "0",
+          "originalBridgeLogicalFrame": "0",
+          "originalBridgeExpectedFrame": "0",
+          "originalBridgePresentedFrame": "0",
+          "originalBridgePhaseError": "0",
+          "originalBridgeDirection": "reverse",
+          "originalBridgePlaybackRate": "1",
+          "originalBridgeEndpointProbeSerial": "1",
+          "originalBridgeEndpointProbeDirection": "reverse",
+          "originalBridgeEndpointProbeFrame": "0",
+          "originalBridgeEndpointProbeValid": "true",
+          "originalBridgeEndpointProbeError": ""
+        },
+        "bridgeAlpha": 0,
+        "bridgeHidden": true,
+        "focusHidden": true,
+        "focus": {},
+        "noOldFist": true,
+        "topazCount": 0,
+        "originalCount": 1,
+        "openingBottom": 3066,
+        "overflow": false,
+        "viewport": [
+          1440,
+          900
+        ],
+        "devicePixelRatio": 1,
+        "focusId": "",
+        "hero": {
+          "time": 3.8775,
+          "paused": false,
+          "rate": 1,
+          "signal": "3.883"
+        },
+        "returnCover": {
+          "source": "actual-hero-frame-195-pixel-verified",
+          "projection": "316.7698058307665,23.681649994543363,0.9083407890750061",
+          "backingBytes": "5184000",
+          "prepared": "true",
+          "hidden": false,
+          "width": 1440,
+          "height": 900,
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 900,
+            "right": 1440,
+            "bottom": 900
+          },
+          "opacity": 0,
+          "display": "block",
+          "visibility": "visible",
+          "zIndex": "10"
+        },
+        "photoField": {
+          "opacity": 0,
+          "background": "linear-gradient(rgba(0, 0, 0, 0) 900px, rgb(12, 16, 17) 949.5px)"
+        },
+        "controls": {
+          "rect": {
+            "x": 1186.984375,
+            "y": 12,
+            "w": 205.015625,
+            "h": 44,
+            "right": 1392,
+            "bottom": 56
+          },
+          "original": "true",
+          "background": "rgba(11, 16, 16, 0.82)",
+          "color": "rgb(243, 238, 229)",
+          "shadow": "none",
+          "visibility": "hidden",
+          "children": [
+            {
+              "text": "See the data",
+              "rect": {
+                "x": 1192.984375,
+                "y": 12,
+                "w": 83.734375,
+                "h": 44,
+                "right": 1276.71875,
+                "bottom": 56
+              },
+              "color": "rgb(243, 238, 229)",
+              "fontSize": "13px",
+              "shadow": "rgb(11, 16, 16) 0px 1px 5px"
+            },
+            {
+              "text": "Skip animation",
+              "rect": {
+                "x": 1290.71875,
+                "y": 12,
+                "w": 95.28125,
+                "h": 44,
+                "right": 1386,
+                "bottom": 56
+              },
+              "color": "rgb(243, 238, 229)",
+              "fontSize": "13px",
+              "shadow": "rgb(11, 16, 16) 0px 1px 5px"
+            }
+          ]
+        },
+        "static": {
+          "cinematic": "true",
+          "image": null,
+          "portrait": null,
+          "poster": {
+            "x": 744.46875,
+            "y": 3066,
+            "w": 695.515625,
+            "h": 194.65625,
+            "right": 1439.984375,
+            "bottom": 3260.65625
+          },
+          "nose": null,
+          "chin": null,
+          "text": "Understand what your body’s data means—and follow how it changes.\n\nStart for free\n\n5 free report uploads per account"
+        }
+      },
+      "input": {
+        "type": "wheel",
+        "t": 9268.90000000596,
+        "arc": {
+          "arcBeat": "approach",
+          "arcMode": "trigger",
+          "runnerScene": "centered",
+          "runnerSourceProfile": "original-continuity",
+          "originalRunnerPacked": "true",
+          "originalNativeComposite": "true",
+          "nativeADirection": "forward",
+          "runnerRefinement": "review-b02",
+          "arcLightStillReady": "false",
+          "arcApproachReady": "true",
+          "arcLightReady": "false",
+          "arcCut": "live",
+          "arcStatLayout": "columns",
+          "nativeAHeld": "false",
+          "cameraFrame": "3",
+          "cameraTravel": "0.010909",
+          "originalSourceBottom": "975.30392",
+          "originalSourceLeft": "-94.20403",
+          "arcDirection": "forward",
+          "returnFromPortrait": "false",
+          "paintedCut": "true",
+          "arcLightHold": "false",
+          "arcProgress": "0.240",
+          "arcInput": "0.013",
+          "arcMediaPosition": "0.01/0.00",
+          "ownerPrimaryEntryPixelReady": "true",
+          "ownerPreludeLogVelocity": "0.359541",
+          "ownerPreludeSeconds": "0.9667",
+          "ownerHeroProjection": "{\"scale\":0.9307053850043451,\"left\":306.50863017580167,\"top\":16.6610539835357}",
+          "ownerHeroPrelude": "grown",
+          "ownerHeroPreludeMix": "1.000000",
+          "ownerHeroPreludeGate": "195",
+          "ownerHeroCaptureState": "{\"width\":864,\"height\":1080,\"ready\":4,\"seeking\":false,\"paused\":false,\"time\":3.26}",
+          "ownerHeroRasterReads": "1",
+          "ownerHeroRasterCapturedFrame": "195",
+          "ownerHeroRasterHintFrame": "195",
+          "ownerHeroRasterVerifiedFrame": "",
+          "ownerHeroRasterSubjectPixels": "1389",
+          "ownerHeroCaptureFrame": "195",
+          "ownerHeroCaptureProof": "actual-native-video-raster",
+          "ownerHeroCaptureFailure": "",
+          "ownerHeroCaptureWaiting": "false",
+          "ownerLiveHandoff": "true",
+          "arcHandoff": "3.250",
+          "arcIntent": "1",
+          "ownerLivePresentedMedia": "3.316667",
+          "ownerLiveElapsed": "0.066667",
+          "approachSource": "video",
+          "originalBridgeClockBlocked": "false"
+        }
+      },
+      "pass": true
+    }
+  ]
+}

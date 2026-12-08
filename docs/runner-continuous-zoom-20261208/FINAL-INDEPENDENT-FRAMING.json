@@ -1,0 +1,572 @@
+{
+  "timestampUTC": "2026-12-08T13:22:34.441921+00:00",
+  "reviewer": "arm_crop_diagnosis; desktop contact sheets additionally independently read by review_handoff_design",
+  "scope": "Final C3 rendered framing and evidence readability only; supplied screenshots and every contact sheet in FRAME-INDEX. No browser, runtime/media edits, generation, deployment or performance conclusions.",
+  "verdict": "PASS_RENDERED_FRAMING_SCOPED",
+  "fullResolutionReviewed": [
+    "final-flow/browser-393-Q.jpg",
+    "final-flow/browser-393-E.jpg",
+    "final-timing/393x844-en-at30-Q.jpg",
+    "final-timing/393x844-en-at30-E.jpg",
+    "final-flow/browser-1440-Q.jpg",
+    "final-flow/browser-1440-E.jpg"
+  ],
+  "contactSheetsReviewed": [
+    "/workspace/eva-runner-final/QA/runner-continuous-zoom-20261208/rendered-1440x900-en-ALL-0000.jpg",
+    "/workspace/eva-runner-final/QA/runner-continuous-zoom-20261208/rendered-1440x900-en-ALL-0072.jpg",
+    "/workspace/eva-runner-final/QA/runner-continuous-zoom-20261208/rendered-1440x900-en-ALL-0144.jpg",
+    "/workspace/eva-runner-final/QA/runner-continuous-zoom-20261208/rendered-1440x900-en-ALL-0216.jpg",
+    "/workspace/eva-runner-final/QA/runner-continuous-zoom-20261208/rendered-393x724-es-ALL-0000.jpg",
+    "/workspace/eva-runner-final/QA/runner-continuous-zoom-20261208/rendered-393x724-es-ALL-0072.jpg",
+    "/workspace/eva-runner-final/QA/runner-continuous-zoom-20261208/rendered-393x724-es-ALL-0144.jpg",
+    "/workspace/eva-runner-final/QA/runner-continuous-zoom-20261208/rendered-393x724-es-ALL-0216.jpg",
+    "/workspace/eva-runner-final/QA/runner-continuous-zoom-20261208/rendered-393x724-es-ALL-0288.jpg",
+    "/workspace/eva-runner-final/QA/runner-continuous-zoom-20261208/rendered-393x844-en-ALL-0000.jpg",
+    "/workspace/eva-runner-final/QA/runner-continuous-zoom-20261208/rendered-393x844-en-ALL-0072.jpg",
+    "/workspace/eva-runner-final/QA/runner-continuous-zoom-20261208/rendered-393x844-en-ALL-0144.jpg",
+    "/workspace/eva-runner-final/QA/runner-continuous-zoom-20261208/rendered-393x844-en-ALL-0216.jpg",
+    "/workspace/eva-runner-final/QA/runner-continuous-zoom-20261208/rendered-393x844-en-ALL-0288.jpg"
+  ],
+  "capturedFramesRepresented": 860,
+  "findings": [
+    "All six full-resolution Q/E views show the complete main face, crown and chin without an internal hard lower photographic cutoff.",
+    "Both phone E layouts show the complete intro, 10% and 46% rows, both source links and final source context. No clipped statistic or internal reading scroll is visible at these normal text settings.",
+    "C3 upper shade is softened; phone crown remains rounded below the upper ink. The shorter ES face/chin stays above the narrow bottom E ink transition.",
+    "Q/E affine camera matrices match exactly in all three final-timing profiles; photographic lighting changes without a framing jump.",
+    "All 14 contact sheets were visually read. No obvious blank frame, doubled silhouette, abrupt framing snap or new internal lower image cutoff was observed among the 860 captured frames."
+  ],
+  "haloQualification": "The selected B02 light field extends beyond the top and left desktop viewport edges, so the whole oval halo is not visible. Its right feather is continuous. The two phone head crowns retain a rounded halo; neither has a hard flat head cutoff. This approves the preserved B02 composition, not a new fully bounded halo shape.",
+  "minimalChangesNeeded": [],
+  "geometryReceipts": [
+    {
+      "profile": {
+        "w": 393,
+        "h": 844,
+        "l": "en",
+        "startFrame": 30
+      },
+      "qCamera": "matrix(0.882938, 0, 0, 0.882938, -176.1, 112.7)",
+      "eCamera": "matrix(0.882938, 0, 0, 0.882938, -176.1, 112.7)",
+      "sameQECamera": true,
+      "evidenceOverflow": false,
+      "evidenceBottom": 830,
+      "viewportHeight": 844,
+      "sourceBottom": 857.9056149437314,
+      "nose": [
+        362.0953805106027,
+        426.659311567034
+      ],
+      "chin": [
+        293.0959719703311,
+        537.0583652314685
+      ]
+    },
+    {
+      "profile": {
+        "w": 393,
+        "h": 724,
+        "l": "es",
+        "startFrame": 130
+      },
+      "qCamera": "matrix(0.909171, 0, 0, 0.909171, -126.525, 126.388)",
+      "eCamera": "matrix(0.909171, 0, 0, 0.909171, -126.525, 126.388)",
+      "sameQECamera": true,
+      "evidenceOverflow": false,
+      "evidenceBottom": 710,
+      "viewportHeight": 724,
+      "sourceBottom": 784.627571590363,
+      "nose": [
+        348.865606762114,
+        403.70545087541853
+      ],
+      "chin": [
+        287.9180674477229,
+        501.2215137784443
+      ]
+    },
+    {
+      "profile": {
+        "w": 1440,
+        "h": 900,
+        "l": "en",
+        "startFrame": 230
+      },
+      "qCamera": "matrix(1.02667, 0, 0, 1.02667, -81.2044, -12)",
+      "eCamera": "matrix(1.02667, 0, 0, 1.02667, -81.2044, -12)",
+      "sameQECamera": true,
+      "evidenceOverflow": false,
+      "evidenceBottom": 689,
+      "viewportHeight": 900,
+      "sourceBottom": 912.0053050934323,
+      "nose": [
+        586.1289058866955,
+        377.28310557774137
+      ],
+      "chin": [
+        500.573353964185,
+        514.1719886537583
+      ]
+    }
+  ],
+  "existingFlowReceipts": {
+    "profiles": 3,
+    "checks": 36,
+    "allPass": true
+  },
+  "ownBeforeAfterSourceHashes": [
+    {
+      "file": "components/story/RunnerScrollArc.tsx",
+      "before": "33d722717a289595acc022ad08b251d59eb9fcfdb90e128522fae67b8f3579eb",
+      "after": "33d722717a289595acc022ad08b251d59eb9fcfdb90e128522fae67b8f3579eb",
+      "match": true
+    },
+    {
+      "file": "components/story/runner-scroll-arc.css",
+      "before": "97779a625a689c220664ef6d44e433594a5117390c0e5e3c20197b08c91261de",
+      "after": "97779a625a689c220664ef6d44e433594a5117390c0e5e3c20197b08c91261de",
+      "match": true
+    },
+    {
+      "file": "components/story/runner-original-camera.ts",
+      "before": "2451aa79f950db475d9c057d5683ed763388b9fd40096dcc955d6e9b767e06e1",
+      "after": "2451aa79f950db475d9c057d5683ed763388b9fd40096dcc955d6e9b767e06e1",
+      "match": true
+    }
+  ],
+  "finalTimingBindingChecks": [
+    {
+      "kind": "source",
+      "file": "components/story/ReportUnderstanding.tsx",
+      "expected": "55d43a8a9b7caeb5cff64c6160432554acce9da3da988ab9bf8578ff2f9ca8d2",
+      "actual": "55d43a8a9b7caeb5cff64c6160432554acce9da3da988ab9bf8578ff2f9ca8d2",
+      "match": true
+    },
+    {
+      "kind": "source",
+      "file": "components/story/RunnerScrollArc.tsx",
+      "expected": "33d722717a289595acc022ad08b251d59eb9fcfdb90e128522fae67b8f3579eb",
+      "actual": "33d722717a289595acc022ad08b251d59eb9fcfdb90e128522fae67b8f3579eb",
+      "match": true
+    },
+    {
+      "kind": "source",
+      "file": "components/story/report-understanding.css",
+      "expected": "a77b5b06875a61d779ea819a8967a5f18150dc3a68a930ca6549315bf7c7bcf5",
+      "actual": "a77b5b06875a61d779ea819a8967a5f18150dc3a68a930ca6549315bf7c7bcf5",
+      "match": true
+    },
+    {
+      "kind": "source",
+      "file": "components/story/runner-backlight.ts",
+      "expected": "d1694c70e0f3501d2179b4d2f0e4aefe3b8ade130bab15511fab5e1bfb1e8705",
+      "actual": "d1694c70e0f3501d2179b4d2f0e4aefe3b8ade130bab15511fab5e1bfb1e8705",
+      "match": true
+    },
+    {
+      "kind": "source",
+      "file": "components/story/runner-camera-data.json",
+      "expected": "4c616fb2e81873a9a7d5b510aad50ed738b40f63d1f7853b41feb5049eb2405a",
+      "actual": "4c616fb2e81873a9a7d5b510aad50ed738b40f63d1f7853b41feb5049eb2405a",
+      "match": true
+    },
+    {
+      "kind": "source",
+      "file": "components/story/runner-focus-frames.ts",
+      "expected": "15e4c803b7023284e9a8f3e5dc88a883db3d048c88014c1dd10ffd95890fea26",
+      "actual": "15e4c803b7023284e9a8f3e5dc88a883db3d048c88014c1dd10ffd95890fea26",
+      "match": true
+    },
+    {
+      "kind": "source",
+      "file": "components/story/runner-original-bridge.ts",
+      "expected": "3c02c504de0005a16f2b9a242ba9b87c8c6dc2cc1261d268bb3c13e37fba22f9",
+      "actual": "3c02c504de0005a16f2b9a242ba9b87c8c6dc2cc1261d268bb3c13e37fba22f9",
+      "match": true
+    },
+    {
+      "kind": "source",
+      "file": "components/story/runner-original-camera.ts",
+      "expected": "2451aa79f950db475d9c057d5683ed763388b9fd40096dcc955d6e9b767e06e1",
+      "actual": "2451aa79f950db475d9c057d5683ed763388b9fd40096dcc955d6e9b767e06e1",
+      "match": true
+    },
+    {
+      "kind": "source",
+      "file": "components/story/runner-original-handoff.json",
+      "expected": "62acf42ee27c40720804ac3ca30fd9665583a352881648b53f6a7f3ef66011ee",
+      "actual": "62acf42ee27c40720804ac3ca30fd9665583a352881648b53f6a7f3ef66011ee",
+      "match": true
+    },
+    {
+      "kind": "source",
+      "file": "components/story/runner-original-review.tsx",
+      "expected": "4634aa0abbe1f8529adc25612ad68e8d445e2767425102c1db933141830feea6",
+      "actual": "4634aa0abbe1f8529adc25612ad68e8d445e2767425102c1db933141830feea6",
+      "match": true
+    },
+    {
+      "kind": "source",
+      "file": "components/story/runner-original-source.json",
+      "expected": "a6ad9c69e9b11ee8f89d5c152a8c6121bf0b9be0f5b62c05e8faa11081758297",
+      "actual": "a6ad9c69e9b11ee8f89d5c152a8c6121bf0b9be0f5b62c05e8faa11081758297",
+      "match": true
+    },
+    {
+      "kind": "source",
+      "file": "components/story/runner-original-support.json",
+      "expected": "d5e48a7cc7ea5e8b4bcaf426d57b500a50f28667c373d41ac967d58959618c4b",
+      "actual": "d5e48a7cc7ea5e8b4bcaf426d57b500a50f28667c373d41ac967d58959618c4b",
+      "match": true
+    },
+    {
+      "kind": "source",
+      "file": "components/story/runner-reading-clock.ts",
+      "expected": "ba89cce4df43ba420aa17d6ec95c63cae15edc63cd7ab7d0c029d06360353176",
+      "actual": "ba89cce4df43ba420aa17d6ec95c63cae15edc63cd7ab7d0c029d06360353176",
+      "match": true
+    },
+    {
+      "kind": "source",
+      "file": "components/story/runner-scroll-arc.css",
+      "expected": "97779a625a689c220664ef6d44e433594a5117390c0e5e3c20197b08c91261de",
+      "actual": "97779a625a689c220664ef6d44e433594a5117390c0e5e3c20197b08c91261de",
+      "match": true
+    },
+    {
+      "kind": "source",
+      "file": "components/story/runner-trigger-player.ts",
+      "expected": "e6c5864bbd74572a289954282c9e7b5d0e031ace9a1b46a383a37ef6236fb447",
+      "actual": "e6c5864bbd74572a289954282c9e7b5d0e031ace9a1b46a383a37ef6236fb447",
+      "match": true
+    },
+    {
+      "kind": "source",
+      "file": "components/story/use-runner-video-source.ts",
+      "expected": "6a2cca65f837b26c1eb926161f6af3fbad23b04cfce7313a2e1ee7aef81d7df2",
+      "actual": "6a2cca65f837b26c1eb926161f6af3fbad23b04cfce7313a2e1ee7aef81d7df2",
+      "match": true
+    },
+    {
+      "kind": "source",
+      "file": "lib/hero-layout.ts",
+      "expected": "12f6db691eeead72cd55615e1ac04fea3d9c2b0ebb9a57a957d7e273ef3f96f0",
+      "actual": "12f6db691eeead72cd55615e1ac04fea3d9c2b0ebb9a57a957d7e273ef3f96f0",
+      "match": true
+    },
+    {
+      "kind": "source",
+      "file": "public/art/runner-scroll/light-60-desktop.mp4",
+      "expected": "f006bf1d6a44edfb4c39a9278a2ce9e0cf216838b5fc4e650bc57f33c62f7584",
+      "actual": "f006bf1d6a44edfb4c39a9278a2ce9e0cf216838b5fc4e650bc57f33c62f7584",
+      "match": true
+    },
+    {
+      "kind": "source",
+      "file": "public/art/runner-scroll/owner-524b-restored-20261208/approach-complete-60-desktop.mp4",
+      "expected": "ee38ce4d69f4f37be2910a5c938fc6b2d1fa52d12c6787cf167e838ae33fe15a",
+      "actual": "ee38ce4d69f4f37be2910a5c938fc6b2d1fa52d12c6787cf167e838ae33fe15a",
+      "match": true
+    },
+    {
+      "kind": "source",
+      "file": "public/art/runner-scroll/owner-524b-restored-20261208/approach-complete-hold-60-desktop.png",
+      "expected": "4cd64c953115b4a991eab78e7dece8581848242f00850042038a8cb2acf10fe6",
+      "actual": "4cd64c953115b4a991eab78e7dece8581848242f00850042038a8cb2acf10fe6",
+      "match": true
+    },
+    {
+      "kind": "source",
+      "file": "public/art/runner-scroll/owner-524b-restored-20261208/approach-complete-reverse-60-desktop.mp4",
+      "expected": "0afc390152e9cccacc2bcb6eebf33801f13d12ce2513631131a229d4027e9109",
+      "actual": "0afc390152e9cccacc2bcb6eebf33801f13d12ce2513631131a229d4027e9109",
+      "match": true
+    },
+    {
+      "kind": "source",
+      "file": "public/art/runner-scroll/owner-524b-restored-20261208/focus-complete-desktop/00.webp",
+      "expected": "fed2be90cd76586beee798d7c2150ac1ff1465d0abb335b67fad2bbf502f45e6",
+      "actual": "fed2be90cd76586beee798d7c2150ac1ff1465d0abb335b67fad2bbf502f45e6",
+      "match": true
+    },
+    {
+      "kind": "source",
+      "file": "public/art/runner-scroll/owner-524b-restored-20261208/focus-complete-desktop/01.webp",
+      "expected": "66c76d851e2b9fbcf5a7cd407d4220a54d110f2bddc0988b021bb0344582cdf4",
+      "actual": "66c76d851e2b9fbcf5a7cd407d4220a54d110f2bddc0988b021bb0344582cdf4",
+      "match": true
+    },
+    {
+      "kind": "source",
+      "file": "public/art/runner-scroll/owner-524b-restored-20261208/focus-complete-desktop/02.webp",
+      "expected": "5decebfa487d9ce0b45408be38f4257d55e4c30fd1c8a7be65dd11018759d175",
+      "actual": "5decebfa487d9ce0b45408be38f4257d55e4c30fd1c8a7be65dd11018759d175",
+      "match": true
+    },
+    {
+      "kind": "source",
+      "file": "public/art/runner-scroll/owner-524b-restored-20261208/focus-complete-desktop/03.webp",
+      "expected": "5d1d9122bd761205e3daa2e545a7a34a66de834ba3f2f27586854f1f9c47b342",
+      "actual": "5d1d9122bd761205e3daa2e545a7a34a66de834ba3f2f27586854f1f9c47b342",
+      "match": true
+    },
+    {
+      "kind": "source",
+      "file": "public/art/runner-scroll/owner-524b-restored-20261208/focus-complete-desktop/04.webp",
+      "expected": "cf8359a20c6239e8628e889f566a48e8e94c09a3f446de179b8a3e192982f609",
+      "actual": "cf8359a20c6239e8628e889f566a48e8e94c09a3f446de179b8a3e192982f609",
+      "match": true
+    },
+    {
+      "kind": "source",
+      "file": "public/art/runner-scroll/owner-524b-restored-20261208/focus-complete-desktop/05.webp",
+      "expected": "a7d6e1dd35bab511e8b6d39ee635691c023c13e934c0664f992b24e4b7c67ae2",
+      "actual": "a7d6e1dd35bab511e8b6d39ee635691c023c13e934c0664f992b24e4b7c67ae2",
+      "match": true
+    },
+    {
+      "kind": "source",
+      "file": "public/art/runner-scroll/owner-524b-restored-20261208/focus-complete-desktop/06.webp",
+      "expected": "6bf0dd6c68c3c87e75bc266a83e587ff17c321ef087c5eeb2ca3930d35aaf25a",
+      "actual": "6bf0dd6c68c3c87e75bc266a83e587ff17c321ef087c5eeb2ca3930d35aaf25a",
+      "match": true
+    },
+    {
+      "kind": "source",
+      "file": "public/art/runner-scroll/owner-524b-restored-20261208/focus-complete-desktop/07.webp",
+      "expected": "b446b6fec9c9fabe136b87573e93cdbede9ad389861eb63480f007de9eda3784",
+      "actual": "b446b6fec9c9fabe136b87573e93cdbede9ad389861eb63480f007de9eda3784",
+      "match": true
+    },
+    {
+      "kind": "source",
+      "file": "public/art/runner-scroll/owner-524b-restored-20261208/focus-complete-desktop/08.webp",
+      "expected": "842b0a82f666f05baac3f3646b65f48688a042ed4f61ba960b6bd60b91c6b14a",
+      "actual": "842b0a82f666f05baac3f3646b65f48688a042ed4f61ba960b6bd60b91c6b14a",
+      "match": true
+    },
+    {
+      "kind": "source",
+      "file": "public/art/runner-scroll/owner-524b-restored-20261208/focus-complete-desktop/09.webp",
+      "expected": "065aa8b4890c1baca3ed344545a2a02b08476544940eb4d957ebfac8b3f8a32b",
+      "actual": "065aa8b4890c1baca3ed344545a2a02b08476544940eb4d957ebfac8b3f8a32b",
+      "match": true
+    },
+    {
+      "kind": "source",
+      "file": "public/art/runner-scroll/owner-524b-restored-20261208/focus-complete-desktop/native-preroll.webp",
+      "expected": "11f76901431a19e575909181333674833e30c635ee200a875e5a84df5390d572",
+      "actual": "11f76901431a19e575909181333674833e30c635ee200a875e5a84df5390d572",
+      "match": true
+    },
+    {
+      "kind": "source",
+      "file": "public/art/runner-scroll/owner-524b-restored-20261208/focus-complete-desktop/native-release.webp",
+      "expected": "1e88df480f0b6b699917173f52e9abd66923dfb2dee64eb2f9e0bfdc35c39220",
+      "actual": "1e88df480f0b6b699917173f52e9abd66923dfb2dee64eb2f9e0bfdc35c39220",
+      "match": true
+    },
+    {
+      "kind": "source",
+      "file": "public/art/runner-scroll/review-b02/hold-native.png",
+      "expected": "4ce20dce98f0c7c179631c640361f903eaa96cb386cf2ff915805b878da297af",
+      "actual": "4ce20dce98f0c7c179631c640361f903eaa96cb386cf2ff915805b878da297af",
+      "match": true
+    },
+    {
+      "kind": "source",
+      "file": "components/story/ScrollStory.tsx",
+      "expected": "2b0da024dce8f13eee96d0184e48ceaeb409801d58fef82e852a03f14a8fddf3",
+      "actual": "2b0da024dce8f13eee96d0184e48ceaeb409801d58fef82e852a03f14a8fddf3",
+      "match": true
+    },
+    {
+      "kind": "compiled",
+      "file": "_next/static/chunks/ScrollStory-D1jB9xOm.js",
+      "expected": "ba3c49482f770a3fa6da563419c449d278e80f4ae89477a630a3248a05f915ea",
+      "actual": "ba3c49482f770a3fa6da563419c449d278e80f4ae89477a630a3248a05f915ea",
+      "match": true
+    },
+    {
+      "kind": "compiled",
+      "file": "_next/static/css/AboutPage.Be8-cOQV.css",
+      "expected": "e1971d526c7cfcd253edf19aac8a06bc4bff593e67a6a496909ac93c713632fb",
+      "actual": "e1971d526c7cfcd253edf19aac8a06bc4bff593e67a6a496909ac93c713632fb",
+      "match": true
+    },
+    {
+      "kind": "compiled",
+      "file": "_next/static/css/AdminPage.5lzKqAIC.css",
+      "expected": "6ac2976b361fd3a85272e13de7a4ae244388b427a511c352fbf5bd36bd8e0f1f",
+      "actual": "6ac2976b361fd3a85272e13de7a4ae244388b427a511c352fbf5bd36bd8e0f1f",
+      "match": true
+    },
+    {
+      "kind": "compiled",
+      "file": "_next/static/css/ArchivePage.CWkr5rv8.css",
+      "expected": "86c57766a9b2ec5a28c257b11e848ae213411ed6245465344942de552343e4e4",
+      "actual": "86c57766a9b2ec5a28c257b11e848ae213411ed6245465344942de552343e4e4",
+      "match": true
+    },
+    {
+      "kind": "compiled",
+      "file": "_next/static/css/BetaPage.K_3bIwkj.css",
+      "expected": "225e684c3866f6fbddc26180d08daa64772268b218c334d57091e2a68d5cd7cf",
+      "actual": "225e684c3866f6fbddc26180d08daa64772268b218c334d57091e2a68d5cd7cf",
+      "match": true
+    },
+    {
+      "kind": "compiled",
+      "file": "_next/static/css/ContactPage.Df4KjPcp.css",
+      "expected": "39ac5603e6f908501317830ef054efa2f1447227e2eff6d25ec189d0c3b9a99f",
+      "actual": "39ac5603e6f908501317830ef054efa2f1447227e2eff6d25ec189d0c3b9a99f",
+      "match": true
+    },
+    {
+      "kind": "compiled",
+      "file": "_next/static/css/DashboardPage.BXM3EAxk.css",
+      "expected": "20eb77c3f817bafcedaab2bda9f559fcfd40ce40f68abb11c9c4f4e724bec3fd",
+      "actual": "20eb77c3f817bafcedaab2bda9f559fcfd40ce40f68abb11c9c4f4e724bec3fd",
+      "match": true
+    },
+    {
+      "kind": "compiled",
+      "file": "_next/static/css/DeletionPage.BFmvd4n7.css",
+      "expected": "85ac2bdaed69c54665cde8002a255022d188a45483bc4956d2d04e7a7593c074",
+      "actual": "85ac2bdaed69c54665cde8002a255022d188a45483bc4956d2d04e7a7593c074",
+      "match": true
+    },
+    {
+      "kind": "compiled",
+      "file": "_next/static/css/EditorialReveal.BXzJO1JE.css",
+      "expected": "3e77cda21f7c1bb6c6bf381dde0dc1d76c569bf7459b2172c7450feec9148321",
+      "actual": "3e77cda21f7c1bb6c6bf381dde0dc1d76c569bf7459b2172c7450feec9148321",
+      "match": true
+    },
+    {
+      "kind": "compiled",
+      "file": "_next/static/css/JournalPage.CbE9saou.css",
+      "expected": "35f06689d16386c4d4f1123a50d6c5671dac183a261d7f61b37a0a83c0b395f3",
+      "actual": "35f06689d16386c4d4f1123a50d6c5671dac183a261d7f61b37a0a83c0b395f3",
+      "match": true
+    },
+    {
+      "kind": "compiled",
+      "file": "_next/static/css/LabsPage.BGP4a0zF.css",
+      "expected": "f749805a175015805906a75f0e0ee46b2c9ca49d083624de9ffcdb4e59b0e405",
+      "actual": "f749805a175015805906a75f0e0ee46b2c9ca49d083624de9ffcdb4e59b0e405",
+      "match": true
+    },
+    {
+      "kind": "compiled",
+      "file": "_next/static/css/MethodPage.BMaUmCux.css",
+      "expected": "0d89e62c4c07b23de45a6aa90dd9ddf752b2bc0515842b53e595f705c9d23426",
+      "actual": "0d89e62c4c07b23de45a6aa90dd9ddf752b2bc0515842b53e595f705c9d23426",
+      "match": true
+    },
+    {
+      "kind": "compiled",
+      "file": "_next/static/css/PricingPage.D684tf9j.css",
+      "expected": "a9d51207c2d45fd3e23059a2a3fe087917e94e1e37af053ec9a59e2157fde3e4",
+      "actual": "a9d51207c2d45fd3e23059a2a3fe087917e94e1e37af053ec9a59e2157fde3e4",
+      "match": true
+    },
+    {
+      "kind": "compiled",
+      "file": "_next/static/css/RestoredContent.BOzw_eQe.css",
+      "expected": "238f5bdcd6154c85c5bf87935fad96443053919e3808cb33d8fb99d83dbcb004",
+      "actual": "238f5bdcd6154c85c5bf87935fad96443053919e3808cb33d8fb99d83dbcb004",
+      "match": true
+    },
+    {
+      "kind": "compiled",
+      "file": "_next/static/css/RunnerUpscaleReview.CxoVunAS.css",
+      "expected": "2b31945cad262cffbe47d1e770048bcf562dc624ccb514f577b3a800152a045f",
+      "actual": "2b31945cad262cffbe47d1e770048bcf562dc624ccb514f577b3a800152a045f",
+      "match": true
+    },
+    {
+      "kind": "compiled",
+      "file": "_next/static/css/RunnerVersionsReview.DKBflmJ6.css",
+      "expected": "25af327cd3e59fe725e955bfbc64330f8e0cfe15496c12fc1edc1b039e938102",
+      "actual": "25af327cd3e59fe725e955bfbc64330f8e0cfe15496c12fc1edc1b039e938102",
+      "match": true
+    },
+    {
+      "kind": "compiled",
+      "file": "_next/static/css/SciencePage.wy0NCIyX.css",
+      "expected": "36e1e51895231d48b613b31e29c0a194ea0d207b2271f29fceeb9a580123b09b",
+      "actual": "36e1e51895231d48b613b31e29c0a194ea0d207b2271f29fceeb9a580123b09b",
+      "match": true
+    },
+    {
+      "kind": "compiled",
+      "file": "_next/static/css/ScrollStory.CAwBrHTC.css",
+      "expected": "6c31721e16138ee6e4809b60b6400a6a0f6ff7bf49e0a431b2b456b738e4f589",
+      "actual": "6c31721e16138ee6e4809b60b6400a6a0f6ff7bf49e0a431b2b456b738e4f589",
+      "match": true
+    },
+    {
+      "kind": "compiled",
+      "file": "_next/static/css/SourceStory.aYBhwOWN.css",
+      "expected": "6c00771cfbc5db6be1e58105a7f9944c4043d372a9c08f426bfa726e00b1bb51",
+      "actual": "6c00771cfbc5db6be1e58105a7f9944c4043d372a9c08f426bfa726e00b1bb51",
+      "match": true
+    },
+    {
+      "kind": "compiled",
+      "file": "_next/static/css/TassoFilmOptions._dBTAgc4.css",
+      "expected": "0f53a8aa8a399b120709d2edf355fb874e4d54c8eb277d766288684a54eed7ac",
+      "actual": "0f53a8aa8a399b120709d2edf355fb874e4d54c8eb277d766288684a54eed7ac",
+      "match": true
+    },
+    {
+      "kind": "compiled",
+      "file": "_next/static/css/TassoFilmProcess.BKC_v_n0.css",
+      "expected": "21e191582f832f60922b5c6e398552cb148f3ec8a48c5fe01a3799743df8a65e",
+      "actual": "21e191582f832f60922b5c6e398552cb148f3ec8a48c5fe01a3799743df8a65e",
+      "match": true
+    },
+    {
+      "kind": "compiled",
+      "file": "_next/static/css/TassoScrollReview.DBthtNTB.css",
+      "expected": "d2bb60084914e35e49ca0cf78590e2d09ef45fff91eb067a865833d486555136",
+      "actual": "d2bb60084914e35e49ca0cf78590e2d09ef45fff91eb067a865833d486555136",
+      "match": true
+    },
+    {
+      "kind": "compiled",
+      "file": "_next/static/css/TassoVideoProcess.x5jaZuYt.css",
+      "expected": "950873a2f123291446df01edfe71a314350ed9906c23591e6de05bf6fadfdb4a",
+      "actual": "950873a2f123291446df01edfe71a314350ed9906c23591e6de05bf6fadfdb4a",
+      "match": true
+    },
+    {
+      "kind": "compiled",
+      "file": "_next/static/css/index.DZyaUZYb.css",
+      "expected": "222ec3d6e7ef93e77048cd765017a5e5a5246f4f3429cffcf3e6288be16e0174",
+      "actual": "222ec3d6e7ef93e77048cd765017a5e5a5246f4f3429cffcf3e6288be16e0174",
+      "match": true
+    },
+    {
+      "kind": "compiled",
+      "file": "_next/static/css/panel-choice-playback.BUHKfrGM.css",
+      "expected": "6cf39bb4ffccab6467c7d4a0fb30690ba4e0085ca4d0075cf7c3e124bfee37f4",
+      "actual": "6cf39bb4ffccab6467c7d4a0fb30690ba4e0085ca4d0075cf7c3e124bfee37f4",
+      "match": true
+    }
+  ],
+  "bindingPass": true,
+  "reviewedImageSHA256": {
+    "final-flow/browser-393-Q.jpg": "e917da9c154d1ae9426d0823ed4d1f61f8e2368366288b1b411c98d9a2e75737",
+    "final-flow/browser-393-E.jpg": "067d22e8b0a384565dfa47e9f89820c524021102577f4475f4854e76a12af8ce",
+    "final-timing/393x844-en-at30-Q.jpg": "b942ae811d6556fa600501bbb2ff23a5b6e6b83635c40229a5206b48cfc53b02",
+    "final-timing/393x844-en-at30-E.jpg": "fd0978b41356e98a9646fbb9f23a0678c09a86fb0b52698663cc58391d6f8e1c",
+    "final-flow/browser-1440-Q.jpg": "86d8a10d4c244f6d127e2e21e91ade5178cd628dabccaed82440eeed18a063cc",
+    "final-flow/browser-1440-E.jpg": "2bc230fd4228f6cd461ceae6b69ae915a10c0da559c08eb847dea8d5f17b58f7"
+  },
+  "limits": [
+    "Only the three captured layout/language profiles were judged:393x844EN,393x724ES,1440x900EN.",
+    "Contact sheets cover every captured browser frame, not every native60fps film frame. Capture cadence varies and cannot prove absence of subcapture temporal faults.",
+    "No physical Safari, enlarged-text, performance or all-device claim is made."
+  ]
+}

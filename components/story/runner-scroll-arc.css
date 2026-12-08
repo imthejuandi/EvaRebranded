@@ -298,6 +298,22 @@
 }
 
 .runner-arc[data-runner-source-profile="original-continuity"] .runner-arc-value{justify-self:start}
+
+/* The smaller phone portrait leaves an upper reading area and a lower facts
+   area. Use both without shrinking type, clipping the second statistic, or
+   putting a source-photo edge inside the moving shot. The final line remains
+   at the bottom; the runner keeps the exact same Q/E camera behind the text. */
+@media(min-width:360px) and (max-width:720px) and (min-height:720px){
+  .runner-arc[data-original-native-composite="true"] .runner-arc-evidence{
+    position:absolute;inset:64px 0 max(14px,env(safe-area-inset-bottom,0px));
+    display:flex;flex-direction:column;max-height:none;overflow:visible;
+  }
+  .runner-arc[data-original-native-composite="true"] .runner-arc-evidence ul{margin-top:auto}
+  .runner-arc[data-original-native-composite="true"] .runner-arc-ink::before{
+    content:'';position:absolute;inset:0;opacity:var(--arc-data,0);
+    background:linear-gradient(to bottom,var(--runner-field,#0c1011) var(--arc-intro-ink-end,190px),transparent var(--arc-intro-ink-clear,210px));
+  }
+}
 .runner-arc-controls[data-original-runner-review="true"]{
   background:rgb(11 16 16 / .82);border-radius:3px;padding-inline:6px;
   max-width:calc(100% - 2 * var(--gutter));box-sizing:border-box;
