@@ -567,7 +567,8 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
       const frame=Math.round(video.currentTime*60)%300;
       if(!locked&&(frame<gate||frame>gate+1)&&now-heroReturnSeekAt>160){
         heroReturnSeekAt=now;
-        try{video.currentTime=gate/60;}catch{/* The bounded return cover recovers if this source cannot seek. */}
+        // Seek inside the frame: microsecond truncation can put gate/60 before its PTS.
+        try{video.currentTime=(gate+.25)/60;}catch{/* The bounded return cover recovers if this source cannot seek. */}
       }
       if(heroReturnCallback||typeof video.requestVideoFrameCallback!=='function')return;
       const watch=()=>{
@@ -601,7 +602,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
             &&heroSourceIdentity(video)===owned.source&&Math.abs(video.currentTime-pauseTime)<.001){
             acceptPose('native-rvfc16-synchronous-pause');return;
           }
-          try{video.currentTime=gate/60;}catch{schedule();return;}
+          try{video.currentTime=(gate+.25)/60;}catch{schedule();return;}
           // Register before the seek can present its paused target frame.
           // This is one finite readiness chain, never a camera/motion clock.
           watch();
