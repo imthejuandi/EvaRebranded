@@ -504,8 +504,15 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
       el.dataset.nativeHeroReturnKind=kind;el.dataset.nativeHeroReturnPresentedFrame='';
       el.dataset.nativeHeroReturnNativeReady='false';el.dataset.nativeHeroReturnCoverCommitted='false';
       afterHeroReturnPaints(1,()=>{
+        const epoch=heroReturnEpoch;
         heroReturnStage='native';el.dataset.nativeHeroReturnStatus='waiting-native';
-        el.dataset.nativeHeroReturnCoverCommitted='true';commit();schedule();
+        el.dataset.nativeHeroReturnCoverCommitted='true';commit();
+        // The opaque frame protected reset. Unocclude the underlying hero
+        // now, so its compositor can present the native frame we must prove.
+        // Waiting for rVFC before this step can otherwise wait on itself.
+        if(heroReturnCover&&heroReturnEpoch===epoch&&heroReturnStage==='native'&&heroReturnViewport.current)
+          heroReturnViewport.current.style.opacity='.999';
+        schedule();
       });schedule();
     };
     const pollHeroReturn=(now:number)=>{
