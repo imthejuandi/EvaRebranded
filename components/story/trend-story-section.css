@@ -13,15 +13,23 @@
 .trend-focus-value.guided-value .dot-number{display:block;width:auto;height:58px;max-width:116px;color:#fffdf6;filter:drop-shadow(0 0 6px #fffdf61a)}
 .trend-focus-value small{font-size:var(--proof-meta-size);line-height:1.4;margin:0 0 4px;color:#fffdf6}
 .trend-history-control{position:relative;display:flex;width:fit-content;max-width:100%;margin:24px auto 0;text-shadow:none}
-.trend-history-control input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
-.trend-history-control>span{display:flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:9px 20px;border:1px solid #fffdf6;border-radius:24px;background:linear-gradient(180deg,#fffdf6,#edece2);box-shadow:inset 0 1px 0 #ffffffb3,0 3px 10px #171b1814;font-size:16px;font-weight:400;line-height:24px;color:#26352f}
-.trend-history-control input:hover+span{background:linear-gradient(180deg,#fffefb,#f3f0e8);border-color:#fffdf6}
-.trend-history-control input:checked+span{background:var(--amber);border-color:var(--amber)}
+.trend-history-control input{position:absolute;z-index:2;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.trend-history-control>span{position:relative;isolation:isolate;display:grid;grid-template-columns:16px minmax(0,auto);align-items:center;justify-content:center;gap:8px;min-height:44px;padding:9px 20px;overflow:hidden;border:1px solid #fffdf6;border-radius:24px;background:var(--amber);box-shadow:inset 0 1px 0 #ffffffb3,inset 0 -1px 0 #5369571a,0 4px 12px #171b1826;font-size:16px;font-weight:400;line-height:24px;color:#26352f;transition:border-color 180ms ease,box-shadow 180ms ease,transform 120ms ease}
+.trend-history-control>span::before,.trend-history-control>span::after{content:'';position:absolute;z-index:-1;inset:0;border-radius:inherit;pointer-events:none;transition:opacity 220ms ease}
+.trend-history-control>span::before{background:linear-gradient(145deg,#fffdf6,#edece2);opacity:1}
+.trend-history-control>span::after{background:radial-gradient(ellipse at 50% 0,#fffdf69c,transparent 72%);opacity:.45}
+.trend-history-control input:hover+span,.trend-history-control input:focus-visible+span{box-shadow:inset 0 1px 0 #fffdf6,inset 0 -1px 0 #5369571a,0 5px 14px #171b1833}
+.trend-history-control input:hover+span::after,.trend-history-control input:focus-visible+span::after{opacity:.85}
+.trend-history-control input:active+span{transform:scale(.98);box-shadow:inset 0 1px 3px #26352f26,0 2px 5px #171b1820}
+.trend-history-control input:checked+span{border-color:var(--amber)}
+.trend-history-control input:checked+span::before{opacity:0}
 .trend-history-control input:focus-visible+span{outline:2px solid #fffdf6;outline-offset:4px}
-.trend-selection-check{display:none;width:16px;height:16px;flex:none}
-.trend-history-control input:checked+span .trend-selection-check{display:block}
-.trend-history-icon{width:16px;height:16px;flex:none}
-.trend-history-control input:checked+span .trend-history-icon{display:none}
+.trend-selection-check,.trend-history-icon{grid-area:1/1;display:block;width:16px;height:16px;transition:opacity 140ms ease,transform 200ms cubic-bezier(.16,1,.3,1)}
+.trend-selection-check{opacity:0;transform:scale(.75)}
+.trend-selection-check path{stroke-dasharray:22;stroke-dashoffset:22;transition:stroke-dashoffset 220ms cubic-bezier(.16,1,.3,1)}
+.trend-history-control input:checked+span .trend-selection-check{opacity:1;transform:scale(1)}
+.trend-history-control input:checked+span .trend-selection-check path{stroke-dashoffset:0}
+.trend-history-control input:checked+span .trend-history-icon{opacity:0;transform:scale(.75)}
 .trend-evidence-grid{display:block;margin-top:16px;margin-bottom:16px}
 .trend-plot{position:relative;height:160px}
 .trend-plot>svg{display:block;width:100%;height:100%;overflow:visible}
@@ -52,16 +60,28 @@
 .trend-context-details [data-trend-method]{display:flex;align-items:center;justify-content:space-between;gap:var(--proof-space-related);min-height:44px;width:fit-content;max-width:100%;border-bottom:1px solid #fffdf680;font-size:var(--proof-body-size);line-height:1.4;padding:8px 0;margin-top:var(--proof-space-related)}
 .trend-context-details [data-trend-method] svg{width:19px;height:19px;flex-shrink:0}
 .trend-context-details [data-trend-method]:focus-visible{outline:2px solid #fffdf6;outline-offset:4px}
-/* The native selection drives both the visible plot and its accessible list without hydration. */
-.trend-history-trace{clip-path:inset(-2px 100% -2px -2px);opacity:0;transition:clip-path 500ms cubic-bezier(.22,1,.36,1),opacity 500ms}
-.trend-history-point{opacity:0;transition:opacity 500ms}
-.trend-reading-labels>li[data-history-reading=true]{visibility:hidden}
+/* The native selection draws a comparable history around the unchanged reading 03. */
+.trend-history-trace{clip-path:inset(-2px 100% -2px -2px);opacity:0;transition:clip-path 240ms linear,opacity 120ms linear}
+.trend-history-point{opacity:0;transform:translate(-50%,-50%) scale(.75);transition:opacity 120ms linear,transform 160ms cubic-bezier(.16,1,.3,1)}
+.trend-reading-labels>li[data-history-reading=true]{visibility:hidden;opacity:0;transition:opacity 100ms linear,visibility 0s 100ms}
 .trend-interpretation[data-trend-interpretation=history]{display:none}
-.trend-story:has(input[value=history]:checked) .trend-history-trace{clip-path:inset(-2px);opacity:1}
-.trend-story:has(input[value=history]:checked) .trend-history-point{opacity:1}
-.trend-story:has(input[value=history]:checked) .trend-reading-labels>li[data-history-reading=true]{visibility:visible}
+.trend-story:has(input[value=history]:checked) .trend-history-trace{clip-path:inset(-2px);opacity:1;transition-duration:480ms,140ms}
+.trend-story:has(input[value=history]:checked) .trend-history-point{opacity:1;transform:translate(-50%,-50%) scale(1);transition-duration:140ms,160ms}
+.trend-story:has(input[value=history]:checked) .trend-history-point:nth-of-type(2){transition-delay:120ms}
+.trend-story:has(input[value=history]:checked) .trend-history-point:nth-of-type(4){transition-delay:400ms}
+.trend-story:has(input[value=history]:checked) .trend-reading-labels>li[data-history-reading=true]{visibility:visible;opacity:1;transition:opacity 140ms linear,visibility 0s}
+.trend-story:has(input[value=history]:checked) .trend-reading-labels>li[data-trend-reading="1"]{transition-delay:40ms,0s}
+.trend-story:has(input[value=history]:checked) .trend-reading-labels>li[data-trend-reading="2"]{transition-delay:160ms,0s}
+.trend-story:has(input[value=history]:checked) .trend-reading-labels>li[data-trend-reading="4"]{transition-delay:420ms,0s}
 .trend-story:has(input[value=history]:checked) .trend-interpretation[data-trend-interpretation=history]{display:block}
 .trend-story:has(input[value=history]:checked) .trend-interpretation[data-trend-interpretation=focus]{display:none}
+/* Animate the actual text height where supported; inactive text settles at zero height. */
+@supports(interpolate-size:allow-keywords){
+ .trend-interpretations{interpolate-size:allow-keywords}
+ .trend-interpretation,.trend-interpretation[data-trend-interpretation=history]{display:block;height:0;min-height:0;overflow:clip;opacity:0;visibility:hidden;pointer-events:none;transition:height 320ms cubic-bezier(.16,1,.3,1),opacity 120ms linear,visibility 0s 120ms}
+ .trend-interpretation[data-trend-interpretation=focus],.trend-story:has(input[value=history]:checked) .trend-interpretation[data-trend-interpretation=history]{height:auto;opacity:1;visibility:visible;pointer-events:auto;transition:height 320ms cubic-bezier(.16,1,.3,1),opacity 180ms linear 80ms,visibility 0s}
+ .trend-story:has(input[value=history]:checked) .trend-interpretation[data-trend-interpretation=focus]{display:block;height:0;opacity:0;visibility:hidden;pointer-events:none;transition:height 320ms cubic-bezier(.16,1,.3,1),opacity 120ms linear,visibility 0s 120ms}
+}
 .trend-story[data-trend-calm=true] *{transition:none!important;animation:none!important}
 @media(min-width:701px) and (max-width:1050px){
  .trend-story{grid-template-columns:minmax(0,1fr);grid-template-areas:"heading" "instrument";row-gap:var(--proof-space-stack)}
