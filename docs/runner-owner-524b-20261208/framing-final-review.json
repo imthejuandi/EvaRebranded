@@ -1,0 +1,108 @@
+{
+  "status": "PASS_BOUNDED",
+  "scope": "Independent mathematical geometry and product source/CSS review, plus actual photographic endpoint projection. Browser/Safari playback and complete UI render are NOT VERIFIED due unavailable preview service.",
+  "checks": [
+    {
+      "viewport": [
+        393,
+        844
+      ],
+      "samples": 300,
+      "lowerEdgeOutsideAll300": true,
+      "sideEdgesOutsideAll300": true,
+      "singleUniformScale": true,
+      "final24FramesStationary": true
+    },
+    {
+      "viewport": [
+        393,
+        724
+      ],
+      "samples": 300,
+      "lowerEdgeOutsideAll300": true,
+      "sideEdgesOutsideAll300": true,
+      "singleUniformScale": true,
+      "final24FramesStationary": true
+    },
+    {
+      "viewport": [
+        430,
+        932
+      ],
+      "samples": 300,
+      "lowerEdgeOutsideAll300": true,
+      "sideEdgesOutsideAll300": true,
+      "singleUniformScale": true,
+      "final24FramesStationary": true
+    },
+    {
+      "viewport": [
+        390,
+        664
+      ],
+      "samples": 300,
+      "lowerEdgeOutsideAll300": true,
+      "sideEdgesOutsideAll300": true,
+      "singleUniformScale": true,
+      "final24FramesStationary": true
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "samples": 300,
+      "lowerEdgeOutsideAll300": true,
+      "sideEdgesOutsideAll300": true,
+      "singleUniformScale": true,
+      "final24FramesStationary": true
+    },
+    {
+      "viewport": [
+        1920,
+        1080
+      ],
+      "samples": 300,
+      "lowerEdgeOutsideAll300": true,
+      "sideEdgesOutsideAll300": true,
+      "singleUniformScale": true,
+      "final24FramesStationary": true
+    },
+    {
+      "viewport": [
+        1440,
+        600
+      ],
+      "samples": 300,
+      "lowerEdgeOutsideAll300": true,
+      "sideEdgesOutsideAll300": true,
+      "singleUniformScale": true,
+      "final24FramesStationary": true
+    },
+    {
+      "viewport": [
+        1920,
+        600
+      ],
+      "samples": 300,
+      "lowerEdgeOutsideAll300": true,
+      "sideEdgesOutsideAll300": true,
+      "singleUniformScale": true,
+      "final24FramesStationary": true
+    }
+  ],
+  "proofIndependentOfHeroAnchor": "startX and endpointX clamp to [W-1920*s,0]; linear interpolation retains the interval. startY and endpointY >= H+12-1080*s; linear interpolation preserves >=12px bottom overscan regardless hero headY.",
+  "sourceLightingRegistration": "Original-profile CSS at runner-scroll-arc.css277 overrides legacy B02 affine and mask: transform:none;mask-image:none. New B uses same original final camera.",
+  "shadeTiming": "Original trigger A/visual have mask-image:none; ink-alpha is reading.first, and readingAt starts only at actual299. Independent sibling ink receives same alpha as first words.",
+  "skipStatic": "ReportUnderstanding originalReview+ownerNativeZoom chooses ownerLighting.endpoint; static uses its existing reading-aperture fit, with mask only when already-present text exists.",
+  "defaultIsolation": "owner camera active only through original source manifest and RunnerOriginalReviewProvider; ordinary Topaz main path still calls runnerCameraPose.",
+  "projectionImages": [
+    "/workspace/eva-runner-final/QA/runner-owner-clip-20261208/projection-393x844.jpg",
+    "/workspace/eva-runner-final/QA/runner-owner-clip-20261208/projection-1440x900.jpg"
+  ],
+  "limitations": [
+    "Source edges are outside screen; intentional closeup viewport-edge cropping of body remains. This does not promise full-body visibility after zoom.",
+    "Initial hero crop dimensions in camera-projections.json are illustrative; edge invariant does not depend on them. Exact photographed entry/cover timing was code-reviewed, not browser-observed.",
+    "Source native hair/ghost trail remains; no limb/anatomy synthesis or source substitution is part of this projection review."
+  ]
+}

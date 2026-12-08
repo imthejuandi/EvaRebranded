@@ -1,0 +1,110 @@
+{
+  "scope": "Read-only bounded responsive projection recommendation for exact owner raw1920x1080 nativezoom. No application/media edits or browser tests.",
+  "source": "/workspace/attachments/3f1aeacb-e430-4672-9836-44f6be9af21e/hf_20261202_160749_524b2e75-6a0e-4cc1-9565-d8ac39d1a0c2.mp4",
+  "inspected": "Existing firstframe001, midframe073, raw-last.png and existing contacts000/072; no extraction/reencoding or allframe/performance loop.",
+  "sourcePlane": [
+    1920,
+    1080
+  ],
+  "projection": "viewport = scale(layout)*rawSource + [x(nativeFrame,layout), y(layout)]. One uniform scale; no inverse native camera, C2 curve or extra zoom.",
+  "scale": "max((viewportHeight+24)/1080, viewportWidth/1920)",
+  "y": "min(-12, viewportHeight-14-scale*protectedSourceChinMaxY). SourceChinMaxY\u2248610 for illustrated endpoint; use bounded recorded raw-source protected-face envelope, not an invented anatomical extension.",
+  "artRight": "mobile:viewportWidth; desktop:.517*viewportWidth",
+  "x": "clamp(min(artRight/2-scale*trackedHeadAnchorX, artRight-24-scale*trackedNoseRightX), viewportWidth-1920*scale, 0)",
+  "tracking": "Horizontal crop translation only. Track raw clip source face/body/nose with a small smooth authored crop track; do not cancel native scale/zoom or add vertical camera travel. Source final illustrative head anchor530 and nose775 were read from actualrawlast; first anchor~976/nose~1015. These are crop anchors, not an all-frame sealed tracking audit.",
+  "geometryGuarantee": "For every applied x, left<=0 and right>=viewportWidth. With y as above, top<=0 and bottom>=viewportHeight for illustrated protected interval; explicit bottom inequality must remain asserted for all actual layouts. Thus source-frame bottom cannot create an interior waist rectangle.",
+  "examples": [
+    {
+      "viewport": [
+        393,
+        844
+      ],
+      "artRight": 393,
+      "scale": 0.803703704,
+      "xAtLast": -253.87,
+      "y": -12,
+      "imageBottom": 856.0,
+      "noseAtLast": 369.0,
+      "headAnchorAtLast": 172.093,
+      "chinAtLast": 478.259
+    },
+    {
+      "viewport": [
+        393,
+        724
+      ],
+      "artRight": 393,
+      "scale": 0.692592593,
+      "xAtLast": -170.574,
+      "y": -12,
+      "imageBottom": 736.0,
+      "noseAtLast": 366.185,
+      "headAnchorAtLast": 196.5,
+      "chinAtLast": 410.481
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "artRight": 744.48,
+      "scale": 0.855555556,
+      "xAtLast": -81.204,
+      "y": -12,
+      "imageBottom": 912.0,
+      "noseAtLast": 581.851,
+      "headAnchorAtLast": 372.24,
+      "chinAtLast": 509.889
+    },
+    {
+      "viewport": [
+        1920,
+        1080
+      ],
+      "artRight": 992.64,
+      "scale": 1.022222222,
+      "xAtLast": -42.667,
+      "y": -12,
+      "imageBottom": 1092.0,
+      "noseAtLast": 749.556,
+      "headAnchorAtLast": 499.111,
+      "chinAtLast": 611.556
+    },
+    {
+      "viewport": [
+        1440,
+        600
+      ],
+      "artRight": 744.48,
+      "scale": 0.75,
+      "xAtLast": 0.0,
+      "y": -12,
+      "imageBottom": 798.0,
+      "noseAtLast": 581.25,
+      "headAnchorAtLast": 397.5,
+      "chinAtLast": 445.5
+    },
+    {
+      "viewport": [
+        1920,
+        600
+      ],
+      "artRight": 992.64,
+      "scale": 1.0,
+      "xAtLast": 0.0,
+      "y": -24.0,
+      "imageBottom": 1056.0,
+      "noseAtLast": 775.0,
+      "headAnchorAtLast": 530.0,
+      "chinAtLast": 586.0
+    }
+  ],
+  "copy": "Keep full-height image under independent copy. No artHeight or copy-boundary image container. No source crop/mask before words. Reading opacity remains0 until actual words; afterwards only independent reading layer shades picture. Long evidence may scroll inside its own bounded area to retain usable face area, rather than shrinking/distorting/reframing picture between Q/E.",
+  "backlight": "Use raw native finalF144 as SAME foreground for Q and B. Keep exact final scale/x/y throughout lighting. Change wall/light background beneath that foreground; do not crossfade another person, oldB02 anatomy, hand patch, source hold variant or camera.",
+  "externalQABrief": [
+    "At0/72/144 and the six bounded profiles, check actual rendered source rectangle covers viewport before words; left<=0, top<=0, right>=W, bottom>=H. Inspect visible face/nose and viewport physical lower edge; no internalwaist/field boundary.",
+    "At Q and B, assert same finalF144foreground and identical affine. Copy/reading opacity can change; image affine and dimensions cannot. Compare max-width/height/object-fit computed rectangles to avoid inherited shrink.",
+    "One real phone address-bar transition393x844\u2194393x724, with words hidden then visible. No playback reset/new zoom; retain bottomsafearea and usable art; no full unrelated27-point/allmedia matrix for this bounded projection check."
+  ],
+  "limits": "Full rear hair/trail/arms cannot all fit every portrait crop while filling the viewport; preserve the face and allow ordinary viewport-edge clipping. The field/bottom cover guarantee does not claim complete-body visibility after native zoom."
+}

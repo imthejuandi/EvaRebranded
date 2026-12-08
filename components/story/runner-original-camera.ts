@@ -1,5 +1,6 @@
 import data from './runner-camera-data.json' with {type:'json'};
 import support from './runner-original-support.json' with {type:'json'};
+import sourceManifest from './runner-original-source.json' with {type:'json'};
 import type {RunnerCameraLayout} from './runner-camera';
 
 export const RUNNER_ORIGINAL_CAMERA_ARRIVAL_FRAME = 255;
@@ -17,11 +18,50 @@ const cache = new Map<string,Prepared>();
 
 type SceneLayout = Pick<RunnerCameraLayout,'width'|'height'|'mobile'|'copyLeft'|'artTop'|'artBottom'|'scenePosition'>;
 type Prepared = ReturnType<typeof prepare>;
+const ownerNativeZoom=Boolean((sourceManifest as typeof sourceManifest&{ownerNativeZoom?:boolean}).ownerNativeZoom);
+
+/** The owner clip contains the entire optical move. A second magnification
+ * ramp would accelerate it and expose its authored lower edge. Keep a single
+ * uniform raster scale and only move the crop along one straight segment. */
+function ownerEndpoint(layout:SceneLayout){
+  const width=Math.max(1,layout.width),height=Math.max(1,layout.height);
+  const artWidth=layout.mobile?width:(layout.copyLeft??width*.517);
+  const scale=Math.max((height+24)/1080,width/1920);
+  const x=Math.max(width-1920*scale,Math.min(0,artWidth/2-530*scale,artWidth-24-775*scale));
+  const y=Math.max(height+12-1080*scale,Math.min(-12,height-14-610*scale));
+  return {scale,x,y,artWidth,artTop:0,artBottom:y+1080*scale,headCenterX:x+530*scale,
+    anchorX:x+SOURCE_ANCHOR[0]*scale,anchorY:y+SOURCE_ANCHOR[1]*scale};
+}
+function ownerPose(progress:number,layout:RunnerCameraLayout&{ownerHeroHeadX?:number;ownerHeroHeadY?:number}){
+  const frame=Math.max(0,Math.min(LAST_FRAME,Math.round(progress*LAST_FRAME)));
+  const endpoint=ownerEndpoint(layout),rawScale=endpoint.scale;
+  // Native0..110 contain the complete photographed zoom. The already-held
+  // tail has no camera drift, including the subsequent lighting reveal.
+  const travel=Math.min(1,frame/(110/24*60));
+  const heroHeadX=layout.ownerHeroHeadX??layout.width/2;
+  const startX=Math.max(layout.width-1920*rawScale,Math.min(0,heroHeadX-976*rawScale));
+  // Register the incoming source's temple to the actual hero photograph.
+  // A uniform field may fill above the moving raster; its lower authored
+  // edge must remain below the physical viewport throughout the straight move.
+  const heroHeadY=layout.ownerHeroHeadY??184*rawScale+endpoint.y;
+  const startY=Math.max(layout.height+12-1080*rawScale,heroHeadY-184*rawScale);
+  const x=startX+(endpoint.x-startX)*travel;
+  const y=startY+(endpoint.y-startY)*travel;
+  const base=Math.max(layout.height/1080,layout.width/1920),left=0,top=(layout.height-1080*base)/2;
+  return {frame,travel,scale:rawScale/base,shiftX:x-left,shiftY:y-top,
+    rawScale,x,y,base,left,top,width:1920*base,height:1080*base,
+    neutralScale:rawScale,neutralX:x+SOURCE_ANCHOR[0]*rawScale,neutralY:y+SOURCE_ANCHOR[1]*rawScale,
+    sourceWidth:1920,cropX:0,nativeSupported:true,heroBridgeRequired:false,heroBridgeUntilFrame:0,
+    heroScale:layout.nativeScale,heroLeft:layout.nativeLeft,heroTop:layout.nativeTop,
+    supportBottom:y+1080*rawScale,supportLeft:x,supportCurveFeasible:true};
+}
+
 
 /** Full-bleed original photograph; its lower authored edge is beyond the screen.
  * Face/nose protection takes priority over fitting the complete 16:9 rectangle.
  * The same endpoint is used by Q, E and the static original B02 portrait. */
 export function runnerOriginalSceneEndpoint(layout:SceneLayout) {
+  if(ownerNativeZoom)return ownerEndpoint(layout);
   const width=Math.max(1,layout.width),height=Math.max(1,layout.height);
   const artWidth=layout.mobile?width:(layout.copyLeft??width*.517);
   // A wide, short viewport can expose the original photograph's authored
@@ -118,6 +158,7 @@ function prepared(layout:RunnerCameraLayout) {
  * IMPORTANT: the genuine full-body hero must own heroBridgeRequired frames.
  * A cropped original A frame must not be displayed before nativeSupported. */
 export function runnerOriginalCameraPose(progress:number,layout:RunnerCameraLayout) {
+  if(ownerNativeZoom)return ownerPose(progress,layout);
   const frame=Math.max(0,Math.min(LAST_FRAME,Math.round(progress*LAST_FRAME)));
   const p=prepared(layout);
   const neutralScale=p.scales[frame];
@@ -146,6 +187,7 @@ export function runnerOriginalCameraPose(progress:number,layout:RunnerCameraLayo
 }
 
 export function runnerOriginalCameraDiagnostics(layout:RunnerCameraLayout) {
+  if(ownerNativeZoom)return {sourceSHA256:sourceManifest.sourceSHA256,arrivalFrame:275,actualSourceLastFrame:299,heroBridgeUntilFrame:0,degree:1,rampSeconds:0,curve:[],feasible:true,samples:Array.from({length:300},(_,frame)=>ownerPose(frame/299,layout))};
   const p=prepared(layout);
   return {sourceSHA256:support.sourceSHA256,arrivalFrame:RUNNER_ORIGINAL_CAMERA_ARRIVAL_FRAME,
     actualSourceLastFrame:LAST_FRAME,heroBridgeUntilFrame:RUNNER_ORIGINAL_HERO_BRIDGE_FRAME,

@@ -1,0 +1,39 @@
+{
+  "status": "PASS_BOUNDED_SOURCE_IDENTITY_AND_DELIVERY",
+  "source": "/workspace/eva-runner-final/hd-runner-completion/public/art/runner-scroll/owner-524b-20261208/master-original.mp4",
+  "scope": "Read-only independent review: all145 source thumbnails at24nativeframespersecond across5contacts; fullHDactualhold, lightingend,matte; all600deliverybarcodes; source-codecadencemap; assethashes; actualnativeA299/B0headcomparison. Not a browser/performance/allviewport acceptance.",
+  "checks": {
+    "unchangedUploadedMaster": true,
+    "allAssetHashes": true,
+    "wholeNative24fpsMotionPreservedAt1x": true,
+    "approach-complete-60-desktop.mp4All300EncodedStamps": true,
+    "approach-complete-reverse-60-desktop.mp4All300EncodedStamps": true,
+    "A299toB0SameActualHead": true
+  },
+  "metrics": {
+    "approach-complete-60-desktop.mp4": {
+      "frames": 300,
+      "minComplementDifferenceDN": 192.0
+    },
+    "approach-complete-reverse-60-desktop.mp4": {
+      "frames": 300,
+      "minComplementDifferenceDN": 192.0
+    },
+    "headNCC_A299_B0": 0.9995411068722484,
+    "headMAE_A299_B0": 1.4709877498388138
+  },
+  "visualFindings": [
+    "Same runner face/nose/hair/neck/clothing/arm geometry is retained into lighting. No alternate B02 actor, generated limb, geometric warp or face substitution is present in relight function.",
+    "Relit face becomes dark with faint hair rim and large soft lilac illumination; matte edges are soft rather than a hard rectangle.",
+    "The original clip itself reaches its bottom frame from early motion (~native8). Crop-free website acceptance depends on keeping authored edge beyond physical viewport, not on source asset alone.",
+    "Fine trailing hair/ghost wisps are already present in the owner-selected raw footage and remain faintly visible in the relit exterior; no new anatomical deformation detected across all source contacts."
+  ],
+  "limits": [
+    "No assertion of physical Safari smoothness, exact browser colour management or live layout edges from this source-only review.",
+    "Native145-frame master is retained; playback omits only already-held tail120..144. Native24fps is duplicated into60fps transport, not genuine60 unique motionframes."
+  ],
+  "actionable": [
+    "Verify new fullbleed responsive projection keeps actual lower source edge outside viewport at every frame, including entry cover, Q and backlight.",
+    "Do not claim unchanged approved B02 illumination: actor identity is exactnewowner119, while lighting is a source-backed recreation to avoid the old mismatch."
+  ]
+}

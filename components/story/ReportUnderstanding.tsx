@@ -9,6 +9,7 @@ import {uploadAllowance} from '@/lib/site-content/upload-allowance';
 import {runnerSceneEndpoint} from './runner-camera';
 import {RUNNER_REFERENCE_PORTRAIT,useRunnerSceneReview} from './runner-scene-review';
 import {useRunnerOriginalReview} from './runner-original-review';
+import originalSource from './runner-original-source.json';
 import './report-understanding.css';
 
 export const reportChapterId = 'entender-tus-analisis';
@@ -26,6 +27,8 @@ export function ReportUnderstanding({calm, cinematic = false, fallbackAnchor = f
   const {locale, href} = useSiteLanguage();
   const {scenePosition}=useRunnerSceneReview();
   const originalReview=useRunnerOriginalReview();
+  const ownerSource=originalSource as typeof originalSource&{ownerNativeZoom?:boolean;ownerLighting?:{endpoint:string}};
+  const portraitSource=originalReview&&ownerSource.ownerNativeZoom?ownerSource.ownerLighting?.endpoint??`${originalSource.assetBase}hold-native.png`:RUNNER_REFERENCE_PORTRAIT;
   const section=useRef<HTMLElement>(null);
   const portrait=useRef<HTMLElement>(null);
   const poster=useRef<HTMLDivElement>(null);
@@ -107,7 +110,7 @@ export function ReportUnderstanding({calm, cinematic = false, fallbackAnchor = f
     {fallbackAnchor&&<div id="runner-motion-static" className="runner-motion-static-anchor" tabIndex={-1}/>}
     {!cinematic && <Portrait ref={setPortrait} className="report-runner-portrait" data-report-portrait="approved-B02-backlight" aria-hidden="true">
       {originalReview&&<canvas ref={originalWall} aria-hidden="true"/>}
-      <img src={RUNNER_REFERENCE_PORTRAIT} width="1920" height="1080" alt="" loading="lazy"/>
+      <img src={portraitSource} width="1920" height="1080" alt="" loading="lazy"/>
     </Portrait>}
     <div ref={poster} className="report-poster">
       {!cinematic && <>

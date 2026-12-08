@@ -1,0 +1,141 @@
+{
+  "task": "Bounded raw-upload source identity and approved-B02 compatibility review",
+  "reviewer": "approved_reference_source",
+  "sealedAtUTC": "2026-12-08T10:56:19.427559+00:00",
+  "source": {
+    "path": "/workspace/attachments/3f1aeacb-e430-4672-9836-44f6be9af21e/hf_20261202_160749_524b2e75-6a0e-4cc1-9565-d8ac39d1a0c2.mp4",
+    "sha256": "79bc94ca4ec2700637bbe2b4e151e6b1f57fb166921d93f797df6e5bdd392ce8",
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "frames": 145,
+    "durationSeconds": 6.041666666666667,
+    "codec": "HEVC Main 10",
+    "pixelFormat": "yuv420p10le",
+    "colorRange": "tv/limited",
+    "primaries": "bt709",
+    "transfer": "bt709",
+    "matrix": "bt709",
+    "hdrCaveat": "10-bit encoding does not itself imply HDR. ffprobe reports BT.709 rather than PQ or HLG, and no mastering-display side data was reported. Do not automatically apply HDR-to-SDR tone mapping."
+  },
+  "sourceInstruction": "Latest owner-uploaded raw clip is authoritative; no old A299 or ce771/Topaz source substitution is recommended.",
+  "scope": "Read-only source/identity recommendation. No browser audit, broad acceptance rerun, application edits, generation or production media edits.",
+  "inspectedEvidence": [
+    "contact-000.jpg",
+    "contact-108.jpg",
+    "raw-last.png",
+    "backlight-pair.png",
+    "identity/native-F000.jpg",
+    "identity/native-F006.jpg",
+    "identity/native-F007.jpg",
+    "identity/native-F144.jpg",
+    "/workspace/eva-runner-final/hd-runner-completion/public/art/runner-scroll/review-b02/native-first.png",
+    "/workspace/eva-runner-final/hd-runner-completion/public/art/runner-scroll/review-b02/hold-native.png"
+  ],
+  "fullRaw145FramesAvailableInRootQA": true,
+  "identityFinding": "Raw F144 and approved B02 F0 represent a closely related runner/profile, but the B02 actor raster is not geometrically identical to raw F144. A whole-frame A-to-B dissolve would introduce visible facial, hair and shoulder movement. Preserve the raw person for the final pose.",
+  "nativeRawToApprovedB0Diagnostic": {
+    "matches": 427,
+    "sourceFeatures": 1700,
+    "targetFeatures": 2110,
+    "inliers": 211,
+    "matrixSourceToTarget": [
+      [
+        1.0274839086587841,
+        0.00656097256643855,
+        -5.5770170708926265
+      ],
+      [
+        -0.00656097256643855,
+        1.0274839086587841,
+        4.9981167977903125
+      ]
+    ],
+    "scale": 1.0275048559076254,
+    "rotationDegrees": -0.36585578156399307,
+    "medianInlierResidualPixels": 1.4580281376292623,
+    "p95InlierResidualPixels": 2.7495647996842374
+  },
+  "nativeRawToApprovedB147Diagnostic": {
+    "matches": 45,
+    "sourceFeatures": 1700,
+    "targetFeatures": 423,
+    "inliers": 5,
+    "matrixSourceToTarget": [
+      [
+        1.032871024270759,
+        0.006289642953459522,
+        -11.693035356347874
+      ],
+      [
+        -0.006289642953459522,
+        1.032871024270759,
+        2.3780364484339147
+      ]
+    ],
+    "scale": 1.0328901744070416,
+    "rotationDegrees": -0.34889694175703684,
+    "medianInlierResidualPixels": 0.9876452659399008,
+    "p95InlierResidualPixels": 1.5277595014039869
+  },
+  "diagnosticCaveat": "The B0 fit has 211 geometric inliers and is useful evidence of a roughly 2.75% scale and small rotation mismatch. B147 has only 5 inliers because it is strongly darkened/backlit; its fit is not reliable enough for a person warp or exact registration approval. Neither result authorizes morphing the owner source.",
+  "nativeSourceSupport": {
+    "measurementFile": "identity-source-support.json",
+    "method": "Native selected frames; largest bright/chromatic connected component. Not an alpha matte and excludes faint hair/light.",
+    "F000BrightBodyBox": [
+      634,
+      136,
+      1156,
+      964
+    ],
+    "F006BrightBodyBox": [
+      588,
+      129,
+      1168,
+      1073
+    ],
+    "F007BrightBodyBox": [
+      602,
+      134,
+      1154,
+      1078
+    ],
+    "F008BrightBodyBox": [
+      623,
+      144,
+      1141,
+      1080
+    ],
+    "firstObservedBottomCrossing": {
+      "frame": 8,
+      "seconds": 0.3333333333333333,
+      "note": "F7 leaves a 2-native-pixel bright support margin; F8 reaches the bottom. Earlier reduced thumbnail looked clipped at F7, superseded by these native samples."
+    },
+    "rawFinalSupport": "Raw F144 naturally extends the rear upper arm through x=0 and the torso/forward forearm through y=1080; the forward fist is present to the right of the torso. The viewport should place these source edges outside the visible area, not cover them with an oval alpha mask.",
+    "rawF000ConservativeHeadInspectionBox": [
+      830,
+      115,
+      1035,
+      300
+    ],
+    "rawF144ConservativeHeadInspectionBox": [
+      250,
+      135,
+      790,
+      660
+    ],
+    "inspectionBoxCaveat": "Head boxes are conservative manual analysis ROIs, not inferred exact hair alpha bounds and not proposed production crop rectangles."
+  },
+  "preservationRecommendation": [
+    "Keep the exact raw endpoint foreground as the held runner. Carry the same source raster, scale and translation from final video sample into the hold; do not replace it with B02 F0/F147 actor pixels.",
+    "Derive the lilac illumination from approved B02 as a separate background-only light plate. Composite it behind the raw endpoint person, using the raw person support, not B02 person geometry.",
+    "Remove/exclude the old B02 person from the light plate rather than hiding it under a guessed oval. Extend illumination underneath the raw person with background-only interpolation as needed; no new person or limb generation.",
+    "Retain the raw native left shoulder/arm and forward fist. Place the native source left and bottom edges outside the visible viewport at the close-up endpoint. A valid camera crop may hide the fist naturally; a local mask should not erase or truncate it.",
+    "A silhouette may use one smooth photometric exposure change on the same foreground if needed for the approved dark look; keep its geometry, texture and alpha support fixed. Do not crossfade in a second face or rotate/scale the runner during the backlight change.",
+    "Keep text shading separate from the runner/light plate. Background light can appear behind the person, but the lower copy shade should appear with the actual text, not during the moving zoom.",
+    "Use the authored native zoom once. Any responsive transform should establish the composition uniformly; do not add a second animated C2-style camera transform on top of the native zoom."
+  ],
+  "thingsNotPossibleByPixelPreservation": "The existing B02 actor and the raw F144 foreground cannot both remain pixel-identical in one transition: their face/hair/shoulder rasters differ. Preserve the owner raw actor and reuse B02 illumination only to avoid a face morph.",
+  "changesMade": "QA notes and four small native JPEG witnesses only. Source bytes, application files and production assets unchanged.",
+  "spending": 0
+}
