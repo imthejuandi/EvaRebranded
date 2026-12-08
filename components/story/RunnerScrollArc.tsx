@@ -160,6 +160,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
     let heroReturnVideo:HTMLVideoElement|null=null;
     let heroReturnStage:'idle'|'cover-paint'|'native'|'settling'|'fading'='idle',heroReturnCacheKey='';
     let heroReturnFadeTimer:ReturnType<typeof setTimeout>|undefined,heroReturnFadeAt=0;
+    let heroReturnPendingIntent:{amount:number;began:number}|null=null;
     const heroReturnPaints=new Set<number>();
     let internalTopScroll = false;
     let lastDocumentY = scrollY, lastVerticalInput = 0, systemTopHold = false, systemTopTimer = 0;
@@ -454,6 +455,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
       ++heroReturnEpoch;
       if(heroReturnCallback)heroReturnVideo?.cancelVideoFrameCallback?.(heroReturnCallback);
       heroReturnCallback=0;heroReturnVideo=null;heroReturnCover=false;heroReturnAt=0;heroReturnSeekAt=-Infinity;heroReturnStage='idle';
+      heroReturnPendingIntent=null;
       for(const id of heroReturnPaints)cancelAnimationFrame(id);heroReturnPaints.clear();
       clearTimeout(heroReturnFadeTimer);heroReturnFadeTimer=undefined;heroReturnFadeAt=0;
       const cover=heroReturnViewport.current;if(cover){cover.style.transition='none';cover.style.opacity='0';}
@@ -473,8 +475,12 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
       next(committed);
     };
     const finishHeroReturnCover=()=>{
+      const pending=heroReturnPendingIntent,freshStarted=triggerAt!==0&&triggerAt>=heroReturnAt;
       cancelHeroReturnCover();
-      rearmAfter=performance.now();signalReturnAt=rearmAfter;
+      if((pending||freshStarted)&&onPinnedStage()&&!location.hash){
+        rearmAfter=signalReturnAt=0;delete el.dataset.arcReturned;
+        if(pending&&!freshStarted)intent(pending.amount,pending.began);
+      }else{rearmAfter=performance.now();signalReturnAt=rearmAfter;}
       el.dataset.nativeHeroReturnStatus='presented';last=-1;schedule();
     };
     const settleHeroReturnCover=()=>{
@@ -1371,6 +1377,13 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
       }
     };
     const intent = (amount: number, began: number) => {
+      if(heroReturnCover){
+        // Preserve one fresh gesture while the visual transaction commits.
+        // Momentum from before this return cannot reopen the sequence.
+        if(onPinnedStage()&&amount>0&&began>=heroReturnAt&&!heroReturnPendingIntent)
+          heroReturnPendingIntent={amount,began};
+        return;
+      }
       if(!onPinnedStage()||returningToRun)return;
       // If a device cannot keep up with the five-second film, another forward
       // gesture must still reach the explanation instead of being swallowed.
