@@ -526,7 +526,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
       heroReturnCover=true;heroReturnAt=performance.now();heroReturnStage='cover-paint';
       const cover=heroReturnViewport.current!;cover.style.transition='none';cover.style.opacity='1';
       el.dataset.nativeHeroReturnCover='true';el.dataset.nativeHeroReturnStatus='cover-paint';
-      el.dataset.nativeHeroReturnKind=kind;el.dataset.nativeHeroReturnPresentedFrame='';
+      el.dataset.nativeHeroReturnKind=kind;el.dataset.nativeHeroReturnPresentedFrame='';el.dataset.nativeHeroReturnAcquireFrame='';
       el.dataset.nativeHeroReturnNativeReady='false';el.dataset.nativeHeroReturnCoverCommitted='false';
       el.dataset.nativeHeroReturnPoseLocked='false';el.dataset.nativeHeroReturnPoseActualFrame='';
       el.dataset.nativeHeroReturnPoseProof='';el.dataset.nativeHeroReturnResumeRequested='false';
@@ -562,15 +562,29 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
         const lock=heroReturnPoseLock,receipt=lock?.receipt;
         if(!lock||!receipt||lock.epoch!==heroReturnEpoch||lock.video!==video
           ||stage.querySelector('[data-tracked-runner] video')!==video||heroSourceIdentity(video)!==lock.source
-          ||video.seeking||!video.paused||Math.abs(video.currentTime-receipt.pausedTime)>.001
+          ||video.seeking||!video.paused||Math.round(receipt.mediaTime*60)%300!==gate
           ||Number(getComputedStyle(video).opacity)!==1)return false;
+        const pausedTime=video.currentTime,lower=Math.ceil(gate*1e6/60)/1e6,upper=Math.floor((gate+1)*1e6/60)/1e6;
+        // A genuine16 can precede seeked. Its official paused clock may settle
+        // inside that same frame; the warm paints still require 1 ms stability.
+        if(Math.abs(pausedTime-receipt.pausedTime)>.001
+          &&!(pausedTime>=lower&&pausedTime<upper))return false;
         if(heroReturnCallback)video.cancelVideoFrameCallback?.(heroReturnCallback);heroReturnCallback=0;
-        lock.pausedTime=receipt.pausedTime;
+        lock.pausedTime=pausedTime;
         el.dataset.nativeHeroReturnPresentedFrame=String(gate);el.dataset.nativeHeroReturnNativeReady='true';
         el.dataset.nativeHeroReturnPoseActualFrame=String(Math.round(receipt.mediaTime*60)%300);el.dataset.nativeHeroReturnPoseProof=receipt.proof;
         settleHeroReturnCover();return true;
       };
       if(acceptPose()||heroReturnPoseLock?.receipt)return;
+      const ownPause=()=>{
+        const owned={video,source:heroSourceIdentity(video),epoch:++heroReturnEpoch,ownedPause:!video.paused,pausedTime:video.currentTime,receipt:null as {mediaTime:number;pausedTime:number;proof:string}|null,holdPlay:()=>{}};
+        owned.holdPlay=()=>{
+          if(heroReturnPoseLock===owned&&heroReturnCover){owned.ownedPause=true;video.pause();}
+        };
+        heroReturnPoseLock=owned;video.addEventListener('play',owned.holdPlay);video.pause();
+        el.dataset.nativeHeroReturnPoseLocked='true';el.dataset.nativeHeroReturnStatus='locking-pose';
+        return owned;
+      };
       const watch=()=>{
         if(heroReturnCallback||typeof video.requestVideoFrameCallback!=='function')return;
         const epoch=heroReturnEpoch,source=heroSourceIdentity(video);
@@ -584,25 +598,20 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
         const lock=heroReturnPoseLock;
         if(lock&&lock.video===video&&lock.epoch===epoch&&lock.source===heroSourceIdentity(video)){
           if(latest===video&&video.paused&&Number(getComputedStyle(video).opacity)===1&&actual===gate){
+            el.dataset.nativeHeroReturnAcquireFrame=String(actual);
             lock.receipt={mediaTime:meta.mediaTime,pausedTime:video.currentTime,proof:'native-rvfc-seek16-paused'};
             if(!acceptPose())schedule();
           }else{watch();schedule();}
         }else if(latest===video&&(!video.paused||remainsOwnerPaused)&&Number(getComputedStyle(video).opacity)===1
           &&(actual===gate||actual===gate+1&&!video.seeking)){
-          const wasPaused=video.paused,pauseTime=video.currentTime;
-          const owned={video,source:heroSourceIdentity(video),epoch:++heroReturnEpoch,ownedPause:!wasPaused,pausedTime:pauseTime,receipt:null as {mediaTime:number;pausedTime:number;proof:string}|null,holdPlay:()=>{}};
-          owned.holdPlay=()=>{
-            if(heroReturnPoseLock===owned&&heroReturnCover){owned.ownedPause=true;video.pause();}
-          };
-          heroReturnPoseLock=owned;video.addEventListener('play',owned.holdPlay);video.pause();
-          el.dataset.nativeHeroReturnAcquireFrame=String(actual);el.dataset.nativeHeroReturnPoseLocked='true';
-          el.dataset.nativeHeroReturnStatus='locking-pose';
+          const owned=ownPause(),pauseTime=owned.pausedTime;
+          el.dataset.nativeHeroReturnAcquireFrame=String(actual);
           // This just-presented16 is already the required native proof. Pause
           // it synchronously; a redundant seek can suppress another rVFC on
           // an unchanged paused surface and create a false readiness timeout.
           if(actual===gate&&video.paused&&heroReturnPoseLock===owned
             &&owned.epoch===heroReturnEpoch&&stage.querySelector('[data-tracked-runner] video')===video
-            &&heroSourceIdentity(video)===owned.source&&Math.abs(video.currentTime-pauseTime)<.001){
+            &&heroSourceIdentity(video)===owned.source){
             owned.receipt={mediaTime:meta.mediaTime,pausedTime:pauseTime,proof:'native-rvfc16-synchronous-pause'};
             if(!acceptPose())schedule();return;
           }
@@ -612,6 +621,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
       };
       const seekPose=()=>{
         if(heroReturnCallback)video.cancelVideoFrameCallback?.(heroReturnCallback);heroReturnCallback=0;
+        if(!heroReturnPoseLock)ownPause();
         ++heroReturnEpoch;
         if(heroReturnPoseLock){heroReturnPoseLock.epoch=heroReturnEpoch;heroReturnPoseLock.receipt=null;}
         heroReturnSeekAt=now;
