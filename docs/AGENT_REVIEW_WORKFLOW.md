@@ -104,3 +104,8 @@ The previous144 smoke checks did not cover metadata-only/error-null/empty-buffer
 ## 7 December: original runner continuity
 
 The owner rejects the Topaz-to-B02 face/appearance change. Add explicit requirements26(single original runner appearance/pose throughheldframe/backlight) and27(no visible internal sourcecut or accidentally truncated limb on mobile/desktop). Source registration and a dissolve cannot excuse a different-looking portrait. Use originalA299/B0; originalA255handpatch and transform are not valid for this endpoint. The original footage has early internal crop rows, so endpoint-only composition checks are insufficient. Verify actual source boundaries and genuine early full-body ownership before declaring no-cut. Newwork is an isolated review route/branch; main publication is not authorized by this new-version request. Clinical copy and translation are unaffected; those lenses are NOT APPLICABLE for unchanged wording, not fresh all-fieldspasses.
+
+
+## 8 December: uniform biomarker widget sizes
+
+The owner reports that the biomarker examples have different desktop sizes and requests a uniform size. Keep the range comparison, Alex result and Trendlines aligned with one common desktop footprint; preserve readable type, values and full explanations. Disclosures and enlarged text must grow naturally. Keep this feature separate from concurrent runner/top-of-page work until both are ready to merge. Final bounded evidence: [widget sizing](biomarker-widget-sizing-20261208.md).

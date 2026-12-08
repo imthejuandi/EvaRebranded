@@ -9,6 +9,9 @@
  --proof-space-tight:8px;
  --proof-space-related:16px;
  --proof-space-group:24px;
+ --proof-layout-width:1200px;
+ --proof-widget-width:600px;
+ --proof-widget-height:576px;
  font-family:'EVA Hanken',Arial,sans-serif;
  font-weight:400;
  font-synthesis:none;
@@ -24,6 +27,28 @@
 }
 .range-proof-instrument.bio-glass::after,.guided-instrument.bio-glass::after,.sample-dashboard .bio-main.bio-glass::after{
  box-shadow:inset 0 0 4px 3px #fffdf6b3,inset 0 0 24px 6px rgba(248,246,240,.35);
+}
+/* Give the three landing examples one desktop footprint; disclosures can grow. */
+@media(min-width:701px){
+ .range-proof .range-proof-instrument,.opening-example .guided-instrument,.trend-story .trend-instrument{
+  width:100%;max-width:var(--proof-widget-width);min-height:var(--proof-widget-height);
+  --bio-glass-radius:44px;border-radius:var(--bio-glass-radius);
+ }
+ .opening-example .guided-story-result{width:100%;max-width:var(--proof-widget-width);justify-self:center}
+ .trend-story .trend-instrument{justify-self:center;display:flex;flex-direction:column}
+ .range-proof .range-proof-instrument{display:flex;align-items:center}
+ .range-proof .range-proof-plot{width:100%}
+ .opening-example .guided-instrument{display:flex;flex-direction:column}
+ .opening-example .guided-evidence-details{margin-top:auto}
+ .trend-story .trend-insight{margin-top:auto}
+ .trend-story .trend-reading-labels{min-height:2.625em}
+}
+@media(min-width:1051px){
+ .range-proof .range-proof-layout,.opening-example .guided-result-story,.trend-story[data-trend-story]{
+  grid-template-columns:minmax(0,1fr) var(--proof-widget-width);column-gap:clamp(32px,4vw,56px);
+ }
+ .range-proof .range-proof-layout{max-width:var(--proof-layout-width)}
+ .trend-story[data-trend-story]{padding-inline:max(var(--gutter),calc((100% - var(--proof-layout-width))/2))}
 }
 @media(max-width:700px){
  .range-proof,.biomarker-lab,.trend-story{--proof-title-size:34px}
