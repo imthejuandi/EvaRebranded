@@ -161,7 +161,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
     let heroReturnStage:'idle'|'cover-paint'|'native'|'settling'|'fading'='idle',heroReturnCacheKey='';
     let heroReturnFadeTimer:ReturnType<typeof setTimeout>|undefined,heroReturnFadeAt=0;
     let heroReturnPendingIntent:{amount:number;began:number}|null=null;
-    let heroReturnPoseLock:{video:HTMLVideoElement;source:string;epoch:number;ownedPause:boolean;pausedTime:number;holdPlay:()=>void}|null=null;
+    let heroReturnPoseLock:{video:HTMLVideoElement;source:string;epoch:number;ownedPause:boolean;pausedTime:number;receipt:{mediaTime:number;pausedTime:number;proof:string}|null;holdPlay:()=>void}|null=null;
     const heroReturnPaints=new Set<number>();
     let internalTopScroll = false;
     let lastDocumentY = scrollY, lastVerticalInput = 0, systemTopHold = false, systemTopTimer = 0;
@@ -547,7 +547,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
       if((heroReturnStage==='cover-paint'||heroReturnStage==='native')&&now-heroReturnAt>1600){bypassUnreadyEntry('native-hero-return-timeout');return;}
       if(heroReturnStage!=='native')return;
       const video=stage.querySelector<HTMLVideoElement>('[data-tracked-runner] video');
-      if(video!==heroReturnVideo){
+      if(video!==heroReturnVideo||video&&heroReturnPoseLock&&heroReturnPoseLock.source!==heroSourceIdentity(video)){
         ++heroReturnEpoch;
         if(heroReturnCallback)heroReturnVideo?.cancelVideoFrameCallback?.(heroReturnCallback);
         releaseHeroPoseLock(false);
@@ -555,39 +555,42 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
       }
       const ownerPaused=Boolean(stage.querySelector('.runner-pause[aria-pressed="true"]'));
       const locked=heroReturnPoseLock?.video===video;
-      if(!video||video.error||video.readyState<2||video.seeking||video.paused&&!ownerPaused&&!locked)return;
+      if(!video||video.error||video.readyState<2&&!video.seeking||video.paused&&!ownerPaused&&!locked)return;
       const gate=gateFrames[Math.max(0,activeGate)],opacity=Number(getComputedStyle(video).opacity);
       if(opacity!==1)return;
-      const acceptPose=(proof:string)=>{
-        if(heroReturnPoseLock)heroReturnPoseLock.pausedTime=video.currentTime;
+      const acceptPose=()=>{
+        const lock=heroReturnPoseLock,receipt=lock?.receipt;
+        if(!lock||!receipt||lock.epoch!==heroReturnEpoch||lock.video!==video
+          ||stage.querySelector('[data-tracked-runner] video')!==video||heroSourceIdentity(video)!==lock.source
+          ||video.seeking||!video.paused||Math.abs(video.currentTime-receipt.pausedTime)>.001
+          ||Number(getComputedStyle(video).opacity)!==1)return false;
+        if(heroReturnCallback)video.cancelVideoFrameCallback?.(heroReturnCallback);heroReturnCallback=0;
+        lock.pausedTime=receipt.pausedTime;
         el.dataset.nativeHeroReturnPresentedFrame=String(gate);el.dataset.nativeHeroReturnNativeReady='true';
-        el.dataset.nativeHeroReturnPoseActualFrame=String(gate);el.dataset.nativeHeroReturnPoseProof=proof;
-        settleHeroReturnCover();
+        el.dataset.nativeHeroReturnPoseActualFrame=String(Math.round(receipt.mediaTime*60)%300);el.dataset.nativeHeroReturnPoseProof=receipt.proof;
+        settleHeroReturnCover();return true;
       };
-      const frame=Math.round(video.currentTime*60)%300;
-      if(!locked&&(frame<gate||frame>gate+1)&&now-heroReturnSeekAt>160){
-        heroReturnSeekAt=now;
-        // Seek inside the frame: microsecond truncation can put gate/60 before its PTS.
-        try{video.currentTime=(gate+.25)/60;}catch{/* The bounded return cover recovers if this source cannot seek. */}
-      }
-      if(heroReturnCallback||typeof video.requestVideoFrameCallback!=='function')return;
+      if(acceptPose()||heroReturnPoseLock?.receipt)return;
       const watch=()=>{
-        const epoch=heroReturnEpoch;
+        if(heroReturnCallback||typeof video.requestVideoFrameCallback!=='function')return;
+        const epoch=heroReturnEpoch,source=heroSourceIdentity(video);
         heroReturnCallback=video.requestVideoFrameCallback((_,meta)=>{
-        if(epoch!==heroReturnEpoch||!heroReturnCover||video!==heroReturnVideo)return;
+        if(epoch!==heroReturnEpoch||!heroReturnCover||heroReturnStage!=='native'||video!==heroReturnVideo)return;
         heroReturnCallback=0;
+        if(source!==heroSourceIdentity(video)){schedule();return;}
         const actual=Math.round(meta.mediaTime*60)%300;
         const latest=stage.querySelector<HTMLVideoElement>('[data-tracked-runner] video');
         const remainsOwnerPaused=Boolean(stage.querySelector('.runner-pause[aria-pressed="true"]'));
         const lock=heroReturnPoseLock;
         if(lock&&lock.video===video&&lock.epoch===epoch&&lock.source===heroSourceIdentity(video)){
-          if(latest===video&&!video.seeking&&video.paused&&Number(getComputedStyle(video).opacity)===1&&actual===gate)
-            acceptPose('native-rvfc-seek16-paused');
-          else schedule();
-        }else if(latest===video&&!video.seeking&&(!video.paused||remainsOwnerPaused)&&Number(getComputedStyle(video).opacity)===1
-          &&(actual===gate||actual===gate+1)){
+          if(latest===video&&video.paused&&Number(getComputedStyle(video).opacity)===1&&actual===gate){
+            lock.receipt={mediaTime:meta.mediaTime,pausedTime:video.currentTime,proof:'native-rvfc-seek16-paused'};
+            if(!acceptPose())schedule();
+          }else{watch();schedule();}
+        }else if(latest===video&&(!video.paused||remainsOwnerPaused)&&Number(getComputedStyle(video).opacity)===1
+          &&(actual===gate||actual===gate+1&&!video.seeking)){
           const wasPaused=video.paused,pauseTime=video.currentTime;
-          const owned={video,source:heroSourceIdentity(video),epoch:++heroReturnEpoch,ownedPause:!wasPaused,pausedTime:pauseTime,holdPlay:()=>{}};
+          const owned={video,source:heroSourceIdentity(video),epoch:++heroReturnEpoch,ownedPause:!wasPaused,pausedTime:pauseTime,receipt:null as {mediaTime:number;pausedTime:number;proof:string}|null,holdPlay:()=>{}};
           owned.holdPlay=()=>{
             if(heroReturnPoseLock===owned&&heroReturnCover){owned.ownedPause=true;video.pause();}
           };
@@ -597,18 +600,28 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
           // This just-presented16 is already the required native proof. Pause
           // it synchronously; a redundant seek can suppress another rVFC on
           // an unchanged paused surface and create a false readiness timeout.
-          if(actual===gate&&video.paused&&!video.seeking&&heroReturnPoseLock===owned
+          if(actual===gate&&video.paused&&heroReturnPoseLock===owned
             &&owned.epoch===heroReturnEpoch&&stage.querySelector('[data-tracked-runner] video')===video
             &&heroSourceIdentity(video)===owned.source&&Math.abs(video.currentTime-pauseTime)<.001){
-            acceptPose('native-rvfc16-synchronous-pause');return;
+            owned.receipt={mediaTime:meta.mediaTime,pausedTime:pauseTime,proof:'native-rvfc16-synchronous-pause'};
+            if(!acceptPose())schedule();return;
           }
-          try{video.currentTime=(gate+.25)/60;}catch{schedule();return;}
-          // Register before the seek can present its paused target frame.
-          // This is one finite readiness chain, never a camera/motion clock.
-          watch();
-        }else schedule();
+          seekPose();
+        }else{watch();schedule();}
         });
       };
+      const seekPose=()=>{
+        if(heroReturnCallback)video.cancelVideoFrameCallback?.(heroReturnCallback);heroReturnCallback=0;
+        ++heroReturnEpoch;
+        if(heroReturnPoseLock){heroReturnPoseLock.epoch=heroReturnEpoch;heroReturnPoseLock.receipt=null;}
+        heroReturnSeekAt=now;
+        // Invalidate pre-seek receipts, then watch even while seeking so a
+        // genuine16 before seeked survives until its paused clock is stable.
+        try{video.currentTime=(gate+.25)/60;}catch{schedule();return;}
+        watch();
+      };
+      const frame=Math.round(video.currentTime*60)%300;
+      if(!locked&&!video.seeking&&(frame<gate||frame>gate+1)&&now-heroReturnSeekAt>160){seekPose();return;}
       watch();
     };
     const setCut = (on: boolean, at = .26, time?: number) => {
