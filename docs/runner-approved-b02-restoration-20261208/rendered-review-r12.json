@@ -1,0 +1,266 @@
+{
+  "reviewer": "owner_clip_framing_judge",
+  "revision": "R12",
+  "verdict": "PASS_BOUNDED_EXACT_UI",
+  "scope": "Read actual three-profile browser results, inspected current R12 replay entry and approved lighting captures, and verified current source plus compiled-byte bindings. No product edits or extra browser runs.",
+  "browserReceipt": {
+    "path": "browser-r12/BROWSER.json",
+    "sha256": "47cfef5a8772d795b779e084c935dd925eff64c7509cfc4ca9fb6cc637833b53"
+  },
+  "bindingsVerified": true,
+  "bindings": {
+    "compiled": {
+      "_next/static/chunks/ScrollStory-DdfH959o.js": "2307ca6e52f7ff1c007e40b6cb1f43b55a61e79541dbc65ab351e5ccc92a440b",
+      "_next/static/css/RunnerVersionsReview.DKBflmJ6.css": "25af327cd3e59fe725e955bfbc64330f8e0cfe15496c12fc1edc1b039e938102",
+      "_next/static/css/MethodPage.BMaUmCux.css": "0d89e62c4c07b23de45a6aa90dd9ddf752b2bc0515842b53e595f705c9d23426",
+      "_next/static/css/TassoFilmOptions._dBTAgc4.css": "0f53a8aa8a399b120709d2edf355fb874e4d54c8eb277d766288684a54eed7ac",
+      "_next/static/css/LabsPage.BGP4a0zF.css": "f749805a175015805906a75f0e0ee46b2c9ca49d083624de9ffcdb4e59b0e405",
+      "_next/static/css/DashboardPage.BXM3EAxk.css": "20eb77c3f817bafcedaab2bda9f559fcfd40ce40f68abb11c9c4f4e724bec3fd",
+      "_next/static/css/DeletionPage.BFmvd4n7.css": "85ac2bdaed69c54665cde8002a255022d188a45483bc4956d2d04e7a7593c074",
+      "_next/static/css/SourceStory.aYBhwOWN.css": "6c00771cfbc5db6be1e58105a7f9944c4043d372a9c08f426bfa726e00b1bb51",
+      "_next/static/css/BetaPage.K_3bIwkj.css": "225e684c3866f6fbddc26180d08daa64772268b218c334d57091e2a68d5cd7cf",
+      "_next/static/css/panel-choice-playback.BUHKfrGM.css": "6cf39bb4ffccab6467c7d4a0fb30690ba4e0085ca4d0075cf7c3e124bfee37f4",
+      "_next/static/css/JournalPage.CbE9saou.css": "35f06689d16386c4d4f1123a50d6c5671dac183a261d7f61b37a0a83c0b395f3",
+      "_next/static/css/ScrollStory.CM5szaQn.css": "fb7d03a2a3d3f905cad3570ab08c1fe3f7f8a909f7af0e5a185f7a00f8c9caab",
+      "_next/static/css/index.DZyaUZYb.css": "222ec3d6e7ef93e77048cd765017a5e5a5246f4f3429cffcf3e6288be16e0174",
+      "_next/static/css/AdminPage.5lzKqAIC.css": "6ac2976b361fd3a85272e13de7a4ae244388b427a511c352fbf5bd36bd8e0f1f",
+      "_next/static/css/SciencePage.wy0NCIyX.css": "36e1e51895231d48b613b31e29c0a194ea0d207b2271f29fceeb9a580123b09b",
+      "_next/static/css/ContactPage.Df4KjPcp.css": "39ac5603e6f908501317830ef054efa2f1447227e2eff6d25ec189d0c3b9a99f",
+      "_next/static/css/RunnerUpscaleReview.CxoVunAS.css": "2b31945cad262cffbe47d1e770048bcf562dc624ccb514f577b3a800152a045f",
+      "_next/static/css/TassoFilmProcess.BKC_v_n0.css": "21e191582f832f60922b5c6e398552cb148f3ec8a48c5fe01a3799743df8a65e",
+      "_next/static/css/PricingPage.D684tf9j.css": "a9d51207c2d45fd3e23059a2a3fe087917e94e1e37af053ec9a59e2157fde3e4",
+      "_next/static/css/AboutPage.Be8-cOQV.css": "e1971d526c7cfcd253edf19aac8a06bc4bff593e67a6a496909ac93c713632fb",
+      "_next/static/css/ArchivePage.CWkr5rv8.css": "86c57766a9b2ec5a28c257b11e848ae213411ed6245465344942de552343e4e4",
+      "_next/static/css/TassoScrollReview.DBthtNTB.css": "d2bb60084914e35e49ca0cf78590e2d09ef45fff91eb067a865833d486555136",
+      "_next/static/css/EditorialReveal.BXzJO1JE.css": "3e77cda21f7c1bb6c6bf381dde0dc1d76c569bf7459b2172c7450feec9148321",
+      "_next/static/css/TassoVideoProcess.x5jaZuYt.css": "950873a2f123291446df01edfe71a314350ed9906c23591e6de05bf6fadfdb4a",
+      "_next/static/css/RestoredContent.BOzw_eQe.css": "238f5bdcd6154c85c5bf87935fad96443053919e3808cb33d8fb99d83dbcb004"
+    },
+    "source": {
+      "components/story/RunnerScrollArc.tsx": "b0eaa23c1a749361a222aea215991be18088ac783767dd7941e57f141244573b",
+      "components/story/runner-original-source.json": "a6ad9c69e9b11ee8f89d5c152a8c6121bf0b9be0f5b62c05e8faa11081758297",
+      "components/story/runner-original-camera.ts": "f398638041fc44ca4e806c2ee20c66175de65b2556c5470a75861d57550c76c1",
+      "components/story/runner-original-bridge.ts": "3c02c504de0005a16f2b9a242ba9b87c8c6dc2cc1261d268bb3c13e37fba22f9",
+      "components/story/runner-scroll-arc.css": "24edbf565eab3b9f4bb45cc191fa4ff0943513182433feef888063c8882867e9"
+    }
+  },
+  "summary": {
+    "profilesPassed": 3,
+    "profilesTotal": 3,
+    "checksPassed": 36,
+    "checksTotal": 36,
+    "captureFramesTotal": 744,
+    "genuineOwnedSeekEvents": 6,
+    "freshWarmPixelMatches": 3,
+    "pauseRaceBranchExercisedProfiles": 2
+  },
+  "profiles": [
+    {
+      "profile": {
+        "w": 393,
+        "h": 844,
+        "l": "en"
+      },
+      "pass": true,
+      "checks": 12,
+      "checksPassed": 12,
+      "checkNames": [
+        "Actual video reaches299 without fallback",
+        "Lower source edge outside viewport",
+        "Same Q/E camera",
+        "EXACT approved B02 endpoint configured",
+        "Native1x playback",
+        "No reading shade before words",
+        "No sustained compositor stalls",
+        "Reverse returns moving hero",
+        "Replay reaches endpoint",
+        "Scroll continues into next chapter",
+        "System top restores hero",
+        "Skip keeps exact approved B02 portrait"
+      ],
+      "errors": [],
+      "renderedCaptureFrames": 261,
+      "video": {
+        "total": 300,
+        "dropped": 0,
+        "time": 4.9882,
+        "playbackRate": 1
+      },
+      "presentations": 288,
+      "maxPresentationWallGapMS": 33.399999999999636,
+      "returnProof": {
+        "nativeHeroReturnStatus": "presented",
+        "nativeHeroReturnKind": "reverse",
+        "nativeHeroReturnPoseProof": "native-rvfc-seek292-paused",
+        "nativeHeroReturnResumeRequested": "true",
+        "ownerHeroCanonicalSeeks": "2",
+        "ownerHeroCanonicalSeekCycles": "1",
+        "ownerHeroCanonicalAwaySettled": "true",
+        "ownerHeroCanonicalSeekSettled": "true",
+        "ownerHeroSeekEventCount": "2",
+        "ownerHeroSeekReclaimedPause": "1",
+        "ownerHeroRasterSettlementMatch": "true",
+        "ownerHeroRasterSubjectPixels": "1399",
+        "ownerHeroRasterReads": "2"
+      }
+    },
+    {
+      "profile": {
+        "w": 1440,
+        "h": 900,
+        "l": "en"
+      },
+      "pass": true,
+      "checks": 12,
+      "checksPassed": 12,
+      "checkNames": [
+        "Actual video reaches299 without fallback",
+        "Lower source edge outside viewport",
+        "Same Q/E camera",
+        "EXACT approved B02 endpoint configured",
+        "Native1x playback",
+        "No reading shade before words",
+        "No sustained compositor stalls",
+        "Reverse returns moving hero",
+        "Replay reaches endpoint",
+        "Scroll continues into next chapter",
+        "System top restores hero",
+        "Skip keeps exact approved B02 portrait"
+      ],
+      "errors": [],
+      "renderedCaptureFrames": 225,
+      "video": {
+        "total": 300,
+        "dropped": 0,
+        "time": 5,
+        "playbackRate": 1
+      },
+      "presentations": 292,
+      "maxPresentationWallGapMS": 66.69999999999982,
+      "returnProof": {
+        "nativeHeroReturnStatus": "presented",
+        "nativeHeroReturnKind": "reverse",
+        "nativeHeroReturnPoseProof": "native-rvfc-seek292-paused",
+        "nativeHeroReturnResumeRequested": "true",
+        "ownerHeroCanonicalSeeks": "2",
+        "ownerHeroCanonicalSeekCycles": "1",
+        "ownerHeroCanonicalAwaySettled": "true",
+        "ownerHeroCanonicalSeekSettled": "true",
+        "ownerHeroSeekEventCount": "2",
+        "ownerHeroSeekReclaimedPause": null,
+        "ownerHeroRasterSettlementMatch": "true",
+        "ownerHeroRasterSubjectPixels": "1399",
+        "ownerHeroRasterReads": "2"
+      }
+    },
+    {
+      "profile": {
+        "w": 393,
+        "h": 724,
+        "l": "es"
+      },
+      "pass": true,
+      "checks": 12,
+      "checksPassed": 12,
+      "checkNames": [
+        "Actual video reaches299 without fallback",
+        "Lower source edge outside viewport",
+        "Same Q/E camera",
+        "EXACT approved B02 endpoint configured",
+        "Native1x playback",
+        "No reading shade before words",
+        "No sustained compositor stalls",
+        "Reverse returns moving hero",
+        "Replay reaches endpoint",
+        "Scroll continues into next chapter",
+        "System top restores hero",
+        "Skip keeps exact approved B02 portrait"
+      ],
+      "errors": [],
+      "renderedCaptureFrames": 258,
+      "video": {
+        "total": 300,
+        "dropped": 8,
+        "time": 5,
+        "playbackRate": 1
+      },
+      "presentations": 282,
+      "maxPresentationWallGapMS": 83.29999999999927,
+      "returnProof": {
+        "nativeHeroReturnStatus": "presented",
+        "nativeHeroReturnKind": "reverse",
+        "nativeHeroReturnPoseProof": "native-rvfc-seek292-paused",
+        "nativeHeroReturnResumeRequested": "true",
+        "ownerHeroCanonicalSeeks": "2",
+        "ownerHeroCanonicalSeekCycles": "1",
+        "ownerHeroCanonicalAwaySettled": "true",
+        "ownerHeroCanonicalSeekSettled": "true",
+        "ownerHeroSeekEventCount": "2",
+        "ownerHeroSeekReclaimedPause": "1",
+        "ownerHeroRasterSettlementMatch": "true",
+        "ownerHeroRasterSubjectPixels": "1399",
+        "ownerHeroRasterReads": "2"
+      }
+    }
+  ],
+  "manualVisualReview": {
+    "contactSheets": [
+      {
+        "path": "rendered-review-r12-contacts/rendered-393x844-en-0036.jpg",
+        "sha256": "8149f0bc3da07809b075f9f65bcab309f56972c4f2231f4c0b92d1030c5e7b63"
+      },
+      {
+        "path": "rendered-review-r12-contacts/rendered-393x844-en-0216.jpg",
+        "sha256": "815d7a9624d41ddafce87ac1039b75f578596056d033a7f807ea57c127ff725f"
+      },
+      {
+        "path": "rendered-review-r12-contacts/rendered-393x844-en-0252.jpg",
+        "sha256": "f15065dfd4589a7faf67f341fe94829b6425f6e8efdc38a6cc159545b8666e36"
+      },
+      {
+        "path": "rendered-review-r12-contacts/rendered-1440x900-en-0024.jpg",
+        "sha256": "fa85ff6f86331c5581cf8195c6b7fd6c1202dcb6a57acc0903d826d8e6c9f94c"
+      },
+      {
+        "path": "rendered-review-r12-contacts/rendered-1440x900-en-0048.jpg",
+        "sha256": "49ab8a7896d7829144dc94d9ef9de15a517daa25a82a46dcd9215e34e69ccdd1"
+      },
+      {
+        "path": "rendered-review-r12-contacts/rendered-1440x900-en-0192.jpg",
+        "sha256": "b13b0b7f8179dafe40775ab513e3129290213194112ed4563f071873c3d963cd"
+      },
+      {
+        "path": "rendered-review-r12-contacts/rendered-393x724-es-0036.jpg",
+        "sha256": "12f66f9eea2d9302bed9aadd9c5bbbbc2498d963b0f092fdb3d19bf531d186b6"
+      },
+      {
+        "path": "rendered-review-r12-contacts/rendered-393x724-es-0216.jpg",
+        "sha256": "f68603c567a63dab4d4496c260e1fcaf1db9ee56d78cce8475dddea90dc584c1"
+      }
+    ],
+    "findings": [
+      "Current replay entry retains the R5 matched scale/position prelude; the previously observed R4 two-scale body ghost is absent in inspected entry frames. Native trailing blur remains in original hero footage.",
+      "No authored rectangular lower cutoff or premature reading shade is visible in inspected entry/zoom frames. The runner reaches the viewport edge as viewport crop rather than an internal black asset boundary.",
+      "Approved B02 held identity/framing remains through inspected lighting sequence; no new generated portrait or local hand morph introduced.",
+      "Lighting builds continuously as copy/shade enters; the approved endpoint remains stable.",
+      "All three actual UI paths passed forward endpoint, reverse to moving hero, replay, next chapter scrolling, immediate top return, and Skip to exact approved B02."
+    ]
+  },
+  "sourceProofReview": {
+    "genuineSeekedAdmission": "Source, epoch, owned lock, not-seeking guards precede synchronous native pause reclaim; accepted receipt is the real owned seeked event followed by canonical physical picture proof.",
+    "freshWarmProof": "All three recorded true fresh raster settlement match after two warm paints. Each return recorded two actual seeked events, two physical seeks, one cycle. Both phone profiles exercised real native pause-race recovery once.",
+    "pixelTolerance": "No changed-pixel acceptance or synthetic media event introduced by R12.",
+    "unchangedFactsReused": [
+      "Previous independent all-600 forward/reverse frame stamp and asset hash checks.",
+      "Approved B02 immutable bytes and fixed same Q/E camera geometry.",
+      "Previous all-300-source-frame/eight-layout edge review; no source/prelude/camera change in R12."
+    ]
+  },
+  "limitations": [
+    "Responsive desktop Chromium fixture, not a physical iPhone/Safari test.",
+    "Actual screencasts approximately 20\u201330 captures/second; manual review does not claim every rendered 60Hz frame. Native source checks performed separately.",
+    "Short Spanish phone measured 8 dropped video frames of 300, with no sustained presentation gap over 100 ms; tall English phone and desktop measured zero dropped video frames.",
+    "Matched blur/focus blend and original source motion/hair trails remain. Bounded acceptance of tested build, not a guarantee of 100% perceptual perfection on every device."
+  ],
+  "noFurtherTestsRequiredForThisReview": true
+}

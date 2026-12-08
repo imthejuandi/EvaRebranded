@@ -1,0 +1,83 @@
+{
+  "uiCommit": "cc7cf52644d08daac264fc6e703f84c1868c99c5",
+  "mediaCommit": "744858acfbf66e3dad1cc7ef9c2b91a8fcc72b73",
+  "versionNumber": 115,
+  "versionId": "appgprj_6ae2409926cc819180f1453af398551d~appgver_caca5022cd30819194d2a0d4bf6c1912",
+  "deploymentId": "appgdep_6b17fb3744788191bf161da970d3af81",
+  "status": "succeeded",
+  "url": "https://eva-content-review.jdlagop.chatgpt.site",
+  "reviewURL": "https://eva-content-review.jdlagop.chatgpt.site/en/review/runner-original-continuity?v=115",
+  "sourceRawSHA256": "79bc94ca4ec2700637bbe2b4e151e6b1f57fb166921d93f797df6e5bdd392ce8",
+  "targetedChecksPassed": 36,
+  "testedBrowserLayouts": 3,
+  "independentVisualReview": "PASS_BOUNDED_EXACT_UI",
+  "physicalSafariVerified": false,
+  "creditsSpent": 0,
+  "mainPromoted": false,
+  "liveSmoke": {
+    "status": "PASS",
+    "scope": "Actual published Site115 browser, no fixture overrides",
+    "physicalSafari": false,
+    "profiles": [
+      {
+        "viewport": {
+          "w": 393,
+          "h": 844,
+          "l": "en"
+        },
+        "checksPassed": 12,
+        "errors": []
+      }
+    ],
+    "checks": [
+      {
+        "name": "Actual video reaches299 without fallback",
+        "pass": true
+      },
+      {
+        "name": "Lower source edge outside viewport",
+        "pass": true
+      },
+      {
+        "name": "Same Q/E camera",
+        "pass": true
+      },
+      {
+        "name": "EXACT approved B02 endpoint configured",
+        "pass": true
+      },
+      {
+        "name": "Native1x playback",
+        "pass": true
+      },
+      {
+        "name": "No reading shade before words",
+        "pass": true
+      },
+      {
+        "name": "No sustained compositor stalls",
+        "pass": true
+      },
+      {
+        "name": "Reverse returns moving hero",
+        "pass": true
+      },
+      {
+        "name": "Replay reaches endpoint",
+        "pass": true
+      },
+      {
+        "name": "Scroll continues into next chapter",
+        "pass": true
+      },
+      {
+        "name": "System top restores hero",
+        "pass": true
+      },
+      {
+        "name": "Skip keeps exact approved B02 portrait",
+        "pass": true
+      }
+    ]
+  }
+}

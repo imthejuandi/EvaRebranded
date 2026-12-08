@@ -1,4 +1,6 @@
-# Uploaded runner with approved B02 restored
+# Approved B02 restoration — published Site115
+
+[English review](https://eva-content-review.jdlagop.chatgpt.site/en/review/runner-original-continuity?v=115) · [Español](https://eva-content-review.jdlagop.chatgpt.site/es/review/runner-original-continuity?v=115). Published UI `cc7cf52644d08daac264fc6e703f84c1868c99c5`; later documentation-only commits do not alter that build.
 
 The owner rejected Site114's recreated backlight and choppy transition. This revision restores the **exact original B02** forward/reverse film, full-HD lighting bank and dark endpoint. Their five recorded SHA256 hashes remain unchanged. No new portrait or lighting generation is used, and no credits are spent.
 
@@ -17,3 +19,5 @@ Validation and publication receipts are adjacent in `runner-approved-b02-restora
 Current source assets are pinned to immutable GitHub commit `744858acfbf66e3dad1cc7ef9c2b91a8fcc72b73` with15 anonymous HTTP200/CORS/SHA256 checks. Raw master provenance is `79bc94ca4ec2700637bbe2b4e151e6b1f57fb166921d93f797df6e5bdd392ce8`. No main/customer-domain/account/payment promotion follows from this review release.
 
 Full QA workspace: `/workspace/eva-runner-final/QA/runner-restored-b02-20261208/`. Reproduction uses `produce.py` **then** `repair-hold.py`; running only the first script recreates the rejected pre-light hand fade. Existing checked assets are immutable and hardlinked to build output; create a new asset version for subsequent media edits.
+
+Published Site115 live smoke: all 12 checks pass in the actual public English phone route, with no fixture overrides or console errors. Forward/reverse, replay, Skip, system-top and ordinary onward scrolling verified. This is browser verification, not a physical iPhone certification.
