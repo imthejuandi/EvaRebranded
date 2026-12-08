@@ -161,7 +161,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
     let heroReturnStage:'idle'|'cover-paint'|'native'|'settling'|'fading'='idle',heroReturnCacheKey='';
     let heroReturnFadeTimer:ReturnType<typeof setTimeout>|undefined,heroReturnFadeAt=0;
     let heroReturnPendingIntent:{amount:number;began:number}|null=null;
-    let heroReturnPoseLock:{video:HTMLVideoElement;source:string;epoch:number;ownedPause:boolean;noopFrame16:boolean;holdPlay:()=>void}|null=null;
+    let heroReturnPoseLock:{video:HTMLVideoElement;source:string;epoch:number;ownedPause:boolean;pausedTime:number;holdPlay:()=>void}|null=null;
     const heroReturnPaints=new Set<number>();
     let internalTopScroll = false;
     let lastDocumentY = scrollY, lastVerticalInput = 0, systemTopHold = false, systemTopTimer = 0;
@@ -503,6 +503,10 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
       heroReturnStage='settling';el.dataset.nativeHeroReturnStatus='settling';
       cover.style.transition='none';cover.style.opacity='.999';
       afterHeroReturnPaints(2,()=>{
+        const lock=heroReturnPoseLock;
+        if(!lock||lock.epoch!==heroReturnEpoch||stage.querySelector('[data-tracked-runner] video')!==lock.video
+          ||heroSourceIdentity(lock.video)!==lock.source||!lock.video.paused||lock.video.seeking
+          ||Math.abs(lock.video.currentTime-lock.pausedTime)>.001){bypassUnreadyEntry('native-hero-pose-lock-changed');return;}
         heroReturnStage='fading';el.dataset.nativeHeroReturnStatus='fading';
         heroReturnFadeAt=performance.now();
         cover.style.transition='opacity 80ms linear';cover.style.opacity='0';
@@ -555,16 +559,11 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
       const gate=gateFrames[Math.max(0,activeGate)],opacity=Number(getComputedStyle(video).opacity);
       if(opacity!==1)return;
       const acceptPose=(proof:string)=>{
+        if(heroReturnPoseLock)heroReturnPoseLock.pausedTime=video.currentTime;
         el.dataset.nativeHeroReturnPresentedFrame=String(gate);el.dataset.nativeHeroReturnNativeReady='true';
         el.dataset.nativeHeroReturnPoseActualFrame=String(gate);el.dataset.nativeHeroReturnPoseProof=proof;
         settleHeroReturnCover();
       };
-      // A redundant seek on an already paused, actual-rVFC-proved16 need not
-      // produce a second callback. The source never advanced between proofs.
-      if(locked&&heroReturnPoseLock?.noopFrame16&&video.paused
-        &&heroSourceIdentity(video)===heroReturnPoseLock.source){
-        acceptPose('native-rvfc16-paused-noop-seek');return;
-      }
       const frame=Math.round(video.currentTime*60)%300;
       if(!locked&&(frame<gate||frame>gate+1)&&now-heroReturnSeekAt>160){
         heroReturnSeekAt=now;
@@ -586,18 +585,26 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
           else schedule();
         }else if(latest===video&&!video.seeking&&(!video.paused||remainsOwnerPaused)&&Number(getComputedStyle(video).opacity)===1
           &&(actual===gate||actual===gate+1)){
-          const wasPaused=video.paused,noopFrame16=actual===gate&&wasPaused&&Math.abs(video.currentTime-gate/60)<.000001;
-          const owned={video,source:heroSourceIdentity(video),epoch:++heroReturnEpoch,ownedPause:!wasPaused,noopFrame16,holdPlay:()=>{}};
+          const wasPaused=video.paused,pauseTime=video.currentTime;
+          const owned={video,source:heroSourceIdentity(video),epoch:++heroReturnEpoch,ownedPause:!wasPaused,pausedTime:pauseTime,holdPlay:()=>{}};
           owned.holdPlay=()=>{
             if(heroReturnPoseLock===owned&&heroReturnCover){owned.ownedPause=true;video.pause();}
           };
           heroReturnPoseLock=owned;video.addEventListener('play',owned.holdPlay);video.pause();
           el.dataset.nativeHeroReturnAcquireFrame=String(actual);el.dataset.nativeHeroReturnPoseLocked='true';
           el.dataset.nativeHeroReturnStatus='locking-pose';
+          // This just-presented16 is already the required native proof. Pause
+          // it synchronously; a redundant seek can suppress another rVFC on
+          // an unchanged paused surface and create a false readiness timeout.
+          if(actual===gate&&video.paused&&!video.seeking&&heroReturnPoseLock===owned
+            &&owned.epoch===heroReturnEpoch&&stage.querySelector('[data-tracked-runner] video')===video
+            &&heroSourceIdentity(video)===owned.source&&Math.abs(video.currentTime-pauseTime)<.001){
+            acceptPose('native-rvfc16-synchronous-pause');return;
+          }
           try{video.currentTime=gate/60;}catch{schedule();return;}
           // Register before the seek can present its paused target frame.
           // This is one finite readiness chain, never a camera/motion clock.
-          if(noopFrame16&&!video.seeking)acceptPose('native-rvfc16-paused-noop-seek');else watch();
+          watch();
         }else schedule();
         });
       };
