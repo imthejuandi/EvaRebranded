@@ -11,8 +11,6 @@ import {installKitMeaningArrival} from '@/lib/kit-meaning-arrival';
 import {runnerArrivalState} from './RunnerArrival';
 import { TrackedRunner } from './TrackedRunner';
 import {useRunnerOriginalReview} from './runner-original-review';
-import {cameraAt as selectedRunnerCameraAt} from './runner-selected-a-camera';
-import originalRunnerSource from './runner-original-source.json';
 import type { SignalLanguage } from '@/lib/runner-signals';
 import { AnalogType } from './AnalogType';
 import { HeroIntro } from './HeroIntro';
@@ -55,7 +53,7 @@ export function EvaFilm({ ambientRunner = true, onRunnerBlocked, language = 'es'
     const environment = useRemotionEnvironment();
     const still = environment.isRendering || environment.isStudio;
     const originalRunnerReview = useRunnerOriginalReview();
-    const selectedHeroRegistration = originalRunnerReview && !still && (sceneMode === 'all' || sceneMode === 'opening');
+    const selectedArcOwnsMotion = originalRunnerReview && !still && (sceneMode === 'all' || sceneMode === 'opening');
     const mobile = w <= 700;
     const compact = mobile && h <= 620;
     const startProgress = storyProgressAtFrame(scrollWindow?.[0] ?? 0);
@@ -81,20 +79,9 @@ export function EvaFilm({ ambientRunner = true, onRunnerBlocked, language = 'es'
           // Measure the complete, reserved subtitle layout, including while it is hidden.
           if (localKit && (el.offsetTop + el.offsetHeight > h - (mobile ? 24 : 32) || (markers && markers.scrollWidth > markers.clientWidth + 1))) onKitLayoutOverflow?.();
         }; measure(); const ro = new ResizeObserver(measure); ro.observe(el); return () => ro.disconnect(); }, [w, h, pad, mobile, localKit, onKitLayoutOverflow]);
-    const baseHero = heroLayout(w, h);
-    // Register the original blurred loop BEFORE first paint, using the same
-    // uniform H97→A0 fit as the selected source. There is no late hero resize
-    // or translation when A takes ownership of the focus/zoom.
-    const selectedStart = selectedHeroRegistration ? selectedRunnerCameraAt(0, w, h) : null;
-    const selectedFit = originalRunnerSource.ownerHeroFits['97'];
-    const selectedScale = selectedStart ? selectedStart.scale * selectedFit.scale : 0;
-    const selectedLeft = selectedStart ? selectedStart.x + selectedStart.scale * selectedFit.x : undefined;
-    const hero = selectedStart ? {
-        ...baseHero,
-        runnerWidth: 864 * selectedScale,
-        runnerHeight: 1080 * selectedScale,
-        runnerTop: selectedStart.y + selectedStart.scale * selectedFit.y,
-    } : baseHero;
+    // The approved opening composition is independent of the later shot.
+    // Never resize or translate the blurred hero to fit the zoom camera.
+    const hero = heroLayout(w, h);
     useLayoutEffect(() => {
         if (!nativeScroll || !root.current)
             return;
@@ -132,8 +119,8 @@ export function EvaFilm({ ambientRunner = true, onRunnerBlocked, language = 'es'
     }, [still]);
     return <AbsoluteFill ref={root} data-story-scene={sceneMode} data-film-renders={renders.current} data-scroll-engine={nativeScroll ? 'native-transforms' : 'remotion'} data-rendered-frame={poseFrame} data-kit-clock={kitPose?.clock} data-kit-phase={kitPose?.phase} data-scene={scene} style={{ background: 'var(--runner-field,#0b1010)', color: '#f3f0e8', fontFamily: 'Arial, Helvetica, sans-serif', overflow: 'hidden' }}>
   {(sceneMode === 'all' || sceneMode === 'opening') && <>
-  <AbsoluteFill data-layer="human" style={{ overflow: 'hidden', translate: selectedHeroRegistration ? '0 0' : `0 ${motion.humanY * h}px`, visibility: selectedHeroRegistration || Math.abs(motion.humanY) < 1 ? 'visible' : 'hidden', willChange: !selectedHeroRegistration && Math.abs(motion.humanY) < 1 ? 'translate' : 'auto' }}>
-   <div data-layer="runner-plane" data-selected-hero-registration={selectedHeroRegistration || undefined} style={{ position: 'absolute', left: selectedLeft ?? '50%', top: hero.runnerTop, width: hero.runnerWidth, height: hero.runnerHeight, translate: selectedHeroRegistration ? '0 0' : `calc(-50% + ${runnerX}px) 0`, scale: selectedHeroRegistration ? 1 : 1 + travel * .08, willChange: !selectedHeroRegistration && f < 200 ? 'translate, scale' : 'auto' }}><TrackedRunner width={hero.runnerWidth} height={hero.runnerHeight} viewportWidth={w} viewportHeight={h} left={selectedLeft} top={hero.runnerTop} saludTop={hero.saludTop} enabled={ambientRunner} active={nativeScroll ? runnerActive : f < 200} language={__site.locale} onPlaybackBlocked={onRunnerBlocked} onSignalsReady={onSignalsReady} signalsImmediate={signalsImmediate} arrivalEnabled={arrivalEnabled} onArrivalUnavailable={onArrivalUnavailable}/></div>
+  <AbsoluteFill data-layer="human" style={{ overflow: 'hidden', translate: selectedArcOwnsMotion ? '0 0' : `0 ${motion.humanY * h}px`, visibility: selectedArcOwnsMotion || Math.abs(motion.humanY) < 1 ? 'visible' : 'hidden', willChange: !selectedArcOwnsMotion && Math.abs(motion.humanY) < 1 ? 'translate' : 'auto' }}>
+   <div data-layer="runner-plane" style={{ position: 'absolute', left: '50%', top: hero.runnerTop, width: hero.runnerWidth, height: hero.runnerHeight, translate: selectedArcOwnsMotion ? '-50% 0' : `calc(-50% + ${runnerX}px) 0`, scale: selectedArcOwnsMotion ? 1 : 1 + travel * .08, willChange: !selectedArcOwnsMotion && f < 200 ? 'translate, scale' : 'auto' }}><TrackedRunner width={hero.runnerWidth} height={hero.runnerHeight} viewportWidth={w} viewportHeight={h} top={hero.runnerTop} saludTop={hero.saludTop} enabled={ambientRunner} active={nativeScroll ? runnerActive : f < 200} language={__site.locale} onPlaybackBlocked={onRunnerBlocked} onSignalsReady={onSignalsReady} signalsImmediate={signalsImmediate} arrivalEnabled={arrivalEnabled} onArrivalUnavailable={onArrivalUnavailable}/></div>
    {!externalHeadline && <div data-hero-reveal="headline" style={{ position: 'absolute', inset: 0, pointerEvents: 'none' }}><HeroIntro width={hero.introWidth} height={hero.introHeight} style={{ position: 'absolute', left: pad, top: hero.introTop, translate: `${range(f, 45, 160, 0, -w * 1.05)}px 0` }}/>
    <ScrollSalud scrollDriver={nativeScroll} text={__site.t("salud.")} frame={Math.min(f, 160)} width={hero.saludWidth} height={hero.saludHeight} style={{ position: 'absolute', right: pad, top: hero.saludTop, translate: `${range(f, 45, 160, 0, w * 1.05)}px 0` }}/>
    {__site.t(sceneMode === 'all' && !mobile && <p className="hero-support" data-hero-support style={{ position: 'absolute', left: pad, top: hero.supportTop, opacity: range(f, 20, 100, 1, 0) }}>{heroLead[0]}<br />{heroLead[1]}</p>)}</div>}

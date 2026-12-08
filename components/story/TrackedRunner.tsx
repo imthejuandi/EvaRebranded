@@ -10,14 +10,13 @@ import {setRunnerStyle} from '@/lib/runner-media';
 import {signalVisualEnd,signalRevealAt} from './runner-signal-clock';
 import {runnerPoint,runnerSignals,runnerSignalCopy,signalStart,signalProgress,signalsSettledAt,type SignalLanguage} from '@/lib/runner-signals';
 import {useRunnerOriginalReview} from './runner-original-review';
-import {SELECTED_A_HERO_BASE_FIT,selectedAHeroMatrix,selectedAHeroProjectionAt} from './runner-selected-a-hero';
 import clearHero from './runner-clear-hero.json' with {type:'json'};
 
-type Props={width:number;height:number;viewportWidth:number;viewportHeight:number;left?:number;top:number;saludTop:number;enabled:boolean;active:boolean;language?:SignalLanguage;onPlaybackBlocked?:()=>void;onSignalsReady?:()=>void;signalsImmediate?:boolean;arrivalEnabled?:boolean;onArrivalUnavailable?:()=>void};
+type Props={width:number;height:number;viewportWidth:number;viewportHeight:number;top:number;saludTop:number;enabled:boolean;active:boolean;language?:SignalLanguage;onPlaybackBlocked?:()=>void;onSignalsReady?:()=>void;signalsImmediate?:boolean;arrivalEnabled?:boolean;onArrivalUnavailable?:()=>void};
 
 /** The approved tracking overlay shares the video's plane and follows decoded media time.
  * Scroll moves the whole plane; it never changes the runner's tracking clock. */
-export function TrackedRunner({width,height,viewportWidth,viewportHeight,left,top,saludTop,enabled,active,language='es',onPlaybackBlocked,onSignalsReady,signalsImmediate=false,arrivalEnabled=false,onArrivalUnavailable}:Props){
+export function TrackedRunner({width,height,viewportWidth,viewportHeight,top,saludTop,enabled,active,language='es',onPlaybackBlocked,onSignalsReady,signalsImmediate=false,arrivalEnabled=false,onArrivalUnavailable}:Props){
  const container=useRef<HTMLDivElement>(null);
  const elapsed=useRef(0),lastTime=useRef<number|null>(null);
  const arrival=useRef<RunnerArrivalHandle>(null),arrivalLayer=useRef<HTMLDivElement>(null);
@@ -29,16 +28,10 @@ export function TrackedRunner({width,height,viewportWidth,viewportHeight,left,to
  const frame=useCurrentFrame(),{fps}=useVideoConfig();
  const environment=useRemotionEnvironment();
  const timed=environment.isStudio||environment.isRendering;
- const originalReview=useRunnerOriginalReview();
- const selectedRegistration=originalReview&&!timed&&left!==undefined;
- // The explicitly registered selected-A opening always uses the original
- // blurred loop; rejected clear-H can never become visible in this branch.
- const sharpReview=originalReview&&!timed&&left===undefined&&clearHero.enabled;
+ const sharpReview=useRunnerOriginalReview()&&!timed&&clearHero.enabled;
  const runnerMedia=sharpReview?{...glowRunner,video:clearHero.src,mobileVideo:clearHero.src}:glowRunner;
  const mobile=viewportWidth<=700;
- const planeLeft=left??(viewportWidth-width)/2;
- const selectedA0Scale=width/(864*SELECTED_A_HERO_BASE_FIT.scale);
- const firstProjection=selectedRegistration?selectedAHeroProjectionAt(Math.round((lastTime.current??0)*60),selectedA0Scale):null;
+ const planeLeft=(viewportWidth-width)/2;
  const fontSize=mobile?16:Math.min(26,Math.max(20,viewportWidth*.018));
  const nameSize=mobile?10:11;
  const labelWidth=mobile?112:172;
@@ -65,15 +58,6 @@ export function TrackedRunner({width,height,viewportWidth,viewportHeight,left,to
   const visualEnd=Math.max(...entries.map(e=>signalVisualEnd(signalStart[e.key],e.letters.length)));
   root.dataset.signalEnd=String(visualEnd);
   draw.current=(time,revealSeconds)=>{
-   const nativeFrame=((Math.round(time*60)%300)+300)%300;
-   const projection=selectedRegistration?selectedAHeroProjectionAt(nativeFrame,selectedA0Scale):null;
-   const inverseScale=projection?1/projection.scale:1;
-   if(projection){
-    const matrix=selectedAHeroMatrix(projection);
-    if(root.style.transform!==matrix)root.style.transform=matrix;
-    root.dataset.selectedHeroFrame=String(nativeFrame);
-    root.dataset.selectedHeroProjection=JSON.stringify(projection);
-   }
    if(arrivalConfig.current.enabled&&!timed)revealSeconds=Math.max(0,revealSeconds-RUNNER_ARRIVAL_LABEL_OFFSET);
    if(signalsImmediate)revealSeconds=5;
    if(exitProgress.current===null)freezeAt.current=null;
@@ -88,26 +72,22 @@ export function TrackedRunner({width,height,viewportWidth,viewportHeight,left,to
     const {key,group,path,dot,label,letters}=entry;
     const [x,y]=runnerPoint(time,key,width,height);
     const [baseX,baseY]=labelPositions[key];
-    // Keep label baselines in their original viewport zones. Only source
-    // anchors inherit the photographed-plane registration; text/font scale
-    // inversely compensates the same single uniform matrix.
-    const lx=projection?(baseX+driftX-projection.x)*inverseScale:baseX+driftX;
-    const ly=projection?(baseY+driftY-projection.y)*inverseScale:baseY+driftY;
-    const endX=key==='stomach'?lx+(mobile?88:labelWidth-14)*inverseScale:lx-10*inverseScale;
-    const endY=ly+7*inverseScale,turnX=endX+(key==='stomach'?18:-18)*inverseScale;
+    const lx=baseX+driftX,ly=baseY+driftY;
+    const endX=key==='stomach'?lx+(mobile?88:labelWidth-14):lx-10;
+    const endY=ly+7,turnX=endX+(key==='stomach'?18:-18);
     const age=revealSeconds*24-signalStart[key];
     setRunnerStyle(group,'opacity',String(signalProgress(age,0,10)));
     path.setAttribute('d',`M ${x} ${y} L ${turnX} ${endY} L ${endX} ${endY}`);
     setRunnerStyle(path,'strokeDashoffset',String(1-signalProgress(age,5,18)));
-    dot.setAttribute('transform',`translate(${x} ${y})${projection?` scale(${inverseScale})`:''}`);
-    label.setAttribute('transform',`translate(${lx} ${ly+5*(1-signalProgress(age,10,23))*inverseScale})${projection?` scale(${inverseScale})`:''}`);
+    dot.setAttribute('transform',`translate(${x} ${y})`);
+    label.setAttribute('transform',`translate(${lx} ${ly+5*(1-signalProgress(age,10,23))})`);
     setRunnerStyle(label,'opacity',String(signalProgress(age,10,21)));
     letters.forEach((letter,index)=>{setRunnerStyle(letter,'opacity',String(signalProgress(age-13,index*.18,index*.18+7)))});
    }
    if(revealSeconds>=signalsSettledAt&&!announced.current){announced.current=true;readyCallback.current?.()}
   };
   if(lastTime.current!==null||signalsImmediate)draw.current(lastTime.current??0,elapsed.current);
- },[width,height,viewportWidth,viewportHeight,planeLeft,top,saludTop,language,mobile,fontSize,signalsImmediate,timed,selectedRegistration,selectedA0Scale]);
+ },[width,height,viewportWidth,viewportHeight,top,saludTop,language,mobile,fontSize,signalsImmediate,timed]);
  useEffect(()=>{
   const root=container.current;
   if(!root||timed)return;
@@ -195,7 +175,7 @@ export function TrackedRunner({width,height,viewportWidth,viewportHeight,left,to
   return()=>{disposed=true;cancel();stopFallback();clearInterval(watchdog);poster?.removeEventListener('load',loaded);video.removeEventListener('playing',start);video.removeEventListener('pause',cancel);document.removeEventListener('visibilitychange',visibility)};
  // The native playback loop survives scroll frames and pauses; no React render per frame.
  },[timed,timed?frame:0,fps,active]);
- return <div ref={container} data-tracked-runner data-owner-sharp-hero={sharpReview||undefined} data-selected-hero-registration={selectedRegistration||undefined} data-arrival-state={!arrivalEnabled?'skipped':arrivalDone?'complete':'running'} style={{position:'relative',width:'100%',height:'100%',...(firstProjection?{transformOrigin:'0 0',transform:selectedAHeroMatrix(firstProjection)}:{}),...(sharpReview?{'--owner-hero-defocus':`${clearHero.defocusSourcePixels*width/clearHero.sourceWidth}px`}: {})} as CSSProperties}>
+ return <div ref={container} data-tracked-runner data-owner-sharp-hero={sharpReview||undefined} data-arrival-state={!arrivalEnabled?'skipped':arrivalDone?'complete':'running'} style={{position:'relative',width:'100%',height:'100%',...(sharpReview?{'--owner-hero-defocus':`${clearHero.defocusSourcePixels*width/clearHero.sourceWidth}px`}: {})} as CSSProperties}>
   <GlowMotion {...runnerMedia} inComposition priority seekable mobileInkEdges featherSides={!mobile} enabled={enabled} active={active} onPlaybackBlocked={onPlaybackBlocked} onMediaError={onArrivalUnavailable}/>
   {arrivalEnabled&&!timed&&!arrivalDone&&<div ref={arrivalLayer} data-runner-arrival-layer style={{position:'absolute',left:-planeLeft,top:-top,width:viewportWidth,height:viewportHeight,zIndex:1,pointerEvents:'none'}}>
    <RunnerArrival ref={arrival} width={viewportWidth} height={viewportHeight} sourceDefocusPixels={sharpReview?clearHero.defocusSourcePixels:0} mediaRect={{x:planeLeft,y:top,width,height}} onComplete={()=>setArrivalDone(true)} onError={onArrivalUnavailable}/>
@@ -204,7 +184,7 @@ export function TrackedRunner({width,height,viewportWidth,viewportHeight,left,to
    {runnerSignals.map(key=>{
     const color=key==='knee'?'#e9a067':'#f3f0e8',copy=runnerSignalCopy[language][key];
     return <g key={key} data-runner-signal={key} style={{opacity:0}}>
-     <path fill="none" stroke={color} strokeWidth={.7} vectorEffect={selectedRegistration?'non-scaling-stroke':undefined} opacity={.43} pathLength={1} strokeDasharray="1" strokeDashoffset={1}/>
+     <path fill="none" stroke={color} strokeWidth={.7} opacity={.43} pathLength={1} strokeDasharray="1" strokeDashoffset={1}/>
      <g data-anchor><circle r={9} fill={color} opacity={.045}/><circle r={5.2} fill={color} opacity={.13}/><circle r={mobile?2.5:3.2} fill="#f3f0e8"/></g>
      <g data-label style={{opacity:0,filter:'drop-shadow(0 2px 5px #0b1010)'}}>
       <text y={nameSize} fill="#b7bcb6" fontFamily="ui-monospace, SFMono-Regular, Menlo, monospace" fontSize={nameSize} letterSpacing=".06em">{copy.name}</text>
