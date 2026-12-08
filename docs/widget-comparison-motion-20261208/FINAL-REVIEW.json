@@ -1,0 +1,402 @@
+{
+  "status": "scoped checks pass; final fresh motion verdict pending with root",
+  "source_head": "9b466297495add1d176255bcf41ceb8eaa0b8c37",
+  "product_edits_by_reviewer": false,
+  "native_profile_count": 12,
+  "native_failed_profiles": [],
+  "final_first_frame_count": 4,
+  "final_first_frame_failures": [],
+  "native_matrix_binding": "Pre-fix integration candidate; only scoped explanation transition/hover-depth changed. Final affected state checked separately.",
+  "text_resize_method": "320px viewport; double precomputed font-size and pixel line-height. Canonical results-final supersedes raw font-only stress.",
+  "button_contrast": [
+    {
+      "checked": false,
+      "foreground": "rgb(38, 53, 47)",
+      "minRatio": 10.93788778168502,
+      "sampleCount": 6763,
+      "method": "Actual face pixels with foreground hidden; pill interior excluding4px edge; #26352f text."
+    },
+    {
+      "checked": true,
+      "foreground": "rgb(38,53,47)",
+      "minRatio": 5.934275344284395,
+      "sampleCount": 6763,
+      "method": "Actual face pixels with foreground hidden; pill interior excluding4px edge; #26352f text."
+    }
+  ],
+  "captures": [
+    {
+      "capture": "normal-entrance",
+      "durationMs": 560,
+      "reducedMotion": false,
+      "region": [
+        200,
+        17.0625,
+        600,
+        664
+      ],
+      "frameCount": 9,
+      "sampledTimesMs": [
+        0.0,
+        0.0,
+        93.33166666666666,
+        186.66333333333333,
+        279.995,
+        373.32666666666665,
+        466.6583333333333,
+        559.99,
+        810.0
+      ],
+      "frameFiles": [
+        "frame-00.png",
+        "frame-01.png",
+        "frame-02.png",
+        "frame-03.png",
+        "frame-04.png",
+        "frame-05.png",
+        "frame-06.png",
+        "frame-07.png",
+        "frame-08.png"
+      ],
+      "cliFindings": [
+        {
+          "kind": "start-jump",
+          "element": "html:nth-child(1) > body:nth-child(2) > main:nth-child(1) > section:nth-child(8) > div:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(2) > p:nth-child(2)",
+          "frameIndex": 1,
+          "timeMs": 0.0,
+          "magnitude": 1.0
+        },
+        {
+          "kind": "start-jump",
+          "element": "html:nth-child(1) > body:nth-child(2) > main:nth-child(1) > section:nth-child(8) > div:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(2) > p:nth-child(2) > span:nth-child(1)",
+          "frameIndex": 1,
+          "timeMs": 0.0,
+          "magnitude": 1.0
+        },
+        {
+          "kind": "start-jump",
+          "element": "html:nth-child(1) > body:nth-child(2) > main:nth-child(1) > section:nth-child(8) > div:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(2) > p:nth-child(2) > span:nth-child(1) > strong:nth-child(1)",
+          "frameIndex": 1,
+          "timeMs": 0.0,
+          "magnitude": 1.0
+        },
+        {
+          "kind": "start-jump",
+          "element": "html:nth-child(1) > body:nth-child(2) > main:nth-child(1) > section:nth-child(8) > div:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(2) > p:nth-child(2) > span:nth-child(2)",
+          "frameIndex": 1,
+          "timeMs": 0.0,
+          "magnitude": 1.0
+        },
+        {
+          "kind": "start-jump",
+          "element": "html:nth-child(1) > body:nth-child(2) > main:nth-child(1) > section:nth-child(8) > div:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(2) > p:nth-child(1)",
+          "frameIndex": 1,
+          "timeMs": 0.0,
+          "magnitude": 1.0
+        },
+        {
+          "kind": "start-jump",
+          "element": "html:nth-child(1) > body:nth-child(2) > main:nth-child(1) > section:nth-child(8) > div:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(2) > p:nth-child(1) > span:nth-child(1)",
+          "frameIndex": 1,
+          "timeMs": 0.0,
+          "magnitude": 1.0
+        },
+        {
+          "kind": "start-jump",
+          "element": "html:nth-child(1) > body:nth-child(2) > main:nth-child(1) > section:nth-child(8) > div:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(2) > p:nth-child(1) > span:nth-child(1) > strong:nth-child(1)",
+          "frameIndex": 1,
+          "timeMs": 0.0,
+          "magnitude": 1.0
+        },
+        {
+          "kind": "start-jump",
+          "element": "html:nth-child(1) > body:nth-child(2) > main:nth-child(1) > section:nth-child(8) > div:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(2) > p:nth-child(1) > span:nth-child(2)",
+          "frameIndex": 1,
+          "timeMs": 0.0,
+          "magnitude": 1.0
+        },
+        {
+          "kind": "start-jump",
+          "element": "html:nth-child(1) > body:nth-child(2) > main:nth-child(1) > section:nth-child(8) > div:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(2) > p:nth-child(1) > span:nth-child(2) > strong:nth-child(1)",
+          "frameIndex": 1,
+          "timeMs": 0.0,
+          "magnitude": 1.0
+        },
+        {
+          "kind": "paint-order-flip",
+          "element": "html:nth-child(1) > body:nth-child(2) > main:nth-child(1) > section:nth-child(8) > div:nth-child(2) > div:nth-child(1) > div:nth-child(3) > label:nth-child(3) > span:nth-child(2) > svg:nth-child(2)",
+          "frameIndex": 1,
+          "timeMs": 0.0,
+          "magnitude": 1.0
+        },
+        {
+          "kind": "paint-order-flip",
+          "element": "html:nth-child(1) > body:nth-child(2) > main:nth-child(1) > section:nth-child(8) > div:nth-child(2) > div:nth-child(1) > div:nth-child(3) > label:nth-child(3) > span:nth-child(2) > svg:nth-child(2) > circle:nth-child(2)",
+          "frameIndex": 1,
+          "timeMs": 0.0,
+          "magnitude": 1.0
+        },
+        {
+          "kind": "paint-order-flip",
+          "element": "html:nth-child(1) > body:nth-child(2) > main:nth-child(1) > section:nth-child(8) > div:nth-child(2) > div:nth-child(1) > div:nth-child(3) > label:nth-child(3) > span:nth-child(2) > svg:nth-child(2) > circle:nth-child(3)",
+          "frameIndex": 1,
+          "timeMs": 0.0,
+          "magnitude": 1.0
+        },
+        {
+          "kind": "paint-order-flip",
+          "element": "html:nth-child(1) > body:nth-child(2) > main:nth-child(1) > section:nth-child(8) > div:nth-child(2) > div:nth-child(1) > div:nth-child(3) > label:nth-child(3) > span:nth-child(2) > svg:nth-child(2) > circle:nth-child(4)",
+          "frameIndex": 1,
+          "timeMs": 0.0,
+          "magnitude": 1.0
+        },
+        {
+          "kind": "paint-order-flip",
+          "element": "html:nth-child(1) > body:nth-child(2) > main:nth-child(1) > section:nth-child(8) > div:nth-child(2) > div:nth-child(1) > div:nth-child(3) > label:nth-child(3) > span:nth-child(2) > svg:nth-child(2) > circle:nth-child(5)",
+          "frameIndex": 1,
+          "timeMs": 0.0,
+          "magnitude": 1.0
+        }
+      ],
+      "report": "/workspace/widget-qa/history-motion/normal-entrance/report.json",
+      "filmstrip": "/workspace/widget-qa/history-motion/normal-entrance/filmstrip.png",
+      "index": "/workspace/widget-qa/history-motion/normal-entrance/index.html"
+    },
+    {
+      "capture": "normal-exit",
+      "durationMs": 320,
+      "reducedMotion": false,
+      "region": [
+        200,
+        17.0625,
+        600,
+        664
+      ],
+      "frameCount": 9,
+      "sampledTimesMs": [
+        0.0,
+        0.0,
+        53.33166666666667,
+        106.66333333333334,
+        159.995,
+        213.32666666666668,
+        266.65833333333336,
+        319.99,
+        570.0
+      ],
+      "frameFiles": [
+        "frame-00.png",
+        "frame-01.png",
+        "frame-02.png",
+        "frame-03.png",
+        "frame-04.png",
+        "frame-05.png",
+        "frame-06.png",
+        "frame-07.png",
+        "frame-08.png"
+      ],
+      "cliFindings": [
+        {
+          "kind": "start-jump",
+          "element": "html:nth-child(1) > body:nth-child(2) > main:nth-child(1) > section:nth-child(8) > div:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(2) > p:nth-child(1)",
+          "frameIndex": 1,
+          "timeMs": 0.0,
+          "magnitude": 1.0
+        },
+        {
+          "kind": "start-jump",
+          "element": "html:nth-child(1) > body:nth-child(2) > main:nth-child(1) > section:nth-child(8) > div:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(2) > p:nth-child(1) > span:nth-child(1)",
+          "frameIndex": 1,
+          "timeMs": 0.0,
+          "magnitude": 1.0
+        },
+        {
+          "kind": "start-jump",
+          "element": "html:nth-child(1) > body:nth-child(2) > main:nth-child(1) > section:nth-child(8) > div:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(2) > p:nth-child(1) > span:nth-child(1) > strong:nth-child(1)",
+          "frameIndex": 1,
+          "timeMs": 0.0,
+          "magnitude": 1.0
+        },
+        {
+          "kind": "start-jump",
+          "element": "html:nth-child(1) > body:nth-child(2) > main:nth-child(1) > section:nth-child(8) > div:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(2) > p:nth-child(1) > span:nth-child(2)",
+          "frameIndex": 1,
+          "timeMs": 0.0,
+          "magnitude": 1.0
+        },
+        {
+          "kind": "start-jump",
+          "element": "html:nth-child(1) > body:nth-child(2) > main:nth-child(1) > section:nth-child(8) > div:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(2) > p:nth-child(1) > span:nth-child(2) > strong:nth-child(1)",
+          "frameIndex": 1,
+          "timeMs": 0.0,
+          "magnitude": 1.0
+        },
+        {
+          "kind": "start-jump",
+          "element": "html:nth-child(1) > body:nth-child(2) > main:nth-child(1) > section:nth-child(8) > div:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(2) > p:nth-child(2)",
+          "frameIndex": 1,
+          "timeMs": 0.0,
+          "magnitude": 1.0
+        },
+        {
+          "kind": "start-jump",
+          "element": "html:nth-child(1) > body:nth-child(2) > main:nth-child(1) > section:nth-child(8) > div:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(2) > p:nth-child(2) > span:nth-child(1)",
+          "frameIndex": 1,
+          "timeMs": 0.0,
+          "magnitude": 1.0
+        },
+        {
+          "kind": "start-jump",
+          "element": "html:nth-child(1) > body:nth-child(2) > main:nth-child(1) > section:nth-child(8) > div:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(2) > p:nth-child(2) > span:nth-child(1) > strong:nth-child(1)",
+          "frameIndex": 1,
+          "timeMs": 0.0,
+          "magnitude": 1.0
+        },
+        {
+          "kind": "start-jump",
+          "element": "html:nth-child(1) > body:nth-child(2) > main:nth-child(1) > section:nth-child(8) > div:nth-child(2) > div:nth-child(1) > div:nth-child(3) > div:nth-child(2) > p:nth-child(2) > span:nth-child(2)",
+          "frameIndex": 1,
+          "timeMs": 0.0,
+          "magnitude": 1.0
+        },
+        {
+          "kind": "paint-order-flip",
+          "element": "html:nth-child(1) > body:nth-child(2) > main:nth-child(1) > section:nth-child(8) > div:nth-child(2) > div:nth-child(1) > div:nth-child(3) > label:nth-child(3) > span:nth-child(2) > svg:nth-child(1)",
+          "frameIndex": 8,
+          "timeMs": 570.0,
+          "magnitude": 1.0
+        },
+        {
+          "kind": "paint-order-flip",
+          "element": "html:nth-child(1) > body:nth-child(2) > main:nth-child(1) > section:nth-child(8) > div:nth-child(2) > div:nth-child(1) > div:nth-child(3) > label:nth-child(3) > span:nth-child(2) > svg:nth-child(1)",
+          "frameIndex": 8,
+          "timeMs": 570.0,
+          "magnitude": 1.0
+        },
+        {
+          "kind": "paint-order-flip",
+          "element": "html:nth-child(1) > body:nth-child(2) > main:nth-child(1) > section:nth-child(8) > div:nth-child(2) > div:nth-child(1) > div:nth-child(3) > label:nth-child(3) > span:nth-child(2) > svg:nth-child(1)",
+          "frameIndex": 8,
+          "timeMs": 570.0,
+          "magnitude": 1.0
+        },
+        {
+          "kind": "paint-order-flip",
+          "element": "html:nth-child(1) > body:nth-child(2) > main:nth-child(1) > section:nth-child(8) > div:nth-child(2) > div:nth-child(1) > div:nth-child(3) > label:nth-child(3) > span:nth-child(2) > svg:nth-child(1)",
+          "frameIndex": 8,
+          "timeMs": 570.0,
+          "magnitude": 1.0
+        },
+        {
+          "kind": "paint-order-flip",
+          "element": "html:nth-child(1) > body:nth-child(2) > main:nth-child(1) > section:nth-child(8) > div:nth-child(2) > div:nth-child(1) > div:nth-child(3) > label:nth-child(3) > span:nth-child(2) > svg:nth-child(1)",
+          "frameIndex": 8,
+          "timeMs": 570.0,
+          "magnitude": 1.0
+        }
+      ],
+      "report": "/workspace/widget-qa/history-motion/normal-exit/report.json",
+      "filmstrip": "/workspace/widget-qa/history-motion/normal-exit/filmstrip.png",
+      "index": "/workspace/widget-qa/history-motion/normal-exit/index.html"
+    },
+    {
+      "capture": "reduced-entrance",
+      "durationMs": 0,
+      "reducedMotion": true,
+      "region": [
+        200,
+        56.875,
+        600,
+        664
+      ],
+      "frameCount": 9,
+      "sampledTimesMs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        250.0
+      ],
+      "frameFiles": [
+        "frame-00.png",
+        "frame-01.png",
+        "frame-02.png",
+        "frame-03.png",
+        "frame-04.png",
+        "frame-05.png",
+        "frame-06.png",
+        "frame-07.png",
+        "frame-08.png"
+      ],
+      "cliFindings": [],
+      "report": "/workspace/widget-qa/history-motion/reduced-entrance/report.json",
+      "filmstrip": "/workspace/widget-qa/history-motion/reduced-entrance/filmstrip.png",
+      "index": "/workspace/widget-qa/history-motion/reduced-entrance/index.html"
+    },
+    {
+      "capture": "reduced-exit",
+      "durationMs": 0,
+      "reducedMotion": true,
+      "region": [
+        200,
+        16.875,
+        600,
+        664
+      ],
+      "frameCount": 9,
+      "sampledTimesMs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        250.0
+      ],
+      "frameFiles": [
+        "frame-00.png",
+        "frame-01.png",
+        "frame-02.png",
+        "frame-03.png",
+        "frame-04.png",
+        "frame-05.png",
+        "frame-06.png",
+        "frame-07.png",
+        "frame-08.png"
+      ],
+      "cliFindings": [],
+      "report": "/workspace/widget-qa/history-motion/reduced-exit/report.json",
+      "filmstrip": "/workspace/widget-qa/history-motion/reduced-exit/filmstrip.png",
+      "index": "/workspace/widget-qa/history-motion/reduced-exit/index.html"
+    }
+  ],
+  "preservation": {
+    "final_integration_head": "9b466297495add1d176255bcf41ceb8eaa0b8c37",
+    "final_manifest_sha256": "de978d210cd49385e7e97c2a8a8c84d02443a087b28fe9220225d28c8e3b868c",
+    "final_protected_runtime_file_count": 1375,
+    "final_protected_runtime_disk_mismatches": [],
+    "final_protected_runtime_mode_mismatches": [],
+    "agents_exception": {
+      "baseline_preserved_verbatim_as_prefix": true,
+      "appended_bytes": 688,
+      "approved_coordination_note": true
+    },
+    "runtime_ui_differences": [],
+    "uncovered_runtime_paths": []
+  },
+  "round1_issue": "Text opacity/height interpolation caused transient dimming/clipping; removed in final source.",
+  "final_direct_visual_finding": "Explanation immediately readable; graph and pill carry animation. Fresh independent reviewer decides final motion verdict.",
+  "limits": [
+    "Linux Chromium emulation",
+    "Sampled timelines do not prove physical-device smoothness",
+    "No Safari or full accessibility audit",
+    "Preservation is versus published official baseline, not unseen other-chat WIP",
+    "Widget-only scope; publication decision remains with root"
+  ]
+}

@@ -21,14 +21,12 @@ export function formatAlexReadingId(id: number) {
 
 export const alexStoryCopy = {
   en: {
-    eyebrow: 'Alex · Fictional example',
     reading: 'Reading',
     contextTitle: 'Blood-draw notes',
     contextSource: 'Self-reported by Alex',
     contextNotes: ['Hard workout in the previous 24 hours', 'No recent illness reported'],
     languageLabel: 'Choose a language level.',
     levels: {simple: 'Beginner language', advanced: 'Advanced language'},
-    opener: 'EVA explains your result using earlier tests and what you tell us about the day your blood was drawn.',
     previous: 'Previous result',
     workout: 'Alex reported a hard workout in the 24 hours before this blood draw.',
     optimalStatus: 'Above the optimal range',
@@ -38,6 +36,11 @@ export const alexStoryCopy = {
       simple: 'This test measures a protein that can rise when there’s inflammation. Alex’s level went up since his last test. A hard workout can raise it for a while, so his training could be part of the story. One result alone can’t tell us why it rose or whether it will stay higher.',
       advanced: 'hs-CRP is a nonspecific marker of inflammation. Alex’s result is higher than his prior reading. Recent strenuous exercise could have contributed to a transient rise, but a single measurement cannot establish its cause or whether it persists.',
     },
+    paragraphBreakAfter: {simple: 'last test.', advanced: 'prior reading.'},
+    paragraphEmphasis: {
+      simple: ['his training could be part of the story'],
+      advanced: ['could have contributed to a transient rise'],
+    },
     history: 'Results up to this reading',
     limit: 'Context informs the interpretation. It does not prove the cause.',
     disclosure: 'Fictional example. Not a medical assessment.',
@@ -46,14 +49,12 @@ export const alexStoryCopy = {
     exploreDetail: 'Markers, history and ranges',
   },
   es: {
-    eyebrow: 'Alex · Ejemplo ficticio',
     reading: 'Lectura',
     contextTitle: 'Datos de la extracción',
     contextSource: 'Según Alex',
     contextNotes: ['Entrenamiento intenso en las 24 horas previas', 'No refirió ninguna enfermedad reciente'],
     languageLabel: 'Elige el nivel de lenguaje.',
     levels: {simple: 'Lenguaje básico', advanced: 'Lenguaje avanzado'},
-    opener: 'EVA explica tu resultado a partir de tus análisis anteriores y de lo que nos cuentas del día de la extracción.',
     previous: 'Resultado anterior',
     workout: 'Alex contó que había entrenado intensamente en las 24 horas previas a esta extracción.',
     optimalStatus: 'Por encima del rango óptimo',
@@ -62,6 +63,11 @@ export const alexStoryCopy = {
     paragraphs: {
       simple: 'Este análisis mide una proteína que puede subir cuando hay inflamación. El nivel de Alex subió respecto a su último análisis. Un entrenamiento intenso puede elevarlo durante un tiempo, así que el ejercicio pudo influir. Un solo resultado no dice por qué subió ni si se mantendrá más alto.',
       advanced: 'La hs-CRP es un marcador inespecífico de inflamación. El resultado de Alex es superior al anterior. El ejercicio intenso reciente pudo contribuir a una elevación transitoria, pero una sola medición no permite determinar su causa ni si persiste.',
+    },
+    paragraphBreakAfter: {simple: 'último análisis.', advanced: 'anterior.'},
+    paragraphEmphasis: {
+      simple: ['el ejercicio pudo influir'],
+      advanced: ['pudo contribuir a una elevación transitoria'],
     },
     history: 'Resultados hasta esta lectura',
     limit: 'El contexto orienta la interpretación. No demuestra la causa.',

@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-08",
+  "branch": "fix/uniform-biomarker-widgets-20261208",
+  "previous_ui_commit": "41db37c76e6c341b54caf338c1956a4ff9334333",
+  "owner_correction": "Reassess spacing and weight throughout using established site fonts; prior serif-question change did not meet the brief.",
+  "scope": "Alex and Trend outer introductions, reading facts, explanation hierarchy, paragraph grouping, action and notes rhythm; uniform desktop footprint.",
+  "fonts": "Existing local EVA Hanken400/600/800; existing outer Georgia italic accents and workout aside preserved. No Georgia roman inset questions.",
+  "roles": {
+    "editorial": "Existing44/34Hanken600 plus established italic accent",
+    "lead": "18/28Hanken400; single600baseline phrase;16px from heading",
+    "question": "24/30Hanken800;12px to explanation",
+    "body": "16/26Hanken400,#fffdf6; sparse800authored emphasis;12px visual sentence-group gap",
+    "marker": "18/22Hanken600;12/18metadata4px below",
+    "facts": "One group below16px divider inset; desktop2columns, phone1left-aligned; previous label12/18regular,value14/20semibold",
+    "note": "14/21existing italic,12px below facts",
+    "interpretation": "Alex min32px before/24px after; desktop spare room distributed around reading unit. Trend divider16px each side.",
+    "action": "Centered native44px comparison,24px after visible explanation,at least24px before notes divider",
+    "footer": "14/20Hanken400,44px target",
+    "layout": "Shared32px desktop/24pxphone glass insets;36px stacked intro→card gap",
+    "desktop": "All three600×664; measured Spanish natural height658, no text compression; enlarged text/details grow"
+  },
+  "content": "All8EN/ES rendered explanation states match exact authored strings; visual breaks only, full uncertainty/qualifications retained.",
+  "application_file_sha256": {
+    "components/story/EmphasizedText.tsx": "90e4919901c2ae10f1e69ce65c34926ff98f5ae296a2c7d5c9d5ac1ba7b5724b",
+    "components/story/GuidedResultStory.tsx": "aaef179bf661f1f645a466893b794113802c9c1331809ed0ccc567c2264dda37",
+    "components/story/TrendStorySection.tsx": "26ce20c49c573d2e94f1b2217c0ec715dc51815c50ee65a8aef3c2a27d18c584",
+    "components/story/guided-result-story.css": "6ceed2d0a4fb15048ca17b554323b82c76b1dc598c833f2bdea308f34931efe7",
+    "components/story/proof-system.css": "9352a14f6c198ef41af56aaf550844e4512fe926fa1d5fe6ab37faa948f75c4b",
+    "components/story/trend-story-section.css": "1d5b729d193ea44ade3311a92d48a0cde1d83f018ea9b0736d6363bf6634acfa",
+    "lib/site-content/alex-story-copy.ts": "9440fd4e254fbc82c824055ba5d036a979b024edbb90a7c9c2bd77c6315702d5",
+    "lib/site-content/trend-story-copy.ts": "96f370a9b67383a6a7098a661526b2df1203a9a2556f06dd81e6f24b6d911411",
+    "scripts/browser-qa/core-landing.cjs": "64a1148dd27e8771516ced982ee285874344ba0f494e4686c8023d566cd8b0ca"
+  },
+  "checks": {
+    "typescript": "PASS",
+    "build": "PASS",
+    "profiles": 8,
+    "viewports": [
+      1440,
+      1024,
+      393,
+      320
+    ],
+    "locales": [
+      "en",
+      "es"
+    ],
+    "browser": true,
+    "failures": [],
+    "errors": [],
+    "tracked_trend": "PASS EN1440/ES375, native Space1→4→1, no navigation. Unrelated full landing suite not run.",
+    "impeccable_detector": [],
+    "independent": "PASS: actual Hanken roles and664token, EN/ES normal/200% layout, no overflow, native reversal, current-surface contrast; targeted Advanced spacing rechecked after fix.",
+    "physical_device": "NOT TESTED",
+    "independent_contrast": {
+      "status": "PASS",
+      "sampled_text_runs": 58,
+      "minimum": 4.632,
+      "scope": "Current Hanken664 candidate, bounded actual-glass screenshot scenes; not every possible state/device."
+    },
+    "independent_spacing_correction": {
+      "finding": "At ES320/200% Advanced, hidden Beginner grid row reserved265px empty space and left298px before disclosure.",
+      "fix": "Inactive Alex paragraphs now display:none; active display:block. Shared minheight remains664; narrower/enlarged layouts flow naturally.",
+      "recheck": "PASS: EN/ES320/200% visible text→disclosure38px; normal5pxfont-box descent, no reserved row. Desktop Advanced all600×664."
+    }
+  },
+  "isolation": "Same owner-private widget review Site updated to version2. Hero/runner/main/shared public review Site unchanged.",
+  "preview_infrastructure_limit": "Prior managed-preview relay startup timed out; source production browser QA and native publication/HTTP verification are distinct evidence.",
+  "publication": {
+    "status": "PUBLISHED_PRIVATE_WIDGET_SPACING_WEIGHTS",
+    "project_id": "appgprj_6b18132cc0448191b44a61a0906043f9",
+    "url": "https://eva-widgets-review.jdlagop.chatgpt.site",
+    "review_route": "https://eva-widgets-review.jdlagop.chatgpt.site/en?review=2#alex-story",
+    "version": 2,
+    "version_id": "appgprj_6b18132cc0448191b44a61a0906043f9~appgver_5d253eb3629c819199dfacd74102462b",
+    "deployment_id": "appgdep_6b181bf62a208191857e60f3aaf2fadc",
+    "deployment_status": "succeeded",
+    "ui_commit": "9d430340c605d465d2bc2d1d253d9d9677ad7618",
+    "site_source_commit": "4f5410e998dccf59acfbfd4d7c15e7c8c3d6b574",
+    "branch": "fix/uniform-biomarker-widgets-20261208",
+    "access": "custom,one allowed owner,preserved",
+    "native_http": "EN/ES200,current664/Hanken80024/spacing-group CSS and control asset verified",
+    "independent": "PASS,current normal/200% layout, exact8explanation states, native reversal,58contrast runsminimum4.632; Advanced hidden-row gap298→38px",
+    "scope": "Same isolated widget Site only; source-rendered lower sections/compiled CSS/fonts/local review controls. Hero,runner,main and shared public review Site unchanged.",
+    "qa_limit": "Managed-preview relay startup previously failed; visual/interaction checks used source production build in Linux Chromium. Native deployment verified by HTTP/current bundles using documented service access. No physical Safari or owner acceptance claim. Review query is a cache-busting query, not a release pin."
+  }
+}

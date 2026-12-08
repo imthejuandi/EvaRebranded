@@ -1,27 +1,35 @@
 /* The branded editorial lead supports the established manually explored Alex glass. */
-.trend-story{display:grid;grid-template-columns:minmax(250px,.65fr) minmax(0,1.4fr);grid-template-rows:auto 1fr;grid-template-areas:"heading instrument" "controls instrument";column-gap:clamp(32px,4.5vw,68px);row-gap:var(--proof-space-group);background:var(--paper);color:var(--ink);padding:var(--proof-space-group) var(--gutter);border-top:1px solid #171b182b;scroll-margin-top:24px}
+.trend-story{display:grid;grid-template-columns:minmax(250px,.65fr) minmax(0,1.4fr);grid-template-areas:"heading instrument";column-gap:clamp(32px,4.5vw,68px);row-gap:var(--proof-space-group);background:var(--paper);color:var(--ink);padding:var(--proof-space-group) var(--gutter);border-top:1px solid #171b182b;scroll-margin-top:24px}
 .trend-story-heading{grid-area:heading;min-width:0;align-self:start;margin:0}
 .trend-story-heading h2{font-size:var(--proof-title-size);line-height:var(--proof-title-leading);letter-spacing:-.025em;font-weight:var(--proof-heading-weight);margin:0;max-width:12ch;text-wrap:balance}
 .trend-story-heading h2 em{font-family:Georgia,serif;font-style:italic;font-weight:400;line-height:inherit}
-.trend-story-heading>p{font-size:var(--proof-body-size);font-weight:400;line-height:var(--proof-body-leading);letter-spacing:normal;max-width:68ch;margin:var(--proof-space-related) 0 0;color:#50584d}
-.trend-story-heading>p strong{font-weight:600}
-.trend-instrument.guided-instrument{grid-area:instrument;align-self:start;min-width:0;--bio-glass-radius:44px;border-radius:var(--bio-glass-radius);padding:24px 28px 16px;margin:0}
+.trend-story-result{grid-area:instrument;align-self:start;min-width:0;width:100%;max-width:var(--proof-widget-width);justify-self:center}
+.trend-instrument.guided-instrument{min-width:0;--bio-glass-radius:44px;border-radius:var(--bio-glass-radius);padding:var(--proof-inset) var(--proof-inset) 16px;margin:0}
 .trend-instrument-head{display:flex;align-items:center;justify-content:space-between;gap:var(--proof-space-group)}
-.trend-example-label{font-size:var(--proof-meta-size);line-height:1.4;font-weight:400;letter-spacing:normal;max-width:40ch;margin:var(--proof-space-tight) 0 0;color:#fffdf6e6}
-.trend-instrument-head h3{font-size:20px;line-height:1.2;font-weight:600;letter-spacing:normal;margin:0}
-.trend-focus-label{display:block;font-size:var(--proof-meta-size);font-weight:600;line-height:1.4;margin-top:4px}
+.trend-instrument-head h3{font-size:18px;line-height:22px;font-weight:400;letter-spacing:normal;margin:0}
+.trend-focus-label{display:block;font-size:var(--proof-meta-size);font-weight:400;line-height:18px;margin-top:4px}
 .trend-focus-value{margin:0;flex-shrink:0}
 .trend-focus-value>span[aria-hidden]{display:flex;align-items:flex-end;gap:var(--proof-space-tight)}
 .trend-focus-value.guided-value .dot-number{display:block;width:auto;height:58px;max-width:116px;color:#fffdf6;filter:drop-shadow(0 0 6px #fffdf61a)}
 .trend-focus-value small{font-size:var(--proof-meta-size);line-height:1.4;margin:0 0 4px;color:#fffdf6}
-.trend-view-controls.bio-views{grid-area:controls;align-self:start;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--proof-space-tight);width:100%;min-width:0;max-width:340px;margin:0;padding:0;border:0;border-radius:0;color:var(--ink)}
-.trend-view-controls label{position:relative;display:grid;min-width:0}
-.trend-view-controls input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
-.trend-view-controls label>span{display:grid;place-items:center;min-height:44px;padding:8px 12px;border:1px solid #82877c35;border-radius:40px;font-size:14px;font-weight:400;line-height:1.4;color:#40483e}
-.trend-view-controls input:hover+span{background:#fff8}
-.trend-view-controls input:checked+span{font-weight:600;background:#fbfcf8;border-color:transparent;box-shadow:0 3px 10px #35392b08}
-.trend-view-controls input:focus-visible+span{outline:2px solid #405445;outline-offset:5px}
-.trend-evidence-grid{display:block;margin-top:var(--proof-space-tight)}
+.trend-history-control{position:relative;display:flex;width:fit-content;max-width:100%;margin:24px auto 0;text-shadow:none}
+.trend-history-control input{position:absolute;z-index:2;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.trend-history-control>span{position:relative;isolation:isolate;display:grid;grid-template-columns:16px minmax(0,auto);align-items:center;justify-content:center;gap:8px;min-height:44px;padding:9px 20px;overflow:hidden;border:1px solid #fffdf6;border-radius:24px;background:var(--amber);box-shadow:inset 0 1px 0 #ffffffb3,inset 0 -1px 0 #5369571a,0 4px 12px #171b1826;font-size:16px;font-weight:400;line-height:24px;color:#26352f;transition:border-color 180ms ease,box-shadow 180ms ease,transform 120ms ease}
+.trend-history-control>span::before,.trend-history-control>span::after{content:'';position:absolute;z-index:-1;inset:0;border-radius:inherit;pointer-events:none;transition:opacity 220ms ease}
+.trend-history-control>span::before{background:linear-gradient(145deg,#fffdf6,#edece2);opacity:1}
+.trend-history-control>span::after{background:radial-gradient(ellipse at 50% 0,#fffdf69c,transparent 72%);opacity:.45}
+.trend-history-control input:hover+span::after,.trend-history-control input:focus-visible+span::after{opacity:.85}
+.trend-history-control input:active+span{transform:scale(.98);box-shadow:inset 0 1px 3px #26352f26,0 2px 5px #171b1820}
+.trend-history-control input:checked+span{border-color:var(--amber)}
+.trend-history-control input:checked+span::before{opacity:0}
+.trend-history-control input:focus-visible+span{outline:2px solid #fffdf6;outline-offset:4px}
+.trend-selection-check,.trend-history-icon{grid-area:1/1;display:block;width:16px;height:16px;transition:opacity 140ms ease,transform 200ms cubic-bezier(.16,1,.3,1)}
+.trend-selection-check{opacity:0;transform:scale(.75)}
+.trend-selection-check path{stroke-dasharray:22;stroke-dashoffset:22;transition:stroke-dashoffset 220ms cubic-bezier(.16,1,.3,1)}
+.trend-history-control input:checked+span .trend-selection-check{opacity:1;transform:scale(1)}
+.trend-history-control input:checked+span .trend-selection-check path{stroke-dashoffset:0}
+.trend-history-control input:checked+span .trend-history-icon{opacity:0;transform:scale(.75)}
+.trend-evidence-grid{display:block;margin-top:16px;margin-bottom:16px}
 .trend-plot{position:relative;height:160px}
 .trend-plot>svg{display:block;width:100%;height:100%;overflow:visible}
 .trend-grid-line{fill:none;stroke:#fffdf63b;stroke-width:1;stroke-dasharray:1 6}
@@ -34,45 +42,48 @@
 .trend-reading-labels>li{position:absolute;transform:translateX(-50%);text-align:center;max-width:23%}
 .trend-reading-id{display:block;font-size:var(--proof-meta-size);line-height:1.4;color:#fffdf6e6;font-variant-numeric:tabular-nums}
 .trend-reading-labels strong{display:block;font-size:var(--proof-body-size);font-weight:400;line-height:var(--proof-body-leading);margin:0;letter-spacing:normal;font-variant-numeric:tabular-nums}
-.trend-reading-labels>li[data-history-reading=false] strong{font-weight:600}
-.trend-insight{display:grid;border-top:1px solid #fffdf64d;padding-top:var(--proof-space-related);margin-top:var(--proof-space-related)}
-.trend-interpretation{grid-area:1/1;align-self:start;font-size:20px;line-height:1.35;font-weight:400;letter-spacing:normal;max-width:52ch;margin:0;color:#fffdf6;text-wrap:pretty}
-.trend-context-details{border-top:1px solid #fffdf64d;margin-top:var(--proof-space-related)}
-.trend-context-details>summary{cursor:pointer;min-height:44px;display:flex;align-items:center;justify-content:space-between;gap:var(--proof-space-related);font-size:var(--proof-body-size);font-weight:400;line-height:1.4;padding:8px 0;list-style:none}
+.trend-insight{border-top:1px solid #fffdf64d;padding-block:16px 24px;margin-top:0}
+.trend-interpretation{text-wrap:pretty}
+.trend-context-details{border-top:1px solid #fffdf64d;margin-top:auto}
+.trend-context-details>summary{cursor:pointer;min-height:44px;display:flex;align-items:center;justify-content:space-between;gap:var(--proof-space-related);font-size:14px;font-weight:400;line-height:20px;padding:8px 0;list-style:none}
 .trend-context-details>summary::-webkit-details-marker{display:none}
 .trend-context-details>summary>svg{width:18px;height:18px;flex:none;transition:rotate 180ms}
 .trend-context-details[open]>summary>svg{rotate:180deg}
 .trend-context-details>summary:focus-visible{outline:2px solid #fffdf6;outline-offset:3px;border-radius:3px}
 .trend-context{padding:var(--proof-space-related) 0 var(--proof-space-tight);margin:0}
-.trend-context>p:first-child{font-size:var(--proof-meta-size);font-weight:600;line-height:1.4;margin:0}
+.trend-context>p:first-child{font-size:var(--proof-meta-size);font-weight:400;line-height:1.4;margin:0}
 .trend-context>p:first-child>span{display:block;font-size:var(--proof-meta-size);font-weight:400;line-height:1.4;color:#fffdf6d9;margin-top:4px}
-.trend-context ul{font-size:var(--proof-body-size);line-height:var(--proof-body-leading);list-style:none;padding:0;margin:var(--proof-space-related) 0 0}
+.trend-context ul{font-family:'EVA Hanken Light','EVA Hanken',Arial,sans-serif;font-size:var(--proof-body-size);font-weight:300;line-height:var(--proof-body-leading);list-style:none;padding:0;margin:var(--proof-space-related) 0 0}
 .trend-context li+li{margin-top:var(--proof-space-tight)}
-.trend-context-limit{font-size:var(--proof-body-size);line-height:var(--proof-body-leading);color:#fffdf6e6;margin:var(--proof-space-related) 0 0;max-width:68ch}
+.trend-context-limit{font-family:'EVA Hanken Light','EVA Hanken',Arial,sans-serif;font-size:var(--proof-body-size);font-weight:300;line-height:var(--proof-body-leading);color:#fffdf6e6;margin:var(--proof-space-related) 0 0;max-width:68ch}
 .trend-context-details [data-trend-method]{display:flex;align-items:center;justify-content:space-between;gap:var(--proof-space-related);min-height:44px;width:fit-content;max-width:100%;border-bottom:1px solid #fffdf680;font-size:var(--proof-body-size);line-height:1.4;padding:8px 0;margin-top:var(--proof-space-related)}
 .trend-context-details [data-trend-method] svg{width:19px;height:19px;flex-shrink:0}
 .trend-context-details [data-trend-method]:focus-visible{outline:2px solid #fffdf6;outline-offset:4px}
-/* The native selection drives both the visible plot and its accessible list without hydration. */
-.trend-history-trace{clip-path:inset(-2px 100% -2px -2px);opacity:0;transition:clip-path 500ms cubic-bezier(.22,1,.36,1),opacity 500ms}
-.trend-history-point{opacity:0;transition:opacity 500ms}
-.trend-reading-labels>li[data-history-reading=true],.trend-interpretation[data-trend-interpretation=history]{visibility:hidden}
-.trend-story:has(input[value=history]:checked) .trend-history-trace{clip-path:inset(-2px);opacity:1}
-.trend-story:has(input[value=history]:checked) .trend-history-point{opacity:1}
-.trend-story:has(input[value=history]:checked) .trend-reading-labels>li[data-history-reading=true],.trend-story:has(input[value=history]:checked) .trend-interpretation[data-trend-interpretation=history]{visibility:visible}
-.trend-story:has(input[value=history]:checked) .trend-interpretation[data-trend-interpretation=focus]{visibility:hidden}
+/* The native selection draws a comparable history around the unchanged reading 03. */
+.trend-history-trace{clip-path:inset(-2px 100% -2px -2px);opacity:0;transition:clip-path 320ms linear,opacity 120ms linear}
+.trend-history-point{opacity:0;transform:translate(-50%,-50%) scale(.75);transition:opacity 120ms linear,transform 160ms cubic-bezier(.16,1,.3,1)}
+.trend-reading-labels>li[data-history-reading=true]{visibility:hidden;opacity:0;transition:opacity 100ms linear,visibility 0s 100ms}
+.trend-interpretation[data-trend-interpretation=history]{display:none}
+.trend-story:has(input[value=history]:checked) .trend-history-trace{clip-path:inset(-2px);opacity:1;transition-duration:480ms,140ms}
+.trend-story:has(input[value=history]:checked) .trend-history-point{opacity:1;transform:translate(-50%,-50%) scale(1);transition-duration:140ms,160ms}
+.trend-story:has(input[value=history]:checked) .trend-history-point:nth-of-type(2){transition-delay:120ms}
+.trend-story:has(input[value=history]:checked) .trend-history-point:nth-of-type(4){transition-delay:400ms}
+.trend-story:has(input[value=history]:checked) .trend-reading-labels>li[data-history-reading=true]{visibility:visible;opacity:1;transition:opacity 140ms linear,visibility 0s}
+.trend-story:has(input[value=history]:checked) .trend-reading-labels>li[data-trend-reading="1"]{transition-delay:40ms,0s}
+.trend-story:has(input[value=history]:checked) .trend-reading-labels>li[data-trend-reading="2"]{transition-delay:160ms,0s}
+.trend-story:has(input[value=history]:checked) .trend-reading-labels>li[data-trend-reading="4"]{transition-delay:420ms,0s}
+.trend-story:has(input[value=history]:checked) .trend-interpretation[data-trend-interpretation=history]{display:block}
+.trend-story:has(input[value=history]:checked) .trend-interpretation[data-trend-interpretation=focus]{display:none}
 .trend-story[data-trend-calm=true] *{transition:none!important;animation:none!important}
 @media(min-width:701px) and (max-width:1050px){
- .trend-story{grid-template-columns:minmax(0,1fr) auto;grid-template-rows:auto auto;grid-template-areas:"heading controls" "instrument instrument";column-gap:var(--proof-space-group);row-gap:var(--proof-space-group)}
- .trend-view-controls.bio-views{max-width:320px;width:320px;align-self:end}
+ .trend-story{grid-template-columns:minmax(0,1fr);grid-template-areas:"heading" "instrument";row-gap:var(--proof-space-stack)}
 }
 @media(max-width:700px){
- .trend-story{display:block;padding:var(--proof-space-group) 24px}
- .trend-story-heading>p{margin-top:var(--proof-space-related)}
- .trend-instrument.guided-instrument{--bio-glass-radius:36px;padding:24px 24px 16px;margin:0 -8px}
+ .trend-story{display:grid;grid-template-columns:minmax(0,1fr);grid-template-areas:"heading" "instrument";row-gap:var(--proof-space-stack);padding:var(--proof-space-group) 24px}
+ .trend-instrument.guided-instrument{--bio-glass-radius:36px;margin:0 -8px}
  .trend-instrument-head{gap:var(--proof-space-related)}
  .trend-instrument-head h3{font-size:18px}
  .trend-focus-value.guided-value .dot-number{height:52px;max-width:104px}
- .trend-view-controls.bio-views{width:100%;max-width:none;margin:var(--proof-space-related) 0}
  .trend-plot{height:140px}
 }
 @media(max-width:360px){

@@ -1,6 +1,6 @@
 # Selected A integration — 8 December 2026
 
-The owner selected the first figure and clarified: “use the animation you show which in mobile keeps the whole screen with the runner across the zoom.” Apply Option A to the isolated original-continuity review landing, with one clear-runner decoder through focus and the entire zoom. Preserve the approved original B02 and all32 earlier requirements. No new footage, paid generation or Vercel/main/customer-domain promotion.
+The owner selected the first figure and clarified: “use the animation you show which in mobile keeps the whole screen with the runner across the zoom.” Apply Option A to the existing official review Site homepage in both languages and the original-continuity review route, with one clear-runner decoder through focus and the entire zoom. Preserve the approved original B02 and all32 earlier requirements. No new footage, paid generation or Vercel/main/customer-domain promotion.
 
 ## Source and ownership
 
@@ -12,7 +12,7 @@ The single mounted video is projected with the exact Option A camera, with genui
 
 ## Integration and limits
 
-New SelectedRunnerArc is used only inside the existing original-review provider. The normal landing's earlier runner player and all accepted lower chapters remain unchanged. The old sharp-H review configuration is disabled. Controls, touch/wheel/key intent, top reset, natural exit, native source failure and short/reduced layouts require fresh browser checks on the exact compiled candidate. Native HTML video reverse uses bounded seeks on the same file; it is not a claim of hardware60fps reverse playback. Physical iPhone/Safari has not been certified by Cloud Chromium.
+New SelectedRunnerArc is used inside the existing original-review provider. After owner selection, both ordinary preview-home route components wrap the same tested ScrollStory in that provider; logo and language navigation therefore retain selectedA. English metadata and Spanish root aliases stay intact. This feature-branch source is published only to the existing official review Site; production GitHub-main/Vercel/customer domain are not promoted. Approved lower widgets from parallel conversation commit07983a7187caddf8c0ce267e3e487fe9ea6da911 are merged byte-for-byte; both histories and coordination records are retained. The old sharp-H review configuration is disabled. Controls, touch/wheel/key intent, top reset, natural exit, native source failure and short/reduced layouts require fresh browser checks on the exact compiled candidate. Native HTML video reverse uses bounded seeks on the same file; it is not a claim of hardware60fps reverse playback. Physical iPhone/Safari has not been certified by Cloud Chromium.
 
 Source SHA: a7804cc30a1f537a1899877c680af8144b385015fb8db5c9e8b852e88729e05e.
 Full QA retained outside checkout: /workspace/eva-runner-final/QA/runner-option-a-integration-20261208/.
@@ -86,3 +86,8 @@ Five bounded browser/review rounds were used. The earlier three-round threshold 
 
 33. Use selected Option A, the full figure, for the complete moving clear-runner shot. One mounted video and unchanged source own focus and zoom at1×; clear running precedes zoom. Never dissolve two different clear runners. Preserve approved original B02 and all earlier32 requirements.
 
+
+
+## Final combined homepage check
+
+Incoming shared branch07983a7 merged automatically with both histories. All13 approved widget paths match that source; the selected camera, cyclic registration, native media and copy are retained. English and Spanish ordinary homepage routes now wrap the same tested provider/ScrollStory as the review. Final real-route phone `/en` and desktop `/es` checks pass62/62 scoped assertions with no page errors/missing assets: actual early header/foreground exposure zero, matching gait admission, focus before growth, one file/1×, Q/E/Back, native next-widget intersection and real data, genuine reverse outside the opening, and deep system-top return0 with moving H. CSS transitions are disabled only while the cinematic foreground clock owns opacity, with original transition priorities restored. System-top classification observes actual page-wide native direction and clears touch/failed state. Source/kit/frame-window checks and TypeScript pass on the merged build. Earlier strict timing/trail limitations remain explicit. Production Vercel and customer domain remain unchanged.

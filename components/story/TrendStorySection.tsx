@@ -7,6 +7,7 @@ import {trendStoryCopy} from '@/lib/site-content/trend-story-copy';
 import {businessLinks} from '@/lib/landing-content';
 import {Arrow} from './Arrow';
 import {DotNumber} from './DotNumber';
+import {EmphasizedText} from './EmphasizedText';
 import './guided-result-story.css';
 import './trend-story-section.css';
 
@@ -35,25 +36,16 @@ export function TrendStorySection({calm = false}: {calm?: boolean}) {
   const focusValue = formatAlexValue(alexFocusReading.value, locale);
   const [announcement, setAnnouncement] = useState('');
 
-  return <section className="trend-story" id="por-que-eva" aria-labelledby="por-que-eva-title" data-trend-story data-trend-calm={calm}>
+  return <section className="trend-story" id="por-que-eva" aria-labelledby="por-que-eva-title" aria-describedby="trend-example-disclosure" data-trend-story data-trend-calm={calm}>
     <header className="trend-story-heading">
       <h2 id="por-que-eva-title">{c.heading[0]}<br/><em>{c.heading[1]}</em></h2>
-      <p>{c.lead.map(part => part.emphasis ? <strong key={part.text}>{part.text}</strong> : part.text)}</p>
+      <p className="proof-section-lead">{c.lead.map(part => part.emphasis ? <strong key={part.text}>{part.text}</strong> : part.text)}</p>
     </header>
-    <fieldset className="trend-view-controls bio-views">
-      <legend className="sr-only">{c.viewLabel}</legend>
-      {modes.map(mode => <label key={mode}>
-        <input type="radio" name="trend-view" value={mode} defaultChecked={mode === 'focus'}
-          aria-controls="trend-story-chart trend-story-interpretation" data-trend-control={mode}
-          onChange={() => setAnnouncement(interpretations[mode])}/>
-        <span>{c.controls[mode]}</span>
-      </label>)}
-    </fieldset>
+    <div className="trend-story-result">
     <div className="trend-instrument guided-instrument bio-glass">
       <div className="trend-instrument-head">
         <div className="trend-instrument-title">
           <h3>hs-CRP <span className="trend-focus-label">{focusLabel}</span></h3>
-          <p className="trend-example-label" data-trend-disclosure>{c.disclosure}</p>
         </div>
         <p className="trend-focus-value guided-value" data-trend-focus-value={alexFocusReading.value}>
           <span className="sr-only">{focusValue} mg/L</span>
@@ -84,7 +76,22 @@ export function TrendStorySection({calm = false}: {calm?: boolean}) {
         </ol>
       </div>
       <div className="trend-insight" id="trend-story-interpretation">
-        {modes.map(mode => <p key={mode} className="trend-interpretation" data-trend-interpretation={mode}>{interpretations[mode]}</p>)}
+        <h4 className="proof-explanation-title">{c.interpretationTitle}</h4>
+        <div className="trend-interpretations">
+          {modes.map(mode => <p key={mode} className="trend-interpretation proof-explanation-copy" data-trend-interpretation={mode}>
+            <EmphasizedText text={interpretations[mode]} emphasis={c.interpretationEmphasis[mode]} breakAfter={c.interpretationBreakAfter[mode]}/>
+          </p>)}
+        </div>
+        <label className="trend-history-control">
+          <input type="checkbox" value="history" defaultChecked={false}
+            aria-controls="trend-story-chart trend-story-interpretation" data-trend-control="history"
+            onChange={event => setAnnouncement(interpretations[event.currentTarget.checked ? 'history' : 'focus'])}/>
+          <span>
+            <svg className="trend-selection-check" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m4 10 4 4 8-8" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round"/></svg>
+            <svg className="trend-history-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m3 13 4.5-3 4.5-5 5 7" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round"/>{[[3,13],[7.5,10],[12,5],[17,12]].map(([cx,cy])=><circle key={cx} cx={cx} cy={cy} r="1.5" fill="currentColor"/>)}</svg>
+            {c.historyAction}
+          </span>
+        </label>
       </div>
       <details className="trend-context-details">
         <summary><span>{c.detailsLabel}</span><Arrow direction="down"/></summary>
@@ -96,6 +103,8 @@ export function TrendStorySection({calm = false}: {calm?: boolean}) {
         <a className="trend-method-link" href={href(`${businessLinks.science}#science-comparison-title`)} data-trend-method>{c.methodLink}<Arrow/></a>
       </details>
       <span className="sr-only" role="status" aria-atomic="true" data-trend-announcement>{announcement}</span>
+    </div>
+    <p className="guided-disclosure trend-disclosure" id="trend-example-disclosure" data-trend-disclosure>{c.disclosure}</p>
     </div>
   </section>;
 }

@@ -31,24 +31,24 @@ export function SelectedRunnerArc({onBypass}:{onBypass?:(jump:boolean)=>void}){
   let width=stage.clientWidth,height=stage.clientHeight,top=root.getBoundingClientRect().top+scrollY;
   let at=0,outroMS=0,readAt=0,readyAt=0,lastPictureAt=0,lastPresented=-1,readStart=0;
   let goingBack=false,reverseTarget=0,reverseAt=0,reverseFrame=0,reverseBusy=false,reverseProgressAt=0;
-  let wheelAt=0,wheelBegan=0,wheelSum=0,lastY=scrollY,internalScroll=false,lastInputAt=-Infinity,topHoldUntil=0;
+  let wheelAt=0,wheelBegan=0,wheelSum=0,lastY=scrollY,internalScroll=false,topHoldUntil=0,lastNativeAt=-Infinity,lastNativeDirection=0,lastNativeWheelAt=-Infinity,nativeTouchY:number|null=null;
   let heroGateCallback=0,heroGateVideo:HTMLVideoElement|null=null,signalsDone=false,gateWaitingAt=0;
   let touch:{y:number;startY:number;began:number;target:EventTarget|null}|null=null;
   let focusAnimation:Animation|null=null;
   let failed=false,shown=false,zeroReady=v.readyState>=2&&!v.seeking&&v.currentTime<1/60;
   const oldHeight=root.style.height,oldForeground=stage.style.getPropertyValue('--run-foreground');
   const foreground=[...stage.querySelectorAll<HTMLElement>('.runner-headline,.hero-kit-slot,.chapter-nav,.stage-note')];
-  const foregroundOriginal=foreground.map(node=>({node,opacity:node.style.getPropertyValue('opacity'),priority:node.style.getPropertyPriority('opacity'),inert:node.inert,aria:node.getAttribute('aria-hidden')}));
+  const foregroundOriginal=foreground.map(node=>({node,opacity:node.style.getPropertyValue('opacity'),priority:node.style.getPropertyPriority('opacity'),transition:node.style.getPropertyValue('transition'),transitionPriority:node.style.getPropertyPriority('transition'),inert:node.inert,aria:node.getAttribute('aria-hidden')}));
   const masthead=root.parentElement?.querySelector<HTMLElement>(':scope > .masthead');
-  const mastheadStyle=masthead?.style.getPropertyValue('opacity')??'',mastheadPriority=masthead?.style.getPropertyPriority('opacity')??'',mastheadInert=masthead?.inert??false,mastheadHidden=masthead?.hasAttribute('data-runner-hidden')??false;
+  const mastheadStyle=masthead?.style.getPropertyValue('opacity')??'',mastheadPriority=masthead?.style.getPropertyPriority('opacity')??'',mastheadTransition=masthead?.style.getPropertyValue('transition')??'',mastheadTransitionPriority=masthead?.style.getPropertyPriority('transition')??'',mastheadInert=masthead?.inert??false,mastheadHidden=masthead?.hasAttribute('data-runner-hidden')??false;
   const tracked=()=>stage.querySelector<HTMLElement>('[data-tracked-runner]');
   const signal=(value:number|null)=>tracked()?.dispatchEvent(new CustomEvent('eva-runner-reverse',{detail:value}));
   const announce=()=>stage.dispatchEvent(new Event('eva-arc-cut'));
   const setBeat=(value:Beat)=>{beat=value;el.dataset.arcBeat=value;el.dataset.direction=goingBack?'reverse':'forward';};
   const foregroundAt=(progress:number)=>{
    stage.style.setProperty('--run-foreground',String(1-ease(progress)));
-   if(masthead){masthead.style.setProperty('opacity',String(1-ease(progress)),'important');masthead.inert=progress>=1;masthead.toggleAttribute('data-runner-hidden',progress>=1);}
-   foreground.forEach(n=>{n.style.setProperty('opacity',String(1-ease(progress)),'important');n.inert=progress>=1;n.setAttribute('aria-hidden',String(progress>=1));});
+   if(masthead){if(progress>0)masthead.style.setProperty('transition','none','important');else if(mastheadTransition)masthead.style.setProperty('transition',mastheadTransition,mastheadTransitionPriority);else masthead.style.removeProperty('transition');masthead.style.setProperty('opacity',String(1-ease(progress)),'important');masthead.inert=progress>=1;masthead.toggleAttribute('data-runner-hidden',progress>=1);}
+   foreground.forEach(n=>{const prior=foregroundOriginal.find(row=>row.node===n)!;if(progress>0)n.style.setProperty('transition','none','important');else if(prior.transition)n.style.setProperty('transition',prior.transition,prior.transitionPriority);else n.style.removeProperty('transition');n.style.setProperty('opacity',String(1-ease(progress)),'important');n.inert=progress>=1;n.setAttribute('aria-hidden',String(progress>=1));});
   };
   const picture=(f:number)=>{
    frame=Math.max(0,Math.min(447,f));
@@ -91,14 +91,14 @@ export function SelectedRunnerArc({onBypass}:{onBypass?:(jump:boolean)=>void}){
   const stopHeroGate=()=>{if(heroGateCallback)heroGateVideo?.cancelVideoFrameCallback?.(heroGateCallback);heroGateCallback=0;heroGateVideo=null;};
   const reset=(systemTop=false)=>{
    stopHeroGate();signalsDone=false;gateWaitingAt=0;
-   if(systemTop)topHoldUntil=performance.now()+300;
+   if(systemTop)topHoldUntil=performance.now()+1500;
    goingBack=false;focusAnimation?.cancel();focusAnimation=null;cancelAnimationFrame(reverseRaf);reverseRaf=0;
    v.pause();setBeat('hero');ink(0,0);foregroundAt(0);signal(null);reveal(false);syncControls();
    zeroReady=false;try{v.currentTime=0;}catch{/* A revoked source is handled by fail-open. */}
    frame=0;picture(0);root.style.height=`${height+2}px`;readyAt=0;
   };
   const fail=(reason:string,jump=true)=>{
-   if(disposed||failed)return;failed=true;stopHeroGate();el.dataset.failure=reason;
+   if(disposed||failed)return;failed=true;touch=null;nativeTouchY=null;topHoldUntil=0;goingBack=false;stopHeroGate();el.dataset.failure=reason;
    v.pause();focusAnimation?.cancel();focusAnimation=null;cancelAnimationFrame(reverseRaf);setBeat('exit');ink(0,0);reveal(false);foregroundAt(0);signal(null);
    root.style.height=`${height}px`;syncControls();onBypass?.(jump);
   };
@@ -229,41 +229,47 @@ export function SelectedRunnerArc({onBypass}:{onBypass?:(jump:boolean)=>void}){
   };
   const wheel=(event:WheelEvent)=>{
    if(event.ctrlKey||Math.abs(event.deltaX)>Math.abs(event.deltaY)||isControl(event.target)||panelCanScroll(event.target,event.deltaY))return;
-   const now=performance.now();lastInputAt=now;
-   if(now<topHoldUntil){if(now-wheelAt>180)topHoldUntil=0;else{event.preventDefault();return;}}
+   const now=performance.now();lastNativeAt=now;lastNativeDirection=Math.sign(event.deltaY);
+   if(now<topHoldUntil){if(now-lastNativeWheelAt>180)topHoldUntil=0;else{event.preventDefault();return;}}
    if(now-wheelAt>180||Math.sign(event.deltaY)!==Math.sign(wheelSum)){wheelBegan=now;wheelSum=0;}
    wheelAt=now;wheelSum+=event.deltaY;
    if(Math.abs(wheelSum)>=8&&intent(wheelSum,wheelBegan))event.preventDefault();
   };
   const touchStart=(event:TouchEvent)=>{
    if(event.touches.length!==1||isControl(event.target)){touch=null;return;}
-   lastInputAt=performance.now();topHoldUntil=0;
+   lastNativeAt=performance.now();lastNativeDirection=0;topHoldUntil=0;
    touch={y:event.touches[0].clientY,startY:event.touches[0].clientY,began:performance.now(),target:event.target};
   };
   const touchMove=(event:TouchEvent)=>{
    if(!touch||event.touches.length!==1)return;
-   lastInputAt=performance.now();const y=event.touches[0].clientY,delta=touch.y-y,total=touch.startY-y;touch.y=y;
+   lastNativeAt=performance.now();const y=event.touches[0].clientY,delta=touch.y-y,total=touch.startY-y;touch.y=y;lastNativeDirection=Math.sign(delta);
    if(Math.abs(total)<8||panelCanScroll(touch.target,delta))return;
    if(intent(delta,touch.began))event.preventDefault();
   };
-  const touchEnd=()=>{touch=null;};
+  const touchEnd=()=>{touch=null;nativeTouchY=null;};
   const key=(event:KeyboardEvent)=>{
+   if(failed)return;
    if(isControl(event.target)||event.altKey||event.ctrlKey||event.metaKey)return;
    const delta=['ArrowDown','PageDown',' '].includes(event.key)?1:['ArrowUp','PageUp'].includes(event.key)?-1:0;
-   lastInputAt=performance.now();topHoldUntil=0;
+   lastNativeAt=performance.now();lastNativeDirection=0;topHoldUntil=0;
    if(event.key==='Home'){reset(true);return;}
-   if(delta&&intent(delta,event.timeStamp))event.preventDefault();
+   if(delta){lastNativeDirection=delta;lastNativeAt=performance.now();if(intent(delta,event.timeStamp))event.preventDefault();}
   };
   const scroll=()=>{
+   if(failed)return;
    const y=scrollY,now=performance.now();
+   const recentNativeReverse=lastNativeDirection<0&&now-lastNativeAt<250;
    if(now<topHoldUntil&&y>top+.5&&y<top+height*.5){window.scrollTo({top,behavior:'instant'});lastY=top;return;}
-   if(!internalScroll&&beat!=='hero'&&lastY>top+.5&&y<=top+.5){reset(true);}
-   else if(!internalScroll&&beat==='exit'&&lastY-y>height*.1&&y<=top+3&&now-lastInputAt>120){reset(true);window.scrollTo({top,behavior:'instant'});}
+   if(!internalScroll&&beat!=='hero'&&lastY>top+.5&&y<=top+.5&&(beat!=='exit'||!recentNativeReverse)){reset(true);}
+   else if(!internalScroll&&beat==='exit'&&lastY-y>height*.1&&y<=top+32&&!recentNativeReverse){reset(true);window.scrollTo({top,behavior:'instant'});}
    // Native scrollbar/assistive scroll can enter without a captured gesture.
    else if(beat==='hero'&&y>top+1&&y<top+height*.5)beginOutro();
    else if(beat==='exit'&&y<=top+2&&y<lastY){setBeat('evidence');syncControls();}
    lastY=y;
   };
+  const noteWheel=(event:WheelEvent)=>{lastNativeWheelAt=lastNativeAt=performance.now();lastNativeDirection=Math.sign(event.deltaY);};
+  const noteTouchStart=(event:TouchEvent)=>{if(event.touches.length===1){nativeTouchY=event.touches[0].clientY;topHoldUntil=0;}else nativeTouchY=null;};
+  const noteTouchMove=(event:TouchEvent)=>{if(nativeTouchY!==null&&event.touches.length===1){lastNativeAt=performance.now();lastNativeDirection=Math.sign(nativeTouchY-event.touches[0].clientY);nativeTouchY=event.touches[0].clientY;}else if(event.touches.length!==1)nativeTouchY=null;};
   const error=()=>fail('native-media-error',beat!=='hero');
   const measure=()=>{width=stage.clientWidth;height=stage.clientHeight;top=root.getBoundingClientRect().top+scrollY;root.style.height=`${height+2}px`;picture(frame);};
   const visibility=()=>{if(document.hidden)v.pause();else if(shown&&['focus','approach','backlight'].includes(beat)&&!goingBack)play();schedule();};
@@ -274,15 +280,15 @@ export function SelectedRunnerArc({onBypass}:{onBypass?:(jump:boolean)=>void}){
   const ended=()=>presented(447/60);v.addEventListener('ended',ended);
   stage.addEventListener('wheel',wheel,{passive:false});stage.addEventListener('touchstart',touchStart,{passive:true});
   stage.addEventListener('touchmove',touchMove,{passive:false});stage.addEventListener('touchend',touchEnd,{passive:true});stage.addEventListener('touchcancel',touchEnd,{passive:true});
-  window.addEventListener('keydown',key);window.addEventListener('scroll',scroll,{passive:true});document.addEventListener('visibilitychange',visibility);
+  window.addEventListener('wheel',noteWheel,{passive:true});window.addEventListener('touchstart',noteTouchStart,{passive:true});window.addEventListener('touchmove',noteTouchMove,{passive:true});window.addEventListener('touchend',touchEnd,{passive:true});window.addEventListener('touchcancel',touchEnd,{passive:true});window.addEventListener('keydown',key);window.addEventListener('scroll',scroll,{passive:true});document.addEventListener('visibilitychange',visibility);
   next.current?.addEventListener('click',explicitNext);
   const resize=new ResizeObserver(measure);resize.observe(stage);
   return()=>{
    disposed=true;bypass.current=()=>{};stopHeroGate();focusAnimation?.cancel();v.pause();cancelAnimationFrame(raf);cancelAnimationFrame(reverseRaf);v.cancelVideoFrameCallback?.(rvfc);resize.disconnect();
    v.removeEventListener('seeked',seeked);v.removeEventListener('loadeddata',loaded);v.removeEventListener('error',error);v.removeEventListener('ended',ended);
    stage.removeEventListener('wheel',wheel);stage.removeEventListener('touchstart',touchStart);stage.removeEventListener('touchmove',touchMove);stage.removeEventListener('touchend',touchEnd);stage.removeEventListener('touchcancel',touchEnd);
-   window.removeEventListener('keydown',key);window.removeEventListener('scroll',scroll);document.removeEventListener('visibilitychange',visibility);
-   next.current?.removeEventListener('click',explicitNext);root.style.height=oldHeight;stage.style.setProperty('--run-foreground',oldForeground);foregroundOriginal.forEach(({node,opacity,priority,inert,aria})=>{if(opacity)node.style.setProperty('opacity',opacity,priority);else node.style.removeProperty('opacity');node.inert=inert;if(aria===null)node.removeAttribute('aria-hidden');else node.setAttribute('aria-hidden',aria);});signal(null);if(masthead){if(mastheadStyle)masthead.style.setProperty('opacity',mastheadStyle,mastheadPriority);else masthead.style.removeProperty('opacity');masthead.inert=mastheadInert;masthead.toggleAttribute('data-runner-hidden',mastheadHidden);}
+   window.removeEventListener('wheel',noteWheel);window.removeEventListener('touchstart',noteTouchStart);window.removeEventListener('touchmove',noteTouchMove);window.removeEventListener('touchend',touchEnd);window.removeEventListener('touchcancel',touchEnd);window.removeEventListener('keydown',key);window.removeEventListener('scroll',scroll);document.removeEventListener('visibilitychange',visibility);
+   next.current?.removeEventListener('click',explicitNext);root.style.height=oldHeight;stage.style.setProperty('--run-foreground',oldForeground);foregroundOriginal.forEach(({node,opacity,priority,transition,transitionPriority,inert,aria})=>{if(opacity)node.style.setProperty('opacity',opacity,priority);else node.style.removeProperty('opacity');if(transition)node.style.setProperty('transition',transition,transitionPriority);else node.style.removeProperty('transition');node.inert=inert;if(aria===null)node.removeAttribute('aria-hidden');else node.setAttribute('aria-hidden',aria);});signal(null);if(masthead){if(mastheadStyle)masthead.style.setProperty('opacity',mastheadStyle,mastheadPriority);else masthead.style.removeProperty('opacity');if(mastheadTransition)masthead.style.setProperty('transition',mastheadTransition,mastheadTransitionPriority);else masthead.style.removeProperty('transition');masthead.inert=mastheadInert;masthead.toggleAttribute('data-runner-hidden',mastheadHidden);}
   };
  },[locale,onBypass]);
  return <><div ref={layer} className="runner-arc selected-runner-arc" data-selected-runner-a="true" data-arc-mode="trigger" data-arc-beat="hero" data-arc-cut="original">

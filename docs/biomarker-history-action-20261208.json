@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-08",
+  "branch": "fix/uniform-biomarker-widgets-20261208",
+  "previous_ui_commit": "be802cf7ee50696294d034a77c99fa24e731aaaa",
+  "candidate_sha256": "5013593bca8d1c45caf55181ec94d82a9afeee7b8ecfc9ce21eb45eaeba5cefd",
+  "changed_file_sha256": {
+    "components/story/TrendStorySection.tsx": "2324225b79a5af680ccf87d301aac33b196c8ca98846230539c15c6e8142b957",
+    "components/story/proof-system.css": "9a85d5944d782b63371d8a7cc8496c8a2a1239ecb29297eceb424a2e5bc2c025",
+    "components/story/trend-story-section.css": "87d01bbd99ef43d251549cb12610b78c333220f593fe01551c25b38c8f813799",
+    "lib/site-content/trend-story-copy.ts": "afdc1050e0d2eabd278c694e8ee170ddd6fde1642985c1fbe9d4037ff781d823",
+    "scripts/browser-qa/core-landing.cjs": "5ad9413ad35a700120f906dd2195c0e31027e895776b5904322bafc75442b9ad"
+  },
+  "scope": "Third widget only: remove top controls, teach target/baseline/context beneath question, place one local comparison action after text. Preserve other widgets and top-of-page work.",
+  "content": {
+    "focus": "Above EVA’s target in this fictional example; comparable readings help establish Alex’s usual level; exercise/illness notes add context without proving cause.",
+    "history": "Original explanation and values0.8/0.9/2.1/0.8 unchanged.",
+    "action": {
+      "en": "Compare readings",
+      "es": "Comparar lecturas"
+    },
+    "evidence": [
+      {
+        "url": "https://www.mayoclinic.org/tests-procedures/c-reactive-protein-test/about/pac-20385228",
+        "supports": "Variation over time, hard exercise influence and test does not show cause of inflammation."
+      },
+      {
+        "url": "https://medlineplus.gov/lab-tests/how-to-understand-your-lab-results/",
+        "supports": "Comparability of laboratory methods when following trends."
+      }
+    ],
+    "qualification": "These sources do not validate the fixture’s EVA≤0.9 target as a universal optimum; first sentence explicitly says this example."
+  },
+  "interaction": "One native checkbox styled as a comparison CTA, stable label and checked state; Space or click toggles1→4→1, no navigation or autoplay; CSS works without JS.",
+  "layout": "No top toolbar. One action12px below currently visible text,44px target. Hidden Trend paragraph uses display:none, avoiding reserved empty space. Morecontext anchors bottom;20/16type and32px mobile outer gap preserved.",
+  "desktop_size": {
+    "width": 600,
+    "height": 624,
+    "same_in_both_states": true
+  },
+  "checks": {
+    "typescript": "PASS",
+    "production_build": "PASS",
+    "rendered_profiles": 18,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "viewport_widths": [
+      1920,
+      1440,
+      1280,
+      1051,
+      1050,
+      1024,
+      701,
+      393,
+      320
+    ],
+    "browser_errors": [],
+    "browser_failures": [],
+    "tracked_trend_keyboard_check": "PASS: targeted tracked check in EN1440 andES375, including CTA placement and reversal",
+    "independent": "PASS: actual control state/accessibility, fixed reading marker, same URL, noJS, both states at320/393 and200% text;12px paragraph→CTA gap in every state",
+    "impeccable_detector": [],
+    "preview": [
+      {
+        "locale": "en",
+        "http": 200,
+        "normalMotionTargetVisible": true
+      },
+      {
+        "locale": "es",
+        "http": 200,
+        "normalMotionTargetVisible": true
+      },
+      {
+        "noJavascriptCompareAndReverse": "PASS"
+      }
+    ],
+    "physical_device_performance": "NOT TESTED"
+  },
+  "review": {
+    "bilingual_copy_and_bounded_medical_evidence": "PASS",
+    "design": "PASS after6px Spanish height adjustment",
+    "independent_impeccable": "PASS after removing hidden paragraph’s layout footprint"
+  },
+  "integration": "Same isolated feature branch and private Cloud preview. No main/shared public Site or hero/runner update."
+}

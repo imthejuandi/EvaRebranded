@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-08",
+  "branch": "fix/uniform-biomarker-widgets-20261208",
+  "previous_ui_commit": "9df94f264be98337a20dbe7c96a83064961881a3",
+  "candidate_sha256": "59cc7f63c746af28f08471d48471f784cbd98bbab3f5c5d8cd5f9e1a72c76d74",
+  "application_file_sha256": {
+    "components/story/TrendStorySection.tsx": "8f5d6e05518e911a49e8b519e2e47c9ac326c3d8bc3cbd213ff1131d9dd41579",
+    "components/story/proof-system.css": "560fff7908b2d690b3695fc2a14e44ec113a4585f8dcd32e3634af77d3a3da1a",
+    "components/story/trend-story-section.css": "bafca06d0ebd09d0164dbd225eda9083bad8680440ac3fe196d2090b285e6088",
+    "lib/site-content/trend-story-copy.ts": "2c5d231777963bbe1ab8e30675c2492ce90ce21b96fe786530893f94756abf9d",
+    "public/fonts/hanken-grotesk-extrabold.woff": "93a4853156aaf715877f510275867800a6ffc0d185821e54b57314159e87ff58"
+  },
+  "owner_feedback": [
+    "600-weight emphasis is too close to400-weight body",
+    "History arrow implies leaving the page"
+  ],
+  "change": {
+    "emphasis": "Real Hanken ExtraBold 800 for explanation titles and authored strong phrases;body 400 and existing other roles 600; text shadow removed from reading roles",
+    "history": "One shared native-radio chart-view tray; labels One reading/Show all readings (EN),Una lectura/Ver todas las lecturas (ES); chart symbol, no arrow; same selected fill/check states",
+    "helper": "Explains comparison with other readings in the chart; underlying examples/values and clinical uncertainty unchanged"
+  },
+  "font": {
+    "source": "https://raw.githubusercontent.com/google/fonts/main/ofl/hankengrotesk/HankenGrotesk%5Bwght%5D.ttf",
+    "source_sha256": "813b3f8fa0965405669a89b38e51bbefd95eef6b8e20d1cb2d8c10cce062662f",
+    "weight": 800,
+    "family": "Hanken Grotesk ExtraBold",
+    "style": "Regular",
+    "postscript": "HankenGrotesk-ExtraBold",
+    "asset_sha256": "93a4853156aaf715877f510275867800a6ffc0d185821e54b57314159e87ff58",
+    "bytes": 33468,
+    "license": "public/fonts/OFL-Hanken-Grotesk.txt"
+  },
+  "checks": {
+    "typescript": "PASS",
+    "production_build": "PASS",
+    "viewport_profiles": 18,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "viewport_widths": [
+      1920,
+      1440,
+      1280,
+      1051,
+      1050,
+      1024,
+      701,
+      393,
+      320
+    ],
+    "desktop": "All three 600×576 with matching alignment",
+    "failures": [],
+    "browser_errors": [],
+    "independent": "PASS: actual HankenGrotesk-ExtraBold rendered, keyboard/manual switching stays at the same URL and reveals original four readings; EN/ES 320/393 at 200%-text default/history fit with no overflow",
+    "impeccable_detector": [],
+    "physical_device_performance": "NOT TESTED"
+  },
+  "review": {
+    "copy": "Exact EN/ES labels and helper supplied by bilingual reviewer; no new medical claims",
+    "design": "PASS: clearly heavier emphasis and local chart-state selector",
+    "independent": "PASS: no unresolved finding"
+  },
+  "integration": "Keep separate from concurrent Eva Rebranding FInal Revision top-of-page work. No main/shared public Site update."
+}
