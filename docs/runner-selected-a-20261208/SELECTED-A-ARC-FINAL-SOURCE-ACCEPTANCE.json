@@ -1,0 +1,82 @@
+{
+  "reviewer": "owner_clip_framing_judge",
+  "scope": "Bounded source acceptance after parent corrections. Full current SelectedRunnerArc+CSS and EvaFilm/Tracked diffs read. No mutation/browser/video decode during this review.",
+  "verdict": "SOURCE_ACCEPTED_PENDING_FINAL_RENDERED_RUNTIME_EVIDENCE",
+  "sourceBindings": {
+    "components/story/SelectedRunnerArc.tsx": "01d246f8207b82a1a7a2c3f737fd2858b391efe84860129967f2f93e70bb8450",
+    "components/story/selected-runner-arc.css": "6a116a341a365191a1822b9ee947cc382e2d818f6c33ee8686eaeaf403d07d67",
+    "components/story/EvaFilm.tsx": "1848879a53848924ae3a13640e240ccc30761f0e31f63ce5e00707c5c132aa24",
+    "components/story/TrackedRunner.tsx": "85f1684c505dbedf6ea400a162be95f9d14c2a252779f5a0bfd37d38566a5a04",
+    "components/story/runner-selected-a-camera.ts": "d755ffdc5d7b1ac9ead82f034d1e4920426cf935a2afcf5a3e6e92023e9ecb30",
+    "components/story/runner-selected-a.json": "217c6c2f22adfa605e3e0dc1318ad20967994bd9c4da11ffc600e6500a9f6204",
+    "components/story/runner-clear-hero.json": "ef9119bf4bc609c86f567665a57a4e19443d3b39b7c7869f314cedb1438f739d",
+    "components/story/ScrollStory.tsx": "eaee0f1affeea6dfc11cb5e0eff4ef83cc016d69576b5f84597a6bc80f437553"
+  },
+  "addressedFindings": [
+    {
+      "id": "reverse-deadlock",
+      "status": "ADDRESSED_IN_SOURCE",
+      "evidence": "Reverse progress watchdog1400ms; no-progress seek leads fail-open instead of indefinite captured input."
+    },
+    {
+      "id": "legacy-css-specificity",
+      "status": "ADDRESSED_IN_SOURCE",
+      "evidence": "Selected Q/E rules prefixed.runner-arc.selected-runner-arc[data-arc-mode=trigger]; em override wins inherited trigger opacity; phone position/max-height overrides apply."
+    },
+    {
+      "id": "header-preservation",
+      "status": "ADDRESSED_IN_SOURCE",
+      "evidence": "Masthead opacity andinert followforeground clock andrestoreonreset/cleanup."
+    },
+    {
+      "id": "rapid-reset-prime",
+      "status": "ADDRESSED_IN_SOURCE",
+      "evidence": "beginFilm requires readyState2,!seeking,zeroReady,time<1/60; resetinvalidateszeroReady; native loaded/seeked/rVFCsettlement rearms."
+    },
+    {
+      "id": "unexpected-paused-source",
+      "status": "ADDRESSED_IN_SOURCE",
+      "evidence": "Movingbeat nopicture watchdog operates regardlessv.paused; hidden/readingholdexcluded."
+    },
+    {
+      "id": "phone-type-regression",
+      "status": "ADDRESSED_IN_SOURCE",
+      "evidence": "Mobile Eheading26px andvalues43.23px, bottomflexstats/source; independenttopink clears230px."
+    },
+    {
+      "id": "hero-A-entry-registration",
+      "status": "AFFINE_SOURCE_REGISTRATION_IMPLEMENTED_RENDERED_GAIT_MATCH_STILL_REQUIRED",
+      "evidence": "EvaFilm review-only firstpaint H97fit composedwithA0camera; explicitleftgivenTrackedRunner forlabels/Arrival; no late runnerX/travel enlargement. ClearHdisabled andblockedwhenexplicitselectedleft."
+    },
+    {
+      "id": "event-cleanup",
+      "status": "ADDRESSED_IN_SOURCE",
+      "evidence": "Stable ended/seeked/loadeddata/error callbacksremoved; focusanimationandraf/rVFCcancelled; zero-deltaintentignored."
+    },
+    {
+      "id": "transform-only-projection",
+      "status": "ADDRESSED_IN_SOURCE",
+      "evidence": "Constant1920x1592source-plane size; one translate+uniformscale transform; defocus sourcepixels."
+    }
+  ],
+  "preservedArchitecture": [
+    "One forward decoder andone source URL throughout A0..299\u2192approvedB02 continuation; no forward sampled-imagecover or sourceflip.",
+    "Q/E textandink independent DOM. Ink zero before actualsource275; oneendpointQ/E heldpose.",
+    "Normal playbackRate1; selectedcamera helpermatchessealedcanonicalposes andhasno mesh/separateaxisstretch.",
+    "Reviewcontextselectsonlynewarc; normaldefaultlandingbranchretainsoldarc/lowercontentorder.",
+    "Skip/failureonBypass retains readableexistingstaticreport; scrolling not globallybodylocked.",
+    "Reduced-motion/forced-colors/smallheight paths delegatedexistingcalm/static; sourceclaimsnotphysicalbrowserproof."
+  ],
+  "remainingRuntimeAcceptance": [
+    "Actual final nativeframes advance during66.7ms WAAPIfocus. Wall-clock animation isnot itself evidenceofnativepresentedmotion.",
+    "Actual last-H\u2192first-A visual gait/pose/scale continuity; affineH97registration doesnot proveallstridesidentical.",
+    "Final phone/shortES/desktop computedQemopacity,bottomcopy andfullEgeometry/crownclearance.",
+    "Finalrealreverse/rapidtop/replay, blockeddecoder andnativepause/reverseseekrecovery; natural Eexit.",
+    "Bindexactfinalcompiledbuild/media/stills andactualpublicationIDs."
+  ],
+  "limits": [
+    "Sourceacceptanceonly; parent finalround3browser resultsremainseparate.",
+    "Reversestillusesboundednative seeks; this source pass doesnot claimcinematic60fpsreverse onphysicalSafari.",
+    "No100%perfection orwhole32requirementpass fromsource inspection."
+  ]
+}

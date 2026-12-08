@@ -1,0 +1,2658 @@
+{
+  "reviewer": "owner_clip_framing_judge",
+  "verdict": "ACCEPT_FOR_ISOLATED_OWNER_REVIEW_WITH_RECORDED_LIMITS",
+  "scope": "Independent rendered review, source and compiled hash binding. No app mutation/new browser/video rerender during final review. This is not all32/100% production acceptance.",
+  "finalBinding": {
+    "path": "/workspace/eva-runner-final/QA/runner-option-a-integration-20261208/round5-foreground/BINDING-BEFORE.json",
+    "beforeSHA256": "acac919ab13b36f76176b582d6e148ed9a64ba972ba0d2227e0dd957455b22a9",
+    "afterSHA256": "acac919ab13b36f76176b582d6e148ed9a64ba972ba0d2227e0dd957455b22a9",
+    "beforeAfterIdentical": true,
+    "source": {
+      "components/story/SelectedRunnerArc.tsx": "0da528a38e225aefbf07e2bf1d1e69976c890c210db2551cb8a058201f0d0b4d",
+      "components/story/selected-runner-arc.css": "6a116a341a365191a1822b9ee947cc382e2d818f6c33ee8686eaeaf403d07d67",
+      "components/story/runner-selected-a-camera.ts": "d755ffdc5d7b1ac9ead82f034d1e4920426cf935a2afcf5a3e6e92023e9ecb30",
+      "components/story/runner-selected-a-hero.ts": "e381d023fc96026b2547793e41a8f44efe40647f93b90e8d52cac499c9d24672",
+      "components/story/runner-selected-a.json": "217c6c2f22adfa605e3e0dc1318ad20967994bd9c4da11ffc600e6500a9f6204",
+      "components/story/runner-original-source.json": "b57631488df391a866139e881ca78d91d86cbcb5d25660367df4867fca083744",
+      "components/story/ScrollStory.tsx": "eaee0f1affeea6dfc11cb5e0eff4ef83cc016d69576b5f84597a6bc80f437553",
+      "components/story/TrackedRunner.tsx": "70679a163df6b367d5709d777e8e0ed2f8a4b56819bcef68c014b9cc0c0e9e12",
+      "components/story/EvaFilm.tsx": "1848879a53848924ae3a13640e240ccc30761f0e31f63ce5e00707c5c132aa24",
+      "components/story/runner-scroll-arc.css": "1077eba82c3f9d235e88eb4411e2977aa088b248fd242d9020782f283b4f5999",
+      "public/art/runner-athletic-60-mobile.mp4": "9b825d8bc8dfdf1c2a36328012da1cd323685a028a497805e82983235874d63a",
+      "public/art/runner-athletic-60-desktop.mp4": "9b825d8bc8dfdf1c2a36328012da1cd323685a028a497805e82983235874d63a",
+      "public/art/runner-scroll/selected-a-20261208/continuous-448.mp4": "a7804cc30a1f537a1899877c680af8144b385015fb8db5c9e8b852e88729e05e",
+      "public/art/runner-scroll/review-b02/hold-native.png": "4ce20dce98f0c7c179631c640361f903eaa96cb386cf2ff915805b878da297af"
+    },
+    "criticalCompiled": {
+      "_next/static/chunks/ScrollStory-DzqgzP-i.js": "f0a095f12a6a256d3f6063b5a5859311e2b9d2784a48d36100bd082ef932d60c",
+      "_next/static/css/ScrollStory.Jp2nl2Ae.css": "f078e5ce4c568404507184cb08610418178028fb049921525b03eaafd403630c"
+    }
+  },
+  "inheritedActualEntryReview": {
+    "path": "/workspace/eva-runner-final/QA/runner-option-a-integration-20261208/round4-entry/INDEPENDENT-ENTRY-REVIEW.json",
+    "sha256": "ef5f06a623aec7af87d8c254e56840f0130c95885a7fb862ca1ebf44a8ba3e85",
+    "allFiveConditions": true,
+    "actualGates": [
+      97,
+      195,
+      292
+    ],
+    "consecutiveCriticalPaintsPersonallyReviewed": 136,
+    "allEntrySourceCameraAndProjectionBindingsEqual": true,
+    "onlySourceChangedForR5": [
+      "components/story/SelectedRunnerArc.tsx"
+    ]
+  },
+  "newActualWitnessesPersonallyInspected": [
+    {
+      "path": "/workspace/eva-runner-final/QA/runner-option-a-integration-20261208/round5-foreground/393x844-en-atH30-Q.jpg",
+      "sha256": "30534246762ce74f9af3ebb6b02c06f99ed25cd72f7ceb3448a2e4fca4420ea0"
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/runner-option-a-integration-20261208/round5-foreground/393x844-en-atH30-E.jpg",
+      "sha256": "4edaf4fbef7a7f39b290fd5c809e271e3ec9d393b08e916eb12c2204a6a02b9d"
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/runner-option-a-integration-20261208/round5-foreground/393x844-en-atH30-top.jpg",
+      "sha256": "77a2527053e6fa4060338a33b77fce51f752314d6963d469539d0a497ba263d9"
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/runner-option-a-integration-20261208/round5-foreground/1440x900-en-atH130-Q.jpg",
+      "sha256": "582468435aff2ca2763897a6fa2fb8269b7f6b365d8b10112c3cd36d3535e37b"
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/runner-option-a-integration-20261208/round5-foreground/1440x900-en-atH130-E.jpg",
+      "sha256": "015b9b696664bfcbd48c33b23911667a26b554eb59b6f1b5470c549a245a6b6c"
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/runner-option-a-integration-20261208/round5-foreground/1440x900-en-atH130-top.jpg",
+      "sha256": "c2d88aa4bc9b1f0ee8ad0bb00001b28724e895ff6929febd33c3edbe230f85af"
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/runner-option-a-integration-20261208/round5-foreground/393x844-en-atH30-rendered/0063.jpg",
+      "sha256": "417a61f94d850289629d3bc0186074659b0a0d0f7607f6924e21a76d5dd0973a"
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/runner-option-a-integration-20261208/round5-foreground/1440x900-en-atH130-rendered/0056.jpg",
+      "sha256": "aae05490f89773286d54d2ca86a7406652599920089b55349af348ed716d76b6"
+    }
+  ],
+  "finalVisualFindings": [
+    "AllthreeactualnativegatesnowalignbroadmainbodyandstrideintoA0;R3ungatedlegresetresolvedinthereviewedcriticalwindows.",
+    "OnlyapprovedAbecomesclear;oneforwardmovieownsfocus/zoom/B02. No addedclearH,geometricteleport,separateaxisstretchorprematurereadingmattefound.",
+    "R5actualearlyentry/Q/Epixels:eva/ES/Explore/MenuremovedbeforeclearshotanddonotoverlapSkip/See-datacontrols. R4UIheaderblockerclosed.",
+    "R5actualtop-returnpixels:header,heroheadlines,dottedhealth,labels,CTAsandnavigationreturnreadably;blurredrunnerremainsmovingpernativepackets.",
+    "PhoneQ/EpreservessameheadpositionanduniformproportionswithapprovedroundedB02light,topintroandbottomstatistics/source.Desktopretainssidecopyandnophonebottomshade.",
+    "ActualQ/Etextandcitationsreadablewithoutpercentageoverlaporhorizontalclippinginreviewedphone/desktopshots.",
+    "No sourceplaneedge/prematurebottomcutseenintheactualentryshots;phoneanddesktopmasterprojectionremainuniform."
+  ],
+  "functionalEvidence": [
+    {
+      "profile": "393x844-en-atH30",
+      "rawSHA256": "89ffd0b842b6f6e2f3db3f0e72edb3ed4c31aff3f33ff8feb5de08f4dd9a7428",
+      "resultSHA256": "de1e01105950c5ca6500325863c6021ff1d92982c541f69e3b2d16afb7522fc0",
+      "functionalPass": true,
+      "sourceClockPass": true,
+      "projectionPass": true,
+      "entryPass": true,
+      "strictCadencePass": true,
+      "presentationCompletenessPass": false,
+      "relevantChecks": [
+        {
+          "name": "Actual visible clear running precedes camera growth",
+          "pass": true,
+          "scope": "source-clock",
+          "data": {
+            "clearWallMS": 99.89999999999964,
+            "zero": 5,
+            "growth": 11,
+            "framesObserved": [
+              0,
+              2,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          }
+        },
+        {
+          "name": "Full photo supported by padded film, uniform scale and bottom beyond viewport",
+          "pass": true,
+          "scope": "projection",
+          "data": {
+            "minBottomMargin": 8.499990463256836,
+            "maxLeft": -176.10000610351562,
+            "minRight": 363.1114501953125,
+            "maxTop": -29.182504653930664
+          }
+        },
+        {
+          "name": "Hero masthead and foreground chrome hidden before clear running",
+          "pass": true,
+          "scope": "functional",
+          "data": {
+            "clearSamples": 78,
+            "exposed": []
+          }
+        },
+        {
+          "name": "Natural forward gesture releases and reaches actual following chapter",
+          "pass": true,
+          "scope": "functional",
+          "data": {
+            "t": 23204.40000000596,
+            "phase": "exit",
+            "frame": 447,
+            "direction": "forward",
+            "camera": {
+              "scale": 0.69,
+              "x": -176.0999999999999,
+              "y": 112.7
+            },
+            "arcData": {
+              "selectedRunnerA": "true",
+              "arcMode": "trigger",
+              "arcBeat": "exit",
+              "arcCut": "live",
+              "sourceIdentity": "https://raw.githubusercontent.com/imthejuandi/EvaRebranded/73d43012ead8c141c466299fd0ddeae2f2f11a5f/public/art/runner-scroll/selected-a-20261208/continuous-448.mp4",
+              "mediaFrame": "447",
+              "cameraFrame": "299",
+              "cameraPose": "{\"scale\":0.69,\"x\":-176.0999999999999,\"y\":112.7}",
+              "sourceDefocus": "0",
+              "direction": "forward",
+              "heroNativeFrame": "97",
+              "entryHeroNativeFrame": "97",
+              "entryHeroNativeTime": "1.5949",
+              "readingShade": "1",
+              "ownerLiveHandoff": "false",
+              "focusDriver": "compositor-animation",
+              "arcScrollReleased": "true"
+            },
+            "heroTrackedData": {
+              "trackedRunner": "true",
+              "selectedHeroRegistration": "true",
+              "arrivalState": "skipped",
+              "signalEnd": "3.625",
+              "selectedHeroFrame": "97",
+              "selectedHeroProjection": "{\"scale\":1,\"x\":0,\"y\":0}",
+              "signalReveal": "1.5000",
+              "signalTime": "1.617"
+            },
+            "sourceDefocus": 0,
+            "sourceIdentity": "https://raw.githubusercontent.com/imthejuandi/EvaRebranded/73d43012ead8c141c466299fd0ddeae2f2f11a5f/public/art/runner-scroll/selected-a-20261208/continuous-448.mp4",
+            "cut": "live",
+            "readingShade": "1",
+            "selected": {
+              "id": "selected-4",
+              "src": "https://raw.githubusercontent.com/imthejuandi/EvaRebranded/73d43012ead8c141c466299fd0ddeae2f2f11a5f/public/art/runner-scroll/selected-a-20261208/continuous-448.mp4",
+              "attributeSrc": "https://raw.githubusercontent.com/imthejuandi/EvaRebranded/73d43012ead8c141c466299fd0ddeae2f2f11a5f/public/art/runner-scroll/selected-a-20261208/continuous-448.mp4",
+              "time": 7.437,
+              "rate": 1,
+              "paused": true,
+              "seeking": false,
+              "ready": 4,
+              "network": 1,
+              "error": null,
+              "natural": [
+                1920,
+                1592
+              ],
+              "rect": {
+                "x": -176.10000610351562,
+                "y": -422.58001708984375,
+                "w": 1324.800048828125,
+                "h": 1098.47998046875,
+                "right": 1148.7000427246094,
+                "bottom": 675.8999633789062
+              },
+              "picture": {
+                "x": -176.10000610351562,
+                "y": -69.3000233712508,
+                "w": 1324.800048828125,
+                "h": 745.199986750157,
+                "right": 1148.7000427246094,
+                "bottom": 675.8999633789062
+              },
+              "sx": 0.6900000254313151,
+              "sy": 0.6899999877316269,
+              "filter": "none",
+              "sourceBlur": 0,
+              "alpha": 1,
+              "visible": true,
+              "objectFit": "fill",
+              "transform": "matrix(0.69, 0, 0, 0.69, -176.1, -240.58)",
+              "quality": {
+                "total": 2112,
+                "dropped": 4
+              }
+            },
+            "selectedCount": 1,
+            "hero": {
+              "id": "hero-3",
+              "src": "http://127.0.0.1:4318/art/runner-athletic-60-mobile.mp4",
+              "attributeSrc": "/art/runner-athletic-60-mobile.mp4",
+              "time": 1.5953,
+              "rate": 1,
+              "paused": true,
+              "seeking": false,
+              "ready": 4,
+              "network": 1,
+              "error": null,
+              "natural": [
+                864,
+                1080
+              ],
+              "rect": {
+                "x": -58.953125,
+                "y": 62.515625,
+                "w": 545.78125,
+                "h": 682.234375,
+                "right": 486.828125,
+                "bottom": 744.75
+              },
+              "picture": {
+                "x": -58.953125,
+                "y": 385.94525462962963,
+                "w": 1212.8472222222222,
+                "h": 682.234375,
+                "right": 1153.8940972222222,
+                "bottom": 1068.1796296296297
+              },
+              "sx": 0.6316912615740741,
+              "sy": 0.6316984953703704,
+              "filter": "none",
+              "sourceBlur": 0,
+              "alpha": 1,
+              "visible": true,
+              "objectFit": "cover",
+              "transform": "none",
+              "quality": {
+                "total": 402,
+                "dropped": 7
+              }
+            },
+            "qWords": [
+              {
+                "text": "really mean?",
+                "alpha": 0,
+                "rect": {
+                  "x": 23.578125,
+                  "y": 594.359375,
+                  "w": 345.84375,
+                  "h": 53.640625,
+                  "right": 369.421875,
+                  "bottom": 648
+                },
+                "clip": "none",
+                "mask": "none",
+                "color": "rgb(237, 198, 163)"
+              }
+            ],
+            "eWords": [
+              {
+                "text": "What does \u201chealthy\u201d really mean?",
+                "alpha": 0,
+                "rect": {
+                  "x": 23.578125,
+                  "y": -118,
+                  "w": 345.84375,
+                  "h": 19.5,
+                  "right": 369.421875,
+                  "bottom": -98.5
+                },
+                "clip": "none",
+                "mask": "none",
+                "color": "rgb(209, 202, 190)"
+              },
+              {
+                "text": "Feeling well doesn\u2019t always tell the whole story.",
+                "alpha": 0,
+                "rect": {
+                  "x": 23.578125,
+                  "y": -89.5,
+                  "w": 318.109375,
+                  "h": 54.59375,
+                  "right": 341.6875,
+                  "bottom": -34.90625
+                },
+                "clip": "none",
+                "mask": "none",
+                "color": "rgb(243, 238, 229)"
+              },
+              {
+                "text": "Among adults who rated their health as good or very good:",
+                "alpha": 1,
+                "rect": {
+                  "x": 23.578125,
+                  "y": -14.90625,
+                  "w": 312,
+                  "h": 44.1875,
+                  "right": 335.578125,
+                  "bottom": 29.28125
+                },
+                "clip": "none",
+                "mask": "none",
+                "color": "rgb(224, 217, 205)"
+              },
+              {
+                "text": "10%",
+                "alpha": 1,
+                "rect": {
+                  "x": 23.578125,
+                  "y": 441.40625,
+                  "w": 80.671875,
+                  "h": 43.234375,
+                  "right": 104.25,
+                  "bottom": 484.640625
+                },
+                "clip": "none",
+                "mask": "none",
+                "color": "rgb(237, 198, 163)"
+              },
+              {
+                "text": "had prediabetes.",
+                "alpha": 1,
+                "rect": {
+                  "x": 117.25,
+                  "y": 435.828125,
+                  "w": 252.171875,
+                  "h": 20.390625,
+                  "right": 369.421875,
+                  "bottom": 456.21875
+                },
+                "clip": "none",
+                "mask": "none",
+                "color": "rgb(243, 238, 229)"
+              },
+              {
+                "text": "ONS study",
+                "alpha": 1,
+                "rect": {
+                  "x": 117.25,
+                  "y": 456.21875,
+                  "w": 62.859375,
+                  "h": 34,
+                  "right": 180.109375,
+                  "bottom": 490.21875
+                },
+                "clip": "none",
+                "mask": "none",
+                "color": "rgb(226, 217, 204)"
+              },
+              {
+                "text": "46%",
+                "alpha": 1,
+                "rect": {
+                  "x": 23.578125,
+                  "y": 528.984375,
+                  "w": 80.671875,
+                  "h": 43.234375,
+                  "right": 104.25,
+                  "bottom": 572.21875
+                },
+                "clip": "none",
+                "mask": "none",
+                "color": "rgb(237, 198, 163)"
+              },
+              {
+                "text": "of those with type 2 diabetes were undiagnosed.",
+                "alpha": 1,
+                "rect": {
+                  "x": 117.25,
+                  "y": 513.21875,
+                  "w": 252.171875,
+                  "h": 40.78125,
+                  "right": 369.421875,
+                  "bottom": 554
+                },
+                "clip": "none",
+                "mask": "none",
+                "color": "rgb(243, 238, 229)"
+              },
+              {
+                "text": "ONS data tables",
+                "alpha": 1,
+                "rect": {
+                  "x": 117.25,
+                  "y": 554,
+                  "w": 95.390625,
+                  "h": 34,
+                  "right": 212.640625,
+                  "bottom": 588
+                },
+                "clip": "none",
+                "mask": "none",
+                "color": "rgb(226, 217, 204)"
+              },
+              {
+                "text": "Health Survey for England \u00b7 2013\u20132019",
+                "alpha": 1,
+                "rect": {
+                  "x": 23.578125,
+                  "y": 614,
+                  "w": 345.84375,
+                  "h": 34,
+                  "right": 369.421875,
+                  "bottom": 648
+                },
+                "clip": "none",
+                "mask": "none",
+                "color": "rgb(209, 202, 190)"
+              }
+            ],
+            "qAlpha": 0,
+            "eAlpha": 1,
+            "shade": {
+              "opacity": 1,
+              "before": 1,
+              "after": 0,
+              "background": "linear-gradient(rgba(0, 0, 0, 0) 58%, rgb(11, 15, 17) 82%)",
+              "beforeBackground": "linear-gradient(rgb(11, 15, 17) 195px, rgba(0, 0, 0, 0) 230px)",
+              "afterBackground": "none"
+            },
+            "question": {
+              "x": 23.578125,
+              "y": 551.0625,
+              "w": 345.84375,
+              "h": 96.9375,
+              "right": 369.421875,
+              "bottom": 648
+            },
+            "evidence": {
+              "x": 23.578125,
+              "y": -118,
+              "w": 345.84375,
+              "h": 766,
+              "right": 369.421875,
+              "bottom": 648
+            },
+            "stats": {
+              "x": 23.578125,
+              "y": 424.828125,
+              "w": 345.84375,
+              "h": 175.171875,
+              "right": 369.421875,
+              "bottom": 600
+            },
+            "source": {
+              "x": 23.578125,
+              "y": 614,
+              "w": 345.84375,
+              "h": 34,
+              "right": 369.421875,
+              "bottom": 648
+            },
+            "sourceAlpha": 1,
+            "evidenceScroll": {
+              "top": 0,
+              "height": 766,
+              "client": 766
+            },
+            "y": 184,
+            "viewport": [
+              393,
+              844
+            ],
+            "horizontalOverflow": false,
+            "opening": {
+              "x": 0,
+              "y": -184,
+              "w": 393,
+              "h": 846,
+              "right": 393,
+              "bottom": 662
+            },
+            "nextChapter": {
+              "x": 0,
+              "y": 843.78125,
+              "w": 393,
+              "h": 844.671875,
+              "right": 393,
+              "bottom": 1688.453125
+            },
+            "signals": [
+              {
+                "alpha": 0,
+                "state": {
+                  "runnerSignal": "head"
+                },
+                "rect": {
+                  "x": 237.7205810546875,
+                  "y": 170.33740234375,
+                  "w": 133.09375,
+                  "h": 45.803497314453125,
+                  "right": 370.8143310546875,
+                  "bottom": 216.14089965820312
+                },
+                "label": {
+                  "x": 265.7205810546875,
+                  "y": 182.14089965820312,
+                  "w": 105.09375,
+                  "h": 34,
+                  "right": 370.8143310546875,
+                  "bottom": 216.14089965820312
+                },
+                "fontSize": "10px",
+                "screenScale": {
+                  "x": 1,
+                  "y": 1
+                }
+              },
+              {
+                "alpha": 0,
+                "state": {
+                  "runnerSignal": "stomach"
+                },
+                "rect": {
+                  "x": 22.720565795898438,
+                  "y": 350.843994140625,
+                  "w": 217.90892028808594,
+                  "h": 70.9681396484375,
+                  "right": 240.62948608398438,
+                  "bottom": 421.8121337890625
+                },
+                "label": {
+                  "x": 22.720565795898438,
+                  "y": 386.8121337890625,
+                  "w": 81.9375,
+                  "h": 35,
+                  "right": 104.65806579589844,
+                  "bottom": 421.8121337890625
+                },
+                "fontSize": "10px",
+                "screenScale": {
+                  "x": 1,
+                  "y": 1
+                }
+              },
+              {
+                "alpha": 0,
+                "state": {
+                  "runnerSignal": "knee"
+                },
+                "rect": {
+                  "x": 237.7205810546875,
+                  "y": 328.3094177246094,
+                  "w": 116.34375,
+                  "h": 166.58157348632812,
+                  "right": 354.0643310546875,
+                  "bottom": 494.8909912109375
+                },
+                "label": {
+                  "x": 265.7205810546875,
+                  "y": 328.3094177246094,
+                  "w": 88.34375,
+                  "h": 35.000030517578125,
+                  "right": 354.0643310546875,
+                  "bottom": 363.3094482421875
+                },
+                "fontSize": "10px",
+                "screenScale": {
+                  "x": 1,
+                  "y": 1
+                }
+              }
+            ],
+            "furniture": [
+              {
+                "tag": "HEADER",
+                "className": "masthead ",
+                "alpha": 0,
+                "rect": {
+                  "x": 0,
+                  "y": -184,
+                  "w": 393,
+                  "h": 96.5,
+                  "right": 393,
+                  "bottom": -87.5
+                },
+                "inert": true
+              },
+              {
+                "tag": "DIV",
+                "className": "",
+                "alpha": 0,
+                "rect": {
+                  "x": 0,
+                  "y": -182,
+                  "w": 393,
+                  "h": 844,
+                  "right": 393,
+                  "bottom": 662
+                },
+                "inert": false
+              },
+              {
+                "tag": "DIV",
+                "className": "hero-kit-slot",
+                "alpha": 0,
+                "rect": {
+                  "x": 24,
+                  "y": 557.5,
+                  "w": 345,
+                  "h": 44,
+                  "right": 369,
+                  "bottom": 601.5
+                },
+                "inert": true
+              },
+              {
+                "tag": "DIV",
+                "className": "",
+                "alpha": 0,
+                "rect": {
+                  "x": 24,
+                  "y": 557.5,
+                  "w": 345,
+                  "h": 44,
+                  "right": 369,
+                  "bottom": 601.5
+                },
+                "inert": false
+              },
+              {
+                "tag": "NAV",
+                "className": "chapter-nav ",
+                "alpha": 0,
+                "rect": {
+                  "x": 24,
+                  "y": 609.5,
+                  "w": 345,
+                  "h": 44.5,
+                  "right": 369,
+                  "bottom": 654
+                },
+                "inert": true
+              },
+              {
+                "tag": "DIV",
+                "className": "stage-note ",
+                "alpha": 0,
+                "rect": {
+                  "x": 24,
+                  "y": 489,
+                  "w": 52.546875,
+                  "h": 44,
+                  "right": 76.546875,
+                  "bottom": 533
+                },
+                "inert": true
+              }
+            ],
+            "latest": {
+              "selected": {
+                "kind": "selected",
+                "id": "selected-4",
+                "t": 22194.5,
+                "media": 7.45,
+                "actualFrame": 447,
+                "expectedDisplay": 22211.2,
+                "presented": 654,
+                "processing": 0.0164,
+                "source": "https://raw.githubusercontent.com/imthejuandi/EvaRebranded/73d43012ead8c141c466299fd0ddeae2f2f11a5f/public/art/runner-scroll/selected-a-20261208/continuous-448.mp4",
+                "rate": 1,
+                "paused": true,
+                "seeking": false,
+                "phase": "evidence",
+                "direction": "forward",
+                "declaredFrame": 447,
+                "declaredSource": "https://raw.githubusercontent.com/imthejuandi/EvaRebranded/73d43012ead8c141c466299fd0ddeae2f2f11a5f/public/art/runner-scroll/selected-a-20261208/continuous-448.mp4",
+                "sourceDefocus": 0
+              },
+              "hero": {
+                "kind": "hero",
+                "id": "hero-3",
+                "t": 7961.8,
+                "media": 1.616667,
+                "actualFrame": 97,
+                "expectedDisplay": 7978.4,
+                "presented": 396,
+                "processing": 0.0164,
+                "source": "http://127.0.0.1:4318/art/runner-athletic-60-mobile.mp4",
+                "rate": 1,
+                "paused": false,
+                "seeking": false,
+                "phase": "outro",
+                "direction": "forward",
+                "declaredFrame": 0,
+                "declaredSource": "https://raw.githubusercontent.com/imthejuandi/EvaRebranded/73d43012ead8c141c466299fd0ddeae2f2f11a5f/public/art/runner-scroll/selected-a-20261208/continuous-448.mp4",
+                "sourceDefocus": 8
+              }
+            }
+          }
+        },
+        {
+          "name": "System top after exit resets hero",
+          "pass": true,
+          "scope": "functional",
+          "data": {
+            "t": 23433.20000001788,
+            "phase": "hero",
+            "frame": 0,
+            "direction": "forward",
+            "camera": {
+              "scale": 0.6,
+              "x": -353.09728149841123,
+              "y": 245.50556173922638
+            },
+            "arcData": {
+              "selectedRunnerA": "true",
+              "arcMode": "trigger",
+              "arcBeat": "hero",
+              "arcCut": "original",
+              "sourceIdentity": "https://raw.githubusercontent.com/imthejuandi/EvaRebranded/73d43012ead8c141c466299fd0ddeae2f2f11a5f/public/art/runner-scroll/selected-a-20261208/continuous-448.mp4",
+              "mediaFrame": "0",
+              "cameraFrame": "0",
+              "cameraPose": "{\"scale\":0.6,\"x\":-353.09728149841123,\"y\":245.50556173922638}",
+              "sourceDefocus": "8",
+              "direction": "forward",
+              "heroNativeFrame": "97",
+              "entryHeroNativeFrame": "97",
+              "entryHeroNativeTime": "1.5949",
+              "readingShade": "0",
+              "ownerLiveHandoff": "false",
+              "focusDriver": "compositor-animation",
+              "arcScrollReleased": "true"
+            },
+            "heroTrackedData": {
+              "trackedRunner": "true",
+              "selectedHeroRegistration": "true",
+              "arrivalState": "skipped",
+              "signalEnd": "3.625",
+              "selectedHeroFrame": "101",
+              "selectedHeroProjection": "{\"scale\":0.9993118103408253,\"x\":0.18915895659432636,\"y\":0.4186550894588776}",
+              "signalReveal": "5.0000",
+              "signalTime": "1.683"
+            },
+            "sourceDefocus": 8,
+            "sourceIdentity": "https://raw.githubusercontent.com/imthejuandi/EvaRebranded/73d43012ead8c141c466299fd0ddeae2f2f11a5f/public/art/runner-scroll/selected-a-20261208/continuous-448.mp4",
+            "cut": "original",
+            "readingShade": "0",
+            "selected": {
+              "id": "selected-4",
+              "src": "https://raw.githubusercontent.com/imthejuandi/EvaRebranded/73d43012ead8c141c466299fd0ddeae2f2f11a5f/public/art/runner-scroll/selected-a-20261208/continuous-448.mp4",
+              "attributeSrc": "https://raw.githubusercontent.com/imthejuandi/EvaRebranded/73d43012ead8c141c466299fd0ddeae2f2f11a5f/public/art/runner-scroll/selected-a-20261208/continuous-448.mp4",
+              "time": 0,
+              "rate": 1,
+              "paused": true,
+              "seeking": false,
+              "ready": 4,
+              "network": 1,
+              "error": null,
+              "natural": [
+                1920,
+                1592
+              ],
+              "rect": {
+                "x": -353.0972900390625,
+                "y": -61.69443893432617,
+                "w": 1152,
+                "h": 955.2000122070312,
+                "right": 798.9027099609375,
+                "bottom": 893.5055732727051
+              },
+              "picture": {
+                "x": -353.0972900390625,
+                "y": 245.50556499155323,
+                "w": 1152,
+                "h": 648.0000082811518,
+                "right": 798.9027099609375,
+                "bottom": 893.5055732727051
+              },
+              "sx": 0.6,
+              "sy": 0.6000000076677332,
+              "filter": "blur(8px)",
+              "sourceBlur": 8,
+              "alpha": 0.001,
+              "visible": false,
+              "objectFit": "fill",
+              "transform": "matrix(0.6, 0, 0, 0.6, -353.097, -61.6944)",
+              "quality": {
+                "total": 2116,
+                "dropped": 4
+              }
+            },
+            "selectedCount": 1,
+            "hero": {
+              "id": "hero-3",
+              "src": "http://127.0.0.1:4318/art/runner-athletic-60-mobile.mp4",
+              "attributeSrc": "/art/runner-athletic-60-mobile.mp4",
+              "time": 1.6775,
+              "rate": 1,
+              "paused": false,
+              "seeking": false,
+              "ready": 4,
+              "network": 1,
+              "error": null,
+              "natural": [
+                864,
+                1080
+              ],
+              "rect": {
+                "x": -58.76396560668945,
+                "y": 244.9342803955078,
+                "w": 545.4056396484375,
+                "h": 681.764892578125,
+                "right": 486.64167404174805,
+                "bottom": 926.6991729736328
+              },
+              "picture": {
+                "x": -58.76396560668945,
+                "y": 568.1413405806929,
+                "w": 1212.0125325520835,
+                "h": 681.764892578125,
+                "right": 1153.248566945394,
+                "bottom": 1249.906233158818
+              },
+              "sx": 0.6312565273708768,
+              "sy": 0.6312637894241898,
+              "filter": "none",
+              "sourceBlur": 0,
+              "alpha": 1,
+              "visible": true,
+              "objectFit": "cover",
+              "transform": "none",
+              "quality": {
+                "total": 436,
+                "dropped": 7
+              }
+            },
+            "qWords": [
+              {
+                "text": "really mean?",
+                "alpha": 0,
+                "rect": {
+                  "x": 23.578125,
+                  "y": 776.359375,
+                  "w": 345.84375,
+                  "h": 53.640625,
+                  "right": 369.421875,
+                  "bottom": 830
+                },
+                "clip": "none",
+                "mask": "none",
+                "color": "rgb(237, 198, 163)"
+              }
+            ],
+            "eWords": [
+              {
+                "text": "What does \u201chealthy\u201d really mean?",
+                "alpha": 0,
+                "rect": {
+                  "x": 23.578125,
+                  "y": 64,
+                  "w": 345.84375,
+                  "h": 19.5,
+                  "right": 369.421875,
+                  "bottom": 83.5
+                },
+                "clip": "none",
+                "mask": "none",
+                "color": "rgb(209, 202, 190)"
+              },
+              {
+                "text": "Feeling well doesn\u2019t always tell the whole story.",
+                "alpha": 0,
+                "rect": {
+                  "x": 23.578125,
+                  "y": 92.5,
+                  "w": 318.109375,
+                  "h": 54.59375,
+                  "right": 341.6875,
+                  "bottom": 147.09375
+                },
+                "clip": "none",
+                "mask": "none",
+                "color": "rgb(243, 238, 229)"
+              },
+              {
+                "text": "Among adults who rated their health as good or very good:",
+                "alpha": 0,
+                "rect": {
+                  "x": 23.578125,
+                  "y": 167.09375,
+                  "w": 312,
+                  "h": 44.1875,
+                  "right": 335.578125,
+                  "bottom": 211.28125
+                },
+                "clip": "none",
+                "mask": "none",
+                "color": "rgb(224, 217, 205)"
+              },
+              {
+                "text": "10%",
+                "alpha": 0,
+                "rect": {
+                  "x": 23.578125,
+                  "y": 623.40625,
+                  "w": 80.671875,
+                  "h": 43.234375,
+                  "right": 104.25,
+                  "bottom": 666.640625
+                },
+                "clip": "none",
+                "mask": "none",
+                "color": "rgb(237, 198, 163)"
+              },
+              {
+                "text": "had prediabetes.",
+                "alpha": 0,
+                "rect": {
+                  "x": 117.25,
+                  "y": 617.828125,
+                  "w": 252.171875,
+                  "h": 20.390625,
+                  "right": 369.421875,
+                  "bottom": 638.21875
+                },
+                "clip": "none",
+                "mask": "none",
+                "color": "rgb(243, 238, 229)"
+              },
+              {
+                "text": "ONS study",
+                "alpha": 0,
+                "rect": {
+                  "x": 117.25,
+                  "y": 638.21875,
+                  "w": 62.859375,
+                  "h": 34,
+                  "right": 180.109375,
+                  "bottom": 672.21875
+                },
+                "clip": "none",
+                "mask": "none",
+                "color": "rgb(226, 217, 204)"
+              },
+              {
+                "text": "46%",
+                "alpha": 0,
+                "rect": {
+                  "x": 23.578125,
+                  "y": 710.984375,
+                  "w": 80.671875,
+                  "h": 43.234375,
+                  "right": 104.25,
+                  "bottom": 754.21875
+                },
+                "clip": "none",
+                "mask": "none",
+                "color": "rgb(237, 198, 163)"
+              },
+              {
+                "text": "of those with type 2 diabetes were undiagnosed.",
+                "alpha": 0,
+                "rect": {
+                  "x": 117.25,
+                  "y": 695.21875,
+                  "w": 252.171875,
+                  "h": 40.78125,
+                  "right": 369.421875,
+                  "bottom": 736
+                },
+                "clip": "none",
+                "mask": "none",
+                "color": "rgb(243, 238, 229)"
+              },
+              {
+                "text": "ONS data tables",
+                "alpha": 0,
+                "rect": {
+                  "x": 117.25,
+                  "y": 736,
+                  "w": 95.390625,
+                  "h": 34,
+                  "right": 212.640625,
+                  "bottom": 770
+                },
+                "clip": "none",
+                "mask": "none",
+                "color": "rgb(226, 217, 204)"
+              },
+              {
+                "text": "Health Survey for England \u00b7 2013\u20132019",
+                "alpha": 0,
+                "rect": {
+                  "x": 23.578125,
+                  "y": 796,
+                  "w": 345.84375,
+                  "h": 34,
+                  "right": 369.421875,
+                  "bottom": 830
+                },
+                "clip": "none",
+                "mask": "none",
+                "color": "rgb(209, 202, 190)"
+              }
+            ],
+            "qAlpha": 0,
+            "eAlpha": 0,
+            "shade": {
+              "opacity": 0,
+              "before": 0,
+              "after": 0,
+              "background": "linear-gradient(rgba(0, 0, 0, 0) 58%, rgb(11, 15, 17) 82%)",
+              "beforeBackground": "linear-gradient(rgb(11, 15, 17) 195px, rgba(0, 0, 0, 0) 230px)",
+              "afterBackground": "none"
+            },
+            "question": {
+              "x": 23.578125,
+              "y": 733.0625,
+              "w": 345.84375,
+              "h": 96.9375,
+              "right": 369.421875,
+              "bottom": 830
+            },
+            "evidence": {
+              "x": 23.578125,
+              "y": 64,
+              "w": 345.84375,
+              "h": 766,
+              "right": 369.421875,
+              "bottom": 830
+            },
+            "stats": {
+              "x": 23.578125,
+              "y": 606.828125,
+              "w": 345.84375,
+              "h": 175.171875,
+              "right": 369.421875,
+              "bottom": 782
+            },
+            "source": {
+              "x": 23.578125,
+              "y": 796,
+              "w": 345.84375,
+              "h": 34,
+              "right": 369.421875,
+              "bottom": 830
+            },
+            "sourceAlpha": 0,
+            "evidenceScroll": {
+              "top": 0,
+              "height": 766,
+              "client": 766
+            },
+            "y": 0,
+            "viewport": [
+              393,
+              844
+            ],
+            "horizontalOverflow": false,
+            "opening": {
+              "x": 0,
+              "y": 0,
+              "w": 393,
+              "h": 846,
+              "right": 393,
+              "bottom": 846
+            },
+            "nextChapter": {
+              "x": 0,
+              "y": 1027.78125,
+              "w": 393,
+              "h": 844.671875,
+              "right": 393,
+              "bottom": 1872.453125
+            },
+            "signals": [
+              {
+                "alpha": 1,
+                "state": {
+                  "runnerSignal": "head"
+                },
+                "rect": {
+                  "x": 237.940673828125,
+                  "y": 347.0475769042969,
+                  "w": 133.55230712890625,
+                  "h": 45.414764404296875,
+                  "right": 371.49298095703125,
+                  "bottom": 392.46234130859375
+                },
+                "label": {
+                  "x": 265.940673828125,
+                  "y": 358.47125244140625,
+                  "w": 105.55230712890625,
+                  "h": 33.9910888671875,
+                  "right": 371.49298095703125,
+                  "bottom": 392.46234130859375
+                },
+                "fontSize": "10px",
+                "screenScale": {
+                  "x": 1.000000008469566,
+                  "y": 1.000000008469566
+                }
+              },
+              {
+                "alpha": 1,
+                "state": {
+                  "runnerSignal": "stomach"
+                },
+                "rect": {
+                  "x": 22.940658569335938,
+                  "y": 529.2672119140625,
+                  "w": 217.67799377441406,
+                  "h": 68.86566162109375,
+                  "right": 240.61865234375,
+                  "bottom": 598.1328735351562
+                },
+                "label": {
+                  "x": 22.940658569335938,
+                  "y": 563.1425170898438,
+                  "w": 82.02163696289062,
+                  "h": 34.9903564453125,
+                  "right": 104.96229553222656,
+                  "bottom": 598.1328735351562
+                },
+                "fontSize": "10px",
+                "screenScale": {
+                  "x": 1.000000008469566,
+                  "y": 1.000000008469566
+                }
+              },
+              {
+                "alpha": 1,
+                "state": {
+                  "runnerSignal": "knee"
+                },
+                "rect": {
+                  "x": 237.940673828125,
+                  "y": 504.6398010253906,
+                  "w": 116.4390869140625,
+                  "h": 175.15829467773438,
+                  "right": 354.3797607421875,
+                  "bottom": 679.798095703125
+                },
+                "label": {
+                  "x": 265.940673828125,
+                  "y": 504.6398010253906,
+                  "w": 88.4390869140625,
+                  "h": 34.990325927734375,
+                  "right": 354.3797607421875,
+                  "bottom": 539.630126953125
+                },
+                "fontSize": "10px",
+                "screenScale": {
+                  "x": 1.000000008469566,
+                  "y": 1.000000008469566
+                }
+              }
+            ],
+            "furniture": [
+              {
+                "tag": "HEADER",
+                "className": "masthead ",
+                "alpha": 1,
+                "rect": {
+                  "x": 0,
+                  "y": 0,
+                  "w": 393,
+                  "h": 96.5,
+                  "right": 393,
+                  "bottom": 96.5
+                },
+                "inert": false
+              },
+              {
+                "tag": "DIV",
+                "className": "",
+                "alpha": 1,
+                "rect": {
+                  "x": 0,
+                  "y": 0,
+                  "w": 393,
+                  "h": 844,
+                  "right": 393,
+                  "bottom": 844
+                },
+                "inert": false
+              },
+              {
+                "tag": "DIV",
+                "className": "hero-kit-slot",
+                "alpha": 1,
+                "rect": {
+                  "x": 24,
+                  "y": 739.5,
+                  "w": 345,
+                  "h": 44,
+                  "right": 369,
+                  "bottom": 783.5
+                },
+                "inert": false
+              },
+              {
+                "tag": "DIV",
+                "className": "",
+                "alpha": 1,
+                "rect": {
+                  "x": 24,
+                  "y": 739.5,
+                  "w": 345,
+                  "h": 44,
+                  "right": 369,
+                  "bottom": 783.5
+                },
+                "inert": false
+              },
+              {
+                "tag": "NAV",
+                "className": "chapter-nav ",
+                "alpha": 1,
+                "rect": {
+                  "x": 24,
+                  "y": 791.5,
+                  "w": 345,
+                  "h": 44.5,
+                  "right": 369,
+                  "bottom": 836
+                },
+                "inert": false
+              },
+              {
+                "tag": "DIV",
+                "className": "stage-note ",
+                "alpha": 1,
+                "rect": {
+                  "x": 24,
+                  "y": 671,
+                  "w": 52.546875,
+                  "h": 44,
+                  "right": 76.546875,
+                  "bottom": 715
+                },
+                "inert": false
+              }
+            ],
+            "latest": {
+              "selected": {
+                "kind": "selected",
+                "id": "selected-4",
+                "t": 23311.2,
+                "media": 0,
+                "actualFrame": 0,
+                "expectedDisplay": 23289,
+                "presented": 655,
+                "processing": 0.0053,
+                "source": "https://raw.githubusercontent.com/imthejuandi/EvaRebranded/73d43012ead8c141c466299fd0ddeae2f2f11a5f/public/art/runner-scroll/selected-a-20261208/continuous-448.mp4",
+                "rate": 1,
+                "paused": true,
+                "seeking": false,
+                "phase": "hero",
+                "direction": "forward",
+                "declaredFrame": 0,
+                "declaredSource": "https://raw.githubusercontent.com/imthejuandi/EvaRebranded/73d43012ead8c141c466299fd0ddeae2f2f11a5f/public/art/runner-scroll/selected-a-20261208/continuous-448.mp4",
+                "sourceDefocus": 8
+              },
+              "hero": {
+                "kind": "hero",
+                "id": "hero-3",
+                "t": 23427.8,
+                "media": 1.683333,
+                "actualFrame": 101,
+                "expectedDisplay": 23444.5,
+                "presented": 403,
+                "processing": 0.0096,
+                "source": "http://127.0.0.1:4318/art/runner-athletic-60-mobile.mp4",
+                "rate": 1,
+                "paused": false,
+                "seeking": false,
+                "phase": "hero",
+                "direction": "forward",
+                "declaredFrame": 0,
+                "declaredSource": "https://raw.githubusercontent.com/imthejuandi/EvaRebranded/73d43012ead8c141c466299fd0ddeae2f2f11a5f/public/art/runner-scroll/selected-a-20261208/continuous-448.mp4",
+                "sourceDefocus": 8
+              }
+            }
+          }
+        },
+        {
+          "name": "Restored blurred hero decoder visibly advances",
+          "pass": true,
+          "scope": "functional",
+          "data": {
+            "visible": true,
+            "delta": 0.18900000000000006
+          }
+        }
+      ],
+      "retainedFailedStrictChecks": [
+        {
+          "name": "Actual sampled blur resolves through focus frames0\u20133",
+          "pass": false,
+          "scope": "presentation-completeness",
+          "data": {
+            "observed": [
+              {
+                "frame": 0,
+                "blur": 8
+              },
+              {
+                "frame": 2,
+                "blur": 6.755
+              },
+              {
+                "frame": 4,
+                "blur": 1.25
+              },
+              {
+                "frame": 5,
+                "blur": 0
+              },
+              {
+                "frame": 6,
+                "blur": 0
+              },
+              {
+                "frame": 7,
+                "blur": 0
+              },
+              {
+                "frame": 8,
+                "blur": 0
+              },
+              {
+                "frame": 9,
+                "blur": 0
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "profile": "1440x900-en-atH130",
+      "rawSHA256": "c2d347cb7cf00f4d67c0c5b5d5f068395edf46ecbfd806d2d2d03c531d568fdc",
+      "resultSHA256": "64c161350eb937ec6c026009d2a752231b3feb58d67c8a75c7d96a8b879db9c7",
+      "functionalPass": true,
+      "sourceClockPass": true,
+      "projectionPass": true,
+      "entryPass": true,
+      "strictCadencePass": false,
+      "presentationCompletenessPass": false,
+      "relevantChecks": [
+        {
+          "name": "Actual visible clear running precedes camera growth",
+          "pass": true,
+          "scope": "source-clock",
+          "data": {
+            "clearWallMS": 100,
+            "zero": 6,
+            "growth": 11,
+            "framesObserved": [
+              0,
+              6,
+              9
+            ]
+          }
+        },
+        {
+          "name": "Full photo supported by padded film, uniform scale and bottom beyond viewport",
+          "pass": true,
+          "scope": "projection",
+          "data": {
+            "minBottomMargin": 8.499969482421875,
+            "maxLeft": -0.6093587875366211,
+            "minRight": 65.78285312652588,
+            "maxTop": -340.5502014160156
+          }
+        },
+        {
+          "name": "Hero masthead and foreground chrome hidden before clear running",
+          "pass": true,
+          "scope": "functional",
+          "data": {
+            "clearSamples": 73,
+            "exposed": []
+          }
+        },
+        {
+          "name": "Natural forward gesture releases and reaches actual following chapter",
+          "pass": true,
+          "scope": "functional",
+          "data": {
+            "t": 20994,
+            "phase": "exit",
+            "frame": 447,
+            "direction": "forward",
+            "camera": {
+              "scale": 0.8555555555555555,
+              "x": -81.20444444444439,
+              "y": -12
+            },
+            "arcData": {
+              "selectedRunnerA": "true",
+              "arcMode": "trigger",
+              "arcBeat": "exit",
+              "arcCut": "live",
+              "sourceIdentity": "https://raw.githubusercontent.com/imthejuandi/EvaRebranded/73d43012ead8c141c466299fd0ddeae2f2f11a5f/public/art/runner-scroll/selected-a-20261208/continuous-448.mp4",
+              "mediaFrame": "447",
+              "cameraFrame": "299",
+              "cameraPose": "{\"scale\":0.8555555555555555,\"x\":-81.20444444444439,\"y\":-12}",
+              "sourceDefocus": "0",
+              "direction": "forward",
+              "heroNativeFrame": "292",
+              "entryHeroNativeFrame": "292",
+              "entryHeroNativeTime": "4.8576",
+              "readingShade": "1",
+              "ownerLiveHandoff": "false",
+              "focusDriver": "compositor-animation",
+              "arcScrollReleased": "true"
+            },
+            "heroTrackedData": {
+              "trackedRunner": "true",
+              "selectedHeroRegistration": "true",
+              "arrivalState": "skipped",
+              "signalEnd": "3.625",
+              "selectedHeroFrame": "292",
+              "selectedHeroProjection": "{\"scale\":1.0271367130559637,\"x\":-10.592024440927787,\"y\":-35.60315240791717}",
+              "signalReveal": "1.5000",
+              "signalTime": "4.867"
+            },
+            "sourceDefocus": 0,
+            "sourceIdentity": "https://raw.githubusercontent.com/imthejuandi/EvaRebranded/73d43012ead8c141c466299fd0ddeae2f2f11a5f/public/art/runner-scroll/selected-a-20261208/continuous-448.mp4",
+            "cut": "live",
+            "readingShade": "1",
+            "selected": {
+              "id": "selected-4",
+              "src": "https://raw.githubusercontent.com/imthejuandi/EvaRebranded/73d43012ead8c141c466299fd0ddeae2f2f11a5f/public/art/runner-scroll/selected-a-20261208/continuous-448.mp4",
+              "attributeSrc": "https://raw.githubusercontent.com/imthejuandi/EvaRebranded/73d43012ead8c141c466299fd0ddeae2f2f11a5f/public/art/runner-scroll/selected-a-20261208/continuous-448.mp4",
+              "time": 7.4353,
+              "rate": 1,
+              "paused": true,
+              "seeking": false,
+              "ready": 4,
+              "network": 1,
+              "error": null,
+              "natural": [
+                1920,
+                1592
+              ],
+              "rect": {
+                "x": -81.2044448852539,
+                "y": -810.04443359375,
+                "w": 1642.6666259765625,
+                "h": 1362.04443359375,
+                "right": 1561.4621810913086,
+                "bottom": 552
+              },
+              "picture": {
+                "x": -81.2044448852539,
+                "y": -371.99999263897615,
+                "w": 1642.6666259765625,
+                "h": 923.9999926389761,
+                "right": 1561.4621810913086,
+                "bottom": 552
+              },
+              "sx": 0.855555534362793,
+              "sy": 0.8555555487397927,
+              "filter": "none",
+              "sourceBlur": 0,
+              "alpha": 1,
+              "visible": true,
+              "objectFit": "fill",
+              "transform": "matrix(0.855556, 0, 0, 0.855556, -81.2044, -450.044)",
+              "quality": {
+                "total": 1942,
+                "dropped": 43
+              }
+            },
+            "selectedCount": 1,
+            "hero": {
+              "id": "hero-3",
+              "src": "http://127.0.0.1:4318/art/runner-athletic-60-desktop.mp4",
+              "attributeSrc": "/art/runner-athletic-60-desktop.mp4",
+              "time": 4.8579,
+              "rate": 1,
+              "paused": true,
+              "seeking": false,
+              "ready": 4,
+              "network": 1,
+              "error": null,
+              "natural": [
+                864,
+                1080
+              ],
+              "rect": {
+                "x": 340.4861145019531,
+                "y": -348.4000244140625,
+                "w": 794.1693115234375,
+                "h": 992.7276000976562,
+                "right": 1134.6554260253906,
+                "bottom": 644.3275756835938
+              },
+              "picture": {
+                "x": 340.4861145019531,
+                "y": 122.22639341001155,
+                "w": 1764.8206922743057,
+                "h": 992.7276000976562,
+                "right": 2105.306806776259,
+                "bottom": 1114.9539935076677
+              },
+              "sx": 0.9191774438928675,
+              "sy": 0.9191922223126446,
+              "filter": "none",
+              "sourceBlur": 0,
+              "alpha": 1,
+              "visible": true,
+              "objectFit": "cover",
+              "transform": "none",
+              "quality": {
+                "total": 299,
+                "dropped": 178
+              }
+            },
+            "qWords": [
+              {
+                "text": "really mean?",
+                "alpha": 0,
+                "rect": {
+                  "x": 744.46875,
+                  "y": 81.8828125,
+                  "w": 620.65625,
+                  "h": 92.953125,
+                  "right": 1365.125,
+                  "bottom": 174.8359375
+                },
+                "clip": "none",
+                "mask": "none",
+                "color": "rgb(237, 198, 163)"
+              }
+            ],
+            "eWords": [
+              {
+                "text": "What does \u201chealthy\u201d really mean?",
+                "alpha": 0,
+                "rect": {
+                  "x": 744.46875,
+                  "y": -149.0078125,
+                  "w": 620.65625,
+                  "h": 24.84375,
+                  "right": 1365.125,
+                  "bottom": -124.1640625
+                },
+                "clip": "none",
+                "mask": "none",
+                "color": "rgb(209, 202, 190)"
+              },
+              {
+                "text": "Feeling well doesn\u2019t always tell the whole story.",
+                "alpha": 0,
+                "rect": {
+                  "x": 744.46875,
+                  "y": -108.0390625,
+                  "w": 563.78125,
+                  "h": 94.90625,
+                  "right": 1308.25,
+                  "bottom": -13.1328125
+                },
+                "clip": "none",
+                "mask": "none",
+                "color": "rgb(243, 238, 229)"
+              },
+              {
+                "text": "Among adults who rated their health as good or very good:",
+                "alpha": 1,
+                "rect": {
+                  "x": 744.46875,
+                  "y": 14.5078125,
+                  "w": 383.109375,
+                  "h": 53,
+                  "right": 1127.578125,
+                  "bottom": 67.5078125
+                },
+                "clip": "none",
+                "mask": "none",
+                "color": "rgb(224, 217, 205)"
+              },
+              {
+                "text": "10%",
+                "alpha": 1,
+                "rect": {
+                  "x": 744.46875,
+                  "y": 102.8984375,
+                  "w": 129.59375,
+                  "h": 70.546875,
+                  "right": 874.0625,
+                  "bottom": 173.4453125
+                },
+                "clip": "none",
+                "mask": "none",
+                "color": "rgb(237, 198, 163)"
+              },
+              {
+                "text": "had prediabetes.",
+                "alpha": 1,
+                "rect": {
+                  "x": 890.0625,
+                  "y": 109.6171875,
+                  "w": 475.0625,
+                  "h": 25.109375,
+                  "right": 1365.125,
+                  "bottom": 134.7265625
+                },
+                "clip": "none",
+                "mask": "none",
+                "color": "rgb(243, 238, 229)"
+              },
+              {
+                "text": "ONS study",
+                "alpha": 1,
+                "rect": {
+                  "x": 890.0625,
+                  "y": 134.7265625,
+                  "w": 73.0625,
+                  "h": 32,
+                  "right": 963.125,
+                  "bottom": 166.7265625
+                },
+                "clip": "none",
+                "mask": "none",
+                "color": "rgb(226, 217, 204)"
+              },
+              {
+                "text": "46%",
+                "alpha": 1,
+                "rect": {
+                  "x": 744.46875,
+                  "y": 203.2265625,
+                  "w": 129.59375,
+                  "h": 70.546875,
+                  "right": 874.0625,
+                  "bottom": 273.7734375
+                },
+                "clip": "none",
+                "mask": "none",
+                "color": "rgb(237, 198, 163)"
+              },
+              {
+                "text": "of those with type 2 diabetes were undiagnosed.",
+                "alpha": 1,
+                "rect": {
+                  "x": 890.0625,
+                  "y": 209.9453125,
+                  "w": 475.0625,
+                  "h": 25.109375,
+                  "right": 1365.125,
+                  "bottom": 235.0546875
+                },
+                "clip": "none",
+                "mask": "none",
+                "color": "rgb(243, 238, 229)"
+              },
+              {
+                "text": "ONS data tables",
+                "alpha": 1,
+                "rect": {
+                  "x": 890.0625,
+                  "y": 235.0546875,
+                  "w": 110.875,
+                  "h": 32,
+                  "right": 1000.9375,
+                  "bottom": 267.0546875
+                },
+                "clip": "none",
+                "mask": "none",
+                "color": "rgb(226, 217, 204)"
+              },
+              {
+                "text": "Health Survey for England \u00b7 2013\u20132019",
+                "alpha": 1,
+                "rect": {
+                  "x": 744.46875,
+                  "y": 288.1640625,
+                  "w": 620.65625,
+                  "h": 40.84375,
+                  "right": 1365.125,
+                  "bottom": 329.0078125
+                },
+                "clip": "none",
+                "mask": "none",
+                "color": "rgb(209, 202, 190)"
+              }
+            ],
+            "qAlpha": 0,
+            "eAlpha": 1,
+            "shade": {
+              "opacity": 1,
+              "before": 0,
+              "after": 0,
+              "background": "linear-gradient(90deg, rgba(0, 0, 0, 0) 45%, rgb(11, 15, 17) 52%)",
+              "beforeBackground": "none",
+              "afterBackground": "none"
+            },
+            "question": {
+              "x": 744.46875,
+              "y": 5.1640625,
+              "w": 620.65625,
+              "h": 169.671875,
+              "right": 1365.125,
+              "bottom": 174.8359375
+            },
+            "evidence": {
+              "x": 744.46875,
+              "y": -149.0078125,
+              "w": 620.65625,
+              "h": 478.015625,
+              "right": 1365.125,
+              "bottom": 329.0078125
+            },
+            "stats": {
+              "x": 744.46875,
+              "y": 87.5078125,
+              "w": 620.65625,
+              "h": 200.65625,
+              "right": 1365.125,
+              "bottom": 288.1640625
+            },
+            "source": {
+              "x": 744.46875,
+              "y": 288.1640625,
+              "w": 620.65625,
+              "h": 40.84375,
+              "right": 1365.125,
+              "bottom": 329.0078125
+            },
+            "sourceAlpha": 1,
+            "evidenceScroll": {
+              "top": 0,
+              "height": 478,
+              "client": 478
+            },
+            "y": 362,
+            "viewport": [
+              1440,
+              900
+            ],
+            "horizontalOverflow": false,
+            "opening": {
+              "x": 0,
+              "y": -362,
+              "w": 1440,
+              "h": 902,
+              "right": 1440,
+              "bottom": 540
+            },
+            "nextChapter": {
+              "x": 0,
+              "y": 734.65625,
+              "w": 1440,
+              "h": 641.6875,
+              "right": 1440,
+              "bottom": 1376.34375
+            },
+            "signals": [
+              {
+                "alpha": 0,
+                "state": {
+                  "runnerSignal": "head"
+                },
+                "rect": {
+                  "x": 780.0533447265625,
+                  "y": -164.16172790527344,
+                  "w": 573.64208984375,
+                  "h": 70.18736267089844,
+                  "right": 1353.6954345703125,
+                  "bottom": -93.974365234375
+                },
+                "label": {
+                  "x": 1158.587646484375,
+                  "y": -143.38284301757812,
+                  "w": 195.1077880859375,
+                  "h": 49.408477783203125,
+                  "right": 1353.6954345703125,
+                  "bottom": -93.974365234375
+                },
+                "fontSize": "11px",
+                "screenScale": {
+                  "x": 1.000000070067917,
+                  "y": 1.000000070067917
+                }
+              },
+              {
+                "alpha": 0,
+                "state": {
+                  "runnerSignal": "stomach"
+                },
+                "rect": {
+                  "x": 159.38516235351562,
+                  "y": 84.54531860351562,
+                  "w": 612.9307861328125,
+                  "h": 111.43124389648438,
+                  "right": 772.3159484863281,
+                  "bottom": 195.9765625
+                },
+                "label": {
+                  "x": 159.38516235351562,
+                  "y": 146.56808471679688,
+                  "w": 131.79446411132812,
+                  "h": 49.408477783203125,
+                  "right": 291.17962646484375,
+                  "bottom": 195.9765625
+                },
+                "fontSize": "11px",
+                "screenScale": {
+                  "x": 1.000000070067917,
+                  "y": 1.000000070067917
+                }
+              },
+              {
+                "alpha": 0,
+                "state": {
+                  "runnerSignal": "knee"
+                },
+                "rect": {
+                  "x": 864.822265625,
+                  "y": 217.0609130859375,
+                  "w": 437.002685546875,
+                  "h": 65.0550537109375,
+                  "right": 1301.824951171875,
+                  "bottom": 282.115966796875
+                },
+                "label": {
+                  "x": 1158.587646484375,
+                  "y": 217.0609130859375,
+                  "w": 143.2373046875,
+                  "h": 49.408447265625,
+                  "right": 1301.824951171875,
+                  "bottom": 266.4693603515625
+                },
+                "fontSize": "11px",
+                "screenScale": {
+                  "x": 1.000000070067917,
+                  "y": 1.000000070067917
+                }
+              }
+            ],
+            "furniture": [
+              {
+                "tag": "HEADER",
+                "className": "masthead ",
+                "alpha": 0,
+                "rect": {
+                  "x": 0,
+                  "y": -362,
+                  "w": 1440,
+                  "h": 100.5,
+                  "right": 1440,
+                  "bottom": -261.5
+                },
+                "inert": true
+              },
+              {
+                "tag": "DIV",
+                "className": "",
+                "alpha": 0,
+                "rect": {
+                  "x": 0,
+                  "y": -360,
+                  "w": 1440,
+                  "h": 900,
+                  "right": 1440,
+                  "bottom": 540
+                },
+                "inert": false
+              },
+              {
+                "tag": "DIV",
+                "className": "hero-kit-slot",
+                "alpha": 0,
+                "rect": {
+                  "x": 48,
+                  "y": 416,
+                  "w": 424,
+                  "h": 44,
+                  "right": 472,
+                  "bottom": 460
+                },
+                "inert": true
+              },
+              {
+                "tag": "DIV",
+                "className": "",
+                "alpha": 0,
+                "rect": {
+                  "x": 48,
+                  "y": 416,
+                  "w": 424,
+                  "h": 44,
+                  "right": 472,
+                  "bottom": 460
+                },
+                "inert": false
+              },
+              {
+                "tag": "NAV",
+                "className": "chapter-nav ",
+                "alpha": 0,
+                "rect": {
+                  "x": 48,
+                  "y": 466,
+                  "w": 440,
+                  "h": 46,
+                  "right": 488,
+                  "bottom": 512
+                },
+                "inert": true
+              },
+              {
+                "tag": "DIV",
+                "className": "stage-note ",
+                "alpha": 0,
+                "rect": {
+                  "x": 1333.625,
+                  "y": 487,
+                  "w": 58.375,
+                  "h": 44,
+                  "right": 1392,
+                  "bottom": 531
+                },
+                "inert": true
+              }
+            ],
+            "latest": {
+              "selected": {
+                "kind": "selected",
+                "id": "selected-4",
+                "t": 20033.5,
+                "media": 7.45,
+                "actualFrame": 447,
+                "expectedDisplay": 20050.2,
+                "presented": 615,
+                "processing": 0.0174,
+                "source": "https://raw.githubusercontent.com/imthejuandi/EvaRebranded/73d43012ead8c141c466299fd0ddeae2f2f11a5f/public/art/runner-scroll/selected-a-20261208/continuous-448.mp4",
+                "rate": 1,
+                "paused": true,
+                "seeking": false,
+                "phase": "evidence",
+                "direction": "forward",
+                "declaredFrame": 447,
+                "declaredSource": "https://raw.githubusercontent.com/imthejuandi/EvaRebranded/73d43012ead8c141c466299fd0ddeae2f2f11a5f/public/art/runner-scroll/selected-a-20261208/continuous-448.mp4",
+                "sourceDefocus": 0
+              },
+              "hero": {
+                "kind": "hero",
+                "id": "hero-3",
+                "t": 5767.4,
+                "media": 4.866667,
+                "actualFrame": 292,
+                "expectedDisplay": 5784.1,
+                "presented": 147,
+                "processing": 0.0047,
+                "source": "http://127.0.0.1:4318/art/runner-athletic-60-desktop.mp4",
+                "rate": 1,
+                "paused": false,
+                "seeking": false,
+                "phase": "outro",
+                "direction": "forward",
+                "declaredFrame": 0,
+                "declaredSource": "https://raw.githubusercontent.com/imthejuandi/EvaRebranded/73d43012ead8c141c466299fd0ddeae2f2f11a5f/public/art/runner-scroll/selected-a-20261208/continuous-448.mp4",
+                "sourceDefocus": 8
+              }
+            }
+          }
+        },
+        {
+          "name": "System top after exit resets hero",
+          "pass": true,
+          "scope": "functional",
+          "data": {
+            "t": 21215,
+            "phase": "hero",
+            "frame": 0,
+            "direction": "forward",
+            "camera": {
+              "scale": 0.85,
+              "x": -65.59614878941602,
+              "y": 48.591212463903986
+            },
+            "arcData": {
+              "selectedRunnerA": "true",
+              "arcMode": "trigger",
+              "arcBeat": "hero",
+              "arcCut": "original",
+              "sourceIdentity": "https://raw.githubusercontent.com/imthejuandi/EvaRebranded/73d43012ead8c141c466299fd0ddeae2f2f11a5f/public/art/runner-scroll/selected-a-20261208/continuous-448.mp4",
+              "mediaFrame": "0",
+              "cameraFrame": "0",
+              "cameraPose": "{\"scale\":0.85,\"x\":-65.59614878941602,\"y\":48.591212463903986}",
+              "sourceDefocus": "8",
+              "direction": "forward",
+              "heroNativeFrame": "292",
+              "entryHeroNativeFrame": "292",
+              "entryHeroNativeTime": "4.8576",
+              "readingShade": "0",
+              "ownerLiveHandoff": "false",
+              "focusDriver": "compositor-animation",
+              "arcScrollReleased": "true"
+            },
+            "heroTrackedData": {
+              "trackedRunner": "true",
+              "selectedHeroRegistration": "true",
+              "arrivalState": "skipped",
+              "signalEnd": "3.625",
+              "selectedHeroFrame": "295",
+              "selectedHeroProjection": "{\"scale\":1.027198913949381,\"x\":-10.613243201549695,\"y\":-35.481442166140575}",
+              "signalReveal": "5.0000",
+              "signalTime": "4.917"
+            },
+            "sourceDefocus": 8,
+            "sourceIdentity": "https://raw.githubusercontent.com/imthejuandi/EvaRebranded/73d43012ead8c141c466299fd0ddeae2f2f11a5f/public/art/runner-scroll/selected-a-20261208/continuous-448.mp4",
+            "cut": "original",
+            "readingShade": "0",
+            "selected": {
+              "id": "selected-4",
+              "src": "https://raw.githubusercontent.com/imthejuandi/EvaRebranded/73d43012ead8c141c466299fd0ddeae2f2f11a5f/public/art/runner-scroll/selected-a-20261208/continuous-448.mp4",
+              "attributeSrc": "https://raw.githubusercontent.com/imthejuandi/EvaRebranded/73d43012ead8c141c466299fd0ddeae2f2f11a5f/public/art/runner-scroll/selected-a-20261208/continuous-448.mp4",
+              "time": 0,
+              "rate": 1,
+              "paused": true,
+              "seeking": false,
+              "ready": 4,
+              "network": 1,
+              "error": null,
+              "natural": [
+                1920,
+                1592
+              ],
+              "rect": {
+                "x": -65.59614562988281,
+                "y": -386.6087951660156,
+                "w": 1632,
+                "h": 1353.2000732421875,
+                "right": 1566.4038543701172,
+                "bottom": 966.5912780761719
+              },
+              "picture": {
+                "x": -65.59614562988281,
+                "y": 48.59122838926078,
+                "w": 1632,
+                "h": 918.0000496869112,
+                "right": 1566.4038543701172,
+                "bottom": 966.5912780761719
+              },
+              "sx": 0.85,
+              "sy": 0.8500000460063992,
+              "filter": "blur(8px)",
+              "sourceBlur": 8,
+              "alpha": 0.001,
+              "visible": false,
+              "objectFit": "fill",
+              "transform": "matrix(0.85, 0, 0, 0.85, -65.5961, -386.609)",
+              "quality": {
+                "total": 1946,
+                "dropped": 43
+              }
+            },
+            "selectedCount": 1,
+            "hero": {
+              "id": "hero-3",
+              "src": "http://127.0.0.1:4318/art/runner-athletic-60-desktop.mp4",
+              "attributeSrc": "/art/runner-athletic-60-desktop.mp4",
+              "time": 4.9445,
+              "rate": 1,
+              "paused": false,
+              "seeking": false,
+              "ready": 4,
+              "network": 1,
+              "error": null,
+              "natural": [
+                864,
+                1080
+              ],
+              "rect": {
+                "x": 340.4648742675781,
+                "y": 11.721683502197266,
+                "w": 794.2174072265625,
+                "h": 992.7877807617188,
+                "right": 1134.6822814941406,
+                "bottom": 1004.509464263916
+              },
+              "picture": {
+                "x": 340.4648742675781,
+                "y": 482.37663141886395,
+                "w": 1764.9275716145833,
+                "h": 992.7877807617188,
+                "right": 2105.392445882161,
+                "bottom": 1475.1644121805828
+              },
+              "sx": 0.9192331102159288,
+              "sy": 0.9192479451497396,
+              "filter": "none",
+              "sourceBlur": 0,
+              "alpha": 1,
+              "visible": true,
+              "objectFit": "cover",
+              "transform": "none",
+              "quality": {
+                "total": 310,
+                "dropped": 180
+              }
+            },
+            "qWords": [
+              {
+                "text": "really mean?",
+                "alpha": 0,
+                "rect": {
+                  "x": 744.46875,
+                  "y": 441.8828125,
+                  "w": 620.65625,
+                  "h": 92.953125,
+                  "right": 1365.125,
+                  "bottom": 534.8359375
+                },
+                "clip": "none",
+                "mask": "none",
+                "color": "rgb(237, 198, 163)"
+              }
+            ],
+            "eWords": [
+              {
+                "text": "What does \u201chealthy\u201d really mean?",
+                "alpha": 0,
+                "rect": {
+                  "x": 744.46875,
+                  "y": 210.9921875,
+                  "w": 620.65625,
+                  "h": 24.84375,
+                  "right": 1365.125,
+                  "bottom": 235.8359375
+                },
+                "clip": "none",
+                "mask": "none",
+                "color": "rgb(209, 202, 190)"
+              },
+              {
+                "text": "Feeling well doesn\u2019t always tell the whole story.",
+                "alpha": 0,
+                "rect": {
+                  "x": 744.46875,
+                  "y": 251.9609375,
+                  "w": 563.78125,
+                  "h": 94.90625,
+                  "right": 1308.25,
+                  "bottom": 346.8671875
+                },
+                "clip": "none",
+                "mask": "none",
+                "color": "rgb(243, 238, 229)"
+              },
+              {
+                "text": "Among adults who rated their health as good or very good:",
+                "alpha": 0,
+                "rect": {
+                  "x": 744.46875,
+                  "y": 374.5078125,
+                  "w": 383.109375,
+                  "h": 53,
+                  "right": 1127.578125,
+                  "bottom": 427.5078125
+                },
+                "clip": "none",
+                "mask": "none",
+                "color": "rgb(224, 217, 205)"
+              },
+              {
+                "text": "10%",
+                "alpha": 0,
+                "rect": {
+                  "x": 744.46875,
+                  "y": 462.8984375,
+                  "w": 129.59375,
+                  "h": 70.546875,
+                  "right": 874.0625,
+                  "bottom": 533.4453125
+                },
+                "clip": "none",
+                "mask": "none",
+                "color": "rgb(237, 198, 163)"
+              },
+              {
+                "text": "had prediabetes.",
+                "alpha": 0,
+                "rect": {
+                  "x": 890.0625,
+                  "y": 469.6171875,
+                  "w": 475.0625,
+                  "h": 25.109375,
+                  "right": 1365.125,
+                  "bottom": 494.7265625
+                },
+                "clip": "none",
+                "mask": "none",
+                "color": "rgb(243, 238, 229)"
+              },
+              {
+                "text": "ONS study",
+                "alpha": 0,
+                "rect": {
+                  "x": 890.0625,
+                  "y": 494.7265625,
+                  "w": 73.0625,
+                  "h": 32,
+                  "right": 963.125,
+                  "bottom": 526.7265625
+                },
+                "clip": "none",
+                "mask": "none",
+                "color": "rgb(226, 217, 204)"
+              },
+              {
+                "text": "46%",
+                "alpha": 0,
+                "rect": {
+                  "x": 744.46875,
+                  "y": 563.2265625,
+                  "w": 129.59375,
+                  "h": 70.546875,
+                  "right": 874.0625,
+                  "bottom": 633.7734375
+                },
+                "clip": "none",
+                "mask": "none",
+                "color": "rgb(237, 198, 163)"
+              },
+              {
+                "text": "of those with type 2 diabetes were undiagnosed.",
+                "alpha": 0,
+                "rect": {
+                  "x": 890.0625,
+                  "y": 569.9453125,
+                  "w": 475.0625,
+                  "h": 25.109375,
+                  "right": 1365.125,
+                  "bottom": 595.0546875
+                },
+                "clip": "none",
+                "mask": "none",
+                "color": "rgb(243, 238, 229)"
+              },
+              {
+                "text": "ONS data tables",
+                "alpha": 0,
+                "rect": {
+                  "x": 890.0625,
+                  "y": 595.0546875,
+                  "w": 110.875,
+                  "h": 32,
+                  "right": 1000.9375,
+                  "bottom": 627.0546875
+                },
+                "clip": "none",
+                "mask": "none",
+                "color": "rgb(226, 217, 204)"
+              },
+              {
+                "text": "Health Survey for England \u00b7 2013\u20132019",
+                "alpha": 0,
+                "rect": {
+                  "x": 744.46875,
+                  "y": 648.1640625,
+                  "w": 620.65625,
+                  "h": 40.84375,
+                  "right": 1365.125,
+                  "bottom": 689.0078125
+                },
+                "clip": "none",
+                "mask": "none",
+                "color": "rgb(209, 202, 190)"
+              }
+            ],
+            "qAlpha": 0,
+            "eAlpha": 0,
+            "shade": {
+              "opacity": 0,
+              "before": 0,
+              "after": 0,
+              "background": "linear-gradient(90deg, rgba(0, 0, 0, 0) 45%, rgb(11, 15, 17) 52%)",
+              "beforeBackground": "none",
+              "afterBackground": "none"
+            },
+            "question": {
+              "x": 744.46875,
+              "y": 365.1640625,
+              "w": 620.65625,
+              "h": 169.671875,
+              "right": 1365.125,
+              "bottom": 534.8359375
+            },
+            "evidence": {
+              "x": 744.46875,
+              "y": 210.9921875,
+              "w": 620.65625,
+              "h": 478.015625,
+              "right": 1365.125,
+              "bottom": 689.0078125
+            },
+            "stats": {
+              "x": 744.46875,
+              "y": 447.5078125,
+              "w": 620.65625,
+              "h": 200.65625,
+              "right": 1365.125,
+              "bottom": 648.1640625
+            },
+            "source": {
+              "x": 744.46875,
+              "y": 648.1640625,
+              "w": 620.65625,
+              "h": 40.84375,
+              "right": 1365.125,
+              "bottom": 689.0078125
+            },
+            "sourceAlpha": 0,
+            "evidenceScroll": {
+              "top": 0,
+              "height": 478,
+              "client": 478
+            },
+            "y": 0,
+            "viewport": [
+              1440,
+              900
+            ],
+            "horizontalOverflow": false,
+            "opening": {
+              "x": 0,
+              "y": 0,
+              "w": 1440,
+              "h": 902,
+              "right": 1440,
+              "bottom": 902
+            },
+            "nextChapter": {
+              "x": 0,
+              "y": 1096.65625,
+              "w": 1440,
+              "h": 641.6875,
+              "right": 1440,
+              "bottom": 1738.34375
+            },
+            "signals": [
+              {
+                "alpha": 1,
+                "state": {
+                  "runnerSignal": "head"
+                },
+                "rect": {
+                  "x": 780.0592651367188,
+                  "y": 189.15673828125,
+                  "w": 573.6480102539062,
+                  "h": 71.0732421875,
+                  "right": 1353.707275390625,
+                  "bottom": 260.22998046875
+                },
+                "label": {
+                  "x": 1158.587646484375,
+                  "y": 210.82040405273438,
+                  "w": 195.11962890625,
+                  "h": 49.409576416015625,
+                  "right": 1353.707275390625,
+                  "bottom": 260.22998046875
+                },
+                "fontSize": "11px",
+                "screenScale": {
+                  "x": 1.0000000752901512,
+                  "y": 1.0000000752901512
+                }
+              },
+              {
+                "alpha": 1,
+                "state": {
+                  "runnerSignal": "stomach"
+                },
+                "rect": {
+                  "x": 159.38514709472656,
+                  "y": 442.18609619140625,
+                  "w": 612.9351806640625,
+                  "h": 107.99481201171875,
+                  "right": 772.3203277587891,
+                  "bottom": 550.180908203125
+                },
+                "label": {
+                  "x": 159.38514709472656,
+                  "y": 500.77130126953125,
+                  "w": 131.8024444580078,
+                  "h": 49.40960693359375,
+                  "right": 291.1875915527344,
+                  "bottom": 550.180908203125
+                },
+                "fontSize": "11px",
+                "screenScale": {
+                  "x": 1.0000000752901512,
+                  "y": 1.0000000752901512
+                }
+              },
+              {
+                "alpha": 1,
+                "state": {
+                  "runnerSignal": "knee"
+                },
+                "rect": {
+                  "x": 858.888671875,
+                  "y": 571.26416015625,
+                  "w": 442.945068359375,
+                  "h": 72.4798583984375,
+                  "right": 1301.833740234375,
+                  "bottom": 643.7440185546875
+                },
+                "label": {
+                  "x": 1158.587646484375,
+                  "y": 571.26416015625,
+                  "w": 143.24609375,
+                  "h": 49.4095458984375,
+                  "right": 1301.833740234375,
+                  "bottom": 620.6737060546875
+                },
+                "fontSize": "11px",
+                "screenScale": {
+                  "x": 1.0000000752901512,
+                  "y": 1.0000000752901512
+                }
+              }
+            ],
+            "furniture": [
+              {
+                "tag": "HEADER",
+                "className": "masthead ",
+                "alpha": 1,
+                "rect": {
+                  "x": 0,
+                  "y": 0,
+                  "w": 1440,
+                  "h": 100.5,
+                  "right": 1440,
+                  "bottom": 100.5
+                },
+                "inert": false
+              },
+              {
+                "tag": "DIV",
+                "className": "",
+                "alpha": 1,
+                "rect": {
+                  "x": 0,
+                  "y": 0,
+                  "w": 1440,
+                  "h": 900,
+                  "right": 1440,
+                  "bottom": 900
+                },
+                "inert": false
+              },
+              {
+                "tag": "DIV",
+                "className": "hero-kit-slot",
+                "alpha": 1,
+                "rect": {
+                  "x": 48,
+                  "y": 776,
+                  "w": 424,
+                  "h": 44,
+                  "right": 472,
+                  "bottom": 820
+                },
+                "inert": false
+              },
+              {
+                "tag": "DIV",
+                "className": "",
+                "alpha": 1,
+                "rect": {
+                  "x": 48,
+                  "y": 776,
+                  "w": 424,
+                  "h": 44,
+                  "right": 472,
+                  "bottom": 820
+                },
+                "inert": false
+              },
+              {
+                "tag": "NAV",
+                "className": "chapter-nav ",
+                "alpha": 1,
+                "rect": {
+                  "x": 48,
+                  "y": 826,
+                  "w": 440,
+                  "h": 46,
+                  "right": 488,
+                  "bottom": 872
+                },
+                "inert": false
+              },
+              {
+                "tag": "DIV",
+                "className": "stage-note ",
+                "alpha": 1,
+                "rect": {
+                  "x": 1333.625,
+                  "y": 847,
+                  "w": 58.375,
+                  "h": 44,
+                  "right": 1392,
+                  "bottom": 891
+                },
+                "inert": false
+              }
+            ],
+            "latest": {
+              "selected": {
+                "kind": "selected",
+                "id": "selected-4",
+                "t": 21083.4,
+                "media": 0,
+                "actualFrame": 0,
+                "expectedDisplay": 21078.4,
+                "presented": 616,
+                "processing": 0.0053,
+                "source": "https://raw.githubusercontent.com/imthejuandi/EvaRebranded/73d43012ead8c141c466299fd0ddeae2f2f11a5f/public/art/runner-scroll/selected-a-20261208/continuous-448.mp4",
+                "rate": 1,
+                "paused": true,
+                "seeking": false,
+                "phase": "hero",
+                "direction": "forward",
+                "declaredFrame": 0,
+                "declaredSource": "https://raw.githubusercontent.com/imthejuandi/EvaRebranded/73d43012ead8c141c466299fd0ddeae2f2f11a5f/public/art/runner-scroll/selected-a-20261208/continuous-448.mp4",
+                "sourceDefocus": 8
+              },
+              "hero": {
+                "kind": "hero",
+                "id": "hero-3",
+                "t": 21166.8,
+                "media": 4.916667,
+                "actualFrame": 295,
+                "expectedDisplay": 21183.5,
+                "presented": 150,
+                "processing": 0.0024,
+                "source": "http://127.0.0.1:4318/art/runner-athletic-60-desktop.mp4",
+                "rate": 1,
+                "paused": false,
+                "seeking": false,
+                "phase": "hero",
+                "direction": "forward",
+                "declaredFrame": 0,
+                "declaredSource": "https://raw.githubusercontent.com/imthejuandi/EvaRebranded/73d43012ead8c141c466299fd0ddeae2f2f11a5f/public/art/runner-scroll/selected-a-20261208/continuous-448.mp4",
+                "sourceDefocus": 8
+              }
+            }
+          }
+        },
+        {
+          "name": "Restored blurred hero decoder visibly advances",
+          "pass": true,
+          "scope": "functional",
+          "data": {
+            "visible": true,
+            "delta": 0.18240000000000034
+          }
+        }
+      ],
+      "retainedFailedStrictChecks": [
+        {
+          "name": "Strict100ms actual clear exposure before first zoom",
+          "pass": false,
+          "scope": "presentation-completeness",
+          "data": {
+            "clearWallMS": 100,
+            "zero": 6,
+            "growth": 11,
+            "framesObserved": [
+              0,
+              6,
+              9
+            ]
+          }
+        },
+        {
+          "name": "Literal native frame299 presented at Q hold",
+          "pass": false,
+          "scope": "presentation-completeness",
+          "data": {
+            "declared": 300,
+            "presented": 300
+          }
+        },
+        {
+          "name": "Strict native callback cadence \u226437.5ms",
+          "pass": false,
+          "scope": "cadence",
+          "data": {
+            "samples": 265,
+            "maxMS": 200,
+            "p95MS": 16.80000000000109,
+            "gapsOver37_5": 3
+          }
+        },
+        {
+          "name": "200ms native source/wall cadence within15%",
+          "pass": false,
+          "scope": "cadence",
+          "data": {
+            "min": 0.8329185407296337,
+            "max": 1.1666699999999997,
+            "exceptions": 21
+          }
+        }
+      ]
+    }
+  ],
+  "photographicLimit": "Hhasabakedreflection/softnessdifferentfromA. Trailchangesarestillvisibleatthehandoff:acceptanceisamatched-actioncutintofocus,notpixel-identicalmorphingornonewsource-pixeldifference.",
+  "retainedStrictLimits": [
+    "Cloudstrictcadenceandpresentationcompletenessarenotuniversallypassed;allfailedrowsretainedbelow,notreclassified.",
+    "WAAPIfocusiswallclockdriven;clearbeforezoomobserved,butliteralframe0..3andstrict100mscriterionnotuniversal.",
+    "DesktopQmaypresentcombinedsource300ratherthanliteral299;source300isapprovedidenticalA299/B0photograph.Functionalphotoholdpasses,literalframecheckdoesnot.",
+    "Reverseusesboundednativeseeking;nohardware-universal60fpsreverseclaim.",
+    "No physicalSafari/iPhone/zerodropallhardwareclaim."
+  ],
+  "historyPreserved": [
+    "round3-focus: ungatedentryphasecut/strictcadencelimits",
+    "round4-entry: matchednativeentrywithdelayedheaderUIregression",
+    "round5-foreground: correctedheaderandrestoration"
+  ],
+  "deliveryCondition": "Publish the exact final binding for the isolated review route in current scope. Default landing/lower content preservation and actual deployment IDs are recorded separately; this report adds no new approval requirement."
+}

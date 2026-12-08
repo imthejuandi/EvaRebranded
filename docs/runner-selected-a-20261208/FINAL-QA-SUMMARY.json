@@ -1,0 +1,671 @@
+{
+  "verdict": "Bounded FINAL R5 functional, source/projection, matched-gait entry and foreground-visibility acceptance. No observed critical functional blocker in tested scope. Not universal zero-drop or32/32 whole-site certification.",
+  "criticalOpenObservedFunctionalFailures": [],
+  "bindings": {
+    "round2Stable": true,
+    "round3FocusStable": true,
+    "round3PeripheralStable": true,
+    "round3FocusEqualsPeripheral": true,
+    "round2To3ChangedSourceFiles": [
+      "components/story/SelectedRunnerArc.tsx"
+    ],
+    "finalSourceCompiledBinding": {
+      "source": {
+        "components/story/SelectedRunnerArc.tsx": "0da528a38e225aefbf07e2bf1d1e69976c890c210db2551cb8a058201f0d0b4d",
+        "components/story/selected-runner-arc.css": "6a116a341a365191a1822b9ee947cc382e2d818f6c33ee8686eaeaf403d07d67",
+        "components/story/runner-selected-a-camera.ts": "d755ffdc5d7b1ac9ead82f034d1e4920426cf935a2afcf5a3e6e92023e9ecb30",
+        "components/story/runner-selected-a-hero.ts": "e381d023fc96026b2547793e41a8f44efe40647f93b90e8d52cac499c9d24672",
+        "components/story/runner-selected-a.json": "217c6c2f22adfa605e3e0dc1318ad20967994bd9c4da11ffc600e6500a9f6204",
+        "components/story/runner-original-source.json": "b57631488df391a866139e881ca78d91d86cbcb5d25660367df4867fca083744",
+        "components/story/ScrollStory.tsx": "eaee0f1affeea6dfc11cb5e0eff4ef83cc016d69576b5f84597a6bc80f437553",
+        "components/story/TrackedRunner.tsx": "70679a163df6b367d5709d777e8e0ed2f8a4b56819bcef68c014b9cc0c0e9e12",
+        "components/story/EvaFilm.tsx": "1848879a53848924ae3a13640e240ccc30761f0e31f63ce5e00707c5c132aa24",
+        "components/story/runner-scroll-arc.css": "1077eba82c3f9d235e88eb4411e2977aa088b248fd242d9020782f283b4f5999",
+        "public/art/runner-athletic-60-mobile.mp4": "9b825d8bc8dfdf1c2a36328012da1cd323685a028a497805e82983235874d63a",
+        "public/art/runner-athletic-60-desktop.mp4": "9b825d8bc8dfdf1c2a36328012da1cd323685a028a497805e82983235874d63a",
+        "public/art/runner-scroll/selected-a-20261208/continuous-448.mp4": "a7804cc30a1f537a1899877c680af8144b385015fb8db5c9e8b852e88729e05e",
+        "public/art/runner-scroll/review-b02/hold-native.png": "4ce20dce98f0c7c179631c640361f903eaa96cb386cf2ff915805b878da297af"
+      },
+      "compiled": {
+        "_next/static/chunks/AboutPage-DtX4eRrm.js": "da27ea932976bd0c0e04f18fbc6f9fdbfe5254ab70b8e15f3f7c627fd8764077",
+        "_next/static/chunks/AccessPage-BV9551_j.js": "4b494dc418199d1049db039b861dba4162a1047f4d9695f2234bc38b5526ee0e",
+        "_next/static/chunks/AdminPage-BSzs7Qi4.js": "0e7485df2ee871f5b42541a3efec2db22c904ab9b71c1adcb719d229fa382aa0",
+        "_next/static/chunks/AppPrimitives-aKWUnLIg.js": "432bd406ee3119e5bcb075fe4fcb16dfcba3d3706e3c241041188e5ad05e8460",
+        "_next/static/chunks/AppShell-D3g59J90.js": "114e16431c9bd382364e2790e1cf485e777d53cf16a134eb8ae521de148a1ea1",
+        "_next/static/chunks/ArchivePage-C-ekgX8Q.js": "f867942b8b1224e480416d2fd8ee701d2b4c1c3d7ecd8df08a17681f566edad3",
+        "_next/static/chunks/AssistantPage-4dofscIk.js": "7b59c5f3a5a3ed8285627ea3cf2b12d4db431310e6b0c6cbf0cde642adb8ba87",
+        "_next/static/chunks/BetaPage-4CVM-C6f.js": "f70578039776cad56856bbf6618abe3f8b962cf92ed190f02248639d3e113404",
+        "_next/static/chunks/BiomarkerPage-ItbsXczR.js": "d193765e5b6da49675962bf47e7e726fa722543be916faf0b6b3180ab9bf7efd",
+        "_next/static/chunks/BodySignalFilm-DyXRXuSA.js": "53d53600f6d287c57429805714470e63dcecfc76437dcb56c8536c92db229358",
+        "_next/static/chunks/BookPage-o7nURADy.js": "d4b4e7816638171eb61433be689c2e6b032b5608f1cfc8e9cb0f659be626b523",
+        "_next/static/chunks/CheckoutPage-CQy8h-Fr.js": "56e391d7fd1594476fbc72c5714623d55961798f56a2a94a20d901f637ae7a72",
+        "_next/static/chunks/ContactPage-DA7Huaxv.js": "95c521c1a0ee6cf1ee1559ec2488f80d50bc329a820004ae3ddfcb970d273cba",
+        "_next/static/chunks/ContextPage-bO18Xgxt.js": "c9dd02f296d7690e7c44ebc989ee9624114b6f5219ece0fa8e41002016d62fac",
+        "_next/static/chunks/DashboardPage-BoUX4IEg.js": "feef20d71abc863855e9e417451315e111b49ed214573949dd727a0ec0b11bbe",
+        "_next/static/chunks/DeletionPage-ND5e6ZVo.js": "e40d849428b215051b182ed8dd7e8c561e9991da498aff85110b0716eb2d0929",
+        "_next/static/chunks/DesignLab-BrkTRVFQ.js": "5e9cc8562f7630e4a0c7744c5ec09d066cde4a68a274fde6f83e0569d534d386",
+        "_next/static/chunks/DocumentPage-DzeiEnLD.js": "fa1de360c56612352623248bfada9af856ab037985154316273157dbeb35c3e2",
+        "_next/static/chunks/DotNumber-BY-2L25k.js": "9ce0bb63d9b974e9885c3510bb3bd77c390fc0e5356033d45d21dc7549fc7573",
+        "_next/static/chunks/EditorialReveal-DooUWIQ2.js": "b6f92d6c9ddc33b5fc0764047cb5fb272a4f9f031513a3961bcad94d0d121ce7",
+        "_next/static/chunks/EvaWordmark-Bw1M9_Al.js": "2d6d60d809715f4a64faf51b6401b4ab1e1fa639a63ad7ad54a694c6a4922d87",
+        "_next/static/chunks/JournalPage-CLD9vi5K.js": "4c03d70dd3948c70ceec8236a912d437a2491d6aa9c34a741cabc62b89be7586",
+        "_next/static/chunks/LabsPage-w4_0tjK_.js": "3fc6956f08c8aec401773e380ae8545dfb9f1b4e0266b70175d836f349e45514",
+        "_next/static/chunks/MethodJourneyArtwork-D-Pa4sB5.js": "68297b3fe766bca0132f09eebffd1a996c771f2dcc80d8a4e2e121635824a156",
+        "_next/static/chunks/MethodJourneyRuntime-D1QYWF51.js": "c76b0309d548c96444a28a2de541859bfd78eed9ea4efcb486c8c1cd8cbaeb61",
+        "_next/static/chunks/MethodPage-Df5iBcc5.js": "b33031625434d983643a8ba6ff93e9b9bd86075e9e050e70da79ce1ed83fae0d",
+        "_next/static/chunks/OnboardingPage-CawkE7Ln.js": "24755bf7a1ea82621080893c3fe72feb4ea3a700c89a6f7e9705b2e6c7029ad5",
+        "_next/static/chunks/PreviewProvider-DZWQxfOv.js": "10bf73adf7d45846f69100d740f4467c0c68564dc384ef513d5fb4add1ef089d",
+        "_next/static/chunks/PricingPage-C0IwQhmb.js": "520a2385327587f0a279ac780b3f2815e651a74c035649f0d6dd499c8f9126da",
+        "_next/static/chunks/Primitives-CPobcpzv.js": "82b2af23c397248350dcbd06da547c83691bdc9270284a6099f67fee5cdb0429",
+        "_next/static/chunks/ProfilePage-C-6VfvGB.js": "67650cfcd8dd8f4efe777f55ac2f6f2b668d9b840d1a18f6da0bac9febb44fc6",
+        "_next/static/chunks/RestoredContent-CbpMIjPg.js": "1fab5c1056b571c516fad23de8a92deba0106c2af7fe97c324fc7097630666ef",
+        "_next/static/chunks/ReviewHub-B88Zphi3.js": "87c3ab5b717643d225f92a22dbf6b5366a77a6d9f4dd0b302d5759af56ea231a",
+        "_next/static/chunks/RunnerOriginalContinuityReview-BakmqDOV.js": "c50dc1166c746370785f8bf0d0beba121370bc6f826c6e569b1f2d2257edb064",
+        "_next/static/chunks/RunnerThreeOptions-C0Ui2cvA.js": "a3f3365d100f70b0c835737421b56daccd98dd6b95dbeb82800dec3604e12018",
+        "_next/static/chunks/RunnerUpscaleReview-bNx19lvX.js": "eb9ceaa5b7ddceb5d6a181cd1f06e3f60f29f701cde0b64a54c888b6fa9acd86",
+        "_next/static/chunks/RunnerVersionsReview-CwDJ7G7-.js": "ba9db66d1e5c9a71683ba3704bf1b5eadd038395ff3d6d5e91a11d1a06f0e660",
+        "_next/static/chunks/SciencePage-BpvBf0Cu.js": "3eecd41aa126cbc55f8c4076797b52c7cb96426ed892172687ded1514cc97d86",
+        "_next/static/chunks/ScrollStory-DzqgzP-i.js": "f0a095f12a6a256d3f6063b5a5859311e2b9d2784a48d36100bd082ef932d60c",
+        "_next/static/chunks/ScrollTrigger-BcGQ18Xx.js": "ded47c42f2dd6e6595d6364cc7193eb9ce0c7ce5285841c9f245ffae0f716283",
+        "_next/static/chunks/SiteLanguage-8QtSPk-f.js": "9ae5ded01e577e837874bb4725aa3493a02c91e8443f3c27156e31979d0a2588",
+        "_next/static/chunks/SiteShell-BPVvf89E.js": "6c66863f9965afcf68b323a985a4c563804a77d801e01b05d6279bbe1d91c284",
+        "_next/static/chunks/SourceStory-Cjv1d0TM.js": "ea4fe614f9fa17c109f23cc70b5ee10457bae468b609049f0965b1baca336f2a",
+        "_next/static/chunks/TassoFilmOptions-Cbh9Ep-5.js": "97942949f7dc1831fec54da67758864554dc12ef06f7e22e9c4321bb47e23176",
+        "_next/static/chunks/TassoFilmProcess-CoNCPiAQ.js": "cdd961744859ed27afb435259920a1dc5ffd6e898c070f10f1d50513748d8180",
+        "_next/static/chunks/TassoScrollReview-BUV3g_rl.js": "d5e0dc4213c7529dd5376e33a43d69c8a62042af08a0ae7e42e8961231b880e1",
+        "_next/static/chunks/TassoVideoProcess-Cz4bpPea.js": "3f48628af6ae5d9bfa755a22b0d9dec84a6c75c41cb8250313cdc00b1c6ad8c3",
+        "_next/static/chunks/UploadPage-R_HTNFY2.js": "0c896f0ad6b3e2386f46891b628d093f37d08828f0963dae4ca299cf5e89b48a",
+        "_next/static/chunks/app-route-prefetch-policy-CVBISLb2.js": "500201a294fa70cfeaa5b29cd3ae2967ef7c174b2b7e9ff1028a0c1dc4b42479",
+        "_next/static/chunks/arrow-down-B8SYswlX.js": "005665ef00f5c7c547ef93030365a5c2c749bf885ee13e5546651e087005afa4",
+        "_next/static/chunks/arrow-left-DYUOjlIk.js": "437b9df41da0b07ea7f86183aa0c827643a5f30e6b268051129a37b4910c75f6",
+        "_next/static/chunks/arrow-right-DR2b_V99.js": "2831ba6c197d798dc62df168d979eab9ffe003d942e2cafc38419b53c11abe7d",
+        "_next/static/chunks/arrow-up-right-DmHgqFhF.js": "aa70afa8d67f9f9c3d1755f15cf1b9ba4662c165faddda9a802586bbbeb13f9b",
+        "_next/static/chunks/check-_d3wWlKZ.js": "5be97353e9d923035de02f8ca79fe628118eedbd69801fd2fde3a268414b25f1",
+        "_next/static/chunks/chevron-down-mPQH3gfc.js": "b7194b737f341546bb10401b855e039585c0ed29de7074a1a5c075b4062509fe",
+        "_next/static/chunks/dashboard-reading-CEW8wVxj.js": "4c1727a207c85eb13af4d67deec65b51116868113924b7640f03c16cab65b759",
+        "_next/static/chunks/error-_xLF5mw7.js": "e25a2a8adf9bfb2aa6a3988928f003e337ff302532d046f5592b13c5f27fff2c",
+        "_next/static/chunks/esm-DlmrnGOL.js": "9e880ede4539ce707ae996f6ca1b1a52754ff39302b453db3fc3e2e48de6b90b",
+        "_next/static/chunks/file-text-Di7Nyp2Q.js": "6399b88742a9802586e9aeef415dc744397870aaaca4232af13d90d36f62be27",
+        "_next/static/chunks/fixtures-B3N4c0YF.js": "7bad5fd63453e905142bfb75170df6994951e0a99b7fd8aa16a94677c4be6096",
+        "_next/static/chunks/framework-D_rUT4EX.js": "939d0fabebb3b2f01753bb866b067d8d3384fb06da19f0e6557609d3b1a9f4f7",
+        "_next/static/chunks/gsap-CMQLSQDx.js": "bd7e0bba4475f7d7a8dbcce911e47f0714415ac8a8c23b8373b76b2c4c909651",
+        "_next/static/chunks/index-Bd_xBdag.js": "86cbb5b75dd252a70cf10d1fe025af0271004dc7629ab35cb7e201fb2979e756",
+        "_next/static/chunks/kit-insight-copy-C8tXxxzh.js": "4767dd58a59bbd2c80e6c06172f43e4a00c901e1ad47e984b05513f49c40238a",
+        "_next/static/chunks/landing-content-14a3swrN.js": "2920ec19560fa359b13d3e68b27bc87fb15e4757c784ba7eaf9154431d387384",
+        "_next/static/chunks/layout-segment-context-CqHad7Ib.js": "3043c36ddabebceadc8917d208ebc65ae6b585f3e9b4132a79a1c607b1ab9e30",
+        "_next/static/chunks/navigation-errors-By4dF-Cc.js": "fecef2069274e63489e8a6288f00a98cd02d6a5778c17d7e4569d2c1c322a9dd",
+        "_next/static/chunks/panel-choice-playback-Cs09EsKP.js": "1ba3316bc73bb9797bbd0a39aad63b5eed10f9824279341b67a05ba716bbe0b5",
+        "_next/static/chunks/policy-1cckTmQd.js": "eb82c18a91f492001476eb3da72a70a54fccb7219fcc71f47b1ff2287127ad3d",
+        "_next/static/chunks/report-understanding-D1rutQ1k.js": "1e3cd645dc78a06c5f01a9b8cae0ad66d9aa4130472965d727d64aa6c3e84d3b",
+        "_next/static/chunks/rolldown-runtime-C60lm6uB.js": "5db5ba82eef00d1dee7e86e663098c9427d01183a88d357437daff295aec3e75",
+        "_next/static/chunks/rotate-ccw-Bxn2d234.js": "ecc637dd9d3b3b05b2b4850772fa4ffa3d617c532cb29d853933fa696888f531",
+        "_next/static/chunks/runner-scene-review-CnBrCrD9.js": "97523940f2572f058b30c18826a1071f536cd9529e4b511f6667f68adefdfee2",
+        "_next/static/chunks/starter-subscription-C4R7OgCA.js": "cf82ca52f8d45c99c753da812508390bfbc437db8009aabbd756f489ab9a698c",
+        "_next/static/chunks/streamed-icons-WnkwvRrX.js": "7eb2a6b44b9c0faa7300c8dd36b0fae7a35d9f65e139dd9046b3df193aa83bc8",
+        "_next/static/chunks/upload-allowance-DNQtnK4a.js": "2e878747aa6fb494b8a37a449b11c3fea3364e053d623019ad17f30707f33e05",
+        "_next/static/chunks/use-runner-video-source-BQtiYt0Z.js": "070a5e70deb8bce47932d91ceba9b13284d835f6a9d591c9d5e7666c869db023",
+        "_next/static/chunks/x-CvErMJrV.js": "e7732eefdb4d15425a8ea4ea5256ddd5ede316e699e8457682b718f64fec1a1e",
+        "_next/static/css/AboutPage.Be8-cOQV.css": "e1971d526c7cfcd253edf19aac8a06bc4bff593e67a6a496909ac93c713632fb",
+        "_next/static/css/AdminPage.5lzKqAIC.css": "6ac2976b361fd3a85272e13de7a4ae244388b427a511c352fbf5bd36bd8e0f1f",
+        "_next/static/css/ArchivePage.CWkr5rv8.css": "86c57766a9b2ec5a28c257b11e848ae213411ed6245465344942de552343e4e4",
+        "_next/static/css/BetaPage.K_3bIwkj.css": "225e684c3866f6fbddc26180d08daa64772268b218c334d57091e2a68d5cd7cf",
+        "_next/static/css/ContactPage.Df4KjPcp.css": "39ac5603e6f908501317830ef054efa2f1447227e2eff6d25ec189d0c3b9a99f",
+        "_next/static/css/DashboardPage.BXM3EAxk.css": "20eb77c3f817bafcedaab2bda9f559fcfd40ce40f68abb11c9c4f4e724bec3fd",
+        "_next/static/css/DeletionPage.BFmvd4n7.css": "85ac2bdaed69c54665cde8002a255022d188a45483bc4956d2d04e7a7593c074",
+        "_next/static/css/EditorialReveal.BXzJO1JE.css": "3e77cda21f7c1bb6c6bf381dde0dc1d76c569bf7459b2172c7450feec9148321",
+        "_next/static/css/JournalPage.CbE9saou.css": "35f06689d16386c4d4f1123a50d6c5671dac183a261d7f61b37a0a83c0b395f3",
+        "_next/static/css/LabsPage.BGP4a0zF.css": "f749805a175015805906a75f0e0ee46b2c9ca49d083624de9ffcdb4e59b0e405",
+        "_next/static/css/MethodPage.BMaUmCux.css": "0d89e62c4c07b23de45a6aa90dd9ddf752b2bc0515842b53e595f705c9d23426",
+        "_next/static/css/PricingPage.D684tf9j.css": "a9d51207c2d45fd3e23059a2a3fe087917e94e1e37af053ec9a59e2157fde3e4",
+        "_next/static/css/RestoredContent.BOzw_eQe.css": "238f5bdcd6154c85c5bf87935fad96443053919e3808cb33d8fb99d83dbcb004",
+        "_next/static/css/RunnerThreeOptions.Bm3wTUkG.css": "912bc798e631e6953b4eadfaa75c83fcbae635562ced1371edbbc63c0b5217bb",
+        "_next/static/css/RunnerUpscaleReview.CxoVunAS.css": "2b31945cad262cffbe47d1e770048bcf562dc624ccb514f577b3a800152a045f",
+        "_next/static/css/RunnerVersionsReview.DKBflmJ6.css": "25af327cd3e59fe725e955bfbc64330f8e0cfe15496c12fc1edc1b039e938102",
+        "_next/static/css/SciencePage.wy0NCIyX.css": "36e1e51895231d48b613b31e29c0a194ea0d207b2271f29fceeb9a580123b09b",
+        "_next/static/css/ScrollStory.Jp2nl2Ae.css": "f078e5ce4c568404507184cb08610418178028fb049921525b03eaafd403630c",
+        "_next/static/css/SourceStory.aYBhwOWN.css": "6c00771cfbc5db6be1e58105a7f9944c4043d372a9c08f426bfa726e00b1bb51",
+        "_next/static/css/TassoFilmOptions._dBTAgc4.css": "0f53a8aa8a399b120709d2edf355fb874e4d54c8eb277d766288684a54eed7ac",
+        "_next/static/css/TassoFilmProcess.BKC_v_n0.css": "21e191582f832f60922b5c6e398552cb148f3ec8a48c5fe01a3799743df8a65e",
+        "_next/static/css/TassoScrollReview.DBthtNTB.css": "d2bb60084914e35e49ca0cf78590e2d09ef45fff91eb067a865833d486555136",
+        "_next/static/css/TassoVideoProcess.x5jaZuYt.css": "950873a2f123291446df01edfe71a314350ed9906c23591e6de05bf6fadfdb4a",
+        "_next/static/css/index.DZyaUZYb.css": "222ec3d6e7ef93e77048cd765017a5e5a5246f4f3429cffcf3e6288be16e0174",
+        "_next/static/css/panel-choice-playback.BUHKfrGM.css": "6cf39bb4ffccab6467c7d4a0fb30690ba4e0085ca4d0075cf7c3e124bfee37f4"
+      }
+    },
+    "receiptHashes": {
+      "round2-flow/RESULTS.json": "cd130fdf6048fb8b649505456774ec11e4de6be1db1908e4363c89897415014b",
+      "round3-focus/RESULTS.json": "570c130d3c9f756747a29f7534d462daf1379c123b8d9fb0610b5f49012ada84",
+      "round3-peripheral/RESULTS.json": "ec0fe50c28c2f2c67a02a8f29669579ec95d455b9411468bc47be6fb4db6a070",
+      "ROUND2-STILL-VISUAL-REVIEW.json": "641e21924e4d09a10d6dc7ef5681934de6e7c53e1c41dcfe5b09ae4b5691d795",
+      "round3-focus/INDEPENDENT-FOCUS-VISUAL-REVIEW.json": "599086cd90e79e264d54b8cb9a105fc48b581e8ef27e71ae95f0d89e14841a51",
+      "round4-entry/RESULTS.json": "a78776e8d39a704e866474836a23b89c69fefe595fcca900ce1ebebbee62ced2",
+      "round4-entry-gate195/RESULTS.json": "7991db9833b07d4f2e3d7fce87fafa3d1ef21f02112382b18b79be2863f1c179",
+      "round5-foreground/RESULTS.json": "e83faeb2018301302360d2b7593cb66a016d34d311610cdb2b09b882a1b3e5ce",
+      "ROUND4-HERO-GATE-SOURCE-REVIEW.json": "16a51c66b8ec09abc1778817fa3a933f57f22e7504d2ac6db8d5a0e8f0b887cb",
+      "ROUND4-ENTRY-VISUAL-REVIEW.json": "b9ea0de49b3a531ea1fdd6d01e4447133fdc498f3374144b7fbc5fcc7c55991e",
+      "ROUND5-FOREGROUND-VISUAL-REVIEW.json": "87021791a421baca9a0ba29aae15010238a48130ef3f919912c73440c60ede79"
+    },
+    "round4Stable": true,
+    "round4Extra195Stable": true,
+    "round5Stable": true,
+    "round4AndExtraSourceIdentical": true
+  },
+  "actualCounts": {
+    "round2SixLocaleLayoutFlows": {
+      "functionalPass": 56,
+      "functionalTotal": 60,
+      "incompleteDueToPrematureHarnessStop": 4,
+      "explanation": "Four actual-next-section assertions stopped after first native movement with section7\u201315px below viewport. They are retained as incomplete assertions, not rewritten. Native release and other controls were actually observed. Corrected3-profile peripheral andR3 desktopEN flow now reach actual next section."
+    },
+    "round2SkipErrorReduced": {
+      "pass": 9,
+      "total": 9,
+      "explanation": "Exact B02 source hash/copy/citations/input release pass. Old must-unmount assertion corrected from recorded hidden+paused actual state; original receipts preserved."
+    },
+    "round3PhoneDesktopFlows": {
+      "functionalPass": 20,
+      "functionalTotal": 20,
+      "sourceClockPass": 20,
+      "sourceClockTotal": 20,
+      "projectionPass": 4,
+      "projectionTotal": 4
+    },
+    "round3VisibleCalmSwitch": {
+      "pass": 3,
+      "total": 3
+    },
+    "round3Peripheral": {
+      "pass": 39,
+      "total": 39,
+      "profiles": [
+        "393x724-en",
+        "393x724-es",
+        "1440x900-en"
+      ],
+      "deadlineReached": false
+    },
+    "note": "Counts describe discrete scoped assertions. Reused and current checks are deliberately not added into one whole-site score.",
+    "round5FinalLateEntryPhoneDesktop": {
+      "functional": {
+        "pass": 22,
+        "total": 22
+      },
+      "source-clock": {
+        "pass": 20,
+        "total": 20
+      },
+      "projection": {
+        "pass": 4,
+        "total": 4
+      },
+      "entry": {
+        "pass": 4,
+        "total": 4
+      },
+      "note": "50/50 current R5 scoped critical assertions across two late-entry primary flows. Separate inherited and historical checks are not added into a single whole-site score."
+    }
+  },
+  "focus": [
+    {
+      "profile": "393x844-en",
+      "firstSample": {
+        "frame": 4,
+        "sigma": 1.25,
+        "sourceTime": 0.0582
+      },
+      "zeroSigma": {
+        "frame": 7,
+        "timeMS": 3390.5,
+        "sourceTime": 0.1098
+      },
+      "firstBoundOpticalModelGrowth": {
+        "frame": 11,
+        "timeMS": 3507.2
+      },
+      "computedClearToGrowthWallMS": 116.69999999999982,
+      "actualPresentedClearNativeFrames": [
+        7,
+        9,
+        10
+      ],
+      "currentSourceOneIdentity": true,
+      "functionalPass": true,
+      "projectionPass": true,
+      "strictPresentationFailures": [
+        "Actual sampled blur resolves through focus frames0\u20133",
+        "Strict100ms actual clear exposure before first zoom"
+      ],
+      "captureCadenceFailures": [
+        {
+          "samples": 267,
+          "maxMS": 66.59999999999991,
+          "p95MS": 33.30000000000018,
+          "gapsOver37_5": 1
+        },
+        {
+          "min": 0.7499999999999999,
+          "max": 1.0833350000000008,
+          "exceptions": 2
+        }
+      ]
+    },
+    {
+      "profile": "1440x900-en",
+      "firstSample": {
+        "frame": 0,
+        "sigma": 4.0055,
+        "sourceTime": 0.0405
+      },
+      "zeroSigma": {
+        "frame": 5,
+        "timeMS": 3619.9,
+        "sourceTime": 0.0764
+      },
+      "firstBoundOpticalModelGrowth": {
+        "frame": 12,
+        "timeMS": 3736.6
+      },
+      "computedClearToGrowthWallMS": 116.69999999999982,
+      "actualPresentedClearNativeFrames": [
+        5,
+        6,
+        8,
+        9
+      ],
+      "currentSourceOneIdentity": true,
+      "functionalPass": true,
+      "projectionPass": true,
+      "strictPresentationFailures": [],
+      "captureCadenceFailures": [
+        {
+          "samples": 184,
+          "maxMS": 100,
+          "p95MS": 50,
+          "gapsOver37_5": 21
+        },
+        {
+          "min": 0.49999999999999933,
+          "max": 1.4166650000000012,
+          "exceptions": 15
+        }
+      ]
+    }
+  ],
+  "source": {
+    "combinedSHA256": "a7804cc30a1f537a1899877c680af8144b385015fb8db5c9e8b852e88729e05e",
+    "transport": [
+      1920,
+      1592
+    ],
+    "logicalPhoto": [
+      0,
+      512,
+      1920,
+      1080
+    ],
+    "approvedA": "ee38ce4d69f4f37be2910a5c938fc6b2d1fa52d12c6787cf167e838ae33fe15a",
+    "approvedB02": "f006bf1d6a44edfb4c39a9278a2ce9e0cf216838b5fc4e650bc57f33c62f7584",
+    "forwardRate": 1,
+    "clearActor": "Only approved A, no sharp rejected H. Existing H opening remains blurred.",
+    "QEquivalence": "Combined299/300 share exact RGB authority79e971ea331047b4b53ec050253174b303957ab16352f645d2b1c42161a0c41b. OneR2 desktopEN hold presented300; literal299 miss retained separately.",
+    "caveat": "A299 and nativeB0 are not identical original photographs; approved84-frame lighting dissolve is preserved. Do not claim entire7.4667s is one unedited photographic take."
+  },
+  "visual": {
+    "round2ActualStills": 12,
+    "round3FocusActualFrames": 50,
+    "independentLenses": 2,
+    "acceptance": [
+      "Complete approved Q/E face/halo and visible copy remain accepted in earlier six-profile scope.",
+      "All three genuine gates show coherent broad gait phase/head position/uniform scale; no gross stride reversal or second clear actor.",
+      "Actual clear approved A running appears before camera enlargement.",
+      "No internal image edge; intentional later leg exit is at viewport boundary.",
+      "R5 actual phone/desktop Q removes wordmark/header/hero headline/CTA/chapter navigation/pause note; top restores them and advancing blurred H."
+    ],
+    "minorRemainingConcern": "Both393\u00d7724 E stills have first-stat separator near lowest chin area; no clipped face/text.",
+    "captureCaveat": "Style captions can lead composited pixels; actual JPEGs were inspected. Phone sharp by0016,desktop by0020. No strict100ms visible-clear claim from the contact sheets.",
+    "focusOrderAcceptance": "ONEclearactor afterfocus andclearbeforegrowth pass; this never establishedmatchedH\u2192A gaitcontinuity.",
+    "round4MatchedEntryActualFrames": 136,
+    "round4MatchedEntryContactPages": 14,
+    "allThreeGatesViewed": [
+      97,
+      195,
+      292
+    ],
+    "round5ActualQAndTopStills": 4,
+    "gaitCaveat": "H and A are distinct source photographs. Fine shoe outline, source texture and baked H trail change at focus; do not claim pixel-identical gait or one unedited photographic take.",
+    "round5IndependentVisibilityReceipt": "ROUND5-FOREGROUND-VISUAL-REVIEW.json"
+  },
+  "peripheral": [
+    {
+      "profile": "393x724-en",
+      "pass": true,
+      "checks": 13,
+      "exitY": 191,
+      "nextChapterY": 716.78125,
+      "gestures": 1,
+      "replayPresentationCompleteness": [
+        {
+          "scenario": "Replay after reverse visibly owns early A frames0\u201315 on the same decoder",
+          "literalFrame0Or1Observed": false,
+          "firstVisibleNativeFrame": 2,
+          "scope": "Presentation completeness only. Missing literal0/1 callbacks is recorded as a Cloud software limit and does not block functional peripheral checks."
+        },
+        {
+          "scenario": "Replay after approach top visibly owns early A frames0\u201315",
+          "literalFrame0Or1Observed": false,
+          "firstVisibleNativeFrame": 2,
+          "scope": "Presentation completeness only. Missing literal0/1 callbacks is recorded as a Cloud software limit and does not block functional peripheral checks."
+        },
+        {
+          "scenario": "Replay after evidence top visibly owns early A frames0\u201315",
+          "literalFrame0Or1Observed": true,
+          "firstVisibleNativeFrame": 1,
+          "scope": "Presentation completeness only. Missing literal0/1 callbacks is recorded as a Cloud software limit and does not block functional peripheral checks."
+        }
+      ]
+    },
+    {
+      "profile": "393x724-es",
+      "pass": true,
+      "checks": 13,
+      "exitY": 393,
+      "nextChapterY": 514.78125,
+      "gestures": 2,
+      "replayPresentationCompleteness": [
+        {
+          "scenario": "Replay after reverse visibly owns early A frames0\u201315 on the same decoder",
+          "literalFrame0Or1Observed": false,
+          "firstVisibleNativeFrame": 2,
+          "scope": "Presentation completeness only. Missing literal0/1 callbacks is recorded as a Cloud software limit and does not block functional peripheral checks."
+        },
+        {
+          "scenario": "Replay after approach top visibly owns early A frames0\u201315",
+          "literalFrame0Or1Observed": false,
+          "firstVisibleNativeFrame": 3,
+          "scope": "Presentation completeness only. Missing literal0/1 callbacks is recorded as a Cloud software limit and does not block functional peripheral checks."
+        },
+        {
+          "scenario": "Replay after evidence top visibly owns early A frames0\u201315",
+          "literalFrame0Or1Observed": false,
+          "firstVisibleNativeFrame": 2,
+          "scope": "Presentation completeness only. Missing literal0/1 callbacks is recorded as a Cloud software limit and does not block functional peripheral checks."
+        }
+      ]
+    },
+    {
+      "profile": "1440x900-en",
+      "pass": true,
+      "checks": 13,
+      "exitY": 362,
+      "nextChapterY": 734.65625,
+      "gestures": 2,
+      "replayPresentationCompleteness": [
+        {
+          "scenario": "Replay after reverse visibly owns early A frames0\u201315 on the same decoder",
+          "literalFrame0Or1Observed": false,
+          "firstVisibleNativeFrame": 5,
+          "scope": "Presentation completeness only. Missing literal0/1 callbacks is recorded as a Cloud software limit and does not block functional peripheral checks."
+        },
+        {
+          "scenario": "Replay after approach top visibly owns early A frames0\u201315",
+          "literalFrame0Or1Observed": false,
+          "firstVisibleNativeFrame": 5,
+          "scope": "Presentation completeness only. Missing literal0/1 callbacks is recorded as a Cloud software limit and does not block functional peripheral checks."
+        },
+        {
+          "scenario": "Replay after evidence top visibly owns early A frames0\u201315",
+          "literalFrame0Or1Observed": false,
+          "firstVisibleNativeFrame": 7,
+          "scope": "Presentation completeness only. Missing literal0/1 callbacks is recorded as a Cloud software limit and does not block functional peripheral checks."
+        }
+      ]
+    }
+  ],
+  "historicalCorrections": [
+    "First fixture launch blocked public-only media; invalid app evidence, retained.",
+    "Initial pilot actual top-after-exit failed and H stopped; R2/R3 now pass reset and actual H advancement.",
+    "Original Skip/error must-unmount test was wrong; hidden paused failed component may remain mounted. Recorded actual fallback source/copy passed.",
+    "Original calm probe clicked hidden input at(-.5,-.5); invalid evidence. R3 visible label touch passes approved static fallback.",
+    "Original next loop stopped prematurely after movement; corrected peripheral continues until actual chapter intersects.",
+    "Q300 RGB-equivalent approved photograph is accepted; literal299 remains separate.",
+    "R3 focus-order acceptance did not prove H\u2192A gait continuity. Its previously sealed acceptance was reopened when actual arbitrary-stride cut was identified; original summary retained.",
+    "R4 all-gate captures disclosed delayed-entry hero-chrome persistence despite primary functional gates passing. New explicit chrome assertion and R5 pixel check close that observed failure."
+  ],
+  "limits": [
+    "Strict100ms native clear exposure and every early60fps frame are not passed in all software-Chromium profiles.",
+    "Zero-drop cadence is not universally passed; R3 composited capture adds instrumentation overhead and does not replace unconfounded R2 performance results.",
+    "DesktopES actual next-section intersection was not rerun after fixing premature harness stop; recorded native release/control/layout match desktopEN. Do not label it a new direct browser pass.",
+    "Physical Safari and all real-device/browser-chrome conditions remain untested.",
+    "Whole-site publication/live identity and protected lower-content audit are parent-owned; no deployment by this reviewer.",
+    "Six-profile language/layout matrix is R2; R3 targets focus/peripheral paths, R4 targets all native entry gates, R5 targets foreground visibility/restoration plus primary flows. Identity-bound unaffected source/control proof is reused, not silently called a fresh six-profile R5 run.",
+    "Final matched-entry verdict is broad photographic continuity in captured samples, not pixel-identical H/A anatomy/texture.",
+    "Minor393\u00d7724 first-stat separator/lowest-chin overlap remains from earlier static review; no text clipping."
+  ],
+  "checklistScope": "QA-HARNESS.md maps all32 requirements to observed versus source/visual/live pending evidence. This summary is not32/32 universal acceptance.",
+  "supersedingFinding": {
+    "closed": [
+      "R3 arbitrary blurred-H stride admission replaced by genuine native97/195/292 gates with periodic uniform registration from first paint.",
+      "R4 all-gate matched-entry actual136-JPEG review accepts broad gait phase, head/torso scale and source support, with fine shoe/texture differences retained.",
+      "R4 delayed-entry hero chrome persistence fixed in R5; actual phone/desktop Q and top images verify removal/restoration."
+    ],
+    "priorOpenSummary": "FINAL-QA-SUMMARY-R3-OPEN-6ed425c67f241b0f.json",
+    "priorOpenSHA256": "6ed425c67f241b0fd2c0c9bdd66be2227fe17a69b1a562ae42a395073e744328",
+    "sourceChangesR4ToR5": [
+      "components/story/SelectedRunnerArc.tsx"
+    ],
+    "roundCap": "Five focused rounds recorded truthfully. Current continue-until-success direction supersedes historical three-round limit."
+  },
+  "correctionRound": 5,
+  "currentCriticalChecks": {
+    "functional": {
+      "pass": 22,
+      "total": 22
+    },
+    "source-clock": {
+      "pass": 20,
+      "total": 20
+    },
+    "projection": {
+      "pass": 4,
+      "total": 4
+    },
+    "entry": {
+      "pass": 4,
+      "total": 4
+    },
+    "note": "50/50 current R5 scoped critical assertions across two late-entry primary flows. Separate inherited and historical checks are not added into a single whole-site score."
+  },
+  "round4MatchedEntry": [
+    {
+      "profile": "1440x900-en-atH130",
+      "actualNativeGate": 292,
+      "result": "round4-entry/1440x900-en-atH130-RESULT.json",
+      "labelSamples": 86,
+      "labelScreenScaleErrorMax": 7.611771679627566e-08,
+      "labelNameFontSizes": [
+        "11px"
+      ],
+      "sourceGeometryControlPass": true,
+      "scope": "Original R4 functional analyzer lacked hero-chrome assertion. Old R4 chrome failure is explicitly preserved; matched-gait source/visual evidence reused by exact unchanged media/camera/helper identity."
+    },
+    {
+      "profile": "393x844-en-atH130",
+      "actualNativeGate": 292,
+      "result": "round4-entry/393x844-en-atH130-RESULT.json",
+      "labelSamples": 147,
+      "labelScreenScaleErrorMax": 9.318840765715208e-08,
+      "labelNameFontSizes": [
+        "10px"
+      ],
+      "sourceGeometryControlPass": true,
+      "scope": "Original R4 functional analyzer lacked hero-chrome assertion. Old R4 chrome failure is explicitly preserved; matched-gait source/visual evidence reused by exact unchanged media/camera/helper identity."
+    },
+    {
+      "profile": "393x844-en-atH230",
+      "actualNativeGate": 292,
+      "result": "round4-entry/393x844-en-atH230-RESULT.json",
+      "labelSamples": 197,
+      "labelScreenScaleErrorMax": 1.0231813130090472e-07,
+      "labelNameFontSizes": [
+        "10px"
+      ],
+      "sourceGeometryControlPass": true,
+      "scope": "Original R4 functional analyzer lacked hero-chrome assertion. Old R4 chrome failure is explicitly preserved; matched-gait source/visual evidence reused by exact unchanged media/camera/helper identity."
+    },
+    {
+      "profile": "393x844-en-atH30",
+      "actualNativeGate": 97,
+      "result": "round4-entry/393x844-en-atH30-RESULT.json",
+      "labelSamples": 240,
+      "labelScreenScaleErrorMax": 1.2989234288163232e-07,
+      "labelNameFontSizes": [
+        "10px"
+      ],
+      "sourceGeometryControlPass": true,
+      "scope": "Original R4 functional analyzer lacked hero-chrome assertion. Old R4 chrome failure is explicitly preserved; matched-gait source/visual evidence reused by exact unchanged media/camera/helper identity."
+    },
+    {
+      "profile": "393x844-en-atH60",
+      "actualNativeGate": 195,
+      "result": "round4-entry-gate195/393x844-en-atH60-RESULT.json",
+      "labelSamples": 254,
+      "labelScreenScaleErrorMax": 8.180906574395408e-08,
+      "labelNameFontSizes": [
+        "10px"
+      ],
+      "sourceGeometryControlPass": true,
+      "scope": "Original R4 functional analyzer lacked hero-chrome assertion. Old R4 chrome failure is explicitly preserved; matched-gait source/visual evidence reused by exact unchanged media/camera/helper identity."
+    }
+  ],
+  "actualGatesCaptured": [
+    97,
+    195,
+    292
+  ],
+  "round5FinalProfiles": [
+    {
+      "profile": "393x844-en-atH30",
+      "gate": "97",
+      "functionalPass": true,
+      "sourceClockPass": true,
+      "projectionPass": true,
+      "entryPass": true,
+      "computedZeroBeforeGrowthMS": 99.89999999999964,
+      "zeroNativeFrame": 5,
+      "firstModelGrowthNativeFrame": 11,
+      "top": {
+        "phase": "hero",
+        "y": 0,
+        "heroAdvance": {
+          "visible": true,
+          "delta": 0.18900000000000006
+        }
+      },
+      "strictOnlyFailures": [
+        {
+          "name": "Actual sampled blur resolves through focus frames0\u20133",
+          "scope": "presentation-completeness",
+          "data": {
+            "observed": [
+              {
+                "frame": 0,
+                "blur": 8
+              },
+              {
+                "frame": 2,
+                "blur": 6.755
+              },
+              {
+                "frame": 4,
+                "blur": 1.25
+              },
+              {
+                "frame": 5,
+                "blur": 0
+              },
+              {
+                "frame": 6,
+                "blur": 0
+              },
+              {
+                "frame": 7,
+                "blur": 0
+              },
+              {
+                "frame": 8,
+                "blur": 0
+              },
+              {
+                "frame": 9,
+                "blur": 0
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "profile": "1440x900-en-atH130",
+      "gate": "292",
+      "functionalPass": true,
+      "sourceClockPass": true,
+      "projectionPass": true,
+      "entryPass": true,
+      "computedZeroBeforeGrowthMS": 100.0,
+      "zeroNativeFrame": 6,
+      "firstModelGrowthNativeFrame": 11,
+      "top": {
+        "phase": "hero",
+        "y": 0,
+        "heroAdvance": {
+          "visible": true,
+          "delta": 0.18240000000000034
+        }
+      },
+      "strictOnlyFailures": [
+        {
+          "name": "Strict100ms actual clear exposure before first zoom",
+          "scope": "presentation-completeness",
+          "data": {
+            "clearWallMS": 100,
+            "zero": 6,
+            "growth": 11,
+            "framesObserved": [
+              0,
+              6,
+              9
+            ]
+          }
+        },
+        {
+          "name": "Literal native frame299 presented at Q hold",
+          "scope": "presentation-completeness",
+          "data": {
+            "declared": 300,
+            "presented": 300
+          }
+        },
+        {
+          "name": "Strict native callback cadence \u226437.5ms",
+          "scope": "cadence",
+          "data": {
+            "samples": 265,
+            "maxMS": 200,
+            "p95MS": 16.80000000000109,
+            "gapsOver37_5": 3
+          }
+        },
+        {
+          "name": "200ms native source/wall cadence within15%",
+          "scope": "cadence",
+          "data": {
+            "min": 0.8329185407296337,
+            "max": 1.1666699999999997,
+            "exceptions": 21
+          }
+        }
+      ]
+    }
+  ],
+  "status": "FINAL_R5_SCOPED_ACCEPTANCE"
+}

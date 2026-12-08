@@ -1,0 +1,5424 @@
+{
+  "output": "/workspace/eva-runner-final/QA/runner-option-a-integration-20261208/option-a-continuous-448.mp4",
+  "sha256": "a7804cc30a1f537a1899877c680af8144b385015fb8db5c9e8b852e88729e05e",
+  "bytes": 4820154,
+  "dimensions": [
+    1920,
+    1592
+  ],
+  "logicalPicture": [
+    0,
+    512,
+    1920,
+    1080
+  ],
+  "frames": 448,
+  "fps": 60,
+  "durationSeconds": 7.466666666666667,
+  "sourceA": {
+    "path": "/workspace/eva-runner-final/hd-runner-completion/public/art/runner-scroll/owner-524b-restored-20261208/approach-complete-60-desktop.mp4",
+    "sha256": "ee38ce4d69f4f37be2910a5c938fc6b2d1fa52d12c6787cf167e838ae33fe15a",
+    "frames": "0..299",
+    "crop": [
+      0,
+      130,
+      1920,
+      1080
+    ]
+  },
+  "sourceB02": {
+    "path": "/workspace/eva-runner-final/hd-runner-completion/public/art/runner-scroll/light-60-desktop.mp4",
+    "sha256": "f006bf1d6a44edfb4c39a9278a2ce9e0cf216838b5fc4e650bc57f33c62f7584",
+    "frames": "0..147",
+    "outputFrames": "300..447"
+  },
+  "treatment": "A0..299 native RGB unchanged. Existing approved OptionA lighting effect: A299*(1-ease(f/84))+Bf*ease(f/84), then exactB84..147.512 genuine firstrow background pixels above logicalpicture AFTERmix. No focus,camera,H,text,extra holds,retiming,interpolation ornewpeople.",
+  "cameraContract": "For logicalpose(s,x,y), video CSSmatrix(s,0,0,s,x,y-512*s). Bottom=y+1080*s; top=y-512*s.",
+  "timeline": {
+    "A299StartSeconds": 4.983333333333333,
+    "B0StartSeconds": 5,
+    "B84StartSeconds": 6.4,
+    "B147StartSeconds": 7.45
+  },
+  "sourceRGBAuthorityFrames": [
+    {
+      "outputFrame": 0,
+      "stage": "approved-A",
+      "sourceFrame": 0,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "56efa54c6e83d8ba0dbddf48000aad4fe20bc836e517744549ec2e3acb44573d",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 1,
+      "stage": "approved-A",
+      "sourceFrame": 1,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "f8637c5e75aae6389bcaf2120834354679a2901953f6ca70993fd78ad115aca7",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 2,
+      "stage": "approved-A",
+      "sourceFrame": 2,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "174cdcf33778414435afd6391537886b03bafa953c2282245e286c2c9f2ee090",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 3,
+      "stage": "approved-A",
+      "sourceFrame": 3,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "b30e87bbba30cbbaf9f447ad8efa496f07e2ecf4d4ed383327afe06fde9dedec",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 4,
+      "stage": "approved-A",
+      "sourceFrame": 4,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "f1af57163631f517363c52dc26c944475e33deec88cdac1db5c28475c179dc66",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 5,
+      "stage": "approved-A",
+      "sourceFrame": 5,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "a29d661e55bd0c043d0001e0de0f2e2f3c28d343f16745c25a082b66bea49777",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 6,
+      "stage": "approved-A",
+      "sourceFrame": 6,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "efcba8d27e184aec847887a32613979e7a3264e49f703a66b13b210e3c6f9cc0",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 7,
+      "stage": "approved-A",
+      "sourceFrame": 7,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "32760bb6f8b5200c163cea68f4c2a2ba1ca09a5e26a6935ed3e0cffce67392a1",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 8,
+      "stage": "approved-A",
+      "sourceFrame": 8,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "a834ca2d072cd4d476c1acd2cde870476c9fd959066ce9acc4fc63df696346d8",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 9,
+      "stage": "approved-A",
+      "sourceFrame": 9,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "0eaae172be88bc38f0e56c5f0631581a848ea05022b6e86ad8521c880c6d9efd",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 10,
+      "stage": "approved-A",
+      "sourceFrame": 10,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "a0992c072784417becc36c1d24e21ee25fd3700d389c21085fcd80d445d54561",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 11,
+      "stage": "approved-A",
+      "sourceFrame": 11,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "9e0afc1204e6dd4eae503e0b022acb4bb6fc7bb416b22498acb9190a2dc3f824",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 12,
+      "stage": "approved-A",
+      "sourceFrame": 12,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "a277ae0b50730a50683c76c06d48be0fdb4e3801ea6cbf917e46d187b4e89d1d",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 13,
+      "stage": "approved-A",
+      "sourceFrame": 13,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "eb797a0ae10d73a913e3e25d126a464231b086284c7fdbd8043b1cf1032f3a25",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 14,
+      "stage": "approved-A",
+      "sourceFrame": 14,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "a30171a5a7941cceb96ed77010c3f501eb3ee27873fa228d33a15bfdef6b8bb1",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 15,
+      "stage": "approved-A",
+      "sourceFrame": 15,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "993bfd9d7f02f7d5a3060b2bbd0b526fc8b2430af6fff6b45d33a41365c37e2b",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 16,
+      "stage": "approved-A",
+      "sourceFrame": 16,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "ab302c4edd9d391b7a8cbda775062788459ef4578b8f6f63847d2ae2d48511a3",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 17,
+      "stage": "approved-A",
+      "sourceFrame": 17,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "8bb557defdfc85409c34bf2d3cc0389c025da004bd19c2d8c7b7be88f48b981f",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 18,
+      "stage": "approved-A",
+      "sourceFrame": 18,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "17e8ff3e580eb8d5e850923a5b1585e3fd84da6c174baae87a8ffb56d3cf1b76",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 19,
+      "stage": "approved-A",
+      "sourceFrame": 19,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "ddc5558fdbd81529d0b05f833f810c08e0ec46378a3a07b0c5d1663abc20d89e",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 20,
+      "stage": "approved-A",
+      "sourceFrame": 20,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "2526ee77ce359957ebe09227ffb3c7ecd7ec905079ba73f8ec27559a3a4cb00d",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 21,
+      "stage": "approved-A",
+      "sourceFrame": 21,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "a43426feb71aa9eb932b29b5881e03daabf1f280a0e96ba3c4085ea6fc879398",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 22,
+      "stage": "approved-A",
+      "sourceFrame": 22,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "df2cb1f64147e5f34c5535e256a776d41e5f9c4cb402fc3b43c738be9444ad53",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 23,
+      "stage": "approved-A",
+      "sourceFrame": 23,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "0782bf32f5189b54c95f2164aeee4d1b9e1ce7abe50a06bae05e756202208dfc",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 24,
+      "stage": "approved-A",
+      "sourceFrame": 24,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "aba6ab9906d2d8f9493f8b5a844876046d43f66e6148078527329227e5fda929",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 25,
+      "stage": "approved-A",
+      "sourceFrame": 25,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "390b1591d9bd4dbfb920dcfab6384a006f94c3477b56d875474d44d99ee4597c",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 26,
+      "stage": "approved-A",
+      "sourceFrame": 26,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "7f24a49e453a737c7642166df7b4a268b934a4e99ef15f0c77d0a94996c72380",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 27,
+      "stage": "approved-A",
+      "sourceFrame": 27,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "04efd92d12b311dee38b59eb384c29f920f5c2d0a7d920f33087d3b5af0734c4",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 28,
+      "stage": "approved-A",
+      "sourceFrame": 28,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "317a7fc1da1b56594b4302e3eb5647c9df4bd7619e64cd9bbdc29717ab9b48c6",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 29,
+      "stage": "approved-A",
+      "sourceFrame": 29,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "57b7fe4d4ed0ba149a65bb30d1a8db50e345fd2b297188490724330c04e876be",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 30,
+      "stage": "approved-A",
+      "sourceFrame": 30,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "77d5d68454bd5722207b567cb1a709bbf7b46edc4355499f30acb2caf6291332",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 31,
+      "stage": "approved-A",
+      "sourceFrame": 31,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "fc091b8212d7472142370bf1d6eea41c64983e402ed7973c09f2bb7164c31094",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 32,
+      "stage": "approved-A",
+      "sourceFrame": 32,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "d9acf82be1d5dc7b0d23c7cb82f662240acbb43a5154e3db9f43551f15112c35",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 33,
+      "stage": "approved-A",
+      "sourceFrame": 33,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "bfc42b87be8f673a4feed2d0910d082963da34e9128fcb7076e7bf591addd38e",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 34,
+      "stage": "approved-A",
+      "sourceFrame": 34,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "aadfa75a9719a6d83179b7ee0b60c0df07267748d0a4f019363135e76afaa8cc",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 35,
+      "stage": "approved-A",
+      "sourceFrame": 35,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "b7862cda77c1f06c1e03f2bf0a7bdafa52fba0c044e66622cbbd86c78a355a5c",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 36,
+      "stage": "approved-A",
+      "sourceFrame": 36,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "30c2690af90ec9480cc33b80b3c2b0a8bda924c0382fb20a7cb3c007cb7f5789",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 37,
+      "stage": "approved-A",
+      "sourceFrame": 37,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "e80a1bad11b01a14dcef8e9dd49d06a721847a8c47cf13d4471ee6adaad59dc8",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 38,
+      "stage": "approved-A",
+      "sourceFrame": 38,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "d0d645e7a0b089524eef2dda5ee7048fc7756ba32d51163d2d85e3d84033011b",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 39,
+      "stage": "approved-A",
+      "sourceFrame": 39,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "21ada21d51df25748f78501fffe21458c2f304ab48a2df617969bf5b8e846da4",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 40,
+      "stage": "approved-A",
+      "sourceFrame": 40,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "6fddb4f3508be15b040fccefbfe6d8020c7d0b28a879c1e380a4c8f0ea4d2429",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 41,
+      "stage": "approved-A",
+      "sourceFrame": 41,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "e33ff1970ffe411ae602f640a303ea0fb3c16a411ca50f7ec65d95f3cc0d3762",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 42,
+      "stage": "approved-A",
+      "sourceFrame": 42,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "d105a2b71ed79444b92e3961e4584f5fafd70cb20de7916a418c34ba5ce99eea",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 43,
+      "stage": "approved-A",
+      "sourceFrame": 43,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "55091c38173febdfe02775ca5fee21b829bd0d151cbfde8360472d4145ecb7cb",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 44,
+      "stage": "approved-A",
+      "sourceFrame": 44,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "3b50a94c285307972d7c11abd5c421285eb1a3e3b64db6a517fac92d11d5b6d5",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 45,
+      "stage": "approved-A",
+      "sourceFrame": 45,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "6beff228ea5faed81878cd6f748b6598fde6f1f3357d234b2f2fe160cab2a811",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 46,
+      "stage": "approved-A",
+      "sourceFrame": 46,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "d6253b973fe67ed5219bf037fd5b54e0d218d2e6ffaab160a1a0cdb26c811911",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 47,
+      "stage": "approved-A",
+      "sourceFrame": 47,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "c6b013cccd007a7501f9b1b2fa92dcda607c85687c8012dec154f7fdb73e4428",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 48,
+      "stage": "approved-A",
+      "sourceFrame": 48,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "6cf172b8070e8a4cc67cdc9bd9cbf5d81508c747c6f6f233020d2403c4dc060e",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 49,
+      "stage": "approved-A",
+      "sourceFrame": 49,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "d26008e5bcb47492d581fd93803a89b60d1be2eda22ba01aa77c94a713f9d8e4",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 50,
+      "stage": "approved-A",
+      "sourceFrame": 50,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "5a6b441d69fb8b97bcee2ac69fb970d14d6f36f21204cf47492b3621cd03e114",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 51,
+      "stage": "approved-A",
+      "sourceFrame": 51,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "b4ba1530bc50ed237889e8271122636f9873e5df54f4d376a5249e0681fc1084",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 52,
+      "stage": "approved-A",
+      "sourceFrame": 52,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "c4e8d4bdd20c2bb3092609fd13d570e8d757324e75f66c48f3fa6bd01a4da729",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 53,
+      "stage": "approved-A",
+      "sourceFrame": 53,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "85fb0331f97354aeabc9b85e2e6aad2dc245c30dbd21555536d6431f01a71ba5",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 54,
+      "stage": "approved-A",
+      "sourceFrame": 54,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "75b67bc2110269cc712566db8ca9c2afdd3b6b491ab3617b1af0a2c8abe67ceb",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 55,
+      "stage": "approved-A",
+      "sourceFrame": 55,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "e6ea94f88c9bce318557e6e6f3f0c181a883e1e1acd475c276278c29daf2b4b5",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 56,
+      "stage": "approved-A",
+      "sourceFrame": 56,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "f2a81557e26e65d4c31ab95ed8e502784f3c64ff9077b41c6f5327c34101164c",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 57,
+      "stage": "approved-A",
+      "sourceFrame": 57,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "9a7d500d0c8aead136d5213a559e0c26293fdb83201c2d592537a63fd6aed4e7",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 58,
+      "stage": "approved-A",
+      "sourceFrame": 58,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "828c58d6fa05edfe74098dcd2cd4d6b15aa8c22577b7d87064e8e7bf8ff29b3e",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 59,
+      "stage": "approved-A",
+      "sourceFrame": 59,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "cf19bb7d81483bf8a707720cf96a169dbc37367c3f2f1f7de9055ac665cfa417",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 60,
+      "stage": "approved-A",
+      "sourceFrame": 60,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "8904d7c4a2da922a8b9963fbe0729d1a4432b40dba4781db818113efdc506fb9",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 61,
+      "stage": "approved-A",
+      "sourceFrame": 61,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "7f23e7cedfa5af7de45c115b17d5cd6ae45fb59fb59c42414bc1c62cd61b665b",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 62,
+      "stage": "approved-A",
+      "sourceFrame": 62,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "a3cb8bd1b08b3e0ceb05ef9f5bd36ef1438043e3b45eb8533ad31ce92d69cfd4",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 63,
+      "stage": "approved-A",
+      "sourceFrame": 63,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "d445772fed9499ee20353818854856dd17885d079f64bf7573f781a83ce30a88",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 64,
+      "stage": "approved-A",
+      "sourceFrame": 64,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "84e222b6336c76f8166d3bec32e935e78a44954a1ddf5931fab8a53f6e73b73b",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 65,
+      "stage": "approved-A",
+      "sourceFrame": 65,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "d8f707716c6e92a7d2556dffb18054995a3aa913598bef9d15f8e1d78619520e",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 66,
+      "stage": "approved-A",
+      "sourceFrame": 66,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "a09adaecf5b4d29207c325f87847c26eedc28ad5f72814526c61da48f9c3c561",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 67,
+      "stage": "approved-A",
+      "sourceFrame": 67,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "4047e054b27b2d2293d404a241ac0e84dae76498b27940b9481d9e056cf6ca23",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 68,
+      "stage": "approved-A",
+      "sourceFrame": 68,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "579a25bc497fdbae56f25015fd455afbca41315ff9329b99f23a5e197e838f52",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 69,
+      "stage": "approved-A",
+      "sourceFrame": 69,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "610519850afe8ad8ce6fd2e2570247282e932b9bfcd4f9492c00dc7970bfa3b4",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 70,
+      "stage": "approved-A",
+      "sourceFrame": 70,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "47327243111143e545cd63bc45ebc54894bec9327b867c45d9e2c4e190610e41",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 71,
+      "stage": "approved-A",
+      "sourceFrame": 71,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "f6575d2b8bdadd967378190b451c01ddb9f1356a120f6ad84749585e43789a9b",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 72,
+      "stage": "approved-A",
+      "sourceFrame": 72,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "3a3ef8629e719aa4591286d3615e656c47529a84c3b033402f812f583fddaa42",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 73,
+      "stage": "approved-A",
+      "sourceFrame": 73,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "d9f681ae088f2a1da5c000a0c586935ed3202645135c95e9095471fa3d52bc16",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 74,
+      "stage": "approved-A",
+      "sourceFrame": 74,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "159ec7de9b0d3fc040f9a82a3a0646379872d87ece9ac59110620fa97b17313e",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 75,
+      "stage": "approved-A",
+      "sourceFrame": 75,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "505a5435eb800ae68ea2a9dad7f14d718deea593a8fa27ae3c9b675a4d8849c0",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 76,
+      "stage": "approved-A",
+      "sourceFrame": 76,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "9cfc0c44246e3aad25256af95b27e1e6454dd05f7945df156de5b0a9c7b31cd9",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 77,
+      "stage": "approved-A",
+      "sourceFrame": 77,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "1552e09d2db8109f6cb5f7ddf9daad1372577fe507ee14f9940f62da316ad585",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 78,
+      "stage": "approved-A",
+      "sourceFrame": 78,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "70ddf1782590328b692f78e0921fcc136998532afd91998ad680bca29a0c09c5",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 79,
+      "stage": "approved-A",
+      "sourceFrame": 79,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "79baa4cc61bc2a29f8b0350e0ac2518d5645127136d1db2ed4de2e0c97e630d1",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 80,
+      "stage": "approved-A",
+      "sourceFrame": 80,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "12d3587253ef1e41d8d51136d431eeee2ec2daeb1fc44f1374db5762fbf252e9",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 81,
+      "stage": "approved-A",
+      "sourceFrame": 81,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "4d8b6e8f624c505c2e8e525ab30adf5a59a499a56c70162ec20534b1ecdcb75d",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 82,
+      "stage": "approved-A",
+      "sourceFrame": 82,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "58849d98b0c24f265daf59ef7a0357b230a23564d712d2706b2cf3b20051c61d",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 83,
+      "stage": "approved-A",
+      "sourceFrame": 83,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "e37c6be7122efaa3f1026080bcb74eb2e488a74ad358c36c924cf037fb0ac5bf",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 84,
+      "stage": "approved-A",
+      "sourceFrame": 84,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "66a43006828fb317dcb2f85e813f49527860f198a1cb0104c7845e08110edcc1",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 85,
+      "stage": "approved-A",
+      "sourceFrame": 85,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "38a25dfe57942b9bbf7ec0790708083f5ac12df9f27e96137350880fa2c1206a",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 86,
+      "stage": "approved-A",
+      "sourceFrame": 86,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "6ffb284b96c7337becd13e87d1b6c8dbd5e440b0d0cea2e917c6e523fcfde6d1",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 87,
+      "stage": "approved-A",
+      "sourceFrame": 87,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "e61ae5c615f1ee1b7ecaf80986fc1c801d98ed3f441c14df719e6f3f8d2d1bc4",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 88,
+      "stage": "approved-A",
+      "sourceFrame": 88,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "35e8bb2bc24b157f289e10e35703f3ed5093396ecabb552a40d99d954f70c890",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 89,
+      "stage": "approved-A",
+      "sourceFrame": 89,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "f5b8d6d7219c337cd42f71e39ebb5b3042d007d01bd61a3e065630e7d6d8c27b",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 90,
+      "stage": "approved-A",
+      "sourceFrame": 90,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "e08e196c2c9e04313e58f84f93a4ce7524c77c1c5c212a186ea9f8a6f318970c",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 91,
+      "stage": "approved-A",
+      "sourceFrame": 91,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "bd661a9008d56163bb0259b4613169c5b850f6166707f3dd17c95dc8dafe03bb",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 92,
+      "stage": "approved-A",
+      "sourceFrame": 92,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "7160f0cf77ce7275eb72fc466f2cb069f7c7a82ba9b359df831cfa0c13a27e91",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 93,
+      "stage": "approved-A",
+      "sourceFrame": 93,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "d275698d2bd2e714f61ab356f345da9d2553c0a0fc97190f54435d8e7abe9008",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 94,
+      "stage": "approved-A",
+      "sourceFrame": 94,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "905f3b2b70c9c904f7888ef75392db62930e5ae46aac8b8f9e9164ebe4f8da0a",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 95,
+      "stage": "approved-A",
+      "sourceFrame": 95,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "5af9d883e8cdcdf13a18a6ad75aeb8037a3ba757cedd5a12cde50f45b3130ce5",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 96,
+      "stage": "approved-A",
+      "sourceFrame": 96,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "0d4f136c7e172f100aea55be84292354b2524665b8d5c7f981e9a347309b9c4f",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 97,
+      "stage": "approved-A",
+      "sourceFrame": 97,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "79758adc69dc300844050342128486abbed4d855bf855a80e55633c33270914a",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 98,
+      "stage": "approved-A",
+      "sourceFrame": 98,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "465ea367ea8246e4a6b2fc12222b9e6bc64b99f4f266b89a55fc4b5e96229c3d",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 99,
+      "stage": "approved-A",
+      "sourceFrame": 99,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "fc925b0e871059acb6e59aaa0b6960d4625ed9b750893e59656dae5e7166f0a9",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 100,
+      "stage": "approved-A",
+      "sourceFrame": 100,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "91a9df6e620eb664003e45d5742d4515ac860c02ffb31bc36a37732f5681e2c8",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 101,
+      "stage": "approved-A",
+      "sourceFrame": 101,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "97d647e51ac8523a861e48a62dc4fbeb864dbacea3dafed222f234e039616cea",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 102,
+      "stage": "approved-A",
+      "sourceFrame": 102,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "747dcc160cba8b454da7ca4ae2d5bed0388935c93b8363cd36629cceaa6212d2",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 103,
+      "stage": "approved-A",
+      "sourceFrame": 103,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "dc5e3ca0c45dba1d2124ae9dcad53771ae8990c6d1a6fb0e825e05c8dde53a52",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 104,
+      "stage": "approved-A",
+      "sourceFrame": 104,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "3b015814f5f1bc62f0b2efa0d2fee9adeeb3c40f0531083fba51596e3bbd175c",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 105,
+      "stage": "approved-A",
+      "sourceFrame": 105,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "ec56b1dcb33d80d5d002ccb496d858daaf7491366b4abf05e76480a08bd77a63",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 106,
+      "stage": "approved-A",
+      "sourceFrame": 106,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "352a14fda119c40ce0de35fc54f7f82a15a049b083562296b70fd43d2577a453",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 107,
+      "stage": "approved-A",
+      "sourceFrame": 107,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "c76f482efc1eb01ca47537bb26343bcacd4e8782befa6a7ea0d39f2a50b9ce7a",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 108,
+      "stage": "approved-A",
+      "sourceFrame": 108,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "efeec73ebd28cd42d8f742a27a41e84639986fdbebbf2bdb35ee267492e9df8f",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 109,
+      "stage": "approved-A",
+      "sourceFrame": 109,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "bd99ac529e118a30b0d0c6b284e15c52f929ef6916ddbbb52898394644d2ed25",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 110,
+      "stage": "approved-A",
+      "sourceFrame": 110,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "0440a1d20d69e90cc59941872ebe3e4a71e0b0899ff762c82d1e78a9684fdf6f",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 111,
+      "stage": "approved-A",
+      "sourceFrame": 111,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "82d1ace3cd40bfb11380ea10fef26212fe9c40c68f6b5f24b675324005108dc2",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 112,
+      "stage": "approved-A",
+      "sourceFrame": 112,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "3c031eacb510e560f81ab3ecd25e11735420e8634d98f7e8359039a7e559ce2d",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 113,
+      "stage": "approved-A",
+      "sourceFrame": 113,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "222734a799490d7d41a17d3b1872e13e11220771f879191fbd488c56e730d238",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 114,
+      "stage": "approved-A",
+      "sourceFrame": 114,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "97d57d6807dc190e711584b9d4e749d508e33fdb0c6ffbdca297d283b506d122",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 115,
+      "stage": "approved-A",
+      "sourceFrame": 115,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "d603fdff97be995d92401be3a3381767d2fa981a6756c5b3ccdf95ff1bc86e5c",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 116,
+      "stage": "approved-A",
+      "sourceFrame": 116,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "4115e73dff3d4ee565804607ab9436c376b9ca3a98f41fd97b451e1414a4f82f",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 117,
+      "stage": "approved-A",
+      "sourceFrame": 117,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "0d7a0a45f70cd6268e8c7657e2ee45d44b007d0683947e9ccc142daf5178b115",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 118,
+      "stage": "approved-A",
+      "sourceFrame": 118,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "403b2ef721cbbf23409ad5462a6b845944d06b3f983e5ff0801428049a29cbcc",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 119,
+      "stage": "approved-A",
+      "sourceFrame": 119,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "1c835a45a461b65714d952c4e67fbf6ba27c05ab87e0a12ad0744b8aa8ea0bec",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 120,
+      "stage": "approved-A",
+      "sourceFrame": 120,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "c589cb4739ac58c4269dade0c91a43602ec38cdaf9f82abb9f243461acbb0ed6",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 121,
+      "stage": "approved-A",
+      "sourceFrame": 121,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "9a835c024c38b842428fc0bd7a751e5cb9bb0c262efe501e970f74791662cd77",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 122,
+      "stage": "approved-A",
+      "sourceFrame": 122,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "7b9c7d7823fcd33330fd93469667949b4ebbab9c8710001baf32d5ceb0ba5ade",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 123,
+      "stage": "approved-A",
+      "sourceFrame": 123,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "ea4cf022dd465dc2b1c38031bd5b3349d5b4167c29d301272adff8664b973c43",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 124,
+      "stage": "approved-A",
+      "sourceFrame": 124,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "00fe3e1810cb989056d64dfe3cedbe9296b865858f94824924dbd4d317a270c4",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 125,
+      "stage": "approved-A",
+      "sourceFrame": 125,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "abbcacfe1cc23496faebfa9ed63e0fc4bbef933254dfb86ef6acd1bc3144683f",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 126,
+      "stage": "approved-A",
+      "sourceFrame": 126,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "8067f5bfb35c6b4209d6cd80e66dee2c20f496bf8c17a4a74c99dc4827c39609",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 127,
+      "stage": "approved-A",
+      "sourceFrame": 127,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "9af7c166bb7809deb187e1ca2dac29de5590e801f221bb07ef07781ad0860623",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 128,
+      "stage": "approved-A",
+      "sourceFrame": 128,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "804cc3d8474b0147fb6304e19ca0c6a5069219d2ea9e2d98411e5cd258d91f75",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 129,
+      "stage": "approved-A",
+      "sourceFrame": 129,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "88ce5d59e5511f8f3865a1e5ba6843127ce781db8df66327aba5b5e3e176051a",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 130,
+      "stage": "approved-A",
+      "sourceFrame": 130,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "5a532827bc1d7d2616330bea1bd8607e10e9dca09aace4d163a5f63f59b65eed",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 131,
+      "stage": "approved-A",
+      "sourceFrame": 131,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "daebfb9e52d05f281fc03c7f9c906d2f713d8b40b0aeade2b0065d1f2a0726a0",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 132,
+      "stage": "approved-A",
+      "sourceFrame": 132,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "dc76038eb7a03c118250e80c6a87b4dc89ab3478267997899988280c4876025e",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 133,
+      "stage": "approved-A",
+      "sourceFrame": 133,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "6e34b3aa18194abb8341855a655a88fd5f79921e06acc6bb29e08ea5e3b17ece",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 134,
+      "stage": "approved-A",
+      "sourceFrame": 134,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "e6cf07f76f93a58299f9cda72e111a377bd369ec506b0b9640376bb20ac959ed",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 135,
+      "stage": "approved-A",
+      "sourceFrame": 135,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "e207432be5b7f6cff39636cf404ee717ce6b1a4ec2081d3a0be3e81b971583d7",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 136,
+      "stage": "approved-A",
+      "sourceFrame": 136,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "cc47f5e3e4d34fdc4d3e614aba260d61f0af020b8ca0de9b17611530cd0c34e9",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 137,
+      "stage": "approved-A",
+      "sourceFrame": 137,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "62a9e10a29202f33562c7d15f9288946047eb01ef719bd9901fa458bbfe10c48",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 138,
+      "stage": "approved-A",
+      "sourceFrame": 138,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "034eeb0e0cdf3a0baa31ab7e83454984c4aa48410b10e11481e7b5e1c3b9ccdb",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 139,
+      "stage": "approved-A",
+      "sourceFrame": 139,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "9bd41bfe5cd77169baceaa0b4d38380bc67459a12a9905d4042b1f8730eaccd5",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 140,
+      "stage": "approved-A",
+      "sourceFrame": 140,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "ce4c78e32941e1cede4d3208e9af30bfffb71a813bd1ff38d0a64753e93cc01e",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 141,
+      "stage": "approved-A",
+      "sourceFrame": 141,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "36e9d51326420a097e7325ea3854f216f6f64d57e88e6c1f2a71f128e44ef71f",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 142,
+      "stage": "approved-A",
+      "sourceFrame": 142,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "a6143b545e1c289a7a4b8cc9cb9e6338f4d53ae00814f406b212578a5cfd7910",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 143,
+      "stage": "approved-A",
+      "sourceFrame": 143,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "d7bf219de173d0550e302b0cdc1dda6e8514f0143f448d1043f614c775b5fd06",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 144,
+      "stage": "approved-A",
+      "sourceFrame": 144,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "26a87672c2210c9d62352b77f2759384ee82b45301ee9ec1309d65132426db25",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 145,
+      "stage": "approved-A",
+      "sourceFrame": 145,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "9230f00d19fe547ce0e9529ed9f7690508c0758c794088c7a1b6d921104a0fc7",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 146,
+      "stage": "approved-A",
+      "sourceFrame": 146,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "1a3346ea532ac6be990bee3e889e80b44dc300503246a50dd7f23b994b16773e",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 147,
+      "stage": "approved-A",
+      "sourceFrame": 147,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "40ba1768aba5a0e033797efd8e28d9be7b7eb689409925f0fcec680b8593a14f",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 148,
+      "stage": "approved-A",
+      "sourceFrame": 148,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "771d4c7abf2d6559b12478e69e9760353db80b0fef0c57836900078222ae2d39",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 149,
+      "stage": "approved-A",
+      "sourceFrame": 149,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "e5fe223892dfbbd4067e0b1bf8fce82a3704bcde634d56cbf5106d554dfe1f38",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 150,
+      "stage": "approved-A",
+      "sourceFrame": 150,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "af1d3d17f83c4603c7b9236c88b29a92e075e38fd7bb88952c838eb05eb9e1d7",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 151,
+      "stage": "approved-A",
+      "sourceFrame": 151,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "1304210f1384501f43db0f49b6e6a50b7f720aed3aa93b0388603f8bf5959046",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 152,
+      "stage": "approved-A",
+      "sourceFrame": 152,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "2d8e9d16ccb97eeacab4c1c0de27b7847925db8091e6a04988d417f081b4ecae",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 153,
+      "stage": "approved-A",
+      "sourceFrame": 153,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "aef6d897c840696ad1cf84aadfc02c02a2635c0e35e8c5dd5e4a730ccb21239e",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 154,
+      "stage": "approved-A",
+      "sourceFrame": 154,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "2b70df16602481ce6567be04d0e6cbec8dc6470c1826c4d625c94e53483f8e08",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 155,
+      "stage": "approved-A",
+      "sourceFrame": 155,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "5e6519b1a1d2dbc760b2c61930ab5912078f7d21e33609afa52440d62e8bba4d",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 156,
+      "stage": "approved-A",
+      "sourceFrame": 156,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "fee588190f05adbbd7bd6c6c78bb4cfb8b58d35232b98076b59b47a12c22c8f8",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 157,
+      "stage": "approved-A",
+      "sourceFrame": 157,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "9fa62455817b79af624f5423e96d35f3af6a3698d92335e87fc1cea3c5bd9df6",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 158,
+      "stage": "approved-A",
+      "sourceFrame": 158,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "39c5a9b6e6e0efaca45dc0024c145964bed19558dcdd54296a636ea6bb973f76",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 159,
+      "stage": "approved-A",
+      "sourceFrame": 159,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "ea2db010d653c0b27b4d437d23c130094853b51f6cd287c9c83ff82492e18240",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 160,
+      "stage": "approved-A",
+      "sourceFrame": 160,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "140e045d5772f59546b86dacfb567b48fd065b7215c63331f22b27b349202bbe",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 161,
+      "stage": "approved-A",
+      "sourceFrame": 161,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "998e66fa3e02a2b304c86fcb5ad38fb3c5c6aff0b0cc757cd80f888397e6227a",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 162,
+      "stage": "approved-A",
+      "sourceFrame": 162,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "aff4b86c68187ab79e5527c03516456031b5da88695df371246c29d7ddbde852",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 163,
+      "stage": "approved-A",
+      "sourceFrame": 163,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "8f8273e068ea7af3b731e27faa83a98184512df18a2a4124e498822ac4291b1d",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 164,
+      "stage": "approved-A",
+      "sourceFrame": 164,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "f58e3080fdd9c8299cf78b8d3bbe46f7f86c177dc194ed26e9831d9430197650",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 165,
+      "stage": "approved-A",
+      "sourceFrame": 165,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "ca77c20d51c9c2fd196280925dacad33c4745a0e633524f4cca37262bbc45629",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 166,
+      "stage": "approved-A",
+      "sourceFrame": 166,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "4897134fc159289bc452862bf32436a42f84e39a83bd3a16aca79e7b9b496555",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 167,
+      "stage": "approved-A",
+      "sourceFrame": 167,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "29db4628b289f4b2df6b383a7cc5f3a4e8da25f21722aa4fd78a84700cd77d33",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 168,
+      "stage": "approved-A",
+      "sourceFrame": 168,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "406ab7ad946cfc7f55b4cf2e85b0653da309d487a9f8abffd2284870c4d2a05c",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 169,
+      "stage": "approved-A",
+      "sourceFrame": 169,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "50e41a3df0baec5b4b5cf0f5665b690cc575d0aa49aa90662703a74720b1c40a",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 170,
+      "stage": "approved-A",
+      "sourceFrame": 170,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "a133737575d5f1304e72ebdcdade59d3666116ec2654910ea5bcce9383a633fe",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 171,
+      "stage": "approved-A",
+      "sourceFrame": 171,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "368093376de7ef634ba84010b4ae473a9fd53f1a11ec97313153abd1ba2aed50",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 172,
+      "stage": "approved-A",
+      "sourceFrame": 172,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "e755377fed38d0cadbb1965850c4167756ccf163a81b3ddf9565f091fc401370",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 173,
+      "stage": "approved-A",
+      "sourceFrame": 173,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "4138fe180795ca33c54c04315da8b6a1272ff5e4f5c94439ae5c35e0778a5506",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 174,
+      "stage": "approved-A",
+      "sourceFrame": 174,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "77e2a2c692962991cd86ee4ca765b06e47ce0db05f9338bac03a18a6271fb42a",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 175,
+      "stage": "approved-A",
+      "sourceFrame": 175,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "269afbf01957176078dcca604fe6c41f42daea693ddc0dee5d1d2064b7e25d79",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 176,
+      "stage": "approved-A",
+      "sourceFrame": 176,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "8c0da3fc6fd41f04ad7e4d0ba5ccb002ee2a629e2b4f276c7435963ef1649208",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 177,
+      "stage": "approved-A",
+      "sourceFrame": 177,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "5e7ebd9fdd519c63a74593722489a22fd9845ef030cb20ec0a9b0905a868b4b2",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 178,
+      "stage": "approved-A",
+      "sourceFrame": 178,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "df55510348a5d53d4b33bed06ee2ecf4cb3e6bf099e9786df64549444d561930",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 179,
+      "stage": "approved-A",
+      "sourceFrame": 179,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "d12b723118b1908cc527f6c7a2a51509bbd493a125da68f923b0e2b281fd9231",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 180,
+      "stage": "approved-A",
+      "sourceFrame": 180,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "96c87b9d2e96edd41cb3428bcc1553e73a41c27c8f76b9262a37368ec1879a06",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 181,
+      "stage": "approved-A",
+      "sourceFrame": 181,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "bb13b27de3726e2501c15fb2b171c0c3d24f6172e89a88413836c1641dc92ddf",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 182,
+      "stage": "approved-A",
+      "sourceFrame": 182,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "5cfada59494a33c68c2d64a02010fde335161ad13ce3d34581937644d76f201a",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 183,
+      "stage": "approved-A",
+      "sourceFrame": 183,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "4c4963f5e4ed264df481d8f9841ea7296d345080f69cfeaa40cc5a0680244c84",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 184,
+      "stage": "approved-A",
+      "sourceFrame": 184,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "6944783041dab75e743d3e126686c33ebdee66f48123579215d658b74a5e17a0",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 185,
+      "stage": "approved-A",
+      "sourceFrame": 185,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "3ace638cecc1120a7515c6b2e8a8e9f8c08795e621609d3adde18fbba8671cac",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 186,
+      "stage": "approved-A",
+      "sourceFrame": 186,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "6dddc1209c159aa591eb8319439a03fb2c5930e63fe0cd4d38e1c59525eb5ab5",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 187,
+      "stage": "approved-A",
+      "sourceFrame": 187,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "a168efb653d60a4c79ac22c795ca14c600933ad5f5a4af36c2016170fe086037",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 188,
+      "stage": "approved-A",
+      "sourceFrame": 188,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "a6525ad8fe43bd15b59cfe8a21781734eb6073091323d68452bb9ab8d0d3bdcf",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 189,
+      "stage": "approved-A",
+      "sourceFrame": 189,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "6859cfae361d8d9ca1937206c4b417af667ceb198e82f3bd947827d7962c6be2",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 190,
+      "stage": "approved-A",
+      "sourceFrame": 190,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "2e1cc9b1cc554bd6e64a3f9c26e320510db8c31ecd0981761ccc4a73075016d8",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 191,
+      "stage": "approved-A",
+      "sourceFrame": 191,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "7344a2d5655aee250612d7464f470a2d91c04fb7bd76ca71f7e4fb2d7c0a89d3",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 192,
+      "stage": "approved-A",
+      "sourceFrame": 192,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "5e157bdbce44461089bccfae40e767b7527379940c8235999bcd58ac48963bc2",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 193,
+      "stage": "approved-A",
+      "sourceFrame": 193,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "df8938a6a2b43ad5d77a6a7a36845318bb5770eb99d016f8d3672c8c4a959efa",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 194,
+      "stage": "approved-A",
+      "sourceFrame": 194,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "5f3c6c6abddeb6682cb416f33b77b6503a717ea68049053db70edc74f4d3716b",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 195,
+      "stage": "approved-A",
+      "sourceFrame": 195,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "9e7f1e8af78677a8012c0c3d79cb7600091a89db6d1d927ccab4c05df732c2ac",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 196,
+      "stage": "approved-A",
+      "sourceFrame": 196,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "d42a7356da9909997b2a0b650ae0d944b2baf2cc4930148f3bb1d8ea095399ac",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 197,
+      "stage": "approved-A",
+      "sourceFrame": 197,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "136448ca0ea401bedd627c6fddcc6d6ff307fa06dbb8807bef20e848b48307b9",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 198,
+      "stage": "approved-A",
+      "sourceFrame": 198,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "e7df29198bd67109ab482438945b5e4e91ee61877323484a19f626d372b3ce84",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 199,
+      "stage": "approved-A",
+      "sourceFrame": 199,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "0edc17ba78bff7530c0bcfae77c04cd871be7be149108304138de957b6a99303",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 200,
+      "stage": "approved-A",
+      "sourceFrame": 200,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "edcc4b48331ce57766fd0c5a411b1387699d66d648dd76cb10680755b675f145",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 201,
+      "stage": "approved-A",
+      "sourceFrame": 201,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "7e400fadccd7a04aac7d54981e8526f1381e4c0c12688e4074c2b6923704a69b",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 202,
+      "stage": "approved-A",
+      "sourceFrame": 202,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "853fe83d0997056dcf4fa7d818bc087cfdbaf6fa62ad8c5268e0dd2b0ba105c7",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 203,
+      "stage": "approved-A",
+      "sourceFrame": 203,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "d7a0e5dc3a39c9d3690c4c18595e3132d69621306ff7608ab74e46c4f22c5895",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 204,
+      "stage": "approved-A",
+      "sourceFrame": 204,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "669fe2d1c06b0d4927e0c11e9fd5be7b1a81e39b95ca5e1a87244b803560d660",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 205,
+      "stage": "approved-A",
+      "sourceFrame": 205,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "89c7517ba7ffe8a27067a540c1c4d15d59d18b4d9d32cb70c89e4089db44b59d",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 206,
+      "stage": "approved-A",
+      "sourceFrame": 206,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "459f27212c356e882fdc27e7060600e7aebfc15403c1daecfe1e99bc5d7fc593",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 207,
+      "stage": "approved-A",
+      "sourceFrame": 207,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "fb5dff71ee13effb5773e844b6a04a10ed41e4b084ccf59453cd7709d2e2ac7a",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 208,
+      "stage": "approved-A",
+      "sourceFrame": 208,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "740b9b4e4a0aae36d30506ec347c59f43a08d7e1a4245dda454d7d81be592e33",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 209,
+      "stage": "approved-A",
+      "sourceFrame": 209,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "fcb6ced90877e3c0c68fdf0d9e4f36ef83d1bcce68e9e3cbc63d6c642522bb14",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 210,
+      "stage": "approved-A",
+      "sourceFrame": 210,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "2970aa0876008f469b67a01609264471a64d0792659edb7863d21f9ec134a1f8",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 211,
+      "stage": "approved-A",
+      "sourceFrame": 211,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "a472e32776b1353fdfce9992416956e5286b23ee04692f25fccad8c6f6152ef2",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 212,
+      "stage": "approved-A",
+      "sourceFrame": 212,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "f7b937997a439fadae7a06f41484216df840d1276ce90752ebbc5042db6b9716",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 213,
+      "stage": "approved-A",
+      "sourceFrame": 213,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "9cbdb75f649ac4bf4be77f332e996eea7335a407c8cef626e0fca2d8a07ca469",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 214,
+      "stage": "approved-A",
+      "sourceFrame": 214,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "5a160acdfac6b47650f5d5d9baa22518e8b7e2ec14fd9e5fe8bfcc6cbe7d2f3c",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 215,
+      "stage": "approved-A",
+      "sourceFrame": 215,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "73cbf8bae7142d5b2db7d4fb59346253b4686802992fabdd4e576c90914eb0f9",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 216,
+      "stage": "approved-A",
+      "sourceFrame": 216,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "37240c8ae74bdee3176caec07e28e57c547d44b582f1ca325275e8e29ee3ba9d",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 217,
+      "stage": "approved-A",
+      "sourceFrame": 217,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "193c1a8ded2be399b2aeb9c28790343f5a8b910bc3248a4385e321d55fbf135c",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 218,
+      "stage": "approved-A",
+      "sourceFrame": 218,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "48b5bf3653377fa9a4c4c3d7202306f6ca99bb2d20086427052fa518190fdf1e",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 219,
+      "stage": "approved-A",
+      "sourceFrame": 219,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "372f00458d13f7b80657387e735704ce53575a7a204f615c68648d631d2cc394",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 220,
+      "stage": "approved-A",
+      "sourceFrame": 220,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "54cae6eb6ec881a7915720154c4ed36eb2c93ab35d9d6609724eacce0ee53f7d",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 221,
+      "stage": "approved-A",
+      "sourceFrame": 221,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "4166c2357dcca6d4cdc3b97bb1b155259f9ea6e47914545207267e4953c13adc",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 222,
+      "stage": "approved-A",
+      "sourceFrame": 222,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "ec3c6de239510f78445c97b6e0dd7d2d1062ae3827e789422bb63856bee6f256",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 223,
+      "stage": "approved-A",
+      "sourceFrame": 223,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "1cbd2f0a87de5431e8ea92e7120a0279becd97d57d00a4c8a21df851d2bded37",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 224,
+      "stage": "approved-A",
+      "sourceFrame": 224,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "b9f1953deff0e56aad2f3cd75ead4c1687c7dfd11dc1128e16d68b07241ca680",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 225,
+      "stage": "approved-A",
+      "sourceFrame": 225,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "ad62ef476f2ad74569c5f9f90d85a36a9cec93750abd095e83266ac1d7c52119",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 226,
+      "stage": "approved-A",
+      "sourceFrame": 226,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "af290c8e5b2319a9e64f42b2b19f7c5657d82eacb638d3b066551356a4f64082",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 227,
+      "stage": "approved-A",
+      "sourceFrame": 227,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "645340de95e3ca17e0da17333774da7ea305381fced07b427050e3ef3ce27779",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 228,
+      "stage": "approved-A",
+      "sourceFrame": 228,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "e79cc8f99525c0ab482a79ed317da685687f77de5e5c8122b4c9c511e0e711d5",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 229,
+      "stage": "approved-A",
+      "sourceFrame": 229,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "55be8397dd7c38889529565517561414273af575aa7b8f48c2cad1f61dc3ea11",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 230,
+      "stage": "approved-A",
+      "sourceFrame": 230,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "4d72647e0e317fb3bc8ace11f937d5865d59a32840a0950c96eb1ce2764b8146",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 231,
+      "stage": "approved-A",
+      "sourceFrame": 231,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "5f02cbab6df5d40690467919752b0292e6c5441aab611f764525ef5ec9cc4d26",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 232,
+      "stage": "approved-A",
+      "sourceFrame": 232,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "528a7cd5a82c6976a35c8bea36ff7724debf755db03d5d22ade74a8c39adaf3a",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 233,
+      "stage": "approved-A",
+      "sourceFrame": 233,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "8d802a38ad4db39ff5bf93aa925f6ad9159dbc3b9d8b6318445a4115d85afa43",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 234,
+      "stage": "approved-A",
+      "sourceFrame": 234,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "94a4069f607544af6df796c1f6905aa3cae7982c0780c505f9c7845dccbac31b",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 235,
+      "stage": "approved-A",
+      "sourceFrame": 235,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "da0f66dd4ea863bd351838c44837193a375c62e807572ff1b2fe13195e3bb85c",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 236,
+      "stage": "approved-A",
+      "sourceFrame": 236,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "719e24d76e41afe73af7851b4ebcc02f1cd67055031bb4f6a009984e264ff63b",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 237,
+      "stage": "approved-A",
+      "sourceFrame": 237,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "23b8eb4e02566df6eabda96be6ec86be9250c0e3b25fecb5057199660bb71241",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 238,
+      "stage": "approved-A",
+      "sourceFrame": 238,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "ce1d0b8465cd5780015db6252d6154ce8cdd31d07fec9c2c3588f11428893de7",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 239,
+      "stage": "approved-A",
+      "sourceFrame": 239,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "91b4bd7c2ff4604eff866cffef29d3d153493b5fea555ae7619d6f02ac24e148",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 240,
+      "stage": "approved-A",
+      "sourceFrame": 240,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "b152d41d3f5624b3e15bf745023181a2b4c6147b4f7e72ff2eecade44b6a9fa3",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 241,
+      "stage": "approved-A",
+      "sourceFrame": 241,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "4dd32c4b61da76f823068369e803f687798a6e97c9a578e3e63ff8ca75d67f34",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 242,
+      "stage": "approved-A",
+      "sourceFrame": 242,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "792dada335a37c16034ad79ce47aea22ee5814cc3f3cb1ee1457716ad3075321",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 243,
+      "stage": "approved-A",
+      "sourceFrame": 243,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "d95051468cfda1ac90c1e8d4dbeb743da53d2131bab73ff36a55e2e1bdc5301a",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 244,
+      "stage": "approved-A",
+      "sourceFrame": 244,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "9977ac623e59df91033b214dba3713397b010edbc3482547716814043668506d",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 245,
+      "stage": "approved-A",
+      "sourceFrame": 245,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "5db5b237f294c95bd4bcaaf85d1efcbf7b1d3e37ebe12c696df2c3acb3b5e7f8",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 246,
+      "stage": "approved-A",
+      "sourceFrame": 246,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "3a37245ac48d8a0fb7dd1ae003c86eb4747fb4a7907d40bf78b8a34a4cefd3d0",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 247,
+      "stage": "approved-A",
+      "sourceFrame": 247,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "32dc57e262663b53d5097f7d2e8180f00889130e7b6d3b820151cff8e9f046cc",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 248,
+      "stage": "approved-A",
+      "sourceFrame": 248,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "fd994cc71faa486319c832b5c6baaa15128757fe94c87e92661eff5840080ef1",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 249,
+      "stage": "approved-A",
+      "sourceFrame": 249,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "a211e6ef54727a34104d5451d318bb9053e6d7617de404d333ead5f635a3a0f1",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 250,
+      "stage": "approved-A",
+      "sourceFrame": 250,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "957ee6c296ae7fe21a966b813cd86e0bb1728452cd2d8f8c1f7959caedccc605",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 251,
+      "stage": "approved-A",
+      "sourceFrame": 251,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "96073a17731f1911303327b00be534d73aae0abdae72dacf9cd7f58c38ab1c93",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 252,
+      "stage": "approved-A",
+      "sourceFrame": 252,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "86b00543af6f879e0ef57b558635c4d90af53b973829806125f8d2d72d10dd35",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 253,
+      "stage": "approved-A",
+      "sourceFrame": 253,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "87e7eedbf5399a1ab5dfec767268624f32db35685c66bb7f3e6a4c7402114117",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 254,
+      "stage": "approved-A",
+      "sourceFrame": 254,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "eb746ae8bac9d9a35d51f7c94798ad5f31c44ad330a7e85a86c06d433d691dea",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 255,
+      "stage": "approved-A",
+      "sourceFrame": 255,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "0897e59480eb3f11f459b35b4c76df6f48b757c6524b89014aeb8d7369851e12",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 256,
+      "stage": "approved-A",
+      "sourceFrame": 256,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "b79e82fb46f63f389ba81c36c40ad5846b72d7fc0c0a7575ef1d13f8459c77d5",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 257,
+      "stage": "approved-A",
+      "sourceFrame": 257,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "ab3197419c4a195f4f3c41bd4d001187d30b96a288453fa07e036bc5871759aa",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 258,
+      "stage": "approved-A",
+      "sourceFrame": 258,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "73c49e78b74213de4ad878c9120937ba37cb9cd915a0edb6dbfc1cbd76058c88",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 259,
+      "stage": "approved-A",
+      "sourceFrame": 259,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "90554507f144e2ab7cecfe82b84cf0a634aede8cbfc1431147fa02a0fcb7e397",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 260,
+      "stage": "approved-A",
+      "sourceFrame": 260,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "5ac3705c6e44aa64b892bedc5e1aa2e9d5089869ef7f9ec76179bb2795dcd9ca",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 261,
+      "stage": "approved-A",
+      "sourceFrame": 261,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "124d5002cc7230a84a9b9de3d70b0cf68d4ae7dc00a1bc16722b23be56f2342c",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 262,
+      "stage": "approved-A",
+      "sourceFrame": 262,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "5c5d524537704ba24474315ec6c69da6f6a7c22aeb04067f62a293203948c221",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 263,
+      "stage": "approved-A",
+      "sourceFrame": 263,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "9e99f48ea98d66b3f69203590b4be3d1d62f7fb7f55fd79058ebefe6bcf4f800",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 264,
+      "stage": "approved-A",
+      "sourceFrame": 264,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "0dfcd14a747db36ef4ccbc0e3901df0138d1c440eab92b168d3292d2487274c2",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 265,
+      "stage": "approved-A",
+      "sourceFrame": 265,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "f7bc91a26da2036edb1cc43d3e87c63c7c9d6dd20a8a48297bf3f09a4ce5f0ca",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 266,
+      "stage": "approved-A",
+      "sourceFrame": 266,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "2bd39a245b55562c2e69b401b16bce4652f6a689d442aa22c715d94d8cb09008",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 267,
+      "stage": "approved-A",
+      "sourceFrame": 267,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "9d1b2d8e6ed7ad433712a2e1c7fcbbede25a69bf05c11e4c5ab4fc450ec6f1f4",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 268,
+      "stage": "approved-A",
+      "sourceFrame": 268,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "3d5ecb8d1d9182a948f29982fb9646ae1b53ee6509314eb93a071aea86de5bef",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 269,
+      "stage": "approved-A",
+      "sourceFrame": 269,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "87fc9a2f6cd0e117e75597d1b0a5179f590a3d172deed53ad60a162cf0ce11de",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 270,
+      "stage": "approved-A",
+      "sourceFrame": 270,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "b2948aae95740ecdf6c6ff9b6d320e497864e1417b1a4a08ec2fe98ee50c464c",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 271,
+      "stage": "approved-A",
+      "sourceFrame": 271,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "0ec27c11570aa323386958fd3c660ee49b6d4959c90643595acbf10e480c4afe",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 272,
+      "stage": "approved-A",
+      "sourceFrame": 272,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "a062d1b2b375b75bc7a76f7c223d1121eb4db3a38720b42c6fcf18d5ea319012",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 273,
+      "stage": "approved-A",
+      "sourceFrame": 273,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "fa21c99e174db2ae9205df08158b2d8a8e28dee6158cb9f08a5c606dc11b1edf",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 274,
+      "stage": "approved-A",
+      "sourceFrame": 274,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "da77f818634466bf887ab1385df4de35b9528f42305b570c6b43f7e3fffef0eb",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 275,
+      "stage": "approved-A",
+      "sourceFrame": 275,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "3153f1b039b6e98f606b4310e45daf5253505429b23071995727ad3766ebaa00",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 276,
+      "stage": "approved-A",
+      "sourceFrame": 276,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "ece84c607fb019154a94da160c2ba4d3d9d701f0563ff24cd35f799905697718",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 277,
+      "stage": "approved-A",
+      "sourceFrame": 277,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "25f2c47eae0d8865d00b56c8cd61534b3243cfb202e11e30948a7d9fe10724d8",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 278,
+      "stage": "approved-A",
+      "sourceFrame": 278,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "c3597ca3ca07482a27fdafeafb73a45b91f5457a4aeeec23e5dad0ce39e891a0",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 279,
+      "stage": "approved-A",
+      "sourceFrame": 279,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "c4273025be68c8786477bd6e036f75c55d6a98626e25e2d2a86f871d3f08f34f",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 280,
+      "stage": "approved-A",
+      "sourceFrame": 280,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "fc076e7fb74f6c179d97280b3d211befac781712b49bd850418b84c5a3aa09e6",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 281,
+      "stage": "approved-A",
+      "sourceFrame": 281,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "9404c748c4a8a60e5ff3a896df53b41cf8f57e27f747271f7b6d2b6ffbd06ce1",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 282,
+      "stage": "approved-A",
+      "sourceFrame": 282,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "d8a6d637d239f29d038e54a913b9c0906b7e32d190cfc8037e8a53026b765d05",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 283,
+      "stage": "approved-A",
+      "sourceFrame": 283,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "b4e3b800ae71b124559e3f5d56f4099dd8b99d2d0d1552e1a9094d7a37b95db9",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 284,
+      "stage": "approved-A",
+      "sourceFrame": 284,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "d99751f6552fa109d04c24675c178bc1efa5843648ab68ab882c86c2773035ad",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 285,
+      "stage": "approved-A",
+      "sourceFrame": 285,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "207ad69f5c6d91d9b916d5c1e7eb7bcc5f42d33ef1ae7540c6056a1ced0a8be6",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 286,
+      "stage": "approved-A",
+      "sourceFrame": 286,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "1a56b23a1beb60410efb16447943331e670862b8382ed3b06fa46d4186dc898c",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 287,
+      "stage": "approved-A",
+      "sourceFrame": 287,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "3f6a665cf6b1d8f699c73e9517365a1ada31977c141a8ff138107d49f1410acb",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 288,
+      "stage": "approved-A",
+      "sourceFrame": 288,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "76ddcb6769b2cd6e827b9a1a33e722b0a638f7c583de8bd4fe9d95a58d7000c5",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 289,
+      "stage": "approved-A",
+      "sourceFrame": 289,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "514df48b3001fd5f56809864656c567df2558f3b62e56d26809c847db84a3356",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 290,
+      "stage": "approved-A",
+      "sourceFrame": 290,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "75181e0caabcbab869e4cb0a0d58a38841869e7da423bf8ef5a6605fc6b9be78",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 291,
+      "stage": "approved-A",
+      "sourceFrame": 291,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "93b203908bfc5490df6480a7dbfbb35534b63710e2189cb27bdca160781ef7f9",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 292,
+      "stage": "approved-A",
+      "sourceFrame": 292,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "c31514e8777de2c8cf18cf66a53670be71279a4cf2d38598afc0f05ea9e277ad",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 293,
+      "stage": "approved-A",
+      "sourceFrame": 293,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "d5f14f290f5f905464ad54a4cebd30c4d5bbca92909a50828f537a1ad7c161c4",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 294,
+      "stage": "approved-A",
+      "sourceFrame": 294,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "22fdec338319eacd6db2196e482ee61e55f68b08edee0b8a981a8ccbda6db713",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 295,
+      "stage": "approved-A",
+      "sourceFrame": 295,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "f25875d4d7c2eef6ca1f713b2ee2aa3fb3f8927c5a77dcbbdf8ed751c1745113",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 296,
+      "stage": "approved-A",
+      "sourceFrame": 296,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "c418353386f33d4910a8407a2bddcd8989cea6464e50fdbb78a76d7bd8f17859",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 297,
+      "stage": "approved-A",
+      "sourceFrame": 297,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "22c0ee23f4d637b59f86661d8ff129c0629d652f60a09353c2f4125be17fed9a",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 298,
+      "stage": "approved-A",
+      "sourceFrame": 298,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "20c424211b53854d6119be27be2e076ad999224fe6737cd8f21c6698b124dcae",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 299,
+      "stage": "approved-A",
+      "sourceFrame": 299,
+      "lightingMix": null,
+      "logicalRGBAuthoritySHA256": "79e971ea331047b4b53ec050253174b303957ab16352f645d2b1c42161a0c41b",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 300,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 0,
+      "lightingMix": 0,
+      "logicalRGBAuthoritySHA256": "79e971ea331047b4b53ec050253174b303957ab16352f645d2b1c42161a0c41b",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 301,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 1,
+      "lightingMix": 0.00042179570240794727,
+      "logicalRGBAuthoritySHA256": "9edf938357361605248bc5edef2b2b8377dfa4c53b6900ccefc530bcc50392b0",
+      "firstBackgroundRowRGB": [
+        10,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 302,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 2,
+      "lightingMix": 0.0016736853471547347,
+      "logicalRGBAuthoritySHA256": "6b80f13c7e9a98aba9e421f2233d43742b826348935b57089ff8a9de03cf5dd8",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 303,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 3,
+      "lightingMix": 0.0037354227405247808,
+      "logicalRGBAuthoritySHA256": "34be58702f3c6f06816a93dad4c6538ebf0ce196b9a39fb6b32fcc7ad6196ae0",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 304,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 4,
+      "lightingMix": 0.006586761688802504,
+      "logicalRGBAuthoritySHA256": "40c1852f40a4082b37573b3c1f9442042914fb8b8b3843cfd21d3a8197aa0f79",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 305,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 5,
+      "lightingMix": 0.010207455998272323,
+      "logicalRGBAuthoritySHA256": "b693e05aa08c918db578159f6e633bb9136c318ad03399dec106a9f651254a67",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 306,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 6,
+      "lightingMix": 0.014577259475218658,
+      "logicalRGBAuthoritySHA256": "b3eec71ed2c4b9c69683587df23f740b73121f251da793b6c7af6719ac555130",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 307,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 7,
+      "lightingMix": 0.019675925925925927,
+      "logicalRGBAuthoritySHA256": "c01112433a772e14ddfd241334126ba7a7c3004e4b5f67874697e2c43b06726b",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 308,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 8,
+      "lightingMix": 0.025483209156678538,
+      "logicalRGBAuthoritySHA256": "79b66d17aa3c9a5d32b9b48b4f8c9e46ea61cdf5a23ae43fcb06309a7ed5cb97",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 309,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 9,
+      "lightingMix": 0.03197886297376093,
+      "logicalRGBAuthoritySHA256": "d0bb7ad848330dbf069912e092e3c4ec74ec09c8d1834c8f97f9b2877bb9e916",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 310,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 10,
+      "lightingMix": 0.039142641183457505,
+      "logicalRGBAuthoritySHA256": "b908223eef04c81d80c8559e7c8b036da0914577228f30cb2c3d366ac6cedbdf",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 311,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 11,
+      "lightingMix": 0.0469542975920527,
+      "logicalRGBAuthoritySHA256": "85469747b6356d9be132db12ac054a77454b9573322214be23893e4026229624",
+      "firstBackgroundRowRGB": [
+        10,
+        14,
+        17
+      ]
+    },
+    {
+      "outputFrame": 312,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 12,
+      "lightingMix": 0.0553935860058309,
+      "logicalRGBAuthoritySHA256": "03180110761154770e7ceee535b451c28d19f48654e81a9e94d522130d9d6b48",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 313,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 13,
+      "lightingMix": 0.06444026023107656,
+      "logicalRGBAuthoritySHA256": "1be901961fca40379b551f2f5d9db38ff5e1c44cf60d8740eecfa43cb6086a6f",
+      "firstBackgroundRowRGB": [
+        10,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 314,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 14,
+      "lightingMix": 0.07407407407407407,
+      "logicalRGBAuthoritySHA256": "a98751e4f3ae638562b26e29dd97568bc91657fc190b4a4819d4fe8ced8d5144",
+      "firstBackgroundRowRGB": [
+        10,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 315,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 15,
+      "lightingMix": 0.08427478134110787,
+      "logicalRGBAuthoritySHA256": "d4348f6b29b679f7cc78f7d5c3206d03dabd100216f3cc8190e3b2e013791798",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 316,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 16,
+      "lightingMix": 0.09502213583846235,
+      "logicalRGBAuthoritySHA256": "aeca504a44ed3ef486ef5d4163e9ca16fc6336ad60e94d3e19371239aee9ce2d",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 317,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 17,
+      "lightingMix": 0.10629589137242199,
+      "logicalRGBAuthoritySHA256": "8c458cd7d78efb3c1e3c1424e2c243f7ee314532a21617d0821e2ea9bf9fff33",
+      "firstBackgroundRowRGB": [
+        11,
+        15,
+        17
+      ]
+    },
+    {
+      "outputFrame": 318,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 18,
+      "lightingMix": 0.11807580174927114,
+      "logicalRGBAuthoritySHA256": "f5ebe6fad66e1b1e8f48b8c91cada5f44e912df048836cc48b9cf6c920204dbf",
+      "firstBackgroundRowRGB": [
+        11,
+        16,
+        18
+      ]
+    },
+    {
+      "outputFrame": 319,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 19,
+      "lightingMix": 0.13034162077529424,
+      "logicalRGBAuthoritySHA256": "529f10df7b5b1773791f9ec24dc4b313eaa7cbdaa1ad8e6eb6f0a3b4197534de",
+      "firstBackgroundRowRGB": [
+        12,
+        16,
+        19
+      ]
+    },
+    {
+      "outputFrame": 320,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 20,
+      "lightingMix": 0.14307310225677572,
+      "logicalRGBAuthoritySHA256": "7390203ca963157de8f2756fc284bc58cfccbc1a04bc80f53bae623a5ac05a38",
+      "firstBackgroundRowRGB": [
+        12,
+        17,
+        19
+      ]
+    },
+    {
+      "outputFrame": 321,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 21,
+      "lightingMix": 0.15625,
+      "logicalRGBAuthoritySHA256": "653e9a6b0fd2ce2e11c3b1a3b19d3d0abc09e6426e04f8a090479c15eea02fec",
+      "firstBackgroundRowRGB": [
+        13,
+        17,
+        20
+      ]
+    },
+    {
+      "outputFrame": 322,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 22,
+      "lightingMix": 0.1698520678112515,
+      "logicalRGBAuthoritySHA256": "fc9870c980793f5f36b17df7c3877dae432a853dd7c83e0c834fdc007276c189",
+      "firstBackgroundRowRGB": [
+        13,
+        18,
+        21
+      ]
+    },
+    {
+      "outputFrame": 323,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 23,
+      "lightingMix": 0.18385905949681464,
+      "logicalRGBAuthoritySHA256": "f1db13a89a9ef7bfd45b6d558f563fa83570f284f2c6db0a44413aae77fd50f9",
+      "firstBackgroundRowRGB": [
+        14,
+        19,
+        22
+      ]
+    },
+    {
+      "outputFrame": 324,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 24,
+      "lightingMix": 0.19825072886297376,
+      "logicalRGBAuthoritySHA256": "cdc44e110e898142aafa5b8c310d7f3796fa07c5522eab7fad6e6f12b37e0f98",
+      "firstBackgroundRowRGB": [
+        15,
+        20,
+        22
+      ]
+    },
+    {
+      "outputFrame": 325,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 25,
+      "lightingMix": 0.21300682971601337,
+      "logicalRGBAuthoritySHA256": "53843934b387c902bb11927cc6b84a1e4adfb6d01eaf4cca92dd38705cbbc7c2",
+      "firstBackgroundRowRGB": [
+        17,
+        21,
+        24
+      ]
+    },
+    {
+      "outputFrame": 326,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 26,
+      "lightingMix": 0.2281071158622179,
+      "logicalRGBAuthoritySHA256": "54bd78e538b17881011bd2d60ace828522c8d8239aa18b79dc85d5ad3ffad952",
+      "firstBackgroundRowRGB": [
+        18,
+        22,
+        25
+      ]
+    },
+    {
+      "outputFrame": 327,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 27,
+      "lightingMix": 0.24353134110787178,
+      "logicalRGBAuthoritySHA256": "14f4cd5d9feeb1c66b62c1d58ab8e989b5ee345e17f7a1b7ce5d83a70aa87773",
+      "firstBackgroundRowRGB": [
+        18,
+        23,
+        26
+      ]
+    },
+    {
+      "outputFrame": 328,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 28,
+      "lightingMix": 0.25925925925925924,
+      "logicalRGBAuthoritySHA256": "dc534fcac5bd19a2ba4feec1878260f156534f2a52b354234e6a158ace447ab7",
+      "firstBackgroundRowRGB": [
+        20,
+        24,
+        28
+      ]
+    },
+    {
+      "outputFrame": 329,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 29,
+      "lightingMix": 0.2752706241226649,
+      "logicalRGBAuthoritySHA256": "451099cc2089a446ae4dab818232abe3f3e57a94005aa900f23afec5b99213d7",
+      "firstBackgroundRowRGB": [
+        22,
+        26,
+        29
+      ]
+    },
+    {
+      "outputFrame": 330,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 30,
+      "lightingMix": 0.2915451895043732,
+      "logicalRGBAuthoritySHA256": "23da3924fc11cc846b6bbd65c86da714ef7770749dc4f2b23de3412d522e6ca0",
+      "firstBackgroundRowRGB": [
+        23,
+        27,
+        32
+      ]
+    },
+    {
+      "outputFrame": 331,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 31,
+      "lightingMix": 0.3080627092106684,
+      "logicalRGBAuthoritySHA256": "6ab2f2e4f123e32f54104e3fbae47b2c9843f3e5a745702cc65bc0b7ef4e2214",
+      "firstBackgroundRowRGB": [
+        25,
+        28,
+        33
+      ]
+    },
+    {
+      "outputFrame": 332,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 32,
+      "lightingMix": 0.32480293704783497,
+      "logicalRGBAuthoritySHA256": "1edf7b3cbccf5c7f7a6df91b7734b74bb79e5fd5f9fa835e19fdc7e5a33f29cd",
+      "firstBackgroundRowRGB": [
+        27,
+        30,
+        35
+      ]
+    },
+    {
+      "outputFrame": 333,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 33,
+      "lightingMix": 0.3417456268221574,
+      "logicalRGBAuthoritySHA256": "90263d5cbb237e4a063c27238b6f16734504cf662cb9932754f4203b2000b69a",
+      "firstBackgroundRowRGB": [
+        29,
+        32,
+        37
+      ]
+    },
+    {
+      "outputFrame": 334,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 34,
+      "lightingMix": 0.3588705323399201,
+      "logicalRGBAuthoritySHA256": "9718ae152d280020d8b9fa3b127d4871fe2530e88eb313e112cab50bbd693a0e",
+      "firstBackgroundRowRGB": [
+        31,
+        34,
+        40
+      ]
+    },
+    {
+      "outputFrame": 335,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 35,
+      "lightingMix": 0.37615740740740744,
+      "logicalRGBAuthoritySHA256": "4eff356cf5a966c37f979504e4517c2aca37dc5cee45d22a0905c4a5ab553790",
+      "firstBackgroundRowRGB": [
+        34,
+        36,
+        42
+      ]
+    },
+    {
+      "outputFrame": 336,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 36,
+      "lightingMix": 0.39358600583090375,
+      "logicalRGBAuthoritySHA256": "e67c3c00fdd681c1e8ced102d47da0c03a46fb564d1a24b2eacafc8c6a5c6da7",
+      "firstBackgroundRowRGB": [
+        37,
+        39,
+        46
+      ]
+    },
+    {
+      "outputFrame": 337,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 37,
+      "lightingMix": 0.41113608141669367,
+      "logicalRGBAuthoritySHA256": "179ae22c6ee56f1bc93928d51190e5f96b46f88fc9e595f5e03f821bda57b0c7",
+      "firstBackgroundRowRGB": [
+        39,
+        40,
+        48
+      ]
+    },
+    {
+      "outputFrame": 338,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 38,
+      "lightingMix": 0.4287873879710615,
+      "logicalRGBAuthoritySHA256": "9db861296c27a7852ee3a0038b3ad257c6c4965d6a9bcd198b0f6992fa127a07",
+      "firstBackgroundRowRGB": [
+        42,
+        44,
+        52
+      ]
+    },
+    {
+      "outputFrame": 339,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 39,
+      "lightingMix": 0.4465196793002915,
+      "logicalRGBAuthoritySHA256": "5fb8ebff462801fd7a864539cc808e3ff01872768f6b517fdce204a914f4c64a",
+      "firstBackgroundRowRGB": [
+        46,
+        46,
+        55
+      ]
+    },
+    {
+      "outputFrame": 340,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 40,
+      "lightingMix": 0.4643127092106683,
+      "logicalRGBAuthoritySHA256": "14099539b50839c8aad0820393d87720f51837f39c71477b81d5a0ffd20e67c2",
+      "firstBackgroundRowRGB": [
+        49,
+        49,
+        58
+      ]
+    },
+    {
+      "outputFrame": 341,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 41,
+      "lightingMix": 0.48214623150847635,
+      "logicalRGBAuthoritySHA256": "df9917a856f1539a31dfa881f2b43d6b50a99d821864f844c2c3171468ae413f",
+      "firstBackgroundRowRGB": [
+        52,
+        52,
+        62
+      ]
+    },
+    {
+      "outputFrame": 342,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 42,
+      "lightingMix": 0.5,
+      "logicalRGBAuthoritySHA256": "327e63076c905a07ef30a4e035e8de324e3d7d85e245986f88f21b791aa5bfea",
+      "firstBackgroundRowRGB": [
+        55,
+        55,
+        65
+      ]
+    },
+    {
+      "outputFrame": 343,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 43,
+      "lightingMix": 0.5178537684915235,
+      "logicalRGBAuthoritySHA256": "03ba0e947c27331723c1ea505cf91fd1c85904f05e7ca38609e0f19ce36211ca",
+      "firstBackgroundRowRGB": [
+        59,
+        59,
+        69
+      ]
+    },
+    {
+      "outputFrame": 344,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 44,
+      "lightingMix": 0.5356872907893316,
+      "logicalRGBAuthoritySHA256": "36eef3306fdd4323b6acea6f24b9a6dc4eb71a5a5462524e9adc271f05e0b48d",
+      "firstBackgroundRowRGB": [
+        62,
+        62,
+        75
+      ]
+    },
+    {
+      "outputFrame": 345,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 45,
+      "lightingMix": 0.5534803206997084,
+      "logicalRGBAuthoritySHA256": "aa25c98c300ee23f3c1f2f67968c476f91c8b08721ed565d47d8c8529f6c44b0",
+      "firstBackgroundRowRGB": [
+        68,
+        65,
+        80
+      ]
+    },
+    {
+      "outputFrame": 346,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 46,
+      "lightingMix": 0.5712126120289386,
+      "logicalRGBAuthoritySHA256": "748f12c2d83b7203f5718b61f37b6be2e58404b0c0768aef97d69c1c4f7d721c",
+      "firstBackgroundRowRGB": [
+        72,
+        69,
+        85
+      ]
+    },
+    {
+      "outputFrame": 347,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 47,
+      "lightingMix": 0.5888639185833064,
+      "logicalRGBAuthoritySHA256": "3ce4ed750096a39d4e88a66fccff2e3cad258e98cc76df94e31129d1cc410e7e",
+      "firstBackgroundRowRGB": [
+        75,
+        72,
+        90
+      ]
+    },
+    {
+      "outputFrame": 348,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 48,
+      "lightingMix": 0.6064139941690961,
+      "logicalRGBAuthoritySHA256": "f3d6aef1e9a20c235b1d138d513e1828b8e0cfbb9636bfff703898a1857c9018",
+      "firstBackgroundRowRGB": [
+        80,
+        77,
+        94
+      ]
+    },
+    {
+      "outputFrame": 349,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 49,
+      "lightingMix": 0.6238425925925927,
+      "logicalRGBAuthoritySHA256": "0aaa31cf3a1b894f2895de88d68b229585053a06b163fdb919cbba3669b22d97",
+      "firstBackgroundRowRGB": [
+        85,
+        81,
+        98
+      ]
+    },
+    {
+      "outputFrame": 350,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 50,
+      "lightingMix": 0.6411294676600798,
+      "logicalRGBAuthoritySHA256": "f172ea6477a926b0eca7d276cd7bc4e83b9882deeff55304f47d511bc6b0de21",
+      "firstBackgroundRowRGB": [
+        89,
+        84,
+        103
+      ]
+    },
+    {
+      "outputFrame": 351,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 51,
+      "lightingMix": 0.6582543731778425,
+      "logicalRGBAuthoritySHA256": "d791ee5221bbf4bbb7c7413c0042c265f1511b02ae4905ccd2d13fd78b779110",
+      "firstBackgroundRowRGB": [
+        93,
+        88,
+        107
+      ]
+    },
+    {
+      "outputFrame": 352,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 52,
+      "lightingMix": 0.675197062952165,
+      "logicalRGBAuthoritySHA256": "ef3fd7231970e470677cb4e10486be6932fe772c7cb0a59171bbf19faa87e84a",
+      "firstBackgroundRowRGB": [
+        98,
+        93,
+        114
+      ]
+    },
+    {
+      "outputFrame": 353,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 53,
+      "lightingMix": 0.6919372907893315,
+      "logicalRGBAuthoritySHA256": "f9be2d8fd7f7f3bd7aa9ffdc1e2181a7711d085eec3175eec75d1df847662c20",
+      "firstBackgroundRowRGB": [
+        103,
+        95,
+        118
+      ]
+    },
+    {
+      "outputFrame": 354,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 54,
+      "lightingMix": 0.7084548104956269,
+      "logicalRGBAuthoritySHA256": "85ad396bd20ab9a63ed2b35f4f9caa6e6b5f86d72d0831923007fa1830b9580e",
+      "firstBackgroundRowRGB": [
+        109,
+        101,
+        125
+      ]
+    },
+    {
+      "outputFrame": 355,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 55,
+      "lightingMix": 0.7247293758773351,
+      "logicalRGBAuthoritySHA256": "2c722711239d852a66af3c80e1f1781d1ebe25f443c623997ff818172c484d6b",
+      "firstBackgroundRowRGB": [
+        113,
+        104,
+        129
+      ]
+    },
+    {
+      "outputFrame": 356,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 56,
+      "lightingMix": 0.7407407407407407,
+      "logicalRGBAuthoritySHA256": "e339775660eadb5b626da7ac154b8415bc679bc3ea0332fc5c6e9065e383e4f1",
+      "firstBackgroundRowRGB": [
+        116,
+        108,
+        134
+      ]
+    },
+    {
+      "outputFrame": 357,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 57,
+      "lightingMix": 0.7564686588921283,
+      "logicalRGBAuthoritySHA256": "36138b561854225f965a45484af01eb103028d56b35b4e36d1c95fc6e22ed864",
+      "firstBackgroundRowRGB": [
+        123,
+        114,
+        141
+      ]
+    },
+    {
+      "outputFrame": 358,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 58,
+      "lightingMix": 0.7718928841377821,
+      "logicalRGBAuthoritySHA256": "9b1cf3bddcec9d52afe9f8e3fe332bb6ea2645f6c07370c5d8819c2d03b2548a",
+      "firstBackgroundRowRGB": [
+        129,
+        119,
+        146
+      ]
+    },
+    {
+      "outputFrame": 359,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 59,
+      "lightingMix": 0.7869931702839865,
+      "logicalRGBAuthoritySHA256": "9a295b6cec8ed90263b21657792d22750ff53c56d6963a8441898ca6503a7d83",
+      "firstBackgroundRowRGB": [
+        133,
+        122,
+        153
+      ]
+    },
+    {
+      "outputFrame": 360,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 60,
+      "lightingMix": 0.8017492711370262,
+      "logicalRGBAuthoritySHA256": "44fcc43482a954c3848df5f77278b96eb5cdd2fcde81e92482239e4c6bc7108f",
+      "firstBackgroundRowRGB": [
+        139,
+        126,
+        155
+      ]
+    },
+    {
+      "outputFrame": 361,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 61,
+      "lightingMix": 0.8161409405031854,
+      "logicalRGBAuthoritySHA256": "7f3df61dd17cfa65ad6e6265e7d768298e340ab7a953ee628c5e711c93874d86",
+      "firstBackgroundRowRGB": [
+        143,
+        132,
+        161
+      ]
+    },
+    {
+      "outputFrame": 362,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 62,
+      "lightingMix": 0.8301479321887485,
+      "logicalRGBAuthoritySHA256": "6bb1fec662ed718ad3bf4e3779f8e027f83c72b7928d381dfac409fcf9954684",
+      "firstBackgroundRowRGB": [
+        148,
+        134,
+        167
+      ]
+    },
+    {
+      "outputFrame": 363,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 63,
+      "lightingMix": 0.84375,
+      "logicalRGBAuthoritySHA256": "a3c852465ac4dd2a066bc0f8ee82f864ec26eb2eec8927c3254b4030ffe77125",
+      "firstBackgroundRowRGB": [
+        154,
+        139,
+        173
+      ]
+    },
+    {
+      "outputFrame": 364,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 64,
+      "lightingMix": 0.8569268977432242,
+      "logicalRGBAuthoritySHA256": "ad0ef4d2a18150db102da4e138792f814ac9eb17eb4759dadff7b27d20d89567",
+      "firstBackgroundRowRGB": [
+        159,
+        144,
+        178
+      ]
+    },
+    {
+      "outputFrame": 365,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 65,
+      "lightingMix": 0.8696583792247058,
+      "logicalRGBAuthoritySHA256": "eb83d6e9f0e51ebb62808fc6c31f0d470083ccc86ba7ba5af558746b17cc762f",
+      "firstBackgroundRowRGB": [
+        163,
+        148,
+        180
+      ]
+    },
+    {
+      "outputFrame": 366,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 66,
+      "lightingMix": 0.8819241982507289,
+      "logicalRGBAuthoritySHA256": "939a395dac5ea60e988e3ba3bd0fee8004a3f5fb689206c6339db8cf6c6e9857",
+      "firstBackgroundRowRGB": [
+        167,
+        152,
+        188
+      ]
+    },
+    {
+      "outputFrame": 367,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 67,
+      "lightingMix": 0.8937041086275781,
+      "logicalRGBAuthoritySHA256": "786c320b54d2b454fab7970604292c8ca88017ab80fcc8bcbf029fef5efe2ca8",
+      "firstBackgroundRowRGB": [
+        171,
+        156,
+        193
+      ]
+    },
+    {
+      "outputFrame": 368,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 68,
+      "lightingMix": 0.9049778641615376,
+      "logicalRGBAuthoritySHA256": "86eec8c3d3985b40bc71b171cc3cdf857e55fbcb822bc367700292a7ae186769",
+      "firstBackgroundRowRGB": [
+        175,
+        159,
+        197
+      ]
+    },
+    {
+      "outputFrame": 369,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 69,
+      "lightingMix": 0.915725218658892,
+      "logicalRGBAuthoritySHA256": "9396b6bb18db9baca9896f0253a7594759ce8a8b2cd342b23946a9fb61d8f4bf",
+      "firstBackgroundRowRGB": [
+        180,
+        164,
+        201
+      ]
+    },
+    {
+      "outputFrame": 370,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 70,
+      "lightingMix": 0.925925925925926,
+      "logicalRGBAuthoritySHA256": "bdf97b3124ea7516a5ea71b7bc31804f01530e3d1fbec0999d0b9b1220b0476a",
+      "firstBackgroundRowRGB": [
+        184,
+        167,
+        205
+      ]
+    },
+    {
+      "outputFrame": 371,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 71,
+      "lightingMix": 0.9355597397689235,
+      "logicalRGBAuthoritySHA256": "1818e886f22d7a7211e9567fa8fead6a00469377039173c9683798dd31220663",
+      "firstBackgroundRowRGB": [
+        187,
+        171,
+        211
+      ]
+    },
+    {
+      "outputFrame": 372,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 72,
+      "lightingMix": 0.9446064139941691,
+      "logicalRGBAuthoritySHA256": "02f15872085f12cc4de6d77ab822f0b29f0a953b5d7d0e151d3bbb717c6c3371",
+      "firstBackgroundRowRGB": [
+        193,
+        174,
+        218
+      ]
+    },
+    {
+      "outputFrame": 373,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 73,
+      "lightingMix": 0.9530457024079473,
+      "logicalRGBAuthoritySHA256": "c7692462d814a473d427cd56dfec4c3d3d4320fe3958399828b69b74cf449b91",
+      "firstBackgroundRowRGB": [
+        197,
+        178,
+        219
+      ]
+    },
+    {
+      "outputFrame": 374,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 74,
+      "lightingMix": 0.9608573588165424,
+      "logicalRGBAuthoritySHA256": "dec904c549bd050a78902ee493d88f6bf4c94bb9f233565164cfdd1fc009419d",
+      "firstBackgroundRowRGB": [
+        200,
+        181,
+        225
+      ]
+    },
+    {
+      "outputFrame": 375,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 75,
+      "lightingMix": 0.968021137026239,
+      "logicalRGBAuthoritySHA256": "17bf0d53c15edd78f329c5748f61f604ff8834a5c031f7f461990fcd7ea4ee91",
+      "firstBackgroundRowRGB": [
+        202,
+        183,
+        225
+      ]
+    },
+    {
+      "outputFrame": 376,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 76,
+      "lightingMix": 0.9745167908433215,
+      "logicalRGBAuthoritySHA256": "34db1297500b51a0549f834752440afb28a120bd0199f92a0af2df01aff43a8e",
+      "firstBackgroundRowRGB": [
+        205,
+        186,
+        228
+      ]
+    },
+    {
+      "outputFrame": 377,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 77,
+      "lightingMix": 0.9803240740740741,
+      "logicalRGBAuthoritySHA256": "4af23fdd32459455179f35a962ca46d1df58670052a93538d1d65345bb7ea4e4",
+      "firstBackgroundRowRGB": [
+        209,
+        189,
+        231
+      ]
+    },
+    {
+      "outputFrame": 378,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 78,
+      "lightingMix": 0.9854227405247813,
+      "logicalRGBAuthoritySHA256": "ff79a45eaab6882cc13ff1206c2bef8f7b0f584e2c73e8494bb5442a6957ee71",
+      "firstBackgroundRowRGB": [
+        210,
+        190,
+        232
+      ]
+    },
+    {
+      "outputFrame": 379,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 79,
+      "lightingMix": 0.9897925440017277,
+      "logicalRGBAuthoritySHA256": "cc4e73e27c98b14e406f8e22463581619bb1d8533d4e0fe3fce75e3cac5098bb",
+      "firstBackgroundRowRGB": [
+        212,
+        193,
+        235
+      ]
+    },
+    {
+      "outputFrame": 380,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 80,
+      "lightingMix": 0.9934132383111975,
+      "logicalRGBAuthoritySHA256": "20a7c9b4ff815f441821c7e1af169c36efee71de180d4a96e892ba267b054615",
+      "firstBackgroundRowRGB": [
+        214,
+        194,
+        237
+      ]
+    },
+    {
+      "outputFrame": 381,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 81,
+      "lightingMix": 0.9962645772594753,
+      "logicalRGBAuthoritySHA256": "c17f7bb38adf04826746623661881773dba6d15fb5d46c96faede9d6e2af4da6",
+      "firstBackgroundRowRGB": [
+        215,
+        195,
+        238
+      ]
+    },
+    {
+      "outputFrame": 382,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 82,
+      "lightingMix": 0.9983263146528453,
+      "logicalRGBAuthoritySHA256": "8fe8ebdcbdc66057dbc56e79c722e917eecfaeb1b8eac7c30ff5d3fe77e5f717",
+      "firstBackgroundRowRGB": [
+        217,
+        196,
+        245
+      ]
+    },
+    {
+      "outputFrame": 383,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 83,
+      "lightingMix": 0.999578204297592,
+      "logicalRGBAuthoritySHA256": "7fced3c97ce0982d95ecd91cca887a320fbb43f10981dda4186ce453a4d7b6a6",
+      "firstBackgroundRowRGB": [
+        217,
+        196,
+        245
+      ]
+    },
+    {
+      "outputFrame": 384,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 84,
+      "lightingMix": 1,
+      "logicalRGBAuthoritySHA256": "4a67deb735a359d74252cd0744f19283b9f039407c5b525f6487150b4681d163",
+      "firstBackgroundRowRGB": [
+        218,
+        197,
+        246
+      ]
+    },
+    {
+      "outputFrame": 385,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 85,
+      "lightingMix": 1,
+      "logicalRGBAuthoritySHA256": "b00ac8f5e1eae2d5ff317de0223019819c0ad4997753e63c14b71c4a78a8e666",
+      "firstBackgroundRowRGB": [
+        218,
+        197,
+        246
+      ]
+    },
+    {
+      "outputFrame": 386,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 86,
+      "lightingMix": 1,
+      "logicalRGBAuthoritySHA256": "e0613fcd44270bc7d697a1128825e5cc2b798649038565b06725812bfb0858f7",
+      "firstBackgroundRowRGB": [
+        218,
+        197,
+        246
+      ]
+    },
+    {
+      "outputFrame": 387,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 87,
+      "lightingMix": 1,
+      "logicalRGBAuthoritySHA256": "b2f2fd1322d5a887065ab9617dfb5ffa3a50762ab2a515faab30bb9057af5ed6",
+      "firstBackgroundRowRGB": [
+        218,
+        197,
+        246
+      ]
+    },
+    {
+      "outputFrame": 388,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 88,
+      "lightingMix": 1,
+      "logicalRGBAuthoritySHA256": "bdb299f628b7f0a68b097b51be79704536cde2a1f612a77c8655e93a85decee5",
+      "firstBackgroundRowRGB": [
+        218,
+        197,
+        246
+      ]
+    },
+    {
+      "outputFrame": 389,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 89,
+      "lightingMix": 1,
+      "logicalRGBAuthoritySHA256": "359d08e369e5adfe245a4ad9f110c76daee9a551278df30ad116fedb1759eb63",
+      "firstBackgroundRowRGB": [
+        218,
+        198,
+        244
+      ]
+    },
+    {
+      "outputFrame": 390,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 90,
+      "lightingMix": 1,
+      "logicalRGBAuthoritySHA256": "841ef75b34cda563d2c1d3fa3418cc33d808cb51f2b9d8235eff5d7c5bae5fa3",
+      "firstBackgroundRowRGB": [
+        218,
+        197,
+        246
+      ]
+    },
+    {
+      "outputFrame": 391,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 91,
+      "lightingMix": 1,
+      "logicalRGBAuthoritySHA256": "d647031f423561fe3689d1bc6672a710d1649b615619fb6c67442967a9d7daca",
+      "firstBackgroundRowRGB": [
+        218,
+        198,
+        244
+      ]
+    },
+    {
+      "outputFrame": 392,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 92,
+      "lightingMix": 1,
+      "logicalRGBAuthoritySHA256": "dceccf0445d65f496eec842715cb6c5d3e389c3708e231094fcbb9e88b3334f2",
+      "firstBackgroundRowRGB": [
+        218,
+        197,
+        246
+      ]
+    },
+    {
+      "outputFrame": 393,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 93,
+      "lightingMix": 1,
+      "logicalRGBAuthoritySHA256": "4896b6caa75cb6fbe29c71095967b4bb902504cce0944c5dddc12b03140494d8",
+      "firstBackgroundRowRGB": [
+        218,
+        197,
+        246
+      ]
+    },
+    {
+      "outputFrame": 394,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 94,
+      "lightingMix": 1,
+      "logicalRGBAuthoritySHA256": "9913c138ab414b55328ab94f640a725f39797a65254c1e3e5f4514a175d445fb",
+      "firstBackgroundRowRGB": [
+        218,
+        197,
+        246
+      ]
+    },
+    {
+      "outputFrame": 395,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 95,
+      "lightingMix": 1,
+      "logicalRGBAuthoritySHA256": "b75c3edade5b52f4898c66a2741664f30ed606fec0863ddb72164b17471f5553",
+      "firstBackgroundRowRGB": [
+        218,
+        197,
+        246
+      ]
+    },
+    {
+      "outputFrame": 396,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 96,
+      "lightingMix": 1,
+      "logicalRGBAuthoritySHA256": "108749d7e7b8c99bddeb7b953e4cc8e7d03f3817c3e8a429d6e4728b3b04a35f",
+      "firstBackgroundRowRGB": [
+        218,
+        198,
+        244
+      ]
+    },
+    {
+      "outputFrame": 397,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 97,
+      "lightingMix": 1,
+      "logicalRGBAuthoritySHA256": "e2031b3e19d2e2979096f7c92d8cd67881d749311d32ae258acdfc44492f085f",
+      "firstBackgroundRowRGB": [
+        218,
+        198,
+        244
+      ]
+    },
+    {
+      "outputFrame": 398,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 98,
+      "lightingMix": 1,
+      "logicalRGBAuthoritySHA256": "e62847ee37e913eb376f5805c8e253070c697ac6d2375aeb9d12d9e6e1f1b61f",
+      "firstBackgroundRowRGB": [
+        218,
+        198,
+        244
+      ]
+    },
+    {
+      "outputFrame": 399,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 99,
+      "lightingMix": 1,
+      "logicalRGBAuthoritySHA256": "84faf073f0ce2f3ecb1337edc1adab2fc0de50d95754d8760c8d2adf3b3d78c9",
+      "firstBackgroundRowRGB": [
+        218,
+        198,
+        244
+      ]
+    },
+    {
+      "outputFrame": 400,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 100,
+      "lightingMix": 1,
+      "logicalRGBAuthoritySHA256": "cc76af0b8eb79ad3195b6d47930cf500a7842e224b5a5c95e8c7364368d20a74",
+      "firstBackgroundRowRGB": [
+        218,
+        198,
+        244
+      ]
+    },
+    {
+      "outputFrame": 401,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 101,
+      "lightingMix": 1,
+      "logicalRGBAuthoritySHA256": "6b0243d18a0e90a32cd13d47e0a44e8dcc475a0a7f1fa4e1789a6f58adcda2e1",
+      "firstBackgroundRowRGB": [
+        218,
+        198,
+        244
+      ]
+    },
+    {
+      "outputFrame": 402,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 102,
+      "lightingMix": 1,
+      "logicalRGBAuthoritySHA256": "4965210a36002292affc0488137ce3597a7315e7209ae06442b569d3052b31d2",
+      "firstBackgroundRowRGB": [
+        218,
+        198,
+        244
+      ]
+    },
+    {
+      "outputFrame": 403,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 103,
+      "lightingMix": 1,
+      "logicalRGBAuthoritySHA256": "7a899502c8b43284178846daf93d5d8382c22f4f5b46fe42d512259991de5325",
+      "firstBackgroundRowRGB": [
+        218,
+        198,
+        244
+      ]
+    },
+    {
+      "outputFrame": 404,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 104,
+      "lightingMix": 1,
+      "logicalRGBAuthoritySHA256": "29319955100b6235bcf7e8d67df5cbe3950be79e4179ae8b15f7de2d0190399c",
+      "firstBackgroundRowRGB": [
+        218,
+        198,
+        244
+      ]
+    },
+    {
+      "outputFrame": 405,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 105,
+      "lightingMix": 1,
+      "logicalRGBAuthoritySHA256": "753feec400000609ea0a767a3838b0d14c9b04b1428b1a3114aff5cd00236225",
+      "firstBackgroundRowRGB": [
+        218,
+        198,
+        244
+      ]
+    },
+    {
+      "outputFrame": 406,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 106,
+      "lightingMix": 1,
+      "logicalRGBAuthoritySHA256": "2ef11eaddb83dc9ae9d70fdfbd44b0b87a4e4d7d82fec6cfb795db8a85b35697",
+      "firstBackgroundRowRGB": [
+        218,
+        198,
+        244
+      ]
+    },
+    {
+      "outputFrame": 407,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 107,
+      "lightingMix": 1,
+      "logicalRGBAuthoritySHA256": "ccb6c4d9a98fc3a77b17b405ad162cce9d124f64135e4f2dea386b9634f89088",
+      "firstBackgroundRowRGB": [
+        218,
+        198,
+        244
+      ]
+    },
+    {
+      "outputFrame": 408,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 108,
+      "lightingMix": 1,
+      "logicalRGBAuthoritySHA256": "6664bb4c27cf5d8637cb6c70fb3ce7597585f31341136cc29ca44809c54f04f1",
+      "firstBackgroundRowRGB": [
+        218,
+        198,
+        244
+      ]
+    },
+    {
+      "outputFrame": 409,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 109,
+      "lightingMix": 1,
+      "logicalRGBAuthoritySHA256": "8f0c6ff705d65c28dd87cf057b39b58f88813480b27b37c1aa328a3368dd5239",
+      "firstBackgroundRowRGB": [
+        218,
+        198,
+        244
+      ]
+    },
+    {
+      "outputFrame": 410,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 110,
+      "lightingMix": 1,
+      "logicalRGBAuthoritySHA256": "d4ffbfc0b1a781749b07deb7c3972c60ea8caf127e1d3302e7f1bf5504fd43b2",
+      "firstBackgroundRowRGB": [
+        218,
+        198,
+        244
+      ]
+    },
+    {
+      "outputFrame": 411,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 111,
+      "lightingMix": 1,
+      "logicalRGBAuthoritySHA256": "a393fb221c3a63b1f6ec10c5916fe71be4b165804fe4cacb99948ec88ea863ea",
+      "firstBackgroundRowRGB": [
+        218,
+        198,
+        244
+      ]
+    },
+    {
+      "outputFrame": 412,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 112,
+      "lightingMix": 1,
+      "logicalRGBAuthoritySHA256": "66511c9268ec5ac43137cf38a39bf32c34d3b681de96b74c94c60de463856753",
+      "firstBackgroundRowRGB": [
+        218,
+        198,
+        244
+      ]
+    },
+    {
+      "outputFrame": 413,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 113,
+      "lightingMix": 1,
+      "logicalRGBAuthoritySHA256": "92811fbe00e07a033b148f58778b2462b1bb0b7b3f172962fb3bf14b1cce3903",
+      "firstBackgroundRowRGB": [
+        218,
+        198,
+        244
+      ]
+    },
+    {
+      "outputFrame": 414,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 114,
+      "lightingMix": 1,
+      "logicalRGBAuthoritySHA256": "191cf9568e33fbd4044b6e6e60a52d53b9c660bf0bb6a6588bf6866b15f53a53",
+      "firstBackgroundRowRGB": [
+        218,
+        198,
+        244
+      ]
+    },
+    {
+      "outputFrame": 415,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 115,
+      "lightingMix": 1,
+      "logicalRGBAuthoritySHA256": "10e0b1b19b5270774839044814d0a6044fcc02c4022be11cb252f0233aca1b61",
+      "firstBackgroundRowRGB": [
+        218,
+        198,
+        244
+      ]
+    },
+    {
+      "outputFrame": 416,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 116,
+      "lightingMix": 1,
+      "logicalRGBAuthoritySHA256": "e462e91a19da9453c3e539e349ff7d5af3c90cf164a4fdc7798c4a60a5f9ac54",
+      "firstBackgroundRowRGB": [
+        218,
+        198,
+        244
+      ]
+    },
+    {
+      "outputFrame": 417,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 117,
+      "lightingMix": 1,
+      "logicalRGBAuthoritySHA256": "370aeaf11b17f7f8fadebc971a3ef7fd89ed35ad55aca85959e7c7edf9951046",
+      "firstBackgroundRowRGB": [
+        218,
+        198,
+        244
+      ]
+    },
+    {
+      "outputFrame": 418,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 118,
+      "lightingMix": 1,
+      "logicalRGBAuthoritySHA256": "3c02697605ee4fd9bd168918990e8294a92d079cd08427f3ca6a157d827ce992",
+      "firstBackgroundRowRGB": [
+        218,
+        198,
+        244
+      ]
+    },
+    {
+      "outputFrame": 419,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 119,
+      "lightingMix": 1,
+      "logicalRGBAuthoritySHA256": "2430d8ce81c4aaab346dec791e4a0e7a5ebfb1a2cad8250fade0ea367aaa1852",
+      "firstBackgroundRowRGB": [
+        218,
+        198,
+        244
+      ]
+    },
+    {
+      "outputFrame": 420,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 120,
+      "lightingMix": 1,
+      "logicalRGBAuthoritySHA256": "d8ecce301db4a88b502e38e161efbd0558f774723df8d25afb56c4eb4467647d",
+      "firstBackgroundRowRGB": [
+        218,
+        198,
+        244
+      ]
+    },
+    {
+      "outputFrame": 421,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 121,
+      "lightingMix": 1,
+      "logicalRGBAuthoritySHA256": "0247e591506fa15a890aad2e7f5db39a505e8cdfeed931cdfbe8888118de6621",
+      "firstBackgroundRowRGB": [
+        218,
+        198,
+        244
+      ]
+    },
+    {
+      "outputFrame": 422,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 122,
+      "lightingMix": 1,
+      "logicalRGBAuthoritySHA256": "21138729fab40487ea08bbd3618944fb2a6a2405bddd2f0b380c25fc8f14be56",
+      "firstBackgroundRowRGB": [
+        218,
+        198,
+        244
+      ]
+    },
+    {
+      "outputFrame": 423,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 123,
+      "lightingMix": 1,
+      "logicalRGBAuthoritySHA256": "3cae91840d3519ec89ae2941ad14869421394b810bbf189a04bc52bdd8c32abd",
+      "firstBackgroundRowRGB": [
+        218,
+        198,
+        244
+      ]
+    },
+    {
+      "outputFrame": 424,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 124,
+      "lightingMix": 1,
+      "logicalRGBAuthoritySHA256": "7f704a42f5546de8cdc6561d378461b0ab0aa443f4da708ff213aa2c0d72d879",
+      "firstBackgroundRowRGB": [
+        218,
+        198,
+        244
+      ]
+    },
+    {
+      "outputFrame": 425,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 125,
+      "lightingMix": 1,
+      "logicalRGBAuthoritySHA256": "8dfc0cd2d4cf89079b311ee05496b5eb32f4af983e74ce2e7a69abd0f9424fe4",
+      "firstBackgroundRowRGB": [
+        218,
+        198,
+        244
+      ]
+    },
+    {
+      "outputFrame": 426,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 126,
+      "lightingMix": 1,
+      "logicalRGBAuthoritySHA256": "82beda288dd58d33f281369e3880c53afb0a9058dd86bb3f6265381a57de4cf2",
+      "firstBackgroundRowRGB": [
+        218,
+        198,
+        244
+      ]
+    },
+    {
+      "outputFrame": 427,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 127,
+      "lightingMix": 1,
+      "logicalRGBAuthoritySHA256": "8cd9b5e9ca69a741ec8687edc2eb049ca224484fb94fb6f93dde97c3cd144be5",
+      "firstBackgroundRowRGB": [
+        218,
+        198,
+        244
+      ]
+    },
+    {
+      "outputFrame": 428,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 128,
+      "lightingMix": 1,
+      "logicalRGBAuthoritySHA256": "33f5967d480cb768f515ae5b5d2a019a715b1b9da959867b43d09e7141274acc",
+      "firstBackgroundRowRGB": [
+        218,
+        198,
+        244
+      ]
+    },
+    {
+      "outputFrame": 429,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 129,
+      "lightingMix": 1,
+      "logicalRGBAuthoritySHA256": "53e25a17b6b7fbef5b90ff22d45050d4c28e89deb01c2ec583f5569f3b768f07",
+      "firstBackgroundRowRGB": [
+        218,
+        198,
+        244
+      ]
+    },
+    {
+      "outputFrame": 430,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 130,
+      "lightingMix": 1,
+      "logicalRGBAuthoritySHA256": "258c3694419c0a307ed1e8d33f0414fc28013f0959e9ca5907cee0bfa0f6cb67",
+      "firstBackgroundRowRGB": [
+        218,
+        198,
+        244
+      ]
+    },
+    {
+      "outputFrame": 431,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 131,
+      "lightingMix": 1,
+      "logicalRGBAuthoritySHA256": "14eb0f732dfe89ff30d34698c14e86915e92e2bbca193e2adc38dc8cc428f4b4",
+      "firstBackgroundRowRGB": [
+        218,
+        198,
+        244
+      ]
+    },
+    {
+      "outputFrame": 432,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 132,
+      "lightingMix": 1,
+      "logicalRGBAuthoritySHA256": "1033d9fec2f5dbbfa90995eadfab2fa7ac2a7d197f29e1e02a3ca7195ed3f852",
+      "firstBackgroundRowRGB": [
+        218,
+        198,
+        244
+      ]
+    },
+    {
+      "outputFrame": 433,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 133,
+      "lightingMix": 1,
+      "logicalRGBAuthoritySHA256": "ff7f42c29d0cd5fde3bfe959440f4557a9a5a551c2cd57bc8ca0a86d0e39bfdf",
+      "firstBackgroundRowRGB": [
+        218,
+        198,
+        244
+      ]
+    },
+    {
+      "outputFrame": 434,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 134,
+      "lightingMix": 1,
+      "logicalRGBAuthoritySHA256": "649124c56b2e2df361cf1cbe81303e7d9d870e42358e4fc8e6796f7c64370568",
+      "firstBackgroundRowRGB": [
+        218,
+        198,
+        244
+      ]
+    },
+    {
+      "outputFrame": 435,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 135,
+      "lightingMix": 1,
+      "logicalRGBAuthoritySHA256": "c327c957941d1b15f179e82c0351a93990cc7d75709906b617e0aae2e21a68e1",
+      "firstBackgroundRowRGB": [
+        218,
+        198,
+        244
+      ]
+    },
+    {
+      "outputFrame": 436,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 136,
+      "lightingMix": 1,
+      "logicalRGBAuthoritySHA256": "646362da1740a3e333faad5f631d96875a51fd9a30e4d6839402dfc6968ecfad",
+      "firstBackgroundRowRGB": [
+        218,
+        198,
+        244
+      ]
+    },
+    {
+      "outputFrame": 437,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 137,
+      "lightingMix": 1,
+      "logicalRGBAuthoritySHA256": "e8863742c44034a3e31bd9c56622f24921893f4329d091be82ba3fbde096a673",
+      "firstBackgroundRowRGB": [
+        218,
+        198,
+        244
+      ]
+    },
+    {
+      "outputFrame": 438,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 138,
+      "lightingMix": 1,
+      "logicalRGBAuthoritySHA256": "bc67137ca99eb8d1131a42e41873fa5aad8804f6d08ccd1ab0217f35bced32b1",
+      "firstBackgroundRowRGB": [
+        218,
+        198,
+        244
+      ]
+    },
+    {
+      "outputFrame": 439,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 139,
+      "lightingMix": 1,
+      "logicalRGBAuthoritySHA256": "75d0d72b5e943eee1e932f4c97cba049b55a4207374ffb89260fe1e7eb7d6b98",
+      "firstBackgroundRowRGB": [
+        218,
+        198,
+        244
+      ]
+    },
+    {
+      "outputFrame": 440,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 140,
+      "lightingMix": 1,
+      "logicalRGBAuthoritySHA256": "435148e05d4c77497767cc750571875b9b98c1787eb1b630d61f5d1875ae1b18",
+      "firstBackgroundRowRGB": [
+        218,
+        198,
+        244
+      ]
+    },
+    {
+      "outputFrame": 441,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 141,
+      "lightingMix": 1,
+      "logicalRGBAuthoritySHA256": "6b5cb01267ccdce88edf2212ec2d1122398ff5d031439de6722c6c5baae03314",
+      "firstBackgroundRowRGB": [
+        218,
+        198,
+        244
+      ]
+    },
+    {
+      "outputFrame": 442,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 142,
+      "lightingMix": 1,
+      "logicalRGBAuthoritySHA256": "4c74686a88328acd7b1362d52845666e42e76b5f456c228376bf4c14b516eadc",
+      "firstBackgroundRowRGB": [
+        218,
+        198,
+        244
+      ]
+    },
+    {
+      "outputFrame": 443,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 143,
+      "lightingMix": 1,
+      "logicalRGBAuthoritySHA256": "fcad0d8c8004afe5d5059dae9d98241ad8056aceb8588434090833a1c6796bfb",
+      "firstBackgroundRowRGB": [
+        218,
+        198,
+        244
+      ]
+    },
+    {
+      "outputFrame": 444,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 144,
+      "lightingMix": 1,
+      "logicalRGBAuthoritySHA256": "68675bdd72a893e4a9ffd74ef67296ef467109da65ae78c7b1a6879cc4cb6e95",
+      "firstBackgroundRowRGB": [
+        218,
+        198,
+        244
+      ]
+    },
+    {
+      "outputFrame": 445,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 145,
+      "lightingMix": 1,
+      "logicalRGBAuthoritySHA256": "7f366ed4aaeb660102336d2fb5f09c357d2197d482206fed063887af0dc4495e",
+      "firstBackgroundRowRGB": [
+        218,
+        198,
+        244
+      ]
+    },
+    {
+      "outputFrame": 446,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 146,
+      "lightingMix": 1,
+      "logicalRGBAuthoritySHA256": "9accb060e21b50c64aa93a157886a1c1f7fc052ab8e2aa6e4aad43192faf5a56",
+      "firstBackgroundRowRGB": [
+        218,
+        198,
+        244
+      ]
+    },
+    {
+      "outputFrame": 447,
+      "stage": "approved-B02-lighting",
+      "sourceFrame": 147,
+      "lightingMix": 1,
+      "logicalRGBAuthoritySHA256": "26f6ab8551a33bf10e2eebf272f51a19b97d8e3255c90cf52062dda47247eade",
+      "firstBackgroundRowRGB": [
+        218,
+        198,
+        244
+      ]
+    }
+  ],
+  "elapsedSeconds": 13.89326548576355,
+  "sourcePairCaveat": "Native A299/B0 are NOT identical photographs. The B section preserves the already-approved84frame lighting dissolve; it is not claimed to be one unedited photographic take.",
+  "encoding": "H264 ConstrainedBaseline Level5.1,noBframes,GOP60,fastdecode,BT709limitedrange"
+}
