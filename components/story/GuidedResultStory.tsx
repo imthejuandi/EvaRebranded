@@ -23,7 +23,7 @@ const historyPath = historyPoints.map((point, index) => `${index ? 'L' : 'M'}${p
 
 export function GuidedResultStory({calm = false}: {calm?: boolean}) {
   const {locale} = useSiteLanguage();
-  const c = alexStoryCopy[locale], headline = resultExplanationCopy[locale].headline;
+  const c = alexStoryCopy[locale], explanation = resultExplanationCopy[locale], headline = explanation.headline;
   const [level, setLevel] = useState<AlexLevel>('simple');
   const [ready, setReady] = useState(false);
   const [entered, setEntered] = useState(false), [motionReady, setMotionReady] = useState(false);
@@ -59,7 +59,7 @@ export function GuidedResultStory({calm = false}: {calm?: boolean}) {
 
   return <div ref={root} id="alex-story" className="guided-result-story" tabIndex={-1} aria-labelledby="markers-title" aria-describedby="alex-example-disclosure" data-depth={level} data-entered={entered} data-motion-ready={motionReady} data-calm={calm} onFocusCapture={() => setEntered(true)}>
     <div className="guided-story-intro" id="kit-explanation-preview">
-      <header className="guided-feature-heading"><h2 id="markers-title">{headline[0]}<br/><em>{headline[1]}</em></h2></header>
+      <header className="guided-feature-heading"><h2 id="markers-title">{headline[0]}<br/><em>{headline[1]}</em></h2><p className="proof-section-lead">{explanation.intro}</p></header>
       <div className="guided-preference" hidden={!ready}>
         <label htmlFor="alex-language">{c.languageLabel}</label>
         <div className="guided-language-picker">

@@ -1,4 +1,4 @@
-/* The brand's two real Hanken weights frame the existing analog report glass. */
+/* Shared editorial roles frame the existing analog report glass. */
 .biomarker-lab{padding-top:var(--proof-space-group);padding-bottom:var(--proof-space-group)}
 .biomarker-lab .bio-layout{margin-top:0}
 .guided-result-story{scroll-margin-top:24px;display:grid;grid-template-columns:minmax(250px,.7fr) minmax(0,1.35fr);grid-template-areas:"intro result";column-gap:clamp(32px,4vw,56px);row-gap:var(--proof-space-group);align-items:start;min-height:0;padding:0}
@@ -28,7 +28,7 @@
 .guided-value>span[aria-hidden]{display:grid;justify-items:end;gap:4px}
 .guided-value .dot-number{display:block;width:auto;height:72px;max-width:144px;color:#fffdf6;filter:drop-shadow(0 0 6px #fffdf61a)}
 .guided-value small{font-size:var(--proof-meta-size);line-height:1.4;letter-spacing:normal;margin-right:4px}
-.guided-prose-stack{position:relative;margin:var(--proof-space-related) 0;max-width:68ch}
+.guided-prose-stack{position:relative;margin:var(--proof-space-group) 0;max-width:68ch}
 .guided-prose-choices{display:grid}
 .guided-prose-choices>p{grid-area:1/1;opacity:0;visibility:hidden;transform:translateY(6px);pointer-events:none;transition:opacity 110ms ease,visibility 0s 110ms}
 .guided-prose-choices>p[data-active=true]{opacity:1;visibility:visible;transform:none;pointer-events:auto;transition:opacity 300ms 110ms ease,transform 420ms 110ms cubic-bezier(.22,1,.36,1),visibility 0s 110ms}
@@ -91,9 +91,9 @@
  .guided-preference{margin:0;max-width:none}
 }
 @media(max-width:700px){
- .guided-result-story{grid-template-columns:1fr;grid-template-areas:"intro" "result";gap:var(--proof-space-related)}
+ .guided-result-story{grid-template-columns:1fr;grid-template-areas:"intro" "result";gap:var(--proof-space-group)}
  .guided-feature-heading{padding:0 8px}
- .guided-preference{display:grid;grid-template-columns:minmax(0,1fr) minmax(165px,1.65fr);align-items:center;gap:var(--proof-space-related);max-width:none;margin:var(--proof-space-related) 8px 0}
+ .guided-preference{display:grid;grid-template-columns:minmax(0,1fr) minmax(165px,1.65fr);align-items:center;gap:var(--proof-space-related);max-width:none;margin:var(--proof-space-group) 8px 0}
  .guided-language-picker{width:100%;margin:0}
  .guided-instrument{--bio-glass-radius:36px;padding:24px 24px 16px}
  .guided-value .dot-number{height:60px;max-width:120px}

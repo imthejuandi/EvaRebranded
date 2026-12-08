@@ -39,7 +39,7 @@ export function TrendStorySection({calm = false}: {calm?: boolean}) {
   return <section className="trend-story" id="por-que-eva" aria-labelledby="por-que-eva-title" aria-describedby="trend-example-disclosure" data-trend-story data-trend-calm={calm}>
     <header className="trend-story-heading">
       <h2 id="por-que-eva-title">{c.heading[0]}<br/><em>{c.heading[1]}</em></h2>
-      <p>{c.lead.map(part => part.emphasis ? <strong key={part.text}>{part.text}</strong> : part.text)}</p>
+      <p className="proof-section-lead">{c.lead.map(part => part.emphasis ? <strong key={part.text}>{part.text}</strong> : part.text)}</p>
     </header>
     <div className="trend-story-result">
     <div className="trend-instrument guided-instrument bio-glass">

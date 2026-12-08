@@ -12,7 +12,7 @@
  --proof-space-group:24px;
  --proof-layout-width:1200px;
  --proof-widget-width:600px;
- --proof-widget-height:576px;
+ --proof-widget-height:624px;
  font-family:'EVA Hanken',Arial,sans-serif;
  font-weight:400;
  font-synthesis:none;
@@ -21,8 +21,10 @@
 .range-proof :is(a,button,summary),.biomarker-lab :is(a,button,summary),.trend-story :is(a,button,summary){font-family:inherit}
 .range-proof :is(a,button,summary):focus-visible,.biomarker-lab :is(a,button,summary):focus-visible,.trend-story :is(a,button,summary):focus-visible{outline-offset:4px}
 .range-proof ::selection,.biomarker-lab ::selection,.trend-story ::selection{background:#e9a067;color:#0b1010}
-.proof-explanation-title{font-family:'EVA Hanken Emphasis','EVA Hanken',Arial,sans-serif;font-size:var(--proof-body-size);font-weight:800;line-height:var(--proof-body-leading);letter-spacing:normal;margin:0 0 var(--proof-space-tight);text-shadow:none}
-.proof-explanation-copy{font-size:var(--proof-body-size);font-weight:400;line-height:var(--proof-body-leading);letter-spacing:normal;margin:0;max-width:68ch;text-shadow:none}
+.proof-section-lead{font-size:18px;font-weight:400;line-height:28px;letter-spacing:normal;color:#50584d;max-width:46ch;margin:20px 0 0}
+.proof-section-lead strong{font-family:'EVA Hanken Emphasis','EVA Hanken',Arial,sans-serif;font-weight:800}
+.proof-explanation-title{font-family:'EVA Hanken Emphasis','EVA Hanken',Arial,sans-serif;font-size:20px;font-weight:800;line-height:28px;letter-spacing:normal;margin:0 0 12px;text-shadow:none}
+.proof-explanation-copy{font-size:var(--proof-body-size);font-weight:400;line-height:26px;letter-spacing:normal;margin:0;max-width:68ch;text-shadow:none}
 .proof-explanation-copy strong{font-family:'EVA Hanken Emphasis','EVA Hanken',Arial,sans-serif;font-weight:800}
 .range-proof-story h2,.guided-feature-heading h2,.trend-story-heading h2{overflow-wrap:anywhere}
 .trend-story .trend-reading-labels{min-height:2.625em}
@@ -42,11 +44,12 @@
  }
  .opening-example .guided-story-result{width:100%;max-width:var(--proof-widget-width);justify-self:center}
  .trend-story .trend-instrument{justify-self:center;display:flex;flex-direction:column}
+ .trend-story .trend-evidence-grid{margin-bottom:var(--proof-space-group)}
  .range-proof .range-proof-instrument{display:flex;align-items:center}
  .range-proof .range-proof-plot{width:100%}
  .opening-example .guided-instrument{display:flex;flex-direction:column}
  .opening-example .guided-evidence-details{margin-top:auto}
- .trend-story .trend-insight{margin-top:auto}
+ .trend-story .trend-insight{margin-top:auto;padding-top:var(--proof-space-group)}
 }
 @media(min-width:1051px){
  .range-proof .range-proof-layout,.opening-example .guided-result-story,.trend-story[data-trend-story]{
