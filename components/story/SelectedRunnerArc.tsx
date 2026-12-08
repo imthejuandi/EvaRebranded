@@ -6,7 +6,7 @@ import {reportUnderstanding} from '@/lib/site-content/report-understanding';
 import {HERO_ENTRANCE_RATE} from '@/lib/story-scroll-timing';
 import {signalStart} from '@/lib/runner-signals';
 import {signalTravelMs} from './runner-signal-clock';
-import {loopCameraAt,loopHeroMaskRect,LOOP_H_FIT,LOOP_PREFIX_FRAMES,LOOP_LAST_FRAME,LOOP_A_LAST_FRAME} from './runner-looped-camera';
+import {loopZoomStateAt,loopTransitionDefocusAt,loopHeroMaskRect,LOOP_H_FIT,LOOP_PREFIX_FRAMES,LOOP_LAST_FRAME,LOOP_A_LAST_FRAME} from './runner-looped-camera';
 import selected from './runner-looped-source.json';
 import './runner-scroll-arc.css';
 import './selected-runner-arc.css';
@@ -36,6 +36,7 @@ export function SelectedRunnerArc({onBypass}:{onBypass?:(jump:boolean)=>void}){
   let touch:{y:number;startY:number;began:number;target:EventTarget|null}|null=null;
   let entryGate=195,entryTargetAbs:number|null=null,heroLastNative:number|null=null,heroCycle=0;
   let outgoingCover:HTMLVideoElement|null=null;
+  let endpointHold:number|null=null,holdFadeAt=0,holdFadeStart=0;
   let failed=false,shown=false,entryReady=false;
   const oldHeight=root.style.height,oldForeground=stage.style.getPropertyValue('--run-foreground');
   const foreground=[...stage.querySelectorAll<HTMLElement>('.runner-headline,.hero-kit-slot,.chapter-nav,.stage-note')];
@@ -53,10 +54,11 @@ export function SelectedRunnerArc({onBypass}:{onBypass?:(jump:boolean)=>void}){
   };
   const picture=(f:number)=>{
    frame=Math.max(0,Math.min(LOOP_LAST_FRAME,f));
-   const pose=loopCameraAt(frame,entryGate,width,height),logical=frame-LOOP_PREFIX_FRAMES;
+   const zoom=loopZoomStateAt(frame,entryGate,width,height),pose=zoom.camera,logical=frame-LOOP_PREFIX_FRAMES;
+   el.dataset.zoomState=JSON.stringify({physicalScale:zoom.physicalScale,physicalVelocity:zoom.physicalVelocity,sourceMagnification:zoom.sourceMagnification,anchorX:zoom.anchorX,anchorY:zoom.anchorY});
    v.style.width='1920px';v.style.height=`${1080+selected.topExtension+selected.bottomExtension}px`;
    v.style.transform=`translate3d(${pose.x}px,${pose.y-selected.topExtension*pose.scale}px,0) scale(${pose.scale})`;
-   v.style.filter='none';
+   const sigma=loopTransitionDefocusAt(frame);v.style.filter=sigma>0?`blur(${sigma}px)`:'none';
    // Carry H's ORIGINAL source feather through the first same-shot match.
    // It opens only with the native H→A optical resolution, not reading ink.
    const fill=ease(logical/7),mask=loopHeroMaskRect(width,height);
@@ -73,7 +75,7 @@ export function SelectedRunnerArc({onBypass}:{onBypass?:(jump:boolean)=>void}){
    el.dataset.hMaskFill=String(fill);
    el.dataset.mediaFrame=String(logical);el.dataset.transportFrame=String(frame);
    el.dataset.cameraFrame=String(Math.max(0,Math.min(logical,299)));
-   el.dataset.cameraPose=JSON.stringify(pose);el.dataset.sourceDefocus='0';
+   el.dataset.cameraPose=JSON.stringify(pose);el.dataset.sourceDefocus=String(sigma);
    el.dataset.hPickupProgress=String(clamp((frame-entryGate)/(LOOP_PREFIX_FRAMES-entryGate)));
    el.dataset.hCamera=JSON.stringify({scale:pose.scale*LOOP_H_FIT.scale,x:pose.x+pose.scale*LOOP_H_FIT.x,y:pose.y+pose.scale*LOOP_H_FIT.y});
    el.dataset.sourceIdentity=v.currentSrc||v.src;
@@ -86,7 +88,8 @@ export function SelectedRunnerArc({onBypass}:{onBypass?:(jump:boolean)=>void}){
   };
   const paintCopy=()=>{
    let qa=0,ea=0;
-   if(beat==='approach'||beat==='focus')qa=ease((frame-LOOP_PREFIX_FRAMES-275)/21);
+   if(endpointHold!==null)qa=ease((performance.now()-holdFadeAt+holdFadeStart)/350);
+   else if(beat==='approach'||beat==='focus')qa=ease((frame-LOOP_PREFIX_FRAMES-275)/21);
    else if(beat==='question')qa=ease((performance.now()-readAt+readStart)/350);
    else if(beat==='backlight'){
     const f=Math.max(0,frame-LOOP_PREFIX_FRAMES-300);qa=1-ease(f/21);ea=ease((f-21)/39);
@@ -106,7 +109,7 @@ export function SelectedRunnerArc({onBypass}:{onBypass?:(jump:boolean)=>void}){
   };
   const stopHeroGate=()=>{if(heroGateCallback)heroGateVideo?.cancelVideoFrameCallback?.(heroGateCallback);heroGateCallback=0;heroGateVideo=null;};
   const reset=(systemTop=false)=>{
-   stopHeroGate();signalsDone=false;gateWaitingAt=0;entryTargetAbs=null;heroLastNative=null;heroCycle=0;outgoingCover=null;
+   stopHeroGate();signalsDone=false;gateWaitingAt=0;entryTargetAbs=null;heroLastNative=null;heroCycle=0;outgoingCover=null;endpointHold=null;delete el.dataset.endpointHold;
    if(systemTop)topHoldUntil=performance.now()+1500;
    goingBack=false;cancelAnimationFrame(reverseRaf);reverseRaf=0;
    v.pause();setBeat('hero');ink(0,0);foregroundAt(0);signal(null);reveal(false);syncControls();
@@ -114,7 +117,7 @@ export function SelectedRunnerArc({onBypass}:{onBypass?:(jump:boolean)=>void}){
    frame=0;picture(0);root.style.height=`${height+2}px`;readyAt=0;
   };
   const fail=(reason:string,jump=true)=>{
-   if(disposed||failed)return;failed=true;touch=null;nativeTouchY=null;topHoldUntil=0;goingBack=false;stopHeroGate();el.dataset.failure=reason;
+   if(disposed||failed)return;endpointHold=null;delete el.dataset.endpointHold;failed=true;touch=null;nativeTouchY=null;topHoldUntil=0;goingBack=false;stopHeroGate();el.dataset.failure=reason;
    v.pause();cancelAnimationFrame(reverseRaf);setBeat('exit');ink(0,0);reveal(false);foregroundAt(0);signal(null);
    root.style.height=`${height}px`;syncControls();onBypass?.(jump);
   };
@@ -183,6 +186,7 @@ export function SelectedRunnerArc({onBypass}:{onBypass?:(jump:boolean)=>void}){
    setBeat('question');readAt=performance.now()-350;readStart=0;ink(1,0);syncControls();
   };
   const reverse=(target:number)=>{
+   endpointHold=null;delete el.dataset.endpointHold;
    if(outgoingCover){reset();return;}
    v.pause();goingBack=true;reverseTarget=target;reverseAt=performance.now();reverseFrame=frame;reverseBusy=false;reverseProgressAt=performance.now();
    setBeat(target===LOOP_A_LAST_FRAME?'backlight':frame<LOOP_PREFIX_FRAMES?'pickup':'approach');syncControls();
@@ -211,8 +215,20 @@ export function SelectedRunnerArc({onBypass}:{onBypass?:(jump:boolean)=>void}){
    }
    if(beat==='pickup'&&f>=LOOP_PREFIX_FRAMES)setBeat('focus');
    if(beat==='focus'&&f>=LOOP_PREFIX_FRAMES+8)setBeat('approach');
-   if((beat==='focus'||beat==='approach')&&f>=LOOP_A_LAST_FRAME){
-    v.pause();setBeat('question');readAt=performance.now();readStart=400;syncControls();
+   if((beat==='focus'||beat==='approach')&&f>=LOOP_PREFIX_FRAMES+287){
+    // Native A275..299 is the same genuine held photograph. Stop inside that
+    // tail with200ms headroom, then own the exact A299 packet before Next.
+    v.pause();
+    if(endpointHold===null){
+     holdFadeAt=performance.now();holdFadeStart=clamp((f-LOOP_PREFIX_FRAMES-275)/21)*350;
+    }
+    if(f===LOOP_A_LAST_FRAME){
+     endpointHold=null;delete el.dataset.endpointHold;setBeat('question');
+     readAt=holdFadeAt;readStart=holdFadeStart;syncControls();
+    }else if(endpointHold===null){
+     endpointHold=LOOP_A_LAST_FRAME;el.dataset.endpointHold=String(endpointHold);
+     try{v.currentTime=(LOOP_A_LAST_FRAME+.25)/60;}catch{fail('endpoint-hold-seek-failed');}
+    }
    }else if(beat==='backlight'&&f>=LOOP_LAST_FRAME){v.pause();setBeat('evidence');readAt=performance.now();syncControls();}
    paintCopy();schedule();
   };
@@ -222,6 +238,7 @@ export function SelectedRunnerArc({onBypass}:{onBypass?:(jump:boolean)=>void}){
   };
   const seeked=()=>{
    if(goingBack){const f=Math.round(v.currentTime*60);if(f!==frame)reverseProgressAt=performance.now();picture(f);paintCopy();reverseBusy=false;}
+   else if(endpointHold!==null&&!v.requestVideoFrameCallback)requestAnimationFrame(()=>requestAnimationFrame(()=>{if(!disposed&&endpointHold!==null&&!v.seeking)presented(Math.floor(v.currentTime*60)/60);}));
    else markEntryReady();
   };
   const loaded=()=>markEntryReady();
@@ -306,7 +323,7 @@ export function SelectedRunnerArc({onBypass}:{onBypass?:(jump:boolean)=>void}){
   const noteTouchMove=(event:TouchEvent)=>{if(nativeTouchY!==null&&event.touches.length===1){lastNativeAt=performance.now();lastNativeDirection=Math.sign(nativeTouchY-event.touches[0].clientY);nativeTouchY=event.touches[0].clientY;}else if(event.touches.length!==1)nativeTouchY=null;};
   const error=()=>fail('native-media-error',beat!=='hero');
   const measure=()=>{width=stage.clientWidth;height=stage.clientHeight;top=root.getBoundingClientRect().top+scrollY;root.style.height=`${height+2}px`;picture(frame);};
-  const visibility=()=>{if(document.hidden)v.pause();else if(shown&&['pickup','focus','approach','backlight'].includes(beat)&&!goingBack)play();schedule();};
+  const visibility=()=>{if(document.hidden)v.pause();else if(shown&&endpointHold===null&&['pickup','focus','approach','backlight'].includes(beat)&&!goingBack)play();schedule();};
   const explicitNext=()=>{if(beat==='question')beginLight();else if(beat==='evidence')reverse(LOOP_A_LAST_FRAME);};
   v.defaultMuted=true;v.muted=true;v.playbackRate=1;v.loop=false;
   el.dataset.sourceIdentity=v.src;measure();picture(0);el.style.opacity='0.001';syncControls();requestPicture();

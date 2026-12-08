@@ -1,0 +1,348 @@
+{
+  "scope": "Independent actual-pixel manual PHONE head-speed measurement. No model/camera-derived dimensions or velocities used as evidence. Actual1x393x844JPEG viewport pixels; no browser, encode or product edits.",
+  "method": "Principal crown edge and inferior chin contour checked on enlarged coordinate plots. Reported size is VERTICAL crown-to-chin height, not native ROI205 or camera scale. Strong edge/contrast support helped locate consistent contours; detached faint hairs, glow and Htrail excluded.",
+  "verdict": "INCONCLUSIVE for exact common head-growth velocity. Early/late clear rates are compatible within manual uncertainty; blurryH central rate is lower but too uncertain to certify or reject equality. No equal-speed PASS.",
+  "nominalWindows": [
+    {
+      "window": "H",
+      "requestedRawFrames": [
+        337,
+        384
+      ],
+      "first": {
+        "path": "/workspace/eva-runner-final/QA/runner-loop-speed-20261208/browser-speed-candidate/393x844-en-rendered/0045.jpg",
+        "sha256": "2f111f79b08ffe9707dbc695660fe3ddd14b1f9707350684ead0f8adfb8eeeb6",
+        "file": "0045.jpg",
+        "timestamp": 1796756287.038215,
+        "receivedWallMS": 1796756287038,
+        "relativePerformanceMS": 7151.11474609375,
+        "scheduledNativeFrame": 337,
+        "nativeExpectedDisplayMS": 7134.5,
+        "associationLagMS": 16.61474609375,
+        "principalCrownYApprox": 131,
+        "inferiorChinYApprox": 297,
+        "verticalHeadHeightPX": 166,
+        "perLandmarkUncertaintyPX": 4
+      },
+      "last": {
+        "path": "/workspace/eva-runner-final/QA/runner-loop-speed-20261208/browser-speed-candidate/393x844-en-rendered/0092.jpg",
+        "sha256": "aef850bc925e5cf94f5ca876bf261348e6749fe9deb4e4cd11c5c6c864156022",
+        "file": "0092.jpg",
+        "timestamp": 1796756287.821517,
+        "receivedWallMS": 1796756287817,
+        "relativePerformanceMS": 7934.4169921875,
+        "scheduledNativeFrame": 385,
+        "nativeExpectedDisplayMS": 7934.4,
+        "associationLagMS": 0.016992187500363798,
+        "principalCrownYApprox": 168,
+        "inferiorChinYApprox": 351,
+        "verticalHeadHeightPX": 183,
+        "perLandmarkUncertaintyPX": 4
+      },
+      "actualWallSpanSeconds": 0.78330224609375,
+      "deltaHeadHeightPX": 17,
+      "headGrowthPXPerWallSecond": 21.702988960873405,
+      "conservativeLandmarkErrorRateBoundsPXPerSecond": [
+        1.2766464094631402,
+        42.12933151228367
+      ],
+      "boundMeaning": "Worst-case sum of four endpoint landmark errors, not a statistical confidence interval."
+    },
+    {
+      "window": "Aearly",
+      "requestedRawFrames": [
+        421,
+        480
+      ],
+      "first": {
+        "path": "/workspace/eva-runner-final/QA/runner-loop-speed-20261208/browser-speed-candidate/393x844-en-rendered/0129.jpg",
+        "sha256": "feb86c8d2e517ef23a9a11dae10b42749d44e6409187cb814d21548e7a2b5bd3",
+        "file": "0129.jpg",
+        "timestamp": 1796756288.43816,
+        "receivedWallMS": 1796756288431,
+        "relativePerformanceMS": 8551.059814453125,
+        "scheduledNativeFrame": 421,
+        "nativeExpectedDisplayMS": 8534.4,
+        "associationLagMS": 16.659814453125364,
+        "principalCrownYApprox": 164,
+        "inferiorChinYApprox": 361,
+        "verticalHeadHeightPX": 197,
+        "perLandmarkUncertaintyPX": 2
+      },
+      "last": {
+        "path": "/workspace/eva-runner-final/QA/runner-loop-speed-20261208/browser-speed-candidate/393x844-en-rendered/0188.jpg",
+        "sha256": "861d436f149311f67c9e1f71ebdf061eac68f7f50d3f8601cbf51c052a0b82cd",
+        "file": "0188.jpg",
+        "timestamp": 1796756289.421454,
+        "receivedWallMS": 1796756289417,
+        "relativePerformanceMS": 9534.353759765625,
+        "scheduledNativeFrame": 480,
+        "nativeExpectedDisplayMS": 9517.7,
+        "associationLagMS": 16.653759765624272,
+        "principalCrownYApprox": 225,
+        "inferiorChinYApprox": 453,
+        "verticalHeadHeightPX": 228,
+        "perLandmarkUncertaintyPX": 2
+      },
+      "actualWallSpanSeconds": 0.9832939453125,
+      "deltaHeadHeightPX": 31,
+      "headGrowthPXPerWallSecond": 31.526686549613512,
+      "conservativeLandmarkErrorRateBoundsPXPerSecond": [
+        23.39076744003583,
+        39.66260565919119
+      ],
+      "boundMeaning": "Worst-case sum of four endpoint landmark errors, not a statistical confidence interval."
+    },
+    {
+      "window": "Alate",
+      "requestedRawFrames": [
+        481,
+        511
+      ],
+      "first": {
+        "path": "/workspace/eva-runner-final/QA/runner-loop-speed-20261208/browser-speed-candidate/393x844-en-rendered/0189.jpg",
+        "sha256": "797dff4bc967f76b8b2a63fdeafa84d4cda2899fd31b95a5b61bd062556a49a2",
+        "file": "0189.jpg",
+        "timestamp": 1796756289.438119,
+        "receivedWallMS": 1796756289430,
+        "relativePerformanceMS": 9551.018798828125,
+        "scheduledNativeFrame": 481,
+        "nativeExpectedDisplayMS": 9534.4,
+        "associationLagMS": 16.618798828125364,
+        "principalCrownYApprox": 220,
+        "inferiorChinYApprox": 448,
+        "verticalHeadHeightPX": 228,
+        "perLandmarkUncertaintyPX": 2
+      },
+      "last": {
+        "path": "/workspace/eva-runner-final/QA/runner-loop-speed-20261208/browser-speed-candidate/393x844-en-rendered/0219.jpg",
+        "sha256": "ee56adc52b9c2ba8eec3ef5987d49de646b4b25b729c622495d1d7a92460f43d",
+        "file": "0219.jpg",
+        "timestamp": 1796756289.9381,
+        "receivedWallMS": 1796756289930,
+        "relativePerformanceMS": 10051,
+        "scheduledNativeFrame": 511,
+        "nativeExpectedDisplayMS": 10034.4,
+        "associationLagMS": 16.600000000000364,
+        "principalCrownYApprox": 151,
+        "inferiorChinYApprox": 393,
+        "verticalHeadHeightPX": 242,
+        "perLandmarkUncertaintyPX": 2
+      },
+      "actualWallSpanSeconds": 0.499981201171875,
+      "deltaHeadHeightPX": 14,
+      "headGrowthPXPerWallSecond": 28.001052773956832,
+      "conservativeLandmarkErrorRateBoundsPXPerSecond": [
+        12.000451188838642,
+        44.00165435907502
+      ],
+      "boundMeaning": "Worst-case sum of four endpoint landmark errors, not a statistical confidence interval."
+    }
+  ],
+  "twoNativeFrameInsetSensitivity": [
+    {
+      "window": "H-inset",
+      "requestedRawFrames": [
+        339,
+        382
+      ],
+      "first": {
+        "path": "/workspace/eva-runner-final/QA/runner-loop-speed-20261208/browser-speed-candidate/393x844-en-rendered/0047.jpg",
+        "sha256": "8a3aa7d9e4fb3225ab8befde1ffe717ffcb6a626f11fc067d727d9e61bf5f987",
+        "file": "0047.jpg",
+        "timestamp": 1796756287.071547,
+        "receivedWallMS": 1796756287069,
+        "relativePerformanceMS": 7184.447021484375,
+        "scheduledNativeFrame": 339,
+        "nativeExpectedDisplayMS": 7167.8,
+        "associationLagMS": 16.647021484374818,
+        "principalCrownYApprox": 126,
+        "inferiorChinYApprox": 291,
+        "verticalHeadHeightPX": 165,
+        "perLandmarkUncertaintyPX": 4
+      },
+      "last": {
+        "path": "/workspace/eva-runner-final/QA/runner-loop-speed-20261208/browser-speed-candidate/393x844-en-rendered/0090.jpg",
+        "sha256": "82a27a29a5fd0bd05cb5989aa74ef5bc0416a2b2533173efc60ae5ce728dd62a",
+        "file": "0090.jpg",
+        "timestamp": 1796756287.788186,
+        "receivedWallMS": 1796756287785,
+        "relativePerformanceMS": 7901.0859375,
+        "scheduledNativeFrame": 382,
+        "nativeExpectedDisplayMS": 7884.4,
+        "associationLagMS": 16.685937500000364,
+        "principalCrownYApprox": 180,
+        "inferiorChinYApprox": 364,
+        "verticalHeadHeightPX": 184,
+        "perLandmarkUncertaintyPX": 4
+      },
+      "actualWallSpanSeconds": 0.716638916015625,
+      "deltaHeadHeightPX": 19,
+      "headGrowthPXPerWallSecond": 26.51265452570781,
+      "conservativeLandmarkErrorRateBoundsPXPerSecond": [
+        4.186208609322286,
+        48.83910044209333
+      ],
+      "boundMeaning": "Worst-case sum of four endpoint landmark errors, not a statistical confidence interval."
+    },
+    {
+      "window": "Aearly-inset",
+      "requestedRawFrames": [
+        423,
+        478
+      ],
+      "first": {
+        "path": "/workspace/eva-runner-final/QA/runner-loop-speed-20261208/browser-speed-candidate/393x844-en-rendered/0131.jpg",
+        "sha256": "257815e841441bf5e377a60582a2bd6fc1d8547434f14ec0c934327020be7656",
+        "file": "0131.jpg",
+        "timestamp": 1796756288.471492,
+        "receivedWallMS": 1796756288466,
+        "relativePerformanceMS": 8584.391845703125,
+        "scheduledNativeFrame": 423,
+        "nativeExpectedDisplayMS": 8567.7,
+        "associationLagMS": 16.691845703124272,
+        "principalCrownYApprox": 170,
+        "inferiorChinYApprox": 367,
+        "verticalHeadHeightPX": 197,
+        "perLandmarkUncertaintyPX": 2
+      },
+      "last": {
+        "path": "/workspace/eva-runner-final/QA/runner-loop-speed-20261208/browser-speed-candidate/393x844-en-rendered/0185.jpg",
+        "sha256": "c7a215cb0b04593dbea62d162d21e2b35b3d1ab75a1b3f61cc2af7be6b4d751b",
+        "file": "0185.jpg",
+        "timestamp": 1796756289.371456,
+        "receivedWallMS": 1796756289362,
+        "relativePerformanceMS": 9484.355712890625,
+        "scheduledNativeFrame": 477,
+        "nativeExpectedDisplayMS": 9467.8,
+        "associationLagMS": 16.555712890625728,
+        "principalCrownYApprox": 235,
+        "inferiorChinYApprox": 461,
+        "verticalHeadHeightPX": 226,
+        "perLandmarkUncertaintyPX": 2
+      },
+      "actualWallSpanSeconds": 0.8999638671875,
+      "deltaHeadHeightPX": 29,
+      "headGrowthPXPerWallSecond": 32.22351591806529,
+      "conservativeLandmarkErrorRateBoundsPXPerSecond": [
+        23.334270147564517,
+        41.11276168856606
+      ],
+      "boundMeaning": "Worst-case sum of four endpoint landmark errors, not a statistical confidence interval."
+    },
+    {
+      "window": "Alate-inset",
+      "requestedRawFrames": [
+        483,
+        509
+      ],
+      "first": {
+        "path": "/workspace/eva-runner-final/QA/runner-loop-speed-20261208/browser-speed-candidate/393x844-en-rendered/0192.jpg",
+        "sha256": "db430d4d1e9c0019b1bc2a13c9c63aaa1a41531bd47023557381088823d8e587",
+        "file": "0192.jpg",
+        "timestamp": 1796756289.488118,
+        "receivedWallMS": 1796756289482,
+        "relativePerformanceMS": 9601.017822265625,
+        "scheduledNativeFrame": 484,
+        "nativeExpectedDisplayMS": 9584.3,
+        "associationLagMS": 16.717822265625728,
+        "principalCrownYApprox": 199,
+        "inferiorChinYApprox": 430,
+        "verticalHeadHeightPX": 231,
+        "perLandmarkUncertaintyPX": 2
+      },
+      "last": {
+        "path": "/workspace/eva-runner-final/QA/runner-loop-speed-20261208/browser-speed-candidate/393x844-en-rendered/0217.jpg",
+        "sha256": "ca7f9c3b82d5bc3e3d1bfaa552008d72dd265c4911290b71d07ed9c7999b3f07",
+        "file": "0217.jpg",
+        "timestamp": 1796756289.904768,
+        "receivedWallMS": 1796756289897,
+        "relativePerformanceMS": 10017.66796875,
+        "scheduledNativeFrame": 509,
+        "nativeExpectedDisplayMS": 10001,
+        "associationLagMS": 16.66796875,
+        "principalCrownYApprox": 142,
+        "inferiorChinYApprox": 385,
+        "verticalHeadHeightPX": 243,
+        "perLandmarkUncertaintyPX": 2
+      },
+      "actualWallSpanSeconds": 0.416650146484375,
+      "deltaHeadHeightPX": 12,
+      "headGrowthPXPerWallSecond": 28.801141920275356,
+      "conservativeLandmarkErrorRateBoundsPXPerSecond": [
+        9.600380640091785,
+        48.001903200458926
+      ],
+      "boundMeaning": "Worst-case sum of four endpoint landmark errors, not a statistical confidence interval."
+    }
+  ],
+  "uncertainty": [
+    "H per-landmark\u00b14px is a working principal-contour estimate; alternate crown/blur/trail interpretation can widen crown error toward\u00b18px.",
+    "Clear per-landmark\u00b12px used conservatively. Hair shape/yaw/roll can bias vertical head-height even when optical similarity is uniform.",
+    "Four endpoint landmark errors are summed for worst-case velocity bounds; these are not95%CIs.",
+    "RVFC expectedDisplay\u2264capture time associates scheduled native frames; actual composite identity has\u00b11\u20132native-frame ambiguity. Inset cases are separately checked; missing requested frames use nearest available WITHIN window.",
+    "Gaussian bridge raw385..420 is excluded. Its apparent outline inflation is not head-scale evidence."
+  ],
+  "referenceSIFTDiagnostic": {
+    "path": "/workspace/eva-runner-final/QA/runner-loop-speed-20261208/PHONE-COMPOSITE-PIXEL-SCALE.json",
+    "sha256": "2d6b59d7f4385261a3c381b3d24bc724e99b854ae2670790756b97353cae93bc",
+    "status": "Original strict1.25px feature-fit failure/instability preserved; not tuned into acceptance."
+  },
+  "sourceRAW": {
+    "path": "/workspace/eva-runner-final/QA/runner-loop-speed-20261208/browser-speed-candidate/393x844-en-RAW.json",
+    "sha256": "91194b1bc537051498a50ef064b25bd606c40118aed1da0d22a441349eaf5508"
+  },
+  "captureINDEX": {
+    "path": "/workspace/eva-runner-final/QA/runner-loop-speed-20261208/browser-speed-candidate/393x844-en-rendered/INDEX.json",
+    "sha256": "ed8c00a3b98be07d1eafdccfc76c9f344bd53cc145aeed27c1e576a0dfa6ae5c"
+  },
+  "enlargedCoordinateWitnessCharts": [
+    {
+      "path": "/workspace/eva-runner-final/QA/runner-loop-speed-20261208/browser-speed-candidate/manual-head-witnesses/Aearly-first-421.png",
+      "sha256": "43d7deab51c33a2be9e4a0f82d71a2baff93c4898b2cfdb50f20d6bb55831d18"
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/runner-loop-speed-20261208/browser-speed-candidate/manual-head-witnesses/Aearly-inset.png",
+      "sha256": "36eb8cf6b2d2918384ab632ccbc3d0b73548998e04e84d48143c0d381eca35ba"
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/runner-loop-speed-20261208/browser-speed-candidate/manual-head-witnesses/Aearly-last-480.png",
+      "sha256": "255790da1d540fc7fe0f30b3ecd0d359c0d38a48520691519e30c674c0f3653b"
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/runner-loop-speed-20261208/browser-speed-candidate/manual-head-witnesses/Alate-first-481.png",
+      "sha256": "909bd92e176279a6765d464e727c8fa68990574dbf2cf7e2d20175ca09ba7156"
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/runner-loop-speed-20261208/browser-speed-candidate/manual-head-witnesses/Alate-inset.png",
+      "sha256": "b316198ecac6b99d4f2c68516fda63c3651b35b01a42e335b1c87da9a1d77f8b"
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/runner-loop-speed-20261208/browser-speed-candidate/manual-head-witnesses/Alate-last-511.png",
+      "sha256": "d876d665f40379d7f80ef845f6d96718da75d76756c9f57f9f8884cb59afff96"
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/runner-loop-speed-20261208/browser-speed-candidate/manual-head-witnesses/H-first-337.png",
+      "sha256": "f5ec3f90bc5bddeca3aa9f3d34bfca52ea2795fb1b4b801eb17fedbab9dd946e"
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/runner-loop-speed-20261208/browser-speed-candidate/manual-head-witnesses/H-inset.png",
+      "sha256": "f5351a5d37bf321902e612e427ed774ad8dbce986223e38a8c74182d02892244"
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/runner-loop-speed-20261208/browser-speed-candidate/manual-head-witnesses/H-last-383.png",
+      "sha256": "fabfa468a2b6c16ffa0722e77cd9d66d3b94732f38fda85a2e276026af148d4a"
+    }
+  ],
+  "finalBindings": [
+    {
+      "path": "/workspace/eva-runner-final/QA/runner-loop-speed-20261208/browser-speed-candidate/BINDING-BEFORE.json",
+      "sha256": "29144051e7097c7df077ad6152bdd9ff6ea48f4e0ca2afcd2159c4119667d8a9"
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/runner-loop-speed-20261208/browser-speed-candidate/BINDING-AFTER.json",
+      "sha256": "29144051e7097c7df077ad6152bdd9ff6ea48f4e0ca2afcd2159c4119667d8a9"
+    }
+  ],
+  "sourceCompiledBindingStable": true
+}

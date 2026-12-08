@@ -1,0 +1,166 @@
+{
+  "scope": "Manual independent DESKTOP actual-composite head vertical extent check on six retained browser JPEGs; finite lightweight static QA, no browser/encode/product edits.",
+  "profile": "1440x900-es",
+  "frameAssignment": "Independently mapped latest selected RVFC expectedDisplay<=capture relativePerformanceMS. Scheduled-frame labels are not a pixel-identity proof; compositor lag remains possible.",
+  "observations": [
+    {
+      "scheduledRawFrame": 337,
+      "file": "/workspace/eva-runner-final/QA/runner-loop-speed-20261208/browser-speed-candidate/1440x900-es-rendered/0029.jpg",
+      "sha256": "a3f9362aa4fc72f12fa3c3b6d46b109c9ab539e87e168d5e90edc64b48f0c234",
+      "wallMS": 6743.64794921875,
+      "crownY": 108,
+      "inferiorChinY": 286,
+      "headVerticalHeightPX": 178,
+      "heightUncertaintyPX": 8,
+      "method": "Manual actual-raster contour extent; excludes isolated hair wisps/outer bloom. No camera-scale inference."
+    },
+    {
+      "scheduledRawFrame": 384,
+      "file": "/workspace/eva-runner-final/QA/runner-loop-speed-20261208/browser-speed-candidate/1440x900-es-rendered/0060.jpg",
+      "sha256": "bd3fc52bd0ba3bc3ab5862e5284ce37754d7aa05491e654eccbfb6901eab9fb7",
+      "wallMS": 7510.282958984375,
+      "crownY": 149,
+      "inferiorChinY": 355,
+      "headVerticalHeightPX": 206,
+      "heightUncertaintyPX": 8,
+      "method": "Manual actual-raster contour extent; excludes isolated hair wisps/outer bloom. No camera-scale inference."
+    },
+    {
+      "scheduledRawFrame": 421,
+      "file": "/workspace/eva-runner-final/QA/runner-loop-speed-20261208/browser-speed-candidate/1440x900-es-rendered/0077.jpg",
+      "sha256": "6994089a41069202374683c035c8c27989fd2722a2d3eeaab667bf704b0397c2",
+      "wallMS": 8143.592041015625,
+      "crownY": 125,
+      "inferiorChinY": 362,
+      "headVerticalHeightPX": 237,
+      "heightUncertaintyPX": 4,
+      "method": "Manual actual-raster contour extent; excludes isolated hair wisps/outer bloom. No camera-scale inference."
+    },
+    {
+      "scheduledRawFrame": 480,
+      "file": "/workspace/eva-runner-final/QA/runner-loop-speed-20261208/browser-speed-candidate/1440x900-es-rendered/0130.jpg",
+      "sha256": "498cf7ab5f2e4532e0921026974e63b5e0168885e56aaa60869a853f1b66b116",
+      "wallMS": 9143.552001953125,
+      "crownY": 196,
+      "inferiorChinY": 469,
+      "headVerticalHeightPX": 273,
+      "heightUncertaintyPX": 4,
+      "method": "Manual actual-raster contour extent; excludes isolated hair wisps/outer bloom. No camera-scale inference."
+    },
+    {
+      "scheduledRawFrame": 481,
+      "file": "/workspace/eva-runner-final/QA/runner-loop-speed-20261208/browser-speed-candidate/1440x900-es-rendered/0131.jpg",
+      "sha256": "4e7f3a66f2755825f35c68ce3493c035968759394224b33409e507155ae06109",
+      "wallMS": 9176.883056640625,
+      "crownY": 195,
+      "inferiorChinY": 467,
+      "headVerticalHeightPX": 272,
+      "heightUncertaintyPX": 4,
+      "method": "Manual actual-raster contour extent; excludes isolated hair wisps/outer bloom. No camera-scale inference."
+    },
+    {
+      "scheduledRawFrame": 511,
+      "file": "/workspace/eva-runner-final/QA/runner-loop-speed-20261208/browser-speed-candidate/1440x900-es-rendered/0159.jpg",
+      "sha256": "8b53edaf0e56c88817164c40f016f81172c04e142b7ce2cc4d1c9152c369a221",
+      "wallMS": 9660.197998046875,
+      "crownY": 90,
+      "inferiorChinY": 374,
+      "headVerticalHeightPX": 284,
+      "heightUncertaintyPX": 4,
+      "method": "Manual actual-raster contour extent; excludes isolated hair wisps/outer bloom. No camera-scale inference."
+    }
+  ],
+  "windows": [
+    {
+      "scheduledRawWindow": [
+        337,
+        384
+      ],
+      "durationWallSeconds": 0.766635009765625,
+      "heightGrowthPX": 28,
+      "linearHeightGrowthPXPerSecond": 36.52324723411749,
+      "conservativeEndpointSensitivityRangePXPerSecond": [
+        15.65282024319321,
+        57.39367422504177
+      ],
+      "notStatisticalConfidenceInterval": true,
+      "logHeightGrowthPerWallSecond": 0.19056345801655886
+    },
+    {
+      "scheduledRawWindow": [
+        421,
+        480
+      ],
+      "durationWallSeconds": 0.9999599609375,
+      "heightGrowthPX": 36,
+      "linearHeightGrowthPXPerSecond": 36.001441463964866,
+      "conservativeEndpointSensitivityRangePXPerSecond": [
+        28.00112113863934,
+        44.00176178929039
+      ],
+      "notStatisticalConfidenceInterval": true,
+      "logHeightGrowthPerWallSecond": 0.14141731626659307
+    },
+    {
+      "scheduledRawWindow": [
+        481,
+        511
+      ],
+      "durationWallSeconds": 0.48331494140625,
+      "heightGrowthPX": 12,
+      "linearHeightGrowthPXPerSecond": 24.828530988685927,
+      "conservativeEndpointSensitivityRangePXPerSecond": [
+        8.276176996228642,
+        41.38088498114321
+      ],
+      "notStatisticalConfidenceInterval": true,
+      "logHeightGrowthPerWallSecond": 0.08932513391701757
+    }
+  ],
+  "interpretation": "Early blurredH and early clearA central height-growth rates agree (~36px/s). Late clearA central rate is lower (~25px/s), but the short-window contour/pose uncertainty overlaps the earlier rates, so this endpoint-only sample does not decisively establish a speed break.",
+  "limitations": [
+    "BlurredH crown has genuine4\u20138px span ambiguity from soft contour/bloom.",
+    "Clear landmarks assigned\u00b12px each, conservatively\u00b14px per height.",
+    "Intervals are endpoint sensitivity bounds, not statistical95% confidence intervals.",
+    "Pose/head tilt can change crown-to-chin vertical extent independently of zoom."
+  ],
+  "verdict": "INCONCLUSIVE for exact perceived-speed equality; central actual-raster earlyH/earlyA rates agree, lateA central rate is lower but endpoint/pose sensitivity overlaps.",
+  "finalBindings": [
+    {
+      "path": "/workspace/eva-runner-final/QA/runner-loop-speed-20261208/browser-speed-candidate/BINDING-BEFORE.json",
+      "sha256": "29144051e7097c7df077ad6152bdd9ff6ea48f4e0ca2afcd2159c4119667d8a9"
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/runner-loop-speed-20261208/browser-speed-candidate/BINDING-AFTER.json",
+      "sha256": "29144051e7097c7df077ad6152bdd9ff6ea48f4e0ca2afcd2159c4119667d8a9"
+    }
+  ],
+  "finalSourceCompiledBindingStable": true,
+  "coordinatePlots": [
+    {
+      "path": "/workspace/eva-runner-final/QA/runner-loop-speed-20261208/browser-speed-candidate/desktop-head-landmarks/manual-grid-H337-384.png",
+      "sha256": "962f9ccec57850061f109eed03f05080612ce7707baf28a08d08d21cd12ca1fd",
+      "visuallyInspected": true
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/runner-loop-speed-20261208/browser-speed-candidate/desktop-head-landmarks/manual-grid-A421-480.png",
+      "sha256": "cf25d8c059a4a280bf285368092202df530242fb8a4ad83830776611158164c1",
+      "visuallyInspected": true
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/runner-loop-speed-20261208/browser-speed-candidate/desktop-head-landmarks/manual-grid-A481-511.png",
+      "sha256": "7b278b43c68b0f48754f07892241c708af2a0e27f8becbadda115971c649aba3",
+      "visuallyInspected": true
+    }
+  ],
+  "rawMappingInputs": [
+    {
+      "path": "/workspace/eva-runner-final/QA/runner-loop-speed-20261208/browser-speed-candidate/1440x900-es-RAW.json",
+      "sha256": "054d01d11b0a8af63513f42c7caa06a19f9d6a860ea56a37d069c0b43056f65d"
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/runner-loop-speed-20261208/browser-speed-candidate/1440x900-es-rendered/INDEX.json",
+      "sha256": "9ee996b59f6a50bf427bced3822076232d2da4f984e8e6737effd28d65c83b79"
+    }
+  ]
+}

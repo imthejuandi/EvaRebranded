@@ -1,0 +1,297 @@
+{
+  "status": "BOUNDED_OWNER_REVIEW_READY_FUNCTIONAL_GUARD_VERIFIED_SPEED_EQUALITY_INCONCLUSIVE",
+  "createdUTC": "2026-12-08T19:10:00.916233+00:00",
+  "scope": "Two real-homepage full flows on final build plus two focused Q/E authority probes. Moving-camera/effect proof comes from387actual composited paints; unchanged helper/optics/CSS/media hashes rebind them across the subsequent held-endpoint-only guard. No every-frame/all-device/100% claim.",
+  "functionalCounts": {
+    "finalPrimaryCriticalChecksResolved": 70,
+    "finalPrimaryCriticalChecksTotal": 70,
+    "originalDirectPasses": 66,
+    "originalMissingNextControlInstrumentChecks": 4,
+    "focusedCorrectedInstrumentProbePassed": 10,
+    "focusedCorrectedInstrumentProbeTotal": 10,
+    "focusedProbesContainDuplicatedQ_E_NextAssertions": 6,
+    "strictCadencePassed": 1,
+    "strictCadenceTotal": 2,
+    "fallbackChecksFromPriorSame845Source": {
+      "passed": 12,
+      "total": 12,
+      "freshThisSpeedRevision": false,
+      "scope": "Prior Skip/error/reduced/calm paths unchanged; new speed revision did not rerun these4cases."
+    }
+  },
+  "profiles": [
+    {
+      "profile": "393x844-en",
+      "fullFlowOriginalDirectPasses": 33,
+      "fullFlowCriticalTotal": 35,
+      "allNonAuthorityChecksPass": true,
+      "authorityInstrumentationGaps": 2,
+      "correctedFocusedProbePassed": 5,
+      "correctedFocusedProbeTotal": 5,
+      "resolvedCriticalTotal": 35,
+      "Q": {
+        "logical": 299,
+        "actualRaw": 696,
+        "paused": true,
+        "seeking": false
+      },
+      "E": {
+        "actualRaw": 844,
+        "paused": true,
+        "seeking": false
+      },
+      "entryPhase": 106,
+      "preparedPhase": 106,
+      "cadence": [
+        {
+          "maxMS": 33.400000000000546,
+          "over37_5": 0
+        }
+      ],
+      "errors": [],
+      "missing": [],
+      "result": {
+        "path": "/workspace/eva-runner-final/QA/runner-loop-speed-20261208/browser-final-guard/393x844-en-RESULT.json",
+        "sha256": "f8c66faf66381c6a8fc0597de23e940e15274c0aa6d6d33631691190b8c67dc5"
+      },
+      "authorityProbe": {
+        "path": "/workspace/eva-runner-final/QA/runner-loop-speed-20261208/browser-endpoint-probe/393x844-en-RESULT.json",
+        "sha256": "ed84d1c1ddaa38c9b267191aad96dd2ce1ae4b2af6404015d0b1cff33c000309"
+      }
+    },
+    {
+      "profile": "1440x900-es",
+      "fullFlowOriginalDirectPasses": 33,
+      "fullFlowCriticalTotal": 35,
+      "allNonAuthorityChecksPass": true,
+      "authorityInstrumentationGaps": 2,
+      "correctedFocusedProbePassed": 5,
+      "correctedFocusedProbeTotal": 5,
+      "resolvedCriticalTotal": 35,
+      "Q": {
+        "logical": 299,
+        "actualRaw": 696,
+        "paused": true,
+        "seeking": false
+      },
+      "E": {
+        "actualRaw": 844,
+        "paused": true,
+        "seeking": false
+      },
+      "entryPhase": 133,
+      "preparedPhase": 133,
+      "cadence": [
+        {
+          "maxMS": 116.70000000000027,
+          "over37_5": 36
+        }
+      ],
+      "errors": [],
+      "missing": [],
+      "result": {
+        "path": "/workspace/eva-runner-final/QA/runner-loop-speed-20261208/browser-final-guard/1440x900-es-RESULT.json",
+        "sha256": "efdb6d5fe26c2e20be5608e4b76563db8f9bcc12a74eeff78b2e3aa83e3aff83"
+      },
+      "authorityProbe": {
+        "path": "/workspace/eva-runner-final/QA/runner-loop-speed-20261208/browser-endpoint-probe/1440x900-es-RESULT.json",
+        "sha256": "cc286a8e664fd57a36036f5ccc1907b291800d7ef872a33b652feb992c889ff8"
+      }
+    }
+  ],
+  "endpointGuard": {
+    "exactQRaw": 696,
+    "exactERaw": 844,
+    "movingPlayback": "One native845-frame selected decoder at1x. No seek/pause during running prefix/A0..274.",
+    "allowedHeldTailException": "Only source-owned, paused raw684..696 seek to exact696 (.25frame epsilon), entirely inside original identical A275..299 held photograph. Question/Next authority waits for actual696 packet.",
+    "actualVerified": [
+      "Both final Q states paused=true,seeking=false,actualRaw696",
+      "Both E states paused=true,seeking=false,actualRaw844",
+      "No B/lighting packet before trusted Next",
+      "Actual pending Next disabled/ready=false in4phone+6desktop rAF samples",
+      "All other visible forward seeks/pauses rejected by unchanged strict check"
+    ],
+    "failedHelperHistory": "Original four final-guard authority assertions used an incorrectly nested Next selector and returned null. Original receipts retained; corrected document-level selector passed focused2profile probes, no product change."
+  },
+  "sourceAndMovingRebind": {
+    "movieSHA256": "7b6d48e775374e47a6ba6e63c054f371f37ecd021e4197588adfde64c816d776",
+    "nativeFrames": 845,
+    "fps": 60,
+    "dimensions": [
+      1920,
+      2104
+    ],
+    "originalBlurredHeroUnchanged": true,
+    "capturedToFinalEquality": {
+      "components/story/runner-looped-camera.ts": {
+        "captured": "24996ff0513be1a9d9c82a76626e5cb4eebf2828b388363f7d86923a643cd515",
+        "final": "24996ff0513be1a9d9c82a76626e5cb4eebf2828b388363f7d86923a643cd515",
+        "equal": true
+      },
+      "components/story/runner-source-optics.json": {
+        "captured": "16bab9d9e1af0742dc448291972ec08e391ff3ebce8e5dd3c255554c2f2a56ef",
+        "final": "16bab9d9e1af0742dc448291972ec08e391ff3ebce8e5dd3c255554c2f2a56ef",
+        "equal": true
+      },
+      "components/story/selected-runner-arc.css": {
+        "captured": "f48f0169aaa19a6a4de552eb79a077a48be4d5af0a3e3aaf9ef9e8ab91e2f580",
+        "final": "f48f0169aaa19a6a4de552eb79a077a48be4d5af0a3e3aaf9ef9e8ab91e2f580",
+        "equal": true
+      },
+      "public/art/runner-scroll/looped-original-20261208/continuous-845.mp4": {
+        "captured": "7b6d48e775374e47a6ba6e63c054f371f37ecd021e4197588adfde64c816d776",
+        "final": "7b6d48e775374e47a6ba6e63c054f371f37ecd021e4197588adfde64c816d776",
+        "equal": true
+      }
+    },
+    "heldGuardSourceReview": {
+      "path": "/workspace/eva-runner-final/QA/runner-loop-speed-20261208/Q-HOLD-SOURCE-INDEPENDENT-REVIEW.json",
+      "sha256": "052c889fdbc30a641be46060a1832f5f8ec901a9a01d77500fbd0773a38fe55a"
+    },
+    "all4500AdmissionMathAudit": {
+      "path": "/workspace/eva-runner-final/QA/runner-loop-speed-20261208/IMPLEMENTED-SHARED-CAMERA-INDEPENDENT-AUDIT.json",
+      "sha256": "69ddf128c8d79f12c46697c3c7de4ad7a346754525a433608c75d5e3585b1c70"
+    }
+  },
+  "effectAndActualPixels": {
+    "capturedPhonePaints": 224,
+    "capturedDesktopPaints": 163,
+    "total": 387,
+    "computedFilterContract": "sourceGaussian sigma0\u21925.5\u21920, raw385\u2192401\u2192421; actual computed-filter rise/resolve monotonic, opacity1 throughout, no outside-window blur, clear byA24 in both freshflows.",
+    "actualConsecutiveReview": {
+      "path": "/workspace/eva-runner-final/QA/runner-loop-speed-20261208/browser-speed-candidate/INDEPENDENT-SHARED-PACE-VISUAL-REVIEW.json",
+      "sha256": "92263ffa87ef92f4e4ad4af6d522b0d17738da742b41eae2481ce2746b096e4f"
+    },
+    "reviewScope": "All387retained paints visually reviewed. That receipt had a separateQovershoot blocker; subsequent exact696 fullflows/probes resolve it without altering moving-region hashes.",
+    "sourcePhoneIndependentReview": {
+      "path": "/workspace/eva-runner-final/QA/runner-loop-speed-20261208/browser-speed-candidate/INDEPENDENT-SOURCE-PHONE-SPEED-REVIEW.json",
+      "sha256": "b052784004c0e4c055ba0cafebfc45dd7a5ceeab062b66a5d34ca33a1a5bb197"
+    }
+  },
+  "actualHeadGrowth": {
+    "method": "Checked crown-to-inferior-chin extent in actual fullresolution browser JPEGs, walltime windows; no model/camera dimensions used as measurement. Blurred bridge excluded; actualpixelSIFT failures retained.",
+    "phone": {
+      "centralPXPerSecond": [
+        21.7,
+        31.5,
+        28.0
+      ],
+      "twoFrameInsetPXPerSecond": [
+        26.5,
+        32.2,
+        28.8
+      ],
+      "conservativePixelBounds": [
+        [
+          1.3,
+          42.1
+        ],
+        [
+          23.4,
+          39.7
+        ],
+        [
+          12.0,
+          44.0
+        ]
+      ],
+      "receipt": {
+        "path": "/workspace/eva-runner-final/QA/runner-loop-speed-20261208/PHONE-MANUAL-HEAD-SPEED.json",
+        "sha256": "423c450a4d14ba9075e075f8f80caa56e998db2c5ec96cab5891f00b2f2f0486"
+      }
+    },
+    "desktop": {
+      "centralPXPerSecond": [
+        36.5,
+        36.0,
+        24.8
+      ],
+      "receipt": {
+        "path": "/workspace/eva-runner-final/QA/runner-loop-speed-20261208/DESKTOP-MANUAL-HEAD-SPEED.json",
+        "sha256": "a6de22f017118cbe9319c27930b521d08755f2e7d5368fafd440ddf730b56352"
+      },
+      "secondReaderCorrection": {
+        "path": "/workspace/eva-runner-final/QA/runner-loop-speed-20261208/DESKTOP-MANUAL-HEAD-SPEED-SECOND-READER-NOTE.json",
+        "sha256": "c7fc90cae7ad678f74a14f3b530d482f6b9f97240638dd77b1b6ddc97c70033e"
+      },
+      "correction": "Coarse initial chin reading384px was corrected after a magnified5px grid to374\u2013377px on the SAME0159JPEG; old rough~50px/s is superseded, not silently selected away."
+    },
+    "windowOrder": [
+      "Hraw337..384",
+      "clearA24..83",
+      "clearA84..114"
+    ],
+    "verdict": "Exact speed equality INCONCLUSIVE. Clear intervals and H/clear rates are compatible within reported blur/pose/landmark uncertainty; H measurement is weak. Do not turn mathematical linearP or relaxed matching thresholds into equal-speed pixel PASS."
+  },
+  "preservedOtherWork": {
+    "site123IncomingCommit": "4c3cf4b",
+    "methodDashboardPaths": 17,
+    "all17ByteIdentical": true,
+    "incomingByteComparison": {
+      "path": "/workspace/eva-runner-final/QA/runner-loop-speed-20261208/SITE123-PRESERVED-BYTE-RECHECK.json",
+      "sha256": "b70821f24c020dc486a643d6b8eb427f9a7216f0ccd0c9c46ee598f2c7354098"
+    },
+    "approvedWidgetPaths": 13,
+    "allWidgetsByteIdenticalToPriorLoopReview": true,
+    "freshNativeExitWidgetDataChecks": 6,
+    "originalB02EndpointUntouched": true
+  },
+  "bindings": {
+    "captureStable": true,
+    "finalFullFlowStable": true,
+    "focusedProbeStable": true,
+    "captureBefore": {
+      "path": "/workspace/eva-runner-final/QA/runner-loop-speed-20261208/browser-speed-candidate/BINDING-BEFORE.json",
+      "sha256": "29144051e7097c7df077ad6152bdd9ff6ea48f4e0ca2afcd2159c4119667d8a9"
+    },
+    "captureAfter": {
+      "path": "/workspace/eva-runner-final/QA/runner-loop-speed-20261208/browser-speed-candidate/BINDING-AFTER.json",
+      "sha256": "29144051e7097c7df077ad6152bdd9ff6ea48f4e0ca2afcd2159c4119667d8a9"
+    },
+    "finalBefore": {
+      "path": "/workspace/eva-runner-final/QA/runner-loop-speed-20261208/browser-final-guard/BINDING-BEFORE.json",
+      "sha256": "0c13c2f3ec8f7f1bca2a20cd0e4c406b313b18435beb104a06334d78253d491a"
+    },
+    "finalAfter": {
+      "path": "/workspace/eva-runner-final/QA/runner-loop-speed-20261208/browser-final-guard/BINDING-AFTER.json",
+      "sha256": "0c13c2f3ec8f7f1bca2a20cd0e4c406b313b18435beb104a06334d78253d491a"
+    },
+    "probeBefore": {
+      "path": "/workspace/eva-runner-final/QA/runner-loop-speed-20261208/browser-endpoint-probe/BINDING-BEFORE.json",
+      "sha256": "43d1b59b58ec5905a089f3b1f044b41e33c2c9d0d8d30519abcc41f2c6555f32"
+    },
+    "probeAfter": {
+      "path": "/workspace/eva-runner-final/QA/runner-loop-speed-20261208/browser-endpoint-probe/BINDING-AFTER.json",
+      "sha256": "43d1b59b58ec5905a089f3b1f044b41e33c2c9d0d8d30519abcc41f2c6555f32"
+    }
+  },
+  "limits": [
+    "Exact H/clear apparent-speed equality remains inconclusive because baked H blur and head pose limit anatomical pixel measurement; no false100%claim.",
+    "Desktop softwareChrome callback cadence fails\u226437.5ms (final max116.7ms/36over), phone passesmax33.4ms; physicalSafari/hardware smoothness unverified.",
+    "The new linear-size path reaches a torso closeup earlier; full-body-at-first-clear is not passed or claimed. Viewport crop is distinct from an internal authored image edge.",
+    "387retained actual paints cover the selected moving/bridge windows, not every possible browser paint or the whole845frame film. Q/E were freshly verified by actual native endpoint packets.",
+    "Fresh reverse coverage is E\u2192Q plus top reset; no new continuous Q\u2192hero pixel-rewind proof.",
+    "Prior fallback source/error/reduced/calm receipts are reused only for unchanged control paths/source, explicitly not counted as newly rerun."
+  ],
+  "historyPreserved": {
+    "speedCandidate": {
+      "path": "/workspace/eva-runner-final/QA/runner-loop-speed-20261208/browser-speed-candidate/RESULTS.json",
+      "sha256": "84a392329c176596f6ed153b5639b916d346b4db52a08b92a871d5e0bc5f16e2"
+    },
+    "QOvershootBeforeGuard": "Desktop logical303/raw700 sourceB3 held under late callback; not reclassified as A299. Bounded guard fixed it, exact696 freshproof recorded.",
+    "originalNullLocatorFailures": {
+      "path": "/workspace/eva-runner-final/QA/runner-loop-speed-20261208/browser-final-guard/RESULTS.json",
+      "sha256": "0a9b8785bb5ef3b795c23ee3bf3b8100efce878733a9eba2da2c82aaa5dee2fc"
+    },
+    "focusedCorrection": {
+      "path": "/workspace/eva-runner-final/QA/runner-loop-speed-20261208/browser-endpoint-probe/RESULTS.json",
+      "sha256": "8f174330c26a920832dae99221a5b728502449f64dae7a03764dc6a5f55eb5d5"
+    },
+    "strictPixelMatchDiagnostic": {
+      "path": "/workspace/eva-runner-final/QA/runner-loop-speed-20261208/PHONE-COMPOSITE-PIXEL-SCALE.json",
+      "sha256": "2d6b59d7f4385261a3c381b3d24bc724e99b854ae2670790756b97353cae93bc"
+    }
+  },
+  "noMoreBrowsersRunning": true,
+  "noProductEditsByQA": true
+}

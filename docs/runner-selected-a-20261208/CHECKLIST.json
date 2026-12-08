@@ -189,5 +189,11 @@
     "id": 35,
     "text": "Extend the approved original running footage by looping; match/extend its black field independently; begin a steady zoom from exactly the unchanged blurred opening position. Use one native moving playback through pickup and approvedA/B02; no initial frame jump, frozen cover or visible-source seek.",
     "status": "Implemented and accepted within bound round2 source/camera/rendered review; see latest brief for source/viewport/device limits."
+  },
+  {
+    "id": 36,
+    "text": "Use a common apparent zoom pace for blurred and clear portions, compensate the clear clip\u2019s changing baked zoom/pan, and add a smooth optical focus transition while preserving original opening, approved endpoint, source1\u00d7 and existing pages.",
+    "status": "Measured300-source calibration/shared camera/effect visuallyaccepted within actual capturedscope; exactpixel-rate equality/universalframepacing notclaimed.",
+    "evidence": "docs/runner-shared-pace-20261208/CHECKS.json"
   }
 ]
