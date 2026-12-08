@@ -299,6 +299,12 @@
 
 .runner-arc[data-runner-source-profile="original-continuity"] .runner-arc-value{justify-self:start}
 
+/* Focus resolves on the SAME continuously running hero decoder. The camera
+   stays still until this source-pixel defocus reaches zero. */
+[data-tracked-runner][data-owner-sharp-hero="true"] [data-glow-motion]>video{
+  filter:blur(var(--owner-hero-defocus,0px));
+}
+
 /* The smaller phone portrait leaves an upper reading area and a lower facts
    area. Use both without shrinking type, clipping the second statistic, or
    putting a source-photo edge inside the moving shot. The final line remains

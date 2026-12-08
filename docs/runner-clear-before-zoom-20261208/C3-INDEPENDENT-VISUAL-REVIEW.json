@@ -1,0 +1,531 @@
+{
+  "reviewer": "owner_clip_framing_judge",
+  "revision": "clear-before-zoom C3",
+  "verdict": "PASS_BOUNDED_VISUAL_ORDER_FRAMING_AND_REGISTERED_SEAM_WITH_RENDER_LIMITS",
+  "perfect100pct": false,
+  "full51ControlsEstablishedByThisReport": false,
+  "bindings": {
+    "source": {
+      "components/story/ReportUnderstanding.tsx": "55d43a8a9b7caeb5cff64c6160432554acce9da3da988ab9bf8578ff2f9ca8d2",
+      "components/story/RunnerScrollArc.tsx": "9110a74dd517e6a6b28f23785d76c8abc271662b4d8f282bff14b387c615527f",
+      "components/story/report-understanding.css": "a77b5b06875a61d779ea819a8967a5f18150dc3a68a930ca6549315bf7c7bcf5",
+      "components/story/runner-backlight.ts": "d1694c70e0f3501d2179b4d2f0e4aefe3b8ade130bab15511fab5e1bfb1e8705",
+      "components/story/runner-camera-data.json": "4c616fb2e81873a9a7d5b510aad50ed738b40f63d1f7853b41feb5049eb2405a",
+      "components/story/runner-focus-frames.ts": "15e4c803b7023284e9a8f3e5dc88a883db3d048c88014c1dd10ffd95890fea26",
+      "components/story/runner-original-bridge.ts": "3c02c504de0005a16f2b9a242ba9b87c8c6dc2cc1261d268bb3c13e37fba22f9",
+      "components/story/runner-original-camera.ts": "2451aa79f950db475d9c057d5683ed763388b9fd40096dcc955d6e9b767e06e1",
+      "components/story/runner-original-handoff.json": "62acf42ee27c40720804ac3ca30fd9665583a352881648b53f6a7f3ef66011ee",
+      "components/story/runner-original-review.tsx": "4634aa0abbe1f8529adc25612ad68e8d445e2767425102c1db933141830feea6",
+      "components/story/runner-original-source.json": "b57631488df391a866139e881ca78d91d86cbcb5d25660367df4867fca083744",
+      "components/story/runner-original-support.json": "d5e48a7cc7ea5e8b4bcaf426d57b500a50f28667c373d41ac967d58959618c4b",
+      "components/story/runner-reading-clock.ts": "ba89cce4df43ba420aa17d6ec95c63cae15edc63cd7ab7d0c029d06360353176",
+      "components/story/runner-scroll-arc.css": "1077eba82c3f9d235e88eb4411e2977aa088b248fd242d9020782f283b4f5999",
+      "components/story/runner-trigger-player.ts": "e6c5864bbd74572a289954282c9e7b5d0e031ace9a1b46a383a37ef6236fb447",
+      "components/story/use-runner-video-source.ts": "6a2cca65f837b26c1eb926161f6af3fbad23b04cfce7313a2e1ee7aef81d7df2",
+      "lib/hero-layout.ts": "12f6db691eeead72cd55615e1ac04fea3d9c2b0ebb9a57a957d7e273ef3f96f0",
+      "public/art/runner-scroll/light-60-desktop.mp4": "f006bf1d6a44edfb4c39a9278a2ce9e0cf216838b5fc4e650bc57f33c62f7584",
+      "public/art/runner-scroll/owner-524b-fastdecode-20261208/approach-complete-60-desktop.mp4": "98460894ea1497532bbe735af12183f37bf7614a8ba3efaeaa688f81d4560177",
+      "public/art/runner-scroll/owner-524b-fastdecode-20261208/approach-complete-reverse-60-desktop.mp4": "ad7809c379c4a5c40ee6909759b838a000c38e8286a7514151262984cc130014",
+      "public/art/runner-scroll/owner-524b-fastdecode-20261208/fastdecode-manifest.json": "2753cae50be7c6a0b0a1386232f3aaf297e8263e702e31146345dd81eaa572f4",
+      "public/art/runner-scroll/review-b02/hold-native.png": "4ce20dce98f0c7c179631c640361f903eaa96cb386cf2ff915805b878da297af",
+      "components/story/ScrollStory.tsx": "2b0da024dce8f13eee96d0184e48ceaeb409801d58fef82e852a03f14a8fddf3",
+      "components/story/TrackedRunner.tsx": "ff918b4069a64780a2a035cf86798070e3734b7bcc5cc922c96f3f06e274be61",
+      "components/story/RunnerArrival.tsx": "d25dbf324e7955d5497591b926ca2424dc798ad81a23d7dab12c1eca9f167b91",
+      "components/story/runner-clear-hero.json": "dc73fa634f0a663f4025de7312475fc2d975e4b0e206c382ec6ddde8a7a50f17",
+      "public/art/runner-scroll/clear-hero-20261208/hero-clear-60.mp4": "8aacc2c148d0b2edecb33f92698b9cb45c8889df2b38a65448e8a63c3c5be922"
+    },
+    "compiled": {
+      "_next/static/chunks/ScrollStory-Bgt5Y-Yo.js": "3bdc97ce50cefd7c5b3fa4e282153b8e4c5220626d8af745d5b55b3f711ca9d1",
+      "_next/static/css/AboutPage.Be8-cOQV.css": "e1971d526c7cfcd253edf19aac8a06bc4bff593e67a6a496909ac93c713632fb",
+      "_next/static/css/AdminPage.5lzKqAIC.css": "6ac2976b361fd3a85272e13de7a4ae244388b427a511c352fbf5bd36bd8e0f1f",
+      "_next/static/css/ArchivePage.CWkr5rv8.css": "86c57766a9b2ec5a28c257b11e848ae213411ed6245465344942de552343e4e4",
+      "_next/static/css/BetaPage.K_3bIwkj.css": "225e684c3866f6fbddc26180d08daa64772268b218c334d57091e2a68d5cd7cf",
+      "_next/static/css/ContactPage.Df4KjPcp.css": "39ac5603e6f908501317830ef054efa2f1447227e2eff6d25ec189d0c3b9a99f",
+      "_next/static/css/DashboardPage.BXM3EAxk.css": "20eb77c3f817bafcedaab2bda9f559fcfd40ce40f68abb11c9c4f4e724bec3fd",
+      "_next/static/css/DeletionPage.BFmvd4n7.css": "85ac2bdaed69c54665cde8002a255022d188a45483bc4956d2d04e7a7593c074",
+      "_next/static/css/EditorialReveal.BXzJO1JE.css": "3e77cda21f7c1bb6c6bf381dde0dc1d76c569bf7459b2172c7450feec9148321",
+      "_next/static/css/JournalPage.CbE9saou.css": "35f06689d16386c4d4f1123a50d6c5671dac183a261d7f61b37a0a83c0b395f3",
+      "_next/static/css/LabsPage.BGP4a0zF.css": "f749805a175015805906a75f0e0ee46b2c9ca49d083624de9ffcdb4e59b0e405",
+      "_next/static/css/MethodPage.BMaUmCux.css": "0d89e62c4c07b23de45a6aa90dd9ddf752b2bc0515842b53e595f705c9d23426",
+      "_next/static/css/PricingPage.D684tf9j.css": "a9d51207c2d45fd3e23059a2a3fe087917e94e1e37af053ec9a59e2157fde3e4",
+      "_next/static/css/RestoredContent.BOzw_eQe.css": "238f5bdcd6154c85c5bf87935fad96443053919e3808cb33d8fb99d83dbcb004",
+      "_next/static/css/RunnerUpscaleReview.CxoVunAS.css": "2b31945cad262cffbe47d1e770048bcf562dc624ccb514f577b3a800152a045f",
+      "_next/static/css/RunnerVersionsReview.DKBflmJ6.css": "25af327cd3e59fe725e955bfbc64330f8e0cfe15496c12fc1edc1b039e938102",
+      "_next/static/css/SciencePage.wy0NCIyX.css": "36e1e51895231d48b613b31e29c0a194ea0d207b2271f29fceeb9a580123b09b",
+      "_next/static/css/ScrollStory.CFS6NDOE.css": "03e01ad9a55ad2c7f830774437c5c679686f80f004d22b2fe3cb4ea9ea6f88c2",
+      "_next/static/css/SourceStory.aYBhwOWN.css": "6c00771cfbc5db6be1e58105a7f9944c4043d372a9c08f426bfa726e00b1bb51",
+      "_next/static/css/TassoFilmOptions._dBTAgc4.css": "0f53a8aa8a399b120709d2edf355fb874e4d54c8eb277d766288684a54eed7ac",
+      "_next/static/css/TassoFilmProcess.BKC_v_n0.css": "21e191582f832f60922b5c6e398552cb148f3ec8a48c5fe01a3799743df8a65e",
+      "_next/static/css/TassoScrollReview.DBthtNTB.css": "d2bb60084914e35e49ca0cf78590e2d09ef45fff91eb067a865833d486555136",
+      "_next/static/css/TassoVideoProcess.x5jaZuYt.css": "950873a2f123291446df01edfe71a314350ed9906c23591e6de05bf6fadfdb4a",
+      "_next/static/css/index.DZyaUZYb.css": "222ec3d6e7ef93e77048cd765017a5e5a5246f4f3429cffcf3e6288be16e0174",
+      "_next/static/css/panel-choice-playback.BUHKfrGM.css": "6cf39bb4ffccab6467c7d4a0fb30690ba4e0085ca4d0075cf7c3e124bfee37f4"
+    },
+    "beforeAfterAndCurrentMatch": true
+  },
+  "receipts": {
+    "c3-visual/TARGETED.json": "8f89e72e7b44ff47b7d37c2d7faa6cc3d848c0e0c0d938d26e3bfdd1afcc6474",
+    "CLEAR-H-MEDIA.json": "3c993275df398d9336031609205581b218e74323361df2ea1502dad6896fe927",
+    "c3/TARGETED.json": "3b65b320ddf24f5e9ce31cc6200e55fda60dc762093a48af4601c5041089fffa",
+    "C3-FLOW-SNAPSHOT-AT-VISUAL-REVIEW.json": "fef3057507e9abbee19eceaf53028b75154d6f5054f5b95947fbf6b3e41e54dd"
+  },
+  "visualEvidence": {
+    "criticalDesktopFrames": [
+      [
+        96,
+        191
+      ],
+      [
+        384,
+        455
+      ]
+    ],
+    "mobileSeamFrames": [
+      [
+        144,
+        191
+      ]
+    ],
+    "actualFramesIndividuallyDisplayedInContacts": 216,
+    "contacts": [
+      {
+        "path": "c3-visual/1440x900-en-at130-review-contacts/0096.jpg",
+        "sha256": "5bef960fda54b0369167d6601ae36742c7aee1fca2fa370a928ee9fd61f946cd",
+        "firstFrame": 96,
+        "lastFrame": 119
+      },
+      {
+        "path": "c3-visual/1440x900-en-at130-review-contacts/0120.jpg",
+        "sha256": "33e46c55ccca9d8b64da86d8f010afbe6ccb1b198a56efbfd2529826fe27eb44",
+        "firstFrame": 120,
+        "lastFrame": 143
+      },
+      {
+        "path": "c3-visual/1440x900-en-at130-review-contacts/0144.jpg",
+        "sha256": "a1df4589f31d5801875a2660411a5aff501a834c6c1d59c392c0fc19241141a0",
+        "firstFrame": 144,
+        "lastFrame": 167
+      },
+      {
+        "path": "c3-visual/1440x900-en-at130-review-contacts/0168.jpg",
+        "sha256": "ffca7977c3ea49de37554934c69348742dbe4c488901c3a43cdb0bafa37486ca",
+        "firstFrame": 168,
+        "lastFrame": 191
+      },
+      {
+        "path": "c3-visual/1440x900-en-at130-review-contacts/0384.jpg",
+        "sha256": "93d783de227b2bc33075eb5e0fe6ec847b5764769117cdb5da7c2ed7ca07b18a",
+        "firstFrame": 384,
+        "lastFrame": 407
+      },
+      {
+        "path": "c3-visual/1440x900-en-at130-review-contacts/0408.jpg",
+        "sha256": "998050daa4af720a5622e8b653d6440347fd96e6f3efa4fd63fbab57ae4d7a61",
+        "firstFrame": 408,
+        "lastFrame": 431
+      },
+      {
+        "path": "c3-visual/1440x900-en-at130-review-contacts/0432.jpg",
+        "sha256": "f1239c753d87ecbbbc47964b9dc9ae6a8e524b448c2524dc9be80084fb3e9dd9",
+        "firstFrame": 432,
+        "lastFrame": 455
+      },
+      {
+        "path": "c3-visual/393x844-en-at30-review-contacts/0144.jpg",
+        "sha256": "662e62663711caa9beaa55ddad0f0e9dfa345fe6ee1071e894f9234534816289",
+        "firstFrame": 144,
+        "lastFrame": 167
+      },
+      {
+        "path": "c3-visual/393x844-en-at30-review-contacts/0168.jpg",
+        "sha256": "d28c31e767ce1bd61f7adbb24d506b296d58e7db60e6b1e59103c187835eacd9",
+        "firstFrame": 168,
+        "lastFrame": 191
+      }
+    ],
+    "mobileEndpoints": [
+      {
+        "path": "c3-visual/393x844-en-at30-Q.jpg",
+        "sha256": "c9780ac42247ffa5a37c5ccb40e067fff09d413ad46e59465ae15120177b1fb7"
+      },
+      {
+        "path": "c3-visual/393x844-en-at30-E.jpg",
+        "sha256": "fd0978b41356e98a9646fbb9f23a0678c09a86fb0b52698663cc58391d6f8e1c"
+      }
+    ],
+    "allCriticalDesktopCapturedFramesReviewed": true,
+    "scopeNote": "Every captured focus/clear/prelude/moving4-frame handoff frame in desktop critical span, complete captured Q-to-B02 lighting through frame455, plus mobile moving seam and Q/E. Not every full-video frame, all60Hz display refreshes, or a physical Safari certification."
+  },
+  "independentFindings": [
+    "Observed desktop sequence is blurred running in place, clear running at same base size, then size growth. No application-created frozen forward bitmap was visible. Quantified zero base-affine drift and clear hold remain bound in receipt.",
+    "Measured head/torso registration plus4-frame overlap substantially shorten the C2 double-outline interval. In the inspected frames no large scale/position teleport or anatomical warp appears. H and A remain independently photographed source takes: brief color/detail/pose differences and source trails are still visible. Do not describe this as a perfect single optical shot.",
+    "Mobile Q/E screenshots retain relaxed face scale, nose breathing room, complete crown below upper shade, readable bottom statistics and final source. Reading shade accompanies text rather than the moving approach.",
+    "Original approved B02 dark high-contrast silhouette and lighting remain unchanged. Q/E share the actual photo camera; no new portrait substituted.",
+    "Desktop capture suffers a genuine116.7ms H waiting/presentation gap and later A observer drops despite paused=false. This is an observed render limitation, not evidence of an intentional held-pose implementation; cause cannot be proven from this report."
+  ],
+  "actualProfiles": [
+    {
+      "cfg": {
+        "w": 393,
+        "h": 844,
+        "l": "en",
+        "startFrame": 30
+      },
+      "capturedFrames": 574,
+      "quantitativePass": true,
+      "focusEvidence": {
+        "window": {
+          "from": 8239.2,
+          "to": 8589.2
+        },
+        "geometry": {
+          "maxScaleDrift": 0,
+          "maxPositionDriftPX": 0,
+          "base": {
+            "x": 19.65625,
+            "y": 127.0625,
+            "w": 353.6875,
+            "h": 589.859375,
+            "right": 373.34375,
+            "bottom": 716.921875
+          }
+        },
+        "clearWallMS": 116.60000000000036,
+        "clearNativeFrames": 6.999960000000023,
+        "packetCount": 19,
+        "firstZero": 8489.3,
+        "firstGrowth": 8605.9
+      },
+      "failedChecks": [],
+      "mobile": {
+        "logicalScale": 0.6899967829386393,
+        "crown": {
+          "x": 175.79835319519043,
+          "y": 229.99945004781085
+        },
+        "rear": {
+          "x": 30.899028778076172,
+          "y": 354.19887097676593
+        },
+        "nose": {
+          "x": 368.9974524180094,
+          "y": 426.64853318532306
+        },
+        "chin": {
+          "x": 337.25760040283205,
+          "y": 537.738015238444
+        },
+        "noseClearance": 24.002547581990598,
+        "coreHeadWidthRatio": 0.8603013324171329,
+        "coreHeadHeight": 307.7385651906331,
+        "readingTop": 651.234375,
+        "intro": {
+          "x": 23.578125,
+          "y": 64,
+          "w": 345.84375,
+          "h": 138.375,
+          "right": 369.421875,
+          "bottom": 202.375
+        },
+        "stats": {
+          "x": 23.578125,
+          "y": 651.234375,
+          "w": 345.84375,
+          "h": 144.765625,
+          "right": 369.421875,
+          "bottom": 796
+        },
+        "source": {
+          "x": 23.578125,
+          "y": 796,
+          "w": 345.84375,
+          "h": 34,
+          "right": 369.421875,
+          "bottom": 830
+        }
+      }
+    },
+    {
+      "cfg": {
+        "w": 1440,
+        "h": 900,
+        "l": "en",
+        "startFrame": 130
+      },
+      "capturedFrames": 457,
+      "quantitativePass": false,
+      "focusEvidence": {
+        "window": {
+          "from": 11363,
+          "to": 11712.9
+        },
+        "geometry": {
+          "maxScaleDrift": 0,
+          "maxPositionDriftPX": 0,
+          "base": {
+            "x": 496.8046875,
+            "y": 81,
+            "w": 446.390625,
+            "h": 738,
+            "right": 943.1953125,
+            "bottom": 819
+          }
+        },
+        "clearWallMS": 116.69999999999891,
+        "clearNativeFrames": 6.999960000000023,
+        "packetCount": 10,
+        "firstZero": 11629.6,
+        "firstGrowth": 11746.3
+      },
+      "failedChecks": [
+        {
+          "name": "Focus and clear-running phases actually observed",
+          "pass": false,
+          "data": {
+            "rows": 9,
+            "phases": [
+              "focusing",
+              "clear"
+            ]
+          }
+        },
+        {
+          "name": "Actual computed focus resolves source blur8 to0 monotonically",
+          "pass": false,
+          "data": {
+            "min": 0,
+            "max": 7.992993407125143,
+            "firstZero": 11629.6,
+            "nonMonotonic": false
+          }
+        },
+        {
+          "name": "H runs visibly at1x without pause or seek during focus",
+          "pass": false,
+          "data": {
+            "events": [
+              {
+                "kind": "H",
+                "event": "waiting",
+                "t": 11516.59999999404,
+                "time": 0.4445,
+                "paused": false,
+                "seeking": false,
+                "phase": "hero"
+              }
+            ],
+            "pausedSamples": 0,
+            "minOpacity": 1
+          }
+        },
+        {
+          "name": "Genuine H pictures advance during focus without loop wrap",
+          "pass": false,
+          "data": {
+            "packets": 10,
+            "firstMedia": 0.316667,
+            "lastMedia": 0.666667,
+            "maxWallGapMS": 116.70000000000073,
+            "nonIncreasing": [],
+            "gapsOver37MS": [
+              {
+                "wall": 116.70000000000073,
+                "media": 0.066666
+              },
+              {
+                "wall": 50,
+                "media": 0.08333400000000002
+              },
+              {
+                "wall": 50,
+                "media": 0.050000000000000044
+              }
+            ]
+          }
+        },
+        {
+          "name": "Active A presentation has no gap over 37.5ms",
+          "pass": false,
+          "data": {
+            "count": 163,
+            "maxMS": 133.39999999999964,
+            "p95MS": 50,
+            "over25": 74,
+            "over33": 31,
+            "over50": 9
+          }
+        },
+        {
+          "name": "Active A 200ms source/wall rate has no local speed pulse",
+          "pass": false,
+          "data": {
+            "min": 0.7691093677895746,
+            "max": 1.1666700000000008,
+            "exceptions": [
+              {
+                "at": 0.066667,
+                "windowMS": 200,
+                "ratio": 0.83333
+              },
+              {
+                "at": 0.083333,
+                "windowMS": 200,
+                "ratio": 0.833335
+              },
+              {
+                "at": 0.416667,
+                "windowMS": 200,
+                "ratio": 1.166665
+              },
+              {
+                "at": 0.433333,
+                "windowMS": 200,
+                "ratio": 1.1666699999999999
+              },
+              {
+                "at": 0.566667,
+                "windowMS": 216.70000000000073,
+                "ratio": 1.1536686663590179
+              },
+              {
+                "at": 0.583333,
+                "windowMS": 200,
+                "ratio": 1.16667
+              },
+              {
+                "at": 0.633333,
+                "windowMS": 250,
+                "ratio": 0.7999999999999998
+              },
+              {
+                "at": 0.65,
+                "windowMS": 233.29999999999927,
+                "ratio": 0.7858251178739843
+              },
+              {
+                "at": 0.666667,
+                "windowMS": 216.6999999999989,
+                "ratio": 0.7691093677895746
+              },
+              {
+                "at": 0.816667,
+                "windowMS": 216.6999999999989,
+                "ratio": 0.7691093677895746
+              },
+              {
+                "at": 1.366667,
+                "windowMS": 216.60000000000036,
+                "ratio": 0.8464127423822699
+              },
+              {
+                "at": 1.533333,
+                "windowMS": 200,
+                "ratio": 1.1666699999999997
+              },
+              {
+                "at": 1.55,
+                "windowMS": 200,
+                "ratio": 1.166665
+              },
+              {
+                "at": 1.8,
+                "windowMS": 233.3000000000011,
+                "ratio": 0.7858251178739782
+              },
+              {
+                "at": 1.816667,
+                "windowMS": 200,
+                "ratio": 0.8333299999999998
+              },
+              {
+                "at": 1.916667,
+                "windowMS": 200.10000000000036,
+                "ratio": 0.8329135432283853
+              },
+              {
+                "at": 1.983333,
+                "windowMS": 200,
+                "ratio": 1.1666700000000008
+              },
+              {
+                "at": 2.15,
+                "windowMS": 200,
+                "ratio": 0.8333349999999995
+              },
+              {
+                "at": 2.416667,
+                "windowMS": 216.70000000000073,
+                "ratio": 1.1536686663590179
+              },
+              {
+                "at": 2.433333,
+                "windowMS": 200,
+                "ratio": 1.1666699999999985
+              },
+              {
+                "at": 2.516667,
+                "windowMS": 216.6999999999989,
+                "ratio": 0.8460221504383992
+              },
+              {
+                "at": 2.533333,
+                "windowMS": 200,
+                "ratio": 0.8333350000000017
+              },
+              {
+                "at": 2.666667,
+                "windowMS": 200,
+                "ratio": 0.833330000000001
+              }
+            ]
+          }
+        }
+      ],
+      "mobile": null
+    }
+  ],
+  "controlFlowAtReviewTime": [
+    {
+      "cfg": {
+        "w": 393,
+        "h": 844,
+        "l": "en"
+      },
+      "pass": true,
+      "checks": 12,
+      "failure": null
+    },
+    {
+      "cfg": {
+        "w": 393,
+        "h": 724,
+        "l": "es"
+      },
+      "pass": true,
+      "checks": 12,
+      "failure": null
+    },
+    {
+      "cfg": {
+        "w": 1440,
+        "h": 900,
+        "l": "en"
+      },
+      "pass": true,
+      "checks": 12,
+      "failure": null
+    }
+  ],
+  "currentFlowComplete": true,
+  "strictTimingScope": [
+    "Phone captured run passes every targeted check.",
+    "Desktop captured run fails sampling-density and genuine motion-delivery gates; every visible frame was nevertheless examined for sequence/order and seams. Capture adds overhead and is not clean performance evidence.",
+    "Earlier uncaptured C3 native gap/rate failures remain valid evidence and are not superseded by a phone capture pass. No zero-drop/all-device smoothness guarantee."
+  ],
+  "limits": [
+    "Companion flow and51 regression ledger must be completed/sealed by root; this report does not establish cases outside the listed receipts.",
+    "Current artifacts are responsive Chromium. Actual iPhone/Safari/GPU behavior remains unverified.",
+    "All source/media audit facts are separately evidenced by source judge; sourceNCC does not independently guarantee clearH-to-A perceptual identity."
+  ],
+  "noRuntimeEditsNoChromeNoVideoEncodingByReviewer": true
+}

@@ -1,0 +1,124 @@
+{
+  "timestampUTC": "2026-12-08T14:30:04.587946+00:00",
+  "scope": "Independent C3 PHONE rendered focus and H\u2192A visual review against actual captured frames; diagnostic still contact generation only. No browser, video encoding, runtime/media edits or publication.",
+  "verdict": "PASS_PHONE_VISUAL_WITH_DISCLOSED_SOURCE_BLEND_DIFFERENCES",
+  "acceptance": [
+    "The moving runner visibly resolves from blurred to clear at unchanged ordinary hero framing, stays clear, and only then grows.",
+    "Every recorded focus/clear frame in the guarded078\u2013115range was visually inspected. No visible freeze, source swap, scene-edge cut or early camera growth was found.",
+    "Every recorded handoff frame in guarded151\u2013181range was visually inspected; critical164\u2013167 were additionally viewed at full resolution.",
+    "C2 sustained separate faces/shoulders are resolved. The C3 refit keeps the head and shoulder close to incoming A and the short blend completes around recorded165\u2013167.",
+    "Final phone Q/E retain the full main face and complete question/evidence copy, both statistics, links and bottom source context."
+  ],
+  "blockers": [],
+  "residuals": [
+    "Two paused handoff frames retain blended/doubled leg and shoe edges.",
+    "H white watch, gray waistband and recorded rear full-body trail change into A details; face/cloth rendering is not pixel-identical across these different original sources.",
+    "This is a bounded visually usable handoff, not evidence of a literally identical photographed actor/anatomy in every source pixel. No further fit/duration change is recommended from this capture."
+  ],
+  "capture": {
+    "profile": {
+      "w": 393,
+      "h": 844,
+      "l": "en",
+      "startFrame": 30
+    },
+    "gate": "195",
+    "focusGuardedRecordedFrames": {
+      "first": 78,
+      "last": 115,
+      "count": 38
+    },
+    "handoffGuardedRecordedFrames": {
+      "first": 151,
+      "last": 181,
+      "count": 31
+    },
+    "contacts": [
+      "independent-contacts/phone-focus-every-frame.jpg",
+      "independent-contacts/phone-handoff-every-frame.jpg"
+    ],
+    "comparison": "independent-contacts/C2-C3-handoff-comparison.jpg",
+    "fullResolutionHandoffFrames": [
+      "0164.jpg",
+      "0165.jpg",
+      "0166.jpg",
+      "0167.jpg"
+    ],
+    "finalViews": [
+      "393x844-en-at30-Q.jpg",
+      "393x844-en-at30-E.jpg"
+    ]
+  },
+  "phoneMeasurementReceipts": {
+    "quantitativePass": true,
+    "focusEvidence": {
+      "window": {
+        "from": 8239.2,
+        "to": 8589.2
+      },
+      "geometry": {
+        "maxScaleDrift": 0,
+        "maxPositionDriftPX": 0,
+        "base": {
+          "x": 19.65625,
+          "y": 127.0625,
+          "w": 353.6875,
+          "h": 589.859375,
+          "right": 373.34375,
+          "bottom": 716.921875
+        }
+      },
+      "clearWallMS": 116.60000000000036,
+      "clearNativeFrames": 6.999960000000023,
+      "packetCount": 19,
+      "firstZero": 8489.3,
+      "firstGrowth": 8605.9
+    },
+    "sourceOfReceipts": "C3 TARGETED.json; not a new independent browser run"
+  },
+  "sourceBinding": {
+    "captureBeforeAfterEqual": true,
+    "currentSourceCompiledMatch": true,
+    "entries": 52,
+    "file": "INDEPENDENT-BINDING-CHECK.json"
+  },
+  "B02protectedFiles": [
+    {
+      "path": "public/art/runner-scroll/light-60-desktop.mp4",
+      "sha256": "f006bf1d6a44edfb4c39a9278a2ce9e0cf216838b5fc4e650bc57f33c62f7584",
+      "actualSHA256": "f006bf1d6a44edfb4c39a9278a2ce9e0cf216838b5fc4e650bc57f33c62f7584",
+      "unchanged": true
+    },
+    {
+      "path": "public/art/runner-scroll/light-reverse-60-desktop.mp4",
+      "sha256": "c5cfa753d73bda06b01e3e5059e13726c359d5ef9a5641264d246f665851fdda",
+      "actualSHA256": "c5cfa753d73bda06b01e3e5059e13726c359d5ef9a5641264d246f665851fdda",
+      "unchanged": true
+    },
+    {
+      "path": "public/art/runner-scroll/review-b02/lighting-hd.pack",
+      "sha256": "2ed5cc9e178104b79d0a366626fd5955060cb401a969693a5c930356e87e33de",
+      "actualSHA256": "2ed5cc9e178104b79d0a366626fd5955060cb401a969693a5c930356e87e33de",
+      "unchanged": true
+    },
+    {
+      "path": "public/art/runner-scroll/review-b02/hold-native.png",
+      "sha256": "4ce20dce98f0c7c179631c640361f903eaa96cb386cf2ff915805b878da297af",
+      "actualSHA256": "4ce20dce98f0c7c179631c640361f903eaa96cb386cf2ff915805b878da297af",
+      "unchanged": true
+    },
+    {
+      "path": "public/art/runner-scroll/review-b02/native-first.png",
+      "sha256": "6771c806d74c15d7031031584e807a53f2aa93dcb825e2b2c83d41d2656ec52a",
+      "actualSHA256": "6771c806d74c15d7031031584e807a53f2aa93dcb825e2b2c83d41d2656ec52a",
+      "unchanged": true
+    }
+  ],
+  "B02allFiveUnchanged": true,
+  "limits": [
+    "Acceptance covers supplied393\u00d7844ENphone capture.",
+    "No universal zero-drop, all-device or physicalSafari claim; other profiles retain their separately recorded timing/sampling limits.",
+    "Contact review covers captured frames rather than unrecorded presentation intervals.",
+    "Full source/cadence/control audits remain separate evidence."
+  ]
+}

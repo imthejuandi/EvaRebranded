@@ -22,6 +22,7 @@ import {useRunnerVideoSource} from './use-runner-video-source';
 import {createRunnerTopazRenderer,type RunnerTopazSource} from './runner-topaz-renderer';
 import topazSource from './runner-topaz-source.json' with {type:'json'};
 import originalSource from './runner-original-source.json' with {type:'json'};
+import clearHero from './runner-clear-hero.json' with {type:'json'};
 import {useRunnerOriginalReview} from './runner-original-review';
 import {runnerOriginalCameraPose,runnerOriginalSceneEndpoint} from './runner-original-camera';
 import {createOriginalRunnerBridge} from './runner-original-bridge';
@@ -227,7 +228,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
     let ownerLiveHandoff=false;
     let ownerLiveCallback=0,ownerLiveVideo:HTMLVideoElement|null=null,ownerLiveStartMedia=0,ownerLiveMedia=0;
     // Measured from the photographed A0..12, rather than a playback-rate flag.
-    const ownerOpticalVelocity=.38,ownerPickupSeconds=.35,ownerOverlapFrames=12;
+    const ownerOpticalVelocity=.38,ownerPickupSeconds=.35,ownerOverlapFrames=4;
     function finishOwnerLiveHandoff(){
       if(!ownerLiveHandoff)return;
       if(ownerLiveCallback)ownerLiveVideo?.cancelVideoFrameCallback?.(ownerLiveCallback);
@@ -240,13 +241,25 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
     type HeroProjection={scale:number;left:number;top:number};
     let ownerHeroProjection:HeroProjection|null=null;
     let ownerHeroBox={left:0,top:0,parentScale:1};
-    let ownerPrelude:{index:number;phase:'waiting'|'growing'|'grown'|'returning';startFrame:number;span:number;fraction:number;returnAt:number}|null=null;
+    let ownerHeroLocalVideoWidth=864,ownerFocusFraction=0,ownerFocusCompletions=0;
+    const ownerFocusFrames=clearHero.focusFrames,ownerClearFrames=clearHero.clearFramesBeforeZoom;
+    function paintOwnerFocus(fraction:number,phase?:string){
+      const value=clamp(fraction),sourcePixels=clearHero.defocusSourcePixels*(1-value);
+      if(value===1&&ownerFocusFraction<1)++ownerFocusCompletions;
+      ownerFocusFraction=value;
+      const filterValue=`${(sourcePixels*ownerHeroLocalVideoWidth/864).toFixed(6)}px`;
+      if(ownerHeroVisual&&ownerHeroVisual.style.getPropertyValue('--owner-hero-defocus')!==filterValue)ownerHeroVisual.style.setProperty('--owner-hero-defocus',filterValue);
+      el.dataset.ownerHeroFocusSourcePixels=sourcePixels.toFixed(6);
+      el.dataset.ownerHeroFocusPhase=phase??ownerPrelude?.phase??(value===1?'clear':'blurred');
+      el.dataset.ownerHeroFocusComplete=String(value===1);el.dataset.ownerHeroFocusCompletions=String(ownerFocusCompletions);
+    }
+    let ownerPrelude:{index:number;phase:'waiting'|'focusing'|'clear'|'growing'|'grown'|'returning'|'refocusing';startFrame:number;span:number;fraction:number;returnAt:number;returnFrom?:number;focusReturnFrom?:number;returnToTop?:boolean}|null=null;
     let ownerPreludeIntent:{amount:number;began:number}|null=null;
     function clearOwnerPrelude(){
       finishOwnerLiveHandoff();
       ownerPrelude=null;ownerHeroProjection=null;ownerPreludeIntent=null;
       if(ownerHeroVisual){ownerHeroVisual.style.transform=ownerHeroStyle.transform;ownerHeroVisual.style.transformOrigin=ownerHeroStyle.origin;}
-      el.dataset.ownerHeroPrelude='idle';el.dataset.ownerHeroPreludeMix='0';
+      el.dataset.ownerHeroPrelude='idle';el.dataset.ownerHeroPreludeMix='0';paintOwnerFocus(0,'blurred');
     }
     function baseHeroProjection():HeroProjection{return {scale:layout.nativeScale,left:layout.nativeLeft,top:layout.nativeTop};}
     function targetHeroProjection(index:number):HeroProjection|null{
@@ -277,11 +290,12 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
       const leadFor=(index:number)=>{
         const target=targetHeroProjection(index),start=baseHeroProjection();
         const distance=Math.max(0,Math.log((target?.scale??start.scale)/start.scale));
-        return Math.max(24,Math.min(240,Math.ceil((distance/ownerOpticalVelocity+ownerPickupSeconds/2)*60)));
+        return ownerFocusFrames+ownerClearFrames+Math.max(24,Math.min(240,Math.ceil((distance/ownerOpticalVelocity+ownerPickupSeconds/2)*60)));
       };
       if(!ownerPrelude){
         const choices=gateFrames.map((gate,index)=>({index,remaining:(gate-frame+300)%300,leadFrames:leadFor(index)}))
           .filter(choice=>choice.remaining>=choice.leadFrames
+            &&gateFrames[choice.index]-choice.leadFrames>=15
             &&gateFrames[choice.index]+ownerOverlapFrames+6<300
             &&ownerSource.ownerHeroFits?.[String(gateFrames[choice.index])])
           .sort((a,b)=>a.remaining-b.remaining);
@@ -293,23 +307,31 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
         }
       }
       if(ownerPrelude.phase==='grown'){takePose(time);return;}
-      if(ownerPrelude.phase==='returning')return;
+      if(ownerPrelude.phase==='returning'||ownerPrelude.phase==='refocusing')return;
       const leadFrames=leadFor(ownerPrelude.index);
       const remaining=(gateFrames[ownerPrelude.index]-frame+300)%300;
       if(ownerPrelude.phase==='waiting'){
         if(remaining>leadFrames+2)return;
-        ownerPrelude.phase='growing';ownerPrelude.startFrame=frame;ownerPrelude.span=Math.max(1,remaining);
+        ownerPrelude.phase='focusing';ownerPrelude.startFrame=frame;ownerPrelude.span=Math.max(ownerFocusFrames+ownerClearFrames+1,remaining);
       }
       const elapsed=(frame-ownerPrelude.startFrame+300)%300;
+      if(elapsed<ownerFocusFrames){
+        ownerPrelude.phase='focusing';paintOwnerFocus(step(elapsed,0,ownerFocusFrames),'focusing');paintOwnerPrelude(0);return;
+      }
+      if(elapsed<ownerFocusFrames+ownerClearFrames){
+        ownerPrelude.phase='clear';paintOwnerFocus(1,'clear');paintOwnerPrelude(0);return;
+      }
+      ownerPrelude.phase='growing';paintOwnerFocus(1,'growing');
+      const zoomElapsed=elapsed-ownerFocusFrames-ownerClearFrames,zoomSpan=ownerPrelude.span-ownerFocusFrames-ownerClearFrames;
       const target=targetHeroProjection(ownerPrelude.index),start=baseHeroProjection();
       const ratio=(target?.scale??start.scale)/start.scale,distance=Math.log(ratio);
-      const seconds=ownerPrelude.span/60,t=Math.min(seconds,elapsed/60),ramp=Math.min(ownerPickupSeconds,seconds/2);
+      const seconds=zoomSpan/60,t=Math.min(seconds,zoomElapsed/60),ramp=Math.min(ownerPickupSeconds,seconds/2);
       const velocity=distance/Math.max(.001,seconds-ramp/2);
       const u=Math.min(1,t/ramp);
       const traveled=t<ramp?velocity*ramp*(u*u*u-.5*u*u*u*u):velocity*(t-ramp/2);
       // Ramp into the measured optical speed, then carry that speed THROUGH
       // the handoff. Easing to rest here created the reported stop/start.
-      const fraction=Math.abs(ratio-1)<1e-6?clamp(elapsed/ownerPrelude.span):(Math.exp(traveled)-1)/(ratio-1);
+      const fraction=Math.abs(ratio-1)<1e-6?clamp(zoomElapsed/zoomSpan):(Math.exp(traveled)-1)/(ratio-1);
       el.dataset.ownerPreludeLogVelocity=velocity.toFixed(6);
       el.dataset.ownerPreludeSeconds=seconds.toFixed(4);
       paintOwnerPrelude(fraction);
@@ -769,7 +791,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
       const returnAt=heroReturnAt||performance.now(),pending=heroReturnPendingIntent,freshStarted=triggerAt!==0&&triggerAt>=heroReturnAt;
       cancelHeroReturnCover();
       if(ownerPreludeEnabled&&ownerPrelude?.phase==='grown'){
-        ownerPrelude.phase='returning';ownerPrelude.returnAt=performance.now();
+        ownerPrelude.phase='returning';ownerPrelude.returnAt=performance.now();ownerPrelude.returnFrom=ownerPrelude.fraction;ownerPrelude.focusReturnFrom=ownerFocusFraction;
         ownerPreludeIntent=pending;rearmAfter=returnAt;signalReturnAt=0;
         el.dataset.nativeHeroReturnStatus='presented';last=-1;schedule();return;
       }
@@ -1341,7 +1363,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
       const liveFrame=Math.min(30,seconds*60);
       const pose=runnerOriginalCameraPose(liveFrame/299,cameraLayout());
       const start=baseHeroProjection(),target=targetHeroProjection(Math.max(0,activeGate));
-      const duration=(ownerPrelude?.span??60)/60,ramp=Math.min(ownerPickupSeconds,duration/2);
+      const duration=Math.max(1,(ownerPrelude?.span??(60+ownerFocusFrames+ownerClearFrames))-ownerFocusFrames-ownerClearFrames)/60,ramp=Math.min(ownerPickupSeconds,duration/2);
       const velocity=target?Math.log(target.scale/start.scale)/Math.max(.001,duration-ramp/2):ownerOpticalVelocity;
       const deltaScale=(target?.scale??start.scale)-start.scale;
       const initial=runnerOriginalCameraPose(0,cameraLayout()),next=runnerOriginalCameraPose(1/299,cameraLayout());
@@ -1460,6 +1482,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
       const runner=stage.querySelector('[data-layer="runner-plane"]')?.getBoundingClientRect();
       const native=stage.querySelector<HTMLVideoElement>('[data-tracked-runner] video');
       if(runner)ownerHeroBox={left:runner.left-box.left,top:runner.top-box.top,parentScale:runner.width/(ownerHeroVisual?.offsetWidth||runner.width||1)};
+      ownerHeroLocalVideoWidth=native?.clientWidth||ownerHeroVisual?.clientWidth||864;
       const nativeWidth=native?.videoWidth || 864;
       const nativeHeight=native?.videoHeight || 1080;
       const nativeScale=runner ? Math.max(runner.width/nativeWidth,runner.height/nativeHeight) : 1;
@@ -1500,6 +1523,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
         ry:runner?runner.top+runner.height/2-box.top:box.height/2,
         rh:runner ? nativeHeight*nativeScale : box.height*.82};
       if(ownerPrelude)paintOwnerPrelude(ownerPrelude.fraction);
+      paintOwnerFocus(ownerFocusFraction);
       prepareHeroReturnCover();
       if(mode==='trigger'&&runner){
         const pose=(originalActive?runnerOriginalCameraPose:runnerCameraPose)(0,cameraLayout());
@@ -1546,18 +1570,31 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
       el.style.setProperty('--arc-shift-y', ((layout.ry-yIn*factor)*strength+(mobileQuestion?mediaTop*(scale-1):0)).toFixed(2)+'px');
       set('--arc-scale',scale);
     };
-    const set = (name: string, value: number) => el.style.setProperty(name, value.toFixed(4));
+    const set = (name: string, value: number) => {
+      const text=value.toFixed(4);
+      // Compare the real CSS value: reset/cut paths also own these variables.
+      // Identical inherited writes otherwise invalidate style every movie frame.
+      if(!ownerNativeZoom||el.style.getPropertyValue(name)!==text)el.style.setProperty(name,text);
+    };
     const update = () => {
       raf = 0;
       if (document.hidden) return;
       if(entryBypassed)return;
       if(ownerCapturePending&&!cut){retryOwnerCapture();return;}
       if(ownerPrelude?.phase==='returning'&&!heroReturnCover){
-        const t=step(performance.now(),ownerPrelude.returnAt,ownerPrelude.returnAt+(ownerSource.ownerHeroPreludeMs??600));
-        paintOwnerPrelude(1-t);signalAt(1);
+        const from=ownerPrelude.returnFrom??1,duration=(ownerSource.ownerHeroPreludeMs??600)*from;
+        const t=duration>0?step(performance.now(),ownerPrelude.returnAt,ownerPrelude.returnAt+duration):1;
+        paintOwnerPrelude(from*(1-t));paintOwnerFocus(ownerPrelude.focusReturnFrom??1,'returning');signalAt(1);
         if(t<1){schedule();return;}
-        const pending=ownerPreludeIntent;clearOwnerPrelude();
+        ownerPrelude.phase='refocusing';ownerPrelude.returnAt=performance.now();schedule();return;
+      }
+      if(ownerPrelude?.phase==='refocusing'&&!heroReturnCover){
+        const t=step(performance.now(),ownerPrelude.returnAt,ownerPrelude.returnAt+250);
+        paintOwnerPrelude(0);paintOwnerFocus((ownerPrelude.focusReturnFrom??1)*(1-t),'refocusing');signalAt(1);
+        if(t<1){schedule();return;}
+        const pending=ownerPreludeIntent,returnToTop=ownerPrelude.returnToTop;clearOwnerPrelude();
         rearmAfter=performance.now();signalReturnAt=performance.now();last=-1;
+        if(returnToTop)scrollToOpening();
         if(pending&&onPinnedStage()&&!location.hash)intent(pending.amount,pending.began);
         schedule();return;
       }
@@ -1971,7 +2008,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
       }
     };
     const intent = (amount: number, began: number) => {
-      if(ownerPrelude?.phase==='returning'){if(amount>0)ownerPreludeIntent={amount,began};return;}
+      if(ownerPrelude?.phase==='returning'||ownerPrelude?.phase==='refocusing'){if(amount>0)ownerPreludeIntent={amount,began};return;}
       if(heroReturnCover){
         // Preserve one fresh gesture while the visual transaction commits.
         // Momentum from before this return cannot reopen the sequence.
@@ -1999,6 +2036,13 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
           gateRun.backAt=now;
         }
         schedule();return;
+      }
+      if(amount<0&&ownerPrelude&&!cut&&triggerAt){
+        if(ownerPrelude.phase==='waiting'){clearOwnerPrelude();scrollToOpening();schedule();return;}
+        if(nativeCb)nativeRun?.cancelVideoFrameCallback?.(nativeCb);nativeCb=0;
+        ownerPrelude.returnFrom=ownerPrelude.fraction;ownerPrelude.focusReturnFrom=ownerFocusFraction;ownerPrelude.returnToTop=true;
+        ownerPrelude.phase='returning';ownerPrelude.returnAt=performance.now();ownerPreludeIntent=null;
+        triggerAt=0;desired=0;schedule();return;
       }
       if(amount>0 && nativeState.phase==='hero' && !cut && !triggerAt){
         if(scrollY-layout.top<12)window.scrollTo({top:layout.top+12,behavior:'instant'});

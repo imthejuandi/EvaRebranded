@@ -1,0 +1,150 @@
+{
+  "status": "NORMALIZED_MEDIA_READY_ALL300_SOURCE_AND_VISUAL_CHECKS_PASS",
+  "sealedAtUTC": "2026-12-08T14:12:25.499097+00:00",
+  "file": "/workspace/eva-runner-final/hd-runner-completion/public/art/runner-scroll/clear-hero-20261208/hero-clear-60.mp4",
+  "url": "/art/runner-scroll/clear-hero-20261208/hero-clear-60.mp4",
+  "sha256": "8aacc2c148d0b2edecb33f92698b9cb45c8889df2b38a65448e8a63c3c5be922",
+  "bytes": 3019258,
+  "poster": "/art/runner-scroll/clear-hero-20261208/hero-clear-poster.jpg",
+  "probe": {
+    "profile": "Constrained Baseline",
+    "width": 864,
+    "height": 1080,
+    "has_b_frames": 0,
+    "pix_fmt": "yuv420p",
+    "level": 42,
+    "r_frame_rate": "60/1",
+    "duration": "5.000000",
+    "nb_frames": "300"
+  },
+  "source": {
+    "file": "/workspace/eva-runner-final/QA/original-fullbody-upscale-20261207/source/original-fullbody-master.mp4",
+    "sha256": "3a61164fb2a8b05c39cb522dbdcf406c22582cc418f663c3d74b8dfda58b2462",
+    "unchangedSHAExpected": "3a61164fb2a8b05c39cb522dbdcf406c22582cc418f663c3d74b8dfda58b2462",
+    "nativeFrames": 121,
+    "nativeFPS": 24,
+    "freshlyVerifiedSHA256": "3a61164fb2a8b05c39cb522dbdcf406c22582cc418f663c3d74b8dfda58b2462"
+  },
+  "oldHeroSHA256": "9b825d8bc8dfdf1c2a36328012da1cd323685a028a497805e82983235874d63a",
+  "mapping": {
+    "masterCrop": [
+      144,
+      0,
+      1296,
+      1440
+    ],
+    "renderedRaster": [
+      864,
+      1080
+    ],
+    "scale": 0.75,
+    "translate": [
+      -108,
+      0
+    ]
+  },
+  "interpolation": "ffmpegminterpolate60MCI,AOBMC,bidirectionalEPZS16blocks/search16,variableblocks;2sourceloopsforlookahead;first300outputs;no clonedtail",
+  "sourceTimeMapping": "OutputFf samples source24position0.4*f, F299=119.6; time4.983333s at original1x. Source frame120 is retained as lookahead rather than replacing the final frames with a clone.",
+  "codec": "H264ConstrainedBaselineLevel4.2,CRF17,fastdecode,noBframes,ref1,GOP30,BT709limited,yuv420p",
+  "limits": [
+    "The rawsource contains a baked secondary optical trail; no mask or anatomy modification removes it.",
+    "Sharpinteriorwindow is approximatelyoutputF15..280(native6..112). The nativeopening and tail are intentionallysofter, andCSSblur0 cannot restoredetail absentthere.",
+    "ClearHsource-specific face/wardrobe is not claimedpixel-identicalto524bA0; sharpH\u2192A handoff needs independent actual rendering review.",
+    "NCCis reduced-raster sourceagreement, not a pixel-perfectinitialbrowserstyle or finaldeviceperformance certification.",
+    "No runtime/source master edits, new generation, paidcredits or publication.",
+    "Pointwise normalization changes only sourcepixelsbelowpeak40DN, including verydarkshadow/trail samples; all brighter photographic pixels are exactly unchanged beforetheH264encode. Codec sampling can change individual decoded pixels by normalcompression."
+  ],
+  "timestampProof": {
+    "frames": 300,
+    "first": 0.0,
+    "last": 4.983333,
+    "allPTSMatchFrameOver60Within1e-6": true
+  },
+  "visualReview": {
+    "all300ContactFramesInspected": true,
+    "frames": 300,
+    "selectedNativeWitnesses": [
+      "clear-graded-native-F097.jpg",
+      "clear-graded-native-F195.jpg"
+    ],
+    "scope": "All 300 normalized decoded output frames inspected individually within sequential 30-frame contact sheets, plus the selected native-raster photographic witnesses. Media-only review; final browser transition and device performance are parent-owned checks.",
+    "finding": "Pointwise field normalization creates no new spatial crop, disconnected primary limb, altered body geometry or apparent gait-phase change. Primary runner remains connected across every inspected frame. Dark secondary trails are reduced only by the requested tonal LUT; the original brighter baked ghost persists. Native opening/tail softness and H-to-A actor/wardrobe differences remain explicit limitations.",
+    "status": "ALL300_MEDIA_VISUAL_REVIEW_COMPLETE"
+  },
+  "ungradedPreservedQA": "/workspace/eva-runner-final/QA/runner-clear-before-zoom-20261208/hero-clear-60-ungraded.mp4",
+  "ungradedSHA256": "56e3ecbb8e63eea03e83c81b515d183535ea9c02e5e8dbec7dc374c4e045d94c",
+  "ungradedComparisonReport": "CLEAR-H-MEDIA-ungraded.json",
+  "fieldNormalization": {
+    "LUT": {
+      "peakLE24": [
+        11,
+        15,
+        17
+      ],
+      "ramp": [
+        24,
+        40
+      ],
+      "curve": "smoothstep",
+      "peakGE40": "sourceRGBunchanged",
+      "scope": "pointwiseRGBonly;no spatialmatte,geometry,texturegeneration or anatomywarp"
+    },
+    "all300ProtectedBrightPixelsChangedPreEncode": 0,
+    "all300DarkTargetMismatchesPreEncode": 0,
+    "exteriorSamplesPerFrame": 8,
+    "all2400ExteriorSamplesMaximumDNError": 2,
+    "targetRGB": [
+      11,
+      15,
+      17
+    ],
+    "geometryChanges": 0,
+    "spatialMatteChanges": 0,
+    "sourceMasterUnchanged": true,
+    "sourceMasterFreshSHA256": "3a61164fb2a8b05c39cb522dbdcf406c22582cc418f663c3d74b8dfda58b2462"
+  },
+  "gradedComparison": {
+    "decodedFrames": 300,
+    "NCCMean": 0.997917695287166,
+    "NCCMin": 0.9903954760397551,
+    "ForegroundMAEMean": 1.3137860262226975,
+    "nearDuplicateAdjacentCount": 0,
+    "gateSamples": {
+      "97": {
+        "frame": 97,
+        "seconds": 1.6166666666666667,
+        "sourcePositionNative24": 38.800000000000004,
+        "gradedSigma8VsOldNCC": 0.9979120877195106,
+        "gradedForegroundMAE": 1.4805271714367059,
+        "adjacentMAE": 3.744004343850023
+      },
+      "195": {
+        "frame": 195,
+        "seconds": 3.25,
+        "sourcePositionNative24": 78.0,
+        "gradedSigma8VsOldNCC": 0.9983205606342993,
+        "gradedForegroundMAE": 1.341274590474806,
+        "adjacentMAE": 3.736385459533608
+      }
+    }
+  },
+  "gateSamples": {
+    "97": {
+      "frame": 97,
+      "seconds": 1.6166666666666667,
+      "sourcePositionNative24": 38.800000000000004,
+      "gradedSigma8VsOldNCC": 0.9979120877195106,
+      "gradedForegroundMAE": 1.4805271714367059,
+      "adjacentMAE": 3.744004343850023
+    },
+    "195": {
+      "frame": 195,
+      "seconds": 3.25,
+      "sourcePositionNative24": 78.0,
+      "gradedSigma8VsOldNCC": 0.9983205606342993,
+      "gradedForegroundMAE": 1.341274590474806,
+      "adjacentMAE": 3.736385459533608
+    }
+  },
+  "ungradedFieldDiagnostic": "clear-h-field-diagnostic.json"
+}

@@ -15,7 +15,7 @@ export type RunnerArrivalHandle={
  /** Called by the existing runner's decoded-frame callback. No second decoder or clock. */
  drawFrame:(video:HTMLVideoElement,elapsedSeconds:number)=>boolean;
 };
-type Props={width:number;height:number;mediaRect?:RunnerArrivalRect;className?:string;style?:CSSProperties;onReady?:()=>void;onComplete?:()=>void;onError?:()=>void};
+type Props={width:number;height:number;sourceDefocusPixels?:number;mediaRect?:RunnerArrivalRect;className?:string;style?:CSSProperties;onReady?:()=>void;onComplete?:()=>void;onError?:()=>void};
 
 /** Black → in-place silhouette dots → live runner → persistent biomarker labels. */
 export function runnerArrivalState(time:number){
@@ -39,7 +39,7 @@ export function runnerArrivalCrop(rect:RunnerArrivalRect){
  * decoding, pause/visibility handling and the clock. The host removes this canvas
  * after its handoff. Until then, the clean photograph continues on every frame.
  */
-export const RunnerArrival=forwardRef<RunnerArrivalHandle,Props>(function RunnerArrival({width,height,mediaRect,className,style,onReady,onComplete,onError},ref){
+export const RunnerArrival=forwardRef<RunnerArrivalHandle,Props>(function RunnerArrival({width,height,sourceDefocusPixels=0,mediaRect,className,style,onReady,onComplete,onError},ref){
  const canvas=useRef<HTMLCanvasElement>(null);
  const engine=useRef<RunnerArrivalHandle|null>(null);
  const callbacks=useRef({onReady,onComplete,onError});callbacks.current={onReady,onComplete,onError};
@@ -66,6 +66,11 @@ export const RunnerArrival=forwardRef<RunnerArrivalHandle,Props>(function Runner
   const feather=make(backingWidth,backingHeight),vignette=make(width,height);
   const ctx=output.getContext('2d'),sourceCtx=source.getContext('2d',{willReadFrequently:true}),sampleCtx=sample.getContext('2d',{willReadFrequently:true}),photoCtx=photo.getContext('2d'),maskCtx=mask.getContext('2d'),featherCtx=feather.getContext('2d'),vignetteCtx=vignette.getContext('2d');
   if(!ctx||!sourceCtx||!sampleCtx||!photoCtx||!maskCtx||!featherCtx||!vignetteCtx){if(!announced.current.error){announced.current.error=true;callbacks.current.onError?.()}return;}
+  // Safari versions without Canvas2D.filter still need the original soft
+  // entrance. A small cached resampling surface avoids a CPU blur loop.
+  const nativeCanvasBlur='filter' in sourceCtx;
+  const softSource=sourceDefocusPixels>0&&!nativeCanvasBlur?make(SOURCE_WIDTH/(2*sourceDefocusPixels),SOURCE_HEIGHT/(2*sourceDefocusPixels)):null;
+  const softCtx=softSource?.getContext('2d');
   output.width=Math.ceil(width);output.height=Math.ceil(height);
   output.dataset.sourcePixels=String(backingWidth*backingHeight);output.dataset.sourceSize=`${backingWidth}x${backingHeight}`;
   ctx.fillStyle=INK;ctx.fillRect(0,0,width,height);
@@ -103,7 +108,15 @@ export const RunnerArrival=forwardRef<RunnerArrivalHandle,Props>(function Runner
   const prepare=(video:HTMLVideoElement)=>{
    if(cachedVideo===video&&cachedTime===video.currentTime){output.dataset.preprocessMs='0.00';return;}
    const started=performance.now();
-   sourceCtx.globalCompositeOperation='source-over';sourceCtx.clearRect(0,0,backingWidth,backingHeight);sourceCtx.drawImage(video,0,0,backingWidth,backingHeight);
+   sourceCtx.globalCompositeOperation='source-over';sourceCtx.clearRect(0,0,backingWidth,backingHeight);
+   if(softSource&&softCtx){
+    softCtx.drawImage(video,0,0,softSource.width,softSource.height);
+    sourceCtx.drawImage(softSource,0,0,backingWidth,backingHeight);
+   }else{
+    if(sourceDefocusPixels>0&&nativeCanvasBlur)sourceCtx.filter=`blur(${sourceDefocusPixels*sourceScale}px)`;
+    sourceCtx.drawImage(video,0,0,backingWidth,backingHeight);
+    if(nativeCanvasBlur)sourceCtx.filter='none';
+   }
    // Preserve A's exact near-black backing removal and colored optical trails.
    const pixels=sourceCtx.getImageData(0,0,backingWidth,backingHeight),rgba=pixels.data;
    for(let i=0;i<rgba.length;i+=4){const peak=Math.max(rgba[i],rgba[i+1],rgba[i+2]);if(peak<58)rgba[i+3]=Math.round(rgba[i+3]*alpha[peak]);}
@@ -156,8 +169,8 @@ export const RunnerArrival=forwardRef<RunnerArrivalHandle,Props>(function Runner
   };
   engine.current={drawFrame};
   if(last.current)drawFrame(last.current.video,last.current.elapsed);
-  return()=>{disposed=true;engine.current=null;cachedVideo=null;rgb=null;for(const buffer of [source,sample,photo,mask,feather,vignette]){buffer.width=1;buffer.height=1;}};
- },[width,height,mediaX,mediaY,mediaWidth,mediaHeight]);
+  return()=>{disposed=true;engine.current=null;cachedVideo=null;rgb=null;for(const buffer of [source,sample,photo,mask,feather,vignette,...(softSource?[softSource]:[])]){buffer.width=1;buffer.height=1;}};
+ },[width,height,mediaX,mediaY,mediaWidth,mediaHeight,sourceDefocusPixels]);
 
  return <canvas ref={canvas} aria-hidden="true" data-runner-arrival className={className} width={width} height={height} style={{position:'absolute',inset:0,width,height,background:INK,pointerEvents:'none',...style}}/>;
 });

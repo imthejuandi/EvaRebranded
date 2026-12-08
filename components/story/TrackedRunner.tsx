@@ -1,6 +1,6 @@
 'use client';
 
-import {useEffect,useRef,useState} from 'react';
+import {useEffect,useRef,useState,type CSSProperties} from 'react';
 import {RunnerArrival,RUNNER_ARRIVAL_END,RUNNER_ARRIVAL_LABEL_OFFSET,type RunnerArrivalHandle} from './RunnerArrival';
 import {useCurrentFrame,useRemotionEnvironment,useVideoConfig} from 'remotion';
 import {GlowMotion} from './GlowMotion';
@@ -9,6 +9,8 @@ import {HERO_ENTRANCE_RATE} from '@/lib/story-scroll-timing';
 import {setRunnerStyle} from '@/lib/runner-media';
 import {signalVisualEnd,signalRevealAt} from './runner-signal-clock';
 import {runnerPoint,runnerSignals,runnerSignalCopy,signalStart,signalProgress,signalsSettledAt,type SignalLanguage} from '@/lib/runner-signals';
+import {useRunnerOriginalReview} from './runner-original-review';
+import clearHero from './runner-clear-hero.json' with {type:'json'};
 
 type Props={width:number;height:number;viewportWidth:number;viewportHeight:number;top:number;saludTop:number;enabled:boolean;active:boolean;language?:SignalLanguage;onPlaybackBlocked?:()=>void;onSignalsReady?:()=>void;signalsImmediate?:boolean;arrivalEnabled?:boolean;onArrivalUnavailable?:()=>void};
 
@@ -26,6 +28,8 @@ export function TrackedRunner({width,height,viewportWidth,viewportHeight,top,sal
  const frame=useCurrentFrame(),{fps}=useVideoConfig();
  const environment=useRemotionEnvironment();
  const timed=environment.isStudio||environment.isRendering;
+ const sharpReview=useRunnerOriginalReview()&&!timed&&clearHero.enabled;
+ const runnerMedia=sharpReview?{...glowRunner,video:clearHero.src,mobileVideo:clearHero.src}:glowRunner;
  const mobile=viewportWidth<=700;
  const planeLeft=(viewportWidth-width)/2;
  const fontSize=mobile?16:Math.min(26,Math.max(20,viewportWidth*.018));
@@ -171,10 +175,10 @@ export function TrackedRunner({width,height,viewportWidth,viewportHeight,top,sal
   return()=>{disposed=true;cancel();stopFallback();clearInterval(watchdog);poster?.removeEventListener('load',loaded);video.removeEventListener('playing',start);video.removeEventListener('pause',cancel);document.removeEventListener('visibilitychange',visibility)};
  // The native playback loop survives scroll frames and pauses; no React render per frame.
  },[timed,timed?frame:0,fps,active]);
- return <div ref={container} data-tracked-runner data-arrival-state={!arrivalEnabled?'skipped':arrivalDone?'complete':'running'} style={{position:'relative',width:'100%',height:'100%'}}>
-  <GlowMotion {...glowRunner} inComposition priority seekable mobileInkEdges featherSides={!mobile} enabled={enabled} active={active} onPlaybackBlocked={onPlaybackBlocked} onMediaError={onArrivalUnavailable}/>
+ return <div ref={container} data-tracked-runner data-owner-sharp-hero={sharpReview||undefined} data-arrival-state={!arrivalEnabled?'skipped':arrivalDone?'complete':'running'} style={{position:'relative',width:'100%',height:'100%',...(sharpReview?{'--owner-hero-defocus':`${clearHero.defocusSourcePixels*width/clearHero.sourceWidth}px`}: {})} as CSSProperties}>
+  <GlowMotion {...runnerMedia} inComposition priority seekable mobileInkEdges featherSides={!mobile} enabled={enabled} active={active} onPlaybackBlocked={onPlaybackBlocked} onMediaError={onArrivalUnavailable}/>
   {arrivalEnabled&&!timed&&!arrivalDone&&<div ref={arrivalLayer} data-runner-arrival-layer style={{position:'absolute',left:-planeLeft,top:-top,width:viewportWidth,height:viewportHeight,zIndex:1,pointerEvents:'none'}}>
-   <RunnerArrival ref={arrival} width={viewportWidth} height={viewportHeight} mediaRect={{x:planeLeft,y:top,width,height}} onComplete={()=>setArrivalDone(true)} onError={onArrivalUnavailable}/>
+   <RunnerArrival ref={arrival} width={viewportWidth} height={viewportHeight} sourceDefocusPixels={sharpReview?clearHero.defocusSourcePixels:0} mediaRect={{x:planeLeft,y:top,width,height}} onComplete={()=>setArrivalDone(true)} onError={onArrivalUnavailable}/>
   </div>}
   <svg data-runner-signals aria-hidden="true" width={width} height={height} style={{position:'absolute',inset:0,zIndex:2,overflow:'visible',pointerEvents:'none',fontFamily:'EVA Hanken, Arial, sans-serif'}}>
    {runnerSignals.map(key=>{

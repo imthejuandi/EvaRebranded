@@ -1,10 +1,10 @@
 {
-  "assetBase": "/art/runner-scroll/owner-524b-restored-20261208/",
-  "assetVersion": "owner-524b-motion-restored-b02-20261208",
+  "assetBase": "/art/runner-scroll/owner-524b-fastdecode-20261208/",
+  "assetVersion": "clear-before-zoom-fastdecode-20261208",
   "assetFiles": {
-    "approach-complete-60-desktop.mp4": "https://raw.githubusercontent.com/imthejuandi/EvaRebranded/744858acfbf66e3dad1cc7ef9c2b91a8fcc72b73/public/art/runner-scroll/owner-524b-restored-20261208/approach-complete-60-desktop.mp4",
+    "approach-complete-60-desktop.mp4": "https://raw.githubusercontent.com/imthejuandi/EvaRebranded/853fe08e85d191174cd3b6b7a52e74e8d236aeab/public/art/runner-scroll/owner-524b-fastdecode-20261208/approach-complete-60-desktop.mp4",
     "approach-complete-hold-60-desktop.png": "https://raw.githubusercontent.com/imthejuandi/EvaRebranded/744858acfbf66e3dad1cc7ef9c2b91a8fcc72b73/public/art/runner-scroll/owner-524b-restored-20261208/approach-complete-hold-60-desktop.png",
-    "approach-complete-reverse-60-desktop.mp4": "https://raw.githubusercontent.com/imthejuandi/EvaRebranded/744858acfbf66e3dad1cc7ef9c2b91a8fcc72b73/public/art/runner-scroll/owner-524b-restored-20261208/approach-complete-reverse-60-desktop.mp4",
+    "approach-complete-reverse-60-desktop.mp4": "https://raw.githubusercontent.com/imthejuandi/EvaRebranded/853fe08e85d191174cd3b6b7a52e74e8d236aeab/public/art/runner-scroll/owner-524b-fastdecode-20261208/approach-complete-reverse-60-desktop.mp4",
     "focus-complete-desktop/00.webp": "https://raw.githubusercontent.com/imthejuandi/EvaRebranded/744858acfbf66e3dad1cc7ef9c2b91a8fcc72b73/public/art/runner-scroll/owner-524b-restored-20261208/focus-complete-desktop/00.webp",
     "focus-complete-desktop/01.webp": "https://raw.githubusercontent.com/imthejuandi/EvaRebranded/744858acfbf66e3dad1cc7ef9c2b91a8fcc72b73/public/art/runner-scroll/owner-524b-restored-20261208/focus-complete-desktop/01.webp",
     "focus-complete-desktop/02.webp": "https://raw.githubusercontent.com/imthejuandi/EvaRebranded/744858acfbf66e3dad1cc7ef9c2b91a8fcc72b73/public/art/runner-scroll/owner-524b-restored-20261208/focus-complete-desktop/02.webp",
@@ -57,7 +57,7 @@
   "focusSigmaNativeHero": 0,
   "focusStartFrame": 0,
   "focusEndFrame": 18,
-  "deliverySHA256": "ee38ce4d69f4f37be2910a5c938fc6b2d1fa52d12c6787cf167e838ae33fe15a",
+  "deliverySHA256": "98460894ea1497532bbe735af12183f37bf7614a8ba3efaeaa688f81d4560177",
   "backgroundCleanupVersion": "pointwise-low-light-field-only-no-anatomy-change",
   "pictureSourceSHA256": "79bc94ca4ec2700637bbe2b4e151e6b1f57fb166921d93f797df6e5bdd392ce8",
   "packedVideo": {
@@ -100,14 +100,14 @@
   },
   "ownerHeroFits": {
     "97": {
-      "scale": 1.0691615673266877,
-      "x": 482.25122172254447,
-      "y": -28.934818413758638
+      "scale": 1.0528355783683785,
+      "x": 490.21905665732163,
+      "y": -1.6240869260651039
     },
     "195": {
-      "scale": 1.0616970261915657,
-      "x": 480.52660923355256,
-      "y": -33.10185473410016
+      "scale": 1.0445554811849773,
+      "x": 493.6705302484758,
+      "y": -5.765807885006893
     },
     "292": {
       "scale": 1.0814060753536707,
@@ -115,5 +115,26 @@
       "y": -43.51014858243825
     }
   },
-  "ownerHeroPreludeMs": 600
+  "ownerHeroPreludeMs": 600,
+  "deliveryProfile": {
+    "codec": "H264ConstrainedBaseline5.1",
+    "CABAC": false,
+    "Bframes": 0,
+    "fps": 60,
+    "logicalFrames": 300,
+    "pictureUnchanged": "Codec-onlytranscode; noresize/retime/geometry",
+    "mediaCommit": "853fe08e85d191174cd3b6b7a52e74e8d236aeab"
+  },
+  "sharpHeroRegistration": {
+    "method": "Weighted uniform main crown/nose/chin/shoulder/waist/hip fit; excludes optical ghost; no mesh or anatomy modification",
+    "gates": [
+      97,
+      195
+    ],
+    "RMSNativePixels": [
+      6.0246072769308965,
+      5.248317210224719
+    ],
+    "overlapFrames": 4
+  }
 }

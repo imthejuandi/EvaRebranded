@@ -1,0 +1,492 @@
+{
+  "status": "BOUNDED_VISUAL_AND_FUNCTIONAL_ACCEPTANCE",
+  "requirements": 30,
+  "focusOrderChecksPassed": 30,
+  "functionalChecksPassed": 63,
+  "suites": {
+    "fullFlow": {
+      "passed": 36,
+      "profiles": 3,
+      "inputEvidence": null,
+      "source": "c3-flow/BROWSER.json",
+      "sha256": "fef3057507e9abbee19eceaf53028b75154d6f5054f5b95947fbf6b3e41e54dd"
+    },
+    "earlyOverlapReverse": {
+      "passed": 15,
+      "profiles": 3,
+      "inputEvidence": [
+        {
+          "type": "touchmove",
+          "t": 9597.59999999404,
+          "arc": {
+            "arcBeat": "approach",
+            "arcMode": "trigger",
+            "runnerScene": "centered",
+            "runnerSourceProfile": "original-continuity",
+            "originalRunnerPacked": "true",
+            "originalNativeComposite": "true",
+            "nativeADirection": "forward",
+            "runnerRefinement": "review-b02",
+            "arcLightStillReady": "false",
+            "arcApproachReady": "true",
+            "arcLightReady": "false",
+            "arcCut": "live",
+            "arcStatLayout": "columns",
+            "ownerHeroFocusSourcePixels": "0.000000",
+            "ownerHeroFocusPhase": "growing",
+            "ownerHeroFocusComplete": "true",
+            "ownerHeroFocusCompletions": "1",
+            "nativeAHeld": "false",
+            "cameraFrame": "1",
+            "cameraTravel": "0.003636",
+            "originalSourceBottom": "856.00691",
+            "originalSourceLeft": "-459.48840",
+            "arcDirection": "forward",
+            "returnFromPortrait": "false",
+            "paintedCut": "true",
+            "arcLightHold": "false",
+            "arcProgress": "0.240",
+            "arcInput": "0.014",
+            "arcMediaPosition": "0.01/0.00",
+            "ownerPrimaryEntryPixelReady": "true",
+            "ownerHeroProjection": "{\"scale\":0.729661661581407,\"left\":-122.91794539734286,\"top\":104.22205426792608}",
+            "ownerHeroPrelude": "grown",
+            "ownerHeroPreludeMix": "1.000000",
+            "ownerHeroPreludeGate": "195",
+            "ownerPreludeLogVelocity": "0.357884",
+            "ownerPreludeSeconds": "0.9500",
+            "ownerHeroCaptureState": "{\"width\":864,\"height\":1080,\"ready\":4,\"seeking\":false,\"paused\":false,\"time\":3.2411}",
+            "ownerHeroRasterReads": "1",
+            "ownerHeroRasterCapturedFrame": "195",
+            "ownerHeroRasterHintFrame": "195",
+            "ownerHeroRasterVerifiedFrame": "",
+            "ownerHeroRasterSubjectPixels": "1240",
+            "ownerHeroCaptureFrame": "195",
+            "ownerHeroCaptureProof": "actual-native-video-raster",
+            "ownerHeroCaptureFailure": "",
+            "ownerHeroCaptureWaiting": "false",
+            "ownerLiveHandoff": "true",
+            "arcHandoff": "3.250",
+            "arcIntent": "1",
+            "ownerLivePresentedMedia": "3.283333",
+            "ownerLiveElapsed": "0.033333",
+            "approachSource": "video",
+            "originalBridgeClockBlocked": "false"
+          }
+        },
+        {
+          "type": "touchmove",
+          "t": 9273.899999976158,
+          "arc": {
+            "arcBeat": "approach",
+            "arcMode": "trigger",
+            "runnerScene": "centered",
+            "runnerSourceProfile": "original-continuity",
+            "originalRunnerPacked": "true",
+            "originalNativeComposite": "true",
+            "nativeADirection": "forward",
+            "runnerRefinement": "review-b02",
+            "arcLightStillReady": "false",
+            "arcApproachReady": "true",
+            "arcLightReady": "false",
+            "arcCut": "live",
+            "arcStatLayout": "columns",
+            "ownerHeroFocusSourcePixels": "0.000000",
+            "ownerHeroFocusPhase": "growing",
+            "ownerHeroFocusComplete": "true",
+            "ownerHeroFocusCompletions": "1",
+            "nativeAHeld": "false",
+            "cameraFrame": "1",
+            "cameraTravel": "0.003636",
+            "originalSourceBottom": "753.00908",
+            "originalSourceLeft": "-385.14417",
+            "arcDirection": "forward",
+            "returnFromPortrait": "false",
+            "paintedCut": "true",
+            "arcLightHold": "false",
+            "arcProgress": "0.242",
+            "arcInput": "0.017",
+            "arcMediaPosition": "0.03/0.00",
+            "ownerPrimaryEntryPixelReady": "true",
+            "ownerHeroProjection": "{\"scale\":0.6405169204152513,\"left\":-86.79425279065012,\"top\":90.3754553484194}",
+            "ownerHeroPrelude": "grown",
+            "ownerHeroPreludeMix": "1.000000",
+            "ownerHeroPreludeGate": "195",
+            "ownerPreludeLogVelocity": "0.361660",
+            "ownerPreludeSeconds": "1.2000",
+            "ownerHeroCaptureState": "{\"width\":864,\"height\":1080,\"ready\":4,\"seeking\":false,\"paused\":false,\"time\":3.2423}",
+            "ownerHeroRasterReads": "1",
+            "ownerHeroRasterCapturedFrame": "195",
+            "ownerHeroRasterHintFrame": "195",
+            "ownerHeroRasterVerifiedFrame": "",
+            "ownerHeroRasterSubjectPixels": "1240",
+            "ownerHeroCaptureFrame": "195",
+            "ownerHeroCaptureProof": "actual-native-video-raster",
+            "ownerHeroCaptureFailure": "",
+            "ownerHeroCaptureWaiting": "false",
+            "ownerLiveHandoff": "true",
+            "arcHandoff": "3.250",
+            "arcIntent": "1",
+            "ownerLivePresentedMedia": "3.266667",
+            "ownerLiveElapsed": "0.016667",
+            "approachSource": "video",
+            "originalBridgeClockBlocked": "false"
+          }
+        },
+        {
+          "type": "wheel",
+          "t": 9477.799999982119,
+          "arc": {
+            "arcBeat": "approach",
+            "arcMode": "trigger",
+            "runnerScene": "centered",
+            "runnerSourceProfile": "original-continuity",
+            "originalRunnerPacked": "true",
+            "originalNativeComposite": "true",
+            "nativeADirection": "forward",
+            "runnerRefinement": "review-b02",
+            "arcLightStillReady": "false",
+            "arcApproachReady": "true",
+            "arcLightReady": "false",
+            "arcCut": "live",
+            "arcStatLayout": "columns",
+            "ownerHeroFocusSourcePixels": "0.000000",
+            "ownerHeroFocusPhase": "growing",
+            "ownerHeroFocusComplete": "true",
+            "ownerHeroFocusCompletions": "1",
+            "nativeAHeld": "false",
+            "cameraFrame": "2",
+            "cameraTravel": "0.007273",
+            "originalSourceBottom": "975.53666",
+            "originalSourceLeft": "-94.25182",
+            "arcDirection": "forward",
+            "returnFromPortrait": "false",
+            "paintedCut": "true",
+            "arcLightHold": "false",
+            "arcProgress": "0.240",
+            "arcInput": "0.013",
+            "arcMediaPosition": "0.01/0.00",
+            "ownerPrimaryEntryPixelReady": "true",
+            "ownerHeroProjection": "{\"scale\":0.9047930178575552,\"left\":322.97413405533456,\"top\":43.3244204338108}",
+            "ownerHeroPrelude": "grown",
+            "ownerHeroPreludeMix": "1.000000",
+            "ownerHeroPreludeGate": "195",
+            "ownerPreludeLogVelocity": "0.361833",
+            "ownerPreludeSeconds": "0.9167",
+            "ownerHeroCaptureState": "{\"width\":864,\"height\":1080,\"ready\":4,\"seeking\":false,\"paused\":false,\"time\":3.2393}",
+            "ownerHeroRasterReads": "1",
+            "ownerHeroRasterCapturedFrame": "195",
+            "ownerHeroRasterHintFrame": "195",
+            "ownerHeroRasterVerifiedFrame": "",
+            "ownerHeroRasterSubjectPixels": "1240",
+            "ownerHeroCaptureFrame": "195",
+            "ownerHeroCaptureProof": "actual-native-video-raster",
+            "ownerHeroCaptureFailure": "",
+            "ownerHeroCaptureWaiting": "false",
+            "ownerLiveHandoff": "true",
+            "arcHandoff": "3.250",
+            "arcIntent": "1",
+            "ownerLivePresentedMedia": "3.283333",
+            "ownerLiveElapsed": "0.033333",
+            "approachSource": "video",
+            "originalBridgeClockBlocked": "false"
+          }
+        }
+      ],
+      "source": "c3-early-immediate/EARLY-REVERSE.json",
+      "sha256": "6d74e7d8d843e8bb1e2c28e96fb73d7aa8d1e3327318ec5833f69e4ce068aedc"
+    },
+    "focusReverse": {
+      "passed": 12,
+      "profiles": 2,
+      "inputEvidence": [
+        {
+          "type": "touchmove",
+          "t": 8139.699999988079,
+          "arc": {
+            "arcBeat": "hero",
+            "arcMode": "trigger",
+            "runnerScene": "centered",
+            "runnerSourceProfile": "original-continuity",
+            "originalRunnerPacked": "true",
+            "originalNativeComposite": "true",
+            "nativeADirection": "forward",
+            "runnerRefinement": "review-b02",
+            "arcLightStillReady": "false",
+            "arcApproachReady": "true",
+            "arcLightReady": "false",
+            "arcCut": "original",
+            "arcStatLayout": "columns",
+            "ownerHeroFocusSourcePixels": "6.596741",
+            "ownerHeroFocusPhase": "focusing",
+            "ownerHeroFocusComplete": "false",
+            "ownerHeroFocusCompletions": "0",
+            "nativeAHeld": "false",
+            "cameraFrame": "0",
+            "cameraTravel": "0.000000",
+            "originalSourceBottom": "856.00000",
+            "originalSourceLeft": "-460.13423",
+            "arcDirection": "forward",
+            "returnFromPortrait": "false",
+            "paintedCut": "false",
+            "arcLightHold": "false",
+            "arcProgress": "0.000",
+            "arcInput": "0.000",
+            "arcMediaPosition": "0.00/0.00",
+            "ownerPrimaryEntryPixelReady": "true",
+            "ownerHeroProjection": "{\"scale\":0.546166087962963,\"left\":-39.443749999999994,\"top\":127.0625}",
+            "ownerHeroPrelude": "focusing",
+            "ownerHeroPreludeMix": "0.000000",
+            "ownerHeroPreludeGate": "195"
+          }
+        },
+        {
+          "type": "wheel",
+          "t": 7999.5,
+          "arc": {
+            "arcBeat": "hero",
+            "arcMode": "trigger",
+            "runnerScene": "centered",
+            "runnerSourceProfile": "original-continuity",
+            "originalRunnerPacked": "true",
+            "originalNativeComposite": "true",
+            "nativeADirection": "forward",
+            "runnerRefinement": "review-b02",
+            "arcLightStillReady": "false",
+            "arcApproachReady": "true",
+            "arcLightReady": "false",
+            "arcCut": "original",
+            "arcStatLayout": "columns",
+            "ownerHeroFocusSourcePixels": "7.168000",
+            "ownerHeroFocusPhase": "focusing",
+            "ownerHeroFocusComplete": "false",
+            "ownerHeroFocusCompletions": "0",
+            "nativeAHeld": "false",
+            "cameraFrame": "0",
+            "cameraTravel": "0.000000",
+            "originalSourceBottom": "967.07233",
+            "originalSourceLeft": "-93.86142",
+            "arcDirection": "forward",
+            "returnFromPortrait": "false",
+            "paintedCut": "false",
+            "arcLightHold": "false",
+            "arcProgress": "0.000",
+            "arcInput": "0.000",
+            "arcMediaPosition": "0.00/0.00",
+            "ownerPrimaryEntryPixelReady": "true",
+            "ownerHeroProjection": "{\"scale\":0.6833333333333333,\"left\":424.8,\"top\":81}",
+            "ownerHeroPrelude": "focusing",
+            "ownerHeroPreludeMix": "0.000000",
+            "ownerHeroPreludeGate": "195"
+          }
+        }
+      ],
+      "source": "c3-focus-reverse/FOCUS-REVERSE.json",
+      "sha256": "1b2412fbaa77268a79dd23e249449fd2d9bea7a661eb1ced6ba7b57f365ae8f2"
+    }
+  },
+  "reviewRounds": 3,
+  "roundLimitReached": true,
+  "sourceFramesInspected": {
+    "sharpHero": 300,
+    "forwardReverseDelivery": 600
+  },
+  "independentVisualReviews": 2,
+  "strictZeroDropAllProfilesPassed": false,
+  "physicalSafariVerified": false,
+  "mainPromoted": false,
+  "creditsSpent": 0,
+  "sourceCompiledBinding": {
+    "source": {
+      "components/story/ReportUnderstanding.tsx": "55d43a8a9b7caeb5cff64c6160432554acce9da3da988ab9bf8578ff2f9ca8d2",
+      "components/story/RunnerScrollArc.tsx": "9110a74dd517e6a6b28f23785d76c8abc271662b4d8f282bff14b387c615527f",
+      "components/story/report-understanding.css": "a77b5b06875a61d779ea819a8967a5f18150dc3a68a930ca6549315bf7c7bcf5",
+      "components/story/runner-backlight.ts": "d1694c70e0f3501d2179b4d2f0e4aefe3b8ade130bab15511fab5e1bfb1e8705",
+      "components/story/runner-camera-data.json": "4c616fb2e81873a9a7d5b510aad50ed738b40f63d1f7853b41feb5049eb2405a",
+      "components/story/runner-focus-frames.ts": "15e4c803b7023284e9a8f3e5dc88a883db3d048c88014c1dd10ffd95890fea26",
+      "components/story/runner-original-bridge.ts": "3c02c504de0005a16f2b9a242ba9b87c8c6dc2cc1261d268bb3c13e37fba22f9",
+      "components/story/runner-original-camera.ts": "2451aa79f950db475d9c057d5683ed763388b9fd40096dcc955d6e9b767e06e1",
+      "components/story/runner-original-handoff.json": "62acf42ee27c40720804ac3ca30fd9665583a352881648b53f6a7f3ef66011ee",
+      "components/story/runner-original-review.tsx": "4634aa0abbe1f8529adc25612ad68e8d445e2767425102c1db933141830feea6",
+      "components/story/runner-original-source.json": "b57631488df391a866139e881ca78d91d86cbcb5d25660367df4867fca083744",
+      "components/story/runner-original-support.json": "d5e48a7cc7ea5e8b4bcaf426d57b500a50f28667c373d41ac967d58959618c4b",
+      "components/story/runner-reading-clock.ts": "ba89cce4df43ba420aa17d6ec95c63cae15edc63cd7ab7d0c029d06360353176",
+      "components/story/runner-scroll-arc.css": "1077eba82c3f9d235e88eb4411e2977aa088b248fd242d9020782f283b4f5999",
+      "components/story/runner-trigger-player.ts": "e6c5864bbd74572a289954282c9e7b5d0e031ace9a1b46a383a37ef6236fb447",
+      "components/story/use-runner-video-source.ts": "6a2cca65f837b26c1eb926161f6af3fbad23b04cfce7313a2e1ee7aef81d7df2",
+      "lib/hero-layout.ts": "12f6db691eeead72cd55615e1ac04fea3d9c2b0ebb9a57a957d7e273ef3f96f0",
+      "public/art/runner-scroll/light-60-desktop.mp4": "f006bf1d6a44edfb4c39a9278a2ce9e0cf216838b5fc4e650bc57f33c62f7584",
+      "public/art/runner-scroll/owner-524b-fastdecode-20261208/approach-complete-60-desktop.mp4": "98460894ea1497532bbe735af12183f37bf7614a8ba3efaeaa688f81d4560177",
+      "public/art/runner-scroll/owner-524b-fastdecode-20261208/approach-complete-reverse-60-desktop.mp4": "ad7809c379c4a5c40ee6909759b838a000c38e8286a7514151262984cc130014",
+      "public/art/runner-scroll/owner-524b-fastdecode-20261208/fastdecode-manifest.json": "2753cae50be7c6a0b0a1386232f3aaf297e8263e702e31146345dd81eaa572f4",
+      "public/art/runner-scroll/review-b02/hold-native.png": "4ce20dce98f0c7c179631c640361f903eaa96cb386cf2ff915805b878da297af",
+      "components/story/ScrollStory.tsx": "2b0da024dce8f13eee96d0184e48ceaeb409801d58fef82e852a03f14a8fddf3",
+      "components/story/TrackedRunner.tsx": "ff918b4069a64780a2a035cf86798070e3734b7bcc5cc922c96f3f06e274be61",
+      "components/story/RunnerArrival.tsx": "d25dbf324e7955d5497591b926ca2424dc798ad81a23d7dab12c1eca9f167b91",
+      "components/story/runner-clear-hero.json": "dc73fa634f0a663f4025de7312475fc2d975e4b0e206c382ec6ddde8a7a50f17",
+      "public/art/runner-scroll/clear-hero-20261208/hero-clear-60.mp4": "8aacc2c148d0b2edecb33f92698b9cb45c8889df2b38a65448e8a63c3c5be922"
+    },
+    "compiled": {
+      "_next/static/chunks/ScrollStory-Bgt5Y-Yo.js": "3bdc97ce50cefd7c5b3fa4e282153b8e4c5220626d8af745d5b55b3f711ca9d1",
+      "_next/static/css/AboutPage.Be8-cOQV.css": "e1971d526c7cfcd253edf19aac8a06bc4bff593e67a6a496909ac93c713632fb",
+      "_next/static/css/AdminPage.5lzKqAIC.css": "6ac2976b361fd3a85272e13de7a4ae244388b427a511c352fbf5bd36bd8e0f1f",
+      "_next/static/css/ArchivePage.CWkr5rv8.css": "86c57766a9b2ec5a28c257b11e848ae213411ed6245465344942de552343e4e4",
+      "_next/static/css/BetaPage.K_3bIwkj.css": "225e684c3866f6fbddc26180d08daa64772268b218c334d57091e2a68d5cd7cf",
+      "_next/static/css/ContactPage.Df4KjPcp.css": "39ac5603e6f908501317830ef054efa2f1447227e2eff6d25ec189d0c3b9a99f",
+      "_next/static/css/DashboardPage.BXM3EAxk.css": "20eb77c3f817bafcedaab2bda9f559fcfd40ce40f68abb11c9c4f4e724bec3fd",
+      "_next/static/css/DeletionPage.BFmvd4n7.css": "85ac2bdaed69c54665cde8002a255022d188a45483bc4956d2d04e7a7593c074",
+      "_next/static/css/EditorialReveal.BXzJO1JE.css": "3e77cda21f7c1bb6c6bf381dde0dc1d76c569bf7459b2172c7450feec9148321",
+      "_next/static/css/JournalPage.CbE9saou.css": "35f06689d16386c4d4f1123a50d6c5671dac183a261d7f61b37a0a83c0b395f3",
+      "_next/static/css/LabsPage.BGP4a0zF.css": "f749805a175015805906a75f0e0ee46b2c9ca49d083624de9ffcdb4e59b0e405",
+      "_next/static/css/MethodPage.BMaUmCux.css": "0d89e62c4c07b23de45a6aa90dd9ddf752b2bc0515842b53e595f705c9d23426",
+      "_next/static/css/PricingPage.D684tf9j.css": "a9d51207c2d45fd3e23059a2a3fe087917e94e1e37af053ec9a59e2157fde3e4",
+      "_next/static/css/RestoredContent.BOzw_eQe.css": "238f5bdcd6154c85c5bf87935fad96443053919e3808cb33d8fb99d83dbcb004",
+      "_next/static/css/RunnerUpscaleReview.CxoVunAS.css": "2b31945cad262cffbe47d1e770048bcf562dc624ccb514f577b3a800152a045f",
+      "_next/static/css/RunnerVersionsReview.DKBflmJ6.css": "25af327cd3e59fe725e955bfbc64330f8e0cfe15496c12fc1edc1b039e938102",
+      "_next/static/css/SciencePage.wy0NCIyX.css": "36e1e51895231d48b613b31e29c0a194ea0d207b2271f29fceeb9a580123b09b",
+      "_next/static/css/ScrollStory.CFS6NDOE.css": "03e01ad9a55ad2c7f830774437c5c679686f80f004d22b2fe3cb4ea9ea6f88c2",
+      "_next/static/css/SourceStory.aYBhwOWN.css": "6c00771cfbc5db6be1e58105a7f9944c4043d372a9c08f426bfa726e00b1bb51",
+      "_next/static/css/TassoFilmOptions._dBTAgc4.css": "0f53a8aa8a399b120709d2edf355fb874e4d54c8eb277d766288684a54eed7ac",
+      "_next/static/css/TassoFilmProcess.BKC_v_n0.css": "21e191582f832f60922b5c6e398552cb148f3ec8a48c5fe01a3799743df8a65e",
+      "_next/static/css/TassoScrollReview.DBthtNTB.css": "d2bb60084914e35e49ca0cf78590e2d09ef45fff91eb067a865833d486555136",
+      "_next/static/css/TassoVideoProcess.x5jaZuYt.css": "950873a2f123291446df01edfe71a314350ed9906c23591e6de05bf6fadfdb4a",
+      "_next/static/css/index.DZyaUZYb.css": "222ec3d6e7ef93e77048cd765017a5e5a5246f4f3429cffcf3e6288be16e0174",
+      "_next/static/css/panel-choice-playback.BUHKfrGM.css": "6cf39bb4ffccab6467c7d4a0fb30690ba4e0085ca4d0075cf7c3e124bfee37f4"
+    }
+  },
+  "timingLimits": [
+    {
+      "profile": {
+        "w": 393,
+        "h": 844,
+        "l": "en",
+        "startFrame": 30
+      },
+      "failedChecks": [
+        {
+          "name": "Active A presentation has no gap over 37.5ms",
+          "pass": false,
+          "data": {
+            "count": 221,
+            "maxMS": 50.099999999998545,
+            "p95MS": 33.399999999999636,
+            "over25": 47,
+            "over33": 11,
+            "over50": 1
+          }
+        },
+        {
+          "name": "Active A 200ms source/wall rate has no local speed pulse",
+          "pass": false,
+          "data": {
+            "min": 0.9162068965517212,
+            "max": 1.25,
+            "exceptions": [
+              {
+                "at": 4.216667,
+                "windowMS": 216.60000000000036,
+                "ratio": 1.231144967682361
+              },
+              {
+                "at": 4.233333,
+                "windowMS": 200,
+                "ratio": 1.25
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "profile": {
+        "w": 1440,
+        "h": 900,
+        "l": "en",
+        "startFrame": 130
+      },
+      "failedChecks": [
+        {
+          "name": "Active A presentation has no gap over 37.5ms",
+          "pass": false,
+          "data": {
+            "count": 248,
+            "maxMS": 100,
+            "p95MS": 33.20000000000073,
+            "over25": 14,
+            "over33": 4,
+            "over50": 2
+          }
+        },
+        {
+          "name": "Active A 200ms source/wall rate has no local speed pulse",
+          "pass": false,
+          "data": {
+            "min": 0.4166700000000001,
+            "max": 1.4166649999999992,
+            "exceptions": [
+              {
+                "at": 1.583333,
+                "windowMS": 283.2999999999993,
+                "ratio": 0.647137310271798
+              },
+              {
+                "at": 1.6,
+                "windowMS": 266.59999999999854,
+                "ratio": 0.6251575393848492
+              },
+              {
+                "at": 1.616667,
+                "windowMS": 250,
+                "ratio": 0.5999999999999996
+              },
+              {
+                "at": 1.633333,
+                "windowMS": 233.29999999999927,
+                "ratio": 0.5715130732961872
+              },
+              {
+                "at": 1.65,
+                "windowMS": 216.6999999999989,
+                "ratio": 0.538380249192435
+              },
+              {
+                "at": 1.683333,
+                "windowMS": 200,
+                "ratio": 0.4166700000000001
+              },
+              {
+                "at": 1.766667,
+                "windowMS": 200,
+                "ratio": 1.4166649999999992
+              },
+              {
+                "at": 3.766667,
+                "windowMS": 216.6999999999971,
+                "ratio": 0.8460221504384063
+              },
+              {
+                "at": 3.783333,
+                "windowMS": 200.09999999999854,
+                "ratio": 0.832918540729643
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "profile": {
+        "w": 393,
+        "h": 724,
+        "l": "es",
+        "startFrame": 230
+      },
+      "failedChecks": []
+    }
+  ],
+  "remainingVisualLimits": [
+    "Brief source color, watch/waist texture and old optical trail differences persist across the4-frame moving H/A dissolve; no sustained doubled face/shoulders.",
+    "Capture overhead and software Cloud rendering show additional desktop callback gaps; not physical device timing."
+  ],
+  "harnessCorrection": "Initial early-reverse instrument took full layout snapshot after entering a67ms overlap and sent input too late; final test prearms listener and dispatches actual CDP touch/wheel immediately. Failed attempts retained; runtime unchanged."
+}
