@@ -1,4 +1,6 @@
-# Owner-selected runner zoom — 8 December 2026
+# Owner-selected runner zoom — published Site114
+
+[English review](https://eva-content-review.jdlagop.chatgpt.site/en/review/runner-original-continuity) · [Spanish review](https://eva-content-review.jdlagop.chatgpt.site/es/review/runner-original-continuity). Published UI `ec0ec3479dc9891d58ad94bea72eae9e623371df`; later documentation-only commits do not alter it.
 
 The owner rejected Site113's change of runner appearance and supplied `hf_20261202_160749_524b2e75-6a0e-4cc1-9565-d8ac39d1a0c2.mp4`. This correction applies only to the existing original-continuity review routes. Main/default, copy, controls and lower landing chapters remain unchanged.
 

@@ -1,5 +1,7 @@
 # Active owner source correction — 8 December 2026
 
+Published to existing public review Site114, UI `ec0ec3479dc9891d58ad94bea72eae9e623371df`. Read `docs/runner-owner-524b-20261208.md` and its bounded source/framing reports. Both locales and exact live compiled bundle verifiedHTTP; fresh browser smoothness NOT VERIFIED because managed preview startup timed out. Main/default untouched.
+
 The owner rejected the visual match of Site113 and uploaded524b (`79bc94ca4ec2700637bbe2b4e151e6b1f57fb166921d93f797df6e5bdd392ce8`). Use this exact video for the isolated zoom review, preserve original24fps running cadence, keep its own native zoom without an extra magnification ramp, and prevent any internal lower black asset cutoff in mobile/desktop. Hold actualnative119 and relight that SAME actor instead of substituting B02 geometry. Raw145frame master retained; only already-held tail excluded. Preserve independent reading shade, copy, robust return/Skip and all lower content. Previous technical pass receipts do not override this fresh owner rejection. No paid generation/credits.
 
 # Latest accepted original-source review — 8 December 2026
