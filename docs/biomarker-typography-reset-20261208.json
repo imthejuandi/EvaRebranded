@@ -61,6 +61,33 @@
       "limitation": "Bounded tested scenes and Chromium viewports, not all devices/states."
     }
   },
-  "isolation": "Hero, runner, main and shared public review Site unchanged. Separate owner-private widget review Site appgprj_6b18132cc0448191b44a61a0906043f9 is being prepared.",
-  "preview_limit": "Sites managed-preview relay startup failed. Do not substitute a server for that Site; source app browser QA and native publication/HTTP verification are separate."
+  "isolation": "No hero/runner/main/shared public Site changes; new owner-private widget review published separately.",
+  "preview_limit": "Sites managed-preview relay startup failed. Do not substitute a server for that Site; source app browser QA and native publication/HTTP verification are separate.",
+  "publication": {
+    "status": "PUBLISHED_PRIVATE_WIDGET_REVIEW",
+    "project_id": "appgprj_6b18132cc0448191b44a61a0906043f9",
+    "url": "https://eva-widgets-review.jdlagop.chatgpt.site",
+    "review_route": "https://eva-widgets-review.jdlagop.chatgpt.site/en#alex-story",
+    "version_id": "appgprj_6b18132cc0448191b44a61a0906043f9~appgver_f6416c3c81708191bd43dfa756f294b0",
+    "deployment_id": "appgdep_6b181761c1848191946632ac41c8578f",
+    "deployment_status": "succeeded",
+    "ui_commit": "41db37c76e6c341b54caf338c1956a4ff9334333",
+    "site_source_commit": "ebd16182986463253ac850f5fd52da1a4ef4b7c1",
+    "branch": "fix/uniform-biomarker-widgets-20261208",
+    "access": "custom, one allowed owner; preserved",
+    "scope": "Source-rendered three widget sections and compiled styles/fonts, native history toggle, local language/range review controls. Other chat hero/shared public Site/main unchanged.",
+    "native_http": [
+      {
+        "locale": "en",
+        "status": 200,
+        "current_bundle": "640px shell and26/24px question roles present"
+      },
+      {
+        "locale": "es",
+        "status": 200,
+        "current_bundle": "640px shell and26/24px question roles present"
+      }
+    ],
+    "qa_limit": "Sites managed-preview relay startup timed out. Visual and interaction QA used source production build in system Chromium; native deployed HTTP/bundle checked with documented service-access header. Physical Safari and owner acceptance not claimed."
+  }
 }
