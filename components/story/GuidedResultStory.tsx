@@ -83,14 +83,16 @@ export function GuidedResultStory({calm = false}: {calm?: boolean}) {
             <span aria-hidden="true"><DotNumber value={value} density="coarse" calm={calm || !entered}/><small>mg/L</small></span>
           </p>
         </div>
-        <p className="guided-optimal" data-optimal-upper={alexExampleOptimalUpper}><strong>{c.optimalStatus}</strong><span>{optimalLimit}</span></p>
-        <p className="guided-prior">{c.previous} · {formatAlexValue(previous.value, locale)} mg/L</p>
+        <div className="guided-reading-summary">
+          <p className="guided-optimal" data-optimal-upper={alexExampleOptimalUpper}><strong>{c.optimalStatus}</strong><span>{optimalLimit}</span></p>
+          <p className="guided-prior"><span>{c.previous}</span><strong>{formatAlexValue(previous.value, locale)} mg/L</strong></p>
+        </div>
         {alexFocusReading.workout && <p className="guided-workout"><em>{c.workout}</em></p>}
         <div id="alex-interpretation" className="guided-prose-stack">
           <h4 className="proof-explanation-title">{c.question}</h4>
           <div className="guided-prose-choices">
             {levels.map(depth => <p key={depth} className="proof-explanation-copy" data-active={depth === level} aria-hidden={depth !== level}>
-              <EmphasizedText text={c.paragraphs[depth]} emphasis={c.paragraphEmphasis[depth]}/>
+              <EmphasizedText text={c.paragraphs[depth]} emphasis={c.paragraphEmphasis[depth]} breakAfter={c.paragraphBreakAfter[depth]}/>
             </p>)}
           </div>
         </div>

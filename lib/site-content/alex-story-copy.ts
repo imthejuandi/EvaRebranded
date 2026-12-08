@@ -36,6 +36,7 @@ export const alexStoryCopy = {
       simple: 'This test measures a protein that can rise when there’s inflammation. Alex’s level went up since his last test. A hard workout can raise it for a while, so his training could be part of the story. One result alone can’t tell us why it rose or whether it will stay higher.',
       advanced: 'hs-CRP is a nonspecific marker of inflammation. Alex’s result is higher than his prior reading. Recent strenuous exercise could have contributed to a transient rise, but a single measurement cannot establish its cause or whether it persists.',
     },
+    paragraphBreakAfter: {simple: 'last test.', advanced: 'prior reading.'},
     paragraphEmphasis: {
       simple: ['his training could be part of the story'],
       advanced: ['could have contributed to a transient rise'],
@@ -63,6 +64,7 @@ export const alexStoryCopy = {
       simple: 'Este análisis mide una proteína que puede subir cuando hay inflamación. El nivel de Alex subió respecto a su último análisis. Un entrenamiento intenso puede elevarlo durante un tiempo, así que el ejercicio pudo influir. Un solo resultado no dice por qué subió ni si se mantendrá más alto.',
       advanced: 'La hs-CRP es un marcador inespecífico de inflamación. El resultado de Alex es superior al anterior. El ejercicio intenso reciente pudo contribuir a una elevación transitoria, pero una sola medición no permite determinar su causa ni si persiste.',
     },
+    paragraphBreakAfter: {simple: 'último análisis.', advanced: 'anterior.'},
     paragraphEmphasis: {
       simple: ['el ejercicio pudo influir'],
       advanced: ['pudo contribuir a una elevación transitoria'],

@@ -17,6 +17,7 @@ export const trendStoryCopy = {
       focus: 'This reading is above EVA’s target in this example. Comparable readings over time help establish Alex’s usual level. A result can be within the target and still differ from what is usual for him.',
       history: (latestId: string, focusId: string) => `Alex’s latest reading, ${latestId}, was back near his first two results and within the optimal range. The readings alone cannot tell us why Reading ${focusId} was higher.`,
     },
+    interpretationBreakAfter: {focus: 'in this example.', history: 'optimal range.'},
     interpretationEmphasis: {
       focus: ['EVA’s target', 'Alex’s usual level'],
       history: ['back near his first two results'],
@@ -43,6 +44,7 @@ export const trendStoryCopy = {
       focus: 'Esta lectura supera el objetivo de EVA en este ejemplo. Las lecturas comparables a lo largo del tiempo ayudan a conocer el nivel habitual de Alex. Un resultado puede estar dentro del objetivo y aun así ser distinto de lo habitual para él.',
       history: (latestId: string, focusId: string) => `La última lectura de Alex, la ${latestId}, se acercó a las dos primeras y volvió al rango óptimo. Las cifras por sí solas no explican por qué la lectura ${focusId} fue más alta.`,
     },
+    interpretationBreakAfter: {focus: 'en este ejemplo.', history: 'rango óptimo.'},
     interpretationEmphasis: {
       focus: ['objetivo de EVA', 'nivel habitual de Alex'],
       history: ['se acercó a las dos primeras'],

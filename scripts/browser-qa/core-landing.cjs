@@ -94,7 +94,7 @@ await test('trend',page,result,async()=>{
  assert(!(await history.isChecked()));
  await target(action);
  const actionGap=await action.evaluate(el=>el.getBoundingClientRect().top-document.querySelector('[data-trend-interpretation="focus"]').getBoundingClientRect().bottom);
- assert(actionGap>=11.5&&actionGap<=16,'History action follows its explanation');
+ assert(actionGap>=23.5&&actionGap<=24.5,'History action has a distinct gap after its explanation');
  const currentURL=page.url();
  const rows=story.locator('[data-trend-reading]:visible'), marker=story.locator('[data-trend-focus-point]');
  assert.deepEqual(await rows.evaluateAll(items=>items.map(el=>el.dataset.trendReading)),['3']);

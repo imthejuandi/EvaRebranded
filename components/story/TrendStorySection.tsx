@@ -79,7 +79,7 @@ export function TrendStorySection({calm = false}: {calm?: boolean}) {
         <h4 className="proof-explanation-title">{c.interpretationTitle}</h4>
         <div className="trend-interpretations">
           {modes.map(mode => <p key={mode} className="trend-interpretation proof-explanation-copy" data-trend-interpretation={mode}>
-            <EmphasizedText text={interpretations[mode]} emphasis={c.interpretationEmphasis[mode]}/>
+            <EmphasizedText text={interpretations[mode]} emphasis={c.interpretationEmphasis[mode]} breakAfter={c.interpretationBreakAfter[mode]}/>
           </p>)}
         </div>
         <label className="trend-history-control">
