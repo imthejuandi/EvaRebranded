@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-08",
+  "branch": "fix/uniform-biomarker-widgets-20261208",
+  "previous_ui_commit": "2ec6b807bd2167cd21a6ca0ecbef26374320cdb5",
+  "scope": "Alex/widget2only: previousresult staysright in one facts row at all widths; move exactworkoutnote outsideglass with existingfictional/not-medical disclaimer.",
+  "layout": {
+    "facts": "Desktop2columns retained; phonecolumns1/.7and12pxgap, priorrightaligned. min-width0/overflow-wrap:anywhere protects enlargedlabels.",
+    "notes": "One .guided-example-notes group12pxbelowglass; existingitalic400workoutnote first, unchangeddisclaimer4pxbelow. Muted#596057paperink replaces oldwhiteglassink.",
+    "accessibility": "Alexstory aria-describedby associates externalworkoutnote and existingdisclaimer. Text remains in same story.",
+    "preserved": "All wording/values, Hanken300/600/400roles, languagecontrols, details,664desktop shell, otherwidgets andupperpage."
+  },
+  "application_file_sha256": {
+    "components/story/GuidedResultStory.tsx": "05dc080a57e053036812d06ccfe5d373cfef05a958d2aa89c77b80cd33a0f486",
+    "components/story/guided-result-story.css": "6f5d0c4ba08f5aa7b658feccbd3bcf94d0030d1098ff3421a58ee0329ea088a5"
+  },
+  "checks": {
+    "typescript": "PASS",
+    "production_build": "PASS",
+    "profiles": "EN/ES1440/393/320,simpleandAdvanced+expanded details",
+    "case_count": 12,
+    "passed": true,
+    "failures": [],
+    "design": "PASSactualEN/ES320/393fit/rightalignment/externalnote",
+    "content": "PASSunchangedself-reportedwording/qualifiersanddisclaimermeaning",
+    "independent": "PASS12EN/ES1440/393/320compact/expanded; rightedgealignment, note/disclaimeroutside12px/4px, italic40014px, papercontrast5.699:1; ES320/200%no collisions/overflow; compactdesktop600×664, expandedcontentgrowsnaturally.",
+    "impeccable": [],
+    "physical_devices": "NOT TESTED"
+  },
+  "isolation": "Sameowner-private widget Site pending update. Hero,main,sharedpublicreviewSite andwidget3unchanged."
+}

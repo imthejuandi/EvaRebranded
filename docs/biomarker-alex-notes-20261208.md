@@ -1,0 +1,7 @@
+# Alex result and external sidenote — 8 December 2026
+
+The owner requested the previous-result text on the right to avoid an extra row, and the italic workout note below the second widget with the fictional/not-medical disclaimer.
+
+The facts row now retains two columns on phones, with a flexible1/.7split and12pxgap. Previous-result label/value stay right-aligned; Spanish may wrap naturally. min-width0and overflow-wrap protect enlarged text without shrinking it. The exact workout sentence is now outside the glass,12pxbelow it, with the existing disclaimer4pxlater. Its existingGeorgiaitalic400is preserved; muted#596057paperink replaces the old whiteglass color. Both texts are explicitly associated with the same Alexstory through aria-describedby.
+
+No content, values, lightertextweights, font sizes, controls or664desktop shell changed. TypeScript/build and12EN/ESsimple/advanced-expanded checks at1440/393/320pass, including same-rowrightalignment, outside placement/grouping, readability attributes, nooverflow and uniformdesktopcards. Design/content reviews pass; independentreviewpasses the same12states plus ES320/200%without collisions/overflow. Papertextcontrastis5.699:1. ExpandedESdesktopcan grow toabout676pxas intended; compactdesktopremains600×664. Publication is recorded in the JSON. The other widgets,hero/main andsharedpublicSite remain unchanged. Physical-device rendering is untested.

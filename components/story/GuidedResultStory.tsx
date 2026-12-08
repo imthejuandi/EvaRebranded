@@ -57,7 +57,7 @@ export function GuidedResultStory({calm = false}: {calm?: boolean}) {
     }
   }
 
-  return <div ref={root} id="alex-story" className="guided-result-story" tabIndex={-1} aria-labelledby="markers-title" aria-describedby="alex-example-disclosure" data-depth={level} data-entered={entered} data-motion-ready={motionReady} data-calm={calm} onFocusCapture={() => setEntered(true)}>
+  return <div ref={root} id="alex-story" className="guided-result-story" tabIndex={-1} aria-labelledby="markers-title" aria-describedby={alexFocusReading.workout ? 'alex-workout-note alex-example-disclosure' : 'alex-example-disclosure'} data-depth={level} data-entered={entered} data-motion-ready={motionReady} data-calm={calm} onFocusCapture={() => setEntered(true)}>
     <div className="guided-story-intro" id="kit-explanation-preview">
       <header className="guided-feature-heading"><h2 id="markers-title">{headline[0]}<br/><em>{headline[1]}</em></h2><p className="proof-section-lead">{explanation.intro}</p></header>
       <div className="guided-preference" hidden={!ready}>
@@ -87,7 +87,6 @@ export function GuidedResultStory({calm = false}: {calm?: boolean}) {
           <p className="guided-optimal" data-optimal-upper={alexExampleOptimalUpper}><strong>{c.optimalStatus}</strong><span>{optimalLimit}</span></p>
           <p className="guided-prior"><span>{c.previous}</span><strong>{formatAlexValue(previous.value, locale)} mg/L</strong></p>
         </div>
-        {alexFocusReading.workout && <p className="guided-workout"><em>{c.workout}</em></p>}
         <div id="alex-interpretation" className="guided-prose-stack">
           <h4 className="proof-explanation-title">{c.question}</h4>
           <div className="guided-prose-choices">
@@ -118,7 +117,10 @@ export function GuidedResultStory({calm = false}: {calm?: boolean}) {
         </details>
         <span className="sr-only" role="status" aria-atomic="true">{announcement}</span>
       </div>
-      <p className="guided-disclosure" id="alex-example-disclosure">{c.disclosure}</p>
+      <div className="guided-example-notes">
+        {alexFocusReading.workout && <p className="guided-workout" id="alex-workout-note"><em>{c.workout}</em></p>}
+        <p className="guided-disclosure" id="alex-example-disclosure">{c.disclosure}</p>
+      </div>
     </div>
   </div>;
 }
