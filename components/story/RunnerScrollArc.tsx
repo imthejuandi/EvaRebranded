@@ -154,6 +154,8 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
     let prevExit = -1, triggerAt = 0;
     let desired: 0|1|2 = 0, stageInView = true, leftEarly = false;
     let returningToRun=false, rearmAfter=0, signalReturnAt=0;
+    let heroReturnCover=false,heroReturnAt=0,heroReturnCallback=0,heroReturnEpoch=0,heroReturnSeekAt=-Infinity;
+    let heroReturnVideo:HTMLVideoElement|null=null;
     let internalTopScroll = false;
     let lastDocumentY = scrollY, lastVerticalInput = 0, systemTopHold = false, systemTopTimer = 0;
     const clearSystemTopHold = () => {systemTopHold=false;clearTimeout(systemTopTimer);};
@@ -258,6 +260,18 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
     const retainEndpoint = (sampled:boolean) => {
       el.dataset.endpointSurface=sampled?'frames':'video';
       el.style.setProperty('--arc-still','0');
+      // An ended event can prove actual299 before a lagging terminal rVFC
+      // reaches watchEndpoint. Capture that proved, paused final surface once
+      // for the safety underlay; it never replaces the healthy video owner.
+      if(originalComposited&&!sampled&&el.dataset.heldApproach!=='true'
+        &&el.dataset.arcPixelVerifiedEndpoint==='forward:299'&&!approach.seeking&&originalBridge?.endpointFrame(false)===299){
+        const hold=approachHold.current,ctx=hold?.getContext('2d',{alpha:false});
+        if(hold&&ctx)try{
+          hold.width=originalTransport.pictureWidth;hold.height=originalTransport.pictureHeight??originalTransport.logicalHeight??1080;
+          ctx.drawImage(approach,0,originalTransport.pictureTop??0,hold.width,hold.height,0,0,hold.width,hold.height);
+          el.dataset.heldApproach='true';el.dataset.heldApproachSourceFrame='299';
+        }catch{/* A failed safety copy cannot replace or invalidate the native endpoint. */}
+      }
     };
     const paintForeground=(signalExit:number)=>{
       const opacity=runnerForegroundOpacity(signalExit);
@@ -386,6 +400,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
       try{void approach.play().then(settled,settled);}catch{settled();}
     };
     const bypassUnreadyEntry=(reason='entry-unready')=>{
+      cancelHeroReturnCover();
       if(originalPacked){
         el.dataset.arcRecoveryReason=reason;
         el.dataset.arcRecoveryTrace=(new Error('Packed runner recovery').stack??'').slice(0,1800);
@@ -413,10 +428,59 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
       prevExit=amount;
     };
     const signal = (p:number) => signalAt(p < .015 ? -1 : step(p, .025, .24));
+    function cancelHeroReturnCover(){
+      const covered=heroReturnCover;
+      ++heroReturnEpoch;
+      if(heroReturnCallback)heroReturnVideo?.cancelVideoFrameCallback?.(heroReturnCallback);
+      heroReturnCallback=0;heroReturnVideo=null;heroReturnCover=false;heroReturnAt=0;heroReturnSeekAt=-Infinity;
+      el.dataset.nativeHeroReturnCover='false';
+      if(covered&&!cut){el.style.setProperty('--arc-show','0');el.dataset.paintedCut='false';}
+    }
+    const finishHeroReturnCover=()=>{
+      cancelHeroReturnCover();
+      el.style.setProperty('--arc-show','0');el.dataset.paintedCut='false';
+      rearmAfter=performance.now();signalReturnAt=rearmAfter;
+      el.dataset.nativeHeroReturnStatus='presented';last=-1;schedule();
+    };
+    const pollHeroReturn=(now:number)=>{
+      if(!heroReturnCover)return;
+      if(now-heroReturnAt>1600){bypassUnreadyEntry('native-hero-return-timeout');return;}
+      // React may replace the hero video while enabling its ambient playback.
+      // Inspect the current node, rather than keeping a detached decoder.
+      const video=stage.querySelector<HTMLVideoElement>('[data-tracked-runner] video');
+      if(video!==heroReturnVideo){
+        ++heroReturnEpoch;
+        if(heroReturnCallback)heroReturnVideo?.cancelVideoFrameCallback?.(heroReturnCallback);
+        heroReturnCallback=0;heroReturnVideo=video;heroReturnSeekAt=-Infinity;
+      }
+      const ownerPaused=Boolean(stage.querySelector('.runner-pause[aria-pressed="true"]'));
+      if(!video||video.error||video.readyState<2||video.seeking||video.paused&&!ownerPaused)return;
+      const gate=gateFrames[Math.max(0,activeGate)],opacity=Number(getComputedStyle(video).opacity);
+      if(opacity!==1)return;
+      const frame=Math.round(video.currentTime*60)%300;
+      if((frame<gate||frame>gate+1)&&now-heroReturnSeekAt>160){
+        heroReturnSeekAt=now;
+        try{video.currentTime=gate/60;}catch{/* The bounded return cover recovers if this source cannot seek. */}
+      }
+      if(heroReturnCallback||typeof video.requestVideoFrameCallback!=='function')return;
+      const epoch=heroReturnEpoch;
+      heroReturnCallback=video.requestVideoFrameCallback((_,meta)=>{
+        if(epoch!==heroReturnEpoch||!heroReturnCover||video!==heroReturnVideo)return;
+        heroReturnCallback=0;
+        const actual=Math.round(meta.mediaTime*60)%300;
+        const latest=stage.querySelector<HTMLVideoElement>('[data-tracked-runner] video');
+        const remainsOwnerPaused=Boolean(stage.querySelector('.runner-pause[aria-pressed="true"]'));
+        if(latest===video&&!video.seeking&&(!video.paused||remainsOwnerPaused)&&Number(getComputedStyle(video).opacity)===1
+          &&(actual===gate||actual===gate+1)){
+          el.dataset.nativeHeroReturnPresentedFrame=String(actual);finishHeroReturnCover();
+        }else schedule();
+      });
+    };
     const setCut = (on: boolean, at = .26, time?: number) => {
       if (cut===on) return;
+      if(on&&heroReturnCover)cancelHeroReturnCover();
       cut=on;
-      if(mode==='trigger'&&!on){
+      if(mode==='trigger'&&!on&&!heroReturnCover){
         // The return lead can leave update() before its normal paint. Release
         // this opaque surface with the cut so it cannot hide the running hero.
         el.style.setProperty('--arc-show','0');
@@ -444,6 +508,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
       window.scrollTo({top:layout.top,behavior:'instant'});
     };
     const resetAtTop = () => {
+      cancelHeroReturnCover();
       restoreOpeningRunway();
       const native=stage.querySelector<HTMLVideoElement>('[data-tracked-runner] video');
       if (nativeCb) native?.cancelVideoFrameCallback?.(nativeCb);
@@ -854,7 +919,9 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
         if(!returningToRun && cut && offset<2 && nativeState.phase!=='hero'){
           returningToRun=true;desired=0;
         }
-        if(returningToRun){
+        if(heroReturnCover){
+          pollHeroReturn(now);if(entryBypassed)return;schedule();
+        }else if(returningToRun){
           const onLight=nativeState.phase==='backlight'||nativeState.phase==='evidence';
           trigger?.update(onLight?1:0,onStage&&stageInView&&!originalBridgeBlocked);
         } else if(rearmAfter){
@@ -937,7 +1004,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
           p=visualScroll;
         }
       }
-      const showCut=cut&&(mode!=='scroll'||el.dataset.arcFrameReady==='true'||p>=.80);
+      const showCut=(cut||heroReturnCover)&&(mode!=='scroll'||el.dataset.arcFrameReady==='true'||p>=.80);
       const arc=mode==='scroll'&&cut?scrollArcSample(p,cutAt):null;
       if(arc)p=arc.visual;
       const first = arc?.approach??clamp((p - cutAt) / Math.max(.2,.89 - cutAt));
@@ -1073,6 +1140,11 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
 
     if(mode==='trigger') {
       trigger=createRunnerTriggerPlayer(approach,state=>{
+        if(originalComposited){
+          if(state.phase==='approach')el.dataset.nativeADirection=state.direction==='reverse'?'reverse':'forward';
+          el.dataset.nativeAHeld=String(state.phase==='question'||state.phase==='backlight'||state.phase==='evidence'
+            ||state.phase==='approach'&&state.direction==='reverse'&&state.progress>.93);
+        }
         if(state.phase==='approach'||state.phase==='backlight'){
           if(state.phase!==nativeState.phase||state.direction!==nativeState.direction)transitionAt=performance.now();
         }else transitionAt=0;
@@ -1102,10 +1174,15 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
             try{approach.currentTime=0;}catch{/* A revoked source will recover through the existing static path. */}
           }
           if(originalBridge)originalBridge.prepare(gateFrames[Math.max(0,activeGate)]);
-          returningToRun=false;rearmAfter=performance.now();triggerAt=0;questionAt=0;desired=0;
+          returningToRun=false;rearmAfter=originalComposited?0:performance.now();triggerAt=0;questionAt=0;desired=0;
           el.dataset.arcReturned='true';
+          if(originalComposited){
+            cancelHeroReturnCover();heroReturnCover=true;heroReturnAt=performance.now();
+            el.dataset.nativeHeroReturnCover='true';el.dataset.nativeHeroReturnStatus='waiting';
+            el.dataset.nativeHeroReturnPresentedFrame='';
+          }
           setCut(false);
-          signalReturnAt=performance.now();
+          signalReturnAt=originalComposited?0:performance.now();
           waitingSince=0;
           // The cached zero frame belongs to this format and remains valid on return.
         }
@@ -1384,6 +1461,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
     document.addEventListener('visibilitychange', schedule);
     schedule();
     return () => {
+      cancelHeroReturnCover();
       clearSystemTopHold();
       restoreOpeningRunway();
       stopPrimingDecode();
@@ -1441,7 +1519,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
   }, [format, mode, onBypass, locale, scenePosition, originalActive]);
 
 
-  return <><div className="runner-arc" ref={layer} data-arc-beat="hero" data-arc-mode={mode} data-runner-scene={scenePosition} data-runner-source-profile={originalActive?'original-continuity':undefined} data-original-runner-packed={originalPacked||undefined} data-original-native-composite={originalComposited||undefined} data-runner-refinement={mode==='trigger'?'review-b02':undefined} style={mode==='trigger'?{'--runner-a-width':supportLayout.sourceWidth,'--runner-a-height':supportLayout.sourceHeight,'--runner-a-left':supportLayout.sourceLeft} as CSSProperties:undefined}>
+  return <><div className="runner-arc" ref={layer} data-arc-beat="hero" data-arc-mode={mode} data-runner-scene={scenePosition} data-runner-source-profile={originalActive?'original-continuity':undefined} data-original-runner-packed={originalPacked||undefined} data-original-native-composite={originalComposited||undefined} data-native-a-direction={originalComposited?'forward':undefined} data-runner-refinement={mode==='trigger'?'review-b02':undefined} style={mode==='trigger'?{'--runner-a-width':supportLayout.sourceWidth,'--runner-a-height':supportLayout.sourceHeight,'--runner-a-left':supportLayout.sourceLeft} as CSSProperties:undefined}>
     <div className="runner-arc-visual" aria-hidden="true">
       {topazActive&&<canvas ref={topazViewport} data-runner-topaz-viewport style={{position:'absolute',inset:0,width:'100%',height:'100%',pointerEvents:'none'}}/>}
       {originalActive&&<canvas ref={originalBridgeViewport} data-original-runner-bridge style={{position:'absolute',inset:0,width:'100%',height:'100%',zIndex:8,pointerEvents:'none'}}/>}

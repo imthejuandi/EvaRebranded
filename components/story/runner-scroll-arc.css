@@ -312,8 +312,20 @@
   top:calc(-100% * 130 / 1080);width:calc(100% * 2016 / 1920);height:calc(100% * 1280 / 1080);
   clip-path:inset(0 calc(100% * 96 / 2016) 0 0);
 }
-.runner-arc[data-original-native-composite="true"][data-arc-beat="approach"] .runner-arc-a-surface{
-  filter:none;
+.runner-arc[data-original-native-composite="true"][data-arc-mode="trigger"] .runner-arc-approach>.runner-arc-a-surface{
+  filter:brightness(var(--runner-support-exposure,1));
+}
+/* B's light direction never selects A's decoder. Keep its compositor owner
+   stable through the question and both directions of the lighting reveal. */
+.runner-arc[data-original-native-composite="true"][data-native-a-direction="forward"] .runner-arc-approach>video:not(.runner-arc-approach-return){visibility:visible}
+.runner-arc[data-original-native-composite="true"][data-native-a-direction="forward"] .runner-arc-approach>video.runner-arc-approach-return{visibility:hidden}
+.runner-arc[data-original-native-composite="true"][data-native-a-direction="reverse"] .runner-arc-approach>video:not(.runner-arc-approach-return){visibility:hidden}
+.runner-arc[data-original-native-composite="true"][data-native-a-direction="reverse"] .runner-arc-approach>video.runner-arc-approach-return{visibility:visible;opacity:1}
+/* The actual captured299 is a safety underlay, never a replacement for the
+   healthy primary video. Hide only A's old entry/focus canvases, not B. */
+.runner-arc[data-original-native-composite="true"][data-native-a-held="true"] .runner-arc-approach>.runner-arc-entry.runner-arc-a-surface:not(.runner-held-approach){visibility:hidden}
+.runner-arc[data-original-native-composite="true"][data-native-a-held="true"][data-held-approach="true"] .runner-arc-approach>.runner-held-approach{
+  visibility:visible;opacity:1;z-index:0;
 }
 .runner-arc[data-runner-source-profile="original-continuity"][data-arc-stat-layout="stack"] .runner-arc-evidence li{
   grid-template-columns:minmax(0,1fr);gap:8px;
