@@ -325,7 +325,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
     const startSignals=(now:number)=>{
       const tracked=stage.querySelector<HTMLElement>('[data-tracked-runner]');
       const start=Math.min(Number(tracked?.dataset.signalReveal)||0,Number(tracked?.dataset.signalEnd)||0);
-      const resuming=prevExit>0 && prevExit<1;
+      const resuming=prevExit>0&&(prevExit<1||originalComposited&&prevExit===1);
       if(!resuming)signalDuration=signalTravelMs(start,signalStart.head/24,HERO_ENTRANCE_RATE);
       triggerAt=now-(resuming?prevExit*signalDuration:0);
       returnStart=0;desired=1;leadReturnStart=0;activeGate=-1;lastNativeSample=-1;
