@@ -109,3 +109,8 @@ The owner rejects the Topaz-to-B02 face/appearance change. Add explicit requirem
 ## 8 December: uniform biomarker widget sizes
 
 The owner reports that the biomarker examples have different desktop sizes and requests a uniform size. Keep the range comparison, Alex result and Trendlines aligned with one common desktop footprint; preserve readable type, values and full explanations. Disclosures and enlarged text must grow naturally. Keep this feature separate from concurrent runner/top-of-page work until both are ready to merge. Final bounded evidence: [widget sizing](biomarker-widget-sizing-20261208.md).
+
+
+## 8 December: widget hierarchy and history discovery
+
+The owner requested removal of duplicate fictional labels inside the glass and Alex’s redundant opener, a thin italic workout aside, stronger emphasis within lighter explanations, and a more apparent Show history action. Keep one external fictional label per widget, actual regular/semibold fonts with a real italic aside, a common question/body hierarchy, cautious inline emphasis, and a manual discoverable history control beside its chart. Preserve all numeric values, 600×576 desktop dimensions and separation from the concurrent top-of-page work. Official Impeccable and three specialist lenses were applied; [current refinement evidence](biomarker-widget-refinement-20261208.md) supersedes the earlier text/hierarchy treatment.

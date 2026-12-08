@@ -20,6 +20,11 @@
 .range-proof :is(a,button,summary),.biomarker-lab :is(a,button,summary),.trend-story :is(a,button,summary){font-family:inherit}
 .range-proof :is(a,button,summary):focus-visible,.biomarker-lab :is(a,button,summary):focus-visible,.trend-story :is(a,button,summary):focus-visible{outline-offset:4px}
 .range-proof ::selection,.biomarker-lab ::selection,.trend-story ::selection{background:#e9a067;color:#0b1010}
+.proof-explanation-title{font-size:var(--proof-body-size);font-weight:600;line-height:var(--proof-body-leading);letter-spacing:normal;margin:0 0 var(--proof-space-tight)}
+.proof-explanation-copy{font-size:var(--proof-body-size);font-weight:400;line-height:var(--proof-body-leading);letter-spacing:normal;margin:0;max-width:68ch}
+.proof-explanation-copy strong{font-weight:600}
+.range-proof-story h2,.guided-feature-heading h2,.trend-story-heading h2{overflow-wrap:anywhere}
+.trend-story .trend-reading-labels{min-height:2.625em}
 .range-proof-axis,.range-proof-reading-label,.trend-axis-labels,.trend-reading-labels,.sample-dashboard .bio-period{font-variant-numeric:tabular-nums}
 /* Keep the glass rim luminous without bleaching the text-bearing interior. */
 .range-proof-instrument.bio-glass,.guided-instrument.bio-glass,.sample-dashboard .bio-main.bio-glass{
@@ -41,7 +46,6 @@
  .opening-example .guided-instrument{display:flex;flex-direction:column}
  .opening-example .guided-evidence-details{margin-top:auto}
  .trend-story .trend-insight{margin-top:auto}
- .trend-story .trend-reading-labels{min-height:2.625em}
 }
 @media(min-width:1051px){
  .range-proof .range-proof-layout,.opening-example .guided-result-story,.trend-story[data-trend-story]{

@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-08",
+  "branch": "fix/uniform-biomarker-widgets-20261208",
+  "previous_ui_commit": "96d238663c1c05e12d26f1f7426fa32c27a32cbb",
+  "candidate_sha256": "9c0b747f569d7ea0d07b76401972ae37e74b741708bc8cac20bd8dfce6e9a37b",
+  "application_file_sha256": {
+    "components/story/EmphasizedText.tsx": "4f005631374bb4b43abab4bd17989d51f95c8e01895e01aa09e9e5a182bc9d9c",
+    "components/story/GuidedResultStory.tsx": "9bfe601db1973c5141e2b7c0e5eb49cd6dcad83bf902659ffdeff8c435bae5d9",
+    "components/story/RangeProofSection.tsx": "897289abef5ec9ee2a673fd2e9b981a0521ffaefda7b5f7293ef8782caf2ea53",
+    "components/story/TrendStorySection.tsx": "c35f07b7282231102398df646b0f7e8067367c581a099de817195307dea6b94b",
+    "components/story/guided-result-story.css": "f19d0e183f02d542252f16f55fae32cba1b6f44ca60058c878589710b389b1a0",
+    "components/story/proof-system.css": "5185ce814904f67be925d9682c63b4c00213c8f5f66350e75771b3dc8d6ca9a3",
+    "components/story/range-proof-section.css": "29ff8bbd8ebc790247cc7d3200aadf11dfaabbcfd774b38df3b0379975880383",
+    "components/story/trend-story-section.css": "c240102bc366b2f61814aec811a28baa2ce0e2cd0311249f7f3f079bec2bd965",
+    "lib/site-content/alex-story-copy.ts": "18d6198c98a30b9054fbcb1021c3ccdf61b219c0bbb9f2ad8f03865f5ebfd9ca",
+    "lib/site-content/trend-story-copy.ts": "fdc3d6bf932e0c1e2f4b8268f7a7b32329a92ea1e75574a6346ac88506026b63"
+  },
+  "desktop_footprint": {
+    "width": 600,
+    "minimum_height": 576,
+    "all_14_desktop_profiles_match": true
+  },
+  "checks": {
+    "typescript": "PASS",
+    "production_build": "PASS",
+    "rendered_profiles": 18,
+    "locales": [
+      "en",
+      "es"
+    ],
+    "viewport_widths": [
+      1920,
+      1440,
+      1280,
+      1051,
+      1050,
+      1024,
+      701,
+      393,
+      320
+    ],
+    "browser_errors": [],
+    "browser_failures": [],
+    "external_disclosures": "PASS: one per example outside glass, associated using aria-describedby",
+    "hierarchy": "PASS: actual Hanken400 body,600 titles/inline emphasis;16px/24px reading text",
+    "workout_aside": "PASS: regular400 real serif italic, original self-report text",
+    "manual_history": "PASS: discoverable control beside chart; keyboard, focus, current-state checkmark, all four readings, reversible selection",
+    "text_200_percent": "Independent PASS in EN/ES at320/393 plus desktop; scalable label row, stacked narrow controls, heading reflow",
+    "normal_motion_and_preview_routes": [
+      {
+        "locale": "en",
+        "http": 200,
+        "normalMotionAnchorVisible": true,
+        "url": "http://127.0.0.1:3000/en?widgets=2#otra-lectura"
+      },
+      {
+        "locale": "es",
+        "http": 200,
+        "normalMotionAnchorVisible": true,
+        "url": "http://127.0.0.1:3000/es?widgets=2#otra-lectura"
+      },
+      {
+        "javascriptDisabledHistory": "PASS"
+      }
+    ],
+    "physical_device_performance": "NOT TESTED"
+  },
+  "impeccable": {
+    "version": "4.13.1",
+    "source_repository": "https://github.com/pbakaus/impeccable",
+    "source_commit": "4b8d0eeb48d294ed5b387942cf492bc055db1e40",
+    "skill": "plugin/skills/impeccable/SKILL.md",
+    "playbooks": [
+      "typeset",
+      "polish",
+      "clarify",
+      "craft-floor"
+    ],
+    "context": "SCOPED_EXISTING_ALLOWED; incumbent EVA implementation and .impeccable.md preserved",
+    "mechanical_scan": [
+      {
+        "antipattern": "codex-grid-background",
+        "name": "Decorative grid-line background",
+        "description": "A decorative grid or line-field background drawn with hairline linear-gradient layers tiled by a fixed pixel cell is a recurring generated-UI signature. Reserve grid overlays for actual canvas, map, blueprint, or measurement surfaces; elsewhere use product structure or a plain surface.",
+        "severity": "advisory",
+        "category": "slop",
+        "file": "/workspace/eva-biomarker-widgets/components/story/range-proof-section.css",
+        "line": 94,
+        "snippet": "two-axis grid-line gradient background",
+        "advisory": true
+      }
+    ],
+    "scan_resolution": "The sole advisory is the unchanged measurement grid behind the quantitative range plot; intentional measurement UI, no unexplained type finding.",
+    "screenshots": "Official shot command executed; it captured the opening on this app. Target widget verification uses explicit Playwright section captures and independent rendered checks."
+  },
+  "review": {
+    "bilingual_copy_explanation": "PASS: original Alex/history paragraphs unchanged, selective emphasis retains uncertainty, default history instruction approved in both locales",
+    "design": "PASS: visible history action and consistent question/body hierarchy; keep576px to fit Trend",
+    "independent_impeccable": "PASS after narrow/enlarged text corrections; no unresolved finding"
+  },
+  "isolation": "Hero, runner, main and public review Site unchanged; same isolated feature branch and private Cloud preview."
+}

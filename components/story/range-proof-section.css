@@ -79,8 +79,7 @@
 .range-proof-plot{margin:0;position:relative;z-index:1}
 .range-proof-readout{display:flex;justify-content:space-between;align-items:flex-start;gap:14px}
 .range-proof-readout h3{margin:0 0 4px;font-size:16px;line-height:1.15;font-weight:600;letter-spacing:-.02em}
-.range-proof-readout span,.range-proof-example{color:#d8e6ee;font-size:13px;line-height:1.3}
-.range-proof-example{margin:1px 0 0;text-align:right}
+.range-proof-readout span{color:#d8e6ee;font-size:13px;line-height:1.3}
 .range-proof-value{display:flex;align-items:baseline;gap:7px;margin:17px 0 6px;font-variant-numeric:tabular-nums;text-shadow:0 0 18px #c7f7ff53}
 .range-proof-value>span{font-size:clamp(42px,4.5vw,56px);line-height:.96;letter-spacing:-.055em;font-weight:400}
 .range-proof-value small{font-size:14px;line-height:1;color:#e0eaf0}
@@ -142,7 +141,7 @@
 }
 @media(max-width:360px){
  .range-proof-instrument{padding-inline:19px}
- .range-proof-readout span,.range-proof-example{font-size:12px}
+ .range-proof-readout span{font-size:12px}
  .range-proof-level-label h4{font-size:13px}
 }
 @media(forced-colors:active){
