@@ -345,3 +345,10 @@
 .runner-arc[data-runner-source-profile="original-continuity"][data-arc-stat-layout="stack"] .runner-arc-evidence li{
   grid-template-columns:minmax(0,1fr);
 }
+
+/* One viewport photograph guards source/copy reset and compositor admission.
+   It is a sibling of the camera: old Q transforms, text and shade cannot leak. */
+.runner-native-return-cover{
+  position:absolute;inset:0;width:100%;height:100%;z-index:10;pointer-events:none;
+  opacity:0;will-change:opacity;
+}

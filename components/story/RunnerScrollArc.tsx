@@ -71,6 +71,8 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
   const finalPlate = useRef<HTMLImageElement>(null);
   const approachHold=useRef<HTMLCanvasElement>(null);
   const entryPlate = useRef<HTMLCanvasElement>(null);
+  const heroReturnViewport=useRef<HTMLCanvasElement>(null);
+  const cancelHeroReturn=useRef<()=>void>(()=>{});
   const focusFrames = useRef<HTMLCanvasElement>(null);
   const stalledCover = useRef<HTMLDivElement>(null);
   const canvas = useRef<HTMLCanvasElement>(null);
@@ -156,6 +158,9 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
     let returningToRun=false, rearmAfter=0, signalReturnAt=0;
     let heroReturnCover=false,heroReturnAt=0,heroReturnCallback=0,heroReturnEpoch=0,heroReturnSeekAt=-Infinity;
     let heroReturnVideo:HTMLVideoElement|null=null;
+    let heroReturnStage:'idle'|'cover-paint'|'native'|'settling'|'fading'='idle',heroReturnCacheKey='';
+    let heroReturnFadeTimer:ReturnType<typeof setTimeout>|undefined,heroReturnFadeAt=0;
+    const heroReturnPaints=new Set<number>();
     let internalTopScroll = false;
     let lastDocumentY = scrollY, lastVerticalInput = 0, systemTopHold = false, systemTopTimer = 0;
     const clearSystemTopHold = () => {systemTopHold=false;clearTimeout(systemTopTimer);};
@@ -372,7 +377,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
           topazRenderer?.field(field);
         }
       }catch{/* The authored ink also works when readback is restricted. */}
-      entryPresented=true;
+      entryPresented=true;prepareHeroReturnCover();
       schedule();
     };
     const wakeEntryDecoder=()=>{
@@ -428,25 +433,85 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
       prevExit=amount;
     };
     const signal = (p:number) => signalAt(p < .015 ? -1 : step(p, .025, .24));
+    function prepareHeroReturnCover(){
+      const cover=heroReturnViewport.current,plate=entryPlate.current;
+      if(!originalComposited||!cover||!plate||!entryPresented||!plate.width||!plate.height)return false;
+      const pose=runnerOriginalCameraPose(0,cameraLayout());
+      const ratio=Math.max(1,Math.min(devicePixelRatio||1,2,2160/layout.w,3840/layout.h));
+      const key=[layout.w,layout.h,pose.x,pose.y,pose.rawScale,ratio,plate.width,plate.height].join('|');
+      if(key===heroReturnCacheKey)return true;
+      const ctx=cover.getContext('2d',{alpha:false});if(!ctx)return false;
+      cover.width=Math.round(layout.w*ratio);cover.height=Math.round(layout.h*ratio);
+      ctx.setTransform(ratio,0,0,ratio,0,0);ctx.fillStyle='rgb('+originalSource.field.join(' ')+')';ctx.fillRect(0,0,layout.w,layout.h);
+      ctx.setTransform(ratio*pose.rawScale,0,0,ratio*pose.rawScale,ratio*pose.x,ratio*pose.y);
+      ctx.drawImage(plate,0,0);ctx.setTransform(1,0,0,1,0,0);
+      heroReturnCacheKey=key;
+      cover.dataset.source='entry-a0-gate-16';cover.dataset.projection=[pose.x,pose.y,pose.rawScale].join(',');
+      cover.dataset.backingBytes=String(cover.width*cover.height*4);cover.dataset.prepared='true';
+      return true;
+    }
     function cancelHeroReturnCover(){
-      const covered=heroReturnCover;
       ++heroReturnEpoch;
       if(heroReturnCallback)heroReturnVideo?.cancelVideoFrameCallback?.(heroReturnCallback);
-      heroReturnCallback=0;heroReturnVideo=null;heroReturnCover=false;heroReturnAt=0;heroReturnSeekAt=-Infinity;
+      heroReturnCallback=0;heroReturnVideo=null;heroReturnCover=false;heroReturnAt=0;heroReturnSeekAt=-Infinity;heroReturnStage='idle';
+      for(const id of heroReturnPaints)cancelAnimationFrame(id);heroReturnPaints.clear();
+      clearTimeout(heroReturnFadeTimer);heroReturnFadeTimer=undefined;heroReturnFadeAt=0;
+      const cover=heroReturnViewport.current;if(cover){cover.style.transition='none';cover.style.opacity='0';}
       el.dataset.nativeHeroReturnCover='false';
-      if(covered&&!cut){el.style.setProperty('--arc-show','0');el.dataset.paintedCut='false';}
     }
+    cancelHeroReturn.current=cancelHeroReturnCover;
+    const afterHeroReturnPaints=(committed:number,done:()=>void)=>{
+      const epoch=heroReturnEpoch;
+      const next=(remaining:number)=>{
+        const id=requestAnimationFrame(()=>{
+          heroReturnPaints.delete(id);if(epoch!==heroReturnEpoch||!heroReturnCover)return;
+          if(remaining>0)next(remaining-1);else done();
+        });heroReturnPaints.add(id);
+      };
+      // The first callback precedes a paint. One additional callback proves
+      // that a whole rendered frame has elapsed before any source mutation.
+      next(committed);
+    };
     const finishHeroReturnCover=()=>{
       cancelHeroReturnCover();
-      el.style.setProperty('--arc-show','0');el.dataset.paintedCut='false';
       rearmAfter=performance.now();signalReturnAt=rearmAfter;
       el.dataset.nativeHeroReturnStatus='presented';last=-1;schedule();
+    };
+    const settleHeroReturnCover=()=>{
+      const cover=heroReturnViewport.current;if(!cover||heroReturnStage!=='native')return;
+      heroReturnStage='settling';el.dataset.nativeHeroReturnStatus='settling';
+      cover.style.transition='none';cover.style.opacity='.999';
+      afterHeroReturnPaints(2,()=>{
+        heroReturnStage='fading';el.dataset.nativeHeroReturnStatus='fading';
+        heroReturnFadeAt=performance.now();
+        cover.style.transition='opacity 80ms linear';cover.style.opacity='0';
+        heroReturnFadeTimer=setTimeout(()=>afterHeroReturnPaints(1,finishHeroReturnCover),120);
+      });
+    };
+    const fadeCommitted=(event:TransitionEvent)=>{
+      if(event.target!==heroReturnViewport.current||event.propertyName!=='opacity'||heroReturnStage!=='fading'
+        ||performance.now()-heroReturnFadeAt<80)return;
+      clearTimeout(heroReturnFadeTimer);heroReturnFadeTimer=undefined;
+      afterHeroReturnPaints(1,finishHeroReturnCover);
+    };
+    heroReturnViewport.current?.addEventListener('transitionend',fadeCommitted);
+    const beginHeroReturnTransaction=(kind:'top'|'reverse',commit:()=>void)=>{
+      cancelHeroReturnCover();
+      if(!prepareHeroReturnCover()){bypassUnreadyEntry('native-hero-return-cover-unavailable');return;}
+      heroReturnCover=true;heroReturnAt=performance.now();heroReturnStage='cover-paint';
+      const cover=heroReturnViewport.current!;cover.style.transition='none';cover.style.opacity='1';
+      el.dataset.nativeHeroReturnCover='true';el.dataset.nativeHeroReturnStatus='cover-paint';
+      el.dataset.nativeHeroReturnKind=kind;el.dataset.nativeHeroReturnPresentedFrame='';
+      el.dataset.nativeHeroReturnNativeReady='false';el.dataset.nativeHeroReturnCoverCommitted='false';
+      afterHeroReturnPaints(1,()=>{
+        heroReturnStage='native';el.dataset.nativeHeroReturnStatus='waiting-native';
+        el.dataset.nativeHeroReturnCoverCommitted='true';commit();schedule();
+      });schedule();
     };
     const pollHeroReturn=(now:number)=>{
       if(!heroReturnCover)return;
       if(now-heroReturnAt>1600){bypassUnreadyEntry('native-hero-return-timeout');return;}
-      // React may replace the hero video while enabling its ambient playback.
-      // Inspect the current node, rather than keeping a detached decoder.
+      if(heroReturnStage!=='native')return;
       const video=stage.querySelector<HTMLVideoElement>('[data-tracked-runner] video');
       if(video!==heroReturnVideo){
         ++heroReturnEpoch;
@@ -472,7 +537,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
         const remainsOwnerPaused=Boolean(stage.querySelector('.runner-pause[aria-pressed="true"]'));
         if(latest===video&&!video.seeking&&(!video.paused||remainsOwnerPaused)&&Number(getComputedStyle(video).opacity)===1
           &&(actual===gate||actual===gate+1)){
-          el.dataset.nativeHeroReturnPresentedFrame=String(actual);finishHeroReturnCover();
+          el.dataset.nativeHeroReturnPresentedFrame=String(actual);el.dataset.nativeHeroReturnNativeReady='true';settleHeroReturnCover();
         }else schedule();
       });
     };
@@ -480,7 +545,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
       if (cut===on) return;
       if(on&&heroReturnCover)cancelHeroReturnCover();
       cut=on;
-      if(mode==='trigger'&&!on&&!heroReturnCover){
+      if(mode==='trigger'&&!on){
         // The return lead can leave update() before its normal paint. Release
         // this opaque surface with the cut so it cannot hide the running hero.
         el.style.setProperty('--arc-show','0');
@@ -507,8 +572,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
       internalTopScroll = Math.abs(scrollY - layout.top) > 1;
       window.scrollTo({top:layout.top,behavior:'instant'});
     };
-    const resetAtTop = () => {
-      cancelHeroReturnCover();
+    const resetAtTopNow = () => {
       restoreOpeningRunway();
       const native=stage.querySelector<HTMLVideoElement>('[data-tracked-runner] video');
       if (nativeCb) native?.cancelVideoFrameCallback?.(nativeCb);
@@ -542,7 +606,13 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
       el.dataset.arcBeat='hero';
       el.dataset.arcProgress='0';
       last=lastReading=-1;
-      if (native?.paused) void native.play().catch(()=>{});
+      if (!originalComposited&&native?.paused) void native.play().catch(()=>{});
+    };
+    const resetAtTop=()=>{
+      if(heroReturnCover&&el.dataset.nativeHeroReturnKind==='top'&&heroReturnStage==='cover-paint')return;
+      if(originalComposited&&(cut||heroReturnCover||nativeState.phase!=='hero')){
+        beginHeroReturnTransaction('top',resetAtTopNow);
+      }else resetAtTopNow();
     };
     const onScroll = () => {
       const currentY=scrollY;
@@ -727,6 +797,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
     }
     const cameraLayout=()=>({width:layout.w,height:layout.h,mobile:format==='mobile',nativeScale:layout.nativeScale,nativeLeft:layout.nativeLeft,nativeTop:layout.nativeTop,artTop:format==='mobile'&&layout.h<=660?52:64,artBottom:format==='mobile'?Math.min(layout.questionTop,layout.evidenceTop)-(layout.h<=660?40:52):layout.h-32,copyLeft:layout.w*.517,scenePosition});
     const paintCameraAt=(progress:number,allowReading=true)=>{
+      if(heroReturnCover&&heroReturnStage==='cover-paint')return;
       const previousProgress=cameraPresentedProgress;
       cameraPresentedProgress=Math.max(0,Math.min(1,progress));
       if(originalPacked&&nativeState.phase==='approach'&&!nativeState.sampled){
@@ -835,6 +906,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
         rx:runner ? runner.left+runner.width/2-box.left : box.width/2,
         ry:runner?runner.top+runner.height/2-box.top:box.height/2,
         rh:runner ? nativeHeight*nativeScale : box.height*.82};
+      prepareHeroReturnCover();
       if(mode==='trigger'&&runner){
         const pose=(originalActive?runnerOriginalCameraPose:runnerCameraPose)(0,cameraLayout());
         const w=640,h=360;
@@ -885,6 +957,9 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
       raf = 0;
       if (document.hidden) return;
       if(entryBypassed)return;
+      if(heroReturnCover&&heroReturnStage==='cover-paint'){
+        pollHeroReturn(performance.now());if(!entryBypassed)schedule();return;
+      }
       // A paused source clock must not suspend its own recovery watchdog.
       // Repaint/reevaluate independently of the unchanged A0 geometry key.
       if(originalBridgeBlocked){
@@ -1004,7 +1079,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
           p=visualScroll;
         }
       }
-      const showCut=(cut||heroReturnCover)&&(mode!=='scroll'||el.dataset.arcFrameReady==='true'||p>=.80);
+      const showCut=cut&&(mode!=='scroll'||el.dataset.arcFrameReady==='true'||p>=.80);
       const arc=mode==='scroll'&&cut?scrollArcSample(p,cutAt):null;
       if(arc)p=arc.visual;
       const first = arc?.approach??clamp((p - cutAt) / Math.max(.2,.89 - cutAt));
@@ -1139,7 +1214,11 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
     }
 
     if(mode==='trigger') {
-      trigger=createRunnerTriggerPlayer(approach,state=>{
+      const applyTriggerState=(state:RunnerTriggerState)=>{
+        if(heroReturnCover&&heroReturnStage==='cover-paint')return;
+        if(originalComposited&&returningToRun&&state.phase==='hero'&&heroReturnStage==='idle'){
+          beginHeroReturnTransaction('reverse',()=>applyTriggerState(state));return;
+        }
         if(originalComposited){
           if(state.phase==='approach')el.dataset.nativeADirection=state.direction==='reverse'?'reverse':'forward';
           el.dataset.nativeAHeld=String(state.phase==='question'||state.phase==='backlight'||state.phase==='evidence'
@@ -1176,11 +1255,6 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
           if(originalBridge)originalBridge.prepare(gateFrames[Math.max(0,activeGate)]);
           returningToRun=false;rearmAfter=originalComposited?0:performance.now();triggerAt=0;questionAt=0;desired=0;
           el.dataset.arcReturned='true';
-          if(originalComposited){
-            cancelHeroReturnCover();heroReturnCover=true;heroReturnAt=performance.now();
-            el.dataset.nativeHeroReturnCover='true';el.dataset.nativeHeroReturnStatus='waiting';
-            el.dataset.nativeHeroReturnPresentedFrame='';
-          }
           setCut(false);
           signalReturnAt=originalComposited?0:performance.now();
           waitingSince=0;
@@ -1221,7 +1295,8 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
         }
         // The native player's clock also times the typography.
         schedule();
-      }, {
+      };
+      trigger=createRunnerTriggerPlayer(approach,applyTriggerState,{
         reverseApproach:reverseA.current??undefined,
         backlight,
         nativeStallGraceMs:topazActive||originalActive?400:undefined,
@@ -1461,7 +1536,9 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
     document.addEventListener('visibilitychange', schedule);
     schedule();
     return () => {
-      cancelHeroReturnCover();
+      cancelHeroReturnCover();cancelHeroReturn.current=()=>{};
+      heroReturnViewport.current?.removeEventListener('transitionend',fadeCommitted);
+      if(heroReturnViewport.current)heroReturnViewport.current.width=heroReturnViewport.current.height=1;
       clearSystemTopHold();
       restoreOpeningRunway();
       stopPrimingDecode();
@@ -1574,12 +1651,13 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
       </div>
     </div>
   </div>
+  {originalComposited&&<canvas ref={heroReturnViewport} className="runner-native-return-cover" aria-hidden="true"/>}
   {mobileTrigger && <>
     <div ref={stalledCover} aria-hidden="true" style={{position:'absolute',inset:0,zIndex:10,pointerEvents:'none',opacity:0,background:'var(--runner-field,#0b1010)'}}/>
   </>}
   {mode==='trigger'&&<div className="runner-arc-controls" ref={controls} data-active="false" data-original-runner-review={originalActive||undefined} aria-label={locale==='es'?'Controles de la animación':'Animation controls'}>
     <button type="button" data-motion-step data-ready="false" aria-disabled="true">{locale==='es'?'Ver datos':'See the data'}</button>
-    <a href="#runner-motion-static" onClick={event=>{event.preventDefault();onBypass?.(true);}}>
+    <a href="#runner-motion-static" onClick={event=>{event.preventDefault();cancelHeroReturn.current();onBypass?.(true);}}>
       {locale==='es'?'Saltar animación':'Skip animation'}
     </a>
   </div>}
