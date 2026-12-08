@@ -1,26 +1,28 @@
 {
   "current_original_runner_continuity": {
-    "status": "published_separate_review",
-    "ui_commit": "69a2e366d3fdcc294303757092f2e807c7be2688",
-    "runtime_fingerprint": "8cefe1c0bed5c678dc96828186f1a10142377c7c1f310b8074ae841f9e517f20",
+    "status": "published_separate_review_focus_corrected_with_timing_limits",
+    "ui_commit": "cfe0a4f99ceeae27e0a473ba7612cd0b9114aecf",
     "site_project_id": "appgprj_6ae2409926cc819180f1453af398551d",
-    "site_version_id": "appgprj_6ae2409926cc819180f1453af398551d~appgver_ce0b70ce95a081919adc6ab4dc93b699",
-    "site_version_number": 113,
-    "deployment_id": "appgdep_6b17d1ba11d88191891f6dfc873f23c3",
+    "site_version_id": "appgprj_6ae2409926cc819180f1453af398551d~appgver_cac99bb891908191b6d7749cf994147a",
+    "site_version_number": 117,
+    "deployment_id": "appgdep_6b1815dcdbd08191944326352a8a1c81",
     "urls": {
-      "en": "https://eva-content-review.jdlagop.chatgpt.site/en/review/runner-original-continuity",
-      "es": "https://eva-content-review.jdlagop.chatgpt.site/es/review/runner-original-continuity"
+      "en": "https://eva-content-review.jdlagop.chatgpt.site/en/review/runner-original-continuity?v=117",
+      "es": "https://eva-content-review.jdlagop.chatgpt.site/es/review/runner-original-continuity?v=117"
     },
-    "checklist": "docs/runner-original-continuity-20261208.md",
-    "accepted_requirements": 27,
-    "evidence": "docs/runner-completion-20261208/acceptance-27.json",
+    "checklist": "docs/runner-clear-before-zoom-20261208.md",
+    "evidence": "docs/runner-clear-before-zoom-20261208/FINAL-ACCEPTANCE.json",
+    "focus_order_checks_passed": 30,
+    "functional_checks_passed": 63,
+    "live_browser_checks_passed": 12,
+    "strict_zero_drop_all_profiles_passed": false,
+    "physical_safari_verified": false,
     "main_promoted": false,
     "paid_generation_credits": 0,
-    "authorization": "Routine agreed review work remains authorised; runtime/native policy still applies. No new paid media or main/customer cutover.",
     "github_repository": "imthejuandi/EvaRebranded",
     "github_branch": "review/original-runner-continuity-20261207",
-    "preserved_github_main": "fd177e2261e3d745dfee2adeca5693de2373c2a8",
-    "browser_timing_limit": "Strict pre-reset E2E window unexercised in two attempts; five actual return-input cases and seven deterministic source tests accepted as bounded functional evidence. No6/6 or universal timing claim."
+    "authorization": "Routine existing review work/publication remains authorised; no main/customer-domain/new paid media promotion. Runtime policy applies.",
+    "next": "Owner phone/Mac review of Site117; preserve sharpH focus15+clear6, sharp main-body fits97/195,4-frame live overlap, original B02, one native1x clock, exact reverse proof and all lower content. Three rounds used; timing/source-texture limits disclosed."
   },
   "current_owner_topaz_runner": {
     "status": "PUBLISHED_AND_LIVE_VERIFIED_BOTH_HOSTS",
@@ -1188,5 +1190,28 @@
     "deploymentId": "appgdep_6b18083194448191b501b5c6f6a49341",
     "reviewURL": "https://eva-content-review.jdlagop.chatgpt.site/en/review/runner-original-continuity?v=116",
     "liveHTMLCheck": "PASS_BOTH_ROUTES_AND_COMPILED_REFERENCES"
+  },
+  "historical_original_runner_113": {
+    "status": "published_separate_review",
+    "ui_commit": "69a2e366d3fdcc294303757092f2e807c7be2688",
+    "runtime_fingerprint": "8cefe1c0bed5c678dc96828186f1a10142377c7c1f310b8074ae841f9e517f20",
+    "site_project_id": "appgprj_6ae2409926cc819180f1453af398551d",
+    "site_version_id": "appgprj_6ae2409926cc819180f1453af398551d~appgver_ce0b70ce95a081919adc6ab4dc93b699",
+    "site_version_number": 113,
+    "deployment_id": "appgdep_6b17d1ba11d88191891f6dfc873f23c3",
+    "urls": {
+      "en": "https://eva-content-review.jdlagop.chatgpt.site/en/review/runner-original-continuity",
+      "es": "https://eva-content-review.jdlagop.chatgpt.site/es/review/runner-original-continuity"
+    },
+    "checklist": "docs/runner-original-continuity-20261208.md",
+    "accepted_requirements": 27,
+    "evidence": "docs/runner-completion-20261208/acceptance-27.json",
+    "main_promoted": false,
+    "paid_generation_credits": 0,
+    "authorization": "Routine agreed review work remains authorised; runtime/native policy still applies. No new paid media or main/customer cutover.",
+    "github_repository": "imthejuandi/EvaRebranded",
+    "github_branch": "review/original-runner-continuity-20261207",
+    "preserved_github_main": "fd177e2261e3d745dfee2adeca5693de2373c2a8",
+    "browser_timing_limit": "Strict pre-reset E2E window unexercised in two attempts; five actual return-input cases and seven deterministic source tests accepted as bounded functional evidence. No6/6 or universal timing claim."
   }
 }

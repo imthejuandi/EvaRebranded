@@ -1,4 +1,6 @@
-# Current runner: clear before zoom — final C3 candidate
+# Published runner: clear before zoom — Site117
+
+UI `cfe0a4f99ceeae27e0a473ba7612cd0b9114aecf` is published to the existing public review Site117; both live review routes/compiled references, the new sharp media hash and12 live browser checks pass. Later documentation-only commits are separate. Read `docs/runner-clear-before-zoom-release-20261208.json`.
 
 Latest owner direction supersedes zooming while blurred: keep the same full-body H video running at its original scale/position through15focus frames and6clear frames; start the zoom only afterward. Read `docs/runner-clear-before-zoom-20261208.md` and its30-requirement ledger. Final C3 has30/30 focus-order checks and63/63 interaction checks (36flow,15early overlap reverse,12focus reverse); two source/build-bound visual reviews accept the scoped correction. Use sharp main-body fits97/195 and4-frame live overlap; preserve all original masters, exact5approvedB02, original1×cadence, endpoint299, smaller mobile portrait, independent text/shade, exact paused reverse fingerprints and accepted lower content. Strict zero-drop timing does not pass every Cloud software profile; brief source texture/trail differences remain. Three focused rounds are used. No100% or physicalSafari claim, no credits or main/Vercel/customer-domain promotion. Existing review publication remains authorised; successful native release identity is recorded separately.
 

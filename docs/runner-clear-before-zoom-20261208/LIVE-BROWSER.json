@@ -1,0 +1,6224 @@
+{
+  "scope": "Actualpublishedbrowser",
+  "physicalSafari": false,
+  "rows": [
+    {
+      "cfg": {
+        "w": 393,
+        "h": 844,
+        "l": "en"
+      },
+      "baseline": false,
+      "live": true,
+      "errors": [],
+      "checks": [
+        {
+          "name": "Actual video reaches299 without fallback",
+          "pass": true,
+          "data": {
+            "arcBeat": "question",
+            "arcMode": "trigger",
+            "runnerScene": "centered",
+            "runnerSourceProfile": "original-continuity",
+            "originalRunnerPacked": "true",
+            "originalNativeComposite": "true",
+            "nativeADirection": "forward",
+            "runnerRefinement": "review-b02",
+            "arcLightStillReady": "false",
+            "arcApproachReady": "true",
+            "arcLightReady": "false",
+            "arcCut": "live",
+            "arcStatLayout": "columns",
+            "ownerHeroFocusSourcePixels": "0.000000",
+            "ownerHeroFocusPhase": "growing",
+            "ownerHeroFocusComplete": "true",
+            "ownerHeroFocusCompletions": "1",
+            "nativeAHeld": "true",
+            "cameraFrame": "299",
+            "cameraTravel": "1.000000",
+            "originalSourceBottom": "857.90000",
+            "originalSourceLeft": "-176.10000",
+            "arcDirection": "forward",
+            "returnFromPortrait": "false",
+            "paintedCut": "true",
+            "arcLightHold": "false",
+            "arcProgress": "0.910",
+            "arcInput": "0.014",
+            "arcMediaPosition": "5.00/0.00",
+            "ownerPrimaryEntryPixelReady": "true",
+            "ownerHeroProjection": "{\"scale\":0.7264565490741811,\"left\":-121.88307719877122,\"top\":109.67938002101515}",
+            "ownerHeroPrelude": "grown",
+            "ownerHeroPreludeMix": "1.000000",
+            "ownerHeroPreludeGate": "97",
+            "ownerPreludeLogVelocity": "0.360323",
+            "ownerPreludeSeconds": "0.9667",
+            "ownerHeroCaptureState": "{\"width\":864,\"height\":1080,\"ready\":4,\"seeking\":false,\"paused\":false,\"time\":1.6048}",
+            "ownerHeroRasterReads": "1",
+            "ownerHeroRasterCapturedFrame": "97",
+            "ownerHeroRasterHintFrame": "97",
+            "ownerHeroRasterVerifiedFrame": "",
+            "ownerHeroRasterSubjectPixels": "1234",
+            "ownerHeroCaptureFrame": "97",
+            "ownerHeroCaptureProof": "actual-native-video-raster",
+            "ownerHeroCaptureFailure": "",
+            "ownerHeroCaptureWaiting": "false",
+            "ownerLiveHandoff": "false",
+            "arcHandoff": "1.617",
+            "arcIntent": "1",
+            "ownerLivePresentedMedia": "1.716667",
+            "ownerLiveElapsed": "0.100000",
+            "approachSource": "video",
+            "originalBridgeClockBlocked": "false",
+            "heldApproach": "true",
+            "arcPixelVerifiedEndpoint": "forward:299",
+            "endpointSurface": "video"
+          }
+        },
+        {
+          "name": "Lower source edge outside viewport",
+          "pass": true,
+          "data": "857.90000"
+        },
+        {
+          "name": "Same Q/E camera",
+          "pass": true,
+          "data": {
+            "Q": "matrix(0.882938, 0, 0, 0.882938, -176.1, 112.7)",
+            "E": "matrix(0.882938, 0, 0, 0.882938, -176.1, 112.7)"
+          }
+        },
+        {
+          "name": "EXACT approved B02 endpoint configured",
+          "pass": true
+        },
+        {
+          "name": "Native1x playback",
+          "pass": true
+        },
+        {
+          "name": "No reading shade before words",
+          "pass": true,
+          "data": [
+            {
+              "media": 0.5,
+              "opacity": 0
+            },
+            {
+              "media": 1,
+              "opacity": 0
+            },
+            {
+              "media": 1.5,
+              "opacity": 0
+            },
+            {
+              "media": 2,
+              "opacity": 0
+            },
+            {
+              "media": 3,
+              "opacity": 0
+            },
+            {
+              "media": 3.5,
+              "opacity": 0
+            },
+            {
+              "media": 4,
+              "opacity": 0
+            },
+            {
+              "media": 4.5,
+              "opacity": 0
+            }
+          ]
+        },
+        {
+          "name": "No sustained compositor stalls",
+          "pass": true,
+          "data": {
+            "over100MS": [],
+            "presentations": 281
+          }
+        },
+        {
+          "name": "Reverse returns moving hero",
+          "pass": true,
+          "data": {
+            "time": 3.3854,
+            "paused": false,
+            "rate": 1,
+            "signal": "3.383"
+          }
+        },
+        {
+          "name": "Replay reaches endpoint",
+          "pass": true
+        },
+        {
+          "name": "Scroll continues into next chapter",
+          "pass": true,
+          "data": {
+            "y": 902,
+            "openingBottom": -46
+          }
+        },
+        {
+          "name": "System top restores hero",
+          "pass": true
+        },
+        {
+          "name": "Skip keeps exact approved B02 portrait",
+          "pass": true,
+          "data": {
+            "source": "/art/runner-scroll/review-b02/hold-native.png",
+            "y": 3065,
+            "cut": "live"
+          }
+        }
+      ],
+      "stages": [
+        {
+          "stage": "Q",
+          "t": 13803.899999976158,
+          "ts": 1796740618552.2998,
+          "url": "https://eva-content-review.jdlagop.chatgpt.site/en/review/runner-original-continuity",
+          "y": 12,
+          "phase": "question",
+          "arc": {
+            "arcBeat": "question",
+            "arcMode": "trigger",
+            "runnerScene": "centered",
+            "runnerSourceProfile": "original-continuity",
+            "originalRunnerPacked": "true",
+            "originalNativeComposite": "true",
+            "nativeADirection": "forward",
+            "runnerRefinement": "review-b02",
+            "arcLightStillReady": "false",
+            "arcApproachReady": "true",
+            "arcLightReady": "false",
+            "arcCut": "live",
+            "arcStatLayout": "columns",
+            "ownerHeroFocusSourcePixels": "0.000000",
+            "ownerHeroFocusPhase": "growing",
+            "ownerHeroFocusComplete": "true",
+            "ownerHeroFocusCompletions": "1",
+            "nativeAHeld": "true",
+            "cameraFrame": "299",
+            "cameraTravel": "1.000000",
+            "originalSourceBottom": "857.90000",
+            "originalSourceLeft": "-176.10000",
+            "arcDirection": "forward",
+            "returnFromPortrait": "false",
+            "paintedCut": "true",
+            "arcLightHold": "false",
+            "arcProgress": "0.910",
+            "arcInput": "0.014",
+            "arcMediaPosition": "5.00/0.00",
+            "ownerPrimaryEntryPixelReady": "true",
+            "ownerHeroProjection": "{\"scale\":0.7264565490741811,\"left\":-121.88307719877122,\"top\":109.67938002101515}",
+            "ownerHeroPrelude": "grown",
+            "ownerHeroPreludeMix": "1.000000",
+            "ownerHeroPreludeGate": "97",
+            "ownerPreludeLogVelocity": "0.360323",
+            "ownerPreludeSeconds": "0.9667",
+            "ownerHeroCaptureState": "{\"width\":864,\"height\":1080,\"ready\":4,\"seeking\":false,\"paused\":false,\"time\":1.6048}",
+            "ownerHeroRasterReads": "1",
+            "ownerHeroRasterCapturedFrame": "97",
+            "ownerHeroRasterHintFrame": "97",
+            "ownerHeroRasterVerifiedFrame": "",
+            "ownerHeroRasterSubjectPixels": "1234",
+            "ownerHeroCaptureFrame": "97",
+            "ownerHeroCaptureProof": "actual-native-video-raster",
+            "ownerHeroCaptureFailure": "",
+            "ownerHeroCaptureWaiting": "false",
+            "ownerLiveHandoff": "false",
+            "arcHandoff": "1.617",
+            "arcIntent": "1",
+            "ownerLivePresentedMedia": "1.716667",
+            "ownerLiveElapsed": "0.100000",
+            "approachSource": "video",
+            "originalBridgeClockBlocked": "false",
+            "heldApproach": "true",
+            "arcPixelVerifiedEndpoint": "forward:299",
+            "endpointSurface": "video"
+          },
+          "camera": "matrix(0.882938, 0, 0, 0.882938, -176.1, 112.7)",
+          "cameraMatrix": {
+            "a": 0.882938,
+            "b": 0,
+            "c": 0,
+            "d": 0.882938,
+            "e": -176.1,
+            "f": 112.7
+          },
+          "cameraScale": 0.882938,
+          "filterBlurCSS": 0,
+          "filterBlurViewport": 0,
+          "ink": 1,
+          "inkBackground": "linear-gradient(rgba(0, 0, 0, 0) 632.58px, rgb(12, 16, 17) 679px)",
+          "questionLines": [
+            {
+              "text": "What does “healthy”",
+              "opacity": 1,
+              "rect": {
+                "x": 23.578125,
+                "y": 689.09375,
+                "w": 345.84375,
+                "h": 87.75,
+                "right": 369.421875,
+                "bottom": 776.84375
+              }
+            },
+            {
+              "text": "really mean?",
+              "opacity": 0.5949,
+              "rect": {
+                "x": 23.578125,
+                "y": 778.8692626953125,
+                "w": 345.84375,
+                "h": 53.15625,
+                "right": 369.421875,
+                "bottom": 832.0255126953125
+              }
+            }
+          ],
+          "evidenceOpacity": 0,
+          "qRect": {
+            "x": 23.578125,
+            "y": 689.09375,
+            "w": 345.84375,
+            "h": 140.90625,
+            "right": 369.421875,
+            "bottom": 830
+          },
+          "eRect": {
+            "x": 23.578125,
+            "y": 74,
+            "w": 345.84375,
+            "h": 766,
+            "right": 369.421875,
+            "bottom": 840
+          },
+          "copyRect": {
+            "x": 23.578125,
+            "y": 0,
+            "w": 345.84375,
+            "h": 844,
+            "right": 369.421875,
+            "bottom": 844
+          },
+          "nativePaint": {
+            "forward": {
+              "hidden": false,
+              "display": "block",
+              "visibility": "visible",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "ancestorsVisible": true,
+              "rect": {
+                "x": -176.10000610351562,
+                "y": 23.012771606445312,
+                "w": 1391.028076171875,
+                "h": 883.2005615234375,
+                "right": 1214.9280700683594,
+                "bottom": 906.2133331298828
+              },
+              "visibleRect": {
+                "x": 0,
+                "y": 23.012771606445312,
+                "right": 393,
+                "bottom": 844,
+                "w": 393,
+                "h": 820.9872283935547
+              },
+              "clipPath": "inset(0px 4.76191% 0px 0px)",
+              "currentSrc": "blob:https://eva-content-review.jdlagop.chatgpt.site/ed409a17-bde0-4324-8cfe-259a9eaa8fa8",
+              "position": "absolute",
+              "zIndex": "1",
+              "filter": "none",
+              "maskImage": "none",
+              "mixBlendMode": "normal",
+              "opaquePrecomposedTransport": true,
+              "ancestors": [
+                {
+                  "tag": "VIDEO",
+                  "class": "runner-arc-a-surface",
+                  "display": "block",
+                  "visibility": "visible",
+                  "opacity": 1,
+                  "overflowX": "clip",
+                  "overflowY": "clip",
+                  "rect": {
+                    "x": -176.10000610351562,
+                    "y": 23.012771606445312,
+                    "w": 1391.028076171875,
+                    "h": 883.2005615234375,
+                    "right": 1214.9280700683594,
+                    "bottom": 906.2133331298828
+                  }
+                },
+                {
+                  "tag": "DIV",
+                  "class": "runner-arc-approach",
+                  "display": "block",
+                  "visibility": "visible",
+                  "opacity": 1,
+                  "overflowX": "visible",
+                  "overflowY": "visible",
+                  "rect": {
+                    "x": -176.10000610351562,
+                    "y": 112.69999694824219,
+                    "w": 1324.7938232421875,
+                    "h": 745.2000122070312,
+                    "right": 1148.6938171386719,
+                    "bottom": 857.9000091552734
+                  }
+                },
+                {
+                  "tag": "DIV",
+                  "class": "runner-arc-visual",
+                  "display": "block",
+                  "visibility": "visible",
+                  "opacity": 1,
+                  "overflowX": "visible",
+                  "overflowY": "visible",
+                  "rect": {
+                    "x": 0,
+                    "y": 0,
+                    "w": 393,
+                    "h": 844,
+                    "right": 393,
+                    "bottom": 844
+                  }
+                },
+                {
+                  "tag": "DIV",
+                  "class": "runner-arc",
+                  "display": "block",
+                  "visibility": "visible",
+                  "opacity": 1,
+                  "overflowX": "hidden",
+                  "overflowY": "hidden",
+                  "rect": {
+                    "x": 0,
+                    "y": 0,
+                    "w": 393,
+                    "h": 844,
+                    "right": 393,
+                    "bottom": 844
+                  }
+                },
+                {
+                  "tag": "DIV",
+                  "class": "stage",
+                  "display": "grid",
+                  "visibility": "visible",
+                  "opacity": 1,
+                  "overflowX": "hidden",
+                  "overflowY": "hidden",
+                  "rect": {
+                    "x": 0,
+                    "y": 0,
+                    "w": 393,
+                    "h": 844,
+                    "right": 393,
+                    "bottom": 844
+                  }
+                },
+                {
+                  "tag": "SECTION",
+                  "class": "scroll-journey opening-runner",
+                  "display": "block",
+                  "visibility": "visible",
+                  "opacity": 1,
+                  "overflowX": "visible",
+                  "overflowY": "visible",
+                  "rect": {
+                    "x": 0,
+                    "y": -12,
+                    "w": 393,
+                    "h": 3089.03125,
+                    "right": 393,
+                    "bottom": 3077.03125
+                  }
+                },
+                {
+                  "tag": "MAIN",
+                  "class": "hero-entrance",
+                  "display": "block",
+                  "visibility": "visible",
+                  "opacity": 1,
+                  "overflowX": "visible",
+                  "overflowY": "visible",
+                  "rect": {
+                    "x": 0,
+                    "y": -12,
+                    "w": 393,
+                    "h": 21603.5,
+                    "right": 393,
+                    "bottom": 21591.5
+                  }
+                },
+                {
+                  "tag": "BODY",
+                  "class": "",
+                  "display": "block",
+                  "visibility": "visible",
+                  "opacity": 1,
+                  "overflowX": "visible",
+                  "overflowY": "visible",
+                  "rect": {
+                    "x": 0,
+                    "y": -12,
+                    "w": 393,
+                    "h": 21603.5,
+                    "right": 393,
+                    "bottom": 21591.5
+                  }
+                },
+                {
+                  "tag": "HTML",
+                  "class": "",
+                  "display": "block",
+                  "visibility": "visible",
+                  "opacity": 1,
+                  "overflowX": "visible",
+                  "overflowY": "visible",
+                  "rect": {
+                    "x": 0,
+                    "y": -12,
+                    "w": 393,
+                    "h": 21603.5,
+                    "right": 393,
+                    "bottom": 21591.5
+                  }
+                }
+              ]
+            },
+            "reverse": {
+              "hidden": false,
+              "display": "block",
+              "visibility": "hidden",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "ancestorsVisible": false,
+              "rect": {
+                "x": -176.10000610351562,
+                "y": 23.012771606445312,
+                "w": 1391.028076171875,
+                "h": 883.2005615234375,
+                "right": 1214.9280700683594,
+                "bottom": 906.2133331298828
+              },
+              "visibleRect": {
+                "x": 0,
+                "y": 23.012771606445312,
+                "right": 393,
+                "bottom": 844,
+                "w": 393,
+                "h": 820.9872283935547
+              },
+              "clipPath": "inset(0px 4.76191% 0px 0px)",
+              "currentSrc": "blob:https://eva-content-review.jdlagop.chatgpt.site/1a0154e4-5ebd-4c2b-bd35-752e13b3b205",
+              "position": "absolute",
+              "zIndex": "1",
+              "filter": "none",
+              "maskImage": "none",
+              "mixBlendMode": "normal",
+              "opaquePrecomposedTransport": true,
+              "ancestors": [
+                {
+                  "tag": "VIDEO",
+                  "class": "runner-arc-approach-return runner-arc-a-surface",
+                  "display": "block",
+                  "visibility": "hidden",
+                  "opacity": 1,
+                  "overflowX": "clip",
+                  "overflowY": "clip",
+                  "rect": {
+                    "x": -176.10000610351562,
+                    "y": 23.012771606445312,
+                    "w": 1391.028076171875,
+                    "h": 883.2005615234375,
+                    "right": 1214.9280700683594,
+                    "bottom": 906.2133331298828
+                  }
+                },
+                {
+                  "tag": "DIV",
+                  "class": "runner-arc-approach",
+                  "display": "block",
+                  "visibility": "visible",
+                  "opacity": 1,
+                  "overflowX": "visible",
+                  "overflowY": "visible",
+                  "rect": {
+                    "x": -176.10000610351562,
+                    "y": 112.69999694824219,
+                    "w": 1324.7938232421875,
+                    "h": 745.2000122070312,
+                    "right": 1148.6938171386719,
+                    "bottom": 857.9000091552734
+                  }
+                },
+                {
+                  "tag": "DIV",
+                  "class": "runner-arc-visual",
+                  "display": "block",
+                  "visibility": "visible",
+                  "opacity": 1,
+                  "overflowX": "visible",
+                  "overflowY": "visible",
+                  "rect": {
+                    "x": 0,
+                    "y": 0,
+                    "w": 393,
+                    "h": 844,
+                    "right": 393,
+                    "bottom": 844
+                  }
+                },
+                {
+                  "tag": "DIV",
+                  "class": "runner-arc",
+                  "display": "block",
+                  "visibility": "visible",
+                  "opacity": 1,
+                  "overflowX": "hidden",
+                  "overflowY": "hidden",
+                  "rect": {
+                    "x": 0,
+                    "y": 0,
+                    "w": 393,
+                    "h": 844,
+                    "right": 393,
+                    "bottom": 844
+                  }
+                },
+                {
+                  "tag": "DIV",
+                  "class": "stage",
+                  "display": "grid",
+                  "visibility": "visible",
+                  "opacity": 1,
+                  "overflowX": "hidden",
+                  "overflowY": "hidden",
+                  "rect": {
+                    "x": 0,
+                    "y": 0,
+                    "w": 393,
+                    "h": 844,
+                    "right": 393,
+                    "bottom": 844
+                  }
+                },
+                {
+                  "tag": "SECTION",
+                  "class": "scroll-journey opening-runner",
+                  "display": "block",
+                  "visibility": "visible",
+                  "opacity": 1,
+                  "overflowX": "visible",
+                  "overflowY": "visible",
+                  "rect": {
+                    "x": 0,
+                    "y": -12,
+                    "w": 393,
+                    "h": 3089.03125,
+                    "right": 393,
+                    "bottom": 3077.03125
+                  }
+                },
+                {
+                  "tag": "MAIN",
+                  "class": "hero-entrance",
+                  "display": "block",
+                  "visibility": "visible",
+                  "opacity": 1,
+                  "overflowX": "visible",
+                  "overflowY": "visible",
+                  "rect": {
+                    "x": 0,
+                    "y": -12,
+                    "w": 393,
+                    "h": 21603.5,
+                    "right": 393,
+                    "bottom": 21591.5
+                  }
+                },
+                {
+                  "tag": "BODY",
+                  "class": "",
+                  "display": "block",
+                  "visibility": "visible",
+                  "opacity": 1,
+                  "overflowX": "visible",
+                  "overflowY": "visible",
+                  "rect": {
+                    "x": 0,
+                    "y": -12,
+                    "w": 393,
+                    "h": 21603.5,
+                    "right": 393,
+                    "bottom": 21591.5
+                  }
+                },
+                {
+                  "tag": "HTML",
+                  "class": "",
+                  "display": "block",
+                  "visibility": "visible",
+                  "opacity": 1,
+                  "overflowX": "visible",
+                  "overflowY": "visible",
+                  "rect": {
+                    "x": 0,
+                    "y": -12,
+                    "w": 393,
+                    "h": 21603.5,
+                    "right": 393,
+                    "bottom": 21591.5
+                  }
+                }
+              ]
+            },
+            "stacking": {
+              "sameParent": true,
+              "reverseLaterSibling": true
+            }
+          },
+          "nativePresentationOwner": "forward",
+          "nativePresentations": null,
+          "nativePresentation": null,
+          "nativeConversions": {
+            "totalCopies": 4,
+            "midMovieCopies": 0,
+            "midEvents": []
+          },
+          "videoRect": {
+            "x": -176.10000610351562,
+            "y": 23.012771606445312,
+            "w": 1391.028076171875,
+            "h": 883.2005615234375,
+            "right": 1214.9280700683594,
+            "bottom": 906.2133331298828
+          },
+          "pictureRect": {
+            "x": -176.10000610351562,
+            "y": 112.71200270879837,
+            "w": 1324.7886439732142,
+            "h": 745.1936122349331,
+            "right": 1148.6886378696986,
+            "bottom": 857.9056149437314
+          },
+          "face": {
+            "nose": [
+              362.0953805106027,
+              426.659311567034
+            ],
+            "chin": [
+              293.0959719703311,
+              537.0583652314685
+            ]
+          },
+          "native": {
+            "source": "https://raw.githubusercontent.com/imthejuandi/EvaRebranded/853fe08e85d191174cd3b6b7a52e74e8d236aeab/public/art/runner-scroll/owner-524b-fastdecode-20261208/approach-complete-60-desktop.mp4",
+            "current": "blob:https://eva-content-review.jdlagop.chatgpt.site/ed409a17-bde0-4324-8cfe-259a9eaa8fa8",
+            "time": 5,
+            "width": 2016,
+            "height": 1280,
+            "rate": 1,
+            "ready": 4,
+            "error": null,
+            "paused": true,
+            "visibility": "visible",
+            "opacity": 1,
+            "filter": "none",
+            "clipPath": "inset(0px 4.76191% 0px 0px)",
+            "packed": true,
+            "precomposed": true,
+            "picture": {
+              "x": 0,
+              "y": 130,
+              "width": 1920,
+              "height": 1080
+            },
+            "encodedWidth": 2016,
+            "encodedHeight": 1280
+          },
+          "reverse": {
+            "source": "https://raw.githubusercontent.com/imthejuandi/EvaRebranded/853fe08e85d191174cd3b6b7a52e74e8d236aeab/public/art/runner-scroll/owner-524b-fastdecode-20261208/approach-complete-reverse-60-desktop.mp4",
+            "time": 0,
+            "width": 2016,
+            "height": 1280,
+            "rate": 1,
+            "current": "blob:https://eva-content-review.jdlagop.chatgpt.site/1a0154e4-5ebd-4c2b-bd35-752e13b3b205",
+            "paused": true,
+            "visibility": "hidden",
+            "opacity": 1,
+            "clipPath": "inset(0px 4.76191% 0px 0px)",
+            "packed": true,
+            "precomposed": true,
+            "picture": {
+              "x": 0,
+              "y": 130,
+              "width": 1920,
+              "height": 1080
+            },
+            "encodedWidth": 2016,
+            "encodedHeight": 1280
+          },
+          "B": {
+            "src": "/art/runner-scroll/light-60-desktop.mp4",
+            "hidden": true,
+            "opacity": 0
+          },
+          "edgeHidden": true,
+          "bridge": {
+            "originalRunnerBridge": "true",
+            "originalBridgeAlpha": "0",
+            "originalBridgeClock": "primary-a",
+            "originalBridgeSource": "native-precomposed",
+            "originalBridgeOwnership": "none",
+            "originalBridgePackedWidth": "2016",
+            "originalBridgePackedHeight": "1280",
+            "originalBridgePackedStampLeft": "1984",
+            "originalBridgePackedGuardWidth": "64",
+            "originalBridgePackedSnapshotBytes": "0",
+            "originalBridgePackedProbeBytes": "72",
+            "originalBridgeDecodedBytes": "0",
+            "originalBridgeDecodedSheets": "",
+            "originalBridgeStripCopies": "0",
+            "originalBridgeSampleReads": "0",
+            "originalBridgeProjectionDraws": "0",
+            "originalBridgeSnapshotKind": "native-precomposed",
+            "originalBridgeSnapshotSerial": "",
+            "originalBridgePaintedSnapshotSerial": "",
+            "originalBridgeStampValid": "not-sampled",
+            "originalBridgeSourceProvenance": "native-presentation",
+            "originalBridgeAdmissionReads": "1",
+            "originalBridgeAdmissionReady": "true",
+            "originalBridgeAdmissionFrame": "0",
+            "originalBridgeAdmissionDirection": "forward",
+            "originalBridgeSourceFrame": "299",
+            "originalBridgePresentationSerial": "285",
+            "originalBridgePrimaryDirection": "forward",
+            "originalBridgePrimaryNativeFrame": "299",
+            "originalBridgeSourceEpoch": "2",
+            "originalBridgeError": "",
+            "originalBridgeStatus": "ready",
+            "originalBridgeCameraFrame": "299",
+            "originalBridgeLogicalFrame": "299",
+            "originalBridgeExpectedFrame": "299",
+            "originalBridgePresentedFrame": "299",
+            "originalBridgePhaseError": "0",
+            "originalBridgeDirection": "forward",
+            "originalBridgePlaybackRate": "1",
+            "originalBridgeEndpointProbeSerial": "1",
+            "originalBridgeEndpointProbeDirection": "forward",
+            "originalBridgeEndpointProbeFrame": "299",
+            "originalBridgeEndpointProbeValid": "true",
+            "originalBridgeEndpointProbeError": ""
+          },
+          "bridgeAlpha": 0,
+          "bridgeHidden": true,
+          "focusHidden": true,
+          "focus": {},
+          "noOldFist": true,
+          "topazCount": 0,
+          "originalCount": 1,
+          "openingBottom": 3077.03125,
+          "overflow": false,
+          "viewport": [
+            393,
+            844
+          ],
+          "devicePixelRatio": 1,
+          "focusId": "",
+          "hero": {
+            "time": 1.724,
+            "paused": true,
+            "rate": 1,
+            "signal": "1.717"
+          },
+          "returnCover": {
+            "hidden": false,
+            "width": 300,
+            "height": 150,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 393,
+              "h": 844,
+              "right": 393,
+              "bottom": 844
+            },
+            "opacity": 0,
+            "display": "block",
+            "visibility": "visible",
+            "zIndex": "10"
+          },
+          "photoField": {
+            "opacity": 1,
+            "background": "none"
+          },
+          "controls": {
+            "rect": {
+              "x": 182.21875,
+              "y": 4,
+              "w": 186.78125,
+              "h": 44,
+              "right": 369,
+              "bottom": 48
+            },
+            "original": "true",
+            "background": "rgba(11, 16, 16, 0.82)",
+            "color": "rgb(243, 238, 229)",
+            "shadow": "none",
+            "visibility": "visible",
+            "children": [
+              {
+                "text": "See the data",
+                "rect": {
+                  "x": 188.21875,
+                  "y": 4,
+                  "w": 78.0625,
+                  "h": 44,
+                  "right": 266.28125,
+                  "bottom": 48
+                },
+                "color": "rgb(243, 238, 229)",
+                "fontSize": "12px",
+                "shadow": "rgb(11, 16, 16) 0px 1px 5px"
+              },
+              {
+                "text": "Skip animation",
+                "rect": {
+                  "x": 274.28125,
+                  "y": 4,
+                  "w": 88.71875,
+                  "h": 44,
+                  "right": 363,
+                  "bottom": 48
+                },
+                "color": "rgb(243, 238, 229)",
+                "fontSize": "12px",
+                "shadow": "rgb(11, 16, 16) 0px 1px 5px"
+              }
+            ]
+          },
+          "static": {
+            "cinematic": "true",
+            "image": null,
+            "portrait": null,
+            "poster": {
+              "x": 0,
+              "y": 3077.03125,
+              "w": 393,
+              "h": 181.78125,
+              "right": 393,
+              "bottom": 3258.8125
+            },
+            "nose": null,
+            "chin": null,
+            "text": "Understand what your body’s data means—and follow how it changes.\n\nStart for free\n\n5 free report uploads per account"
+          }
+        },
+        {
+          "stage": "E",
+          "t": 16542.09999999404,
+          "ts": 1796740621290.5,
+          "url": "https://eva-content-review.jdlagop.chatgpt.site/en/review/runner-original-continuity",
+          "y": 12,
+          "phase": "evidence",
+          "arc": {
+            "arcBeat": "evidence",
+            "arcMode": "trigger",
+            "runnerScene": "centered",
+            "runnerSourceProfile": "original-continuity",
+            "originalRunnerPacked": "true",
+            "originalNativeComposite": "true",
+            "nativeADirection": "forward",
+            "runnerRefinement": "review-b02",
+            "arcLightStillReady": "false",
+            "arcApproachReady": "true",
+            "arcLightReady": "false",
+            "arcCut": "live",
+            "arcStatLayout": "columns",
+            "ownerHeroFocusSourcePixels": "0.000000",
+            "ownerHeroFocusPhase": "growing",
+            "ownerHeroFocusComplete": "true",
+            "ownerHeroFocusCompletions": "1",
+            "nativeAHeld": "true",
+            "cameraFrame": "299",
+            "cameraTravel": "1.000000",
+            "originalSourceBottom": "857.90000",
+            "originalSourceLeft": "-176.10000",
+            "arcDirection": "forward",
+            "returnFromPortrait": "false",
+            "paintedCut": "true",
+            "arcLightHold": "true",
+            "arcProgress": "1.880",
+            "arcInput": "0.014",
+            "arcMediaPosition": "5.00/0.00",
+            "ownerPrimaryEntryPixelReady": "true",
+            "ownerHeroProjection": "{\"scale\":0.7264565490741811,\"left\":-121.88307719877122,\"top\":109.67938002101515}",
+            "ownerHeroPrelude": "grown",
+            "ownerHeroPreludeMix": "1.000000",
+            "ownerHeroPreludeGate": "97",
+            "ownerPreludeLogVelocity": "0.360323",
+            "ownerPreludeSeconds": "0.9667",
+            "ownerHeroCaptureState": "{\"width\":864,\"height\":1080,\"ready\":4,\"seeking\":false,\"paused\":false,\"time\":1.6048}",
+            "ownerHeroRasterReads": "1",
+            "ownerHeroRasterCapturedFrame": "97",
+            "ownerHeroRasterHintFrame": "97",
+            "ownerHeroRasterVerifiedFrame": "",
+            "ownerHeroRasterSubjectPixels": "1234",
+            "ownerHeroCaptureFrame": "97",
+            "ownerHeroCaptureProof": "actual-native-video-raster",
+            "ownerHeroCaptureFailure": "",
+            "ownerHeroCaptureWaiting": "false",
+            "ownerLiveHandoff": "false",
+            "arcHandoff": "1.617",
+            "arcIntent": "2",
+            "ownerLivePresentedMedia": "1.716667",
+            "ownerLiveElapsed": "0.100000",
+            "approachSource": "video",
+            "originalBridgeClockBlocked": "false",
+            "heldApproach": "true",
+            "arcPixelVerifiedEndpoint": "forward:299",
+            "endpointSurface": "video"
+          },
+          "camera": "matrix(0.882938, 0, 0, 0.882938, -176.1, 112.7)",
+          "cameraMatrix": {
+            "a": 0.882938,
+            "b": 0,
+            "c": 0,
+            "d": 0.882938,
+            "e": -176.1,
+            "f": 112.7
+          },
+          "cameraScale": 0.882938,
+          "filterBlurCSS": 0,
+          "filterBlurViewport": 0,
+          "ink": 1,
+          "inkBackground": "linear-gradient(rgba(0, 0, 0, 0) 625px, rgb(12, 16, 17) 641px)",
+          "questionLines": [
+            {
+              "text": "What does “healthy”",
+              "opacity": 1,
+              "rect": {
+                "x": 23.578125,
+                "y": 689.09375,
+                "w": 345.84375,
+                "h": 87.75,
+                "right": 369.421875,
+                "bottom": 776.84375
+              }
+            },
+            {
+              "text": "really mean?",
+              "opacity": 1,
+              "rect": {
+                "x": 23.578125,
+                "y": 776.84375,
+                "w": 345.84375,
+                "h": 53.15625,
+                "right": 369.421875,
+                "bottom": 830
+              }
+            }
+          ],
+          "evidenceOpacity": 1,
+          "qRect": {
+            "x": 23.578125,
+            "y": 689.09375,
+            "w": 345.84375,
+            "h": 140.90625,
+            "right": 369.421875,
+            "bottom": 830
+          },
+          "eRect": {
+            "x": 23.578125,
+            "y": 64,
+            "w": 345.84375,
+            "h": 766,
+            "right": 369.421875,
+            "bottom": 830
+          },
+          "copyRect": {
+            "x": 23.578125,
+            "y": 0,
+            "w": 345.84375,
+            "h": 844,
+            "right": 369.421875,
+            "bottom": 844
+          },
+          "nativePaint": {
+            "forward": {
+              "hidden": false,
+              "display": "block",
+              "visibility": "visible",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "ancestorsVisible": true,
+              "rect": {
+                "x": -176.10000610351562,
+                "y": 23.012771606445312,
+                "w": 1391.028076171875,
+                "h": 883.2005615234375,
+                "right": 1214.9280700683594,
+                "bottom": 906.2133331298828
+              },
+              "visibleRect": {
+                "x": 0,
+                "y": 23.012771606445312,
+                "right": 393,
+                "bottom": 844,
+                "w": 393,
+                "h": 820.9872283935547
+              },
+              "clipPath": "inset(0px 4.76191% 0px 0px)",
+              "currentSrc": "blob:https://eva-content-review.jdlagop.chatgpt.site/ed409a17-bde0-4324-8cfe-259a9eaa8fa8",
+              "position": "absolute",
+              "zIndex": "1",
+              "filter": "none",
+              "maskImage": "none",
+              "mixBlendMode": "normal",
+              "opaquePrecomposedTransport": true,
+              "ancestors": [
+                {
+                  "tag": "VIDEO",
+                  "class": "runner-arc-a-surface",
+                  "display": "block",
+                  "visibility": "visible",
+                  "opacity": 1,
+                  "overflowX": "clip",
+                  "overflowY": "clip",
+                  "rect": {
+                    "x": -176.10000610351562,
+                    "y": 23.012771606445312,
+                    "w": 1391.028076171875,
+                    "h": 883.2005615234375,
+                    "right": 1214.9280700683594,
+                    "bottom": 906.2133331298828
+                  }
+                },
+                {
+                  "tag": "DIV",
+                  "class": "runner-arc-approach",
+                  "display": "block",
+                  "visibility": "visible",
+                  "opacity": 1,
+                  "overflowX": "visible",
+                  "overflowY": "visible",
+                  "rect": {
+                    "x": -176.10000610351562,
+                    "y": 112.69999694824219,
+                    "w": 1324.7938232421875,
+                    "h": 745.2000122070312,
+                    "right": 1148.6938171386719,
+                    "bottom": 857.9000091552734
+                  }
+                },
+                {
+                  "tag": "DIV",
+                  "class": "runner-arc-visual",
+                  "display": "block",
+                  "visibility": "visible",
+                  "opacity": 1,
+                  "overflowX": "visible",
+                  "overflowY": "visible",
+                  "rect": {
+                    "x": 0,
+                    "y": 0,
+                    "w": 393,
+                    "h": 844,
+                    "right": 393,
+                    "bottom": 844
+                  }
+                },
+                {
+                  "tag": "DIV",
+                  "class": "runner-arc",
+                  "display": "block",
+                  "visibility": "visible",
+                  "opacity": 1,
+                  "overflowX": "hidden",
+                  "overflowY": "hidden",
+                  "rect": {
+                    "x": 0,
+                    "y": 0,
+                    "w": 393,
+                    "h": 844,
+                    "right": 393,
+                    "bottom": 844
+                  }
+                },
+                {
+                  "tag": "DIV",
+                  "class": "stage",
+                  "display": "grid",
+                  "visibility": "visible",
+                  "opacity": 1,
+                  "overflowX": "hidden",
+                  "overflowY": "hidden",
+                  "rect": {
+                    "x": 0,
+                    "y": 0,
+                    "w": 393,
+                    "h": 844,
+                    "right": 393,
+                    "bottom": 844
+                  }
+                },
+                {
+                  "tag": "SECTION",
+                  "class": "scroll-journey opening-runner",
+                  "display": "block",
+                  "visibility": "visible",
+                  "opacity": 1,
+                  "overflowX": "visible",
+                  "overflowY": "visible",
+                  "rect": {
+                    "x": 0,
+                    "y": -12,
+                    "w": 393,
+                    "h": 3089.03125,
+                    "right": 393,
+                    "bottom": 3077.03125
+                  }
+                },
+                {
+                  "tag": "MAIN",
+                  "class": "hero-entrance",
+                  "display": "block",
+                  "visibility": "visible",
+                  "opacity": 1,
+                  "overflowX": "visible",
+                  "overflowY": "visible",
+                  "rect": {
+                    "x": 0,
+                    "y": -12,
+                    "w": 393,
+                    "h": 21603.5,
+                    "right": 393,
+                    "bottom": 21591.5
+                  }
+                },
+                {
+                  "tag": "BODY",
+                  "class": "",
+                  "display": "block",
+                  "visibility": "visible",
+                  "opacity": 1,
+                  "overflowX": "visible",
+                  "overflowY": "visible",
+                  "rect": {
+                    "x": 0,
+                    "y": -12,
+                    "w": 393,
+                    "h": 21603.5,
+                    "right": 393,
+                    "bottom": 21591.5
+                  }
+                },
+                {
+                  "tag": "HTML",
+                  "class": "",
+                  "display": "block",
+                  "visibility": "visible",
+                  "opacity": 1,
+                  "overflowX": "visible",
+                  "overflowY": "visible",
+                  "rect": {
+                    "x": 0,
+                    "y": -12,
+                    "w": 393,
+                    "h": 21603.5,
+                    "right": 393,
+                    "bottom": 21591.5
+                  }
+                }
+              ]
+            },
+            "reverse": {
+              "hidden": false,
+              "display": "block",
+              "visibility": "hidden",
+              "opacity": 1,
+              "effectiveOpacity": 1,
+              "ancestorsVisible": false,
+              "rect": {
+                "x": -176.10000610351562,
+                "y": 23.012771606445312,
+                "w": 1391.028076171875,
+                "h": 883.2005615234375,
+                "right": 1214.9280700683594,
+                "bottom": 906.2133331298828
+              },
+              "visibleRect": {
+                "x": 0,
+                "y": 23.012771606445312,
+                "right": 393,
+                "bottom": 844,
+                "w": 393,
+                "h": 820.9872283935547
+              },
+              "clipPath": "inset(0px 4.76191% 0px 0px)",
+              "currentSrc": "blob:https://eva-content-review.jdlagop.chatgpt.site/1a0154e4-5ebd-4c2b-bd35-752e13b3b205",
+              "position": "absolute",
+              "zIndex": "1",
+              "filter": "none",
+              "maskImage": "none",
+              "mixBlendMode": "normal",
+              "opaquePrecomposedTransport": true,
+              "ancestors": [
+                {
+                  "tag": "VIDEO",
+                  "class": "runner-arc-approach-return runner-arc-a-surface",
+                  "display": "block",
+                  "visibility": "hidden",
+                  "opacity": 1,
+                  "overflowX": "clip",
+                  "overflowY": "clip",
+                  "rect": {
+                    "x": -176.10000610351562,
+                    "y": 23.012771606445312,
+                    "w": 1391.028076171875,
+                    "h": 883.2005615234375,
+                    "right": 1214.9280700683594,
+                    "bottom": 906.2133331298828
+                  }
+                },
+                {
+                  "tag": "DIV",
+                  "class": "runner-arc-approach",
+                  "display": "block",
+                  "visibility": "visible",
+                  "opacity": 1,
+                  "overflowX": "visible",
+                  "overflowY": "visible",
+                  "rect": {
+                    "x": -176.10000610351562,
+                    "y": 112.69999694824219,
+                    "w": 1324.7938232421875,
+                    "h": 745.2000122070312,
+                    "right": 1148.6938171386719,
+                    "bottom": 857.9000091552734
+                  }
+                },
+                {
+                  "tag": "DIV",
+                  "class": "runner-arc-visual",
+                  "display": "block",
+                  "visibility": "visible",
+                  "opacity": 1,
+                  "overflowX": "visible",
+                  "overflowY": "visible",
+                  "rect": {
+                    "x": 0,
+                    "y": 0,
+                    "w": 393,
+                    "h": 844,
+                    "right": 393,
+                    "bottom": 844
+                  }
+                },
+                {
+                  "tag": "DIV",
+                  "class": "runner-arc",
+                  "display": "block",
+                  "visibility": "visible",
+                  "opacity": 1,
+                  "overflowX": "hidden",
+                  "overflowY": "hidden",
+                  "rect": {
+                    "x": 0,
+                    "y": 0,
+                    "w": 393,
+                    "h": 844,
+                    "right": 393,
+                    "bottom": 844
+                  }
+                },
+                {
+                  "tag": "DIV",
+                  "class": "stage",
+                  "display": "grid",
+                  "visibility": "visible",
+                  "opacity": 1,
+                  "overflowX": "hidden",
+                  "overflowY": "hidden",
+                  "rect": {
+                    "x": 0,
+                    "y": 0,
+                    "w": 393,
+                    "h": 844,
+                    "right": 393,
+                    "bottom": 844
+                  }
+                },
+                {
+                  "tag": "SECTION",
+                  "class": "scroll-journey opening-runner",
+                  "display": "block",
+                  "visibility": "visible",
+                  "opacity": 1,
+                  "overflowX": "visible",
+                  "overflowY": "visible",
+                  "rect": {
+                    "x": 0,
+                    "y": -12,
+                    "w": 393,
+                    "h": 3089.03125,
+                    "right": 393,
+                    "bottom": 3077.03125
+                  }
+                },
+                {
+                  "tag": "MAIN",
+                  "class": "hero-entrance",
+                  "display": "block",
+                  "visibility": "visible",
+                  "opacity": 1,
+                  "overflowX": "visible",
+                  "overflowY": "visible",
+                  "rect": {
+                    "x": 0,
+                    "y": -12,
+                    "w": 393,
+                    "h": 21603.5,
+                    "right": 393,
+                    "bottom": 21591.5
+                  }
+                },
+                {
+                  "tag": "BODY",
+                  "class": "",
+                  "display": "block",
+                  "visibility": "visible",
+                  "opacity": 1,
+                  "overflowX": "visible",
+                  "overflowY": "visible",
+                  "rect": {
+                    "x": 0,
+                    "y": -12,
+                    "w": 393,
+                    "h": 21603.5,
+                    "right": 393,
+                    "bottom": 21591.5
+                  }
+                },
+                {
+                  "tag": "HTML",
+                  "class": "",
+                  "display": "block",
+                  "visibility": "visible",
+                  "opacity": 1,
+                  "overflowX": "visible",
+                  "overflowY": "visible",
+                  "rect": {
+                    "x": 0,
+                    "y": -12,
+                    "w": 393,
+                    "h": 21603.5,
+                    "right": 393,
+                    "bottom": 21591.5
+                  }
+                }
+              ]
+            },
+            "stacking": {
+              "sameParent": true,
+              "reverseLaterSibling": true
+            }
+          },
+          "nativePresentationOwner": "forward",
+          "nativePresentations": null,
+          "nativePresentation": null,
+          "nativeConversions": {
+            "totalCopies": 4,
+            "midMovieCopies": 0,
+            "midEvents": []
+          },
+          "videoRect": {
+            "x": -176.10000610351562,
+            "y": 23.012771606445312,
+            "w": 1391.028076171875,
+            "h": 883.2005615234375,
+            "right": 1214.9280700683594,
+            "bottom": 906.2133331298828
+          },
+          "pictureRect": {
+            "x": -176.10000610351562,
+            "y": 112.71200270879837,
+            "w": 1324.7886439732142,
+            "h": 745.1936122349331,
+            "right": 1148.6886378696986,
+            "bottom": 857.9056149437314
+          },
+          "face": {
+            "nose": [
+              362.0953805106027,
+              426.659311567034
+            ],
+            "chin": [
+              293.0959719703311,
+              537.0583652314685
+            ]
+          },
+          "native": {
+            "source": "https://raw.githubusercontent.com/imthejuandi/EvaRebranded/853fe08e85d191174cd3b6b7a52e74e8d236aeab/public/art/runner-scroll/owner-524b-fastdecode-20261208/approach-complete-60-desktop.mp4",
+            "current": "blob:https://eva-content-review.jdlagop.chatgpt.site/ed409a17-bde0-4324-8cfe-259a9eaa8fa8",
+            "time": 5,
+            "width": 2016,
+            "height": 1280,
+            "rate": 1,
+            "ready": 4,
+            "error": null,
+            "paused": true,
+            "visibility": "visible",
+            "opacity": 1,
+            "filter": "none",
+            "clipPath": "inset(0px 4.76191% 0px 0px)",
+            "packed": true,
+            "precomposed": true,
+            "picture": {
+              "x": 0,
+              "y": 130,
+              "width": 1920,
+              "height": 1080
+            },
+            "encodedWidth": 2016,
+            "encodedHeight": 1280
+          },
+          "reverse": {
+            "source": "https://raw.githubusercontent.com/imthejuandi/EvaRebranded/853fe08e85d191174cd3b6b7a52e74e8d236aeab/public/art/runner-scroll/owner-524b-fastdecode-20261208/approach-complete-reverse-60-desktop.mp4",
+            "time": 0,
+            "width": 2016,
+            "height": 1280,
+            "rate": 1,
+            "current": "blob:https://eva-content-review.jdlagop.chatgpt.site/1a0154e4-5ebd-4c2b-bd35-752e13b3b205",
+            "paused": true,
+            "visibility": "hidden",
+            "opacity": 1,
+            "clipPath": "inset(0px 4.76191% 0px 0px)",
+            "packed": true,
+            "precomposed": true,
+            "picture": {
+              "x": 0,
+              "y": 130,
+              "width": 1920,
+              "height": 1080
+            },
+            "encodedWidth": 2016,
+            "encodedHeight": 1280
+          },
+          "B": {
+            "src": "/art/runner-scroll/light-60-desktop.mp4",
+            "hidden": false,
+            "frame": "147",
+            "opacity": 1
+          },
+          "edgeHidden": false,
+          "bridge": {
+            "originalRunnerBridge": "true",
+            "originalBridgeAlpha": "0",
+            "originalBridgeClock": "primary-a",
+            "originalBridgeSource": "native-precomposed",
+            "originalBridgeOwnership": "none",
+            "originalBridgePackedWidth": "2016",
+            "originalBridgePackedHeight": "1280",
+            "originalBridgePackedStampLeft": "1984",
+            "originalBridgePackedGuardWidth": "64",
+            "originalBridgePackedSnapshotBytes": "0",
+            "originalBridgePackedProbeBytes": "72",
+            "originalBridgeDecodedBytes": "0",
+            "originalBridgeDecodedSheets": "",
+            "originalBridgeStripCopies": "0",
+            "originalBridgeSampleReads": "0",
+            "originalBridgeProjectionDraws": "0",
+            "originalBridgeSnapshotKind": "native-precomposed",
+            "originalBridgeSnapshotSerial": "",
+            "originalBridgePaintedSnapshotSerial": "",
+            "originalBridgeStampValid": "not-sampled",
+            "originalBridgeSourceProvenance": "native-presentation",
+            "originalBridgeAdmissionReads": "1",
+            "originalBridgeAdmissionReady": "true",
+            "originalBridgeAdmissionFrame": "0",
+            "originalBridgeAdmissionDirection": "forward",
+            "originalBridgeSourceFrame": "299",
+            "originalBridgePresentationSerial": "285",
+            "originalBridgePrimaryDirection": "forward",
+            "originalBridgePrimaryNativeFrame": "299",
+            "originalBridgeSourceEpoch": "2",
+            "originalBridgeError": "",
+            "originalBridgeStatus": "ready",
+            "originalBridgeCameraFrame": "299",
+            "originalBridgeLogicalFrame": "299",
+            "originalBridgeExpectedFrame": "299",
+            "originalBridgePresentedFrame": "299",
+            "originalBridgePhaseError": "0",
+            "originalBridgeDirection": "forward",
+            "originalBridgePlaybackRate": "1",
+            "originalBridgeEndpointProbeSerial": "1",
+            "originalBridgeEndpointProbeDirection": "forward",
+            "originalBridgeEndpointProbeFrame": "299",
+            "originalBridgeEndpointProbeValid": "true",
+            "originalBridgeEndpointProbeError": ""
+          },
+          "bridgeAlpha": 0,
+          "bridgeHidden": true,
+          "focusHidden": true,
+          "focus": {},
+          "noOldFist": true,
+          "topazCount": 0,
+          "originalCount": 1,
+          "openingBottom": 3077.03125,
+          "overflow": false,
+          "viewport": [
+            393,
+            844
+          ],
+          "devicePixelRatio": 1,
+          "focusId": "",
+          "hero": {
+            "time": 1.724,
+            "paused": true,
+            "rate": 1,
+            "signal": "1.717"
+          },
+          "returnCover": {
+            "hidden": false,
+            "width": 300,
+            "height": 150,
+            "rect": {
+              "x": 0,
+              "y": 0,
+              "w": 393,
+              "h": 844,
+              "right": 393,
+              "bottom": 844
+            },
+            "opacity": 0,
+            "display": "block",
+            "visibility": "visible",
+            "zIndex": "10"
+          },
+          "photoField": {
+            "opacity": 1,
+            "background": "none"
+          },
+          "controls": {
+            "rect": {
+              "x": 141.53125,
+              "y": 4,
+              "w": 227.46875,
+              "h": 44,
+              "right": 369,
+              "bottom": 48
+            },
+            "original": "true",
+            "background": "rgba(11, 16, 16, 0.82)",
+            "color": "rgb(243, 238, 229)",
+            "shadow": "none",
+            "visibility": "visible",
+            "children": [
+              {
+                "text": "Back to the question",
+                "rect": {
+                  "x": 147.53125,
+                  "y": 4,
+                  "w": 118.75,
+                  "h": 44,
+                  "right": 266.28125,
+                  "bottom": 48
+                },
+                "color": "rgb(243, 238, 229)",
+                "fontSize": "12px",
+                "shadow": "rgb(11, 16, 16) 0px 1px 5px"
+              },
+              {
+                "text": "Skip animation",
+                "rect": {
+                  "x": 274.28125,
+                  "y": 4,
+                  "w": 88.71875,
+                  "h": 44,
+                  "right": 363,
+                  "bottom": 48
+                },
+                "color": "rgb(243, 238, 229)",
+                "fontSize": "12px",
+                "shadow": "rgb(11, 16, 16) 0px 1px 5px"
+              }
+            ]
+          },
+          "static": {
+            "cinematic": "true",
+            "image": null,
+            "portrait": null,
+            "poster": {
+              "x": 0,
+              "y": 3077.03125,
+              "w": 393,
+              "h": 181.78125,
+              "right": 393,
+              "bottom": 3258.8125
+            },
+            "nose": null,
+            "chin": null,
+            "text": "Understand what your body’s data means—and follow how it changes.\n\nStart for free\n\n5 free report uploads per account"
+          }
+        }
+      ],
+      "metrics": {
+        "video": {
+          "total": 300,
+          "dropped": 3,
+          "time": 5,
+          "playbackRate": 1
+        },
+        "presentations": 281,
+        "gaps": [
+          {
+            "wall": 16.700000000000728,
+            "media": 16.667
+          },
+          {
+            "wall": 33.399999999999636,
+            "media": 33.333
+          },
+          {
+            "wall": 16.600000000000364,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.69999999999891,
+            "media": 16.667000000000016
+          },
+          {
+            "wall": 16.600000000000364,
+            "media": 16.665999999999986
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.667000000000016
+          },
+          {
+            "wall": 16.69999999999891,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.600000000000364,
+            "media": 16.666000000000015
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.69999999999891,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.600000000000364,
+            "media": 16.666000000000015
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.599999999998545,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.666000000000015
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.69999999999891,
+            "media": 16.667000000000044
+          },
+          {
+            "wall": 16.600000000000364,
+            "media": 16.665999999999958
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.667000000000044
+          },
+          {
+            "wall": 16.69999999999891,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.600000000000364,
+            "media": 16.666000000000015
+          },
+          {
+            "wall": 16.600000000000364,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.69999999999891,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.666000000000015
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.599999999998545,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.665999999999958
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.667000000000098
+          },
+          {
+            "wall": 16.69999999999891,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.600000000000364,
+            "media": 16.665999999999958
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.599999999998545,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.666000000000068
+          },
+          {
+            "wall": 16.600000000000364,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.69999999999891,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.665999999999958
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.69999999999891,
+            "media": 16.667000000000098
+          },
+          {
+            "wall": 16.600000000000364,
+            "media": 16.665999999999958
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.599999999998545,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.665999999999958
+          },
+          {
+            "wall": 16.600000000000364,
+            "media": 16.667000000000098
+          },
+          {
+            "wall": 16.69999999999891,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.665999999999958
+          },
+          {
+            "wall": 16.600000000000364,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.69999999999891,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.600000000000364,
+            "media": 16.666000000000068
+          },
+          {
+            "wall": 16.80000000000109,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.69999999999891,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.5,
+            "media": 16.665999999999958
+          },
+          {
+            "wall": 16.80000000000109,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.599999999998545,
+            "media": 16.667000000000098
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.665999999999958
+          },
+          {
+            "wall": 16.600000000000364,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.69999999999891,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.666000000000068
+          },
+          {
+            "wall": 16.600000000000364,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.69999999999891,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.666000000000068
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.599999999998545,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.665999999999848
+          },
+          {
+            "wall": 16.600000000000364,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.69999999999891,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.666000000000068
+          },
+          {
+            "wall": 16.600000000000364,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.69999999999891,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.666000000000068
+          },
+          {
+            "wall": 16.600000000000364,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.69999999999891,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.600000000000364,
+            "media": 16.666000000000068
+          },
+          {
+            "wall": 16.80000000000109,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.599999999998545,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.666000000000068
+          },
+          {
+            "wall": 16.600000000000364,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.69999999999891,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.665999999999848
+          },
+          {
+            "wall": 16.600000000000364,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.69999999999891,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.600000000000364,
+            "media": 16.666000000000068
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.69999999999891,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.666000000000068
+          },
+          {
+            "wall": 16.600000000000364,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.69999999999891,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.666000000000068
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.599999999998545,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.600000000000364,
+            "media": 16.666000000000068
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.69999999999891,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.665999999999848
+          },
+          {
+            "wall": 16.600000000000364,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.600000000000364,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.799999999999272,
+            "media": 16.666000000000068
+          },
+          {
+            "wall": 16.600000000000364,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.69999999999891,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.666000000000068
+          },
+          {
+            "wall": 16.600000000000364,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.69999999999891,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.666000000000068
+          },
+          {
+            "wall": 16.600000000000364,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.69999999999891,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.666000000000068
+          },
+          {
+            "wall": 16.600000000000364,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.600000000000364,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.799999999999272,
+            "media": 16.665999999999848
+          },
+          {
+            "wall": 16.600000000000364,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.69999999999891,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.600000000000364,
+            "media": 16.666000000000068
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.600000000000364,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.69999999999891,
+            "media": 16.666000000000068
+          },
+          {
+            "wall": 33.399999999999636,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.600000000000364,
+            "media": 33.332999999999835
+          },
+          {
+            "wall": 33.399999999999636,
+            "media": 33.333999999999975
+          },
+          {
+            "wall": 33.30000000000109,
+            "media": 33.33300000000028
+          },
+          {
+            "wall": 16.69999999999891,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.665999999999848
+          },
+          {
+            "wall": 16.600000000000364,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.69999999999891,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.66600000000029
+          },
+          {
+            "wall": 16.600000000000364,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.69999999999891,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.665999999999848
+          },
+          {
+            "wall": 16.600000000000364,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.69999999999891,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 33.30000000000109,
+            "media": 33.332999999999835
+          },
+          {
+            "wall": 16.600000000000364,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.799999999999272,
+            "media": 16.66600000000029
+          },
+          {
+            "wall": 33.29999999999927,
+            "media": 33.333999999999975
+          },
+          {
+            "wall": 16.600000000000364,
+            "media": 16.665999999999848
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 33.29999999999927,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 33.399999999999636,
+            "media": 16.66600000000029
+          },
+          {
+            "wall": 16.600000000000364,
+            "media": 33.333999999999975
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.665999999999848
+          },
+          {
+            "wall": 33.29999999999927,
+            "media": 33.333999999999975
+          },
+          {
+            "wall": 16.600000000000364,
+            "media": 16.665999999999848
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.69999999999891,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.66600000000029
+          },
+          {
+            "wall": 16.600000000000364,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.69999999999891,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.665999999999848
+          },
+          {
+            "wall": 16.69999999999891,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.600000000000364,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.66600000000029
+          },
+          {
+            "wall": 16.600000000000364,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.69999999999891,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.665999999999848
+          },
+          {
+            "wall": 16.69999999999891,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.600000000000364,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.665999999999848
+          },
+          {
+            "wall": 16.69999999999891,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.5,
+            "media": 16.66600000000029
+          },
+          {
+            "wall": 16.799999999999272,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.600000000000364,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.665999999999848
+          },
+          {
+            "wall": 16.69999999999891,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.600000000000364,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.66600000000029
+          },
+          {
+            "wall": 16.69999999999891,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.600000000000364,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.665999999999848
+          },
+          {
+            "wall": 16.600000000000364,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.69999999999891,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.665999999999848
+          },
+          {
+            "wall": 16.600000000000364,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.69999999999891,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.600000000000364,
+            "media": 16.66600000000029
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.69999999999891,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.665999999999848
+          },
+          {
+            "wall": 16.600000000000364,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.69999999999891,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.66600000000029
+          },
+          {
+            "wall": 16.69999999999891,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.600000000000364,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.665999999999848
+          },
+          {
+            "wall": 16.600000000000364,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.69999999999891,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.600000000000364,
+            "media": 16.665999999999848
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.599999999998545,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.80000000000109,
+            "media": 16.66600000000029
+          },
+          {
+            "wall": 16.600000000000364,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.69999999999891,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.665999999999848
+          },
+          {
+            "wall": 16.600000000000364,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.69999999999891,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.600000000000364,
+            "media": 16.66600000000029
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.69999999999891,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.665999999999848
+          },
+          {
+            "wall": 16.600000000000364,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.599999999998545,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.80000000000109,
+            "media": 16.665999999999848
+          },
+          {
+            "wall": 16.600000000000364,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.599999999998545,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.80000000000109,
+            "media": 16.66600000000029
+          },
+          {
+            "wall": 16.600000000000364,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.69999999999891,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.600000000000364,
+            "media": 16.665999999999848
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.69999999999891,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.66600000000029
+          },
+          {
+            "wall": 16.600000000000364,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.69999999999891,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.600000000000364,
+            "media": 16.665999999999848
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.69999999999891,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.600000000000364,
+            "media": 16.665999999999848
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.69999999999891,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.600000000000364,
+            "media": 16.66600000000029
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.599999999998545,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.665999999999848
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.69999999999891,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.66600000000029
+          },
+          {
+            "wall": 16.600000000000364,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.599999999998545,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.665999999999848
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.69999999999891,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.600000000000364,
+            "media": 16.665999999999848
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.599999999998545,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.665999999999848
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.599999999998545,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.666000000000736
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.69999999999891,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.600000000000364,
+            "media": 16.665999999999848
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.69999999999891,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.600000000000364,
+            "media": 16.665999999999848
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.599999999998545,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.665999999999848
+          },
+          {
+            "wall": 16.600000000000364,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.69999999999891,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.665999999999848
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.69999999999891,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.666000000000736
+          },
+          {
+            "wall": 16.600000000000364,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.69999999999891,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.600000000000364,
+            "media": 16.665999999999848
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.69999999999891,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.600000000000364,
+            "media": 16.665999999999848
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.599999999998545,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.665999999999848
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.599999999998545,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.665999999999848
+          },
+          {
+            "wall": 16.600000000000364,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.799999999999272,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.600000000000364,
+            "media": 16.666000000000736
+          },
+          {
+            "wall": 33.29999999999927,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 33.332999999999835
+          },
+          {
+            "wall": 16.600000000000364,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.799999999999272,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.600000000000364,
+            "media": 16.665999999999848
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.599999999998545,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.665999999999848
+          },
+          {
+            "wall": 33.29999999999927,
+            "media": 33.333999999999975
+          },
+          {
+            "wall": 33.400000000001455,
+            "media": 33.332999999999835
+          },
+          {
+            "wall": 16.599999999998545,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.666000000000736
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.599999999998545,
+            "media": 16.666999999999987
+          },
+          {
+            "wall": 16.700000000000728,
+            "media": 16.665999999999848
+          }
+        ],
+        "raf": [
+          16.700000000000728,
+          33.399999999999636,
+          16.600000000000364,
+          16.700000000000728,
+          16.599999999998545,
+          16.700000000000728,
+          16.700000000000728,
+          16.599999999998545,
+          16.80000000000109,
+          16.600000000000364,
+          16.69999999999891,
+          16.600000000000364,
+          16.700000000000728,
+          16.69999999999891,
+          16.600000000000364,
+          16.700000000000728,
+          16.69999999999891,
+          16.600000000000364,
+          16.700000000000728,
+          16.599999999998545,
+          16.700000000000728,
+          16.700000000000728,
+          16.69999999999891,
+          16.600000000000364,
+          16.700000000000728,
+          16.69999999999891,
+          16.600000000000364,
+          16.600000000000364,
+          16.69999999999891,
+          16.700000000000728,
+          16.700000000000728,
+          16.599999999998545,
+          16.700000000000728,
+          16.700000000000728,
+          16.69999999999891,
+          16.600000000000364,
+          16.700000000000728,
+          16.599999999998545,
+          16.700000000000728,
+          16.600000000000364,
+          16.69999999999891,
+          16.700000000000728,
+          16.700000000000728,
+          16.69999999999891,
+          16.600000000000364,
+          16.700000000000728,
+          16.599999999998545,
+          16.700000000000728,
+          16.600000000000364,
+          16.69999999999891,
+          16.700000000000728,
+          16.600000000000364,
+          16.69999999999891,
+          16.600000000000364,
+          16.80000000000109,
+          16.69999999999891,
+          16.5,
+          16.80000000000109,
+          16.599999999998545,
+          16.700000000000728,
+          16.600000000000364,
+          16.69999999999891,
+          16.700000000000728,
+          16.600000000000364,
+          16.69999999999891,
+          16.700000000000728,
+          16.700000000000728,
+          16.599999999998545,
+          16.700000000000728,
+          16.600000000000364,
+          16.69999999999891,
+          16.700000000000728,
+          16.600000000000364,
+          16.69999999999891,
+          16.700000000000728,
+          16.600000000000364,
+          16.69999999999891,
+          16.600000000000364,
+          16.80000000000109,
+          16.599999999998545,
+          16.700000000000728,
+          16.600000000000364,
+          16.69999999999891,
+          16.700000000000728,
+          16.600000000000364,
+          16.69999999999891,
+          16.600000000000364,
+          16.700000000000728,
+          16.69999999999891,
+          16.700000000000728,
+          16.600000000000364,
+          16.69999999999891,
+          16.700000000000728,
+          16.700000000000728,
+          16.599999999998545,
+          16.600000000000364,
+          16.700000000000728,
+          16.69999999999891,
+          16.700000000000728,
+          16.600000000000364,
+          16.600000000000364,
+          16.799999999999272,
+          16.600000000000364,
+          16.69999999999891,
+          16.700000000000728,
+          16.600000000000364,
+          16.69999999999891,
+          16.700000000000728,
+          16.600000000000364,
+          16.69999999999891,
+          16.700000000000728,
+          16.600000000000364,
+          16.600000000000364,
+          16.799999999999272,
+          16.600000000000364,
+          16.69999999999891,
+          16.600000000000364,
+          16.700000000000728,
+          16.600000000000364,
+          16.69999999999891,
+          33.399999999999636,
+          16.600000000000364,
+          16.700000000000728,
+          16.69999999999891,
+          16.600000000000364,
+          16.700000000000728,
+          16.69999999999891,
+          16.700000000000728,
+          16.600000000000364,
+          16.69999999999891,
+          16.700000000000728,
+          16.600000000000364,
+          16.69999999999891,
+          16.700000000000728,
+          16.600000000000364,
+          16.69999999999891,
+          16.600000000000364,
+          16.700000000000728,
+          16.600000000000364,
+          16.799999999999272,
+          16.600000000000364,
+          16.69999999999891,
+          16.600000000000364,
+          16.700000000000728,
+          33.29999999999927,
+          16.700000000000728,
+          16.69999999999891,
+          16.600000000000364,
+          16.700000000000728,
+          16.600000000000364,
+          16.69999999999891,
+          16.600000000000364,
+          16.700000000000728,
+          16.69999999999891,
+          16.700000000000728,
+          16.600000000000364,
+          16.69999999999891,
+          16.700000000000728,
+          16.69999999999891,
+          16.600000000000364,
+          16.700000000000728,
+          16.600000000000364,
+          16.69999999999891,
+          16.700000000000728,
+          16.69999999999891,
+          16.600000000000364,
+          16.700000000000728,
+          16.69999999999891,
+          16.700000000000728,
+          16.5,
+          16.799999999999272,
+          16.600000000000364,
+          16.700000000000728,
+          16.69999999999891,
+          16.600000000000364,
+          16.700000000000728,
+          16.69999999999891,
+          16.600000000000364,
+          16.700000000000728,
+          16.600000000000364,
+          16.69999999999891,
+          16.700000000000728,
+          16.600000000000364,
+          16.69999999999891,
+          16.600000000000364,
+          16.700000000000728,
+          16.69999999999891,
+          16.700000000000728,
+          16.600000000000364,
+          16.69999999999891,
+          16.700000000000728,
+          16.69999999999891,
+          16.600000000000364,
+          16.700000000000728,
+          16.600000000000364,
+          16.69999999999891,
+          16.600000000000364,
+          16.700000000000728,
+          16.599999999998545,
+          16.80000000000109,
+          16.600000000000364,
+          16.69999999999891,
+          16.700000000000728,
+          16.600000000000364,
+          16.69999999999891,
+          16.600000000000364,
+          16.700000000000728,
+          16.69999999999891,
+          16.700000000000728,
+          16.600000000000364,
+          16.599999999998545,
+          16.80000000000109,
+          16.600000000000364,
+          16.599999999998545,
+          16.80000000000109,
+          16.600000000000364,
+          16.69999999999891,
+          16.600000000000364,
+          16.700000000000728,
+          16.69999999999891,
+          16.700000000000728,
+          16.600000000000364,
+          16.69999999999891,
+          16.600000000000364,
+          16.700000000000728,
+          16.69999999999891,
+          16.600000000000364,
+          16.700000000000728,
+          16.69999999999891,
+          16.600000000000364,
+          16.700000000000728,
+          16.599999999998545,
+          16.700000000000728,
+          16.700000000000728,
+          16.69999999999891,
+          16.700000000000728,
+          16.600000000000364,
+          16.599999999998545,
+          16.700000000000728,
+          16.700000000000728,
+          16.69999999999891,
+          16.600000000000364,
+          16.700000000000728,
+          16.599999999998545,
+          16.700000000000728,
+          16.700000000000728,
+          16.599999999998545,
+          16.700000000000728,
+          16.700000000000728,
+          16.69999999999891,
+          16.600000000000364,
+          16.700000000000728,
+          16.69999999999891,
+          16.600000000000364,
+          16.700000000000728,
+          16.599999999998545,
+          16.700000000000728,
+          16.600000000000364,
+          16.69999999999891,
+          16.700000000000728,
+          16.700000000000728,
+          16.69999999999891,
+          16.700000000000728,
+          16.600000000000364,
+          16.69999999999891,
+          16.600000000000364,
+          16.700000000000728,
+          16.69999999999891,
+          16.600000000000364,
+          16.700000000000728,
+          16.599999999998545,
+          16.700000000000728,
+          16.700000000000728,
+          16.599999999998545,
+          16.700000000000728,
+          16.600000000000364,
+          16.799999999999272,
+          16.600000000000364,
+          16.700000000000728,
+          16.599999999998545,
+          16.700000000000728,
+          16.600000000000364,
+          16.799999999999272,
+          16.600000000000364,
+          16.700000000000728,
+          16.599999999998545,
+          16.700000000000728,
+          16.700000000000728,
+          16.599999999998545,
+          16.700000000000728,
+          16.700000000000728,
+          16.599999999998545,
+          16.700000000000728,
+          16.700000000000728,
+          16.599999999998545,
+          16.700000000000728,
+          16.600000000000364,
+          16.799999999999272,
+          16.600000000000364,
+          83.29999999999927,
+          33.400000000001455,
+          33.19999999999891,
+          33.399999999999636,
+          16.600000000000364,
+          33.399999999999636,
+          33.30000000000109,
+          16.600000000000364,
+          16.799999999999272,
+          33.29999999999927,
+          16.600000000000364,
+          16.700000000000728,
+          33.399999999999636,
+          16.600000000000364,
+          33.29999999999927,
+          16.700000000000728,
+          16.69999999999891,
+          33.30000000000109,
+          16.600000000000364,
+          33.29999999999927,
+          16.700000000000728,
+          33.399999999999636,
+          16.69999999999891,
+          33.30000000000109,
+          16.600000000000364,
+          33.399999999999636,
+          16.600000000000364,
+          16.69999999999891,
+          16.700000000000728,
+          33.29999999999927,
+          16.700000000000728,
+          33.29999999999927,
+          16.700000000000728,
+          33.29999999999927,
+          16.700000000000728,
+          33.29999999999927,
+          16.700000000000728,
+          33.29999999999927,
+          16.700000000000728,
+          33.29999999999927,
+          16.700000000000728,
+          16.600000000000364,
+          33.29999999999927,
+          16.799999999999272,
+          16.600000000000364,
+          16.600000000000364,
+          16.799999999999272,
+          16.600000000000364,
+          16.600000000000364,
+          16.799999999999272,
+          16.600000000000364,
+          16.600000000000364,
+          16.700000000000728,
+          16.69999999999891,
+          16.700000000000728,
+          16.600000000000364,
+          16.69999999999891,
+          16.700000000000728,
+          16.600000000000364,
+          16.69999999999891,
+          16.700000000000728,
+          16.69999999999891,
+          16.600000000000364,
+          16.700000000000728,
+          16.69999999999891,
+          16.600000000000364,
+          16.700000000000728,
+          16.600000000000364,
+          33.29999999999927,
+          33.399999999999636,
+          16.700000000000728,
+          33.19999999999891,
+          16.700000000000728,
+          33.29999999999927,
+          16.80000000000109,
+          33.29999999999927,
+          16.700000000000728,
+          49.899999999999636,
+          16.700000000000728,
+          16.599999999998545,
+          16.700000000000728,
+          50.100000000000364,
+          16.600000000000364,
+          33.399999999999636
+        ],
+        "prewordInk": [
+          {
+            "media": 0.5,
+            "opacity": 0
+          },
+          {
+            "media": 1,
+            "opacity": 0
+          },
+          {
+            "media": 1.5,
+            "opacity": 0
+          },
+          {
+            "media": 2,
+            "opacity": 0
+          },
+          {
+            "media": 3,
+            "opacity": 0
+          },
+          {
+            "media": 3.5,
+            "opacity": 0
+          },
+          {
+            "media": 4,
+            "opacity": 0
+          },
+          {
+            "media": 4.5,
+            "opacity": 0
+          }
+        ],
+        "rawFrames": [
+          {
+            "kind": "A",
+            "t": 8350.2,
+            "media": 0.05,
+            "expected": 8366.9,
+            "presented": 3,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 8383.5,
+            "media": 0.083333,
+            "expected": 8400.2,
+            "presented": 5,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 8400.2,
+            "media": 0.1,
+            "expected": 8416.9,
+            "presented": 6,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 8433.6,
+            "media": 0.133333,
+            "expected": 8450.2,
+            "presented": 8,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 8450.2,
+            "media": 0.15,
+            "expected": 8466.9,
+            "presented": 9,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 8466.9,
+            "media": 0.166667,
+            "expected": 8483.5,
+            "presented": 10,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 8483.5,
+            "media": 0.183333,
+            "expected": 8500.2,
+            "presented": 11,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 8500.2,
+            "media": 0.2,
+            "expected": 8516.9,
+            "presented": 12,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 8516.9,
+            "media": 0.216667,
+            "expected": 8533.5,
+            "presented": 13,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 8533.5,
+            "media": 0.233333,
+            "expected": 8550.2,
+            "presented": 14,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 8550.2,
+            "media": 0.25,
+            "expected": 8566.8,
+            "presented": 15,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 8566.9,
+            "media": 0.266667,
+            "expected": 8583.5,
+            "presented": 16,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 8583.5,
+            "media": 0.283333,
+            "expected": 8600.1,
+            "presented": 17,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 8600.2,
+            "media": 0.3,
+            "expected": 8616.9,
+            "presented": 18,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 8616.8,
+            "media": 0.316667,
+            "expected": 8633.5,
+            "presented": 19,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 8633.5,
+            "media": 0.333333,
+            "expected": 8650.2,
+            "presented": 20,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 8650.2,
+            "media": 0.35,
+            "expected": 8666.9,
+            "presented": 21,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 8666.9,
+            "media": 0.366667,
+            "expected": 8683.5,
+            "presented": 22,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 8683.5,
+            "media": 0.383333,
+            "expected": 8700.2,
+            "presented": 23,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 8700.2,
+            "media": 0.4,
+            "expected": 8716.9,
+            "presented": 24,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 8716.9,
+            "media": 0.416667,
+            "expected": 8733.5,
+            "presented": 25,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 8733.5,
+            "media": 0.433333,
+            "expected": 8750.2,
+            "presented": 26,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 8750.1,
+            "media": 0.45,
+            "expected": 8766.8,
+            "presented": 27,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 8766.8,
+            "media": 0.466667,
+            "expected": 8783.5,
+            "presented": 28,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 8783.5,
+            "media": 0.483333,
+            "expected": 8800.2,
+            "presented": 29,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 8800.2,
+            "media": 0.5,
+            "expected": 8816.9,
+            "presented": 30,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 8816.8,
+            "media": 0.516667,
+            "expected": 8833.5,
+            "presented": 31,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 8833.5,
+            "media": 0.533333,
+            "expected": 8850.1,
+            "presented": 32,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 8850.2,
+            "media": 0.55,
+            "expected": 8866.8,
+            "presented": 33,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 8866.9,
+            "media": 0.566667,
+            "expected": 8883.5,
+            "presented": 34,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 8883.5,
+            "media": 0.583333,
+            "expected": 8900.1,
+            "presented": 35,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 8900.2,
+            "media": 0.6,
+            "expected": 8916.8,
+            "presented": 36,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 8916.8,
+            "media": 0.616667,
+            "expected": 8933.5,
+            "presented": 37,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 8933.5,
+            "media": 0.633333,
+            "expected": 8950.2,
+            "presented": 38,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 8950.1,
+            "media": 0.65,
+            "expected": 8966.9,
+            "presented": 39,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 8966.8,
+            "media": 0.666667,
+            "expected": 8983.5,
+            "presented": 40,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 8983.5,
+            "media": 0.683333,
+            "expected": 9000.1,
+            "presented": 41,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 9000.2,
+            "media": 0.7,
+            "expected": 9016.9,
+            "presented": 42,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 9016.9,
+            "media": 0.716667,
+            "expected": 9033.5,
+            "presented": 43,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 9033.5,
+            "media": 0.733333,
+            "expected": 9050.1,
+            "presented": 44,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 9050.2,
+            "media": 0.75,
+            "expected": 9066.8,
+            "presented": 45,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 9066.8,
+            "media": 0.766667,
+            "expected": 9083.5,
+            "presented": 46,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 9083.5,
+            "media": 0.783333,
+            "expected": 9100.1,
+            "presented": 47,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 9100.1,
+            "media": 0.8,
+            "expected": 9116.8,
+            "presented": 48,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 9116.8,
+            "media": 0.816667,
+            "expected": 9133.5,
+            "presented": 49,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 9133.5,
+            "media": 0.833333,
+            "expected": 9150.2,
+            "presented": 50,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 9150.1,
+            "media": 0.85,
+            "expected": 9166.9,
+            "presented": 51,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 9166.8,
+            "media": 0.866667,
+            "expected": 9183.5,
+            "presented": 52,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 9183.4,
+            "media": 0.883333,
+            "expected": 9200.1,
+            "presented": 53,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 9200.2,
+            "media": 0.9,
+            "expected": 9216.9,
+            "presented": 54,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 9216.9,
+            "media": 0.916667,
+            "expected": 9233.5,
+            "presented": 55,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 9233.4,
+            "media": 0.933333,
+            "expected": 9250.2,
+            "presented": 56,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 9250.2,
+            "media": 0.95,
+            "expected": 9266.8,
+            "presented": 57,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 9266.8,
+            "media": 0.966667,
+            "expected": 9283.4,
+            "presented": 58,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 9283.5,
+            "media": 0.983333,
+            "expected": 9300.1,
+            "presented": 59,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 9300.1,
+            "media": 1,
+            "expected": 9316.8,
+            "presented": 60,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 9316.8,
+            "media": 1.016667,
+            "expected": 9333.5,
+            "presented": 61,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 9333.5,
+            "media": 1.033333,
+            "expected": 9350.1,
+            "presented": 62,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 9350.1,
+            "media": 1.05,
+            "expected": 9366.9,
+            "presented": 63,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 9366.8,
+            "media": 1.066667,
+            "expected": 9383.5,
+            "presented": 64,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 9383.5,
+            "media": 1.083333,
+            "expected": 9400.2,
+            "presented": 65,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 9400.2,
+            "media": 1.1,
+            "expected": 9416.8,
+            "presented": 66,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 9416.8,
+            "media": 1.116667,
+            "expected": 9433.5,
+            "presented": 67,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 9433.5,
+            "media": 1.133333,
+            "expected": 9450.2,
+            "presented": 68,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 9450.1,
+            "media": 1.15,
+            "expected": 9466.8,
+            "presented": 69,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 9466.8,
+            "media": 1.166667,
+            "expected": 9483.5,
+            "presented": 70,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 9483.5,
+            "media": 1.183333,
+            "expected": 9500.2,
+            "presented": 71,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 9500.1,
+            "media": 1.2,
+            "expected": 9516.8,
+            "presented": 72,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 9516.8,
+            "media": 1.216667,
+            "expected": 9533.5,
+            "presented": 73,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 9533.5,
+            "media": 1.233333,
+            "expected": 9550.2,
+            "presented": 74,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 9550.1,
+            "media": 1.25,
+            "expected": 9566.8,
+            "presented": 75,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 9566.8,
+            "media": 1.266667,
+            "expected": 9583.5,
+            "presented": 76,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 9583.4,
+            "media": 1.283333,
+            "expected": 9600.1,
+            "presented": 77,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 9600.2,
+            "media": 1.3,
+            "expected": 9616.8,
+            "presented": 78,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 9616.8,
+            "media": 1.316667,
+            "expected": 9633.4,
+            "presented": 79,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 9633.5,
+            "media": 1.333333,
+            "expected": 9650.1,
+            "presented": 80,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 9650.1,
+            "media": 1.35,
+            "expected": 9666.8,
+            "presented": 81,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 9666.8,
+            "media": 1.366667,
+            "expected": 9683.5,
+            "presented": 82,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 9683.5,
+            "media": 1.383333,
+            "expected": 9700.1,
+            "presented": 83,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 9700.1,
+            "media": 1.4,
+            "expected": 9716.8,
+            "presented": 84,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 9716.8,
+            "media": 1.416667,
+            "expected": 9733.4,
+            "presented": 85,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 9733.4,
+            "media": 1.433333,
+            "expected": 9750.1,
+            "presented": 86,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 9750.1,
+            "media": 1.45,
+            "expected": 9766.8,
+            "presented": 87,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 9766.8,
+            "media": 1.466667,
+            "expected": 9783.5,
+            "presented": 88,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 9783.5,
+            "media": 1.483333,
+            "expected": 9800.1,
+            "presented": 89,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 9800.1,
+            "media": 1.5,
+            "expected": 9816.8,
+            "presented": 90,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 9816.8,
+            "media": 1.516667,
+            "expected": 9833.5,
+            "presented": 91,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 9833.5,
+            "media": 1.533333,
+            "expected": 9850.1,
+            "presented": 92,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 9850.2,
+            "media": 1.55,
+            "expected": 9866.8,
+            "presented": 93,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 9866.8,
+            "media": 1.566667,
+            "expected": 9883.5,
+            "presented": 94,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 9883.4,
+            "media": 1.583333,
+            "expected": 9900.2,
+            "presented": 95,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 9900.1,
+            "media": 1.6,
+            "expected": 9916.8,
+            "presented": 96,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 9916.8,
+            "media": 1.616667,
+            "expected": 9933.5,
+            "presented": 97,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 9933.5,
+            "media": 1.633333,
+            "expected": 9950.2,
+            "presented": 98,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 9950.1,
+            "media": 1.65,
+            "expected": 9966.8,
+            "presented": 99,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 9966.7,
+            "media": 1.666667,
+            "expected": 9983.4,
+            "presented": 100,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 9983.5,
+            "media": 1.683333,
+            "expected": 10000.1,
+            "presented": 101,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 10000.1,
+            "media": 1.7,
+            "expected": 10016.7,
+            "presented": 102,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 10016.8,
+            "media": 1.716667,
+            "expected": 10033.4,
+            "presented": 103,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 10033.5,
+            "media": 1.733333,
+            "expected": 10050.2,
+            "presented": 104,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 10050.1,
+            "media": 1.75,
+            "expected": 10066.7,
+            "presented": 105,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 10066.8,
+            "media": 1.766667,
+            "expected": 10083.5,
+            "presented": 106,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 10083.5,
+            "media": 1.783333,
+            "expected": 10100.1,
+            "presented": 107,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 10100.1,
+            "media": 1.8,
+            "expected": 10116.8,
+            "presented": 108,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 10116.8,
+            "media": 1.816667,
+            "expected": 10133.5,
+            "presented": 109,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 10133.5,
+            "media": 1.833333,
+            "expected": 10150.1,
+            "presented": 110,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 10150.1,
+            "media": 1.85,
+            "expected": 10166.8,
+            "presented": 111,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 10166.7,
+            "media": 1.866667,
+            "expected": 10183.5,
+            "presented": 112,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 10183.5,
+            "media": 1.883333,
+            "expected": 10200.1,
+            "presented": 113,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 10200.1,
+            "media": 1.9,
+            "expected": 10216.7,
+            "presented": 114,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 10216.8,
+            "media": 1.916667,
+            "expected": 10233.4,
+            "presented": 115,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 10233.4,
+            "media": 1.933333,
+            "expected": 10250.1,
+            "presented": 116,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 10250.1,
+            "media": 1.95,
+            "expected": 10266.8,
+            "presented": 117,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 10266.7,
+            "media": 1.966667,
+            "expected": 10283.4,
+            "presented": 118,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 10283.4,
+            "media": 1.983333,
+            "expected": 10300.1,
+            "presented": 119,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 10316.8,
+            "media": 2,
+            "expected": 10316.8,
+            "presented": 120,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 10333.4,
+            "media": 2.033333,
+            "expected": 10350.2,
+            "presented": 122,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 10366.8,
+            "media": 2.066667,
+            "expected": 10383.4,
+            "presented": 124,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 10400.1,
+            "media": 2.1,
+            "expected": 10416.7,
+            "presented": 126,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 10416.8,
+            "media": 2.116667,
+            "expected": 10433.5,
+            "presented": 127,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 10433.5,
+            "media": 2.133333,
+            "expected": 10450.1,
+            "presented": 128,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 10450.1,
+            "media": 2.15,
+            "expected": 10466.8,
+            "presented": 129,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 10466.8,
+            "media": 2.166667,
+            "expected": 10483.4,
+            "presented": 130,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 10483.5,
+            "media": 2.183333,
+            "expected": 10500.1,
+            "presented": 131,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 10500.1,
+            "media": 2.2,
+            "expected": 10516.8,
+            "presented": 132,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 10516.8,
+            "media": 2.216667,
+            "expected": 10533.4,
+            "presented": 133,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 10533.5,
+            "media": 2.233333,
+            "expected": 10550.1,
+            "presented": 134,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 10550.1,
+            "media": 2.25,
+            "expected": 10566.7,
+            "presented": 135,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 10566.8,
+            "media": 2.266667,
+            "expected": 10583.4,
+            "presented": 136,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 10600.1,
+            "media": 2.3,
+            "expected": 10616.7,
+            "presented": 138,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 10616.7,
+            "media": 2.316667,
+            "expected": 10633.4,
+            "presented": 139,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 10633.5,
+            "media": 2.333333,
+            "expected": 10650.1,
+            "presented": 140,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 10666.8,
+            "media": 2.366667,
+            "expected": 10683.5,
+            "presented": 142,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 10683.4,
+            "media": 2.383333,
+            "expected": 10700.1,
+            "presented": 143,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 10700.1,
+            "media": 2.4,
+            "expected": 10716.7,
+            "presented": 144,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 10733.4,
+            "media": 2.416667,
+            "expected": 10750.1,
+            "presented": 145,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 10766.8,
+            "media": 2.433333,
+            "expected": 10766.7,
+            "presented": 146,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 10783.4,
+            "media": 2.466667,
+            "expected": 10800.1,
+            "presented": 148,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 10800.1,
+            "media": 2.483333,
+            "expected": 10816.8,
+            "presented": 149,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 10833.4,
+            "media": 2.516667,
+            "expected": 10850.1,
+            "presented": 151,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 10850,
+            "media": 2.533333,
+            "expected": 10866.8,
+            "presented": 152,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 10866.7,
+            "media": 2.55,
+            "expected": 10883.4,
+            "presented": 153,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 10883.4,
+            "media": 2.566667,
+            "expected": 10900.1,
+            "presented": 154,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 10900.1,
+            "media": 2.583333,
+            "expected": 10916.8,
+            "presented": 155,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 10916.7,
+            "media": 2.6,
+            "expected": 10933.4,
+            "presented": 156,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 10933.4,
+            "media": 2.616667,
+            "expected": 10950.1,
+            "presented": 157,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 10950.1,
+            "media": 2.633333,
+            "expected": 10966.8,
+            "presented": 158,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 10966.8,
+            "media": 2.65,
+            "expected": 10983.4,
+            "presented": 159,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 10983.4,
+            "media": 2.666667,
+            "expected": 11000.1,
+            "presented": 160,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 11000.1,
+            "media": 2.683333,
+            "expected": 11016.7,
+            "presented": 161,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 11016.7,
+            "media": 2.7,
+            "expected": 11033.5,
+            "presented": 162,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 11033.4,
+            "media": 2.716667,
+            "expected": 11050,
+            "presented": 163,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 11050.1,
+            "media": 2.733333,
+            "expected": 11066.8,
+            "presented": 164,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 11066.8,
+            "media": 2.75,
+            "expected": 11083.4,
+            "presented": 165,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 11083.4,
+            "media": 2.766667,
+            "expected": 11100.1,
+            "presented": 166,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 11100.1,
+            "media": 2.783333,
+            "expected": 11116.8,
+            "presented": 167,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 11116.8,
+            "media": 2.8,
+            "expected": 11133.4,
+            "presented": 168,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 11133.5,
+            "media": 2.816667,
+            "expected": 11150.1,
+            "presented": 169,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 11150,
+            "media": 2.833333,
+            "expected": 11166.7,
+            "presented": 170,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 11166.8,
+            "media": 2.85,
+            "expected": 11183.4,
+            "presented": 171,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 11183.4,
+            "media": 2.866667,
+            "expected": 11200,
+            "presented": 172,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 11200.1,
+            "media": 2.883333,
+            "expected": 11216.7,
+            "presented": 173,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 11216.8,
+            "media": 2.9,
+            "expected": 11233.4,
+            "presented": 174,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 11233.4,
+            "media": 2.916667,
+            "expected": 11250,
+            "presented": 175,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 11250.1,
+            "media": 2.933333,
+            "expected": 11266.8,
+            "presented": 176,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 11266.8,
+            "media": 2.95,
+            "expected": 11283.4,
+            "presented": 177,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 11283.4,
+            "media": 2.966667,
+            "expected": 11300.1,
+            "presented": 178,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 11300.1,
+            "media": 2.983333,
+            "expected": 11316.7,
+            "presented": 179,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 11316.7,
+            "media": 3,
+            "expected": 11333.4,
+            "presented": 180,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 11333.4,
+            "media": 3.016667,
+            "expected": 11350.1,
+            "presented": 181,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 11350.1,
+            "media": 3.033333,
+            "expected": 11366.7,
+            "presented": 182,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 11366.7,
+            "media": 3.05,
+            "expected": 11383.4,
+            "presented": 183,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 11383.4,
+            "media": 3.066667,
+            "expected": 11400.1,
+            "presented": 184,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 11400,
+            "media": 3.083333,
+            "expected": 11416.7,
+            "presented": 185,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 11416.7,
+            "media": 3.1,
+            "expected": 11433.3,
+            "presented": 186,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 11433.4,
+            "media": 3.116667,
+            "expected": 11450.1,
+            "presented": 187,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 11450.1,
+            "media": 3.133333,
+            "expected": 11466.7,
+            "presented": 188,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 11466.7,
+            "media": 3.15,
+            "expected": 11483.4,
+            "presented": 189,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 11483.4,
+            "media": 3.166667,
+            "expected": 11500.1,
+            "presented": 190,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 11500.1,
+            "media": 3.183333,
+            "expected": 11516.7,
+            "presented": 191,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 11516.8,
+            "media": 3.2,
+            "expected": 11533.4,
+            "presented": 192,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 11533.4,
+            "media": 3.216667,
+            "expected": 11550,
+            "presented": 193,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 11550.1,
+            "media": 3.233333,
+            "expected": 11566.8,
+            "presented": 194,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 11566.7,
+            "media": 3.25,
+            "expected": 11583.4,
+            "presented": 195,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 11583.4,
+            "media": 3.266667,
+            "expected": 11600,
+            "presented": 196,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 11600,
+            "media": 3.283333,
+            "expected": 11616.7,
+            "presented": 197,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 11616.7,
+            "media": 3.3,
+            "expected": 11633.4,
+            "presented": 198,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 11633.3,
+            "media": 3.316667,
+            "expected": 11650.1,
+            "presented": 199,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 11650.1,
+            "media": 3.333333,
+            "expected": 11666.8,
+            "presented": 200,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 11666.7,
+            "media": 3.35,
+            "expected": 11683.4,
+            "presented": 201,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 11683.4,
+            "media": 3.366667,
+            "expected": 11700.1,
+            "presented": 202,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 11700.1,
+            "media": 3.383333,
+            "expected": 11716.8,
+            "presented": 203,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 11716.7,
+            "media": 3.4,
+            "expected": 11733.4,
+            "presented": 204,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 11733.4,
+            "media": 3.416667,
+            "expected": 11750,
+            "presented": 205,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 11750,
+            "media": 3.433333,
+            "expected": 11766.8,
+            "presented": 206,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 11766.7,
+            "media": 3.45,
+            "expected": 11783.4,
+            "presented": 207,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 11783.4,
+            "media": 3.466667,
+            "expected": 11800.1,
+            "presented": 208,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 11800.1,
+            "media": 3.483333,
+            "expected": 11816.7,
+            "presented": 209,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 11816.7,
+            "media": 3.5,
+            "expected": 11833.4,
+            "presented": 210,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 11833.3,
+            "media": 3.516667,
+            "expected": 11850,
+            "presented": 211,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 11850.1,
+            "media": 3.533333,
+            "expected": 11866.7,
+            "presented": 212,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 11866.7,
+            "media": 3.55,
+            "expected": 11883.4,
+            "presented": 213,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 11883.3,
+            "media": 3.566667,
+            "expected": 11900.1,
+            "presented": 214,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 11900.1,
+            "media": 3.583333,
+            "expected": 11916.7,
+            "presented": 215,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 11916.7,
+            "media": 3.6,
+            "expected": 11933.4,
+            "presented": 216,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 11933.4,
+            "media": 3.616667,
+            "expected": 11950.1,
+            "presented": 217,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 11950,
+            "media": 3.633333,
+            "expected": 11966.7,
+            "presented": 218,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 11966.7,
+            "media": 3.65,
+            "expected": 11983.4,
+            "presented": 219,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 11983.4,
+            "media": 3.666667,
+            "expected": 12000,
+            "presented": 220,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 12000.1,
+            "media": 3.683333,
+            "expected": 12016.7,
+            "presented": 221,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 12016.7,
+            "media": 3.7,
+            "expected": 12033.4,
+            "presented": 222,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 12033.4,
+            "media": 3.716667,
+            "expected": 12050.1,
+            "presented": 223,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 12050,
+            "media": 3.733333,
+            "expected": 12066.7,
+            "presented": 224,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 12066.7,
+            "media": 3.75,
+            "expected": 12083.3,
+            "presented": 225,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 12083.4,
+            "media": 3.766667,
+            "expected": 12100.1,
+            "presented": 226,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 12100,
+            "media": 3.783333,
+            "expected": 12116.7,
+            "presented": 227,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 12116.7,
+            "media": 3.8,
+            "expected": 12133.4,
+            "presented": 228,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 12133.4,
+            "media": 3.816667,
+            "expected": 12150.1,
+            "presented": 229,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 12150,
+            "media": 3.833333,
+            "expected": 12166.7,
+            "presented": 230,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 12166.7,
+            "media": 3.85,
+            "expected": 12183.3,
+            "presented": 231,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 12183.3,
+            "media": 3.866667,
+            "expected": 12200,
+            "presented": 232,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 12200,
+            "media": 3.883333,
+            "expected": 12216.6,
+            "presented": 233,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 12216.7,
+            "media": 3.9,
+            "expected": 12233.4,
+            "presented": 234,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 12233.4,
+            "media": 3.916667,
+            "expected": 12250.1,
+            "presented": 235,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 12250.1,
+            "media": 3.933333,
+            "expected": 12266.7,
+            "presented": 236,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 12266.7,
+            "media": 3.95,
+            "expected": 12283.4,
+            "presented": 237,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 12283.3,
+            "media": 3.966667,
+            "expected": 12300,
+            "presented": 238,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 12300,
+            "media": 3.983333,
+            "expected": 12316.7,
+            "presented": 239,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 12316.7,
+            "media": 4,
+            "expected": 12333.4,
+            "presented": 240,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 12333.4,
+            "media": 4.016667,
+            "expected": 12350,
+            "presented": 241,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 12350,
+            "media": 4.033333,
+            "expected": 12366.7,
+            "presented": 242,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 12366.7,
+            "media": 4.05,
+            "expected": 12383.3,
+            "presented": 243,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 12383.3,
+            "media": 4.066667,
+            "expected": 12400,
+            "presented": 244,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 12400,
+            "media": 4.083333,
+            "expected": 12416.7,
+            "presented": 245,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 12416.7,
+            "media": 4.1,
+            "expected": 12433.3,
+            "presented": 246,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 12433.3,
+            "media": 4.116667,
+            "expected": 12450,
+            "presented": 247,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 12450,
+            "media": 4.133333,
+            "expected": 12466.7,
+            "presented": 248,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 12466.7,
+            "media": 4.15,
+            "expected": 12483.4,
+            "presented": 249,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 12483.4,
+            "media": 4.166667,
+            "expected": 12500.1,
+            "presented": 250,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 12500,
+            "media": 4.183333,
+            "expected": 12516.7,
+            "presented": 251,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 12516.7,
+            "media": 4.2,
+            "expected": 12533.3,
+            "presented": 252,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 12533.4,
+            "media": 4.216667,
+            "expected": 12550,
+            "presented": 253,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 12550,
+            "media": 4.233333,
+            "expected": 12566.7,
+            "presented": 254,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 12566.7,
+            "media": 4.25,
+            "expected": 12583.4,
+            "presented": 255,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 12583.3,
+            "media": 4.266667,
+            "expected": 12600,
+            "presented": 256,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 12600,
+            "media": 4.283333,
+            "expected": 12616.7,
+            "presented": 257,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 12616.6,
+            "media": 4.3,
+            "expected": 12633.4,
+            "presented": 258,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 12633.3,
+            "media": 4.316667,
+            "expected": 12650.1,
+            "presented": 259,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 12650,
+            "media": 4.333333,
+            "expected": 12666.6,
+            "presented": 260,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 12666.7,
+            "media": 4.35,
+            "expected": 12683.3,
+            "presented": 261,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 12683.4,
+            "media": 4.366667,
+            "expected": 12700,
+            "presented": 262,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 12700.1,
+            "media": 4.383333,
+            "expected": 12716.7,
+            "presented": 263,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 12716.7,
+            "media": 4.4,
+            "expected": 12733.3,
+            "presented": 264,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 12733.4,
+            "media": 4.416667,
+            "expected": 12750,
+            "presented": 265,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 12750,
+            "media": 4.433333,
+            "expected": 12766.7,
+            "presented": 266,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 12766.7,
+            "media": 4.45,
+            "expected": 12783.4,
+            "presented": 267,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 12783.4,
+            "media": 4.466667,
+            "expected": 12800,
+            "presented": 268,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 12800,
+            "media": 4.483333,
+            "expected": 12816.6,
+            "presented": 269,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 12816.7,
+            "media": 4.5,
+            "expected": 12833.3,
+            "presented": 270,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 12833.3,
+            "media": 4.516667,
+            "expected": 12850,
+            "presented": 271,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 12850,
+            "media": 4.533333,
+            "expected": 12866.7,
+            "presented": 272,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 12866.7,
+            "media": 4.55,
+            "expected": 12883.4,
+            "presented": 273,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 12883.3,
+            "media": 4.566667,
+            "expected": 12900,
+            "presented": 274,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 12900,
+            "media": 4.583333,
+            "expected": 12916.7,
+            "presented": 275,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 12916.6,
+            "media": 4.6,
+            "expected": 12933.3,
+            "presented": 276,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 12933.4,
+            "media": 4.616667,
+            "expected": 12950,
+            "presented": 277,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 12950,
+            "media": 4.633333,
+            "expected": 12966.6,
+            "presented": 278,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 12983.3,
+            "media": 4.65,
+            "expected": 12983.4,
+            "presented": 279,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 13000,
+            "media": 4.683333,
+            "expected": 13016.7,
+            "presented": 281,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 13016.6,
+            "media": 4.7,
+            "expected": 13033.4,
+            "presented": 282,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 13033.4,
+            "media": 4.716667,
+            "expected": 13050,
+            "presented": 283,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 13050,
+            "media": 4.733333,
+            "expected": 13066.6,
+            "presented": 284,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 13066.7,
+            "media": 4.75,
+            "expected": 13083.3,
+            "presented": 285,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 13083.3,
+            "media": 4.766667,
+            "expected": 13100,
+            "presented": 286,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 13100,
+            "media": 4.783333,
+            "expected": 13116.7,
+            "presented": 287,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 13133.3,
+            "media": 4.816667,
+            "expected": 13150,
+            "presented": 289,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 13166.7,
+            "media": 4.85,
+            "expected": 13183.4,
+            "presented": 291,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 13183.3,
+            "media": 4.866667,
+            "expected": 13200,
+            "presented": 292,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 13200,
+            "media": 4.883333,
+            "expected": 13216.6,
+            "presented": 293,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 13216.7,
+            "media": 4.9,
+            "expected": 13233.4,
+            "presented": 294,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 13233.3,
+            "media": 4.916667,
+            "expected": 13249.9,
+            "presented": 295,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 13250,
+            "media": 4.933333,
+            "expected": 13266.7,
+            "presented": 296,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 13266.6,
+            "media": 4.95,
+            "expected": 13283.4,
+            "presented": 297,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 13283.4,
+            "media": 4.966667,
+            "expected": 13299.9,
+            "presented": 298,
+            "phase": "approach"
+          },
+          {
+            "kind": "A",
+            "t": 13300,
+            "media": 4.983333,
+            "expected": 13316.7,
+            "presented": 299,
+            "phase": "approach"
+          },
+          {
+            "kind": "B",
+            "t": 13499.9,
+            "media": 0,
+            "expected": 13491.6,
+            "presented": 1,
+            "phase": "question"
+          },
+          {
+            "kind": "B",
+            "t": 13516.6,
+            "media": 0.016667,
+            "expected": 13533.3,
+            "presented": 2,
+            "phase": "question"
+          },
+          {
+            "kind": "B",
+            "t": 13550,
+            "media": 0,
+            "expected": 13553.5,
+            "presented": 3,
+            "phase": "question"
+          },
+          {
+            "kind": "B",
+            "t": 14166.7,
+            "media": 0.083333,
+            "expected": 14183.3,
+            "presented": 7,
+            "phase": "question"
+          },
+          {
+            "kind": "B",
+            "t": 14200,
+            "media": 0.133333,
+            "expected": 14216.7,
+            "presented": 9,
+            "phase": "question"
+          },
+          {
+            "kind": "B",
+            "t": 14283.3,
+            "media": 0.233333,
+            "expected": 14300,
+            "presented": 14,
+            "phase": "backlight"
+          },
+          {
+            "kind": "B",
+            "t": 14316.7,
+            "media": 0.266667,
+            "expected": 14333.3,
+            "presented": 16,
+            "phase": "backlight"
+          },
+          {
+            "kind": "B",
+            "t": 14349.9,
+            "media": 0.316667,
+            "expected": 14366.7,
+            "presented": 18,
+            "phase": "backlight"
+          },
+          {
+            "kind": "B",
+            "t": 14383.3,
+            "media": 0.35,
+            "expected": 14400,
+            "presented": 20,
+            "phase": "backlight"
+          },
+          {
+            "kind": "B",
+            "t": 14399.9,
+            "media": 0.366667,
+            "expected": 14416.6,
+            "presented": 21,
+            "phase": "backlight"
+          },
+          {
+            "kind": "B",
+            "t": 14433.3,
+            "media": 0.416667,
+            "expected": 14450,
+            "presented": 23,
+            "phase": "backlight"
+          },
+          {
+            "kind": "B",
+            "t": 14466.6,
+            "media": 0.45,
+            "expected": 14483.3,
+            "presented": 24,
+            "phase": "backlight"
+          },
+          {
+            "kind": "B",
+            "t": 14483.2,
+            "media": 0.466667,
+            "expected": 14500,
+            "presented": 25,
+            "phase": "backlight"
+          },
+          {
+            "kind": "B",
+            "t": 14500,
+            "media": 0.483333,
+            "expected": 14516.6,
+            "presented": 26,
+            "phase": "backlight"
+          },
+          {
+            "kind": "B",
+            "t": 14533.3,
+            "media": 0.533333,
+            "expected": 14550,
+            "presented": 28,
+            "phase": "backlight"
+          },
+          {
+            "kind": "B",
+            "t": 14549.9,
+            "media": 0.55,
+            "expected": 14566.6,
+            "presented": 29,
+            "phase": "backlight"
+          },
+          {
+            "kind": "B",
+            "t": 14566.6,
+            "media": 0.566667,
+            "expected": 14583.3,
+            "presented": 30,
+            "phase": "backlight"
+          },
+          {
+            "kind": "B",
+            "t": 14600,
+            "media": 0.616667,
+            "expected": 14616.6,
+            "presented": 32,
+            "phase": "backlight"
+          },
+          {
+            "kind": "B",
+            "t": 14616.6,
+            "media": 0.633333,
+            "expected": 14633.2,
+            "presented": 33,
+            "phase": "backlight"
+          },
+          {
+            "kind": "B",
+            "t": 14649.9,
+            "media": 0.666667,
+            "expected": 14666.6,
+            "presented": 35,
+            "phase": "backlight"
+          },
+          {
+            "kind": "B",
+            "t": 14666.6,
+            "media": 0.683333,
+            "expected": 14683.2,
+            "presented": 36,
+            "phase": "backlight"
+          },
+          {
+            "kind": "B",
+            "t": 14683.3,
+            "media": 0.716667,
+            "expected": 14699.9,
+            "presented": 37,
+            "phase": "backlight"
+          },
+          {
+            "kind": "B",
+            "t": 14716.6,
+            "media": 0.75,
+            "expected": 14733.2,
+            "presented": 39,
+            "phase": "backlight"
+          },
+          {
+            "kind": "B",
+            "t": 14733.2,
+            "media": 0.766667,
+            "expected": 14749.9,
+            "presented": 40,
+            "phase": "backlight"
+          },
+          {
+            "kind": "B",
+            "t": 14766.5,
+            "media": 0.816667,
+            "expected": 14783.3,
+            "presented": 42,
+            "phase": "backlight"
+          },
+          {
+            "kind": "B",
+            "t": 14783.2,
+            "media": 0.833333,
+            "expected": 14799.9,
+            "presented": 43,
+            "phase": "backlight"
+          },
+          {
+            "kind": "B",
+            "t": 14816.6,
+            "media": 0.866667,
+            "expected": 14833.2,
+            "presented": 45,
+            "phase": "backlight"
+          },
+          {
+            "kind": "B",
+            "t": 14833.3,
+            "media": 0.883333,
+            "expected": 14849.9,
+            "presented": 46,
+            "phase": "backlight"
+          },
+          {
+            "kind": "B",
+            "t": 14866.6,
+            "media": 0.933333,
+            "expected": 14883.3,
+            "presented": 48,
+            "phase": "backlight"
+          },
+          {
+            "kind": "B",
+            "t": 14883.2,
+            "media": 0.95,
+            "expected": 14899.9,
+            "presented": 49,
+            "phase": "backlight"
+          },
+          {
+            "kind": "B",
+            "t": 14933.2,
+            "media": 1.016667,
+            "expected": 14949.9,
+            "presented": 51,
+            "phase": "backlight"
+          },
+          {
+            "kind": "B",
+            "t": 14949.9,
+            "media": 1.033333,
+            "expected": 14966.6,
+            "presented": 52,
+            "phase": "backlight"
+          },
+          {
+            "kind": "B",
+            "t": 14966.6,
+            "media": 1.05,
+            "expected": 14983.3,
+            "presented": 53,
+            "phase": "backlight"
+          },
+          {
+            "kind": "B",
+            "t": 14999.9,
+            "media": 1.083333,
+            "expected": 15016.6,
+            "presented": 55,
+            "phase": "backlight"
+          },
+          {
+            "kind": "B",
+            "t": 15016.6,
+            "media": 1.116667,
+            "expected": 15033.2,
+            "presented": 56,
+            "phase": "backlight"
+          },
+          {
+            "kind": "B",
+            "t": 15049.9,
+            "media": 1.133333,
+            "expected": 15050,
+            "presented": 57,
+            "phase": "backlight"
+          },
+          {
+            "kind": "B",
+            "t": 15066.6,
+            "media": 1.166667,
+            "expected": 15083.3,
+            "presented": 59,
+            "phase": "backlight"
+          },
+          {
+            "kind": "B",
+            "t": 15099.9,
+            "media": 1.216667,
+            "expected": 15116.6,
+            "presented": 61,
+            "phase": "backlight"
+          },
+          {
+            "kind": "B",
+            "t": 15116.6,
+            "media": 1.233333,
+            "expected": 15133.2,
+            "presented": 62,
+            "phase": "backlight"
+          },
+          {
+            "kind": "B",
+            "t": 15149.9,
+            "media": 1.266667,
+            "expected": 15166.6,
+            "presented": 64,
+            "phase": "backlight"
+          },
+          {
+            "kind": "B",
+            "t": 15166.6,
+            "media": 1.316667,
+            "expected": 15199.9,
+            "presented": 66,
+            "phase": "backlight"
+          },
+          {
+            "kind": "B",
+            "t": 15199.9,
+            "media": 1.333333,
+            "expected": 15216.6,
+            "presented": 67,
+            "phase": "backlight"
+          },
+          {
+            "kind": "B",
+            "t": 15216.6,
+            "media": 1.35,
+            "expected": 15233.2,
+            "presented": 68,
+            "phase": "backlight"
+          },
+          {
+            "kind": "B",
+            "t": 15249.9,
+            "media": 1.383333,
+            "expected": 15266.6,
+            "presented": 70,
+            "phase": "backlight"
+          },
+          {
+            "kind": "B",
+            "t": 15266.6,
+            "media": 1.416667,
+            "expected": 15283.2,
+            "presented": 71,
+            "phase": "backlight"
+          },
+          {
+            "kind": "B",
+            "t": 15283.2,
+            "media": 1.433333,
+            "expected": 15300,
+            "presented": 72,
+            "phase": "backlight"
+          },
+          {
+            "kind": "B",
+            "t": 15316.5,
+            "media": 1.466667,
+            "expected": 15333.3,
+            "presented": 74,
+            "phase": "backlight"
+          },
+          {
+            "kind": "B",
+            "t": 15333.3,
+            "media": 1.483333,
+            "expected": 15349.9,
+            "presented": 75,
+            "phase": "backlight"
+          },
+          {
+            "kind": "B",
+            "t": 15349.9,
+            "media": 1.516667,
+            "expected": 15366.5,
+            "presented": 76,
+            "phase": "backlight"
+          },
+          {
+            "kind": "B",
+            "t": 15383.3,
+            "media": 1.55,
+            "expected": 15399.9,
+            "presented": 78,
+            "phase": "backlight"
+          },
+          {
+            "kind": "B",
+            "t": 15399.9,
+            "media": 1.566667,
+            "expected": 15416.6,
+            "presented": 79,
+            "phase": "backlight"
+          },
+          {
+            "kind": "B",
+            "t": 15416.5,
+            "media": 1.583333,
+            "expected": 15433.2,
+            "presented": 80,
+            "phase": "backlight"
+          },
+          {
+            "kind": "B",
+            "t": 15449.9,
+            "media": 1.633333,
+            "expected": 15466.6,
+            "presented": 82,
+            "phase": "backlight"
+          },
+          {
+            "kind": "B",
+            "t": 15483.2,
+            "media": 1.666667,
+            "expected": 15499.9,
+            "presented": 84,
+            "phase": "backlight"
+          },
+          {
+            "kind": "B",
+            "t": 15499.9,
+            "media": 1.683333,
+            "expected": 15516.5,
+            "presented": 85,
+            "phase": "backlight"
+          },
+          {
+            "kind": "B",
+            "t": 15533.2,
+            "media": 1.716667,
+            "expected": 15533.3,
+            "presented": 86,
+            "phase": "backlight"
+          },
+          {
+            "kind": "B",
+            "t": 15549.9,
+            "media": 1.75,
+            "expected": 15566.6,
+            "presented": 88,
+            "phase": "backlight"
+          },
+          {
+            "kind": "B",
+            "t": 15566.6,
+            "media": 1.766667,
+            "expected": 15583.2,
+            "presented": 89,
+            "phase": "backlight"
+          },
+          {
+            "kind": "B",
+            "t": 15599.9,
+            "media": 1.783333,
+            "expected": 15599.9,
+            "presented": 90,
+            "phase": "backlight"
+          },
+          {
+            "kind": "B",
+            "t": 15616.6,
+            "media": 1.816667,
+            "expected": 15616.6,
+            "presented": 91,
+            "phase": "backlight"
+          },
+          {
+            "kind": "B",
+            "t": 15649.9,
+            "media": 1.85,
+            "expected": 15649.9,
+            "presented": 93,
+            "phase": "backlight"
+          },
+          {
+            "kind": "B",
+            "t": 15683.3,
+            "media": 1.883333,
+            "expected": 15683.3,
+            "presented": 95,
+            "phase": "backlight"
+          },
+          {
+            "kind": "B",
+            "t": 15699.9,
+            "media": 1.916667,
+            "expected": 15699.9,
+            "presented": 96,
+            "phase": "backlight"
+          },
+          {
+            "kind": "B",
+            "t": 15716.6,
+            "media": 1.95,
+            "expected": 15733.2,
+            "presented": 98,
+            "phase": "backlight"
+          },
+          {
+            "kind": "B",
+            "t": 15733.2,
+            "media": 1.983333,
+            "expected": 15766.5,
+            "presented": 100,
+            "phase": "backlight"
+          },
+          {
+            "kind": "B",
+            "t": 15766.5,
+            "media": 2.016667,
+            "expected": 15783.3,
+            "presented": 101,
+            "phase": "backlight"
+          },
+          {
+            "kind": "B",
+            "t": 15799.9,
+            "media": 2.05,
+            "expected": 15816.5,
+            "presented": 103,
+            "phase": "backlight"
+          },
+          {
+            "kind": "B",
+            "t": 15816.6,
+            "media": 2.066667,
+            "expected": 15833.2,
+            "presented": 104,
+            "phase": "backlight"
+          },
+          {
+            "kind": "B",
+            "t": 15849.8,
+            "media": 2.116667,
+            "expected": 15866.6,
+            "presented": 106,
+            "phase": "backlight"
+          },
+          {
+            "kind": "B",
+            "t": 15866.5,
+            "media": 2.133333,
+            "expected": 15883.3,
+            "presented": 107,
+            "phase": "backlight"
+          },
+          {
+            "kind": "B",
+            "t": 15899.8,
+            "media": 2.166667,
+            "expected": 15916.5,
+            "presented": 109,
+            "phase": "backlight"
+          },
+          {
+            "kind": "B",
+            "t": 15916.6,
+            "media": 2.183333,
+            "expected": 15933.2,
+            "presented": 110,
+            "phase": "backlight"
+          },
+          {
+            "kind": "B",
+            "t": 15949.9,
+            "media": 2.233333,
+            "expected": 15966.5,
+            "presented": 112,
+            "phase": "backlight"
+          },
+          {
+            "kind": "B",
+            "t": 15966.6,
+            "media": 2.25,
+            "expected": 15983.2,
+            "presented": 113,
+            "phase": "backlight"
+          },
+          {
+            "kind": "B",
+            "t": 16016.5,
+            "media": 2.316667,
+            "expected": 16033.2,
+            "presented": 116,
+            "phase": "backlight"
+          },
+          {
+            "kind": "B",
+            "t": 16049.8,
+            "media": 2.35,
+            "expected": 16066.5,
+            "presented": 118,
+            "phase": "backlight"
+          },
+          {
+            "kind": "B",
+            "t": 16066.5,
+            "media": 2.366667,
+            "expected": 16083.2,
+            "presented": 119,
+            "phase": "backlight"
+          },
+          {
+            "kind": "B",
+            "t": 16116.6,
+            "media": 2.433333,
+            "expected": 16133.2,
+            "presented": 122,
+            "phase": "backlight"
+          },
+          {
+            "kind": "B",
+            "t": 16133.2,
+            "media": 2.45,
+            "expected": 16149.9,
+            "presented": 123,
+            "phase": "backlight"
+          }
+        ]
+      },
+      "returnProof": {
+        "arcBeat": "hero",
+        "arcMode": "trigger",
+        "runnerScene": "centered",
+        "runnerSourceProfile": "original-continuity",
+        "originalRunnerPacked": "true",
+        "originalNativeComposite": "true",
+        "nativeADirection": "reverse",
+        "runnerRefinement": "review-b02",
+        "arcLightStillReady": "false",
+        "arcApproachReady": "true",
+        "arcLightReady": "false",
+        "arcCut": "original",
+        "arcStatLayout": "columns",
+        "ownerHeroFocusSourcePixels": "8.000000",
+        "ownerHeroFocusPhase": "blurred",
+        "ownerHeroFocusComplete": "false",
+        "ownerHeroFocusCompletions": "1",
+        "nativeAHeld": "false",
+        "cameraFrame": "0",
+        "cameraTravel": "0.000000",
+        "originalSourceBottom": "856.00000",
+        "originalSourceLeft": "-460.13423",
+        "arcDirection": "forward",
+        "returnFromPortrait": "false",
+        "paintedCut": "false",
+        "arcLightHold": "false",
+        "arcProgress": "0.000",
+        "arcInput": "0.014",
+        "arcMediaPosition": "0.00/0.00",
+        "ownerPrimaryEntryPixelReady": "true",
+        "ownerHeroProjection": "{\"scale\":0.546166087962963,\"left\":-39.443749999999994,\"top\":127.0625}",
+        "ownerHeroPrelude": "idle",
+        "ownerHeroPreludeMix": "0",
+        "ownerHeroPreludeGate": "97",
+        "ownerPreludeLogVelocity": "0.360323",
+        "ownerPreludeSeconds": "0.9667",
+        "ownerHeroCaptureState": "{\"width\":864,\"height\":1080,\"ready\":4,\"seeking\":false,\"paused\":false,\"time\":1.6048}",
+        "ownerHeroRasterReads": "3",
+        "ownerHeroRasterCapturedFrame": "97",
+        "ownerHeroRasterHintFrame": "97",
+        "ownerHeroRasterVerifiedFrame": "97",
+        "ownerHeroRasterSubjectPixels": "1234",
+        "ownerHeroCaptureFrame": "97",
+        "ownerHeroCaptureProof": "actual-native-video-raster",
+        "ownerHeroCaptureFailure": "",
+        "ownerHeroCaptureWaiting": "false",
+        "ownerLiveHandoff": "false",
+        "arcIntent": "1",
+        "ownerLivePresentedMedia": "1.716667",
+        "ownerLiveElapsed": "0.100000",
+        "approachSource": "video",
+        "originalBridgeClockBlocked": "false",
+        "heldApproach": "true",
+        "arcPixelVerifiedEndpoint": "reverse:0",
+        "endpointSurface": "video",
+        "nativeHeroReturnCover": "false",
+        "nativeHeroReturnStatus": "presented",
+        "nativeHeroReturnKind": "reverse",
+        "nativeHeroReturnPresentedFrame": "97",
+        "nativeHeroReturnAcquireFrame": "97",
+        "ownerHeroCanonicalSeeks": "2",
+        "ownerHeroCanonicalSeekCycles": "1",
+        "ownerHeroCanonicalAwaySettled": "true",
+        "nativeHeroReturnNativeReady": "true",
+        "nativeHeroReturnCoverCommitted": "true",
+        "nativeHeroReturnPoseLocked": "false",
+        "nativeHeroReturnPoseActualFrame": "97",
+        "nativeHeroReturnPoseProof": "native-raster-byte-identical-paused",
+        "nativeHeroReturnResumeRequested": "true",
+        "arcReturned": "true",
+        "ownerHeroCanonicalCandidateFrame": "97",
+        "ownerHeroCanonicalSeekSettled": "true",
+        "ownerHeroSeekReclaimedPause": "1",
+        "ownerHeroSeekEventCount": "2",
+        "ownerHeroSeekEventState": "{\"epoch\":5,\"lockEpoch\":5,\"currentEpoch\":5,\"sameLock\":true,\"sourceSame\":true,\"pausedBefore\":true,\"paused\":true,\"seeking\":false,\"currentTime\":1.620833,\"requestedFrame\":97,\"final\":true,\"reclaimedPause\":false}",
+        "ownerHeroSeekEventIgnoredReason": "",
+        "ownerHeroRasterReturnMatch": "true",
+        "ownerHeroRasterSettlementMatch": "true"
+      },
+      "pass": true
+    }
+  ]
+}

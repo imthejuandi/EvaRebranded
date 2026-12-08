@@ -1,6 +1,6 @@
 # Running focus before the zoom — 8 December 2026
 
-This revision is restricted to the existing original-source review route in English and Spanish. Main, Vercel, customer domain and all lower landing content remain unchanged. Release identity is recorded separately after successful native publication.
+This revision is restricted to the existing original-source review route in English and Spanish. Main, Vercel, customer domain and all lower landing content remain unchanged. Published as public review Site117, UI `cfe0a4f99ceeae27e0a473ba7612cd0b9114aecf`. [English review](https://eva-content-review.jdlagop.chatgpt.site/en/review/runner-original-continuity?v=117) · [Spanish review](https://eva-content-review.jdlagop.chatgpt.site/es/review/runner-original-continuity?v=117). Both live routes and compiled references match; the new live media full hash matches;12 live browser checks pass. Later documentation-only commits are separate.
 
 The owner supersedes zooming while blurred: **clear running first, then zoom**. The exact original prewebsite-defocus full-body footage now owns both opening appearances. One native decoder runs through 15 focus frames (250ms), six fully clear frames (100ms), and only then the existing gradual straight zoom. There is no URL replacement, seek, pause or static cover during the focus change. All source presentation times remain frame/60 at original 1× cadence.
 
