@@ -1,0 +1,7 @@
+# Lighter widget text — 8 December 2026
+
+The owner found the text inside widgets2and3too heavy. This supersedes the previous800question/emphasis treatment. Alex and Trend now use real Hanken Light300for explanatory and expanded body copy,600for questions/sparse emphasis, and400for marker labels/status/prior values/comparison label. Small metadata, disclosures and the established italic aside retain400for legibility. No opacity reduction, font-size or spacing changes were introduced.
+
+The34,460byte Light face is instantiated from the same cached original Google Fonts Hanken variable source under the existing OFLlicense. Its OS/2weight is300. The scoped CSSfamily alias `EVA Hanken Light` prevents enabling that lighter weight for unrelated site elements. Regular/semibold remain the existing Hanken assets; exterior typography and the three600×664desktop shells are preserved.
+
+TypeScript/build pass. Design reviewed actual English desktop, Spanish phone and expanded context renders; content/translation wording is unchanged. Final8EN/ESprofiles confirm the scoped300face loads, clean wrapping and uniform600×664desktop sizes. The independent review passes actual300/600/400font selection, state/enlarged-text checks and58sampledcontrast runs (minimum4.607:1). Publication is recorded in the accompanying JSON. The review remains separate from the other chat’s upper-page work,main and the shared public Site. Physical-device rendering is untested.

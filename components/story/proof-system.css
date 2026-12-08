@@ -1,5 +1,5 @@
 /* Shared roles for the landing's compact evidence chapters. */
-@font-face{font-family:'EVA Hanken Emphasis';src:url('/fonts/hanken-grotesk-extrabold.woff') format('woff');font-style:normal;font-weight:800;font-display:swap}
+@font-face{font-family:'EVA Hanken Light';src:url('/fonts/hanken-grotesk-light.woff') format('woff');font-style:normal;font-weight:300;font-display:swap}
 .range-proof,.biomarker-lab,.trend-story{
  --proof-title-size:44px;
  --proof-title-leading:1.08;
@@ -29,9 +29,9 @@
 .range-proof ::selection,.biomarker-lab ::selection,.trend-story ::selection{background:#e9a067;color:#0b1010}
 .proof-section-lead{font-size:18px;font-weight:400;line-height:28px;letter-spacing:normal;color:#50584d;max-width:44ch;margin:var(--proof-space-related) 0 0}
 .proof-section-lead strong{font-family:'EVA Hanken',Arial,sans-serif;font-weight:600}
-.proof-explanation-title{font-family:'EVA Hanken Emphasis','EVA Hanken',Arial,sans-serif;font-size:var(--proof-question-size);font-weight:800;line-height:var(--proof-question-leading);letter-spacing:-.015em;margin:0 0 var(--proof-space-heading);text-wrap:balance;text-shadow:none}
-.proof-explanation-copy{font-size:var(--proof-body-size);font-weight:400;line-height:26px;letter-spacing:.005em;margin:0;max-width:60ch;color:#fffdf6;text-shadow:none}
-.proof-explanation-copy strong{font-family:'EVA Hanken Emphasis','EVA Hanken',Arial,sans-serif;font-weight:800;color:#fffdf6}
+.proof-explanation-title{font-family:'EVA Hanken',Arial,sans-serif;font-size:var(--proof-question-size);font-weight:600;line-height:var(--proof-question-leading);letter-spacing:-.015em;margin:0 0 var(--proof-space-heading);text-wrap:balance;text-shadow:none}
+.proof-explanation-copy{font-family:'EVA Hanken Light','EVA Hanken',Arial,sans-serif;font-size:var(--proof-body-size);font-weight:300;line-height:26px;letter-spacing:.005em;margin:0;max-width:60ch;color:#fffdf6;text-shadow:none}
+.proof-explanation-copy strong{font-family:'EVA Hanken',Arial,sans-serif;font-weight:600;color:#fffdf6}
 .proof-copy-group{display:block}
 .proof-copy-group+.proof-copy-group{margin-top:var(--proof-space-heading)}
 .range-proof-story h2,.guided-feature-heading h2,.trend-story-heading h2{overflow-wrap:anywhere}

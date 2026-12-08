@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-08",
+  "branch": "fix/uniform-biomarker-widgets-20261208",
+  "previous_ui_commit": "9d430340c605d465d2bc2d1d253d9d9677ad7618",
+  "owner_request": "Use thinner fonts for the text inside widgets2and3; current text feels too heavy.",
+  "scope": "Weight-only adjustment within Alex and Trend glass. Existing sizes, line heights, grouping, gaps,664desktop shell, wording, data and controls preserved.",
+  "roles": {
+    "explanation_and_expanded_body": "Real Hanken Light300,16/26. Scoped CSSalias EVA Hanken Light prevents changing other existing300requests elsewhere.",
+    "question_and_sparse_emphasis": "Existing Hanken600,downfrom800; question24/30 retained.",
+    "marker_status_prior_values_and_CTA": "Existing Hanken400,downfrom600.",
+    "small_metadata_disclosures_and_italic_aside": "Existing400 retained for legibility.",
+    "exterior": "Typography outside the two widgets unchanged."
+  },
+  "font": {
+    "asset": "public/fonts/hanken-grotesk-light.woff",
+    "bytes": 34460,
+    "sha256": "34943aa54dc3ab5a161aae1ae0d5aefc11571ff61e9ced638236392f268b6045",
+    "actual_OS2_weight": 300,
+    "source": "Cached original Google Fonts HankenGrotesk-variable.ttf from prior scoped font work",
+    "source_sha256": "813b3f8fa0965405669a89b38e51bbefd95eef6b8e20d1cb2d8c10cce062662f",
+    "process": "fontTools instantiateVariableFont(wght=300,updateFontNames=True),WOFF export; no synthesized CSS weight.",
+    "license": "Existing public/fonts/OFL-Hanken-Grotesk.txt (SIL OFL1.1) retained.",
+    "delivery": "font-display:swap; requested only by scoped explanation/context roles."
+  },
+  "application_file_sha256": {
+    "components/story/proof-system.css": "4bdaeeabc31f26fac51bc689cd3eb23aa7beb19b6d1a2d28b94c412f6094e3a1",
+    "components/story/guided-result-story.css": "6d405ada3770825a8f99026df072667d7ac4394f2cce1cbf5e1c91d3681e4eb4",
+    "components/story/trend-story-section.css": "724908ab4ae44d3f8a85934914c395b0ab4d9eabb956547e64a5299527eae41f",
+    "public/fonts/hanken-grotesk-light.woff": "34943aa54dc3ab5a161aae1ae0d5aefc11571ff61e9ced638236392f268b6045"
+  },
+  "checks": {
+    "typescript": "PASS",
+    "production_build": "PASS",
+    "profiles": "PASS8EN/ES profiles1440/1024/393/320; actual scoped300face loaded in each; no errors/overflow/clipping; desktopall600×664",
+    "design": "PASS actualEN1440/ES393andexpandedcontext; lighter and readable",
+    "content": "No content/translation issue; no wording/phrase/data/component changes",
+    "independent": "PASS actual300/600/400faces, alias fontHTTP200, currentbody/expanded roles, EN/ESwrapping/Advanced/history/enlargedtext;58sampledcontrast runsPASSminimum4.607:1. Bounded LinuxChromium evidence,notowneracceptance.",
+    "impeccable": [],
+    "physical_devices": "NOT TESTED"
+  },
+  "isolation": "Hero/runner,main,shared public review Site and exterior chapter typography unchanged. Same owner-private widget Site update pending final checks."
+}
