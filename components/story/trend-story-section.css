@@ -6,8 +6,8 @@
 .trend-story-result{grid-area:instrument;align-self:start;min-width:0;width:100%;max-width:var(--proof-widget-width);justify-self:center}
 .trend-instrument.guided-instrument{min-width:0;--bio-glass-radius:44px;border-radius:var(--bio-glass-radius);padding:24px 28px 16px;margin:0}
 .trend-instrument-head{display:flex;align-items:center;justify-content:space-between;gap:var(--proof-space-group)}
-.trend-instrument-head h3{font-size:20px;line-height:1.2;font-weight:600;letter-spacing:normal;margin:0}
-.trend-focus-label{display:block;font-size:var(--proof-meta-size);font-weight:600;line-height:1.4;margin-top:4px}
+.trend-instrument-head h3{font-size:18px;line-height:22px;font-weight:600;letter-spacing:normal;margin:0}
+.trend-focus-label{display:block;font-size:var(--proof-meta-size);font-weight:400;line-height:18px;margin-top:4px}
 .trend-focus-value{margin:0;flex-shrink:0}
 .trend-focus-value>span[aria-hidden]{display:flex;align-items:flex-end;gap:var(--proof-space-tight)}
 .trend-focus-value.guided-value .dot-number{display:block;width:auto;height:58px;max-width:116px;color:#fffdf6;filter:drop-shadow(0 0 6px #fffdf61a)}
@@ -37,9 +37,9 @@
 .trend-reading-labels strong{display:block;font-size:var(--proof-body-size);font-weight:400;line-height:var(--proof-body-leading);margin:0;letter-spacing:normal;font-variant-numeric:tabular-nums}
 .trend-reading-labels>li[data-history-reading=false] strong{font-weight:600}
 .trend-insight{border-top:1px solid #fffdf64d;padding-block:var(--proof-space-group) var(--proof-space-related);margin-top:0}
-.trend-interpretation{color:#fffdf6;text-wrap:pretty}
+.trend-interpretation{text-wrap:pretty}
 .trend-context-details{border-top:1px solid #fffdf64d;margin-top:auto}
-.trend-context-details>summary{cursor:pointer;min-height:44px;display:flex;align-items:center;justify-content:space-between;gap:var(--proof-space-related);font-size:var(--proof-body-size);font-weight:400;line-height:1.4;padding:8px 0;list-style:none}
+.trend-context-details>summary{cursor:pointer;min-height:44px;display:flex;align-items:center;justify-content:space-between;gap:var(--proof-space-related);font-size:14px;font-weight:400;line-height:20px;padding:8px 0;list-style:none}
 .trend-context-details>summary::-webkit-details-marker{display:none}
 .trend-context-details>summary>svg{width:18px;height:18px;flex:none;transition:rotate 180ms}
 .trend-context-details[open]>summary>svg{rotate:180deg}

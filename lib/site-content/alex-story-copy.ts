@@ -37,8 +37,8 @@ export const alexStoryCopy = {
       advanced: 'hs-CRP is a nonspecific marker of inflammation. Alex’s result is higher than his prior reading. Recent strenuous exercise could have contributed to a transient rise, but a single measurement cannot establish its cause or whether it persists.',
     },
     paragraphEmphasis: {
-      simple: ['Alex’s level went up', 'his training could be part of the story', 'One result alone can’t tell us why'],
-      advanced: ['nonspecific marker of inflammation', 'could have contributed to a transient rise', 'cannot establish its cause or whether it persists'],
+      simple: ['his training could be part of the story'],
+      advanced: ['could have contributed to a transient rise'],
     },
     history: 'Results up to this reading',
     limit: 'Context informs the interpretation. It does not prove the cause.',
@@ -64,8 +64,8 @@ export const alexStoryCopy = {
       advanced: 'La hs-CRP es un marcador inespecífico de inflamación. El resultado de Alex es superior al anterior. El ejercicio intenso reciente pudo contribuir a una elevación transitoria, pero una sola medición no permite determinar su causa ni si persiste.',
     },
     paragraphEmphasis: {
-      simple: ['El nivel de Alex subió', 'el ejercicio pudo influir', 'Un solo resultado no dice por qué subió'],
-      advanced: ['marcador inespecífico de inflamación', 'pudo contribuir a una elevación transitoria', 'no permite determinar su causa ni si persiste'],
+      simple: ['el ejercicio pudo influir'],
+      advanced: ['pudo contribuir a una elevación transitoria'],
     },
     history: 'Resultados hasta esta lectura',
     limit: 'El contexto orienta la interpretación. No demuestra la causa.',

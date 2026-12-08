@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-08",
+  "branch": "fix/uniform-biomarker-widgets-20261208",
+  "previous_ui_commit": "c6f09dbc42561dfb94000f4abea26566f15c841b",
+  "scope": "Complete typography role reset for Alex and Trend explanations and outer leads, preserving wording, numeric fixtures and native manual comparison.",
+  "application_file_sha256": {
+    "components/story/proof-system.css": "ee06f8e3820946e51c1a16f7c14b0c2ee7ecc684131cdecff3e76822d15ca9bc",
+    "components/story/guided-result-story.css": "0b2a9aa47e2250846a2747aed4a834618878c2046c14f01f2dbbdaf34f529aee",
+    "components/story/trend-story-section.css": "1df3b4ecb200fa09992e2980aad1e5a7c0af53b1ad0bb47b01703bc04eb9cf55",
+    "lib/site-content/alex-story-copy.ts": "4afa06582fb59e0ad904eafd2b1d4edf3c2ce3ddd81163a0f46c413467052fd9",
+    "lib/site-content/trend-story-copy.ts": "6675321b23779787a3cad07d3d3371c0b60135a96cddb9f967bc7e8474297b4f"
+  },
+  "roles": {
+    "chapter": "Hanken60044/47.52desktop34/36.72phone plus existing Georgia italic accent",
+    "lead": "Hanken40018/28; one baseline phrase600",
+    "question": "Georgia roman40026/32desktop24/30phone;16px to body",
+    "body": "Hanken40016/26, .005em tracking, warm white; sparse actual800emphasis",
+    "data_label": "Hanken60018/22",
+    "status": "Hanken60014/20",
+    "metadata": "Hanken40012/18",
+    "aside": "Georgia italic40014px",
+    "footer": "Hanken40014/20,44px target",
+    "action": "Hanken60016/24,44px target, centered"
+  },
+  "uniform_desktop": "600×640; disclosures and enlarged text grow naturally",
+  "checks": {
+    "typescript": "PASS",
+    "production_build": "PASS",
+    "profiles": 8,
+    "widths": [
+      1440,
+      1024,
+      393,
+      320
+    ],
+    "locales": [
+      "en",
+      "es"
+    ],
+    "browser_passed": true,
+    "failures": [],
+    "errors": [],
+    "tracked_trend": "PASS EN1440/ES375; unrelated full landing suite not run",
+    "impeccable_final": [],
+    "independent": "Pending final report",
+    "physical_device": "NOT TESTED"
+  },
+  "isolation": "Hero, runner, main and shared public review Site unchanged. Separate owner-private widget review Site appgprj_6b18132cc0448191b44a61a0906043f9 is being prepared.",
+  "preview_limit": "Sites managed-preview relay startup failed. Do not substitute a server for that Site; source app browser QA and native publication/HTTP verification are separate."
+}
