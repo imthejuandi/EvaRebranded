@@ -1,6 +1,6 @@
-# Current owner correction — one shared blur-to-clear handoff
+# Published current correction — Site126 shared blur-to-clear handoff
 
-Read docs/runner-equal-handoff-20261208.md. Mobile outgoing H now follows the incoming M0..12 measured uniform optical camera, with one twelve-frame quintic opacity/focus clock. Do not change M footage/1x/native camera/end pose, approved original B02, original hero before the gesture, desktop shared-pace engine or lower chapters. Pending iOS recovery fixes are retained. New final build/browser/publication receipt is required; historical Site125 is not completion evidence. Never claim pure-camera ground truth, physical Safari or universal frame-perfect playback from model checks.
+Read docs/runner-equal-handoff-20261208.md. Mobile outgoing H now follows the incoming M0..12 measured uniform optical camera, with one twelve-frame quintic opacity/focus clock. Do not change M footage/1x/native camera/end pose, approved original B02, original hero before the gesture, desktop shared-pace engine or lower chapters. Pending iOS recovery fixes are retained. Published public review Site126/native succeeded, UI7740deca63da1ebea2237a8c6918cb56771e51c4; release docs/runner-equal-handoff-release-20261208.json. All68 scoped critical checks, both148-paint independent reviews, live EN/ES and all36 compiled hashes pass. Historical Site125 is not this release. Later docs-only HEAD is separate. Never claim pure-camera ground truth, physical Safari or universal frame-perfect playback from model checks.
 
 # Current owner-reported iPhone failure — Site125 reopened
 

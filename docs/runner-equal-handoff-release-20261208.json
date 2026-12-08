@@ -1,0 +1,75 @@
+{
+  "status": "PUBLISHED_SITE126_NATIVE_SUCCEEDED_AND_LIVE_VERIFIED",
+  "project_id": "appgprj_6ae2409926cc819180f1453af398551d",
+  "version_number": 126,
+  "version_id": "appgprj_6ae2409926cc819180f1453af398551d~appgver_5c506158304c819193ca39be656b935f",
+  "deployment_id": "appgdep_6b18963bc16481919924c9e9cd5a2f0d",
+  "ui_commit": "7740deca63da1ebea2237a8c6918cb56771e51c4",
+  "url": "https://eva-content-review.jdlagop.chatgpt.site",
+  "urls": {
+    "en": "https://eva-content-review.jdlagop.chatgpt.site/en",
+    "es": "https://eva-content-review.jdlagop.chatgpt.site/es"
+  },
+  "native_save": {
+    "id": "appgprj_6ae2409926cc819180f1453af398551d~appgver_5c506158304c819193ca39be656b935f",
+    "project_id": "appgprj_6ae2409926cc819180f1453af398551d",
+    "version_number": 126,
+    "source": {
+      "commit_sha": "7740deca63da1ebea2237a8c6918cb56771e51c4"
+    },
+    "archive_storage": {
+      "archive_format": "tar",
+      "sediment_file_id": "file_000000000b0c822f81380fb1dbfcf950",
+      "content_hash": "sha256:886daab5dfea2facc3616bc9fe82bec4aed284282ffec150c5443eb530566a0c",
+      "size_bytes": 266403840,
+      "file_count": 985
+    },
+    "screenshot_url": null,
+    "deployment_id": null
+  },
+  "native_deployment": {
+    "id": "appgdep_6b18963bc16481919924c9e9cd5a2f0d",
+    "project_id": "appgprj_6ae2409926cc819180f1453af398551d",
+    "title": "EVA Content Review",
+    "version_id": "appgprj_6ae2409926cc819180f1453af398551d~appgver_5c506158304c819193ca39be656b935f",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://eva-content-review.jdlagop.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "site---6ae2409926cc819180f1453af398551d",
+    "failure_message": null,
+    "env_set_revision": 0,
+    "updated_at": "2026-12-08T23:44:09.428688+00:00"
+  },
+  "review_rounds": 2,
+  "final_build_session": 6227,
+  "controller_sha256": "6b323225440373c3ff60c99c3c3747a23cc655e7f5856d6568c1b1e2ff32a1d4",
+  "handoff_seconds": 0.5,
+  "native_overlap_frames": 12,
+  "native_fps": 24,
+  "critical_checks": {
+    "passed": 68,
+    "total": 68
+  },
+  "actual_retained_entry_paints_reviewed_by_two_independent_agents": 148,
+  "compiled_live_references_matched": 36,
+  "approved_source_sha256": "226f3438a8af480a8e7de15e212cf5b79eb0bede5eeb873a6502bbc86313297a",
+  "approved_original_backlight_sha256": "4ce20dce98f0c7c179631c640361f903eaa96cb386cf2ff915805b878da297af",
+  "credits_spent": 0,
+  "production_main_vercel_unchanged": true,
+  "physical_iphone_safari_verified": false,
+  "limits": [
+    "Empirical optical camera model and original photographic motion trails remain; no calibrated exact pixel-velocity claim.",
+    "Native24fps source; strict desktop Cloud-renderer callback cadence diagnostic failed and universal zero-drop playback is not certified.",
+    "Compact320px copy overlaps part of the lower profile; rare early-overlap-error return guard is source-reviewed rather than dynamically injected.",
+    "WPE touch-default document panning is unavailable in the blank control as well; native onward keyboard release and Chromium touch scroll are separately proved.",
+    "A deliberate both-source reverse outage can need a second trusted retry; held-photo150..173 authority is distinct from literal last-rVFC150."
+  ],
+  "evidence": {
+    "final_qa": "docs/runner-equal-handoff-20261208/FINAL-QA-SUMMARY.json",
+    "live_http": "docs/runner-equal-handoff-20261208/LIVE-HTTP-IDENTITY.json",
+    "package": "docs/runner-equal-handoff-20261208/PACKAGE.json"
+  },
+  "documentation_head": "Later documentation-only commits do not change this deployed UI commit."
+}

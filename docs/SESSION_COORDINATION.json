@@ -1494,7 +1494,7 @@
     "later_documentation_head_is_not_new_ui": true
   },
   "mobile_ios_recovery_20261208": {
-    "status": "FINAL6227_QA_PASSED_AWAITING_NATIVE_REVIEW_PUBLICATION",
+    "status": "PUBLISHED_SITE126_NATIVE_SUCCEEDED_LIVE_VERIFIED",
     "owner_device_failure_baseline": 125,
     "baseline_ui": "ed7584067c9f522a8841a42ad928719ed838121f",
     "actual_iphone_failure_signal": "not_logged_unique_cause_unknown",
@@ -1503,10 +1503,21 @@
     "brief": "docs/mobile-ios-recovery-20261208.md",
     "physical_iphone_verified": false,
     "same_origin_static_206_supported": false,
-    "primary_cdns_mp4_206_hash_verified": true
+    "primary_cdns_mp4_206_hash_verified": true,
+    "ui_commit": "7740deca63da1ebea2237a8c6918cb56771e51c4",
+    "version_id": "appgprj_6ae2409926cc819180f1453af398551d~appgver_5c506158304c819193ca39be656b935f",
+    "version_number": 126,
+    "deployment_id": "appgdep_6b18963bc16481919924c9e9cd5a2f0d",
+    "urls": {
+      "en": "https://eva-content-review.jdlagop.chatgpt.site/en",
+      "es": "https://eva-content-review.jdlagop.chatgpt.site/es"
+    },
+    "release": "docs/runner-equal-handoff-release-20261208.json",
+    "live_all36_compiled_hashes_match": true,
+    "next": "Review ordinary EN/ES preview on physical phone/Mac; keep approved assets and protected lower chapters. Later docs HEAD is not a new UI release."
   },
   "runner_equal_handoff_20261208": {
-    "status": "FINAL_QA_PASSED_AWAITING_NATIVE_REVIEW_PUBLICATION",
+    "status": "PUBLISHED_SITE126_NATIVE_SUCCEEDED_LIVE_VERIFIED",
     "document": "docs/runner-equal-handoff-20261208.md",
     "controllerSHA256": "6b323225440373c3ff60c99c3c3747a23cc655e7f5856d6568c1b1e2ff32a1d4",
     "calibrationSHA256": "c76c3e08a1d25c2a536bad0ad25d7b55dd29c905205fccc759665ed1179a95b8",
@@ -1524,6 +1535,16 @@
       "/en",
       "/es"
     ],
-    "next": "Publish exact checked build to existing public review Site, then record returned native IDs and live hashes."
+    "next": "Review ordinary EN/ES preview on physical phone/Mac; keep approved assets and protected lower chapters. Later docs HEAD is not a new UI release.",
+    "ui_commit": "7740deca63da1ebea2237a8c6918cb56771e51c4",
+    "version_id": "appgprj_6ae2409926cc819180f1453af398551d~appgver_5c506158304c819193ca39be656b935f",
+    "version_number": 126,
+    "deployment_id": "appgdep_6b18963bc16481919924c9e9cd5a2f0d",
+    "urls": {
+      "en": "https://eva-content-review.jdlagop.chatgpt.site/en",
+      "es": "https://eva-content-review.jdlagop.chatgpt.site/es"
+    },
+    "release": "docs/runner-equal-handoff-release-20261208.json",
+    "live_all36_compiled_hashes_match": true
   }
 }
