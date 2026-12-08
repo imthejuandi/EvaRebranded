@@ -70,7 +70,8 @@ function createNativeCompositeRunnerBridge(
     &&pictureTop===130&&pictureHeight===1080&&stampLeft===1984&&packed.gateFrame===16;
   const probe=document.createElement('canvas');probe.width=2;probe.height=9;
   const context=probe.getContext('2d',{alpha:false,willReadFrequently:true});
-  type Receipt={source:string;epoch:number;frame:number;presentation:number|null;started:boolean};
+  type Receipt={source:string;epoch:number;frame:number;presentation:number|null;started:boolean;
+    packetAt:number;wasPaused:boolean;resumedAt:number|null;rejected:number|null};
   const admissions=new Map<boolean,Receipt>(),epochs=[0,0];
   let disposed=false,preparedGate=-1,endpointSerial=0,admissionReads=0,activeDirection:boolean|null=null;
   let receipt:{reverse:boolean;source:string;epoch:number;frame:number;presentation:number|null;provenance:string}|null=null;
@@ -108,7 +109,8 @@ function createNativeCompositeRunnerBridge(
     canvas.dataset.originalBridgeAdmissionDirection=reversing?'reverse':'forward';
     if(valid){
       const video=videoFor(reversing)!;
-      admissions.set(reversing,{source:sourceOf(video),epoch:epochs[reversing?1:0],frame,presentation:null,started:false});
+      admissions.set(reversing,{source:sourceOf(video),epoch:epochs[reversing?1:0],frame,presentation:null,started:false,
+        packetAt:performance.now(),wasPaused:video.paused,resumedAt:null,rejected:null});
     }else invalidatePresentation(reversing);
     return valid;
   };
@@ -116,7 +118,7 @@ function createNativeCompositeRunnerBridge(
     receipt=null;canvas.dataset.originalBridgeError=reason;canvas.dataset.originalBridgeSourceFrame='';
     canvas.dataset.originalBridgeSourceProvenance='unavailable';return null;
   };
-  const presentedFrame=(reversing=false,presentationSerial?:number,sourceFrameHint?:number):number|null=>{
+  const presentedFrame=(reversing=false,presentationSerial?:number,sourceFrameHint?:number,presentationAt?:number):number|null=>{
     if(status(reversing)!=='ready')return fail('Native composite primary decoder is not ready');
     if(activeDirection!==null&&activeDirection!==reversing)invalidatePresentation(reversing);
     activeDirection=reversing;
@@ -128,6 +130,12 @@ function createNativeCompositeRunnerBridge(
     const video=videoFor(reversing)!,source=sourceOf(video),epoch=epochs[reversing?1:0];
     if(admitted.source!==source||admitted.epoch!==epoch)return fail('Native presentation admission belongs to a different source epoch');
     let frame=admitted.frame,presentation:number|null=null,provenance='pixel-admission';
+    const now=performance.now();
+    // currentTime is exclusively a starvation guard. It never supplies a
+    // camera frame, advances a presentation, or substitutes for primary rVFC.
+    const mediaAhead=(sourceFrame:number)=>{
+      try{return video.currentTime-(reversing?299-sourceFrame:sourceFrame)/60>2/60+.001;}catch{return false;}
+    };
     if(presentationSerial!==undefined||sourceFrameHint!==undefined){
       if(typeof presentationSerial!=='number'||!Number.isSafeInteger(presentationSerial)||presentationSerial<0
         ||typeof sourceFrameHint!=='number'||!Number.isInteger(sourceFrameHint)||sourceFrameHint<0||sourceFrameHint>299)
@@ -135,8 +143,22 @@ function createNativeCompositeRunnerBridge(
       presentation=presentationSerial;frame=sourceFrameHint;provenance='native-presentation';
       if(admitted.presentation!==null&&(presentation<admitted.presentation||presentation===admitted.presentation&&frame!==admitted.frame))
         return fail('Native presentation packet is stale or inconsistent');
+      const fresh=presentation!==admitted.presentation;
+      if(fresh){
+        admitted.packetAt=typeof presentationAt==='number'&&Number.isFinite(presentationAt)&&presentationAt>=0&&presentationAt<=now+1?presentationAt:now;
+        admitted.rejected=null;admitted.resumedAt=null;
+      }else if(admitted.rejected===presentation)return fail('Native presentation packet was rejected for starvation');
       admitted.presentation=presentation;admitted.frame=frame;admitted.started=true;
+      if(admitted.wasPaused&&!video.paused)admitted.resumedAt=now;
+      admitted.wasPaused=video.paused;
+      const resumeGrace=admitted.resumedAt!==null&&now-admitted.resumedAt<400;
+      if(!video.paused&&!resumeGrace&&now-admitted.packetAt>=400&&mediaAhead(frame)){
+        admitted.rejected=presentation;return fail('Native primary presentation packet stopped while its decoder advanced');
+      }
     }else if(admitted.started)return fail('Native presentation packet is missing after motion began');
+    else if(admitted.rejected===-1||mediaAhead(frame)){
+      admitted.rejected=-1;return fail('Native decoder advanced beyond pixel admission without a primary presentation packet');
+    }
     receipt={reverse:reversing,source,epoch,frame,presentation,provenance};
     Object.assign(canvas.dataset,{
       originalBridgeSourceFrame:String(frame),originalBridgeSourceProvenance:provenance,
@@ -258,7 +280,7 @@ function createPackedOriginalRunnerBridge(
     canvas.dataset.originalBridgeSampleReads=String(++sampleReads);
     return decodeOriginalFrameBarcode(probeContext!.getImageData(0,0,2,9).data);
   };
-  const presentedFrame=(isReverse=false,presentationSerial?:number,sourceFrameHint?:number):number|null=>{
+  const presentedFrame=(isReverse=false,presentationSerial?:number,sourceFrameHint?:number,_presentationAt?:number):number|null=>{
     if(status(isReverse)!=='ready')return sampleFailure('Packed primary decoder is not ready at the declared dimensions');
     const video=videoFor(isReverse)!;
     const presentation=typeof presentationSerial==='number'&&Number.isSafeInteger(presentationSerial)&&presentationSerial>=0?presentationSerial:null;
@@ -626,7 +648,7 @@ export function createOriginalRunnerBridge(
   return {
     mode:'atlas' as const,prepare,status,
     invalidatePresentation(_isReverse=false){},
-    presentedFrame(_isReverse=false,_presentationSerial?:number,_sourceFrameHint?:number):number|null{return null;},
+    presentedFrame(_isReverse=false,_presentationSerial?:number,_sourceFrameHint?:number,_presentationAt?:number):number|null{return null;},
     endpointFrame(_isReverse=false):number|null{return null;},
     ready(isReverse=false){return status(isReverse)==='ready';},
     project(pose:BridgePose,startPose:BridgePose,layout:BridgeLayout,frame:number,isReverse:boolean,gateFrame:number,field:string):OriginalRunnerBridgeResult {

@@ -121,7 +121,8 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
     // These packets come from the existing primary rVFC presentation clock.
     // Precomposed films use its mediaTime; legacy packed mode additionally
     // proves pixels and uses the serial only to deduplicate one presentation.
-    const packedPresentations=new WeakMap<HTMLVideoElement,{serial:number;sourceFrameHint:number}>();
+    const packedPresentations=new WeakMap<HTMLVideoElement,{serial:number;sourceFrameHint:number;presentedAt:number}>();
+    const packedSourceEpochs=new WeakMap<HTMLVideoElement,number>();
     const originalBridge=originalActive&&originalBridgeViewport.current
       ?createOriginalRunnerBridge(originalBridgeViewport.current,approach,reverseA.current??undefined):undefined;
     let originalPreparedGate=-1,originalBridgeBlocked=false,originalBridgeWaitAt=0;
@@ -277,23 +278,28 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
     };
     const watchFocus=(video:HTMLVideoElement,reversing:boolean)=>{
       if(mode!=='trigger'||typeof video.requestVideoFrameCallback!=='function')return ()=>{};
-      let callback=0;
-      const present=(_:number,meta:VideoFrameCallbackMetadata)=>{
-        if(originalPacked){
-          const previous=packedPresentations.get(video);
-          const nativeFrame=Math.max(0,Math.min(RUNNER_APPROACH_LAST_FRAME,Math.round(meta.mediaTime*60)));
-          packedPresentations.set(video,{serial:(previous?.serial??0)+1,
-            sourceFrameHint:reversing?RUNNER_APPROACH_LAST_FRAME-nativeFrame:nativeFrame});
-        }
-        if(cut && !nativeState.sampled && (nativeState.direction==='reverse')===reversing && (nativeState.phase==='hero'||nativeState.phase==='approach')){
-          const time = reversing ? Math.max(0,video.duration-1/60-meta.mediaTime) : meta.mediaTime;
-          if(focusFrames.current?.hidden!==false)topazRenderer?.use(video);
-          paintCameraAt(time/(RUNNER_APPROACH_LAST_FRAME/60),!reversing);
-        }
-        callback=video.requestVideoFrameCallback(present);
+      let callback=0,active=true;
+      const request=()=>{
+        const sourceEpoch=packedSourceEpochs.get(video)??0;
+        callback=video.requestVideoFrameCallback((_:number,meta:VideoFrameCallbackMetadata)=>{
+          if(!active)return;
+          if(originalComposited&&sourceEpoch!==(packedSourceEpochs.get(video)??0)){request();return;}
+          if(originalPacked){
+            const previous=packedPresentations.get(video);
+            const nativeFrame=Math.max(0,Math.min(RUNNER_APPROACH_LAST_FRAME,Math.round(meta.mediaTime*60)));
+            packedPresentations.set(video,{serial:(previous?.serial??0)+1,
+              sourceFrameHint:reversing?RUNNER_APPROACH_LAST_FRAME-nativeFrame:nativeFrame,presentedAt:performance.now()});
+          }
+          if(cut && !nativeState.sampled && (nativeState.direction==='reverse')===reversing && (nativeState.phase==='hero'||nativeState.phase==='approach')){
+            const time = reversing ? Math.max(0,video.duration-1/60-meta.mediaTime) : meta.mediaTime;
+            if(focusFrames.current?.hidden!==false)topazRenderer?.use(video);
+            paintCameraAt(time/(RUNNER_APPROACH_LAST_FRAME/60),!reversing);
+          }
+          request();
+        });
       };
-      callback=video.requestVideoFrameCallback(present);
-      return ()=>video.cancelVideoFrameCallback(callback);
+      request();
+      return ()=>{active=false;video.cancelVideoFrameCallback(callback);};
     };
     const startSignals=(now:number)=>{
       const tracked=stage.querySelector<HTMLElement>('[data-tracked-runner]');
@@ -313,7 +319,10 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
     // primary rVFC callback supplies the first fresh packet after the change.
     const stopPresentationEpochs=originalComposited?[approach,reverseA.current].flatMap((video,index)=>{
       if(!video)return[];
-      const invalidate=()=>{packedPresentations.delete(video);originalBridge?.invalidatePresentation(index===1);};
+      const invalidate=()=>{
+        packedSourceEpochs.set(video,(packedSourceEpochs.get(video)??0)+1);
+        packedPresentations.delete(video);originalBridge?.invalidatePresentation(index===1);
+      };
       video.addEventListener('seeking',invalidate);video.addEventListener('loadstart',invalidate);
       return[()=>{video.removeEventListener('seeking',invalidate);video.removeEventListener('loadstart',invalidate);}];
     }):[];
@@ -662,7 +671,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
         // Legacy packed mode may route its pixel probe with a progress hint;
         // its sampled barcode still supplies that mode's actual frame value.
         const hint=presentation?.sourceFrameHint??(originalComposited?undefined:Math.round(cameraPresentedProgress*RUNNER_APPROACH_LAST_FRAME));
-        const frame=originalBridge?.presentedFrame(reversing,presentation?.serial,hint);
+        const frame=originalBridge?.presentedFrame(reversing,presentation?.serial,hint,presentation?.presentedAt);
         if(frame!==null&&frame!==undefined)cameraPresentedProgress=frame/RUNNER_APPROACH_LAST_FRAME;
         else if(originalComposited){
           // Missing native provenance cannot move a camera from an estimated
