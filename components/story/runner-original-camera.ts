@@ -18,7 +18,9 @@ const cache = new Map<string,Prepared>();
 
 type SceneLayout = Pick<RunnerCameraLayout,'width'|'height'|'mobile'|'copyLeft'|'artTop'|'artBottom'|'scenePosition'>;
 type Prepared = ReturnType<typeof prepare>;
-const ownerNativeZoom=Boolean((sourceManifest as typeof sourceManifest&{ownerNativeZoom?:boolean}).ownerNativeZoom);
+const ownerSource=sourceManifest as typeof sourceManifest&{ownerNativeZoom?:boolean;ownerHeadStart?:{x:number;y:number}};
+const ownerNativeZoom=Boolean(ownerSource.ownerNativeZoom);
+const ownerHeadStart=ownerSource.ownerHeadStart??{x:976,y:184};
 
 /** The owner clip contains the entire optical move. A second magnification
  * ramp would accelerate it and expose its authored lower edge. Keep a single
@@ -39,12 +41,12 @@ function ownerPose(progress:number,layout:RunnerCameraLayout&{ownerHeroHeadX?:nu
   // tail has no camera drift, including the subsequent lighting reveal.
   const travel=Math.min(1,frame/(110/24*60));
   const heroHeadX=layout.ownerHeroHeadX??layout.width/2;
-  const startX=Math.max(layout.width-1920*rawScale,Math.min(0,heroHeadX-976*rawScale));
+  const startX=Math.max(layout.width-1920*rawScale,Math.min(0,heroHeadX-ownerHeadStart.x*rawScale));
   // Register the incoming source's temple to the actual hero photograph.
   // A uniform field may fill above the moving raster; its lower authored
   // edge must remain below the physical viewport throughout the straight move.
-  const heroHeadY=layout.ownerHeroHeadY??184*rawScale+endpoint.y;
-  const startY=Math.max(layout.height+12-1080*rawScale,heroHeadY-184*rawScale);
+  const heroHeadY=layout.ownerHeroHeadY??ownerHeadStart.y*rawScale+endpoint.y;
+  const startY=Math.max(layout.height+12-1080*rawScale,heroHeadY-ownerHeadStart.y*rawScale);
   const x=startX+(endpoint.x-startX)*travel;
   const y=startY+(endpoint.y-startY)*travel;
   const base=Math.max(layout.height/1080,layout.width/1920),left=0,top=(layout.height-1080*base)/2;

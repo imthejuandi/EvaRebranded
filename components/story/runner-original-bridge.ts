@@ -66,8 +66,11 @@ function createNativeCompositeRunnerBridge(
 ){
   const packed=options.packedVideo!,stampLeft=packed.stampLeft??0;
   const pictureTop=packed.pictureTop??0,pictureHeight=packed.pictureHeight??packed.logicalHeight??1080;
+  const ownerConfigured=Boolean((sourceManifest as typeof sourceManifest&{ownerNativeZoom?:boolean}).ownerNativeZoom);
+  const configuredGates=ownerConfigured?sourceManifest.gateFrames:[16];
+  const validGate=(gate:number)=>Number.isInteger(gate)&&gate>=0&&gate<300&&configuredGates.includes(gate);
   const geometryValid=packed.width===2016&&packed.height===1280&&packed.pictureWidth===1920
-    &&pictureTop===130&&pictureHeight===1080&&stampLeft===1984&&packed.gateFrame===16;
+    &&pictureTop===130&&pictureHeight===1080&&stampLeft===1984&&validGate(packed.gateFrame);
   const probe=document.createElement('canvas');probe.width=2;probe.height=9;
   const context=probe.getContext('2d',{alpha:false,willReadFrequently:true});
   type Receipt={source:string;epoch:number;frame:number;presentation:number|null;started:boolean;
@@ -82,7 +85,7 @@ function createNativeCompositeRunnerBridge(
     if(receipt?.reverse===reversing)receipt=null;
   };
   const status=(reversing=false):BridgeReadiness=>{
-    if(disposed||!geometryValid||!context||preparedGate>=0&&preparedGate!==packed.gateFrame)return'unavailable';
+    if(disposed||!geometryValid||!context||preparedGate>=0&&!validGate(preparedGate))return'unavailable';
     if(preparedGate<0)return'loading';
     const video=videoFor(reversing);
     if(!video)return'loading';
@@ -195,7 +198,7 @@ function createNativeCompositeRunnerBridge(
       hide();const logical=Math.round(frame),readiness=status(reversing);
       const matching=receipt&&receipt.reverse===reversing&&receipt.frame===logical&&receipt.epoch===epochs[reversing?1:0]
         &&receipt.source===sourceOf(videoFor(reversing)!);
-      const state=Math.round(gate)!==packed.gateFrame?'unavailable':readiness!=='ready'?readiness:matching?'ready':'loading';
+      const state=!validGate(Math.round(gate))?'unavailable':readiness!=='ready'?readiness:matching?'ready':'loading';
       Object.assign(canvas.dataset,{
         originalBridgeStatus:state,originalBridgeOwnership:state==='ready'?'original-a':'none',
         originalBridgeCameraFrame:String(logical),originalBridgeLogicalFrame:String(logical),originalBridgeExpectedFrame:String(logical),

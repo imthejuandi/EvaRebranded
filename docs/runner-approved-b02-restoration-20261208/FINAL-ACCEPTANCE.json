@@ -1,0 +1,61 @@
+{
+  "status": "PASS_BOUNDED_ALL3_LAYOUTS",
+  "profiles": [
+    {
+      "cfg": {
+        "w": 393,
+        "h": 844,
+        "l": "en"
+      },
+      "checks": 12,
+      "pass": true,
+      "decoder": {
+        "total": 300,
+        "dropped": 0,
+        "time": 4.9882,
+        "playbackRate": 1
+      },
+      "reclaimedPause": "1",
+      "freshPhysicalPoseMatch": "true"
+    },
+    {
+      "cfg": {
+        "w": 1440,
+        "h": 900,
+        "l": "en"
+      },
+      "checks": 12,
+      "pass": true,
+      "decoder": {
+        "total": 300,
+        "dropped": 0,
+        "time": 5,
+        "playbackRate": 1
+      },
+      "reclaimedPause": null,
+      "freshPhysicalPoseMatch": "true"
+    },
+    {
+      "cfg": {
+        "w": 393,
+        "h": 724,
+        "l": "es"
+      },
+      "checks": 12,
+      "pass": true,
+      "decoder": {
+        "total": 300,
+        "dropped": 8,
+        "time": 5,
+        "playbackRate": 1
+      },
+      "reclaimedPause": "1",
+      "freshPhysicalPoseMatch": "true"
+    }
+  ],
+  "checksPassed": 36,
+  "physicalSafariVerified": false,
+  "scope": "ActualChromiumonexactstaticbuild; mobileanddesktoplayoutinputs, nativevideo, independenttextshade, fixedQ/Ecamera, approvedB02, reverse,replay,Skip,top,onwardscroll; separatevisualreplaycapture",
+  "credits": 0,
+  "sourceMediaCommit": "744858acfbf66e3dad1cc7ef9c2b91a8fcc72b73"
+}

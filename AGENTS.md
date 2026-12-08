@@ -1,3 +1,11 @@
+# Validated approved-B02 restoration — 8 December 2026
+
+The owner rejected Site114 customrelight. Current R12 candidate restores exact original B02 and uses owner524b motioncompensated60fps at1×. ALL36 targeted checks pass across three actual Chromiumlayouts; source/criticalvisualscope and limits in `docs/runner-approved-b02-restoration-20261208.md` and adjacent FINAL-ACCEPTANCE.json. Correctgait97/195/292 and600msrunningHprojection remove two-scaleghost; approvedB02mediahashes unchanged. Owner reverse uses genuine two-hopseekevents, synchronousownedpause on realseeked to resolveautoplayrace, freshexact20KiBentryrasterproof and2warmpaints, max2cycleswithin1600ms. Topteleportresetsimmediate. Preserve ALL this; donotrestorecustomportrait, H16wronggait, invisibleentrycoverz9, pre-light handdeletion, oncefilteredseeklistener or paused-onlydiscardofvalidownedseeked. Full QA failed histories retained. No paidgeneration/credits; main/default/lowercontentuntouched. Publish exactcheckedbuild toexistingpublicreview; owner acceptance and physicalSafari certification are not claimed.
+
+# Active correction: restore approved B02 and smooth uploaded clip
+
+Owner explicitly rejects Site114 customrelight and choppy animation. Restore EXACT original B02 video/bank/endpoint unchanged. Adjust uploaded524b footage to fit it using oneconstant uniform registration, genuine motioncompensated60fps delivery atoriginalrunningrate, and a heldtail convergence toapprovedB0. No customsilhouette or replacementlighting. Keep loweredgeoutside viewport and independenttextshade; preserve allothercontent, inputs and source rawmaster. Browserplayback MUST be tested beforeanotherpublication; staticprojections aloneare insufficient. No paidgeneration/credits.
+
 # Active owner source correction — 8 December 2026
 
 Published to existing public review Site114, UI `ec0ec3479dc9891d58ad94bea72eae9e623371df`. Read `docs/runner-owner-524b-20261208.md` and its bounded source/framing reports. Both locales and exact live compiled bundle verifiedHTTP; fresh browser smoothness NOT VERIFIED because managed preview startup timed out. Main/default untouched.
