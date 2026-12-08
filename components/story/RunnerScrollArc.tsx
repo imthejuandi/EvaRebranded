@@ -544,7 +544,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
     };
     const pollHeroReturn=(now:number)=>{
       if(!heroReturnCover)return;
-      if(now-heroReturnAt>1600){bypassUnreadyEntry('native-hero-return-timeout');return;}
+      if((heroReturnStage==='cover-paint'||heroReturnStage==='native')&&now-heroReturnAt>1600){bypassUnreadyEntry('native-hero-return-timeout');return;}
       if(heroReturnStage!=='native')return;
       const video=stage.querySelector<HTMLVideoElement>('[data-tracked-runner] video');
       if(video!==heroReturnVideo){
