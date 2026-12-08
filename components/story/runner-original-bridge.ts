@@ -55,11 +55,11 @@ const decodeOriginalFrameBarcode=(pixels:Uint8ClampedArray):{frame:number}|{erro
   return frame>=0&&frame<=299?{frame}:{error:'Packed primary barcode is outside the original300-frame source'};
 };
 
-/** A and H are regions of one primary video frame. The barcode and hero
- * photograph are captured in ONE immutable gutter+H strip, so the camera can
- * use the actual source frame without reading a media clock or racing a later
- * drawImage against a newer native frame. There are no media subscriptions,
- * timers, seeks, play calls, image fetches or bitmap decodes in this mode. */
+/** A and H are regions of one primary video frame. Visible H and its barcode
+ * are captured in ONE immutable strip; hidden H needs only the tiny barcode.
+ * Primary presentation tokens deduplicate already-proved pixels but cannot
+ * supply a frame value. There are no media subscriptions, timers, seeks,
+ * play calls, image fetches or bitmap decodes in this mode. */
 function createPackedOriginalRunnerBridge(
   canvas:HTMLCanvasElement,
   forward:HTMLVideoElement|undefined,
@@ -83,7 +83,10 @@ function createPackedOriginalRunnerBridge(
   const stripContext=strip.getContext('2d',{alpha:false});
   const probeContext=probe.getContext('2d',{alpha:false,willReadFrequently:true});
   let disposed=false,preparedGate=-1,serial=0,endpointSerial=0,width=0,height=0;
-  let snapshot:{frame:number;reverse:boolean;serial:number;video:HTMLVideoElement}|null=null;
+  let snapshot:{frame:number;reverse:boolean;serial:number;video:HTMLVideoElement;hero:boolean}|null=null;
+  let sampleCache:{presentation:number;reverse:boolean;video:HTMLVideoElement;source:string;gate:number;snapshotSerial:number}|null=null;
+  let projectionKey:string|null=null,heroStripFrame:number|null=null;
+  let sampleReads=0,stripCopies=0,cacheHits=0,projectionDraws=0,projectionSkips=0;
   let lastSampleError='',lastPaintedFrame:number|null=null;
   const alphaAt=(logical:number)=>{
     if(fadeEnd===fadeStart)return logical<fadeEnd?1:0;
@@ -101,6 +104,8 @@ function createPackedOriginalRunnerBridge(
     originalBridgePackedStampLeft:String(stampLeft),originalBridgePackedGuardWidth:String(stampLeft-packed.pictureWidth),
     originalBridgePackedSnapshotBytes:String(strip.width*strip.height*4),originalBridgePackedProbeBytes:'72',
     originalBridgeDecodedSheets:'',originalBridgeDecodedBytes:'0',originalBridgeDesiredSheets:'',
+    originalBridgeSampleReads:'0',originalBridgeStripCopies:'0',originalBridgeSampleCacheHits:'0',
+    originalBridgeProjectionDraws:'0',originalBridgeProjectionSkips:'0',
   });
   const status=(isReverse=false):BridgeReadiness=>{
     if(disposed||!geometryValid||!ctx||!stripContext||!probeContext||preparedGate>=0&&preparedGate!==packed.gateFrame)return 'unavailable';
@@ -112,27 +117,58 @@ function createPackedOriginalRunnerBridge(
     return video.videoWidth===packed.width&&video.videoHeight===packed.height?'ready':'unavailable';
   };
   const sampleFailure=(reason:string)=>{
-    snapshot=null;lastSampleError=reason;
+    snapshot=null;sampleCache=null;projectionKey=null;lastSampleError=reason;
     canvas.dataset.originalBridgeStampValid='false';canvas.dataset.originalBridgeSourceFrame='';
     canvas.dataset.originalBridgeSnapshotFrame='';canvas.dataset.originalBridgeError=reason;
     return null;
   };
-  const presentedFrame=(isReverse=false):number|null=>{
+  const readProbe=()=>{
+    canvas.dataset.originalBridgeSampleReads=String(++sampleReads);
+    return decodeOriginalFrameBarcode(probeContext!.getImageData(0,0,2,9).data);
+  };
+  const presentedFrame=(isReverse=false,presentationSerial?:number,sourceFrameHint?:number):number|null=>{
     if(status(isReverse)!=='ready')return sampleFailure('Packed primary decoder is not ready at the declared dimensions');
     const video=videoFor(isReverse)!;
+    const presentation=typeof presentationSerial==='number'&&Number.isSafeInteger(presentationSerial)&&presentationSerial>=0?presentationSerial:null;
+    const source=String(video.currentSrc??'')+'\n'+String(video.src??'');
+    if(presentation!==null&&sampleCache&&snapshot&&sampleCache.presentation===presentation&&sampleCache.video===video
+      &&sampleCache.reverse===isReverse&&sampleCache.source===source&&sampleCache.gate===preparedGate&&sampleCache.snapshotSerial===snapshot.serial){
+      canvas.dataset.originalBridgeSampleCacheHits=String(++cacheHits);canvas.dataset.originalBridgeSampleWasCached='true';
+      return snapshot.frame;
+    }
+    // Admission calls omit a presentation token and must always inspect actual
+    // pixels. Tokens only deduplicate one already-proved primary rVFC event;
+    // neither a serial nor its routing hint can supply a source-frame value.
+    sampleCache=null;projectionKey=null;
     try{
-      // Copy once: the 32px barcode gutter and the 864px hero remain on the
-      // same immutable native pixel surface until the immediate project call.
-      stripContext!.setTransform(1,0,0,1,0,0);stripContext!.globalAlpha=1;stripContext!.globalCompositeOperation='copy';
-      stripContext!.drawImage(video,stampLeft,0,strip.width,strip.height,0,0,strip.width,strip.height);
       probeContext!.setTransform(1,0,0,1,0,0);probeContext!.globalCompositeOperation='copy';probeContext!.imageSmoothingEnabled=false;
-      probeContext!.drawImage(strip,0,0,32,144,0,0,2,9);
-      const decoded=decodeOriginalFrameBarcode(probeContext!.getImageData(0,0,2,9).data);
+      const hintedHidden=typeof sourceFrameHint==='number'&&Number.isInteger(sourceFrameHint)&&sourceFrameHint>=fadeEnd&&sourceFrameHint<=299;
+      let decoded:{frame:number}|{error:string}|undefined;
+      let hero=false;
+      if(hintedHidden){
+        probeContext!.drawImage(video,stampLeft,0,32,144,0,0,2,9);decoded=readProbe();
+        if('error' in decoded)return sampleFailure(decoded.error);
+      }
+      if(!decoded||('frame' in decoded&&decoded.frame<fadeEnd)){
+        // A visible H frame is copied WITH its barcode, not separately from
+        // it. If a hidden routing hint crossed the reverse boundary, re-read
+        // this immutable strip and let those actual pixels own the camera.
+        stripContext!.setTransform(1,0,0,1,0,0);stripContext!.globalAlpha=1;stripContext!.globalCompositeOperation='copy';
+        stripContext!.drawImage(video,stampLeft,0,strip.width,strip.height,0,0,strip.width,strip.height);
+        canvas.dataset.originalBridgeStripCopies=String(++stripCopies);
+        probeContext!.drawImage(strip,0,0,32,144,0,0,2,9);decoded=readProbe();hero=true;
+      }
       if('error' in decoded)return sampleFailure(decoded.error);
       const frame=decoded.frame;
-      snapshot={frame,reverse:isReverse,serial:++serial,video};lastSampleError='';
+      snapshot={frame,reverse:isReverse,serial:++serial,video,hero};lastSampleError='';
+      if(hero)heroStripFrame=frame;
+      if(presentation!==null)sampleCache={presentation,reverse:isReverse,video,source,gate:preparedGate,snapshotSerial:serial};
       canvas.dataset.originalBridgeStampValid='true';canvas.dataset.originalBridgeSourceFrame=String(frame);
       canvas.dataset.originalBridgeSnapshotFrame=String(frame);canvas.dataset.originalBridgeSnapshotSerial=String(serial);
+      canvas.dataset.originalBridgeSnapshotKind=hero?'hero-strip':'barcode-only';
+      canvas.dataset.originalBridgeHeroStripFrame=heroStripFrame===null?'':String(heroStripFrame);
+      canvas.dataset.originalBridgePresentationSerial=presentation===null?'':String(presentation);
+      canvas.dataset.originalBridgeSampleWasCached='false';
       canvas.dataset.originalBridgePrimaryDirection=isReverse?'reverse':'forward';
       canvas.dataset.originalBridgePrimaryNativeFrame=String(isReverse?299-frame:frame);
       canvas.dataset.originalBridgeError='';
@@ -159,7 +195,7 @@ function createPackedOriginalRunnerBridge(
   };
   const prepare=(gateFrame:number)=>{
     if(disposed)return;
-    preparedGate=Math.round(gateFrame);snapshot=null;lastSampleError='';
+    preparedGate=Math.round(gateFrame);snapshot=null;sampleCache=null;projectionKey=null;lastSampleError='';
     canvas.hidden=true;canvas.style.opacity='0';canvas.dataset.originalBridgeOwnership='none';canvas.dataset.originalBridgeAlpha='0';
     canvas.dataset.originalBridgePresentedFrame='';canvas.dataset.originalBridgePhaseError='';
     canvas.dataset.originalBridgeAdmissionReady='false';canvas.dataset.originalBridgeAdmissionFrame='';
@@ -187,6 +223,7 @@ function createPackedOriginalRunnerBridge(
     project(pose:BridgePose,startPose:BridgePose,layout:BridgeLayout,frame:number,isReverse:boolean,gateFrame:number,field:string):OriginalRunnerBridgeResult {
       const logical=Math.max(0,Math.min(299,Math.round(frame))),alpha=alphaAt(logical),expected=heroFrame(logical);
       const fail=(state:OriginalRunnerBridgeResult['status'],reason:string):OriginalRunnerBridgeResult=>{
+        projectionKey=null;
         canvas.dataset.originalBridgeStatus=state;canvas.dataset.originalBridgeError=reason;
         const actual=!canvas.hidden?lastPaintedFrame:null;
         canvas.dataset.originalBridgePresentedFrame=actual===null?'':String(heroFrame(actual));
@@ -202,18 +239,32 @@ function createPackedOriginalRunnerBridge(
       if(snapshot.frame!==logical)return fail('unavailable',`Packed snapshot frame${snapshot.frame} differs from requested camera frame${logical}`);
       if(!ctx||layout.w<=0||layout.h<=0)return fail('unavailable','Packed bridge has no usable projection surface');
       if(alpha===0){
+        const hiddenKey=`hidden:${snapshot.serial}:${isReverse}`;
+        if(projectionKey===hiddenKey){
+          canvas.dataset.originalBridgeProjectionSkips=String(++projectionSkips);
+          return{status:'ready',alpha:0,expectedFrame:expected,presentedFrame:null,phaseError:null};
+        }
+        projectionKey=hiddenKey;
         canvas.hidden=true;canvas.style.opacity='0';canvas.dataset.originalBridgeStatus='ready';
         canvas.dataset.originalBridgeOwnership='original-a';canvas.dataset.originalBridgePresentedFrame='';
         canvas.dataset.originalBridgePhaseError='';canvas.dataset.originalBridgeLagFrames='';
         return{status:'ready',alpha:0,expectedFrame:expected,presentedFrame:null,phaseError:null};
       }
+      if(!snapshot.hero||heroStripFrame!==snapshot.frame)return fail('unavailable','Visible hero requires its own immutable same-frame strip');
       const relative=pose.neutralScale/startPose.neutralScale;
       const scale=pose.heroScale??relative*layout.nativeScale;
       const left=pose.heroLeft??pose.neutralX-relative*startPose.neutralX+relative*layout.nativeLeft;
       const top=pose.heroTop??pose.neutralY-relative*startPose.neutralY+relative*layout.nativeTop;
       const ratio=Math.max(1,Math.min(devicePixelRatio||1,2160/layout.w,3840/layout.h));
       const nextWidth=Math.round(layout.w*ratio),nextHeight=Math.round(layout.h*ratio);
-      if(width!==nextWidth||height!==nextHeight){canvas.width=width=nextWidth;canvas.height=height=nextHeight;}
+      if(width!==nextWidth||height!==nextHeight||canvas.width!==nextWidth||canvas.height!==nextHeight){
+        canvas.width=width=nextWidth;canvas.height=height=nextHeight;projectionKey=null;
+      }
+      const nextProjectionKey=[snapshot.serial,scale,left,top,ratio,nextWidth,nextHeight,alpha,field].join('|');
+      if(projectionKey===nextProjectionKey){
+        canvas.dataset.originalBridgeProjectionSkips=String(++projectionSkips);
+        return{status:'ready',alpha,expectedFrame:expected,presentedFrame:heroFrame(snapshot.frame),phaseError:0};
+      }
       try{
         ctx.setTransform(1,0,0,1,0,0);ctx.globalAlpha=1;ctx.globalCompositeOperation='source-over';ctx.fillStyle=field;ctx.fillRect(0,0,width,height);
         ctx.setTransform(scale*ratio,0,0,scale*ratio,left*ratio,top*ratio);ctx.imageSmoothingEnabled=true;ctx.imageSmoothingQuality='high';
@@ -221,6 +272,7 @@ function createPackedOriginalRunnerBridge(
         ctx.setTransform(1,0,0,1,0,0);ctx.globalCompositeOperation='lighten';ctx.fillStyle=field;ctx.fillRect(0,0,width,height);ctx.globalCompositeOperation='source-over';
       }catch(error){return fail('unavailable',error instanceof Error?error.message:String(error));}
       lastPaintedFrame=snapshot.frame;canvas.hidden=false;canvas.style.opacity=String(alpha);
+      projectionKey=nextProjectionKey;canvas.dataset.originalBridgeProjectionDraws=String(++projectionDraws);
       Object.assign(canvas.dataset,{
         originalBridgeStatus:'ready',originalBridgeOwnership:'hero',originalBridgePresentedFrame:String(heroFrame(snapshot.frame)),
         originalBridgeNativeFrame:String(heroFrame(snapshot.frame)),originalBridgePhaseError:'0',originalBridgeLagFrames:'0',
@@ -231,11 +283,12 @@ function createPackedOriginalRunnerBridge(
       return{status:'ready',alpha,expectedFrame:expected,presentedFrame:heroFrame(snapshot.frame),phaseError:0};
     },
     reset(){
+      snapshot=null;sampleCache=null;projectionKey=null;
       canvas.hidden=true;canvas.style.opacity='0';canvas.dataset.originalBridgeOwnership='none';canvas.dataset.originalBridgeAlpha='0';
       canvas.dataset.originalBridgePresentedFrame='';canvas.dataset.originalBridgePhaseError='';canvas.dataset.originalBridgeLagFrames='';
     },
     dispose(){
-      disposed=true;snapshot=null;lastPaintedFrame=null;canvas.hidden=true;canvas.width=canvas.height=1;
+      disposed=true;snapshot=null;sampleCache=null;projectionKey=null;lastPaintedFrame=null;canvas.hidden=true;canvas.width=canvas.height=1;
       strip.width=strip.height=probe.width=probe.height=1;
       canvas.dataset.originalBridgeStatus='unavailable';canvas.dataset.originalBridgeOwnership='none';canvas.dataset.originalBridgeAlpha='0';
       canvas.dataset.originalBridgePresentedFrame='';canvas.dataset.originalBridgePhaseError='';
@@ -439,7 +492,7 @@ export function createOriginalRunnerBridge(
 
   return {
     mode:'atlas' as const,prepare,status,
-    presentedFrame(_isReverse=false):number|null{return null;},
+    presentedFrame(_isReverse=false,_presentationSerial?:number,_sourceFrameHint?:number):number|null{return null;},
     endpointFrame(_isReverse=false):number|null{return null;},
     ready(isReverse=false){return status(isReverse)==='ready';},
     project(pose:BridgePose,startPose:BridgePose,layout:BridgeLayout,frame:number,isReverse:boolean,gateFrame:number,field:string):OriginalRunnerBridgeResult {

@@ -114,6 +114,9 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
     const inputSurface=root.parentElement??stage;
     let registrationMask:RunnerRegistrationMask|undefined;
     let cameraPresentedProgress=0;
+    // These serials identify existing primary rVFC presentations. They are
+    // deduplication tokens, never a replacement source clock or frame value.
+    const packedPresentations=new WeakMap<HTMLVideoElement,{serial:number;sourceFrameHint:number}>();
     const originalBridge=originalActive&&originalBridgeViewport.current
       ?createOriginalRunnerBridge(originalBridgeViewport.current,approach,reverseA.current??undefined):undefined;
     let originalPreparedGate=-1,originalBridgeBlocked=false,originalBridgeWaitAt=0;
@@ -270,6 +273,12 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
       if(mode!=='trigger'||typeof video.requestVideoFrameCallback!=='function')return ()=>{};
       let callback=0;
       const present=(_:number,meta:VideoFrameCallbackMetadata)=>{
+        if(originalPacked){
+          const previous=packedPresentations.get(video);
+          const nativeFrame=Math.max(0,Math.min(RUNNER_APPROACH_LAST_FRAME,Math.round(meta.mediaTime*60)));
+          packedPresentations.set(video,{serial:(previous?.serial??0)+1,
+            sourceFrameHint:reversing?RUNNER_APPROACH_LAST_FRAME-nativeFrame:nativeFrame});
+        }
         if(cut && !nativeState.sampled && (nativeState.direction==='reverse')===reversing && (nativeState.phase==='hero'||nativeState.phase==='approach')){
           const time = reversing ? Math.max(0,video.duration-1/60-meta.mediaTime) : meta.mediaTime;
           if(focusFrames.current?.hidden!==false)topazRenderer?.use(video);
@@ -631,7 +640,12 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
     const paintCameraAt=(progress:number,allowReading=true)=>{
       cameraPresentedProgress=Math.max(0,Math.min(1,progress));
       if(originalPacked&&nativeState.phase==='approach'&&!nativeState.sampled){
-        const frame=originalBridge?.presentedFrame(nativeState.direction==='reverse');
+        const reversing=nativeState.direction==='reverse',video=reversing?reverseA.current:approach;
+        const presentation=video?packedPresentations.get(video):undefined;
+        // Before the first primary callback, progress is only a routing hint
+        // for the cheap hidden-H probe. The barcode still owns the frame value.
+        const hint=presentation?.sourceFrameHint??Math.round(cameraPresentedProgress*RUNNER_APPROACH_LAST_FRAME);
+        const frame=originalBridge?.presentedFrame(reversing,presentation?.serial,hint);
         if(frame!==null&&frame!==undefined)cameraPresentedProgress=frame/RUNNER_APPROACH_LAST_FRAME;
       }
       const originalPose=originalActive?runnerOriginalCameraPose(cameraPresentedProgress,cameraLayout()):null;
