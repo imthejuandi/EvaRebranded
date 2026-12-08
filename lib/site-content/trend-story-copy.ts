@@ -15,17 +15,17 @@ export const trendStoryCopy = {
     chartLabel: 'Alex’s hs-CRP readings in milligrams per litre',
     interpretationTitle: 'How does this reading compare with the others?',
     interpretations: {
-      focus: 'Show history to compare this result with Alex’s other readings.',
+      focus: 'Compare this result with Alex’s other readings in the chart.',
       history: (latestId: string, focusId: string) => `Alex’s latest reading, ${latestId}, was back near his first two results and within the optimal range. The readings alone cannot tell us why Reading ${focusId} was higher.`,
     },
     interpretationEmphasis: {
-      focus: ['Show history'],
+      focus: ['in the chart'],
       history: ['back near his first two results', 'cannot tell us why'],
     },
     disclosure: 'Alex and these readings are fictional.',
     detailsLabel: 'More context',
     methodLink: 'How to read changes over time',
-    controls: {focus: 'One reading', history: 'Show history'},
+    controls: {focus: 'One reading', history: 'Show all readings'},
   },
   es: {
     heading: ['Trayectorias,', 'no fotos.'],
@@ -42,16 +42,16 @@ export const trendStoryCopy = {
     chartLabel: 'Lecturas de hs-CRP de Alex en miligramos por litro',
     interpretationTitle: '¿Cómo se compara esta lectura con las demás?',
     interpretations: {
-      focus: 'Pulsa «Ver historial» para comparar este resultado con las otras lecturas de Alex.',
+      focus: 'Compara este resultado con las otras lecturas de Alex en el gráfico.',
       history: (latestId: string, focusId: string) => `La última lectura de Alex, la ${latestId}, se acercó a las dos primeras y volvió al rango óptimo. Las cifras por sí solas no explican por qué la lectura ${focusId} fue más alta.`,
     },
     interpretationEmphasis: {
-      focus: ['Ver historial'],
+      focus: ['en el gráfico'],
       history: ['se acercó a las dos primeras', 'no explican por qué'],
     },
     disclosure: 'Alex y estas lecturas son ficticios.',
     detailsLabel: 'Más contexto',
     methodLink: 'Cómo leer los cambios en el tiempo',
-    controls: {focus: 'Una lectura', history: 'Ver historial'},
+    controls: {focus: 'Una lectura', history: 'Ver todas las lecturas'},
   },
 } as const;

@@ -114,3 +114,8 @@ The owner reports that the biomarker examples have different desktop sizes and r
 ## 8 December: widget hierarchy and history discovery
 
 The owner requested removal of duplicate fictional labels inside the glass and Alex’s redundant opener, a thin italic workout aside, stronger emphasis within lighter explanations, and a more apparent Show history action. Keep one external fictional label per widget, actual regular/semibold fonts with a real italic aside, a common question/body hierarchy, cautious inline emphasis, and a manual discoverable history control beside its chart. Preserve all numeric values, 600×576 desktop dimensions and separation from the concurrent top-of-page work. Official Impeccable and three specialist lenses were applied; [current refinement evidence](biomarker-widget-refinement-20261208.md) supersedes the earlier text/hierarchy treatment.
+
+
+## 8 December: perceived emphasis and local chart affordance
+
+The owner could not distinguish semibold focus phrases from regular text and read the history arrow as navigation. Use an actual heavier face with visibly different weight, preserve regular body text and semantic uncertainty, and make history a local chart-view selector. The owner’s explicit contrast request supersedes the historical two-weight restriction for explanation titles/strong text. Do not restore the directional history arrow or use a distinct navigation-CTA treatment for one radio option. [Current scoped correction](biomarker-widget-contrast-20261208.md).

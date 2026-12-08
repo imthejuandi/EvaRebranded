@@ -60,8 +60,8 @@ export function TrendStorySection({calm = false}: {calm?: boolean}) {
             onChange={() => setAnnouncement(interpretations[mode])}/>
           <span>
             <svg className="trend-selection-check" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m4 10 4 4 8-8" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round"/></svg>
+            {mode === 'history' && <svg className="trend-history-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m3 13 4.5-3 4.5-5 5 7" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round"/>{[[3,13],[7.5,10],[12,5],[17,12]].map(([cx,cy])=><circle key={cx} cx={cx} cy={cy} r="1.5" fill="currentColor"/>)}</svg>}
             {c.controls[mode]}
-            {mode === 'history' && <span className="trend-history-arrow"><Arrow/></span>}
           </span>
         </label>)}
       </fieldset>

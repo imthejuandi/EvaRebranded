@@ -1,4 +1,5 @@
 /* Shared roles for the landing's compact evidence chapters. */
+@font-face{font-family:'EVA Hanken Emphasis';src:url('/fonts/hanken-grotesk-extrabold.woff') format('woff');font-style:normal;font-weight:800;font-display:swap}
 .range-proof,.biomarker-lab,.trend-story{
  --proof-title-size:44px;
  --proof-title-leading:1.08;
@@ -20,9 +21,9 @@
 .range-proof :is(a,button,summary),.biomarker-lab :is(a,button,summary),.trend-story :is(a,button,summary){font-family:inherit}
 .range-proof :is(a,button,summary):focus-visible,.biomarker-lab :is(a,button,summary):focus-visible,.trend-story :is(a,button,summary):focus-visible{outline-offset:4px}
 .range-proof ::selection,.biomarker-lab ::selection,.trend-story ::selection{background:#e9a067;color:#0b1010}
-.proof-explanation-title{font-size:var(--proof-body-size);font-weight:600;line-height:var(--proof-body-leading);letter-spacing:normal;margin:0 0 var(--proof-space-tight)}
-.proof-explanation-copy{font-size:var(--proof-body-size);font-weight:400;line-height:var(--proof-body-leading);letter-spacing:normal;margin:0;max-width:68ch}
-.proof-explanation-copy strong{font-weight:600}
+.proof-explanation-title{font-family:'EVA Hanken Emphasis','EVA Hanken',Arial,sans-serif;font-size:var(--proof-body-size);font-weight:800;line-height:var(--proof-body-leading);letter-spacing:normal;margin:0 0 var(--proof-space-tight);text-shadow:none}
+.proof-explanation-copy{font-size:var(--proof-body-size);font-weight:400;line-height:var(--proof-body-leading);letter-spacing:normal;margin:0;max-width:68ch;text-shadow:none}
+.proof-explanation-copy strong{font-family:'EVA Hanken Emphasis','EVA Hanken',Arial,sans-serif;font-weight:800}
 .range-proof-story h2,.guided-feature-heading h2,.trend-story-heading h2{overflow-wrap:anywhere}
 .trend-story .trend-reading-labels{min-height:2.625em}
 .range-proof-axis,.range-proof-reading-label,.trend-axis-labels,.trend-reading-labels,.sample-dashboard .bio-period{font-variant-numeric:tabular-nums}
