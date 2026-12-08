@@ -1,10 +1,11 @@
 [
   {
     "id": 1,
-    "text": "Keep the approved runner and cinematic photographic style. She stays in the scene; do not restore the rejected run-off-to-the-right ending or substitute a different person.",
+    "text": "Keep the approved runner and cinematic photographic style. She stays in the scene; do not restore the rejected run-off-to-the-right ending or substitute a different person. The original blurred opening must also keep its original heroLayout size and centered position; it must not be moved or enlarged to fit a later zoom.",
     "status": "Bounded source / browser verification passed",
     "originalApprovedBlurredOpeningEvidence": "ORIGINAL-BLURRED-OPENING-LIVE.json",
-    "openingSourceLocked": true
+    "openingSourceLocked": true,
+    "latestEvidence": "runner-original-opening-restoration-20261208.md"
   },
   {
     "id": 2,
@@ -44,7 +45,7 @@
   {
     "id": 9,
     "text": "The clear runner starts in the same position, scale and stride as the blurred runner. No lateral wiggle, vertical jump or mismatched double silhouette.",
-    "status": "Bounded source / browser verification passed"
+    "status": "Not passed after restoring the owner-required original opening: unchanged selected-A entry camera has a spatial mismatch. Prior registered-hero proof superseded."
   },
   {
     "id": 10,
@@ -54,7 +55,7 @@
   {
     "id": 11,
     "text": "The camera makes one smooth, straight zoom from the opening pose to the reading pose. No sudden fast pickup, wave, unrelated resize or extra settling movement.",
-    "status": "Bounded source / browser verification passed"
+    "status": "Selected-A camera unchanged; complete restored-hero-to-A handoff is not accepted."
   },
   {
     "id": 12,
@@ -165,5 +166,10 @@
     "id": 33,
     "text": "Use selected Option A, the full figure, for the complete moving clear-runner shot. One mounted video and unchanged source own focus and zoom at1\u00d7; clear running precedes zoom. Never dissolve two different clear runners. Preserve approved original B02 and all earlier32 requirements.",
     "status": "Bounded source / browser verification passed"
+  },
+  {
+    "id": 34,
+    "text": "Keep the approved blurred opening framing: unmodified heroLayout, centered runner plane, no A0-driven resize/reposition, no periodic source-plane registration or counter-scaled callouts.",
+    "status": "Implemented in f546dc2; fresh rendered geometry audit recorded separately."
   }
 ]
