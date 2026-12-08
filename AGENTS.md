@@ -1,3 +1,7 @@
+# Published runner revision — Site 116
+
+UI `04ed3fa1c650a9681e4f29c41674b5b6240135ca` is published to the existing public review Site. Both live routes return HTTP200 and checked compiled references. Read `docs/runner-continuous-zoom-release-20261208.json`. Source and runtime/media remain frozen; later documentation-only commits are separate.
+
 # Current runner correction — 8 December 2026
 
 Read `docs/runner-continuous-zoom-20261208.md` and its 29 requirements before changing this review. The matched live blurred runner ramps into the uploaded clip at about 0.38 log-scale units/s, without an entry pause or a visible still. Keep exact approved B02, the smaller phone portrait, independent top/bottom reading fields and identical Q/E camera. Only safe H gates97/195 enter the live overlap. Immutable entry fingerprints are copied from one moving gate bitmap; direct native reverse reads remain paused and exact. Reverse uses at most3 genuine two-hop cycles within1600ms to find the hinted or immediate neighboring actual frame, admitted only by20KiB byte equality and two warm paints. Once verified, retries re-seek the known frame. Never restore the gate pause, stopped forward cover, six-tenths speed pulse or pre-text reading shade.

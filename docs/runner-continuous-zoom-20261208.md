@@ -1,4 +1,6 @@
-# Continuous runner zoom — owner correction, 8 December 2026
+# Published runner revision — Site 116
+
+[English review](https://eva-content-review.jdlagop.chatgpt.site/en/review/runner-original-continuity?v=116) · [Spanish review](https://eva-content-review.jdlagop.chatgpt.site/es/review/runner-original-continuity?v=116). Deployed UI `04ed3fa1c650a9681e4f29c41674b5b6240135ca`; later documentation-only commits do not change this build. Both live routes and compiled references checked.
 
 Latest requirements28–29 supplement all27existing requirements:
 
