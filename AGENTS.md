@@ -1,5 +1,7 @@
 # Current mobile integration — exact approved174 phone source
 
+Published public review Site125/native succeeded, UI `ed7584067c9f522a8841a42ad928719ed838121f`; receipt `docs/mobile-approved-runner-release-20261208.json`. Both live EN/ES, all36 compiled references and active new backlight bytes match the checked build. Later documentation HEAD is separate.
+
 The owner explicitly asks to finish the pending mobile code and publish it to the existing official review home; returning the older Site124 shared-pace receipt does not satisfy this task. Read `docs/mobile-approved-runner-20261208.md` and its actual release receipt before making further changes. Exact phone movie SHA226f3438… is native24fps/1×, its authored camera is the only phone zoom, native150 owns Q and the next fresh gesture immediately lights the same held pose. Preserve recovered original hair detail, independent text/ink, native151 reverse, citation-swipe document-release cleanup, top-jump versus deliberate reverse, Skip/reduced/error/static paths and accepted EN/ES content. Square/landscape phones use readable static fallback. Desktop remains Site124 byte-identical; all39 protected desktop/lower paths stay unchanged. No credits, production Git-main/Vercel/customer-domain or payments/data changes. Native mobile publication status must come from its new receipt, not historical version124. Three bounded review rounds; report actual limits rather than perfect-device claims.
 
 # Latest owner correction — shared zoom pace and soft focus

@@ -23,3 +23,5 @@ Evidence is under `/workspace/eva-runner-final/QA/mobile-approved-20261208/` and
 ## Publication
 
 Only the existing public EVA review Site `appgprj_6ae2409926cc819180f1453af398551d` is authorized. Publish the exact checked source/build after final acceptance and verify a newer native saved version/deployment, served EN/ES main-route compiled assets and active media. A newer Git HEAD alone is not a release. See the separate mobile release JSON for the actual UI commit and receipt; later documentation-only commits do not change that deployed UI.
+
+Published official public review Site125/native succeeded, UI `ed7584067c9f522a8841a42ad928719ed838121f`, deployment `appgdep_6b1884530dc8819198e7c6b0a0630d25`. Live EN/ES and all36 compiled references/new backlight bytes match the final build. The final nonsemantic EOF cleanup rebuilt with a new generated build UUID; compiled equality with the earlier build is not claimed. An independent source-equivalence proof and57/57 fresh final-build critical smokes close that rebind. Later handoff-only Git HEAD does not change this deployed UI.

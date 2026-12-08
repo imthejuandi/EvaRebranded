@@ -1,0 +1,120 @@
+{
+  "status": "FINAL_REBUILT_DIST_REPRESENTATIVE_CRITICAL_SMOKE_PASS",
+  "createdUTC": "2026-12-08T22:27:40.184657+00:00",
+  "featureUICommit": "ed7584067c9f522a8841a42ad928719ed838121f",
+  "parentBuildSession": 51266,
+  "scope": "Representative ordinary/en mobile fullworkflow+coldnewcontextreducedportrait and/es desktop fullworkflow on the final rebuilt dist. Earlier129scopedcritical acceptance remains the broad basis; this smoke is an overlap retest, not57additional unique requirements.",
+  "criticalPassed": 57,
+  "criticalTotal": 57,
+  "cases": [
+    {
+      "profile": "393x844 EN mobile",
+      "criticalPassed": 19,
+      "criticalTotal": 19,
+      "result": {
+        "path": "/workspace/eva-runner-final/QA/mobile-approved-plate-20261208/final-build-mobile-smoke/393x844-en-RESULT.json",
+        "sha256": "c2cb1e85ec5ba88783dc8fca076c35bada7617dae0a432ab1dfc948da2e710c1"
+      },
+      "QNativeFrame": 150,
+      "sourceSHA256": "226f3438a8af480a8e7de15e212cf5b79eb0bede5eeb873a6502bbc86313297a",
+      "nativeOnward": "exit",
+      "top": "hero"
+    },
+    {
+      "profile": "393x844 EN reducedfreshcontext",
+      "criticalPassed": 3,
+      "criticalTotal": 3,
+      "result": {
+        "path": "/workspace/eva-runner-final/QA/mobile-approved-plate-20261208/final-build-mobile-smoke/393x844-en-reduced-RESULT.json",
+        "sha256": "5c14a48239ea2c0bcbe7b440e86bab6f1fd27a4313722dc11aa4fb6306446538"
+      },
+      "decodedPortrait": [
+        {
+          "src": "http://127.0.0.1:4318/art/runner-scroll/mobile-approved-20261208/backlight-150.png",
+          "complete": true,
+          "natural": [
+            1080,
+            1920
+          ],
+          "inline": {
+            "width": "441.755px",
+            "left": "-24.3774px",
+            "top": "-266.907px"
+          },
+          "localSHA256": "56ecfe01be51aff475289715f08cdf339e513b5ed7c839366590b5e7d6b740a2"
+        }
+      ]
+    },
+    {
+      "profile": "1440x900 ES desktop",
+      "criticalPassed": 35,
+      "criticalTotal": 35,
+      "result": {
+        "path": "/workspace/eva-runner-final/QA/mobile-approved-plate-20261208/final-build-desktop-smoke/1440x900-es-RESULT.json",
+        "sha256": "8bc0d56ae129c097a4d5c461b171b92dc7cb439baa472ccd76e2ddb9c3289373"
+      },
+      "QActualTransport": 696,
+      "EActualTransport": 844,
+      "sourceSHA256": "7b6d48e775374e47a6ba6e63c054f371f37ecd021e4197588adfde64c816d776",
+      "nativeOnward": "exit",
+      "top": "hero"
+    }
+  ],
+  "presentationLimits": [
+    {
+      "profile": "mobile",
+      "pass": false,
+      "data": {
+        "maxMS": 100,
+        "overLimit": 1,
+        "scope": "2.25nativeframes; source clock and visible smoothness are distinct."
+      }
+    },
+    {
+      "profile": "desktop",
+      "pass": false,
+      "data": {
+        "maxMS": 83.39999999999964,
+        "over37_5": 49
+      }
+    }
+  ],
+  "sourceTransfer": {
+    "path": "/workspace/eva-runner-final/QA/mobile-approved-plate-20261208/FINAL-BUILD-SOURCE-TRANSFER.json",
+    "sha256": "7078bcc3cb00652f1e30f1dde1e755ce434906c959a93ebb0e538ed958ceb97f"
+  },
+  "nonsemanticTransferVerified": true,
+  "compiledIdentityClaim": "New Vinext build UUID changes filenames/importgraph/hash cascade; compiled bytes are NOT claimed equal to old closure. These representative browser runs exercised the new dist.",
+  "newCompiledGraphSameAcrossBothSmokeBatches": true,
+  "mobileBindingStable": true,
+  "desktopBindingStable": true,
+  "bindings": [
+    {
+      "path": "/workspace/eva-runner-final/QA/mobile-approved-plate-20261208/final-build-mobile-smoke/BINDING-BEFORE.json",
+      "sha256": "42d8d9f5e1fc725c3f532bdca1deb87ad8193d3c9517adc27504b7bab564b749"
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/mobile-approved-plate-20261208/final-build-mobile-smoke/BINDING-AFTER.json",
+      "sha256": "42d8d9f5e1fc725c3f532bdca1deb87ad8193d3c9517adc27504b7bab564b749"
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/mobile-approved-plate-20261208/final-build-desktop-smoke/BINDING-BEFORE.json",
+      "sha256": "189defd3a550a2899576e0fae3f0a42311f5e4ff6d9a6a2f23043b27880d3701"
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/mobile-approved-plate-20261208/final-build-desktop-smoke/BINDING-AFTER.json",
+      "sha256": "189defd3a550a2899576e0fae3f0a42311f5e4ff6d9a6a2f23043b27880d3701"
+    }
+  ],
+  "baseAcceptance": {
+    "path": "/workspace/eva-runner-final/QA/mobile-approved-plate-20261208/FINAL-QA-SUMMARY.json",
+    "sha256": "f43af5ae416de1d54511f77bce8f554ec739ee636632929ec48b853b8ebd1760"
+  },
+  "limits": [
+    "Mobilefinalsmokecallbackmax100ms/1over93.75; desktopstrict37.5msfails as recorded. No universalphysicalcadence/60fps claim.",
+    "Prior320lowerfacecopyoverlap and scopedvisual/readability limits remain explicit in base summary.",
+    "No new four-profile moving-look loop was run for a single terminal line-feed removal."
+  ],
+  "noBrowserContextsRemain": true,
+  "noProductEditsByQA": true
+}

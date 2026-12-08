@@ -1,0 +1,18 @@
+{
+  "scope": "Independent exact byte comparison to final tested closure source; no browser or product edit.",
+  "testedBinding": "/workspace/eva-runner-final/QA/mobile-approved-plate-20261208/browser-fallback-closure/BINDING-AFTER.json",
+  "changedPaths": [
+    "components/story/MobileApprovedRunnerArc.tsx"
+  ],
+  "onlyChangedPathIsMobileController": true,
+  "oldTestedSHA256": "29695e5bc90fe476bee3ee97ef2d7528ca4e7de69694e5ecdc54321deff2b928",
+  "currentSHA256": "e7cad193196c74cfeaabbc9aca86a1b30b5b0304b42474f1d529af0a4a757398",
+  "currentBytesPlusExactlyOneLF_SHA256": "29695e5bc90fe476bee3ee97ef2d7528ca4e7de69694e5ecdc54321deff2b928",
+  "exactOneLFReconstructsTestedSHA256": true,
+  "nonsemanticChange": "One extra final newline was removed; adding exactly one LF reconstructs the complete tested byte stream hash. No statement changes.",
+  "allOtherCapturedSourceCSSMediaUnchanged": true,
+  "currentUICommit": "ed7584067c9f522a8841a42ad928719ed838121f",
+  "compiledEqualityClaim": false,
+  "compiledReason": "New Vinext build UUID changes compiled imports/filenames; current compiled byte equality is not asserted.",
+  "releaseCondition": "Final compiled phone full-flow, desktop, and cold reduced-motion smokes must pass against the rebuilt artifact before publication."
+}
