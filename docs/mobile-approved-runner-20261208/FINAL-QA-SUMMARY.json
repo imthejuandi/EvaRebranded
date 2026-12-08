@@ -1,0 +1,372 @@
+{
+  "status": "READY_FOR_EXISTING_OFFICIAL_REVIEW_SITE_PUBLICATION_WITH_SCOPED_LIMITS",
+  "createdUTC": "2026-12-08T22:22:53.493433+00:00",
+  "scope": "Owner-approved mobile174 native film on ordinary EN/ES; four full mobile workflows, affected static/fault/resize closure, independent actual-render review, and unchanged desktop regression. Functional source/endpoint checks, visual scopes and cadence are separate. This is not a blanket all32/every-device perfection claim.",
+  "workflow": {
+    "localProtocol": {
+      "path": "/workspace/eva-runner-final/hd-runner-completion/docs/AGENT_REVIEW_WORKFLOW.md",
+      "sha256": "cd425c27fba55336de5ff7d26d1d17da7ad9db846ad7eefc8e9e57ee814c14b4"
+    },
+    "roles": "Independent engineering/native-browser QA plus separate source/framing/readability reviews. Unchanged clinical wording/translation semantics are NOT APPLICABLE, not newly approved.",
+    "namedWorkflowDiscovery": "No distinct EVA Preview Review SKILL/tool or connected document was found in available local/Drive search; the actual local EVA change review protocol was read and used."
+  },
+  "counts": {
+    "mobileCriticalPassed": 76,
+    "mobileCriticalTotal": 76,
+    "mobileObservedCadencePassed": 4,
+    "mobileObservedCadenceTotal": 4,
+    "affectedFallbackResizePassed": 18,
+    "affectedFallbackResizeTotal": 18,
+    "desktopCriticalPassed": 35,
+    "desktopCriticalTotal": 35,
+    "allCriticalPassed": 129,
+    "allCriticalTotal": 129,
+    "desktopStrictCadencePassed": 0,
+    "desktopStrictCadenceTotal": 1
+  },
+  "mobileProfiles": [
+    {
+      "profile": "393x844-en",
+      "criticalPassed": 19,
+      "criticalTotal": 19,
+      "allChecksPassed": 20,
+      "allChecksTotal": 20,
+      "QActualNativeFrame": 150,
+      "freshQToFirstLightMS": 16.200000000000728,
+      "native24CallbackMaxMS": 66.70000000000073,
+      "errors": [],
+      "missing": [],
+      "result": {
+        "path": "/workspace/eva-runner-final/QA/mobile-approved-plate-20261208/browser-round3/393x844-en-RESULT.json",
+        "sha256": "396f62b8ee241b38256f15472290103b0c6a1cbd7a0aaef9adddc6046160b3d9"
+      }
+    },
+    {
+      "profile": "393x844-es",
+      "criticalPassed": 19,
+      "criticalTotal": 19,
+      "allChecksPassed": 20,
+      "allChecksTotal": 20,
+      "QActualNativeFrame": 150,
+      "freshQToFirstLightMS": 16.19999999403808,
+      "native24CallbackMaxMS": 66.80000000000018,
+      "errors": [],
+      "missing": [],
+      "result": {
+        "path": "/workspace/eva-runner-final/QA/mobile-approved-plate-20261208/browser-round3/393x844-es-RESULT.json",
+        "sha256": "ca93b10e9697b1d3541298921baaa1dd0b37b89f9b77cc349fe361a3305b03ed"
+      }
+    },
+    {
+      "profile": "320x568-en",
+      "criticalPassed": 19,
+      "criticalTotal": 19,
+      "allChecksPassed": 20,
+      "allChecksTotal": 20,
+      "QActualNativeFrame": 150,
+      "freshQToFirstLightMS": 15.099999999998545,
+      "native24CallbackMaxMS": 66.70000000000073,
+      "errors": [],
+      "missing": [],
+      "result": {
+        "path": "/workspace/eva-runner-final/QA/mobile-approved-plate-20261208/browser-round3/320x568-en-RESULT.json",
+        "sha256": "838e43b61e1dddae54f1e3d213b459c3b70383d0e3367ca85e3312477546004b"
+      }
+    },
+    {
+      "profile": "320x568-es",
+      "criticalPassed": 19,
+      "criticalTotal": 19,
+      "allChecksPassed": 20,
+      "allChecksTotal": 20,
+      "QActualNativeFrame": 150,
+      "freshQToFirstLightMS": 16,
+      "native24CallbackMaxMS": 66.70000000000073,
+      "errors": [],
+      "missing": [],
+      "result": {
+        "path": "/workspace/eva-runner-final/QA/mobile-approved-plate-20261208/browser-round3/320x568-es-RESULT.json",
+        "sha256": "e9718cf15e4de66ea955733b7ed7e278df766779c4d5ee6fa4ec3ffa666e634f"
+      }
+    }
+  ],
+  "nativeSources": {
+    "forwardSHA256": "226f3438a8af480a8e7de15e212cf5b79eb0bede5eeb873a6502bbc86313297a",
+    "dimensions": [
+      1080,
+      1920
+    ],
+    "sourceFrames": 174,
+    "fps": 24,
+    "sourceDurationSeconds": 7.25,
+    "ownedQuestionFrame": 150,
+    "runtimeScope": "Native unretimed forward through actual150, then reader hold; no extra external camera zoom. All four constant uniform source-plane checks pass. Authored final tail after150 is not claimed played.",
+    "reverseSHA256": "68213ac58c8ac818f24bd4bb4aefbdc3dddc50f9b64589f6993184e4ea24d779",
+    "reverseScope": "151nativeframes at24fps, authored order150..0, played1x in a separate reverse decoder; no backward-time playback-rate trick. Precodec source-frame CRCs exact; codec output is not byte-identical photography.",
+    "backlightSHA256": "56ecfe01be51aff475289715f08cdf339e513b5ed7c839366590b5e7d6b740a2",
+    "backlightOriginFrame": 150,
+    "sourceAudit": {
+      "path": "/workspace/eva-runner-final/QA/mobile-approved-20261208/SOURCE-ALL-FRAMES-AUDIT.json",
+      "sha256": "88a23b3f0e57caf125432f37608e88a4a53590e3ceaed3c18877fb01003966e2"
+    },
+    "reverseProof": {
+      "path": "/workspace/eva-runner-final/QA/mobile-approved-20261208/REVERSE-ASSET-PROOF.json",
+      "sha256": "aeda5e63acca64ab25fa16177223f71ee9d11e2a9e2f56af42aef5f73c70b700"
+    },
+    "recoveredMediaReview": {
+      "path": "/workspace/eva-runner-final/QA/mobile-approved-20261208/INDEPENDENT-FINAL-RECOVERED-MEDIA-QA.json",
+      "sha256": "a4df042d5bf384359244709682005bb59ed2a1a3f0e090cb06bcc050fa051a24"
+    }
+  },
+  "functionalCoverage": [
+    "Ordinary EN/ES393x844 and320x568: touch/wheel/keyboard entry plus touch and Next reading transitions",
+    "Actual native150 paused authority; video/lighting plate share one native projection and origin150",
+    "Fresh Q gesture starts lighting on first observed rAF, measured15.1\u201316.2ms across profiles, no second waiting gesture",
+    "E\u2192Q then native reverse asset150..0, original moving hero restoration, alternate native re-entry",
+    "Natural onward scrolling including drag originating on citation; correct exit state and integer-rest systemTop reset",
+    "Statistics/denominators/citations visible; compact redundant kicker intentionally display:none",
+    "Skip, real metadata-preserving corrupted-mdat decoder failure, cold reduced393EN/320ES, square600staticfallback",
+    "Cold phone reduced\u2192desktop reduced: correct old desktopB02 source plus width/left/top cleanup; square\u2192normaldesktop transfers engineownership"
+  ],
+  "fallbackClosure": {
+    "results": {
+      "path": "/workspace/eva-runner-final/QA/mobile-approved-plate-20261208/browser-fallback-closure/RESULTS.json",
+      "sha256": "9ee7742f58c44ba1eed1951d801a1a2a000f20e29b52e28a4c94679fa6a969af"
+    },
+    "allChecksPass": true,
+    "cold393Photo": "Decoded1080x1920 PNG56ec before capture, two rAF paints awaited.",
+    "reducedResize": "Decoded desktop1920x1080 originalB02 PNG4ce; all3 phone inline image properties empty.",
+    "squareResize": "Normal desktop owns SelectedRunnerArc1/mobileArc0 and unmounts static images; this is legitimate ownership, not a static portrait failure.",
+    "decoderFixture": "Only returned mdat bytes zeroed; moov metadata intact; actual new-source media error observed. OriginalMP4 file unchanged."
+  },
+  "desktop": {
+    "baselineUI": "e6b141d/Site124",
+    "profile": "1440x900 Spanish ordinary /es",
+    "criticalPassed": 35,
+    "criticalTotal": 35,
+    "result": {
+      "path": "/workspace/eva-runner-final/QA/mobile-approved-plate-20261208/desktop-regression/1440x900-es-RESULT.json",
+      "sha256": "8aaaa90a7c320f4f71a71e634412549eca92150002ca6fd15294a6dbfd75ab92"
+    },
+    "protectedByteGuard": {
+      "path": "/workspace/eva-runner-final/QA/mobile-approved-plate-20261208/SITE124-PROTECTED-BYTE-GUARD.json",
+      "sha256": "ae775c1f5c0c5fe9f6586e3e0e51ac4e4bcb65711861fd9b4a773541101b4212"
+    },
+    "protectedFiles": 39,
+    "all39Equal": true,
+    "includes": "SelectedRunnerArc/source/camera/optics/typeCSS/originalH,845film/originalB02,13widgets,17Method/dashboard paths.",
+    "cadence": {
+      "maxMS": 100,
+      "over37_5": 31
+    }
+  },
+  "visualEvidence": {
+    "pilotActualPaints": 370,
+    "finalLightingActualPaints": 73,
+    "finalMobileEndpoints": 8,
+    "finalEightEndpointReview": {
+      "path": "/workspace/eva-runner-final/QA/mobile-approved-plate-20261208/browser-round2/INDEPENDENT-MOBILE-QE-VISUAL-REVIEW.json",
+      "sha256": "fdd8c9f1c9d3338b5fdd8e37ccba9919a9c3a01193d42c11dd4d17d4ca992436"
+    },
+    "lighting73PaintReview": {
+      "path": "/workspace/eva-runner-final/QA/mobile-approved-20261208/INDEPENDENT-ACTUAL-ROUND2-QE-ALL73.json",
+      "sha256": "a1bd44319395d422519c3700a762a24057a0c78e4bea9d4de438baebbb8e34b1"
+    },
+    "renderedReview": {
+      "path": "/workspace/eva-runner-final/QA/mobile-approved-plate-20261208/browser-round2/INDEPENDENT-RENDERED-REVIEW.json",
+      "sha256": "d4e013f56556b3da8455b4e8aa80d9d64ebfa314b49ed7a38746ef25742edf57"
+    },
+    "scope": "Old high evidence block and rectangular left hair matte corrected. Final73 Q\u2192E transition paints retain one pose/projection and gradual light. Actual moving-film proof reused only for unchanged movie/plane; four endpoint read/reflow scopes are distinct from motion."
+  },
+  "finalRebind": {
+    "round2ToRound3UnchangedPhotoPlaneAndMedia": {
+      "components/story/mobile-approved-framing.ts": {
+        "round2": "dbbb7edb5946edf973fbbe6771e7818797c90c65dbd6a2c906654777e465186d",
+        "round3": "dbbb7edb5946edf973fbbe6771e7818797c90c65dbd6a2c906654777e465186d",
+        "equal": true
+      },
+      "components/story/mobile-approved-runner.css": {
+        "round2": "35daa49970479f99a936f77648bc3899df3ed5c58db28ff23595b7d2ca72d016",
+        "round3": "35daa49970479f99a936f77648bc3899df3ed5c58db28ff23595b7d2ca72d016",
+        "equal": true
+      },
+      "components/story/mobile-approved-source.json": {
+        "round2": "cc92983280902bbb7ec42bf9522ceb27fddad5e66ff99ac52f323213cebe2b61",
+        "round3": "cc92983280902bbb7ec42bf9522ceb27fddad5e66ff99ac52f323213cebe2b61",
+        "equal": true
+      },
+      "public/art/runner-scroll/mobile-approved-20261208/approach-approved.mp4": {
+        "round2": "226f3438a8af480a8e7de15e212cf5b79eb0bede5eeb873a6502bbc86313297a",
+        "round3": "226f3438a8af480a8e7de15e212cf5b79eb0bede5eeb873a6502bbc86313297a",
+        "equal": true
+      },
+      "public/art/runner-scroll/mobile-approved-20261208/approach-reverse.mp4": {
+        "round2": "68213ac58c8ac818f24bd4bb4aefbdc3dddc50f9b64589f6993184e4ea24d779",
+        "round3": "68213ac58c8ac818f24bd4bb4aefbdc3dddc50f9b64589f6993184e4ea24d779",
+        "equal": true
+      },
+      "public/art/runner-scroll/mobile-approved-20261208/hold-150.png": {
+        "round2": "833b8b9f4fce068f3a7db30365690285859e691bde57e91883128cd13a38c277",
+        "round3": "833b8b9f4fce068f3a7db30365690285859e691bde57e91883128cd13a38c277",
+        "equal": true
+      },
+      "public/art/runner-scroll/mobile-approved-20261208/backlight-150.png": {
+        "round2": "56ecfe01be51aff475289715f08cdf339e513b5ed7c839366590b5e7d6b740a2",
+        "round3": "56ecfe01be51aff475289715f08cdf339e513b5ed7c839366590b5e7d6b740a2",
+        "equal": true
+      },
+      "public/art/runner-scroll/mobile-approved-20261208/matte-150.png": {
+        "round2": "75e18fbede62accc78b1fafc7a73ce63c01e7a22b2793c14f1f35322e4865687",
+        "round3": "75e18fbede62accc78b1fafc7a73ce63c01e7a22b2793c14f1f35322e4865687",
+        "equal": true
+      },
+      "public/art/runner-scroll/mobile-approved-20261208/actor-150.png": {
+        "round2": "f26b1118e25428794ddc11811384106e62312356ea7bb4dd13c3746a5768492d",
+        "round3": "f26b1118e25428794ddc11811384106e62312356ea7bb4dd13c3746a5768492d",
+        "equal": true
+      },
+      "public/art/runner-scroll/mobile-approved-20261208/background-matte-150.png": {
+        "round2": "1b2e30c86d99f8669a5781d014e93f959aa5767d8fb911248aa31f5f8a15570c",
+        "round3": "1b2e30c86d99f8669a5781d014e93f959aa5767d8fb911248aa31f5f8a15570c",
+        "equal": true
+      }
+    },
+    "round3ToFinalUnchangedMovingControllerPlaneCSSAndMedia": {
+      "components/story/MobileApprovedRunnerArc.tsx": {
+        "round3": "29695e5bc90fe476bee3ee97ef2d7528ca4e7de69694e5ecdc54321deff2b928",
+        "final": "29695e5bc90fe476bee3ee97ef2d7528ca4e7de69694e5ecdc54321deff2b928",
+        "equal": true
+      },
+      "components/story/mobile-approved-framing.ts": {
+        "round3": "dbbb7edb5946edf973fbbe6771e7818797c90c65dbd6a2c906654777e465186d",
+        "final": "dbbb7edb5946edf973fbbe6771e7818797c90c65dbd6a2c906654777e465186d",
+        "equal": true
+      },
+      "components/story/mobile-approved-runner.css": {
+        "round3": "35daa49970479f99a936f77648bc3899df3ed5c58db28ff23595b7d2ca72d016",
+        "final": "35daa49970479f99a936f77648bc3899df3ed5c58db28ff23595b7d2ca72d016",
+        "equal": true
+      },
+      "components/story/mobile-approved-source.json": {
+        "round3": "cc92983280902bbb7ec42bf9522ceb27fddad5e66ff99ac52f323213cebe2b61",
+        "final": "cc92983280902bbb7ec42bf9522ceb27fddad5e66ff99ac52f323213cebe2b61",
+        "equal": true
+      },
+      "public/art/runner-scroll/mobile-approved-20261208/approach-approved.mp4": {
+        "round3": "226f3438a8af480a8e7de15e212cf5b79eb0bede5eeb873a6502bbc86313297a",
+        "final": "226f3438a8af480a8e7de15e212cf5b79eb0bede5eeb873a6502bbc86313297a",
+        "equal": true
+      },
+      "public/art/runner-scroll/mobile-approved-20261208/approach-reverse.mp4": {
+        "round3": "68213ac58c8ac818f24bd4bb4aefbdc3dddc50f9b64589f6993184e4ea24d779",
+        "final": "68213ac58c8ac818f24bd4bb4aefbdc3dddc50f9b64589f6993184e4ea24d779",
+        "equal": true
+      },
+      "public/art/runner-scroll/mobile-approved-20261208/hold-150.png": {
+        "round3": "833b8b9f4fce068f3a7db30365690285859e691bde57e91883128cd13a38c277",
+        "final": "833b8b9f4fce068f3a7db30365690285859e691bde57e91883128cd13a38c277",
+        "equal": true
+      },
+      "public/art/runner-scroll/mobile-approved-20261208/backlight-150.png": {
+        "round3": "56ecfe01be51aff475289715f08cdf339e513b5ed7c839366590b5e7d6b740a2",
+        "final": "56ecfe01be51aff475289715f08cdf339e513b5ed7c839366590b5e7d6b740a2",
+        "equal": true
+      },
+      "public/art/runner-scroll/mobile-approved-20261208/matte-150.png": {
+        "round3": "75e18fbede62accc78b1fafc7a73ce63c01e7a22b2793c14f1f35322e4865687",
+        "final": "75e18fbede62accc78b1fafc7a73ce63c01e7a22b2793c14f1f35322e4865687",
+        "equal": true
+      },
+      "public/art/runner-scroll/mobile-approved-20261208/actor-150.png": {
+        "round3": "f26b1118e25428794ddc11811384106e62312356ea7bb4dd13c3746a5768492d",
+        "final": "f26b1118e25428794ddc11811384106e62312356ea7bb4dd13c3746a5768492d",
+        "equal": true
+      },
+      "public/art/runner-scroll/mobile-approved-20261208/background-matte-150.png": {
+        "round3": "1b2e30c86d99f8669a5781d014e93f959aa5767d8fb911248aa31f5f8a15570c",
+        "final": "1b2e30c86d99f8669a5781d014e93f959aa5767d8fb911248aa31f5f8a15570c",
+        "equal": true
+      }
+    },
+    "onlyFinalStaticChange": "ReportUnderstanding mobile <source> now supplies1080x1920 intrinsic dimensions; desktop<img>1920x1080/lazy unchanged. Moving cinematic portrait region does not mount this static picture.",
+    "allMovingEqual": true,
+    "round3BindingStable": true,
+    "finalFallbackBindingStable": true,
+    "desktopBindingStable": true,
+    "finalBefore": {
+      "path": "/workspace/eva-runner-final/QA/mobile-approved-plate-20261208/browser-fallback-closure/BINDING-BEFORE.json",
+      "sha256": "bb901ee70347a49d33525656c7e660ed96d8b3041ca9fd647efa4c11abc68a99"
+    },
+    "finalAfter": {
+      "path": "/workspace/eva-runner-final/QA/mobile-approved-plate-20261208/browser-fallback-closure/BINDING-AFTER.json",
+      "sha256": "bb901ee70347a49d33525656c7e660ed96d8b3041ca9fd647efa4c11abc68a99"
+    },
+    "round3Before": {
+      "path": "/workspace/eva-runner-final/QA/mobile-approved-plate-20261208/browser-round3/BINDING-BEFORE.json",
+      "sha256": "169b024beeb41026313c887c1b9afed88a15f3369909d1caf901e5f59670156e"
+    },
+    "round3After": {
+      "path": "/workspace/eva-runner-final/QA/mobile-approved-plate-20261208/browser-round3/BINDING-AFTER.json",
+      "sha256": "169b024beeb41026313c887c1b9afed88a15f3369909d1caf901e5f59670156e"
+    }
+  },
+  "closedFindings": [
+    {
+      "issue": "Pilot evidence endedaround640 instead830 and overlapped forehead/eyes; rectilinear hair matte",
+      "resolution": "Scoped max-height reset and recovered native150 hair matte; final8endpoint+73transition reviews accept correction."
+    },
+    {
+      "issue": "Citation-start document scrolling bypassed controller release; top returned to E",
+      "resolution": "Classify actual E document departure as exit; integer/coalescedTop guard fixed. Four fresh full flows pass."
+    },
+    {
+      "issue": "Cold standard-phone reduced portrait remained missing after10s",
+      "resolution": "Confirmed actual0natural/currentSrc blank, offscreen landscapeplaceholder due desktop intrinsicratio+lazy. Added dimensions ONLY mobile<source>, then fresh cold393/320 and resize/Skip/error all18pass."
+    }
+  ],
+  "preservedInstrumentationCorrections": [
+    {
+      "issue": "Pilot passive-capture defaultPrevented microtask predicate",
+      "classification": "Capture microtask can precede stage handler. Original failure retained; actual firsttouchmove\u2192firstlit16.3ms showed immediate response. Final4actualrAF checks pass."
+    },
+    {
+      "issue": "320 redundant hidden kicker",
+      "classification": "Intentional existing compactdisplay:none/0x0, excluded onlyfrom displayedword predicate; all essential meaning/citations still checked."
+    },
+    {
+      "issue": "Square\u2192desktop imagesempty",
+      "classification": "Expected staticunmount with desktopArc1/mobile0. Dedicated reducedresize separately proved actual inline cleanup."
+    }
+  ],
+  "history": {
+    "pilot": {
+      "path": "/workspace/eva-runner-final/QA/mobile-approved-plate-20261208/browser-pilot/RESULTS.json",
+      "sha256": "8677f78911f0700cc43160d11cb137a6e7f1604ff8f05b8ba24fc74138d7a096"
+    },
+    "round2Failures": {
+      "path": "/workspace/eva-runner-final/QA/mobile-approved-plate-20261208/browser-round2/RESULTS.json",
+      "sha256": "f260878c030a4ff3f97091eb8c6a077a50ba2e4a12daa382176cd5455ca0023d"
+    },
+    "coldReducedRealFailure": {
+      "path": "/workspace/eva-runner-final/QA/mobile-approved-plate-20261208/reduced-diagnostic/RESULTS.json",
+      "sha256": "4ed481fa35a44556d6d72117be6856e812cd848217bae59bd043e1152b23e1c8"
+    },
+    "originalSquarePredicateFailure": {
+      "path": "/workspace/eva-runner-final/QA/mobile-approved-plate-20261208/browser-fallbacks/RESULTS.json",
+      "sha256": "b0dff227878e34576c1fee4fd730cc68d9bf725860207fe18f06b7812354e9a1"
+    },
+    "historicalRawLosslessArchive": {
+      "path": "/workspace/eva-runner-final/QA/mobile-approved-plate-20261208/HISTORICAL-RAW-GZIP-MANIFEST.json",
+      "sha256": "07d066b67504c16cb71a072098e35e627bfe819aeb2ef4cfaf3cedbdb7b22227"
+    },
+    "failedReceiptsNotOverwritten": true
+  },
+  "limits": [
+    "At320px, evidence statistics overlap the lower face, more in Spanish. Readability/reflow passes; this is NOT a full-face-free-copy certification.",
+    "Native24 callback maxima66.7\u201366.8ms pass scoped93.75ms check. Desktop60 callbacks max100ms/31over37.5 remain a presentation limit; no universal60fps/physicalSafari guarantee.",
+    "Actual captures are retained browser paints, not every possible screenpaint or every174frame on all devices; fullsource174/PTS audit is separate.",
+    "Publication/owner acceptance is separate; this report authorizes no GitHub production-main/Vercel/customer-domain/DNS change."
+  ],
+  "noBrowserContextsRemain": true,
+  "noProductEditsByQA": true
+}

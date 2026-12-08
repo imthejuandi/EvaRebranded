@@ -1,0 +1,209 @@
+{
+  "status": "SOURCE_AUDIT_COMPLETE_PHONE_LIGHTING_DERIVED_REVIEW_PENDING",
+  "sourceSHA256": "226f3438a8af480a8e7de15e212cf5b79eb0bede5eeb873a6502bbc86313297a",
+  "sourceBytes": 4330717,
+  "native": {
+    "width": 1080,
+    "height": 1920,
+    "frames": 174,
+    "fps": 24,
+    "durationSeconds": 7.25,
+    "runtimePaceRequirement": "Use source1x, no newopticalzoom/no retime. Qatnative150=6.25s, holdsourceframe150duringreading."
+  },
+  "allFramesInspected": 174,
+  "contactPages": [
+    {
+      "path": "source-frames-000-023.jpg",
+      "sha256": "c97da1ead2a40852cbd724a0b5fc5e34ff367acfa4c564a410d4ee0e83eaad83"
+    },
+    {
+      "path": "source-frames-024-047.jpg",
+      "sha256": "3dc57fd72f8125bd323167c9bae556a021fdc450457a6aaa167c57e0e644e466"
+    },
+    {
+      "path": "source-frames-048-071.jpg",
+      "sha256": "a2af2961cae316e5c93d0c28603fc9576914e8e69db33671ed5cc47571d15d4c"
+    },
+    {
+      "path": "source-frames-072-095.jpg",
+      "sha256": "7a7e924466fce4071c7f99eb1658a762c3b161a4ca86f81d7778595d28784dd5"
+    },
+    {
+      "path": "source-frames-096-119.jpg",
+      "sha256": "2e9c13666e630035a18e7305e61410d04524cd5ba0d6184d91b59c4de9449db0"
+    },
+    {
+      "path": "source-frames-120-143.jpg",
+      "sha256": "d8296cef657273629abb723b48d33a2ae70da2ba35724949c3f57661ebb2c1cf"
+    },
+    {
+      "path": "source-frames-144-167.jpg",
+      "sha256": "2b9eb174b29907e592ad4c54e21637e1e78e932c644ea1a292a862d0275680c8"
+    },
+    {
+      "path": "source-frames-168-173.jpg",
+      "sha256": "28be192d10cfe976360a83a51dd7f47dd6b4feb3c5568efe68678b52e06f97a0"
+    }
+  ],
+  "sourceObservations": [
+    "Fullbody firstframe entirely insidephoto:primarybbox206,478..714,1296.",
+    "Runningandopticalpickup arealreadybaked, withprogressivephotoedgecropduringzoom; do notaddnewcameraanimation.",
+    "No abrupt newactor substitution or obviousarmelongation wasseenacrossall174nativepictures.",
+    "Final150..173areanear-staticauthoredtail:adjacentRGBMAE\u2264.004981DN; decoderimagesarenotbyteidenticalbecausecompression. Neverclaimorlabelarbitraryearlierframeasactual150.",
+    "The backgroundhasfaintauthoredstudio/opticaltexture; topcornerRGBvaries~0\u20136,12\u201318,12\u201317. Theentireapprovedsourcecannotbecalledmathematicallyflatblack. Keeporiginalsourceunaltered."
+  ],
+  "firstPhotoIdentity": {
+    "matches": 459,
+    "refFeatures": 1754,
+    "targetFeatures": 1695,
+    "matrix": [
+      [
+        0.9667540785988972,
+        -0.0004531281935491706,
+        -419.9076174403859
+      ],
+      [
+        0.0004531281935491706,
+        0.9667540785988972,
+        344.80021572130875
+      ]
+    ],
+    "scale": 0.9667541847919575,
+    "rotationDegrees": 0.02685515555844423,
+    "inliers": 350,
+    "medianResidual": 1.4035701026448244,
+    "p95Residual": 2.8043252256079882,
+    "uniform": {
+      "scale": 0.9667540788650513,
+      "x": -420.132080078125,
+      "y": 345.2190856933594,
+      "medianResidual": 1.383357286453247
+    }
+  },
+  "Handoff": {
+    "gate97ComposedUniform": {
+      "scale": 1.0336163061788264,
+      "x": 46.0862555597991,
+      "y": 317.24623197063863
+    },
+    "ranking": "Freshall300Hmask/chamferphasecheckranks96/97strongestusingdocumented97projection. Preferknown97gate; directblurredHfeaturefitonly5inliersandisNOTauthoritative.",
+    "limitations": "H/Atexturedefocusandresidualgaitdifferenceexist; actualresponsivecompositorhandoffstillneedspixelreview."
+  },
+  "finalBacklightComparison": {
+    "B0HeadFit": {
+      "matches": 422,
+      "refFeatures": 2810,
+      "targetFeatures": 1722,
+      "matrix": [
+        [
+          1.2258745166132563,
+          0.010069068888261618,
+          -148.14997563385558
+        ],
+        [
+          -0.010069068888261618,
+          1.2258745166132563,
+          568.4671713368211
+        ]
+      ],
+      "scale": 1.225915868495902,
+      "rotationDegrees": -0.47060459250078174,
+      "inliers": 203,
+      "medianResidual": 1.3886551186349656,
+      "p95Residual": 2.7575428964089914,
+      "uniform": {
+        "scale": 1.2258745431900024,
+        "x": -143.69024658203125,
+        "y": 563.0950927734375,
+        "medianResidual": 2.4814767837524414
+      }
+    },
+    "verdict": "SAMEwomanandclosegeometrybutnotexactheldphotograph. Auniformnorerotationfitcannotmakeeveryface/neck/shoulderpixelidentical.",
+    "recommended": "Derivephone-onlyB02-stylepurplewall/contrastlightingfromEXACTsourceF150pixelsanditsownmatte, nophotographicactorreplacement, noinventedanatomy. PreserveoriginalB02anddesktopbyteunchanged.",
+    "assetMutation": "AuthorizedPHONE-onlyidentity-posephotometricderivationREADY; nativevideo/B02/desktopunchanged.",
+    "wholeBodyTextureFits": {
+      "scope": "Wholephotographedhead/shoulder/armtexturefitB0\u2192newmobileF150; no pixel/source/camera edits",
+      "matches": 650,
+      "globalInliers": 318,
+      "globalMatrix": [
+        [
+          1.232092809118391,
+          0.005215382692065706,
+          -151.04970031173127
+        ],
+        [
+          -0.005215382692065706,
+          1.232092809118391,
+          563.7476155023843
+        ]
+      ],
+      "partitions": {
+        "headPartial": {
+          "head": {
+            "matches": 404,
+            "within3PX": 186,
+            "within10PX": 389,
+            "crediblePairsUnder30PX": 394,
+            "credibleMedianPX": 3.2108199213515016,
+            "credibleP95PX": 6.317783314265096
+          },
+          "shoulder-arm-shirt": {
+            "matches": 246,
+            "within3PX": 53,
+            "within10PX": 228,
+            "crediblePairsUnder30PX": 240,
+            "credibleMedianPX": 4.98992537118408,
+            "credibleP95PX": 9.371682401991412
+          }
+        },
+        "headUniform": {
+          "head": {
+            "matches": 404,
+            "within3PX": 178,
+            "within10PX": 389,
+            "crediblePairsUnder30PX": 394,
+            "credibleMedianPX": 3.1402259727155926,
+            "credibleP95PX": 5.429441146623774
+          },
+          "shoulder-arm-shirt": {
+            "matches": 246,
+            "within3PX": 52,
+            "within10PX": 233,
+            "crediblePairsUnder30PX": 240,
+            "credibleMedianPX": 4.134315299633219,
+            "credibleP95PX": 7.838720860535007
+          }
+        },
+        "globalPartial": {
+          "head": {
+            "matches": 404,
+            "within3PX": 167,
+            "within10PX": 388,
+            "crediblePairsUnder30PX": 394,
+            "credibleMedianPX": 3.7446457317431947,
+            "credibleP95PX": 8.134058838557193
+          },
+          "shoulder-arm-shirt": {
+            "matches": 246,
+            "within3PX": 158,
+            "within10PX": 236,
+            "crediblePairsUnder30PX": 240,
+            "credibleMedianPX": 1.9540893417702532,
+            "credibleP95PX": 7.894640493289847
+          }
+        }
+      }
+    }
+  },
+  "reports": {
+    "SOURCE-ALL-FRAMES-AUDIT.json": "88a23b3f0e57caf125432f37608e88a4a53590e3ceaed3c18877fb01003966e2",
+    "SOURCE-POSE-FITS.json": "22300fd9aef8b604dadfbb1d73f3948eafb9cef3db27a4fc64d7bedb232cf33a",
+    "H-ALL300-PHASE-RANK.json": "8be6cff14b4086ca4ae8445e1654c80e3b86111e34595afdd36d105478ffb788",
+    "B02-WHOLE-BODY-FIT.json": "27b345e5f606adb2be0ff7016104a58969ce184166150224bc45b31ccc2f1e8d",
+    "M150-LIGHTING-DERIVATION.json": "676a0074dd4bb3c4ec5d09a606fd94294c085a73977c2a70a9275341f6178ba9"
+  },
+  "limits": [
+    "Nativephoto sourceauditonly, notresponsiveviewport/physicalSafariacceptance.",
+    "Thresholdforegroundbounds/phase-rankaremeasurementswithbackground/bluruncertainty, notanatomyproof."
+  ]
+}

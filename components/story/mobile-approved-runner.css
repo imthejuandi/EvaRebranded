@@ -1,0 +1,40 @@
+.runner-arc.mobile-approved-runner-arc[data-arc-mode="trigger"]{--mobile-q:0;--mobile-e:0;background:#04100e;opacity:0}
+.mobile-runner-plane{position:absolute;left:0;top:0;transform-origin:0 0;max-width:none;mask-image:linear-gradient(to bottom,transparent,#000 40px);will-change:transform}
+.mobile-runner-plane>video,.mobile-runner-plane>img{position:absolute;inset:0;display:block;width:1080px;height:1920px;max-width:none;max-height:none;object-fit:fill;pointer-events:none}
+.mobile-runner-plane>[data-mobile-runner-reverse],.mobile-runner-plane>[data-mobile-backlight]{opacity:0}
+.mobile-runner-plane>[data-mobile-runner-video]{will-change:filter}
+.mobile-runner-copy{position:absolute;inset:0;z-index:3;pointer-events:none}
+.runner-arc.mobile-approved-runner-arc[data-arc-mode="trigger"] .runner-arc-question,.runner-arc.mobile-approved-runner-arc[data-arc-mode="trigger"] .runner-arc-evidence{position:absolute;left:6%;right:6%;top:auto;bottom:max(14px,env(safe-area-inset-bottom));margin:0!important;transform:none!important;max-width:none}
+.runner-arc.mobile-approved-runner-arc[data-arc-mode="trigger"] .runner-arc-question{opacity:var(--mobile-q);font-size:clamp(38px,10.7vw,46px);line-height:1.03;letter-spacing:-.047em;text-align:center;max-height:48%;overflow:auto}
+.runner-arc.mobile-approved-runner-arc[data-arc-mode="trigger"] .runner-arc-question em{display:block;opacity:1;transform:none;font-size:1.1em;line-height:1.16}
+.runner-arc.mobile-approved-runner-arc[data-arc-mode="trigger"] .runner-arc-evidence{inset:64px 6% max(14px,env(safe-area-inset-bottom));display:flex;flex-direction:column;max-height:none;opacity:var(--mobile-e);font-size:16px;overflow:auto;overscroll-behavior:auto;pointer-events:auto}
+.runner-arc.mobile-approved-runner-arc .runner-arc-evidence[inert]{pointer-events:none}
+.runner-arc.mobile-approved-runner-arc .runner-arc-kicker{font-size:13px;margin:0}
+.runner-arc.mobile-approved-runner-arc .runner-arc-evidence h2{font-size:26px;line-height:1.05;margin:9px 0 18px}
+.runner-arc.mobile-approved-runner-arc .runner-arc-lead{font-size:17px;line-height:1.3;margin:0}
+.runner-arc.mobile-approved-runner-arc .runner-arc-evidence ul{display:grid;grid-template-columns:1fr 1fr;gap:18px;list-style:none;padding:14px 0 0;margin:auto 0 0}
+.runner-arc.mobile-approved-runner-arc .runner-arc-evidence li{display:block;border-top:1px solid #46504e;padding:12px 0 0}
+.runner-arc.mobile-approved-runner-arc .runner-arc-value{display:block;color:#edc6a3;font-size:40px;line-height:1;letter-spacing:-.05em;margin-bottom:7px}
+.runner-arc.mobile-approved-runner-arc .runner-arc-evidence li p{font-size:16px;line-height:1.25;margin:0}
+.runner-arc.mobile-approved-runner-arc .runner-arc-evidence li a{display:inline-flex;align-items:center;min-height:32px;font-size:13px;color:#c6c6bd;text-decoration:underline;text-underline-offset:.2em}
+.runner-arc.mobile-approved-runner-arc .runner-arc-source{font-size:12px;line-height:1.4;color:#c6c6bd;margin:12px 0 0}
+.mobile-reading-ink{position:absolute;inset:0;z-index:2;pointer-events:none;opacity:max(var(--mobile-q),var(--mobile-e));background:linear-gradient(to bottom,transparent 66%,#04100e 90%)}
+.mobile-reading-ink::before{content:"";position:absolute;inset:0;opacity:var(--mobile-e);background:linear-gradient(to bottom,#04100e 185px,transparent 260px)}
+.mobile-approved-controls button:disabled{visibility:hidden}
+.mobile-approved-controls{font-size:14px}
+@media(max-height:650px){
+ .runner-arc.mobile-approved-runner-arc[data-arc-mode="trigger"] .runner-arc-evidence{inset:56px 6% 12px}
+ .runner-arc.mobile-approved-runner-arc .runner-arc-evidence h2{font-size:24px;line-height:1.06;margin:8px 0 12px}
+ .runner-arc.mobile-approved-runner-arc .runner-arc-lead{font-size:16px;line-height:1.25}
+ .runner-arc.mobile-approved-runner-arc .runner-arc-evidence ul{gap:14px;padding-top:12px}
+ .runner-arc.mobile-approved-runner-arc .runner-arc-value{font-size:36px;margin-bottom:5px}
+}
+@media(max-width:700px){
+ .report-understanding[data-mobile-approved-static="true"] .report-runner-portrait img{
+  --phone-static-width:min(calc((100vw - 32px)*1080/700),calc((clamp(220px,40svh,360px) - 84px)*1080/620));
+  width:var(--phone-static-width);left:calc(50vw - var(--phone-static-width)*540/1080);top:calc(64px - var(--phone-static-width)*809/1080);
+ }
+ .report-understanding[data-mobile-approved-static="true"] .report-runner-portrait{
+  mask-image:linear-gradient(to bottom,#000 calc(clamp(220px,40svh,360px) - 32px),transparent calc(clamp(220px,40svh,360px) + 24px));
+ }
+}

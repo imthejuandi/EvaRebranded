@@ -1,0 +1,220 @@
+{
+  "verdict": "PASS_REBOUND_EXACT_PHONE_MEDIA_AND_ACCEPTED_RECOVERED_HAIR",
+  "scope": "Freshcurrentpublic/dist7assetSHAandpose/alpha/protectedRGBverification. No app/source edits, no browserorencode. ActualnewphoneEpaintreviewseparate/pending.",
+  "runtimeConfigSHA256": "cc92983280902bbb7ec42bf9522ceb27fddad5e66ff99ac52f323213cebe2b61",
+  "lightingRevision": "source150 B02-style lighting, recovered original hair translucency v2; opaque face/neck/arm RGB unchanged",
+  "files": {
+    "approach-approved.mp4": {
+      "sha256": "226f3438a8af480a8e7de15e212cf5b79eb0bede5eeb873a6502bbc86313297a",
+      "bytes": 4330717,
+      "distMatches": true,
+      "receiptMatches": true,
+      "bindingAuthority": "mediaCommit6fa812f059d79c81393e9cb0efc18a3d51d1a534"
+    },
+    "approach-reverse.mp4": {
+      "sha256": "68213ac58c8ac818f24bd4bb4aefbdc3dddc50f9b64589f6993184e4ea24d779",
+      "bytes": 5088971,
+      "distMatches": true,
+      "receiptMatches": true,
+      "bindingAuthority": "mediaCommit6fa812f059d79c81393e9cb0efc18a3d51d1a534"
+    },
+    "hold-150.png": {
+      "sha256": "833b8b9f4fce068f3a7db30365690285859e691bde57e91883128cd13a38c277",
+      "bytes": 809827,
+      "distMatches": true,
+      "receiptMatches": true,
+      "bindingAuthority": "mediaCommit6fa812f059d79c81393e9cb0efc18a3d51d1a534"
+    },
+    "backlight-150.png": {
+      "sha256": "56ecfe01be51aff475289715f08cdf339e513b5ed7c839366590b5e7d6b740a2",
+      "bytes": 703829,
+      "distMatches": true,
+      "receiptMatches": true,
+      "bindingAuthority": "RECOVERED-MATTE-PROOF.json/acceptedv2candidate"
+    },
+    "actor-150.png": {
+      "sha256": "f26b1118e25428794ddc11811384106e62312356ea7bb4dd13c3746a5768492d",
+      "bytes": 964457,
+      "distMatches": true,
+      "receiptMatches": true,
+      "bindingAuthority": "RECOVERED-MATTE-PROOF.json/acceptedv2candidate"
+    },
+    "matte-150.png": {
+      "sha256": "75e18fbede62accc78b1fafc7a73ce63c01e7a22b2793c14f1f35322e4865687",
+      "bytes": 89421,
+      "distMatches": true,
+      "receiptMatches": true,
+      "bindingAuthority": "RECOVERED-MATTE-PROOF.json/acceptedv2candidate"
+    },
+    "background-matte-150.png": {
+      "sha256": "1b2e30c86d99f8669a5781d014e93f959aa5767d8fb911248aa31f5f8a15570c",
+      "bytes": 91363,
+      "distMatches": true,
+      "receiptMatches": true,
+      "bindingAuthority": "RECOVERED-MATTE-PROOF.json/acceptedv2candidate"
+    }
+  },
+  "tests": [
+    {
+      "test": "CurrentsealedassetSHA: approach-approved.mp4",
+      "pass": true
+    },
+    {
+      "test": "Dist/publicbyteidentity: approach-approved.mp4",
+      "pass": true
+    },
+    {
+      "test": "Mediaonlycommitidentity: approach-approved.mp4",
+      "pass": true
+    },
+    {
+      "test": "CurrentsealedassetSHA: approach-reverse.mp4",
+      "pass": true
+    },
+    {
+      "test": "Dist/publicbyteidentity: approach-reverse.mp4",
+      "pass": true
+    },
+    {
+      "test": "Mediaonlycommitidentity: approach-reverse.mp4",
+      "pass": true
+    },
+    {
+      "test": "CurrentsealedassetSHA: hold-150.png",
+      "pass": true
+    },
+    {
+      "test": "Dist/publicbyteidentity: hold-150.png",
+      "pass": true
+    },
+    {
+      "test": "Mediaonlycommitidentity: hold-150.png",
+      "pass": true
+    },
+    {
+      "test": "CurrentsealedassetSHA: backlight-150.png",
+      "pass": true
+    },
+    {
+      "test": "Dist/publicbyteidentity: backlight-150.png",
+      "pass": true
+    },
+    {
+      "test": "CurrentsealedassetSHA: actor-150.png",
+      "pass": true
+    },
+    {
+      "test": "Dist/publicbyteidentity: actor-150.png",
+      "pass": true
+    },
+    {
+      "test": "CurrentsealedassetSHA: matte-150.png",
+      "pass": true
+    },
+    {
+      "test": "Dist/publicbyteidentity: matte-150.png",
+      "pass": true
+    },
+    {
+      "test": "CurrentsealedassetSHA: background-matte-150.png",
+      "pass": true
+    },
+    {
+      "test": "Dist/publicbyteidentity: background-matte-150.png",
+      "pass": true
+    },
+    {
+      "test": "OwneruploadedsourceSHAunchanged",
+      "pass": true
+    },
+    {
+      "test": "RuntimeconfigdeclaredSHA: sha256",
+      "pass": true
+    },
+    {
+      "test": "RuntimeconfigdeclaredSHA: reverseSHA256",
+      "pass": true
+    },
+    {
+      "test": "RuntimeconfigdeclaredSHA: questionSHA256",
+      "pass": true
+    },
+    {
+      "test": "RuntimeconfigdeclaredSHA: backlightSHA256",
+      "pass": true
+    },
+    {
+      "test": "Freshdecodednative150==QholdRGB",
+      "pass": true
+    },
+    {
+      "test": "RecoveredactorRGBeverypixel==SOURCE150",
+      "pass": true
+    },
+    {
+      "test": "Recoveredactoralpha==matte",
+      "pass": true
+    },
+    {
+      "test": "Recoveredmatte+inverse==255",
+      "pass": true
+    },
+    {
+      "test": "Allphotoplaneassetsremain1080x1920",
+      "pass": true
+    },
+    {
+      "test": "RecoveredEface/ear/neck/shoulder/armRGBunchangedfromacceptedlighting",
+      "pass": true
+    },
+    {
+      "test": "RecoveredEtop300field==SOURCE150RGB",
+      "pass": true
+    },
+    {
+      "test": "NoeditsbelowhairregionY1440",
+      "pass": true
+    },
+    {
+      "test": "NoeditsinsidefaceprotectionX470+Y970+",
+      "pass": true
+    },
+    {
+      "test": "OriginaldesktopB02/Hunchanged: public/art/runner-scroll/light-60-desktop.mp4",
+      "pass": true
+    },
+    {
+      "test": "OriginaldesktopB02/Hunchanged: public/art/runner-scroll/review-b02/hold-native.png",
+      "pass": true
+    },
+    {
+      "test": "OriginaldesktopB02/Hunchanged: public/art/runner-athletic-60-desktop.mp4",
+      "pass": true
+    }
+  ],
+  "passCount": 34,
+  "failCount": 0,
+  "hairRepairChangedPixelBoxXYXY": [
+    0,
+    710,
+    759,
+    1439
+  ],
+  "repairProofSHA256": "c221cff2846e0f5e8b629306d55e3f61ff73cc6e11e0752af0647e2a8157a18e",
+  "reverseProofSHA256": "aeda5e63acca64ab25fa16177223f71ee9d11e2a9e2f56af42aef5f73c70b700",
+  "sealedSource174FramesProofSHA256": "88a23b3f0e57caf125432f37608e88a4a53590e3ceaed3c18877fb01003966e2",
+  "reverseNativeProof": {
+    "frames": 151,
+    "fps": 24,
+    "sourceFrames150to0ExactPrecodecYUV": true,
+    "minimumDecodedRGBPSNRDB": 45.405669300872404,
+    "meanDecodedRGBPSNRDB": 48.23733253659434
+  },
+  "poseAuthority": "EveryforegroundRGBsourceaddressisSOURCE150[x,y]; Q/Esharethesame1080x1920plane. NoforeignB02actorRGB,newanatomy,spatialwarp,retimeornewopticalzoom.",
+  "importantBindingNote": "Originalforward/reverse/Qstillmatchmediaonlycommit6fa812f. Acceptedv2lighting4assetsmatchNEWQAderivation; theyarenotfalselyclaimedtobeold6fa812fbacklightbytes.",
+  "limitations": [
+    "The original24fpsforwardandauthoredcrop/backgroundtexturearepreserved; not60fpsormathuniformRGB.",
+    "Thissealedsourceproofdoesnotreplaceactualruntimeplayback/titles/shading/entry/reverse/fallbackQA.",
+    "PhoneEafterrecoveredmatteacceptancewillbefreshactualbrowserreviewed; originalEcoarsehairfailureispreservedhistory."
+  ]
+}

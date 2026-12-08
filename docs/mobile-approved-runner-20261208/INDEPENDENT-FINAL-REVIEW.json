@@ -1,0 +1,267 @@
+{
+  "reviewer": "owner_clip_framing_judge",
+  "verdict": "ACCEPT_MOBILE_SCOPED_RELEASE_WITH_EXPLICIT_COMPACT_LAYOUT_LIMITATION",
+  "scope": "Approved native mobile approach integration, final cold/static/error/responsive fallback closure, plus read-only desktop source and rendered endpoint regression. Scoped acceptance with compact-layout and measured presentation limits explicitly retained.",
+  "releaseConditions": [
+    "CLOSED: Four bound mobile normal flows80/80.",
+    "CLOSED: Actual desktop Q/E visual regression accepted; protected39files match liveSite124.",
+    "CLOSED: Cold static fallback, Skip, genuine decoder error and responsive resize closure18/18.",
+    "No unreviewed product changes after final bound closure; current source/asset hashes match at seal."
+  ],
+  "binding": {
+    "beforeAfterEqual": true,
+    "capturedBindingFile": "/workspace/eva-runner-final/QA/mobile-approved-plate-20261208/browser-round3/BINDING-AFTER.json",
+    "capturedBindingSHA256": "169b024beeb41026313c887c1b9afed88a15f3369909d1caf901e5f59670156e",
+    "changesFromReviewedRound2": {
+      "components/story/MobileApprovedRunnerArc.tsx": {
+        "before": "4a03ecea5a1d4bd41aec61a1e1c2a7a6130181d41f8d00877fa3e51774e6f98f",
+        "after": "29695e5bc90fe476bee3ee97ef2d7528ca4e7de69694e5ecdc54321deff2b928"
+      }
+    },
+    "relevantSource": {
+      "components/story/MobileApprovedRunnerArc.tsx": "29695e5bc90fe476bee3ee97ef2d7528ca4e7de69694e5ecdc54321deff2b928",
+      "components/story/mobile-approved-framing.ts": "dbbb7edb5946edf973fbbe6771e7818797c90c65dbd6a2c906654777e465186d",
+      "components/story/mobile-approved-source.json": "cc92983280902bbb7ec42bf9522ceb27fddad5e66ff99ac52f323213cebe2b61",
+      "components/story/mobile-approved-runner.css": "35daa49970479f99a936f77648bc3899df3ed5c58db28ff23595b7d2ca72d016",
+      "components/story/ReportUnderstanding.tsx": "08b172e2c83c95400fe4b05b4f8ab3a84e879587941e742475de05c16e346d2e",
+      "public/art/runner-scroll/mobile-approved-20261208/approach-approved.mp4": "226f3438a8af480a8e7de15e212cf5b79eb0bede5eeb873a6502bbc86313297a",
+      "public/art/runner-scroll/mobile-approved-20261208/approach-reverse.mp4": "68213ac58c8ac818f24bd4bb4aefbdc3dddc50f9b64589f6993184e4ea24d779",
+      "public/art/runner-scroll/mobile-approved-20261208/hold-150.png": "833b8b9f4fce068f3a7db30365690285859e691bde57e91883128cd13a38c277",
+      "public/art/runner-scroll/mobile-approved-20261208/backlight-150.png": "56ecfe01be51aff475289715f08cdf339e513b5ed7c839366590b5e7d6b740a2",
+      "public/art/runner-scroll/mobile-approved-20261208/matte-150.png": "75e18fbede62accc78b1fafc7a73ce63c01e7a22b2793c14f1f35322e4865687",
+      "public/art/runner-scroll/mobile-approved-20261208/actor-150.png": "f26b1118e25428794ddc11811384106e62312356ea7bb4dd13c3746a5768492d",
+      "public/art/runner-scroll/mobile-approved-20261208/background-matte-150.png": "1b2e30c86d99f8669a5781d014e93f959aa5767d8fb911248aa31f5f8a15570c"
+    },
+    "compiled": {
+      "_next/static/chunks/ScrollStory-D9AcDQUw.js": "1bd0e2b8b196ba150e0c1ad4364f68dccded94559b3994f78fc5d89db0c52c43",
+      "_next/static/css/ScrollStory.DpF8IJAo.css": "ec0195f5d667da6bc7effcf2b775f05afbcb52a5af2b22808572e7c82bd2baa1"
+    },
+    "scope": "Historical ROUND3 motion/control binding. Final source differs only by the separately tested mobile picture source intrinsic dimensions in ReportUnderstanding.tsx."
+  },
+  "mobileFunctionalChecks": {
+    "passed": 80,
+    "total": 80,
+    "profiles": {
+      "320x568-en": {
+        "passed": 20,
+        "total": 20,
+        "failedChecks": [],
+        "runtimeErrors": [],
+        "missing": [],
+        "evidence": "/workspace/eva-runner-final/QA/mobile-approved-plate-20261208/browser-round3/320x568-en-RESULT.json",
+        "sha256": "838e43b61e1dddae54f1e3d213b459c3b70383d0e3367ca85e3312477546004b"
+      },
+      "320x568-es": {
+        "passed": 20,
+        "total": 20,
+        "failedChecks": [],
+        "runtimeErrors": [],
+        "missing": [],
+        "evidence": "/workspace/eva-runner-final/QA/mobile-approved-plate-20261208/browser-round3/320x568-es-RESULT.json",
+        "sha256": "e9718cf15e4de66ea955733b7ed7e278df766779c4d5ee6fa4ec3ffa666e634f"
+      },
+      "393x844-en": {
+        "passed": 20,
+        "total": 20,
+        "failedChecks": [],
+        "runtimeErrors": [],
+        "missing": [],
+        "evidence": "/workspace/eva-runner-final/QA/mobile-approved-plate-20261208/browser-round3/393x844-en-RESULT.json",
+        "sha256": "396f62b8ee241b38256f15472290103b0c6a1cbd7a0aaef9adddc6046160b3d9"
+      },
+      "393x844-es": {
+        "passed": 20,
+        "total": 20,
+        "failedChecks": [],
+        "runtimeErrors": [],
+        "missing": [],
+        "evidence": "/workspace/eva-runner-final/QA/mobile-approved-plate-20261208/browser-round3/393x844-es-RESULT.json",
+        "sha256": "ca93b10e9697b1d3541298921baaa1dd0b37b89f9b77cc349fe361a3305b03ed"
+      }
+    },
+    "interpretation": "Measured source identity, native24fps1x media clocks, constant uniform projection, native150 held Question authority, reading states, same-pose lighting, native onward scroll, reset/reverse and source stability. Exact assertion names/data remain in the unmodified receipts."
+  },
+  "independentSourceReview": {
+    "scope": "ROUND3 sole change is document scroll ownership cleanup. Same media/camera/lighting/type as personally reviewed ROUND2.",
+    "findings": [
+      "On actual document departure from evidence, cinematic ownership is released even when a citation kept native link/swipe behavior.",
+      "The system-top threshold detects a native1px top-rest crossing; recentReverse guards deliberate upward animation.",
+      "No moving-video retime, extra optical zoom, source crop, lighting matte or typography change was introduced by this patch."
+    ],
+    "blockers": []
+  },
+  "independentActualPixelReview": {
+    "round2Report": "/workspace/eva-runner-final/QA/mobile-approved-plate-20261208/browser-round2/INDEPENDENT-RENDERED-REVIEW.json",
+    "round2ReportSHA256": "d4e013f56556b3da8455b4e8aa80d9d64ebfa314b49ed7a38746ef25742edf57",
+    "sourceFramesAllPersonallyViewed": 174,
+    "allRetainedNormalPortraitQToEPaintsPersonallyViewed": 73,
+    "paintRangeInclusive": [
+      0,
+      72
+    ],
+    "sourceOwnedPose": true,
+    "samePoseThroughoutLighting": true,
+    "headAndRoundedHaloCompleteNormalPortrait": true,
+    "recoveredHairRectangularDefectRemoved": true,
+    "copyAndCitationsReadableAllFourViewedEndpoints": true,
+    "normalPortraitThinLowerChinRule": "Nonblocking; no eyes/nose/mouth obstruction on393 EN or ES.",
+    "initialHToApprovedMobileApproach": {
+      "verdict": "ACCEPT_BOUNDED_ACTUAL_RETAINED_MOTION_REVIEW",
+      "sourceCapture": "Preserved pilot actual Chromium screen paints, reviewed after final closure without browser or media decode.",
+      "capturedPaintCountPersonallyViewed": 298,
+      "paintRangeInclusive": [
+        0,
+        297
+      ],
+      "startRelativePerformanceMS": 2013.717041015625,
+      "endScope": "First held native150 Question fully visible, approximately11394ms.",
+      "allSelectedRetainedPaintsViewed": true,
+      "sourceINDEX": "/workspace/eva-runner-final/QA/mobile-approved-plate-20261208/browser-pilot/393x844-en-rendered/INDEX.json",
+      "sourceINDEXsha256": "fcb229290b40f39a62707b5b0a8334f6753001e6912b3fb55bd98846631b3ca0",
+      "RAWgzip": "/workspace/eva-runner-final/QA/mobile-approved-plate-20261208/browser-pilot/393x844-en-RAW.json.gz",
+      "RAWgzipSHA256": "0ddd1941fa733c4f0d9ce69aae68af97c8be1b2dddcc17fb095459b9fa324777",
+      "contacts": {
+        "entry-0000-0047.jpg": "f463037d9c40ae5cb9dcdc62fc9e4287fec51172f28ab422523cc121c801ee69",
+        "entry-0048-0095.jpg": "96a3c6dad039f434722318faf06b48d4700b25bca9b295629a3bb9d2b6d6af5c",
+        "entry-0096-0143.jpg": "c24ce17059129b9a36e93d5cc02adb0e3e4f8fa1020553e6460f2523c87bdac7",
+        "entry-0144-0191.jpg": "97d2bce641abb37f939ec92f1705352bf9f9facbe3a5e2e26617da74c6c1b571",
+        "entry-0192-0239.jpg": "d2da7bf5529a67ddb365c04c4ac47c09c848f678b7fd7e0f1e7605b92fd18fb2",
+        "entry-0240-0287.jpg": "91910d5c3629b9c3ec4573bb6372cdf2a629c81d5bfd73977dbec5fa4780935b",
+        "entry-0288-0297.jpg": "68e42a62e764765c47955bd7a138292ea72185e8c85ac319c57b4a63d1d1a4a0"
+      },
+      "findings": [
+        "Original H keeps running during the entry alignment and fades into the approved mobile footage.",
+        "No added scale/position pop or second clear actor is apparent in consecutive initial handoff paints.",
+        "Approved footage then owns the zoom with one constant external uniform affine; no additional optical zoom is introduced.",
+        "No reading shade precedes native held150 Question; Question copy/shade appear after the approved eased arrival.",
+        "No exposed image-widget rectangle or new anatomical deformation is apparent; late body/leg viewport crop belongs to the approved source itself."
+      ],
+      "rebindScope": "Moving source, framing and approach behavior remain the same as pilot according to the frozen implementation changes and final controller review. Later changes repair only root field color, evidence layout/hair matte, document release/top cleanup, and fallback intrinsic dimensions. Pilot evidence/hair failures are historical and excluded from this initial-motion acceptance.",
+      "limitations": [
+        "Retained Chromium paints are not a guarantee of every physical-device display frame.",
+        "This review does not claim an exact pixel-identical H/M handoff; the approved clips differ in blur and photographed motion detail.",
+        "Native24fps authored motion remains24fps at1x, not generated60fps."
+      ]
+    }
+  },
+  "protectedDesktop": {
+    "baselineCommit": "e6b141da23350675dc7e83594408a25afe98d350",
+    "exactEngineAndOpticsHashes": {
+      "components/story/SelectedRunnerArc.tsx": "233639047176aafd09e5e829dc8a1464ce2f551b160c596420b2cc6cc89c929d",
+      "components/story/runner-looped-camera.ts": "24996ff0513be1a9d9c82a76626e5cb4eebf2828b388363f7d86923a643cd515",
+      "components/story/runner-source-optics.json": "16bab9d9e1af0742dc448291972ec08e391ff3ebce8e5dd3c255554c2f2a56ef",
+      "components/story/runner-looped-source.json": "368962f3f1a8c08a62e539f0100a28e2fe69fcce5f441afc242721cc4b2cf677",
+      "components/story/selected-runner-arc.css": "f48f0169aaa19a6a4de552eb79a077a48be4d5af0a3e3aaf9ef9e8ab91e2f580"
+    },
+    "matchesBaseline": true,
+    "scopeCaveat": "Common ScrollStory/ReportUnderstanding mobile routing changed; claim protected desktop engine/media bytes, not every generated desktop HTML byte.",
+    "freshRenderedRegression": {
+      "profile": "1440x900-es",
+      "Q": {
+        "file": "/workspace/eva-runner-final/QA/mobile-approved-plate-20261208/desktop-regression/1440x900-es-Q.jpg",
+        "sha256": "50203bd5b3280f5848f5280a6a3a799eed56572ef596671557af2627176e5f02",
+        "personallyViewed": true
+      },
+      "E": {
+        "file": "/workspace/eva-runner-final/QA/mobile-approved-plate-20261208/desktop-regression/1440x900-es-E.jpg",
+        "sha256": "148ce89f8e370be57756eaec714a1ddcc7c060a0c51d8819174041e0c4b36565",
+        "personallyViewed": true
+      },
+      "verdict": "ACCEPT_RENDERED_ENDPOINTS_NO_MOBILE_LAYOUT_OR_MEDIA_LEAKAGE",
+      "observations": [
+        "Original large left-side approved runner and approved B02 portrait retained.",
+        "Right-side desktop typography/statistics/citations and top-right controls retain desktop composition.",
+        "New mobile portrait/source/matte/layout does not appear on desktop."
+      ],
+      "measuredChecks": {
+        "passed": 30,
+        "total": 31,
+        "failedNames": [
+          "Strict raw callback cadence\u226437.5ms"
+        ]
+      },
+      "strictCadenceLimitation": "Measured Chromium callback presentation cadence exceeds37.5ms; not a universal60fps or physical-device verification. Protected engine/media unchanged."
+    },
+    "all39FileByteGuard": {
+      "file": "/workspace/eva-runner-final/QA/mobile-approved-plate-20261208/SITE124-PROTECTED-BYTE-GUARD.json",
+      "sha256": "ae775c1f5c0c5fe9f6586e3e0e51ac4e4bcb65711861fd9b4a773541101b4212",
+      "count": 39,
+      "recordedAllPreserved": true,
+      "independentlyCurrentMismatches": []
+    }
+  },
+  "explicitLimits": [
+    "At320x568, statistics occupy lower-face/jaw vicinity, especially Spanish. Copy and citations fit but an unobscured-face-at-every-device-size claim is unsupported. Parent chose to preserve reviewed framing and document this compact-layout tradeoff.",
+    "The uploaded native source itself has intentional later left/bottom portrait cropping; no new anatomical reconstruction was used.",
+    "Actual source is24fps and was kept at1x. All174 source frames were inspected; all73 retained Chromium Q-to-E paints were inspected. This is not a claim that every physical-device60fps paint was captured.",
+    "No physical iOS Safari or universal device-performance perfection claim.",
+    "The new backlight uses the exact approved mobile150 pose with source-owned photometric relighting; old B02 image is not used as a foreign body crossfade.",
+    "Initial moving handoff was additionally reviewed over every298 retained pilot paints through firstQuestion; this supports photographic continuity without asserting pixel equality or universal physical-device cadence."
+  ],
+  "noUnnecessaryFurtherRestyling": "Normal393 EN/ES visuals are accepted. No further source generation, actor replacement, credits, or normal-portrait redesign is justified by this review.",
+  "finalBinding": {
+    "file": "/workspace/eva-runner-final/QA/mobile-approved-plate-20261208/browser-fallback-closure/BINDING-AFTER.json",
+    "sha256": "bb901ee70347a49d33525656c7e660ed96d8b3041ca9fd647efa4c11abc68a99",
+    "beforeEqualsAfter": true,
+    "allCurrentSourceAssetsMatch": true,
+    "sourceChangesAfterRound3": {
+      "components/story/ReportUnderstanding.tsx": {
+        "round3": "08b172e2c83c95400fe4b05b4f8ab3a84e879587941e742475de05c16e346d2e",
+        "final": "9163d279ea16b4260c6f9f696a8a206f49a5665b63051d3ad9ed88c82aa6378a"
+      }
+    },
+    "compiled": {
+      "_next/static/chunks/ScrollStory-BMoPOMeA.js": "ed2971087d951d9b7f835fe235bd7e20a683ca6602c1401b7dbf313cff070df2",
+      "_next/static/chunks/report-understanding-jqxeZlAs.js": "1e3cd645dc78a06c5f01a9b8cae0ad66d9aa4130472965d727d64aa6c3e84d3b",
+      "_next/static/css/ScrollStory.DpF8IJAo.css": "ec0195f5d667da6bc7effcf2b775f05afbcb52a5af2b22808572e7c82bd2baa1"
+    }
+  },
+  "fallbackClosure": {
+    "verdict": "PASS18_OF18",
+    "cases": {
+      "320x568-es-reduced": {
+        "pass": 3,
+        "total": 3,
+        "failed": [],
+        "receipt": "/workspace/eva-runner-final/QA/mobile-approved-plate-20261208/browser-fallback-closure/320x568-es-reduced-RESULT.json",
+        "sha256": "c2ce1929f3a466ad570545e4b0759308070fc200ceec546184d5f6516d90eab5"
+      },
+      "393x844-en-error": {
+        "pass": 4,
+        "total": 4,
+        "failed": [],
+        "receipt": "/workspace/eva-runner-final/QA/mobile-approved-plate-20261208/browser-fallback-closure/393x844-en-error-RESULT.json",
+        "sha256": "dc181830a1fb91348443448c7238840aeb83ac6d084904ce0063f08f72299293"
+      },
+      "393x844-en-reduced": {
+        "pass": 4,
+        "total": 4,
+        "failed": [],
+        "receipt": "/workspace/eva-runner-final/QA/mobile-approved-plate-20261208/browser-fallback-closure/393x844-en-reduced-RESULT.json",
+        "sha256": "6ff1546eddcbc7ce6e29dc2810fe587e9d2158be673e71df229997d2607b93f2"
+      },
+      "393x844-en-skip": {
+        "pass": 3,
+        "total": 3,
+        "failed": [],
+        "receipt": "/workspace/eva-runner-final/QA/mobile-approved-plate-20261208/browser-fallback-closure/393x844-en-skip-RESULT.json",
+        "sha256": "42c82f8550657715b825435322cabf9b05bfa568d8a1de1957e6dd81a2237e01"
+      },
+      "600x600-en-square": {
+        "pass": 4,
+        "total": 4,
+        "failed": [],
+        "receipt": "/workspace/eva-runner-final/QA/mobile-approved-plate-20261208/browser-fallback-closure/600x600-en-square-RESULT.json",
+        "sha256": "84ca3f66b5920ecaa57a6d9c188d81710f55d8688af82e47237baa7efe9e3c65"
+      }
+    },
+    "fixReviewed": "The selected mobile picture source now declares width1080 height1920. This restores its portrait intrinsic ratio before lazy loading and prevents an offscreen16:9 placeholder from deadlocking the cold portrait load. Desktop fallback img remains1920x1080/lazy; decorative alt/aria semantics remain unchanged.",
+    "actualColdProof": [
+      "Fresh393EN reduced-motion context decoded exact mobilePNG56ecfe01\u2026 at natural1080x1920.",
+      "Fresh320ES reduced-motion context decoded the same approved PNG.",
+      "Reduced-motion resize to1440 switched to original B02 natural1920x1080 and cleared mobile inline width,left,top.",
+      "Square-ratio fallback, resize to desktop engine, explicitSkip and real decoder mdat-error recovery all passed."
+    ],
+    "scope": "No moving source, controller, framing, lighting, CSS, or type change from reviewed motion build."
+  }
+}

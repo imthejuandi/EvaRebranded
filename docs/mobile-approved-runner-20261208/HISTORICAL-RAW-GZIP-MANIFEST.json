@@ -1,0 +1,50 @@
+{
+  "scope": "Lossless archive of historical RAW only to respect constrained QA disk budget. Every native packet/timestamp and failed history is preserved byte-for-byte on decompression; screenshots/results/bindings remain in place. Finalround RAW will remain plain.",
+  "files": [
+    {
+      "originalPath": "/workspace/eva-runner-final/QA/mobile-approved-plate-20261208/browser-pilot/393x844-en-RAW.json",
+      "gzipPath": "/workspace/eva-runner-final/QA/mobile-approved-plate-20261208/browser-pilot/393x844-en-RAW.json.gz",
+      "originalBytes": 6591179,
+      "gzipBytes": 134712,
+      "decompressedSHA256": "aaaf2b9ad4f533a8f094aa662cef3f6efc97e66fab46909790d10afff4cd6528",
+      "gzipSHA256": "0ddd1941fa733c4f0d9ce69aae68af97c8be1b2dddcc17fb095459b9fa324777",
+      "restore": "gzip -dk /workspace/eva-runner-final/QA/mobile-approved-plate-20261208/browser-pilot/393x844-en-RAW.json.gz"
+    },
+    {
+      "originalPath": "/workspace/eva-runner-final/QA/mobile-approved-plate-20261208/browser-round2/320x568-es-RAW.json",
+      "gzipPath": "/workspace/eva-runner-final/QA/mobile-approved-plate-20261208/browser-round2/320x568-es-RAW.json.gz",
+      "originalBytes": 7386597,
+      "gzipBytes": 162551,
+      "decompressedSHA256": "7d2effc09dafa2a2958a9a164ddb98ccc2a3e6b02ff1c28e027041cfd10e73f0",
+      "gzipSHA256": "e82407aa40a0e83b50e1157b441abfb06f7e49df92d6eb3515236782b390383c",
+      "restore": "gzip -dk /workspace/eva-runner-final/QA/mobile-approved-plate-20261208/browser-round2/320x568-es-RAW.json.gz"
+    },
+    {
+      "originalPath": "/workspace/eva-runner-final/QA/mobile-approved-plate-20261208/browser-round2/393x844-en-RAW.json",
+      "gzipPath": "/workspace/eva-runner-final/QA/mobile-approved-plate-20261208/browser-round2/393x844-en-RAW.json.gz",
+      "originalBytes": 6363565,
+      "gzipBytes": 124899,
+      "decompressedSHA256": "32805b028843574acdb472b3733dd842faec4da73edaa52842a94701673c9d3c",
+      "gzipSHA256": "21b74372d647ffbb50682510e049f07391f1b2abf33454d8f4721fe626237c96",
+      "restore": "gzip -dk /workspace/eva-runner-final/QA/mobile-approved-plate-20261208/browser-round2/393x844-en-RAW.json.gz"
+    },
+    {
+      "originalPath": "/workspace/eva-runner-final/QA/mobile-approved-plate-20261208/browser-round2/320x568-en-RAW.json",
+      "gzipPath": "/workspace/eva-runner-final/QA/mobile-approved-plate-20261208/browser-round2/320x568-en-RAW.json.gz",
+      "originalBytes": 6636025,
+      "gzipBytes": 141063,
+      "decompressedSHA256": "35d3f1aca0091c7e8206dd224f4ef8772e52e0267b468353ec232fe3b18874d8",
+      "gzipSHA256": "92fd9f73a9b81369e93a9279d989fbb7175fd18e0a94e77ad171666e4c7839ce",
+      "restore": "gzip -dk /workspace/eva-runner-final/QA/mobile-approved-plate-20261208/browser-round2/320x568-en-RAW.json.gz"
+    },
+    {
+      "originalPath": "/workspace/eva-runner-final/QA/mobile-approved-plate-20261208/browser-round2/393x844-es-RAW.json",
+      "gzipPath": "/workspace/eva-runner-final/QA/mobile-approved-plate-20261208/browser-round2/393x844-es-RAW.json.gz",
+      "originalBytes": 6312156,
+      "gzipBytes": 125887,
+      "decompressedSHA256": "6bad9bac7da48f1c6b8ea7815667fcbc59981477b79fd3595d397e4ef97efb76",
+      "gzipSHA256": "4c4a3b87a85249bebf7ce6aee3934c8abd9379cb6ee6b29f2485888f07305633",
+      "restore": "gzip -dk /workspace/eva-runner-final/QA/mobile-approved-plate-20261208/browser-round2/393x844-es-RAW.json.gz"
+    }
+  ]
+}
