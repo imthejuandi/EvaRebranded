@@ -81,7 +81,7 @@ Current proposed explanation: [normal-explanation-proposal.md](normal-explanatio
 | The near-held runner shrank/moved again as the first text arrived. | Keep one final mobile media projection through the whole camera move. Finish on the truly presented endpoint, then reveal words over that same pose. Text and ink must never resize/reposition the picture. Remove trailing CSS object-position interpolation. |
 | A fixed projection exposed a hard horizontal lower film edge; reversing could invent unread words. | Blend only the physical media boundary with a shared18–22px feather while broad reading ink waits for words. Cap reverse text by the actual painted per-line state. Review the full sequence and all source/hold/text boundaries in addition to endpoint screenshots. Version94 uses the owner's requested two independent motion/UX reviewers; this does not assert universal device perfection. |
 
-| Version94 retained pre-text body shade and an accelerated/wandering push despite1×flags and endpoint checks. | Version95 supersedes the short picture projection and18–22px interior feather. Remove persistent body overlays; prove shade absence with callback-locked all-FX-off pixel comparisons. Compose the actual source and viewport transforms for every frame; inspect apparent camera scale/path and original gait timing, not flags alone. |
+| Version94 retained pre-text body shade and an accelerated/wandering push despite1×flags and endpoint checks. | Version95 supersedes the short picture projection and 18–22px interior feather. Remove persistent body overlays; prove shade absence with callback-locked all-FX-off pixel comparisons. Compose the actual source and viewport transforms for every frame; inspect apparent camera scale/path and original gait timing, not flags alone. |
 | Multiple authored and runtime camera moves hid the source retime/follow-pan. | Use the unpaced source and one inverse-source global camera driven by actual presented frames. Camera arrivalF234starts words;EOF299holds the finishing pose. Do not reintroduce a blank rest before text or a separate text-driven reframing. Preserve natural gait rather than pinning anatomical landmarks. |
 | A nominal never-read reversal fired after words appeared; JPEGcapture exaggerated a startup plateau. | Assert actual trigger/source/camera frame and visible text state. The accepted never-read proof triggersF200, not the invalidF263attempt. Validate suspected pauses with matched-gate no-capture controls and disclose remaining33ms/per-device limits. |
 
@@ -106,3 +106,32 @@ The previous144 smoke checks did not cover metadata-only/error-null/empty-buffer
 The owner rejects the Topaz-to-B02 face/appearance change. Add explicit requirements26(single original runner appearance/pose throughheldframe/backlight) and27(no visible internal sourcecut or accidentally truncated limb on mobile/desktop). Source registration and a dissolve cannot excuse a different-looking portrait. Use originalA299/B0; originalA255handpatch and transform are not valid for this endpoint. The original footage has early internal crop rows, so endpoint-only composition checks are insufficient. Verify actual source boundaries and genuine early full-body ownership before declaring no-cut. Newwork is an isolated review route/branch; main publication is not authorized by this new-version request. Clinical copy and translation are unaffected; those lenses are NOT APPLICABLE for unchanged wording, not fresh all-fieldspasses.
 
 | Site115's600ms blurred growth eased to zero and a captured still covered the clear clip; phone B02 face felt cropped. | New requirements28–29: continuous apparent zoom and native1×gait across the moving handoff, with no stopped cover; measure adjacent presented frames/velocity, not only >100ms gaps. Give exact approved B02 more mobile negative space with unchanged Q/E framing and no source cutoff. Desktop/content stay unchanged. |
+
+## 8 December: uniform biomarker widget sizes
+
+The owner reports that the biomarker examples have different desktop sizes and requests a uniform size. Keep the range comparison, Alex result and Trendlines aligned with one common desktop footprint; preserve readable type, values and full explanations. Disclosures and enlarged text must grow naturally. Keep this feature separate from concurrent runner/top-of-page work until both are ready to merge. Final bounded evidence: [widget sizing](biomarker-widget-sizing-20261208.md).
+
+
+## 8 December: widget hierarchy and history discovery
+
+The owner requested removal of duplicate fictional labels inside the glass and Alex’s redundant opener, a thin italic workout aside, stronger emphasis within lighter explanations, and a more apparent Show history action. Keep one external fictional label per widget, actual regular/semibold fonts with a real italic aside, a common question/body hierarchy, cautious inline emphasis, and a manual discoverable history control beside its chart. Preserve all numeric values, 600×576 desktop dimensions and separation from the concurrent top-of-page work. Official Impeccable and three specialist lenses were applied; [current refinement evidence](biomarker-widget-refinement-20261208.md) supersedes the earlier text/hierarchy treatment.
+
+
+## 8 December: perceived emphasis and local chart affordance
+
+The owner could not distinguish semibold focus phrases from regular text and read the history arrow as navigation. Use an actual heavier face with visibly different weight, preserve regular body text and semantic uncertainty, and make history a local chart-view selector. The owner’s explicit contrast request supersedes the historical two-weight restriction for explanation titles/strong text. Do not restore the directional history arrow or use a distinct navigation-CTA treatment for one radio option. [Current scoped correction](biomarker-widget-contrast-20261208.md).
+
+
+## 8 December: hierarchy needs size and proximity, not weight alone
+
+The owner still found title/body hierarchy weak and the mobile Trend lead ran directly into the card. Actual evidence confirmed equal title/body sizes and a 0px gap. Preserve distinct editorial/lead/question/body/meta roles, 20px question titles over 16px regular body, readable leading, and measured 32px stacked Trend spacing. Keep both whole sections coherent and all desktop widgets uniform at 600×624px. Review real full sections in both locales; a loaded bold face alone cannot establish usable hierarchy. [Latest hierarchy evidence](biomarker-widget-hierarchy-20261208.md).
+
+
+## 8 December: teach first, then offer comparison
+
+The owner wants no controls above the Trend chart: explain single-result target comparison, comparable-reading baseline and noncausal context under the comparison question, then offer one local action. Context alone does not establish a baseline or prove a cause. Preserve truthful example-target wording, stable native manual/reversible control, and 12px action spacing below whichever paragraph is visible; do not reserve hidden paragraph height. Keep the common desktop size and prior readable hierarchy. [Latest action evidence](biomarker-history-action-20261208.md).
+
+
+## 8 December: explain the benefit of context and center the action
+
+The owner rejected a generic disclaimer as the default explanation of context. Use independent clinical-editor and marketing lenses to explain the actual added value of personal history, without claiming diagnoses, proven causes or clinical significance. Keep current example qualification separate from generic within-target possibilities. Center and refine the single comparison action using the established pearl language; preserve readable type, 44px targeting and 12px text proximity. [Latest scoped evidence](biomarker-context-benefit-20261208.md).

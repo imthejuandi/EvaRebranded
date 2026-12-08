@@ -76,7 +76,7 @@ export function RangeProofSection() {
     ? `Dos rangos en la misma escala de ${sample.axisMin} a ${sample.axisMax} mg/L. El laboratorio usa una referencia inferior a ${sample.labUpper} mg/L. El rango óptimo de EVA llega hasta ${optimal} mg/L, inclusive.`
     : `Two ranges on the same ${sample.axisMin} to ${sample.axisMax} mg/L scale. The lab reference is below ${sample.labUpper} mg/L. EVA’s optimal range goes up to and includes ${optimal} mg/L.`;
 
-  return <section className="range-proof" id="otra-lectura" aria-labelledby="range-proof-title" data-range-proof data-range-entry-state="complete" data-range-entry-duration-ms="0">
+  return <section className="range-proof" id="otra-lectura" aria-labelledby="range-proof-title" aria-describedby="range-example-disclosure" data-range-proof data-range-entry-state="complete" data-range-entry-duration-ms="0">
     <div className="range-proof-layout">
       <div className="range-proof-story">
         <h2 id="range-proof-title">{c.heading[0]}<br/><em>{c.heading[1]}</em></h2>
@@ -90,7 +90,6 @@ export function RangeProofSection() {
             <p className="sr-only" id="range-proof-graphic-description">{chartDescription}</p>
             <header className="range-proof-readout">
               <div><h3>hs-CRP</h3><span>{c.markerLabel}</span></div>
-              <p className="range-proof-example">{c.exampleLabel}</p>
             </header>
             <p className="range-proof-value" data-range-value={value}><span>{number}</span> <small>{sample.unit}</small></p>
             <p className="range-proof-control-hint" id="range-proof-control-hint">{c.controlHint}</p>
@@ -117,7 +116,7 @@ export function RangeProofSection() {
             </div>
           </figure>
         </div>
-        <p className="range-proof-context">{c.qualifier}</p>
+        <p className="range-proof-context" id="range-example-disclosure">{c.exampleLabel}. {c.qualifier}</p>
         <details className="range-proof-details">
           <summary><span>{c.detailsLabel}</span><Arrow direction="down"/></summary>
           <div className="range-proof-detail-body">

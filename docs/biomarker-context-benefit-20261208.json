@@ -1,0 +1,124 @@
+{
+  "date": "2026-12-08",
+  "branch": "fix/uniform-biomarker-widgets-20261208",
+  "previous_ui_commit": "e3070e7821268280fa1b29ecfa0f8bb1a7458e7e",
+  "candidate_sha256": "11c635440d666ca397a90fa5ca9280533a74b9253df99b265f5010b68b778962",
+  "application_file_sha256": {
+    "components/story/trend-story-section.css": "56281b3bfb00c6d6c93d04765c6a8fc6bedba1124156ebf6d6aedfa58db948dd",
+    "lib/site-content/trend-story-copy.ts": "040608b684189369558ce22217ae6ece8144aee81a969c360285a87f22a474ea"
+  },
+  "scope": "Replace the rejected default context/cause sentence with why personal history matters; center and refine the comparison CTA.",
+  "final_copy": {
+    "en": "This reading is above EVA’s target in this example. Comparable readings over time help establish Alex’s usual level. A result can be within the target and still differ from what is usual for him.",
+    "es": "Esta lectura supera el objetivo de EVA en este ejemplo. Las lecturas comparables a lo largo del tiempo ayudan a conocer el nivel habitual de Alex. Un resultado puede estar dentro del objetivo y aun así ser distinto de lo habitual para él."
+  },
+  "review_process": {
+    "functional_medicine_agent": "Independent agent used a functional-medicine clinical-editor perspective; supplied baseline/change rationale and approved the final marketing revision. This is an agent editorial lens, not licensed physician or clinical approval.",
+    "marketing_agent": "Independent bilingual marketing/clarity review made the within-target teaching case explicitly conditional, preserved the example-target qualification and approved final rendered flow.",
+    "sources": [
+      {
+        "url": "https://www.mayoclinic.org/tests-procedures/c-reactive-protein-test/about/pac-20385228",
+        "fresh_http": 200,
+        "bounded_support": "CRP varies over time; serial readings aid comparison."
+      },
+      {
+        "url": "https://medlineplus.gov/lab-tests/how-to-understand-your-lab-results/",
+        "fresh_http": 200,
+        "bounded_support": "Comparable lab methods and history matter when reading trends."
+      }
+    ],
+    "limits": "No diagnosis, cause or clinical-significance claim. Sources do not validate EVA’s fictional target as a universal optimum. The current above-target reading and generic within-target possibility are distinct."
+  },
+  "button": {
+    "placement": "Centered compact pill,12px below current paragraph",
+    "height_px": 44,
+    "side_padding_px": 20,
+    "finish": "Restrained pearl gradient, warm rim, quiet offset shadow",
+    "preserved": "Native checkbox, manual in-place comparison/reversal, amber/check state, white focus ring, no navigation arrow"
+  },
+  "checks": {
+    "typescript": "PASS",
+    "production_build": "PASS",
+    "relevant_profiles": 8,
+    "widths": [
+      1440,
+      1024,
+      393,
+      320
+    ],
+    "locales": [
+      "en",
+      "es"
+    ],
+    "errors": [],
+    "failures": [],
+    "centering": [
+      {
+        "width": 198.359375,
+        "locale": "en",
+        "offset": -0.0078125,
+        "height": 44
+      },
+      {
+        "width": 202.875,
+        "locale": "es",
+        "offset": 0,
+        "height": 44
+      },
+      {
+        "width": 198.359375,
+        "locale": "en",
+        "offset": -0.0078125,
+        "height": 44
+      },
+      {
+        "width": 202.875,
+        "locale": "es",
+        "offset": 0,
+        "height": 44
+      },
+      {
+        "width": 198.359375,
+        "locale": "en",
+        "offset": -0.0078125,
+        "height": 44
+      },
+      {
+        "width": 202.875,
+        "locale": "es",
+        "offset": 0,
+        "height": 44
+      },
+      {
+        "width": 198.359375,
+        "locale": "en",
+        "offset": -0.0078125,
+        "height": 44
+      },
+      {
+        "width": 202.875,
+        "locale": "es",
+        "offset": 0,
+        "height": 44
+      }
+    ],
+    "desktop_size": "All three600×624 in both states",
+    "targeted_tracked_trend_check": "PASS in EN1440 and ES375; unrelated landing checks not run",
+    "independent": "PASS:24default/history cases including200% text at1440/393/320, centered visible pill/native input,12px text gap, focus/checked feedback, no overflow, Space reversal and noJS",
+    "impeccable_detector": [],
+    "preview": [
+      {
+        "locale": "en",
+        "http": 200,
+        "normalMotionTargetVisible": true
+      },
+      {
+        "locale": "es",
+        "http": 200,
+        "normalMotionTargetVisible": true
+      }
+    ],
+    "physical_device_performance": "NOT TESTED"
+  },
+  "isolation": "Other widgets, hero/runner, main and shared public Site unchanged. Same isolated feature branch/private Cloud preview."
+}

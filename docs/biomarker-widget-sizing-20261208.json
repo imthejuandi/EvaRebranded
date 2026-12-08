@@ -1,0 +1,469 @@
+{
+  "date": "2026-12-08",
+  "branch": "fix/uniform-biomarker-widgets-20261208",
+  "base_commit": "744858a",
+  "application_files": [
+    "components/story/proof-system.css"
+  ],
+  "css_sha256": "212e2d0d8f03da3488a19261a2d0455ce48f7ccf28702f0d2d17ae69ba4510af",
+  "desktop": {
+    "width": 600,
+    "minimum_height": 576,
+    "corner_radius": 44,
+    "breakpoint_min_width": 701,
+    "shared_columns_min_width": 1051,
+    "layout_max_width": 1200
+  },
+  "checks": {
+    "typescript_no_emit": "PASS",
+    "production_build": "PASS",
+    "browser_profiles": 18,
+    "browser_passed": true,
+    "browser_errors": [],
+    "browser_failures": [],
+    "interactions": "Alex Beginner/Advanced, Trend history, native range keyboard input, expanding notes",
+    "text_200_percent": "PASS: independent EN/ES check; Trend label row grows with inherited text size",
+    "physical_device_performance": "NOT TESTED"
+  },
+  "geometry": [
+    {
+      "viewport": 1920,
+      "locale": "en",
+      "cards": {
+        "range": {
+          "x": 960,
+          "width": 600,
+          "height": 576,
+          "radius": "44px"
+        },
+        "alex": {
+          "x": 960,
+          "width": 600,
+          "height": 576,
+          "radius": "44px"
+        },
+        "trend": {
+          "x": 960,
+          "width": 600,
+          "height": 576,
+          "radius": "44px"
+        }
+      }
+    },
+    {
+      "viewport": 1920,
+      "locale": "es",
+      "cards": {
+        "range": {
+          "x": 960,
+          "width": 600,
+          "height": 576,
+          "radius": "44px"
+        },
+        "alex": {
+          "x": 960,
+          "width": 600,
+          "height": 576,
+          "radius": "44px"
+        },
+        "trend": {
+          "x": 960,
+          "width": 600,
+          "height": 576,
+          "radius": "44px"
+        }
+      }
+    },
+    {
+      "viewport": 1440,
+      "locale": "en",
+      "cards": {
+        "range": {
+          "x": 720,
+          "width": 600,
+          "height": 576,
+          "radius": "44px"
+        },
+        "alex": {
+          "x": 720,
+          "width": 600,
+          "height": 576,
+          "radius": "44px"
+        },
+        "trend": {
+          "x": 720,
+          "width": 600,
+          "height": 576,
+          "radius": "44px"
+        }
+      }
+    },
+    {
+      "viewport": 1440,
+      "locale": "es",
+      "cards": {
+        "range": {
+          "x": 720,
+          "width": 600,
+          "height": 576,
+          "radius": "44px"
+        },
+        "alex": {
+          "x": 720,
+          "width": 600,
+          "height": 576,
+          "radius": "44px"
+        },
+        "trend": {
+          "x": 720,
+          "width": 600,
+          "height": 576,
+          "radius": "44px"
+        }
+      }
+    },
+    {
+      "viewport": 1280,
+      "locale": "en",
+      "cards": {
+        "range": {
+          "x": 632,
+          "width": 600,
+          "height": 576,
+          "radius": "44px"
+        },
+        "alex": {
+          "x": 632,
+          "width": 600,
+          "height": 576,
+          "radius": "44px"
+        },
+        "trend": {
+          "x": 632,
+          "width": 600,
+          "height": 576,
+          "radius": "44px"
+        }
+      }
+    },
+    {
+      "viewport": 1280,
+      "locale": "es",
+      "cards": {
+        "range": {
+          "x": 632,
+          "width": 600,
+          "height": 576,
+          "radius": "44px"
+        },
+        "alex": {
+          "x": 632,
+          "width": 600,
+          "height": 576,
+          "radius": "44px"
+        },
+        "trend": {
+          "x": 632,
+          "width": 600,
+          "height": 576,
+          "radius": "44px"
+        }
+      }
+    },
+    {
+      "viewport": 1051,
+      "locale": "en",
+      "cards": {
+        "range": {
+          "x": 403,
+          "width": 600,
+          "height": 576,
+          "radius": "44px"
+        },
+        "alex": {
+          "x": 403,
+          "width": 600,
+          "height": 576,
+          "radius": "44px"
+        },
+        "trend": {
+          "x": 403,
+          "width": 600,
+          "height": 576,
+          "radius": "44px"
+        }
+      }
+    },
+    {
+      "viewport": 1051,
+      "locale": "es",
+      "cards": {
+        "range": {
+          "x": 403,
+          "width": 600,
+          "height": 576,
+          "radius": "44px"
+        },
+        "alex": {
+          "x": 403,
+          "width": 600,
+          "height": 576,
+          "radius": "44px"
+        },
+        "trend": {
+          "x": 403,
+          "width": 600,
+          "height": 576,
+          "radius": "44px"
+        }
+      }
+    },
+    {
+      "viewport": 1050,
+      "locale": "en",
+      "cards": {
+        "range": {
+          "x": 225,
+          "width": 600,
+          "height": 576,
+          "radius": "44px"
+        },
+        "alex": {
+          "x": 225,
+          "width": 600,
+          "height": 576,
+          "radius": "44px"
+        },
+        "trend": {
+          "x": 225,
+          "width": 600,
+          "height": 576,
+          "radius": "44px"
+        }
+      }
+    },
+    {
+      "viewport": 1050,
+      "locale": "es",
+      "cards": {
+        "range": {
+          "x": 225,
+          "width": 600,
+          "height": 576,
+          "radius": "44px"
+        },
+        "alex": {
+          "x": 225,
+          "width": 600,
+          "height": 576,
+          "radius": "44px"
+        },
+        "trend": {
+          "x": 225,
+          "width": 600,
+          "height": 576,
+          "radius": "44px"
+        }
+      }
+    },
+    {
+      "viewport": 1024,
+      "locale": "en",
+      "cards": {
+        "range": {
+          "x": 212,
+          "width": 600,
+          "height": 576,
+          "radius": "44px"
+        },
+        "alex": {
+          "x": 212,
+          "width": 600,
+          "height": 576,
+          "radius": "44px"
+        },
+        "trend": {
+          "x": 212,
+          "width": 600,
+          "height": 576,
+          "radius": "44px"
+        }
+      }
+    },
+    {
+      "viewport": 1024,
+      "locale": "es",
+      "cards": {
+        "range": {
+          "x": 212,
+          "width": 600,
+          "height": 576,
+          "radius": "44px"
+        },
+        "alex": {
+          "x": 212,
+          "width": 600,
+          "height": 576,
+          "radius": "44px"
+        },
+        "trend": {
+          "x": 212,
+          "width": 600,
+          "height": 576,
+          "radius": "44px"
+        }
+      }
+    },
+    {
+      "viewport": 701,
+      "locale": "en",
+      "cards": {
+        "range": {
+          "x": 50.5,
+          "width": 600,
+          "height": 576,
+          "radius": "44px"
+        },
+        "alex": {
+          "x": 50.5,
+          "width": 600,
+          "height": 576,
+          "radius": "44px"
+        },
+        "trend": {
+          "x": 50.5,
+          "width": 600,
+          "height": 576,
+          "radius": "44px"
+        }
+      }
+    },
+    {
+      "viewport": 701,
+      "locale": "es",
+      "cards": {
+        "range": {
+          "x": 50.5,
+          "width": 600,
+          "height": 576,
+          "radius": "44px"
+        },
+        "alex": {
+          "x": 50.5,
+          "width": 600,
+          "height": 576,
+          "radius": "44px"
+        },
+        "trend": {
+          "x": 50.5,
+          "width": 600,
+          "height": 576,
+          "radius": "44px"
+        }
+      }
+    },
+    {
+      "viewport": 393,
+      "locale": "en",
+      "cards": {
+        "range": {
+          "x": 16,
+          "width": 361,
+          "height": 430.25,
+          "radius": "34px"
+        },
+        "alex": {
+          "x": 16,
+          "width": 361,
+          "height": 642.875,
+          "radius": "36px"
+        },
+        "trend": {
+          "x": 16,
+          "width": 361,
+          "height": 548.984375,
+          "radius": "36px"
+        }
+      }
+    },
+    {
+      "viewport": 393,
+      "locale": "es",
+      "cards": {
+        "range": {
+          "x": 16,
+          "width": 361,
+          "height": 430.25,
+          "radius": "34px"
+        },
+        "alex": {
+          "x": 16,
+          "width": 361,
+          "height": 642.875,
+          "radius": "36px"
+        },
+        "trend": {
+          "x": 16,
+          "width": 361,
+          "height": 548.984375,
+          "radius": "36px"
+        }
+      }
+    },
+    {
+      "viewport": 320,
+      "locale": "en",
+      "cards": {
+        "range": {
+          "x": 13,
+          "width": 294,
+          "height": 429.8125,
+          "radius": "34px"
+        },
+        "alex": {
+          "x": 16,
+          "width": 288,
+          "height": 730.84375,
+          "radius": "36px"
+        },
+        "trend": {
+          "x": 12,
+          "width": 296,
+          "height": 619.78125,
+          "radius": "36px"
+        }
+      }
+    },
+    {
+      "viewport": 320,
+      "locale": "es",
+      "cards": {
+        "range": {
+          "x": 13,
+          "width": 294,
+          "height": 464.53125,
+          "radius": "34px"
+        },
+        "alex": {
+          "x": 16,
+          "width": 288,
+          "height": 769.953125,
+          "radius": "36px"
+        },
+        "trend": {
+          "x": 12,
+          "width": 296,
+          "height": 592.78125,
+          "radius": "36px"
+        }
+      }
+    }
+  ],
+  "review": {
+    "design": "PASS under project .impeccable.md criteria",
+    "copy_and_translation_preservation": "PASS; no wording or data changes",
+    "independent_type_spacing": "PASS after desktop alignment and enlarged-text label spacing fixes",
+    "medical_claims": "NOT APPLICABLE; unchanged"
+  },
+  "publication": "Isolated Cloud preview only. Existing public review Site, main, and concurrent runner work were not updated."
+}

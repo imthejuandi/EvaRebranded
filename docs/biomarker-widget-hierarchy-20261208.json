@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-08",
+  "branch": "fix/uniform-biomarker-widgets-20261208",
+  "previous_ui_commit": "53941ff35b289aa1f5b0738c4daf9750f7e0c5b2",
+  "candidate_sha256": "613f438b13acb160d957fbee742e62bfcd324d66968e4731ce9cf62249ff83b2",
+  "application_file_sha256": {
+    "components/story/GuidedResultStory.tsx": "279379e0f7eb3efe141788a68755b667b7623ff94978ab68fc06ef4af7baa195",
+    "components/story/TrendStorySection.tsx": "38cd5529aee5b3c6576f103492151f98dde962174ab709d78f68dae4a3cbc4c3",
+    "components/story/guided-result-story.css": "a9dd6573351c83ed87aff910f8abd69d4cb41d2f7c67dea4bbd6c8962eec04c7",
+    "components/story/proof-system.css": "4b76742584f1d4b351d8997477c812b96c3ae03a2c2bc7d458f92470e8fb7ee4",
+    "components/story/trend-story-section.css": "a91c77dfdb340c019a849e4fad480bd381957060c43e3e6003589025434b4a30"
+  },
+  "diagnosis": "Weight alone did not create hierarchy: title and prose both16px/24px; mobile block layout discarded the intended Trend row-gap, leaving0px between lead and card.",
+  "roles": {
+    "question_title": {
+      "size_px": 20,
+      "line_height_px": 28,
+      "weight": 800,
+      "gap_to_body_px": 12
+    },
+    "explanation_body": {
+      "size_px": 16,
+      "line_height_px": 26,
+      "weight": 400,
+      "authored_emphasis_weight": 800
+    },
+    "external_lead": {
+      "size_px": 18,
+      "line_height_px": 28,
+      "weight": 400,
+      "concept_emphasis_weight": 800
+    },
+    "editorial_heading": "Existing44px desktop/34px mobile with Georgia italic preserved"
+  },
+  "spacing": {
+    "stacked_trend_lead_to_card_px": 32,
+    "stacked_alex_intro_to_card_px": 24,
+    "chart_to_explanation_minimum_px": 24
+  },
+  "desktop_footprint": {
+    "width": 600,
+    "minimum_height": 624,
+    "measured_natural_trend_height": 620,
+    "reason": "One shared624pxminimum fits larger readable text without reducing chart or body size."
+  },
+  "content": "Existing approved Alex intro is rendered outside glass. All case, trend and medical wording/data remain unchanged.",
+  "checks": {
+    "typescript": "PASS",
+    "production_build": "PASS",
+    "browser_profiles": 18,
+    "widths": [
+      1920,
+      1440,
+      1280,
+      1051,
+      1050,
+      1024,
+      701,
+      393,
+      320
+    ],
+    "locales": [
+      "en",
+      "es"
+    ],
+    "browser_errors": [],
+    "browser_failures": [],
+    "independent": "PASS: actual full-section hierarchy, both language levels, local history, EN/ES320/393200% text, no overflow/clipping",
+    "impeccable_detector": [],
+    "normal_preview_anchor": [
+      {
+        "locale": "en",
+        "http": 200,
+        "anchor": "alex-story",
+        "targetVisible": true
+      },
+      {
+        "locale": "es",
+        "http": 200,
+        "anchor": "alex-story",
+        "targetVisible": true
+      }
+    ],
+    "physical_device_performance": "NOT TESTED"
+  },
+  "review": {
+    "copy_translation": "PASS: existing approved intro fits language selector; no paragraph or claim rewrite",
+    "design": "PASS: rendered full-section squint/read-order improved beyond weight; measured mobile spacing",
+    "independent_impeccable": "PASS: before/after full sections, type role sizes and real gaps verified"
+  },
+  "integration": "Separate lower-section feature branch; no hero/runner, main or shared public Site change."
+}

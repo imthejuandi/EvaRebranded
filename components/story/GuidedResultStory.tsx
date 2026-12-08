@@ -6,6 +6,7 @@ import {alexFocusReading, alexExampleOptimalUpper, alexStoryCopy, alexStoryReadi
 import {resultExplanationCopy} from '@/lib/site-content/result-explanation-copy';
 import {DotNumber} from './DotNumber';
 import {Arrow} from './Arrow';
+import {EmphasizedText} from './EmphasizedText';
 import './guided-result-story.css';
 
 const levels = ['simple', 'advanced'] as const;
@@ -22,7 +23,7 @@ const historyPath = historyPoints.map((point, index) => `${index ? 'L' : 'M'}${p
 
 export function GuidedResultStory({calm = false}: {calm?: boolean}) {
   const {locale} = useSiteLanguage();
-  const c = alexStoryCopy[locale], headline = resultExplanationCopy[locale].headline;
+  const c = alexStoryCopy[locale], explanation = resultExplanationCopy[locale], headline = explanation.headline;
   const [level, setLevel] = useState<AlexLevel>('simple');
   const [ready, setReady] = useState(false);
   const [entered, setEntered] = useState(false), [motionReady, setMotionReady] = useState(false);
@@ -56,9 +57,9 @@ export function GuidedResultStory({calm = false}: {calm?: boolean}) {
     }
   }
 
-  return <div ref={root} id="alex-story" className="guided-result-story" tabIndex={-1} aria-labelledby="markers-title" data-depth={level} data-entered={entered} data-motion-ready={motionReady} data-calm={calm} onFocusCapture={() => setEntered(true)}>
+  return <div ref={root} id="alex-story" className="guided-result-story" tabIndex={-1} aria-labelledby="markers-title" aria-describedby={alexFocusReading.workout ? 'alex-workout-note alex-example-disclosure' : 'alex-example-disclosure'} data-depth={level} data-entered={entered} data-motion-ready={motionReady} data-calm={calm} onFocusCapture={() => setEntered(true)}>
     <div className="guided-story-intro" id="kit-explanation-preview">
-      <header className="guided-feature-heading"><h2 id="markers-title">{headline[0]}<br/><em>{headline[1]}</em></h2></header>
+      <header className="guided-feature-heading"><h2 id="markers-title">{headline[0]}<br/><em>{headline[1]}</em></h2><p className="proof-section-lead">{explanation.intro}</p></header>
       <div className="guided-preference" hidden={!ready}>
         <label htmlFor="alex-language">{c.languageLabel}</label>
         <div className="guided-language-picker">
@@ -72,22 +73,27 @@ export function GuidedResultStory({calm = false}: {calm?: boolean}) {
     <div className="guided-story-result">
       <div className="guided-instrument bio-glass">
         <span className="guided-light" aria-hidden="true"/>
-        <p className="guided-opener">{c.opener}</p>
         <div className="guided-evidence">
           <div className="guided-marker">
             <h3>hs-CRP</h3>
-            <p className="guided-case-label">{c.eyebrow}<br/>{c.reading} {formatAlexReadingId(alexFocusReading.id)}</p>
+            <p className="guided-case-label">Alex · {c.reading} {formatAlexReadingId(alexFocusReading.id)}</p>
           </div>
           <p className="guided-value" data-value={alexFocusReading.value}>
             <span className="sr-only">{value} mg/L</span>
             <span aria-hidden="true"><DotNumber value={value} density="coarse" calm={calm || !entered}/><small>mg/L</small></span>
           </p>
         </div>
-        <p className="guided-optimal" data-optimal-upper={alexExampleOptimalUpper}><strong>{c.optimalStatus}</strong><span>{optimalLimit}</span></p>
-        <p className="guided-prior">{c.previous} · {formatAlexValue(previous.value, locale)} mg/L</p>
-        {alexFocusReading.workout && <p className="guided-workout">{c.workout}</p>}
+        <div className="guided-reading-summary">
+          <p className="guided-optimal" data-optimal-upper={alexExampleOptimalUpper}><strong>{c.optimalStatus}</strong><span>{optimalLimit}</span></p>
+          <p className="guided-prior"><span>{c.previous}</span><strong>{formatAlexValue(previous.value, locale)} mg/L</strong></p>
+        </div>
         <div id="alex-interpretation" className="guided-prose-stack">
-          {levels.map(depth => <p key={depth} data-active={depth === level} aria-hidden={depth !== level}><strong>{c.question}</strong>{c.paragraphs[depth]}</p>)}
+          <h4 className="proof-explanation-title">{c.question}</h4>
+          <div className="guided-prose-choices">
+            {levels.map(depth => <p key={depth} className="proof-explanation-copy" data-active={depth === level} aria-hidden={depth !== level}>
+              <EmphasizedText text={c.paragraphs[depth]} emphasis={c.paragraphEmphasis[depth]} breakAfter={c.paragraphBreakAfter[depth]}/>
+            </p>)}
+          </div>
         </div>
         <details className="guided-evidence-details">
           <summary><span>{c.detailsLabel}</span><Arrow direction="down"/></summary>
@@ -111,7 +117,10 @@ export function GuidedResultStory({calm = false}: {calm?: boolean}) {
         </details>
         <span className="sr-only" role="status" aria-atomic="true">{announcement}</span>
       </div>
-      <p className="guided-disclosure">{c.disclosure}</p>
+      <div className="guided-example-notes">
+        {alexFocusReading.workout && <p className="guided-workout" id="alex-workout-note"><em>{c.workout}</em></p>}
+        <p className="guided-disclosure" id="alex-example-disclosure">{c.disclosure}</p>
+      </div>
     </div>
   </div>;
 }
