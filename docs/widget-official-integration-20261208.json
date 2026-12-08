@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-08",
+  "status": "READY_FOR_OFFICIAL_PREVIEW",
+  "official_project_id": "appgprj_6ae2409926cc819180f1453af398551d",
+  "official_url": "https://eva-content-review.jdlagop.chatgpt.site",
+  "published_baseline_version": 118,
+  "published_baseline_ui": "4d55eea623ba748d9634bb3520d1ef1afc5e7ad9",
+  "baseline_source_with_receipts": "34836953217a3699e5a483e3d0c0755955aeffff",
+  "widget_approved_branch": "fix/uniform-biomarker-widgets-20261208",
+  "widget_approved_ui": "36486753baec8f06a9e9114ef8664a914ab87e89",
+  "widget_approved_private_version": 4,
+  "widget_motion_commit": "3d29c06692b9a32b9267792a4425e6e7b20576de",
+  "integration_branch": "integrate/approved-widgets-official-20261208",
+  "shared_review_branch": "review/original-runner-continuity-20261207",
+  "other_chat_title": "Eva Rebranding FInal Revision",
+  "other_committed_asset_preserved": "73d43012ead8c141c466299fd0ddeae2f2f11a5f",
+  "other_in_progress_scene": "Not copied from the other chat workspace. Current published runner application source is preserved.",
+  "widget_application_paths": [
+    "components/story/EmphasizedText.tsx",
+    "components/story/GuidedResultStory.tsx",
+    "components/story/RangeProofSection.tsx",
+    "components/story/TrendStorySection.tsx",
+    "components/story/guided-result-story.css",
+    "components/story/proof-system.css",
+    "components/story/range-proof-section.css",
+    "components/story/trend-story-section.css",
+    "lib/site-content/alex-story-copy.ts",
+    "lib/site-content/trend-story-copy.ts",
+    "public/fonts/hanken-grotesk-extrabold.woff",
+    "public/fonts/hanken-grotesk-light.woff",
+    "scripts/browser-qa/core-landing.cjs"
+  ],
+  "widget_source_sha256": {
+    "components/story/EmphasizedText.tsx": "90e4919901c2ae10f1e69ce65c34926ff98f5ae296a2c7d5c9d5ac1ba7b5724b",
+    "components/story/GuidedResultStory.tsx": "05dc080a57e053036812d06ccfe5d373cfef05a958d2aa89c77b80cd33a0f486",
+    "components/story/RangeProofSection.tsx": "897289abef5ec9ee2a673fd2e9b981a0521ffaefda7b5f7293ef8782caf2ea53",
+    "components/story/TrendStorySection.tsx": "26ce20c49c573d2e94f1b2217c0ec715dc51815c50ee65a8aef3c2a27d18c584",
+    "components/story/guided-result-story.css": "6f5d0c4ba08f5aa7b658feccbd3bcf94d0030d1098ff3421a58ee0329ea088a5",
+    "components/story/proof-system.css": "4bdaeeabc31f26fac51bc689cd3eb23aa7beb19b6d1a2d28b94c412f6094e3a1",
+    "components/story/range-proof-section.css": "29ff8bbd8ebc790247cc7d3200aadf11dfaabbcfd774b38df3b0379975880383",
+    "components/story/trend-story-section.css": "fb295c763d7de0c2b992dadba9281b777e376db0e8fb3651dc3f776680d6e3d7",
+    "lib/site-content/alex-story-copy.ts": "9440fd4e254fbc82c824055ba5d036a979b024edbb90a7c9c2bd77c6315702d5",
+    "lib/site-content/trend-story-copy.ts": "96f370a9b67383a6a7098a661526b2df1203a9a2556f06dd81e6f24b6d911411",
+    "public/fonts/hanken-grotesk-extrabold.woff": "93a4853156aaf715877f510275867800a6ffc0d185821e54b57314159e87ff58",
+    "public/fonts/hanken-grotesk-light.woff": "34943aa54dc3ab5a161aae1ae0d5aefc11571ff61e9ced638236392f268b6045",
+    "scripts/browser-qa/core-landing.cjs": "64a1148dd27e8771516ced982ee285874344ba0f494e4686c8023d566cd8b0ca"
+  },
+  "preserved_source_asset": {
+    "path": "public/art/runner-scroll/selected-a-20261208/continuous-448.mp4",
+    "bytes": 4820154,
+    "sha256": "a7804cc30a1f537a1899877c680af8144b385015fb8db5c9e8b852e88729e05e",
+    "referenced_by_published_landing": false,
+    "build_update": "Copied committed staticasset into matching build after source-only asset merge."
+  },
+  "checks": {
+    "typescript": "PASS",
+    "production_build": "PASS",
+    "all_widget_profiles": "PASS8EN/ES1440/1024/393/320",
+    "alex_placement_profiles": "PASS12EN/ES1440/393/320normal+expanded",
+    "producer_visual": "PASSdesktop/mobile pearl/amber/button/reveal endpoints",
+    "independent_motion": {
+      "disposition": "ship",
+      "rounds": 2,
+      "reviewer": "Fresh evidence-only Impeccable motion reviewer, no conversation fork",
+      "code_commit": "9b466297495add1d176255bcf41ceb8eaa0b8c37",
+      "fixes": [
+        {
+          "finding": "Interpretation crossfade dip and clipped lines",
+          "status": "resolved",
+          "resolution": "Immediate fullyopaque text replacement; graph/control carry animation."
+        },
+        {
+          "finding": "Initial button shadow change",
+          "status": "resolved",
+          "resolution": "Stablehoverdepth; retainedpress/color/checkfeedback."
+        }
+      ],
+      "timings": {
+        "normal_entry_ms": 560,
+        "normal_exit_ms": 320,
+        "reduced_entry_ms": 0,
+        "reduced_exit_ms": 0
+      },
+      "evidence": "Fourvalidfixedviewport600\u00d7664sequences,36frames; currentfilmstrips/reports retained in thisdirectory",
+      "limits": "SampledLinuxChromiumevidence; notphysicaldevice/owneracceptance or universal smoothness."
+    },
+    "preservation": {
+      "protected_files": 1375,
+      "byte_and_mode_match": true,
+      "AGENTS_baseline_verbatim": true
+    },
+    "direct_native": "PASS12EN/ESnormal/reduced/noJS/200%profiles,Space1\u21924\u21921,unchangedURL/data/focus,centered44pxbutton,reading03fixed",
+    "button_contrast": {
+      "default": 10.94,
+      "checked": 5.93
+    },
+    "impeccable": {
+      "findings": [
+        {
+          "antipattern": "codex-grid-background",
+          "name": "Decorative grid-line background",
+          "description": "A decorative grid or line-field background drawn with hairline linear-gradient layers tiled by a fixed pixel cell is a recurring generated-UI signature. Reserve grid overlays for actual canvas, map, blueprint, or measurement surfaces; elsewhere use product structure or a plain surface.",
+          "severity": "advisory",
+          "category": "slop",
+          "file": "/workspace/eva-official-widget-integration/components/story/range-proof-section.css",
+          "line": 94,
+          "snippet": "two-axis grid-line gradient background",
+          "advisory": true
+        }
+      ],
+      "disposition": "Oneintentionalmeasurement-grid advisory inrange-proof-section.css; this is a calibrated biomarkerplot, not decorative scaffolding."
+    }
+  },
+  "publication_guard": "Merge origin/review/original-runner-continuity-20261207 before publishing further runner work. Preserve widget paths and shared coordination records; use normal fast-forward Git pushes, never overwrite with an older whole landing. Do not promote main/Vercel/customerdomain.",
+  "motion_thesis": "Only plot/pill carry the sequence: manual560ms history entry around fixed03,320ms exit, immediatefullyreadableexplanation replacement, immediate reduced-motion endpoints. No inactiveproseheightreservation.",
+  "motion_review_round1": {
+    "disposition": "fix",
+    "findings": [
+      "Interpretation opacity/height tween dimmed and clipped text in earlyframes",
+      "Hover/focus depth increase appeared as a press-boundary shadowjump"
+    ],
+    "fix": "Removedprosetween andhoverdepthchange,retainednativeinstanttextswitch plusgraph/pillmotion. Exittrace320ms preservesexitbudget.",
+    "evidence": "/workspace/widget-qa/history-motion/round1"
+  }
+}

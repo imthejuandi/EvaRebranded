@@ -229,3 +229,7 @@ The established source helpers are `/workspace/eva-source-refresh.mjs` and `scri
 Commit and push the exact reviewed source, package its matching build output, save that version and deploy it through the native Sites tools. Refresh and preserve the Site's current audience. Reuse saved versions/deployments after uncertain outcomes; do not blindly duplicate publication. Poll only nonterminal deployments.
 
 Keep the **deployed UI commit** and any **later documentation-only commit** distinct. Record succeeded native receipts in `docs/SESSION_HANDOFF.json`. A newer Git HEAD or documentation commit alone does not prove the live UI changed.
+
+
+## Shared official-preview coordination — approved widgets, 8 December 2026
+The owner approved the biomarker widgets and requested integration into the official preview while the other chat continues its runner work. Read `docs/widget-official-integration-20261208.md` and JSON before the next publication. Merge `origin/review/original-runner-continuity-20261207` before publishing runner changes; preserve the approved widget paths and both chats’ coordination records. Use normal fast-forward pushes and retain both histories. Do not replace the lower landing from an older checkout. This approval is for the existing official preview, not main/Vercel/customer-domain promotion.
