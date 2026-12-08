@@ -87,21 +87,32 @@ await test('explanation',page,result,async()=>{
 });
 await test('signal',page,result,async()=>{const s=page.locator('#una-senal');await scroll(s);await page.waitForFunction(()=>document.querySelector('#una-senal').dataset.signalPlayback==='playing',{},{timeout:20000});const controls=s.locator('[data-signal-chapter]');assert.equal(await controls.count(),4);const pause=s.locator('.signal-playback-actions button');await pause.click();await page.waitForFunction(()=>document.querySelector('#una-senal').dataset.signalPlayback==='paused');for(let i=0;i<4;i++){await controls.nth(i).click();assert.equal(await controls.nth(i).getAttribute('aria-current'),'step');}await pause.focus();await page.keyboard.press('Enter');await page.waitForFunction(()=>document.querySelector('#una-senal').dataset.signalPlayback==='playing');return {fourChapters:true,pauseResumeKeyboard:true};});
 await test('trend',page,result,async()=>{
- const story=page.locator('#por-que-eva'), focus=story.locator('[data-trend-control="focus"]'), history=story.locator('[data-trend-control="history"]');
+ const story=page.locator('#por-que-eva'), history=story.locator('[data-trend-control="history"]'), action=story.locator('.trend-history-control');
  await scroll(story); await settle(page);
- assert(await focus.isChecked());
+ assert.equal(await story.locator('.trend-view-controls').count(),0);
+ assert.equal(await history.getAttribute('type'),'checkbox');
+ assert(!(await history.isChecked()));
+ await target(action);
+ const actionGap=await action.evaluate(el=>el.getBoundingClientRect().top-document.querySelector('[data-trend-interpretation="focus"]').getBoundingClientRect().bottom);
+ assert(actionGap>=11.5&&actionGap<=16,'History action follows its explanation');
+ const currentURL=page.url();
  const rows=story.locator('[data-trend-reading]:visible'), marker=story.locator('[data-trend-focus-point]');
  assert.deepEqual(await rows.evaluateAll(items=>items.map(el=>el.dataset.trendReading)),['3']);
  const markerPosition=await marker.evaluate(el=>el.offsetLeft);
- await focus.focus(); await page.keyboard.press('ArrowRight');
+ await history.focus(); await page.keyboard.press('Space');
  assert(await history.isChecked());
  assert.deepEqual(await rows.evaluateAll(items=>items.map(el=>el.dataset.trendReading)),['1','2','3','4']);
  assert.deepEqual(await story.locator('[data-trend-point-value]').evaluateAll(points=>points.map(el=>Number(el.dataset.trendPointValue))),[0.8,0.9,2.1,0.8]);
  assert.equal(await marker.evaluate(el=>el.offsetLeft),markerPosition);
  assert.equal(await marker.getAttribute('data-trend-point-value'),'2.1');
  assert(await story.locator('[data-trend-interpretation="history"]').isVisible());
+ assert.equal(page.url(),currentURL);
+ assert(await history.evaluate(el=>el===document.activeElement));
  await story.screenshot({path:`${out}/core-v${version}-trend-${c.locale}.png`});
- return {fixedThirdReading:true,fourChronologicalReadings:true};
+ await page.keyboard.press('Space');
+ assert(!(await history.isChecked()));
+ assert.deepEqual(await rows.evaluateAll(items=>items.map(el=>el.dataset.trendReading)),['3']);
+ return {fixedThirdReading:true,fourChronologicalReadings:true,inlineAction:true,keyboardReversal:true};
 });
 }catch(e){result.failure=e.stack;}finally{result.passed=!result.failure&&result.checks.every(x=>x.passed);await page.close();fs.writeFileSync(`${out}/core-browser-v${version}-report.json`,JSON.stringify(report,null,2));console.log('CASE',JSON.stringify({locale:c.locale,passed:result.passed,checks:result.checks.map(x=>({name:x.name,passed:x.passed,error:x.error?.split('\n')[0]}))}));}}
 report.passed=report.cases.every(x=>x.passed)&&report.pageErrors.length===0;fs.writeFileSync(`${out}/core-browser-v${version}-report.json`,JSON.stringify(report,null,2));console.log('FINISHED',JSON.stringify({passed:report.passed,pageErrors:report.pageErrors}));}finally{await browser.close();}})().catch(e=>{console.error(e.stack);process.exitCode=1});

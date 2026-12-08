@@ -124,3 +124,8 @@ The owner could not distinguish semibold focus phrases from regular text and rea
 ## 8 December: hierarchy needs size and proximity, not weight alone
 
 The owner still found title/body hierarchy weak and the mobile Trend lead ran directly into the card. Actual evidence confirmed equal title/body sizes and a 0px gap. Preserve distinct editorial/lead/question/body/meta roles, 20px question titles over 16px regular body, readable leading, and measured 32px stacked Trend spacing. Keep both whole sections coherent and all desktop widgets uniform at 600×624px. Review real full sections in both locales; a loaded bold face alone cannot establish usable hierarchy. [Latest hierarchy evidence](biomarker-widget-hierarchy-20261208.md).
+
+
+## 8 December: teach first, then offer comparison
+
+The owner wants no controls above the Trend chart: explain single-result target comparison, comparable-reading baseline and noncausal context under the comparison question, then offer one local action. Context alone does not establish a baseline or prove a cause. Preserve truthful example-target wording, stable native manual/reversible control, and 12px action spacing below whichever paragraph is visible; do not reserve hidden paragraph height. Keep the common desktop size and prior readable hierarchy. [Latest action evidence](biomarker-history-action-20261208.md).

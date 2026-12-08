@@ -12,18 +12,16 @@
 .trend-focus-value>span[aria-hidden]{display:flex;align-items:flex-end;gap:var(--proof-space-tight)}
 .trend-focus-value.guided-value .dot-number{display:block;width:auto;height:58px;max-width:116px;color:#fffdf6;filter:drop-shadow(0 0 6px #fffdf61a)}
 .trend-focus-value small{font-size:var(--proof-meta-size);line-height:1.4;margin:0 0 4px;color:#fffdf6}
-.trend-view-controls.bio-views{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;width:100%;min-width:0;margin:var(--proof-space-related) 0 var(--proof-space-tight);padding:4px;border:1px solid #fffdf64d;border-radius:28px;background:#171b1833;color:#fffdf6;text-shadow:none}
-.trend-view-controls label{position:relative;display:grid;min-width:0}
-.trend-view-controls input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
-.trend-view-controls label>span{display:flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:8px 12px;border:1px solid #fffdf666;border-radius:40px;font-size:14px;font-weight:400;line-height:1.4;color:#fffdf6}
-.trend-view-controls input:hover+span{background:#fffdf617}
-.trend-view-controls input:checked+span{font-weight:600;background:#f3f0e8;border-color:#f3f0e8;color:#26352f}
-.trend-view-controls label[data-trend-choice=history]>span{font-weight:600}
-.trend-view-controls input:focus-visible+span{outline:2px solid #fffdf6;outline-offset:4px}
+.trend-history-control{position:relative;display:inline-flex;max-width:100%;margin-top:12px;text-shadow:none}
+.trend-history-control input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.trend-history-control>span{display:flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:9px 16px;border:1px solid #f3f0e8;border-radius:24px;background:#f3f0e8;font-size:16px;font-weight:600;line-height:24px;color:#26352f}
+.trend-history-control input:hover+span{background:#fffdf6;border-color:#fffdf6}
+.trend-history-control input:checked+span{background:var(--amber);border-color:var(--amber)}
+.trend-history-control input:focus-visible+span{outline:2px solid #fffdf6;outline-offset:4px}
 .trend-selection-check{display:none;width:16px;height:16px;flex:none}
-.trend-view-controls input:checked+span .trend-selection-check{display:block}
+.trend-history-control input:checked+span .trend-selection-check{display:block}
 .trend-history-icon{width:16px;height:16px;flex:none}
-.trend-view-controls input:checked+span .trend-history-icon{display:none}
+.trend-history-control input:checked+span .trend-history-icon{display:none}
 .trend-evidence-grid{display:block;margin-top:var(--proof-space-tight)}
 .trend-plot{position:relative;height:160px}
 .trend-plot>svg{display:block;width:100%;height:100%;overflow:visible}
@@ -38,10 +36,9 @@
 .trend-reading-id{display:block;font-size:var(--proof-meta-size);line-height:1.4;color:#fffdf6e6;font-variant-numeric:tabular-nums}
 .trend-reading-labels strong{display:block;font-size:var(--proof-body-size);font-weight:400;line-height:var(--proof-body-leading);margin:0;letter-spacing:normal;font-variant-numeric:tabular-nums}
 .trend-reading-labels>li[data-history-reading=false] strong{font-weight:600}
-.trend-insight{border-top:1px solid #fffdf64d;padding-top:var(--proof-space-group);margin-top:var(--proof-space-group)}
-.trend-interpretations{display:grid}
-.trend-interpretation{grid-area:1/1;align-self:start;color:#fffdf6;text-wrap:pretty}
-.trend-context-details{border-top:1px solid #fffdf64d;margin-top:var(--proof-space-related)}
+.trend-insight{border-top:1px solid #fffdf64d;padding-block:var(--proof-space-group) var(--proof-space-related);margin-top:0}
+.trend-interpretation{color:#fffdf6;text-wrap:pretty}
+.trend-context-details{border-top:1px solid #fffdf64d;margin-top:auto}
 .trend-context-details>summary{cursor:pointer;min-height:44px;display:flex;align-items:center;justify-content:space-between;gap:var(--proof-space-related);font-size:var(--proof-body-size);font-weight:400;line-height:1.4;padding:8px 0;list-style:none}
 .trend-context-details>summary::-webkit-details-marker{display:none}
 .trend-context-details>summary>svg{width:18px;height:18px;flex:none;transition:rotate 180ms}
@@ -59,11 +56,13 @@
 /* The native selection drives both the visible plot and its accessible list without hydration. */
 .trend-history-trace{clip-path:inset(-2px 100% -2px -2px);opacity:0;transition:clip-path 500ms cubic-bezier(.22,1,.36,1),opacity 500ms}
 .trend-history-point{opacity:0;transition:opacity 500ms}
-.trend-reading-labels>li[data-history-reading=true],.trend-interpretation[data-trend-interpretation=history]{visibility:hidden}
+.trend-reading-labels>li[data-history-reading=true]{visibility:hidden}
+.trend-interpretation[data-trend-interpretation=history]{display:none}
 .trend-story:has(input[value=history]:checked) .trend-history-trace{clip-path:inset(-2px);opacity:1}
 .trend-story:has(input[value=history]:checked) .trend-history-point{opacity:1}
-.trend-story:has(input[value=history]:checked) .trend-reading-labels>li[data-history-reading=true],.trend-story:has(input[value=history]:checked) .trend-interpretation[data-trend-interpretation=history]{visibility:visible}
-.trend-story:has(input[value=history]:checked) .trend-interpretation[data-trend-interpretation=focus]{visibility:hidden}
+.trend-story:has(input[value=history]:checked) .trend-reading-labels>li[data-history-reading=true]{visibility:visible}
+.trend-story:has(input[value=history]:checked) .trend-interpretation[data-trend-interpretation=history]{display:block}
+.trend-story:has(input[value=history]:checked) .trend-interpretation[data-trend-interpretation=focus]{display:none}
 .trend-story[data-trend-calm=true] *{transition:none!important;animation:none!important}
 @media(min-width:701px) and (max-width:1050px){
  .trend-story{grid-template-columns:minmax(0,1fr);grid-template-areas:"heading" "instrument";row-gap:32px}
@@ -75,16 +74,12 @@
  .trend-instrument-head{gap:var(--proof-space-related)}
  .trend-instrument-head h3{font-size:18px}
  .trend-focus-value.guided-value .dot-number{height:52px;max-width:104px}
- .trend-view-controls.bio-views{width:100%;max-width:none;margin:var(--proof-space-related) 0}
  .trend-plot{height:140px}
 }
 @media(max-width:360px){
  .trend-story{padding-inline:20px}
  .trend-instrument.guided-instrument{padding-inline:24px}
  .trend-instrument-head{gap:var(--proof-space-tight)}
-}
-@media(max-width:380px){
- .trend-view-controls.bio-views{grid-template-columns:1fr}
 }
 @media(prefers-reduced-motion:reduce){
  .trend-story *, .trend-story *::before,.trend-story *::after{transition:none!important;animation:none!important}
