@@ -129,3 +129,8 @@ The owner still found title/body hierarchy weak and the mobile Trend lead ran di
 ## 8 December: teach first, then offer comparison
 
 The owner wants no controls above the Trend chart: explain single-result target comparison, comparable-reading baseline and noncausal context under the comparison question, then offer one local action. Context alone does not establish a baseline or prove a cause. Preserve truthful example-target wording, stable native manual/reversible control, and 12px action spacing below whichever paragraph is visible; do not reserve hidden paragraph height. Keep the common desktop size and prior readable hierarchy. [Latest action evidence](biomarker-history-action-20261208.md).
+
+
+## 8 December: explain the benefit of context and center the action
+
+The owner rejected a generic disclaimer as the default explanation of context. Use independent clinical-editor and marketing lenses to explain the actual added value of personal history, without claiming diagnoses, proven causes or clinical significance. Keep current example qualification separate from generic within-target possibilities. Center and refine the single comparison action using the established pearl language; preserve readable type, 44px targeting and 12px text proximity. [Latest scoped evidence](biomarker-context-benefit-20261208.md).

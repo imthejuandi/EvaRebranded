@@ -14,11 +14,11 @@ export const trendStoryCopy = {
     chartLabel: 'Alex’s hs-CRP readings in milligrams per litre',
     interpretationTitle: 'How does this reading compare with the others?',
     interpretations: {
-      focus: 'This reading is above EVA’s target in this example. Comparable readings over time help establish Alex’s usual level. Notes about exercise or illness add context, but do not prove why a result changed.',
+      focus: 'This reading is above EVA’s target in this example. Comparable readings over time help establish Alex’s usual level. A result can be within the target and still differ from what is usual for him.',
       history: (latestId: string, focusId: string) => `Alex’s latest reading, ${latestId}, was back near his first two results and within the optimal range. The readings alone cannot tell us why Reading ${focusId} was higher.`,
     },
     interpretationEmphasis: {
-      focus: ['above EVA’s target', 'usual level', 'do not prove why'],
+      focus: ['above EVA’s target', 'Alex’s usual level', 'still differ from what is usual for him'],
       history: ['back near his first two results', 'cannot tell us why'],
     },
     disclosure: 'Alex and these readings are fictional.',
@@ -40,11 +40,11 @@ export const trendStoryCopy = {
     chartLabel: 'Lecturas de hs-CRP de Alex en miligramos por litro',
     interpretationTitle: '¿Cómo se compara esta lectura con las demás?',
     interpretations: {
-      focus: 'Esta lectura está por encima del objetivo de EVA en este ejemplo. Las lecturas comparables a lo largo del tiempo ayudan a conocer el nivel habitual de Alex. Los datos sobre ejercicio o enfermedades aportan contexto, pero no demuestran por qué cambió un resultado.',
+      focus: 'Esta lectura supera el objetivo de EVA en este ejemplo. Las lecturas comparables a lo largo del tiempo ayudan a conocer el nivel habitual de Alex. Un resultado puede estar dentro del objetivo y aun así ser distinto de lo habitual para él.',
       history: (latestId: string, focusId: string) => `La última lectura de Alex, la ${latestId}, se acercó a las dos primeras y volvió al rango óptimo. Las cifras por sí solas no explican por qué la lectura ${focusId} fue más alta.`,
     },
     interpretationEmphasis: {
-      focus: ['por encima del objetivo de EVA', 'nivel habitual', 'no demuestran por qué'],
+      focus: ['supera el objetivo de EVA', 'nivel habitual de Alex', 'aun así ser distinto de lo habitual para él'],
       history: ['se acercó a las dos primeras', 'no explican por qué'],
     },
     disclosure: 'Alex y estas lecturas son ficticios.',
