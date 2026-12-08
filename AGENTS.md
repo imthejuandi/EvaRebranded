@@ -1,3 +1,7 @@
+# Latest accepted original-source review — 8 December 2026
+
+The owner’s continuation is complete for the separate original-source review: Site version 113, UI `69a2e366d3fdcc294303757092f2e807c7be2688`. Read `docs/runner-original-continuity-20261208.md` and its 27-point ledger before any runner change. Preserve the single native source-backed film, original A299/B0, approved centred dark B02, one native clock/1× cadence, straight registered camera, independent text/shade, actual frame 16 paused return proof, forward/reverse/top/Skip/Pause/failure paths and accepted lower content. Ten independent specialist scopes and actual tested-browser/live evidence are recorded with explicit limits. Main/defaultTopaz is unchanged; no paid generation or main/customer-domain/account/payment promotion is authorised. Routine existing-review edits/tests/feature pushes/publication stay authorised; current runtime/native policy applies. Do not restart passed validation unless code changes or fresh evidence justify it. Later documentation-only HEAD differs from deployed UI. Older candidate/failure entries below are historical.
+
 # EVA landing refinement
 
 ## Active continuation — 8 December 2026

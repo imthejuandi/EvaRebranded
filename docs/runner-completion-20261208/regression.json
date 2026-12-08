@@ -1,0 +1,257 @@
+{
+  "reviewer": "independent ninth-lens regression/default/copy/lower-content final judge",
+  "utc": "2026-12-08T09:26:24.844817+00:00",
+  "candidateLabel": "R10P",
+  "candidateUI": "69a2e366d3fdcc294303757092f2e807c7be2688",
+  "bindingFingerprint": "8cefe1c0bed5c678dc96828186f1a10142377c7c1f310b8074ae841f9e517f20",
+  "frozenFileCount": 34,
+  "status": "PASS_BOUNDED_FINAL_REGRESSION_SOURCE_AND_DEFAULT_BROWSER",
+  "overallRegressionStatus": "PASS_OWN_REGRESSION_SCOPE",
+  "productEditsPerformed": false,
+  "browserLaunchedByThisJudge": false,
+  "priorOReceipt": {
+    "path": "/workspace/eva-runner-final/QA/runner-continuation-20261208/regression-final/R10O-FINAL-REGRESSION-REVIEW.json",
+    "sha256": "8a8e68d0eae5224b1518412e211474e4bf0ddc26a73697490fb33677aad54bd4",
+    "scope": "Preserved historical O source-only attestation. It does not waive the later actual O ES post-top failure."
+  },
+  "priorOActualFailure": {
+    "status": "PRESERVED_FAIL",
+    "reports": [
+      {
+        "path": "/workspace/eva-runner-final/QA/runner-continuation-20261208/release-final/R10O-FAIL-CHECKPOINT.json",
+        "sha256": "d170a4153b0b4b9fab6164c9352eaa778a3375531c89ac2a88438c314ee28c34"
+      },
+      {
+        "path": "/workspace/eva-runner-final/QA/runner-continuation-20261208/judge/candidate-r10o/O-NORMAL-ES-POSTTOP-ACTUAL-FAILURE.json",
+        "sha256": "de5335917611809e72e651853174ad0b696147b94805b205f92805e326134411"
+      }
+    ],
+    "boundary": "O remains an actual product failure; P source PASS does not reinterpret O or establish P browser acceptance."
+  },
+  "sourceAudit": {
+    "path": "/workspace/eva-runner-final/QA/runner-continuation-20261208/regression-judge/R10P-INDEPENDENT-REGRESSION-SOURCE-ATTESTATION.json",
+    "sha256": "954c18fd314ab32aaebe1bb27721ab01d884856c4d1c3403565cc151ba0b7e44",
+    "checks": 20,
+    "passed": 20,
+    "failed": 0,
+    "freshSourceFileCount": 17,
+    "freshSourceFingerprint": "c00c8c7aaf828b68c0d7e5d7699543297c1118ae94eca15c64bc7128806200f7",
+    "script": "/workspace/eva-runner-final/QA/runner-continuation-20261208/regression-judge/audit-final-source.py",
+    "scriptSHA256": "da2d3b1dfe7fed7dcdd23c9666ea11223f533ab4225f096f35d32d434cfa585b"
+  },
+  "frozenBinding": {
+    "path": "/workspace/eva-runner-final/QA/runner-continuation-20261208/R10P-FROZEN-BINDING.json",
+    "sha256": "a81d6f314141e26fcf221b71e23db6488a2ec73b862c1fd70a0ffdb1f6fda949",
+    "mediaBoundary": "17 small source hashes freshly read. Frozen media SHA256 values carried through exact binding and clean-worktree Git blob/mode identity; no fresh media hashing or decode."
+  },
+  "independentFinalDiffReview": {
+    "range": "3e290f2cb69a63d08657d2e8df80ef5378f1149f..69a2e366d3fdcc294303757092f2e807c7be2688",
+    "changedFrozenPaths": [
+      "components/story/RunnerScrollArc.tsx"
+    ],
+    "unchangedFrozenPaths": 33,
+    "all15R10MediaRetainExactFrozenHashes": true,
+    "findings": [
+      "O to P changes only RunnerScrollArc.tsx: own a bounded pause before finite frame16 seek, retain genuine frame16 proof while the paused official clock settles, and clear the stale acquisition diagnostic. CSS O and the other 33 frozen bindings remain exact.",
+      "pollHeroReturn exits unless heroReturnCover is active. Cover preparation requires originalComposited, its sole canvas is originalComposited-only, and reverse/top cover entry is originalComposited guarded. Default Topaz and legacy cannot enter the changed readiness path.",
+      "ownPause retains current video/source ownership, advances the epoch, records whether playback was owned, and installs the existing bounded play hold. seekPose then invalidates callbacks and receipts before its interior16 seek and fresh rVFC chain.",
+      "Acceptance requires a genuine receipt whose rVFC mediaTime maps to gate16, same current element/source/epoch, paused and nonseeking video and opacity1. A larger than1ms official-clock settlement is accepted only inside conservative inward frame16 bounds; receipt mediaTime and original pausedTime remain unchanged.",
+      "The settled paused clock is anchored in lock.pausedTime and still must pass the existing two-paint1ms warm stability check. No currentTime-only frame proof, extra motion clock, media change or default branch change was found.",
+      "Owner-pause restoration guard, source/element/epoch cancellation, 1600ms acquisition budget, committed fade, K freshness boundary and one pending gesture replay remain present. Actual runtime results are deferred to exact P browser receipts."
+    ]
+  },
+  "preservedSourceScopes": {
+    "defaultTopaz": {
+      "status": "PASS_SOURCE",
+      "defaultContext": "createContext(false), enabled only by exact EN/ES original-continuity routes",
+      "defaultSourceAndCameraHelpers": "Exact to deployed default UI ec96cb44f01e2e58d73546637bfa795ccae534b8",
+      "queryOrStorageSelection": "No matches in scoped selection paths"
+    },
+    "copyAndLowerContent": {
+      "status": "PASS_SOURCE",
+      "sharedLibraryFilesExactToMain": 71,
+      "existingAppComponentsLibFiles": 409,
+      "existingAppComponentsLibExact": 404,
+      "reviewedExceptions": 5,
+      "reportCopyStatisticsCitationsFreeCTA": "Exact JSX to deployed default",
+      "animatedEnglishSpanishCopyControls": "Exact after explicit original-review-only normalizations",
+      "freeFirst13Marker99PlusVATQuarterlyCancelAnytime": "Preserved",
+      "acceptedLowerNarrativeOrder": "Preserved"
+    },
+    "historicalMedia": {
+      "status": "PASS_GIT_IDENTITY",
+      "assetCount": 176,
+      "exactToMainAndR9": 176,
+      "freshMediaRehash": false
+    },
+    "protectedFiles": {
+      "count": 389,
+      "exactToMain": 387,
+      "reviewedOriginalOnlyExceptions": [
+        "components/story/ReportUnderstanding.tsx",
+        "components/story/report-understanding.css"
+      ]
+    }
+  },
+  "pendingActualEvidence": [],
+  "runtimeAcceptance": {
+    "status": "PASS_BOUNDED_DEFAULT_BROWSER",
+    "receipt": "/workspace/eva-runner-final/QA/runner-continuation-20261208/judge/candidate-r10p/remaining-after-keyboard/defaults/DEFAULTS.json",
+    "receiptSHA256": "9ef041adea3bad8bbc1a4fe6613c0874bd51b20be0ad55d2bd5131c15f30e577",
+    "candidateUI": "69a2e366d3fdcc294303757092f2e807c7be2688",
+    "bindingFingerprint": "8cefe1c0bed5c678dc96828186f1a10142377c7c1f310b8074ae841f9e517f20",
+    "runtimeBeforeAndAfterMatchFrozen34": true,
+    "runtimeMapFingerprint": "8cefe1c0bed5c678dc96828186f1a10142377c7c1f310b8074ae841f9e517f20",
+    "profileCount": 2,
+    "defaultStates": 4,
+    "checks": 22,
+    "passed": 22,
+    "failed": 0,
+    "pageErrors": 0,
+    "allBrowsersClosed": true,
+    "coverage": [
+      {
+        "profile": {
+          "w": 393,
+          "h": 844,
+          "l": "en"
+        },
+        "name": "default-en-393x844",
+        "checks": 11,
+        "passed": 11,
+        "errors": [],
+        "reviewHasOriginal": true,
+        "navigation": {
+          "oldTimeOrigin": 1796721760783.6,
+          "newTimeOrigin": 1796721764676.6,
+          "sameDocument": false
+        },
+        "states": [
+          {
+            "label": "direct",
+            "url": "http://127.0.0.1:4318/en",
+            "phase": "question",
+            "topazCount": 1,
+            "originalCount": 0,
+            "nativeDimensions": [
+              2160,
+              2880
+            ],
+            "nativePlaybackRate": 1,
+            "actualLoadedBlobSHA256": "27368948ef057909eb438d75f5d9a947a826a48909ffc14eb8a778acc5052fb6",
+            "nativeError": null,
+            "centeredHeldComposition": true,
+            "originalContextAbsent": true
+          },
+          {
+            "label": "afterReviewHome",
+            "url": "http://127.0.0.1:4318/en",
+            "phase": "question",
+            "topazCount": 1,
+            "originalCount": 0,
+            "nativeDimensions": [
+              2160,
+              2880
+            ],
+            "nativePlaybackRate": 1,
+            "actualLoadedBlobSHA256": "27368948ef057909eb438d75f5d9a947a826a48909ffc14eb8a778acc5052fb6",
+            "nativeError": null,
+            "centeredHeldComposition": true,
+            "originalContextAbsent": true
+          }
+        ],
+        "browserClosed": true
+      },
+      {
+        "profile": {
+          "w": 1440,
+          "h": 900,
+          "l": "es"
+        },
+        "name": "default-es-1440x900",
+        "checks": 11,
+        "passed": 11,
+        "errors": [],
+        "reviewHasOriginal": true,
+        "navigation": {
+          "oldTimeOrigin": 1796721785475.4,
+          "newTimeOrigin": 1796721788757.4,
+          "sameDocument": false
+        },
+        "states": [
+          {
+            "label": "direct",
+            "url": "http://127.0.0.1:4318/es",
+            "phase": "question",
+            "topazCount": 1,
+            "originalCount": 0,
+            "nativeDimensions": [
+              2160,
+              2880
+            ],
+            "nativePlaybackRate": 1,
+            "actualLoadedBlobSHA256": "27368948ef057909eb438d75f5d9a947a826a48909ffc14eb8a778acc5052fb6",
+            "nativeError": null,
+            "centeredHeldComposition": true,
+            "originalContextAbsent": true
+          },
+          {
+            "label": "afterReviewHome",
+            "url": "http://127.0.0.1:4318/es",
+            "phase": "question",
+            "topazCount": 1,
+            "originalCount": 0,
+            "nativeDimensions": [
+              2160,
+              2880
+            ],
+            "nativePlaybackRate": 1,
+            "actualLoadedBlobSHA256": "27368948ef057909eb438d75f5d9a947a826a48909ffc14eb8a778acc5052fb6",
+            "nativeError": null,
+            "centeredHeldComposition": true,
+            "originalContextAbsent": true
+          }
+        ],
+        "browserClosed": true
+      }
+    ],
+    "priorRuntimePassesReused": false,
+    "navigationBoundary": "Same browser context/session visited the exact original review and then clicked the actual home anchor. Both recorded navigations created a fresh document; no same-document SPA navigation claim.",
+    "sourceProvenance": {
+      "configuredURLMatchesPreservedManifest": true,
+      "configuredSourcePath": "/workspace/eva-runner-final/hd-runner-completion/components/story/runner-topaz-source.json",
+      "configuredSourceJSONSHA256": "1df4ca585444853973a75386eed3741d5ff00bf1fe3ab9e2356d65c18b0eb8df",
+      "preservedManifestPath": "/workspace/eva-runner-final/hd-runner-completion/docs/owner-topaz-delivery-20261207.json",
+      "preservedManifestFileSHA256": "9d42fb9e747f4451bb3f4f6974d145c541e53d57103f7d14dab5ad844dcb8fe3",
+      "deliveryPath": "approach-complete-60-desktop.mp4",
+      "deliveryBytes": 7395208,
+      "actualLoadedBlobSHA256": "27368948ef057909eb438d75f5d9a947a826a48909ffc14eb8a778acc5052fb6",
+      "fourActiveBlobChecksMatch": true,
+      "hashMethodReviewed": "common.cjs nativeBlobSHA fetches current video.currentSrc and computes SHA256 in the page; it does not hash only an expected source URL."
+    },
+    "qaOracleCorrection": "The historical includes(owner-topaz-20261207) URL-substring observation remains false and preserved in raw rows. Current configured immutable CloudFront URL equality plus active loaded Blob SHA256 matches the preserved delivery manifest/local derivative in all four states; this is the accepted provenance check.",
+    "defaultsHarness": "/workspace/eva-runner-final/QA/runner-continuation-20261208/judge/defaults.cjs",
+    "defaultsHarnessSHA256": "e87c67dc64d95976cb06198fa276c3f14678778d6644843586caa2617f93295d"
+  },
+  "limitations": [
+    "Own accepted P source20/Git attestation plus independently reviewed exact-P default browser receipts. No repeated source/core scans, browser launch, media rehash/decode, product edits or publication by this judge.",
+    "Actual default coverage is EN393x844 and ES1440x900, direct entry and actual review-to-home navigation in the same context. It is not four default locale/viewport combinations.",
+    "Source copy/lower-content/176 historical media identity remain bounded to the accepted source20 audit. No new medical/copy revalidation or historical-media decoding was performed.",
+    "No motion/anatomy/pixel/all-27/physical-device/full-suite acceptance is asserted. Other exact-P release lenses and the finite remaining input/keyboard tail stay with their assigned owners.",
+    "Historical O actual ES failure remains preserved and is not relabelled by this exact-P scope PASS."
+  ],
+  "worktreeAtSeal": "",
+  "headAtSeal": "69a2e366d3fdcc294303757092f2e807c7be2688",
+  "sourceOnlyPreparedReceipt": {
+    "path": "/workspace/eva-runner-final/QA/runner-continuation-20261208/regression-final/R10P-PREDEFAULT-REGRESSION-REVIEW.json",
+    "sha256": "2035646ae1a4a6f200818738756913ad49a413d68a7e780057de4b83293f1390",
+    "boundary": "Accepted P source20 audit preserved unchanged. No repeated core/source/full scans performed at closure."
+  },
+  "scopeClosure": {
+    "result": "PASS",
+    "sourceChecks": 20,
+    "browserChecks": 22,
+    "remainingWithinThisRegressionLens": [],
+    "boundary": "Final source/default-route regression scope only. This does not close other P input/keyboard/strict24-32ms checks, the 27-point release gate, publication or physical-device performance."
+  }
+}

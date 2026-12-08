@@ -1,0 +1,877 @@
+{
+  "createdUTC": "2026-12-08T09:37:49.900629+00:00",
+  "judge": "Independent final interaction contract lens",
+  "candidate": "R10P",
+  "uiCommit": "69a2e366d3fdcc294303757092f2e807c7be2688",
+  "fingerprint": "8cefe1c0bed5c678dc96828186f1a10142377c7c1f310b8074ae841f9e517f20",
+  "bindingPath": "/workspace/eva-runner-final/QA/runner-continuation-20261208/R10P-FROZEN-BINDING.json",
+  "bindingSHA256": "a81d6f314141e26fcf221b71e23db6488a2ec73b862c1fd70a0ffdb1f6fda949",
+  "testedScopeVerdict": "PASS",
+  "overallVerdict": "ACCEPTED_BOUNDED_FUNCTIONAL_SCOPE_FOR_PUBLIC_REVIEW_WITH_DISCLOSED_TIMING_COVERAGE_GAP",
+  "fullRequestedInteractionCoverage": "STRICT_PRE_RESET_ACTUAL_BROWSER_SUBCASE_UNEXERCISED_DISCLOSED",
+  "currentFullPassClaim": false,
+  "allSixReturnInputCasesPassed": false,
+  "productFailureObservedInCurrentTestedScope": false,
+  "reviewComplete": true,
+  "furtherBrowserRetakesAuthorized": false,
+  "sourceReview": {
+    "sourceFileCount": 17,
+    "allSourceMatches": true,
+    "sourceFiles": {
+      "components/story/ReportUnderstanding.tsx": {
+        "expected": "a15ce2c186e4b1b51434753819f6c28b315043111bea36558bbd579af107f875",
+        "actual": "a15ce2c186e4b1b51434753819f6c28b315043111bea36558bbd579af107f875",
+        "matches": true
+      },
+      "components/story/RunnerScrollArc.tsx": {
+        "expected": "4cfa35e9b6448cc2d3939d544a45f55d7a07aeae1ef4386ea26e3b7aed168f3b",
+        "actual": "4cfa35e9b6448cc2d3939d544a45f55d7a07aeae1ef4386ea26e3b7aed168f3b",
+        "matches": true
+      },
+      "components/story/report-understanding.css": {
+        "expected": "a77b5b06875a61d779ea819a8967a5f18150dc3a68a930ca6549315bf7c7bcf5",
+        "actual": "a77b5b06875a61d779ea819a8967a5f18150dc3a68a930ca6549315bf7c7bcf5",
+        "matches": true
+      },
+      "components/story/runner-backlight.ts": {
+        "expected": "d1694c70e0f3501d2179b4d2f0e4aefe3b8ade130bab15511fab5e1bfb1e8705",
+        "actual": "d1694c70e0f3501d2179b4d2f0e4aefe3b8ade130bab15511fab5e1bfb1e8705",
+        "matches": true
+      },
+      "components/story/runner-camera-data.json": {
+        "expected": "4c616fb2e81873a9a7d5b510aad50ed738b40f63d1f7853b41feb5049eb2405a",
+        "actual": "4c616fb2e81873a9a7d5b510aad50ed738b40f63d1f7853b41feb5049eb2405a",
+        "matches": true
+      },
+      "components/story/runner-focus-frames.ts": {
+        "expected": "15e4c803b7023284e9a8f3e5dc88a883db3d048c88014c1dd10ffd95890fea26",
+        "actual": "15e4c803b7023284e9a8f3e5dc88a883db3d048c88014c1dd10ffd95890fea26",
+        "matches": true
+      },
+      "components/story/runner-original-bridge.ts": {
+        "expected": "1e4abcbc0f823196f46f91f639c2624fb52a407174d2d194194188b7d6711711",
+        "actual": "1e4abcbc0f823196f46f91f639c2624fb52a407174d2d194194188b7d6711711",
+        "matches": true
+      },
+      "components/story/runner-original-camera.ts": {
+        "expected": "e0bef6757812e291ad318e48e960a36ee868223c98dc4bef55fad194c22a0c81",
+        "actual": "e0bef6757812e291ad318e48e960a36ee868223c98dc4bef55fad194c22a0c81",
+        "matches": true
+      },
+      "components/story/runner-original-handoff.json": {
+        "expected": "62acf42ee27c40720804ac3ca30fd9665583a352881648b53f6a7f3ef66011ee",
+        "actual": "62acf42ee27c40720804ac3ca30fd9665583a352881648b53f6a7f3ef66011ee",
+        "matches": true
+      },
+      "components/story/runner-original-review.tsx": {
+        "expected": "4634aa0abbe1f8529adc25612ad68e8d445e2767425102c1db933141830feea6",
+        "actual": "4634aa0abbe1f8529adc25612ad68e8d445e2767425102c1db933141830feea6",
+        "matches": true
+      },
+      "components/story/runner-original-source.json": {
+        "expected": "550cc7dec0a02e5eaa54cd50998cef5abaa8750dfe7829f43ba178ede091dc88",
+        "actual": "550cc7dec0a02e5eaa54cd50998cef5abaa8750dfe7829f43ba178ede091dc88",
+        "matches": true
+      },
+      "components/story/runner-original-support.json": {
+        "expected": "d5e48a7cc7ea5e8b4bcaf426d57b500a50f28667c373d41ac967d58959618c4b",
+        "actual": "d5e48a7cc7ea5e8b4bcaf426d57b500a50f28667c373d41ac967d58959618c4b",
+        "matches": true
+      },
+      "components/story/runner-reading-clock.ts": {
+        "expected": "ba89cce4df43ba420aa17d6ec95c63cae15edc63cd7ab7d0c029d06360353176",
+        "actual": "ba89cce4df43ba420aa17d6ec95c63cae15edc63cd7ab7d0c029d06360353176",
+        "matches": true
+      },
+      "components/story/runner-scroll-arc.css": {
+        "expected": "24edbf565eab3b9f4bb45cc191fa4ff0943513182433feef888063c8882867e9",
+        "actual": "24edbf565eab3b9f4bb45cc191fa4ff0943513182433feef888063c8882867e9",
+        "matches": true
+      },
+      "components/story/runner-trigger-player.ts": {
+        "expected": "e6c5864bbd74572a289954282c9e7b5d0e031ace9a1b46a383a37ef6236fb447",
+        "actual": "e6c5864bbd74572a289954282c9e7b5d0e031ace9a1b46a383a37ef6236fb447",
+        "matches": true
+      },
+      "components/story/use-runner-video-source.ts": {
+        "expected": "6a2cca65f837b26c1eb926161f6af3fbad23b04cfce7313a2e1ee7aef81d7df2",
+        "actual": "6a2cca65f837b26c1eb926161f6af3fbad23b04cfce7313a2e1ee7aef81d7df2",
+        "matches": true
+      },
+      "lib/hero-layout.ts": {
+        "expected": "12f6db691eeead72cd55615e1ac04fea3d9c2b0ebb9a57a957d7e273ef3f96f0",
+        "actual": "12f6db691eeead72cd55615e1ac04fea3d9c2b0ebb9a57a957d7e273ef3f96f0",
+        "matches": true
+      }
+    },
+    "headMatches": true,
+    "cleanWorktree": true,
+    "allMediaBindingsUnchangedFromO": true,
+    "scope": "One current independent17source rebind; media identity carried unchanged and each actual receipt records full34 binding."
+  },
+  "sourceFindings": [
+    "P owns and synchronously pauses the actual current hero before a finite interior16 seek; each seek cancels old readiness callback, increments epoch and clears receipt. Current callback captures same source/node/epoch and exact actual16 before acceptance.",
+    "Genuine actual16 callback may arrive before seeked; its retained real mediaTime survives until nonseeking. Official paused clock may settle only within the conservative inward interval for the same16 frame; currentTime alone never supplies frame proof. Warm2paints still require unchanged same source/node/epoch and1ms paused-time stability.",
+    "Acquisition remains bounded1600ms. Proven paused16 completes finite warm/80ms fade/120ms fallback/committed paint without an acquisition timeout aborting valid completion. Cancellation and old callbacks are epoch guarded.",
+    "Normal release restores only transaction-owned playback on same current element/source/epoch while visible, uncut, ownerPausefalse. OwnerPause, Skip/bypass/disposal and source replacement prevent unauthorized resume.",
+    "K fresh-intent repair is unchanged: capture transaction start before cancel; one-slot positive queue replayedonce after committed release; preTop wheel identity survives reset; fresh postcover gesture can interrupt labels from actual prevExit including1 without flash.",
+    "Pinned input ownership, editable/dialog exclusions, repeat suppression, native overflow reading, evidence release, citation inert/visible focus and static anchor Skip behavior remain scoped. Default Topaz source paths are unchanged and actual defaults passed."
+  ],
+  "fiveActualReturnInputCases": [
+    {
+      "case": "touch-crosses-release",
+      "recordedPass": true,
+      "checksAllPass": true,
+      "noPageErrors": true,
+      "browserClosed": true,
+      "nativeSamples": 295,
+      "nativeViolations": 0,
+      "staticRecoveries": 0,
+      "actualTiming": {
+        "startTime": 11480.200000017881,
+        "startStatus": "fading",
+        "startCover": "true",
+        "startOpacity": 0.582829,
+        "firstThresholdTime": 11608.5,
+        "firstThresholdStatus": "presented",
+        "firstThresholdCover": "false"
+      },
+      "independentTimingPass": true,
+      "outcomes": {
+        "actual299": true,
+        "settledPhase": "question",
+        "holdIntervalMS": 517.3000000119209,
+        "entries": 1
+      },
+      "independentOutcomesPass": true,
+      "verdict": "PASS"
+    },
+    {
+      "case": "fresh-after-cover",
+      "recordedPass": true,
+      "checksAllPass": true,
+      "noPageErrors": true,
+      "browserClosed": true,
+      "nativeSamples": 294,
+      "nativeViolations": 0,
+      "staticRecoveries": 0,
+      "actualTiming": {
+        "trustedStart": true,
+        "startTime": 11273.699999988079,
+        "startStatus": "presented",
+        "startCover": "false",
+        "lastReverseAmount": 0.9557684705812791
+      },
+      "independentTimingPass": true,
+      "outcomes": {
+        "actual299": true,
+        "settledPhase": "question",
+        "holdIntervalMS": 519.5,
+        "entries": 1
+      },
+      "independentOutcomesPass": true,
+      "verdict": "PASS"
+    },
+    {
+      "case": "fresh-during-reverse-cover",
+      "recordedPass": true,
+      "checksAllPass": true,
+      "noPageErrors": true,
+      "browserClosed": true,
+      "nativeSamples": 592,
+      "nativeViolations": 0,
+      "staticRecoveries": 0,
+      "independentTimingPass": true,
+      "labelProof": {
+        "sampleCount": 350,
+        "allThreeKeysAndFourNodesPresentAndEffectiveAncestorOpacityZero": true,
+        "coveredSample": true,
+        "postreleaseSample": true,
+        "settledQSample": true,
+        "numericChangeEvents": 0
+      },
+      "independentLabelPass": true,
+      "outcomes": {
+        "actual299": true,
+        "settledPhase": "question",
+        "holdIntervalMS": 512.4000000059605,
+        "entries": 1
+      },
+      "independentOutcomesPass": true,
+      "verdict": "PASS"
+    },
+    {
+      "case": "owner-pause-top",
+      "recordedPass": true,
+      "checksAllPass": true,
+      "noPageErrors": true,
+      "browserClosed": true,
+      "nativeSamples": 0,
+      "nativeViolations": 0,
+      "staticRecoveries": 0,
+      "ownerPause": {
+        "actualPoseFrame": "16",
+        "heldTime": 0.270833,
+        "laterTime": 0.270833,
+        "holdIntervalMS": 632.0999999940395,
+        "unpausedSamplesBeforeExplicitResume": 0,
+        "explicitResumeTrusted": true,
+        "resumedTime": 0.6934
+      },
+      "independentOwnerPausePass": true,
+      "verdict": "PASS"
+    },
+    {
+      "case": "owner-pause-reverse",
+      "recordedPass": true,
+      "checksAllPass": true,
+      "noPageErrors": true,
+      "browserClosed": true,
+      "nativeSamples": 283,
+      "nativeViolations": 0,
+      "staticRecoveries": 0,
+      "ownerPause": {
+        "actualPoseFrame": "16",
+        "heldTime": 0.270833,
+        "laterTime": 0.270833,
+        "holdIntervalMS": 613.4000000059605,
+        "unpausedSamplesBeforeExplicitResume": 0,
+        "explicitResumeTrusted": true,
+        "resumedTime": 0.6932
+      },
+      "independentOwnerPausePass": true,
+      "verdict": "PASS"
+    }
+  ],
+  "oldMomentumActual": {
+    "verdict": "PASS",
+    "trustedWheelCount": 17,
+    "maxGapMS": 128,
+    "allWheelsTrusted": true,
+    "burstStartedBeforeTop": true,
+    "strictOpaquePrecommitOldLiveRows": 2,
+    "allOldLivePrefixStrictOpaque": true,
+    "postcommitRows": 73,
+    "allPostcommitHeroOriginal": true,
+    "newEntryCountDuringOldBurst": 0,
+    "endsHeroPresented": true,
+    "freshActual299": true,
+    "freshEntryCount": 1,
+    "freshHeldQ": true,
+    "noStaticRecovery": true
+  },
+  "keyboardActual": {
+    "path": "/workspace/eva-runner-final/QA/runner-continuation-20261208/interaction-final/R10P-KEYBOARD-ACTUAL-ADJUDICATION.json",
+    "sha256": "70ce9135ecf0772f2cdf7e6d0a9bcddd35b293709a78a92bed2c47b2be6b190d",
+    "verdict": "PASS_BOUNDED_KEYBOARD_SCOPE_BY_CURRENT_ACTUAL_UNION_AND_SAVED_CODE_ADJUDICATION",
+    "rawContinuationFileRemainsFalse": true,
+    "limitation": "Isolated ES immediate async key log lacks a recorded Tab isTrusted row. Executed approved awaited real browser keyboard driver, current inert/evidence-hidden state and actual painted footer focus establish bounded exclusion; no trust record fabricated."
+  },
+  "coreActualInteractionReceipts": [
+    {
+      "receipt": "/workspace/eva-runner-final/QA/runner-continuation-20261208/judge/candidate-r10p/NORMAL-SUMMARY.json",
+      "pass": true,
+      "scope": "Current EN/ES phone/desktop full normal flows; eight actual16 reverse/Top returns, real0/299 and loadedD270 source identity.",
+      "rows": [
+        {
+          "name": "flow-393x844-es",
+          "pass": true,
+          "actual0": 0,
+          "actual299": 299,
+          "actualBlobSHA": "d27077c29a52dce974e400d65f6b4ff4375ba14ec74656126c29ba55ecfc2c25",
+          "activeNative": 1171,
+          "violations": 0,
+          "movingCopies": 0,
+          "returnProof": {
+            "hero1": "native-rvfc-seek16-paused",
+            "topReplay": "native-rvfc-seek16-paused"
+          },
+          "returnFrame": {
+            "hero1": "16",
+            "topReplay": "16"
+          }
+        },
+        {
+          "name": "flow-393x844-en",
+          "pass": true,
+          "actual0": 0,
+          "actual299": 299,
+          "actualBlobSHA": "d27077c29a52dce974e400d65f6b4ff4375ba14ec74656126c29ba55ecfc2c25",
+          "activeNative": 1165,
+          "violations": 0,
+          "movingCopies": 0,
+          "returnProof": {
+            "hero1": "native-rvfc-seek16-paused",
+            "topReplay": "native-rvfc-seek16-paused"
+          },
+          "returnFrame": {
+            "hero1": "16",
+            "topReplay": "16"
+          }
+        },
+        {
+          "name": "flow-1440x900-en",
+          "pass": true,
+          "actual0": 0,
+          "actual299": 299,
+          "actualBlobSHA": "d27077c29a52dce974e400d65f6b4ff4375ba14ec74656126c29ba55ecfc2c25",
+          "activeNative": 1172,
+          "violations": 0,
+          "movingCopies": 0,
+          "returnProof": {
+            "hero1": "native-rvfc-seek16-paused",
+            "topReplay": "native-rvfc-seek16-paused"
+          },
+          "returnFrame": {
+            "hero1": "16",
+            "topReplay": "16"
+          }
+        },
+        {
+          "name": "flow-1440x900-es",
+          "pass": true,
+          "actual0": 0,
+          "actual299": 299,
+          "actualBlobSHA": "d27077c29a52dce974e400d65f6b4ff4375ba14ec74656126c29ba55ecfc2c25",
+          "activeNative": 1158,
+          "violations": 0,
+          "movingCopies": 0,
+          "returnProof": {
+            "hero1": "native-rvfc-seek16-paused",
+            "topReplay": "native-rvfc-seek16-paused"
+          },
+          "returnFrame": {
+            "hero1": "16",
+            "topReplay": "16"
+          }
+        }
+      ]
+    },
+    {
+      "receipt": "/workspace/eva-runner-final/QA/runner-continuation-20261208/judge/candidate-r10p/targeted-phone/TARGETED-TRANSITIONS-SUMMARY.json",
+      "pass": true,
+      "scope": "Targeted three Q\u2192E\u2192Q cycles, fullreverse, replay and systemtop. Every captured browser-presented frame retained. Source-frame completeness and physical60Hz remain separate checks.",
+      "rows": [
+        {
+          "name": "en-393x844",
+          "frames": 2637,
+          "pairs": 2636,
+          "pass": true,
+          "completeNaturalExit": true,
+          "nativeSamples": 1186,
+          "nativeViolations": 0
+        }
+      ]
+    },
+    {
+      "receipt": "/workspace/eva-runner-final/QA/runner-continuation-20261208/judge/candidate-r10p/targeted-desktop/TARGETED-TRANSITIONS-SUMMARY.json",
+      "pass": true,
+      "scope": "Targeted three Q\u2192E\u2192Q cycles, fullreverse, replay and systemtop. Every captured browser-presented frame retained. Source-frame completeness and physical60Hz remain separate checks.",
+      "rows": [
+        {
+          "name": "en-1440x900",
+          "frames": 2382,
+          "pairs": 2381,
+          "pass": true,
+          "completeNaturalExit": true,
+          "nativeSamples": 1158,
+          "nativeViolations": 0
+        }
+      ]
+    },
+    {
+      "receipt": "/workspace/eva-runner-final/QA/runner-continuation-20261208/judge/candidate-r10p/mid-reverse/MID-REVERSE-SUMMARY.json",
+      "pass": true,
+      "scope": "Genuine trusted scroll reverse during approach A110\u2013149, actualhero release, movinghero replay, Q/E and naturalexit. This is distinct from immediate system-top. Every captured browser-presented frame retained. Source-frame completeness and physical60Hz remain separate checks.",
+      "rows": [
+        {
+          "name": "en-393x844",
+          "frames": 1049,
+          "pairs": 1048,
+          "pass": true,
+          "completeNaturalExit": true,
+          "nativeSamples": 530,
+          "nativeViolations": 0
+        },
+        {
+          "name": "en-1440x900",
+          "frames": 940,
+          "pairs": 939,
+          "pass": true,
+          "completeNaturalExit": true,
+          "nativeSamples": 511,
+          "nativeViolations": 0
+        }
+      ]
+    }
+  ],
+  "actionsFaultsNativeDefaults": [
+    {
+      "receipt": "/workspace/eva-runner-final/QA/runner-continuation-20261208/judge/candidate-r10p/remaining-after-static200/actions/ACTIONS.json",
+      "caseCount": 6,
+      "pass": true
+    },
+    {
+      "receipt": "/workspace/eva-runner-final/QA/runner-continuation-20261208/judge/candidate-r10p/remaining-after-keyboard/faults/FAULTS.json",
+      "caseCount": 4,
+      "pass": true
+    },
+    {
+      "receipt": "/workspace/eva-runner-final/QA/runner-continuation-20261208/judge/candidate-r10p/remaining-after-keyboard/starvation/NATIVE-PACKET-STARVATION.json",
+      "caseCount": 1,
+      "pass": true
+    },
+    {
+      "receipt": "/workspace/eva-runner-final/QA/runner-continuation-20261208/judge/candidate-r10p/remaining-after-keyboard/queued/NATIVE-QUEUED-EPOCH.json",
+      "caseCount": 1,
+      "pass": true
+    },
+    {
+      "receipt": "/workspace/eva-runner-final/QA/runner-continuation-20261208/judge/candidate-r10p/remaining-after-keyboard/pause/NATIVE-PAUSE-RESUME.json",
+      "caseCount": 1,
+      "pass": true
+    },
+    {
+      "receipt": "/workspace/eva-runner-final/QA/runner-continuation-20261208/judge/candidate-r10p/remaining-after-keyboard/defaults/DEFAULTS.json",
+      "caseCount": 2,
+      "pass": true
+    }
+  ],
+  "strictPreResetCoverage": {
+    "status": "INCONCLUSIVE_UNEXERCISED_AFTER_TWO_AUTHORIZED_ATTEMPTS",
+    "requiredPredicate": "Actual trusted start at cover-paint/CoverCommitted=false, first threshold after committed release with coverfalse/statuspresented.",
+    "attempts": [
+      {
+        "delayMS": 24,
+        "receipt": "/workspace/eva-runner-final/QA/runner-continuation-20261208/judge/candidate-r10p/precommit-delay24/RETURN-INPUT-EDGES.json",
+        "classification": "INCONCLUSIVE_REQUIRED_TIMING_NOT_EXERCISED",
+        "actualStrictPredicate": false,
+        "actualStart": {
+          "t": 11617.90000000596,
+          "trusted": true,
+          "phase": "question",
+          "status": null,
+          "committed": null
+        },
+        "firstThresholdMove": {
+          "t": 11947.90000000596,
+          "trusted": true,
+          "status": "presented",
+          "committed": "true",
+          "cover": "false"
+        },
+        "observationGap": {
+          "start": 11584.799999982119,
+          "reason": "QA fullcomputed pageState reads paused during heldQ\u2192actualtrustedstart. Existing audit rAF and independent native callbacks continue. No product state, clocks or animations changed.",
+          "end": 11620.299999982119
+        },
+        "failureReason": "Touch actually began in old Q before the Top transaction, so subsequent moves were correctly rejected as old input. The harness later waited for an entry that its intended pre-reset timing never exercised.",
+        "productFailureEstablished": false,
+        "coveragePassed": false
+      },
+      {
+        "delayMS": 32,
+        "receipt": "/workspace/eva-runner-final/QA/runner-continuation-20261208/judge/candidate-r10p/precommit-delay32/RETURN-INPUT-EDGES.json",
+        "classification": "INCONCLUSIVE_REQUIRED_TIMING_NOT_EXERCISED",
+        "actualStrictPredicate": false,
+        "actualStart": {
+          "t": 11381.300000011921,
+          "trusted": true,
+          "phase": "question",
+          "status": null,
+          "committed": null
+        },
+        "firstThresholdMove": {
+          "t": 11712,
+          "trusted": true,
+          "status": "presented",
+          "committed": "true",
+          "cover": "false"
+        },
+        "observationGap": {
+          "start": 11356,
+          "reason": "QA fullcomputed pageState reads paused during heldQ\u2192actualtrustedstart. Existing audit rAF and independent native callbacks continue. No product state, clocks or animations changed.",
+          "end": 11397.100000023842
+        },
+        "failureReason": "Touch actually began in old Q before the Top transaction, so subsequent moves were correctly rejected as old input. The harness later waited for an entry that its intended pre-reset timing never exercised.",
+        "productFailureEstablished": false,
+        "coveragePassed": false
+      }
+    ],
+    "noWaiverOrPassClaim": true,
+    "otherFiveCasesAreSeparate": true
+  },
+  "actualEvidence": [
+    {
+      "path": "/workspace/eva-runner-final/QA/runner-continuation-20261208/judge/candidate-r10p/return-input-five/RETURN-INPUT-EDGES.json",
+      "sha256": "4a95a6a300ebc8de25c7dd46434210b58644527c235ae0493c851023c830bab3",
+      "currentPBindingMatches": true,
+      "recordedPass": true,
+      "allBrowsersClosed": true,
+      "rowCount": 5
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/runner-continuation-20261208/judge/candidate-r10p/old-momentum/RETURN-OLD-MOMENTUM.json",
+      "sha256": "d0cb378076af4b6cdb330e2c77c7a7d14da2e5f82693fa46b6dbe191d83996d1",
+      "currentPBindingMatches": true,
+      "recordedPass": true,
+      "allBrowsersClosed": true,
+      "rowCount": 1
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/runner-continuation-20261208/judge/candidate-r10p/remaining-after-static200/actions/ACTIONS.json",
+      "sha256": "d3697bdf2b5f55f8e49cb0167a329311288d7a5e08262bcbfb5b0c71753732bf",
+      "currentPBindingMatches": true,
+      "recordedPass": true,
+      "allBrowsersClosed": true,
+      "rowCount": 6,
+      "checks": [
+        {
+          "case": "skip-393x844-en",
+          "pass": true,
+          "checks": [
+            "Trusted Skip focuses the real static anchor",
+            "Static source is the approved dark native1920B02",
+            "Static meaning and official sources remain",
+            "Natural scrolling continues after Skip"
+          ],
+          "noPageErrors": true
+        },
+        {
+          "case": "mid-top-393x844-en",
+          "pass": true,
+          "checks": [
+            "System top during zoom restores hero immediately",
+            "System-top restored hero really moves",
+            "Replay after mid-zoom top still holds original native299"
+          ],
+          "noPageErrors": true
+        },
+        {
+          "case": "keyboard-skip-393x844-en",
+          "pass": true,
+          "checks": [
+            "Trusted Skip focuses the real static anchor",
+            "Static source is the approved dark native1920B02",
+            "Static meaning and official sources remain",
+            "Natural scrolling continues after Skip"
+          ],
+          "noPageErrors": true
+        },
+        {
+          "case": "skip-1440x900-es",
+          "pass": true,
+          "checks": [
+            "Trusted Skip focuses the real static anchor",
+            "Static source is the approved dark native1920B02",
+            "Static meaning and official sources remain",
+            "Natural scrolling continues after Skip"
+          ],
+          "noPageErrors": true
+        },
+        {
+          "case": "mid-top-1440x900-es",
+          "pass": true,
+          "checks": [
+            "System top during zoom restores hero immediately",
+            "System-top restored hero really moves",
+            "Replay after mid-zoom top still holds original native299"
+          ],
+          "noPageErrors": true
+        },
+        {
+          "case": "keyboard-skip-1440x900-es",
+          "pass": true,
+          "checks": [
+            "Trusted Skip focuses the real static anchor",
+            "Static source is the approved dark native1920B02",
+            "Static meaning and official sources remain",
+            "Natural scrolling continues after Skip"
+          ],
+          "noPageErrors": true
+        }
+      ]
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/runner-continuation-20261208/judge/candidate-r10p/remaining-after-keyboard/faults/FAULTS.json",
+      "sha256": "77a110b4955ba13c09f64f12f5ff2f4f3cebf964e5e488eea1e76b985588c8b7",
+      "currentPBindingMatches": true,
+      "recordedPass": true,
+      "allBrowsersClosed": true,
+      "rowCount": 4,
+      "checks": [
+        {
+          "case": "fault-primary-unavailable-en-393x844",
+          "pass": true,
+          "checks": [
+            "Actual selected source requests were blocked by the fault fixture",
+            "Fault recovers within bounded16s",
+            "Recovery selects approved decoded native B02 with readable meaning",
+            "Recovery releases real onward scrolling"
+          ],
+          "noPageErrors": true
+        },
+        {
+          "case": "fault-metadata-only-en-393x844",
+          "pass": true,
+          "checks": [
+            "Fault recovers within bounded16s",
+            "Recovery selects approved decoded native B02 with readable meaning",
+            "Recovery releases real onward scrolling"
+          ],
+          "noPageErrors": true
+        },
+        {
+          "case": "fault-primary-unavailable-es-1440x900",
+          "pass": true,
+          "checks": [
+            "Actual selected source requests were blocked by the fault fixture",
+            "Fault recovers within bounded16s",
+            "Recovery selects approved decoded native B02 with readable meaning",
+            "Recovery releases real onward scrolling"
+          ],
+          "noPageErrors": true
+        },
+        {
+          "case": "fault-metadata-only-es-1440x900",
+          "pass": true,
+          "checks": [
+            "Fault recovers within bounded16s",
+            "Recovery selects approved decoded native B02 with readable meaning",
+            "Recovery releases real onward scrolling"
+          ],
+          "noPageErrors": true
+        }
+      ]
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/runner-continuation-20261208/judge/candidate-r10p/remaining-after-keyboard/starvation/NATIVE-PACKET-STARVATION.json",
+      "sha256": "dc5b95ead5a2906a803f64b0e7c4eb207f48c12c813d062f8b8944cbe096f67d",
+      "currentPBindingMatches": true,
+      "recordedPass": true,
+      "allBrowsersClosed": true,
+      "rowCount": 1,
+      "checks": [
+        {
+          "case": "watchFocus-only-starvation-393x844-en",
+          "pass": true,
+          "checks": [
+            "Only actual watchFocus callback chain was suppressed after motion",
+            "Missing same-primary camera presentation triggers bounded recovery",
+            "Native-packet recovery releases actual onward scrolling"
+          ],
+          "noPageErrors": true
+        }
+      ]
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/runner-continuation-20261208/judge/candidate-r10p/remaining-after-keyboard/queued/NATIVE-QUEUED-EPOCH.json",
+      "sha256": "21b420dccfc5ca1b11a0b62f1ab7b70d2f0d785705f26627aa5752682e33a923",
+      "currentPBindingMatches": true,
+      "recordedPass": true,
+      "allBrowsersClosed": true,
+      "rowCount": 1,
+      "checks": [
+        {
+          "case": "queued-old-watchFocus-after-seek-en-phone",
+          "pass": true,
+          "checks": [
+            "Forward still reaches actual299 with one terminal camera packet queued",
+            "Old actual callback was delivered only after forward decoder seeks fresh0",
+            "Queued old epoch never jumps the fresh source0 camera to its old frame",
+            "Replay keeps native1x and reaches actual299 without static recovery"
+          ],
+          "noPageErrors": true
+        }
+      ]
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/runner-continuation-20261208/judge/candidate-r10p/remaining-after-keyboard/pause/NATIVE-PAUSE-RESUME.json",
+      "sha256": "7e2d80b2a81b3ea523e6f205d418351f132dd0b4014a5d2176abc96c44cc6508",
+      "currentPBindingMatches": true,
+      "recordedPass": true,
+      "allBrowsersClosed": true,
+      "rowCount": 1,
+      "checks": [
+        {
+          "case": "actual-native-pause-page-freeze-resume-en-phone",
+          "pass": true,
+          "checks": [
+            "Native movie genuinely stays paused through the page freeze interval",
+            "Resume retains original native1x and actual299 without false static recovery"
+          ],
+          "noPageErrors": true
+        }
+      ]
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/runner-continuation-20261208/judge/candidate-r10p/remaining-after-keyboard/defaults/DEFAULTS.json",
+      "sha256": "9ef041adea3bad8bbc1a4fe6613c0874bd51b20be0ad55d2bd5131c15f30e577",
+      "currentPBindingMatches": true,
+      "recordedPass": true,
+      "allBrowsersClosed": true,
+      "rowCount": 2,
+      "checks": [
+        {
+          "case": "default-en-393x844",
+          "pass": true,
+          "checks": [
+            "direct keeps normal source ownership",
+            "direct keeps native owner-selected Topaz",
+            "direct active loaded Topaz Blob matches preserved delivery manifest",
+            "direct has no original packed/native source context leak",
+            "direct retains accepted held/copy composition",
+            "afterReviewHome keeps normal source ownership",
+            "afterReviewHome keeps native owner-selected Topaz",
+            "afterReviewHome active loaded Topaz Blob matches preserved delivery manifest",
+            "afterReviewHome has no original packed/native source context leak",
+            "afterReviewHome retains accepted held/copy composition",
+            "Review context is confined to explicit route"
+          ],
+          "noPageErrors": true
+        },
+        {
+          "case": "default-es-1440x900",
+          "pass": true,
+          "checks": [
+            "direct keeps normal source ownership",
+            "direct keeps native owner-selected Topaz",
+            "direct active loaded Topaz Blob matches preserved delivery manifest",
+            "direct has no original packed/native source context leak",
+            "direct retains accepted held/copy composition",
+            "afterReviewHome keeps normal source ownership",
+            "afterReviewHome keeps native owner-selected Topaz",
+            "afterReviewHome active loaded Topaz Blob matches preserved delivery manifest",
+            "afterReviewHome has no original packed/native source context leak",
+            "afterReviewHome retains accepted held/copy composition",
+            "Review context is confined to explicit route"
+          ],
+          "noPageErrors": true
+        }
+      ]
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/runner-continuation-20261208/judge/candidate-r10p/NORMAL-SUMMARY.json",
+      "sha256": "1e4aee4266704ae022de42a9d9a166743424d7cbe8c76f1956f575755af55f24",
+      "currentPBindingMatches": true,
+      "recordedPass": true,
+      "allBrowsersClosed": true,
+      "rowCount": 4
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/runner-continuation-20261208/judge/candidate-r10p/targeted-phone/TARGETED-TRANSITIONS-SUMMARY.json",
+      "sha256": "3fa07fe21272bfad176c9a0b9673ebb3038ec772e44357deac12a7c7e5961d7d",
+      "currentPBindingMatches": true,
+      "recordedPass": true,
+      "allBrowsersClosed": true,
+      "rowCount": 0
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/runner-continuation-20261208/judge/candidate-r10p/targeted-desktop/TARGETED-TRANSITIONS-SUMMARY.json",
+      "sha256": "4938aa477ce66d8ecd7b4178baef366ff4638fec66db3000731e67f0ccc566d2",
+      "currentPBindingMatches": true,
+      "recordedPass": true,
+      "allBrowsersClosed": true,
+      "rowCount": 0
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/runner-continuation-20261208/judge/candidate-r10p/mid-reverse/MID-REVERSE-SUMMARY.json",
+      "sha256": "792f885b28a2dad24aa6b80f9fa1f77fdd80494a7f2a0de69f3f407e2dfd78a3",
+      "currentPBindingMatches": true,
+      "recordedPass": true,
+      "allBrowsersClosed": true,
+      "rowCount": 0
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/runner-continuation-20261208/judge/candidate-r10p/precommit-delay24/RETURN-INPUT-EDGES.json",
+      "sha256": "21e00e69523fc355c0fe4352e20e1f3a635b3f9be6e7fd98773ded4cc453bb30",
+      "currentPBindingMatches": true,
+      "recordedPass": false,
+      "allBrowsersClosed": true,
+      "rowCount": 1
+    },
+    {
+      "path": "/workspace/eva-runner-final/QA/runner-continuation-20261208/judge/candidate-r10p/precommit-delay32/RETURN-INPUT-EDGES.json",
+      "sha256": "45494226eac4fe55b4f339487d203dc82042c6154963afe4513b394f220e13a6",
+      "currentPBindingMatches": true,
+      "recordedPass": false,
+      "allBrowsersClosed": true,
+      "rowCount": 1
+    }
+  ],
+  "historicalEvidencePreserved": [
+    "All K/L/M/N/O failed source/runtime/cadence/pixel receipts remain separate; no O actual receipt is promoted to P.",
+    "P original keyboard partial failure and continuation false async-log assertion remain immutable with explicit sidecar adjudication.",
+    "P strict24/32 raw failures remain immutable and classified as coverage-inconclusive; their old-start rejection is not a product failure."
+  ],
+  "scopeLimits": [
+    "Observed current scope passes: reverse/replay/immediateTop/onward; fresh postfade entry and queued positive exactlyonce; ownerPause; oldmomentum; Skip/keyboard/editables/repeat/visible citations; finite faults; native starvation/queued epoch/pause-resume; default isolation.",
+    "The strict pre-reset browser touch-start window was not exercised. Functional public-review acceptance combines deterministic current source proof with observed current flows; it does not mark that browser subcasePASS or claim6/6/100%actual coverage.",
+    "No physical iPhone/Safari or every60Hz display-frame certification. Audit reads paused only in two explicitly disclosed inconclusive pre-reset scheduler attempts; no performance claim comes from those attempts.",
+    "Independent reviewer performed read-only source/current actual receipt review and authorized externalQA harness/report preparation; no product edits, browser launches, builds, paid generation or publication."
+  ],
+  "boundedPublicReviewAcceptance": "ACCEPTED",
+  "requirement21Judgment": {
+    "status": "ACCEPTED_FOR_PUBLIC_REVIEW_WITH_DISCLOSED_STRICT_TIMING_GAP",
+    "ownerRequirement": "Skip and next/back controls remain usable by real taps, including small finger drift. Skip focuses the existing static explanation; visible content stays readable and ordinary scrolling continues afterwards.",
+    "ownerRequirementSource": "/workspace/eva-runner-final/hd-runner-completion/docs/runner-acceptance-checklist-20261204.md:40",
+    "actualBasis": "Current P actions6, retainedEN+continuousEN/ES keyboard scopes, fullnormal4/targeted/midreverse flows, five distinct trusted return-input/ownerPause windows, oldmomentum negative and laterfresh exactlyonce establish usable controls, native scroll release, focus/readability and return/replay behavior.",
+    "sourceTimingBasis": "Seven deterministic source-extracted current-input checks execute the actual reset/intent/finish/touch/wheel functions. Fresh touch survives deferredTop reset, first threshold after finish enters once, queue consumes once, old preTop touch/wheel remains rejected, cancellation/outsidePinned drop queue, and prevExit1 labels stay hidden. P changes readiness acquisition only; reviewed input functions are unchanged and exactP Arc source is bound.",
+    "coverageDistinction": "The strict browser case keeps its original actual cover-paint/CoverCommitted=false predicate. Both authorized attempts missed it; it remains UNEXERCISED/INCONCLUSIVE. Source-extracted proof is not relabeled as an actual browser PASS.",
+    "knownCurrentFunctionalDefectAffectingThisRequirement": false,
+    "assessment": "The remaining exact-browser-window gap limits coverage confidence. Current actual outcomes plus deterministic current source proof support bounded public-review functional acceptance. This does not establish6/6browser race cases or universal input behavior."
+  },
+  "deterministicInputProof": {
+    "path": "/workspace/eva-runner-final/QA/runner-continuation-20261208/implementation/paused-hero-settlement-20261208/input-positive.json",
+    "sha256": "001c37d8161ee913cf0e614bcc5520b340ff9a92565bc3bfe23a256f629c0032",
+    "pass": true,
+    "rowCount": 7,
+    "rows": [
+      {
+        "oldMomentumIgnored": true,
+        "freshInputQueuedExactlyOnce": true,
+        "noStartWhileCovered": true,
+        "finishCarriesSameInputIntoSharedIntent": true,
+        "noRearmOverwrite": true
+      },
+      {
+        "cancelDropsPending": true,
+        "noReplayOutsidePinnedStage": true
+      },
+      {
+        "finishPreservesAlreadyFreshForwardIntent": true
+      },
+      {
+        "freshTouchSurvivesDeferredTopReset": true,
+        "oldTouchDropped": true,
+        "oldWheelBurstPreservedAndIgnored": true,
+        "defaultResetUnchanged": true
+      },
+      {
+        "firstFreshGestureInterruptsPostCoverLabelReturn": true
+      },
+      {
+        "touchStartedDuringCoverAcceptedOnceWhenThresholdCrossesAfterFinish": true,
+        "subThresholdCoveredMoveAlsoAccepted": true,
+        "oldPreReturnTouchAndWheelStillRejected": true,
+        "inputBoundaryUsesReturnStart": true,
+        "labelClockUsesCoverFinish": true
+      },
+      {
+        "originalFullyHiddenOutroResumesWithoutLabelFlash": true,
+        "firstEntryAndLegacyBoundaryUnchanged": true
+      }
+    ],
+    "implementationReceipt": "/workspace/eva-runner-final/QA/runner-continuation-20261208/implementation/paused-hero-settlement-20261208/receipt.json",
+    "implementationReceiptSHA256": "9b1c5f7abbbbc2f9f2c2bada55fceaa605fbd8184b1097bb6c943344ef5859d0",
+    "harness": "/workspace/eva-runner-final/QA/original-continuity-20261208/single-clock/native-covered-intent-check.mjs",
+    "harnessSHA256": "2233117c2142f9f5f9b4621332658c6e1ee3ba019d0ac3c161e8ee573de94b3b",
+    "boundSourceSHA256": "4cfa35e9b6448cc2d3939d544a45f55d7a07aeae1ef4386ea26e3b7aed168f3b",
+    "scope": "Existing current source-extracted result inspected; no test rerun/browser mutation. Actual browser timing remains separately classified."
+  },
+  "finalBrowserEvidenceIndex": {
+    "path": "/workspace/eva-runner-final/QA/runner-continuation-20261208/judge/candidate-r10p/FINAL-BROWSER-REVIEW.json",
+    "sha256": "0e15e3dde98154a5d402ab992b8632bfe2905bad6a652e5904642c045c2716a6",
+    "scope": "Sole-browser aggregate independently preserves current actualPASS scopes, both timing misses and all closed contexts; no6/6/globalactual claim."
+  }
+}

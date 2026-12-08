@@ -1,3 +1,7 @@
+## Completed original-source review — 8 December 2026
+
+The separate original-runner review is published as Site version 113, UI `69a2e366d3fdcc294303757092f2e807c7be2688`. Read [the completed 27-point checklist and new-session handoff](runner-original-continuity-20261208.md). English: https://eva-content-review.jdlagop.chatgpt.site/en/review/runner-original-continuity . Spanish: https://eva-content-review.jdlagop.chatgpt.site/es/review/runner-original-continuity . Main/default and all lower landing content remain preserved. The older launch notes below remain historical business/integration context.
+
 # EVA rebrand launch handoff
 
 Updated 24 November 2026. GitHub `imthejuandi/EvaRebranded`, branch `main`, is the consolidated workspace for finishing the rebranded website. The user requested this preparation and explicitly postponed publication to `evahealth.es`.

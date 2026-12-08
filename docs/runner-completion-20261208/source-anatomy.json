@@ -1,0 +1,872 @@
+{
+  "status": "PASS_BOUNDED_R10P_UNCHANGED_SOURCE_ANATOMY_REBIND",
+  "judge": "independent identity_final source/anatomy binding lens; prior body-judge evidence explicitly reused",
+  "startedUTC": "2026-12-08T08:44:13.048286+00:00",
+  "completedUTC": "2026-12-08T08:44:13.505927+00:00",
+  "scope": "Fresh SHA256 and exact Git object attestation of all34 frozen bindings and all15 reviewed native precomposed assets. Existing independent600-position source/anatomy findings are rebound to identical bytes. Source-only; no runtime pixel acceptance.",
+  "uiCommit": "69a2e366d3fdcc294303757092f2e807c7be2688",
+  "frozenFingerprint": "8cefe1c0bed5c678dc96828186f1a10142377c7c1f310b8074ae841f9e517f20",
+  "bindingFile": "R10P-FROZEN-BINDING.json",
+  "bindingFileSHA256": "a81d6f314141e26fcf221b71e23db6488a2ec73b862c1fd70a0ffdb1f6fda949",
+  "priorSourceReview": "body-judge/r10/SOURCE-REVIEW-R10.json",
+  "priorSourceReviewSHA256": "64a322f90ac5b925dc1c26810d82655ee0c5d082a14bc1288cd590d55b53fb49",
+  "priorR10ORebind": "identity-final/R10O-SOURCE-ANATOMY-REBIND.json",
+  "priorR10ORebindSHA256": "9cd33d1741bd25baec5ca031ca59125f7632f9c5d3905c75d03c7cd5dd87943b",
+  "immutableMediaCommit": "d18c6a1d06282d4d3d89fa8e9fcc05aa8091bae4",
+  "all34BoundFilesMatchWorkingTreeAndExactCommitBlobs": true,
+  "all15PrecomposedAssetsByteIdenticalToIndependentSourceReview": true,
+  "all15MediaGitBlobsIdenticalAtUIAndImmutableMediaCommit": true,
+  "cleanWorktreeBeforeAndAfter": true,
+  "onlyChangedFilesFromR10O": [
+    "components/story/RunnerScrollArc.tsx"
+  ],
+  "changedSourceScope": "Only Arc native hero-return readiness changes: own pause before finite gate16 seek; retain genuine native16 receipt through paused-clock settlement within the same source frame; current element/source/epoch/paused receipt checks and warm-paint stability remain explicit. No media, CSS, bridge, player, camera, composition parameter, source-dimension, anatomy or B02 changes. This source review does not certify the changed runtime behavior.",
+  "sourceDiffSHA256": "a00845543d471a2eaa6e5d34c81ddea0dc7678eaf535f275cca1dd26bf6ba604",
+  "checks": 91,
+  "passed": 91,
+  "evidence": [
+    {
+      "name": "Exact R10P frozen UI, canonical fingerprint and clean worktree",
+      "passed": true,
+      "uiCommit": "69a2e366d3fdcc294303757092f2e807c7be2688",
+      "fingerprint": "8cefe1c0bed5c678dc96828186f1a10142377c7c1f310b8074ae841f9e517f20",
+      "worktreeStatus": ""
+    },
+    {
+      "name": "Trusted prior independent 600-position source-review receipt is unchanged",
+      "passed": true,
+      "sha256": "64a322f90ac5b925dc1c26810d82655ee0c5d082a14bc1288cd590d55b53fb49"
+    },
+    {
+      "name": "Only Arc native hero-return pause/receipt readiness changed since R10O; other33 bindings unchanged",
+      "passed": true,
+      "changedFiles": [
+        "components/story/RunnerScrollArc.tsx"
+      ],
+      "unchangedBindingCount": 33
+    },
+    {
+      "name": "Exact bound working-tree and commit blob: components/story/ReportUnderstanding.tsx",
+      "passed": true
+    },
+    {
+      "name": "Exact bound working-tree and commit blob: components/story/RunnerScrollArc.tsx",
+      "passed": true
+    },
+    {
+      "name": "Exact bound working-tree and commit blob: components/story/report-understanding.css",
+      "passed": true
+    },
+    {
+      "name": "Exact bound working-tree and commit blob: components/story/runner-backlight.ts",
+      "passed": true
+    },
+    {
+      "name": "Exact bound working-tree and commit blob: components/story/runner-camera-data.json",
+      "passed": true
+    },
+    {
+      "name": "Exact bound working-tree and commit blob: components/story/runner-focus-frames.ts",
+      "passed": true
+    },
+    {
+      "name": "Exact bound working-tree and commit blob: components/story/runner-original-bridge.ts",
+      "passed": true
+    },
+    {
+      "name": "Exact bound working-tree and commit blob: components/story/runner-original-camera.ts",
+      "passed": true
+    },
+    {
+      "name": "Exact bound working-tree and commit blob: components/story/runner-original-handoff.json",
+      "passed": true
+    },
+    {
+      "name": "Exact bound working-tree and commit blob: components/story/runner-original-review.tsx",
+      "passed": true
+    },
+    {
+      "name": "Exact bound working-tree and commit blob: components/story/runner-original-source.json",
+      "passed": true
+    },
+    {
+      "name": "Exact bound working-tree and commit blob: components/story/runner-original-support.json",
+      "passed": true
+    },
+    {
+      "name": "Exact bound working-tree and commit blob: components/story/runner-reading-clock.ts",
+      "passed": true
+    },
+    {
+      "name": "Exact bound working-tree and commit blob: components/story/runner-scroll-arc.css",
+      "passed": true
+    },
+    {
+      "name": "Exact bound working-tree and commit blob: components/story/runner-trigger-player.ts",
+      "passed": true
+    },
+    {
+      "name": "Exact bound working-tree and commit blob: components/story/use-runner-video-source.ts",
+      "passed": true
+    },
+    {
+      "name": "Exact bound working-tree and commit blob: lib/hero-layout.ts",
+      "passed": true
+    },
+    {
+      "name": "Exact bound working-tree and commit blob: public/art/runner-scroll/light-60-desktop.mp4",
+      "passed": true
+    },
+    {
+      "name": "Exact bound working-tree and commit blob: public/art/runner-scroll/original-continuity-20261208-r10/approach-complete-60-desktop.mp4",
+      "passed": true
+    },
+    {
+      "name": "Exact bound working-tree and commit blob: public/art/runner-scroll/original-continuity-20261208-r10/approach-complete-hold-60-desktop.png",
+      "passed": true
+    },
+    {
+      "name": "Exact bound working-tree and commit blob: public/art/runner-scroll/original-continuity-20261208-r10/approach-complete-reverse-60-desktop.mp4",
+      "passed": true
+    },
+    {
+      "name": "Exact bound working-tree and commit blob: public/art/runner-scroll/original-continuity-20261208-r10/focus-complete-desktop/00.webp",
+      "passed": true
+    },
+    {
+      "name": "Exact bound working-tree and commit blob: public/art/runner-scroll/original-continuity-20261208-r10/focus-complete-desktop/01.webp",
+      "passed": true
+    },
+    {
+      "name": "Exact bound working-tree and commit blob: public/art/runner-scroll/original-continuity-20261208-r10/focus-complete-desktop/02.webp",
+      "passed": true
+    },
+    {
+      "name": "Exact bound working-tree and commit blob: public/art/runner-scroll/original-continuity-20261208-r10/focus-complete-desktop/03.webp",
+      "passed": true
+    },
+    {
+      "name": "Exact bound working-tree and commit blob: public/art/runner-scroll/original-continuity-20261208-r10/focus-complete-desktop/04.webp",
+      "passed": true
+    },
+    {
+      "name": "Exact bound working-tree and commit blob: public/art/runner-scroll/original-continuity-20261208-r10/focus-complete-desktop/05.webp",
+      "passed": true
+    },
+    {
+      "name": "Exact bound working-tree and commit blob: public/art/runner-scroll/original-continuity-20261208-r10/focus-complete-desktop/06.webp",
+      "passed": true
+    },
+    {
+      "name": "Exact bound working-tree and commit blob: public/art/runner-scroll/original-continuity-20261208-r10/focus-complete-desktop/07.webp",
+      "passed": true
+    },
+    {
+      "name": "Exact bound working-tree and commit blob: public/art/runner-scroll/original-continuity-20261208-r10/focus-complete-desktop/08.webp",
+      "passed": true
+    },
+    {
+      "name": "Exact bound working-tree and commit blob: public/art/runner-scroll/original-continuity-20261208-r10/focus-complete-desktop/09.webp",
+      "passed": true
+    },
+    {
+      "name": "Exact bound working-tree and commit blob: public/art/runner-scroll/original-continuity-20261208-r10/focus-complete-desktop/native-preroll.webp",
+      "passed": true
+    },
+    {
+      "name": "Exact bound working-tree and commit blob: public/art/runner-scroll/original-continuity-20261208-r10/focus-complete-desktop/native-release.webp",
+      "passed": true
+    },
+    {
+      "name": "Exact bound working-tree and commit blob: public/art/runner-scroll/review-b02/hold-native.png",
+      "passed": true
+    },
+    {
+      "name": "Reviewed media SHA256 and immutable-source Git blob: approach-complete-60-desktop.mp4",
+      "passed": true
+    },
+    {
+      "name": "Reviewed media SHA256 and immutable-source Git blob: approach-complete-hold-60-desktop.png",
+      "passed": true
+    },
+    {
+      "name": "Reviewed media SHA256 and immutable-source Git blob: approach-complete-reverse-60-desktop.mp4",
+      "passed": true
+    },
+    {
+      "name": "Reviewed media SHA256 and immutable-source Git blob: focus-complete-desktop/00.webp",
+      "passed": true
+    },
+    {
+      "name": "Reviewed media SHA256 and immutable-source Git blob: focus-complete-desktop/01.webp",
+      "passed": true
+    },
+    {
+      "name": "Reviewed media SHA256 and immutable-source Git blob: focus-complete-desktop/02.webp",
+      "passed": true
+    },
+    {
+      "name": "Reviewed media SHA256 and immutable-source Git blob: focus-complete-desktop/03.webp",
+      "passed": true
+    },
+    {
+      "name": "Reviewed media SHA256 and immutable-source Git blob: focus-complete-desktop/04.webp",
+      "passed": true
+    },
+    {
+      "name": "Reviewed media SHA256 and immutable-source Git blob: focus-complete-desktop/05.webp",
+      "passed": true
+    },
+    {
+      "name": "Reviewed media SHA256 and immutable-source Git blob: focus-complete-desktop/06.webp",
+      "passed": true
+    },
+    {
+      "name": "Reviewed media SHA256 and immutable-source Git blob: focus-complete-desktop/07.webp",
+      "passed": true
+    },
+    {
+      "name": "Reviewed media SHA256 and immutable-source Git blob: focus-complete-desktop/08.webp",
+      "passed": true
+    },
+    {
+      "name": "Reviewed media SHA256 and immutable-source Git blob: focus-complete-desktop/09.webp",
+      "passed": true
+    },
+    {
+      "name": "Reviewed media SHA256 and immutable-source Git blob: focus-complete-desktop/native-preroll.webp",
+      "passed": true
+    },
+    {
+      "name": "Reviewed media SHA256 and immutable-source Git blob: focus-complete-desktop/native-release.webp",
+      "passed": true
+    },
+    {
+      "name": "All 15 independently reviewed assets accounted for",
+      "passed": true
+    },
+    {
+      "name": "Prior source evidence SHA256: precomposed-r10/FROZEN-MEDIA.json",
+      "passed": true
+    },
+    {
+      "name": "Prior source evidence SHA256: precomposed-r10/PREENCODE-IDENTITY.json",
+      "passed": true
+    },
+    {
+      "name": "Prior source evidence SHA256: precomposed-r10/DELIVERY-RECEIPT.json",
+      "passed": true
+    },
+    {
+      "name": "Prior source evidence SHA256: body-judge/r10/R10-POSTENCODE-METRICS.json",
+      "passed": true
+    },
+    {
+      "name": "Prior source evidence SHA256: body-judge/precomposed/PRECOMPOSITE-REVISION2-SOURCE-APPROVAL.json",
+      "passed": true
+    },
+    {
+      "name": "Prior source evidence SHA256: body-judge/r10/all-frames-000-019.jpg",
+      "passed": true
+    },
+    {
+      "name": "Prior source evidence SHA256: body-judge/r10/all-frames-020-039.jpg",
+      "passed": true
+    },
+    {
+      "name": "Prior source evidence SHA256: body-judge/r10/all-frames-040-059.jpg",
+      "passed": true
+    },
+    {
+      "name": "Prior source evidence SHA256: body-judge/r10/all-frames-060-079.jpg",
+      "passed": true
+    },
+    {
+      "name": "Prior source evidence SHA256: body-judge/r10/all-frames-080-099.jpg",
+      "passed": true
+    },
+    {
+      "name": "Prior source evidence SHA256: body-judge/r10/all-frames-100-119.jpg",
+      "passed": true
+    },
+    {
+      "name": "Prior source evidence SHA256: body-judge/r10/all-frames-120-139.jpg",
+      "passed": true
+    },
+    {
+      "name": "Prior source evidence SHA256: body-judge/r10/all-frames-140-159.jpg",
+      "passed": true
+    },
+    {
+      "name": "Prior source evidence SHA256: body-judge/r10/all-frames-160-179.jpg",
+      "passed": true
+    },
+    {
+      "name": "Prior source evidence SHA256: body-judge/r10/all-frames-180-199.jpg",
+      "passed": true
+    },
+    {
+      "name": "Prior source evidence SHA256: body-judge/r10/all-frames-200-219.jpg",
+      "passed": true
+    },
+    {
+      "name": "Prior source evidence SHA256: body-judge/r10/all-frames-220-239.jpg",
+      "passed": true
+    },
+    {
+      "name": "Prior source evidence SHA256: body-judge/r10/all-frames-240-259.jpg",
+      "passed": true
+    },
+    {
+      "name": "Prior source evidence SHA256: body-judge/r10/all-frames-260-279.jpg",
+      "passed": true
+    },
+    {
+      "name": "Prior source evidence SHA256: body-judge/r10/all-frames-280-299.jpg",
+      "passed": true
+    },
+    {
+      "name": "Prior source evidence SHA256: body-judge/r10/desktop-actual-all66-90.jpg",
+      "passed": true
+    },
+    {
+      "name": "Prior source evidence SHA256: body-judge/r10/phone-actual-all66-90.jpg",
+      "passed": true
+    },
+    {
+      "name": "Prior source evidence SHA256: body-judge/r10/actual-all55-leg.jpg",
+      "passed": true
+    },
+    {
+      "name": "Prior source evidence SHA256: body-judge/r10/R10-A299-left-B0-right.jpg",
+      "passed": true
+    },
+    {
+      "name": "Prior actual 300-position forward coverage",
+      "passed": true,
+      "reusedNumericalEvidence": true
+    },
+    {
+      "name": "Prior original A90-299 protected head/clothing/anatomy coverage: forward",
+      "passed": true,
+      "frames": 210,
+      "reusedNumericalEvidence": true
+    },
+    {
+      "name": "Prior actual 300-position reverse coverage",
+      "passed": true,
+      "reusedNumericalEvidence": true
+    },
+    {
+      "name": "Prior original A90-299 protected head/clothing/anatomy coverage: reverse",
+      "passed": true,
+      "frames": 210,
+      "reusedNumericalEvidence": true
+    },
+    {
+      "name": "Prior all300 fallback banks, actual600 guards and held299 remain bound",
+      "passed": true,
+      "reusedNumericalEvidence": true
+    },
+    {
+      "name": "Prior preencode repaired original A90-299 exact YUV identity",
+      "passed": true
+    },
+    {
+      "name": "Original H/A photographic provenance and composition helper unchanged",
+      "passed": true
+    },
+    {
+      "name": "Original route uses all15 immutable URLs; no anatomy generation or credits",
+      "passed": true
+    },
+    {
+      "name": "Legacy A255 hand patch remains excluded on original route",
+      "passed": true,
+      "sourceLine": "{mode==='trigger' && !topazActive && !originalActive && <img ref={originalHand} className=\"runner-arc-original-hand\" alt=\"\" data-runner-arm-handoff={`${supportLayout.assetBase}hand-handoff.png?v=${originalHandoff.assetVersion}`} style={{left:`${originalHandoff.x/1920*100}%`,top:`${originalHandoff.y/1080*100}%`,width:`${originalHandoff.width/1920*100}%`}}/>}"
+    },
+    {
+      "name": "Approved original dark B02 bytes and Git blob preserved: public/art/runner-scroll/light-60-desktop.mp4",
+      "passed": true
+    },
+    {
+      "name": "Approved original dark B02 bytes and Git blob preserved: public/art/runner-scroll/review-b02/hold-native.png",
+      "passed": true
+    },
+    {
+      "name": "Original V3 reference source SHA256 remains exact: approach-complete-60-desktop.mp4",
+      "passed": true
+    },
+    {
+      "name": "Original V3 reference source SHA256 remains exact: approach-complete-reverse-60-desktop.mp4",
+      "passed": true
+    },
+    {
+      "name": "Final UI and clean worktree remain unchanged",
+      "passed": true,
+      "worktreeStatus": ""
+    }
+  ],
+  "files": [
+    {
+      "path": "components/story/ReportUnderstanding.tsx",
+      "sha256": "a15ce2c186e4b1b51434753819f6c28b315043111bea36558bbd579af107f875",
+      "gitBlobSHA1": "8bebf9396152d81271d54b91bf58d4597d683ee2",
+      "bytes": 8598,
+      "workingTreeAndExactCommitMatch": true
+    },
+    {
+      "path": "components/story/RunnerScrollArc.tsx",
+      "sha256": "4cfa35e9b6448cc2d3939d544a45f55d7a07aeae1ef4386ea26e3b7aed168f3b",
+      "gitBlobSHA1": "f6405d0bba8cfca5a0e8947fa2dcd484d34d1077",
+      "bytes": 108487,
+      "workingTreeAndExactCommitMatch": true
+    },
+    {
+      "path": "components/story/report-understanding.css",
+      "sha256": "a77b5b06875a61d779ea819a8967a5f18150dc3a68a930ca6549315bf7c7bcf5",
+      "gitBlobSHA1": "9c4de58d584fe29b6d89f78f5ba92c0e2ee0251e",
+      "bytes": 7145,
+      "workingTreeAndExactCommitMatch": true
+    },
+    {
+      "path": "components/story/runner-backlight.ts",
+      "sha256": "d1694c70e0f3501d2179b4d2f0e4aefe3b8ade130bab15511fab5e1bfb1e8705",
+      "gitBlobSHA1": "82cc55c3b21b97f106eacbf51eca246c1f7a5389",
+      "bytes": 15618,
+      "workingTreeAndExactCommitMatch": true
+    },
+    {
+      "path": "components/story/runner-camera-data.json",
+      "sha256": "4c616fb2e81873a9a7d5b510aad50ed738b40f63d1f7853b41feb5049eb2405a",
+      "gitBlobSHA1": "dec395c1a2f31e02fe7b1df3c198837119732871",
+      "bytes": 14917,
+      "workingTreeAndExactCommitMatch": true
+    },
+    {
+      "path": "components/story/runner-focus-frames.ts",
+      "sha256": "15e4c803b7023284e9a8f3e5dc88a883db3d048c88014c1dd10ffd95890fea26",
+      "gitBlobSHA1": "81bba9cce28eaf724f712bebd06aba257f065c3a",
+      "bytes": 15434,
+      "workingTreeAndExactCommitMatch": true
+    },
+    {
+      "path": "components/story/runner-original-bridge.ts",
+      "sha256": "1e4abcbc0f823196f46f91f639c2624fb52a407174d2d194194188b7d6711711",
+      "gitBlobSHA1": "b19829d15eef93c664d6063fc739290fa0307663",
+      "bytes": 49542,
+      "workingTreeAndExactCommitMatch": true
+    },
+    {
+      "path": "components/story/runner-original-camera.ts",
+      "sha256": "e0bef6757812e291ad318e48e960a36ee868223c98dc4bef55fad194c22a0c81",
+      "gitBlobSHA1": "4a421cab59773bf25f249273a03ffe28afe64b9b",
+      "bytes": 8328,
+      "workingTreeAndExactCommitMatch": true
+    },
+    {
+      "path": "components/story/runner-original-handoff.json",
+      "sha256": "62acf42ee27c40720804ac3ca30fd9665583a352881648b53f6a7f3ef66011ee",
+      "gitBlobSHA1": "4c3253fff1d4152f92206eb10f0d9ea0146faf79",
+      "bytes": 1887,
+      "workingTreeAndExactCommitMatch": true
+    },
+    {
+      "path": "components/story/runner-original-review.tsx",
+      "sha256": "4634aa0abbe1f8529adc25612ad68e8d445e2767425102c1db933141830feea6",
+      "gitBlobSHA1": "57256dc74108f3b27d56518a12e53e5b174ae446",
+      "bytes": 586,
+      "workingTreeAndExactCommitMatch": true
+    },
+    {
+      "path": "components/story/runner-original-source.json",
+      "sha256": "550cc7dec0a02e5eaa54cd50998cef5abaa8750dfe7829f43ba178ede091dc88",
+      "gitBlobSHA1": "ca7c536aae8f1a6bf7c2921acb7c26888cc3441b",
+      "bytes": 6289,
+      "workingTreeAndExactCommitMatch": true
+    },
+    {
+      "path": "components/story/runner-original-support.json",
+      "sha256": "d5e48a7cc7ea5e8b4bcaf426d57b500a50f28667c373d41ac967d58959618c4b",
+      "gitBlobSHA1": "151264b2958f903e9003a4173133fc97b6f00fc5",
+      "bytes": 1919,
+      "workingTreeAndExactCommitMatch": true
+    },
+    {
+      "path": "components/story/runner-reading-clock.ts",
+      "sha256": "ba89cce4df43ba420aa17d6ec95c63cae15edc63cd7ab7d0c029d06360353176",
+      "gitBlobSHA1": "069402468c2c43c9a431c41a53035e36087b0ad1",
+      "bytes": 1205,
+      "workingTreeAndExactCommitMatch": true
+    },
+    {
+      "path": "components/story/runner-scroll-arc.css",
+      "sha256": "24edbf565eab3b9f4bb45cc191fa4ff0943513182433feef888063c8882867e9",
+      "gitBlobSHA1": "00e715a26cd0a298c0008d7deef20d29a7a75547",
+      "bytes": 24600,
+      "workingTreeAndExactCommitMatch": true
+    },
+    {
+      "path": "components/story/runner-trigger-player.ts",
+      "sha256": "e6c5864bbd74572a289954282c9e7b5d0e031ace9a1b46a383a37ef6236fb447",
+      "gitBlobSHA1": "c334f6b7defd24e4a601ac211c136a152b4592fb",
+      "bytes": 26414,
+      "workingTreeAndExactCommitMatch": true
+    },
+    {
+      "path": "components/story/use-runner-video-source.ts",
+      "sha256": "6a2cca65f837b26c1eb926161f6af3fbad23b04cfce7313a2e1ee7aef81d7df2",
+      "gitBlobSHA1": "a52249ce12959889e92d9ba4e860aaa092a577ef",
+      "bytes": 1650,
+      "workingTreeAndExactCommitMatch": true
+    },
+    {
+      "path": "lib/hero-layout.ts",
+      "sha256": "12f6db691eeead72cd55615e1ac04fea3d9c2b0ebb9a57a957d7e273ef3f96f0",
+      "gitBlobSHA1": "a2791443d7b2b2d12138a66b5fd02df8e2e88139",
+      "bytes": 1227,
+      "workingTreeAndExactCommitMatch": true
+    },
+    {
+      "path": "public/art/runner-scroll/light-60-desktop.mp4",
+      "sha256": "f006bf1d6a44edfb4c39a9278a2ce9e0cf216838b5fc4e650bc57f33c62f7584",
+      "gitBlobSHA1": "819c6c92d7e440e6e1695c520538ba2f241a92e9",
+      "bytes": 1886556,
+      "workingTreeAndExactCommitMatch": true
+    },
+    {
+      "path": "public/art/runner-scroll/original-continuity-20261208-r10/approach-complete-60-desktop.mp4",
+      "sha256": "d27077c29a52dce974e400d65f6b4ff4375ba14ec74656126c29ba55ecfc2c25",
+      "gitBlobSHA1": "edde3ca8f6f78cad3002660fe1d10d7725aae4d2",
+      "bytes": 4451276,
+      "workingTreeAndExactCommitMatch": true
+    },
+    {
+      "path": "public/art/runner-scroll/original-continuity-20261208-r10/approach-complete-hold-60-desktop.png",
+      "sha256": "4b945175149dc3cdd24fd424a4dabb2768d0581eaadfd1d3696e0ae70e4ff0fe",
+      "gitBlobSHA1": "6480ba81904600bbcc5468ef9e0545a08c8c5786",
+      "bytes": 545407,
+      "workingTreeAndExactCommitMatch": true
+    },
+    {
+      "path": "public/art/runner-scroll/original-continuity-20261208-r10/approach-complete-reverse-60-desktop.mp4",
+      "sha256": "e3a8d8c9439fd9d8c8296dbc516852ff9b4f3d1414cc859861abd3b7c6e5363b",
+      "gitBlobSHA1": "f75ec3ceaa0210d5b29bf321cc37adf293e13822",
+      "bytes": 5106471,
+      "workingTreeAndExactCommitMatch": true
+    },
+    {
+      "path": "public/art/runner-scroll/original-continuity-20261208-r10/focus-complete-desktop/00.webp",
+      "sha256": "6c7fe74fdc3159a61f2715fb7d0124ec2099827db9c0ca2e7301a6125290c38b",
+      "gitBlobSHA1": "2154e37a1b2aaffaa1c20f888d07e772d4f7b51f",
+      "bytes": 911266,
+      "workingTreeAndExactCommitMatch": true
+    },
+    {
+      "path": "public/art/runner-scroll/original-continuity-20261208-r10/focus-complete-desktop/01.webp",
+      "sha256": "bfe30cf46b14ef7c568c574b113946e3355e10239b9d12b3a8556633d8561c09",
+      "gitBlobSHA1": "90c04028c08c2502a578e10e06566123d3889a7e",
+      "bytes": 1420368,
+      "workingTreeAndExactCommitMatch": true
+    },
+    {
+      "path": "public/art/runner-scroll/original-continuity-20261208-r10/focus-complete-desktop/02.webp",
+      "sha256": "cb6e2fc47914e72dcd23b38d0b9e1f45f7654a7377f0905ec724a3d8501eee0d",
+      "gitBlobSHA1": "85e5be936fcd07780c6e6d53dccc1c0f9756e7fa",
+      "bytes": 1407172,
+      "workingTreeAndExactCommitMatch": true
+    },
+    {
+      "path": "public/art/runner-scroll/original-continuity-20261208-r10/focus-complete-desktop/03.webp",
+      "sha256": "1a074fac5beb796be848fdd127e93fd0115964652212fc693ab232aa4a095c48",
+      "gitBlobSHA1": "5fa951d48f76daf2f33df957822d0ab501930a31",
+      "bytes": 1458690,
+      "workingTreeAndExactCommitMatch": true
+    },
+    {
+      "path": "public/art/runner-scroll/original-continuity-20261208-r10/focus-complete-desktop/04.webp",
+      "sha256": "4f43c3e0ec24dc1249d564c53d5324d29c6aed5ee786548584097a5ca536eaa9",
+      "gitBlobSHA1": "029efe482c9ed4d414adc6320672521332678227",
+      "bytes": 1708234,
+      "workingTreeAndExactCommitMatch": true
+    },
+    {
+      "path": "public/art/runner-scroll/original-continuity-20261208-r10/focus-complete-desktop/05.webp",
+      "sha256": "253ece452fe885793cc4e002fbd19dad88591361c28198c53621289be090d592",
+      "gitBlobSHA1": "183c85c1470eef0044454f63ee177aa5d9238a58",
+      "bytes": 1617360,
+      "workingTreeAndExactCommitMatch": true
+    },
+    {
+      "path": "public/art/runner-scroll/original-continuity-20261208-r10/focus-complete-desktop/06.webp",
+      "sha256": "b7191a23cf70070477b09669eebd69fe3880a20ef1158cb079528ed177eea49e",
+      "gitBlobSHA1": "a62a8e10f705fd69cbf90fa79cac7819d773929e",
+      "bytes": 1553038,
+      "workingTreeAndExactCommitMatch": true
+    },
+    {
+      "path": "public/art/runner-scroll/original-continuity-20261208-r10/focus-complete-desktop/07.webp",
+      "sha256": "84e2ef9986d7f6ded5a1ca5bf0dcbeea1f70e8062b05d497e6ab180f41f708c6",
+      "gitBlobSHA1": "9b56c1bf7a32b42424dd2e910984a890d35ce187",
+      "bytes": 1898286,
+      "workingTreeAndExactCommitMatch": true
+    },
+    {
+      "path": "public/art/runner-scroll/original-continuity-20261208-r10/focus-complete-desktop/08.webp",
+      "sha256": "e4c186db8ccafb9eaf7e902aaec408ccf24d139de87128f9c36f01a94769c45c",
+      "gitBlobSHA1": "553b6162c2316e44dc091129e395aa5bc9a2f5d1",
+      "bytes": 1866534,
+      "workingTreeAndExactCommitMatch": true
+    },
+    {
+      "path": "public/art/runner-scroll/original-continuity-20261208-r10/focus-complete-desktop/09.webp",
+      "sha256": "ef2996e180d073977db0619eb915c3657108b01d5cb6f2c4138ef45ba20a77d1",
+      "gitBlobSHA1": "194553b7f31005f72c3aa74d71ad8e196bcca787",
+      "bytes": 1397826,
+      "workingTreeAndExactCommitMatch": true
+    },
+    {
+      "path": "public/art/runner-scroll/original-continuity-20261208-r10/focus-complete-desktop/native-preroll.webp",
+      "sha256": "bc605d586c8fdef8a45c05f2e64a5951783e2aaa57093eca78070ee5a8b9ed99",
+      "gitBlobSHA1": "243e0361351c48196ef84e0edf7a6275b6990c7d",
+      "bytes": 788846,
+      "workingTreeAndExactCommitMatch": true
+    },
+    {
+      "path": "public/art/runner-scroll/original-continuity-20261208-r10/focus-complete-desktop/native-release.webp",
+      "sha256": "78811fa5fe15dbaafcaa3034d60eec31eaa8fb1eec9db1504d2b7c0590574fd8",
+      "gitBlobSHA1": "09f9639dddbf9b98a8bafcbcf724d1fd91044d59",
+      "bytes": 621700,
+      "workingTreeAndExactCommitMatch": true
+    },
+    {
+      "path": "public/art/runner-scroll/review-b02/hold-native.png",
+      "sha256": "4ce20dce98f0c7c179631c640361f903eaa96cb386cf2ff915805b878da297af",
+      "gitBlobSHA1": "bdd44f7d6ec170294271913c42ca71f37d542f92",
+      "bytes": 680145,
+      "workingTreeAndExactCommitMatch": true
+    }
+  ],
+  "reusedAssets": [
+    {
+      "path": "public/art/runner-scroll/original-continuity-20261208-r10/approach-complete-60-desktop.mp4",
+      "sha256": "d27077c29a52dce974e400d65f6b4ff4375ba14ec74656126c29ba55ecfc2c25",
+      "gitBlobSHA1": "edde3ca8f6f78cad3002660fe1d10d7725aae4d2",
+      "bytes": 4451276,
+      "matchesIndependent600FrameReview": true,
+      "matchesPinnedMediaCommit": true
+    },
+    {
+      "path": "public/art/runner-scroll/original-continuity-20261208-r10/approach-complete-hold-60-desktop.png",
+      "sha256": "4b945175149dc3cdd24fd424a4dabb2768d0581eaadfd1d3696e0ae70e4ff0fe",
+      "gitBlobSHA1": "6480ba81904600bbcc5468ef9e0545a08c8c5786",
+      "bytes": 545407,
+      "matchesIndependent600FrameReview": true,
+      "matchesPinnedMediaCommit": true
+    },
+    {
+      "path": "public/art/runner-scroll/original-continuity-20261208-r10/approach-complete-reverse-60-desktop.mp4",
+      "sha256": "e3a8d8c9439fd9d8c8296dbc516852ff9b4f3d1414cc859861abd3b7c6e5363b",
+      "gitBlobSHA1": "f75ec3ceaa0210d5b29bf321cc37adf293e13822",
+      "bytes": 5106471,
+      "matchesIndependent600FrameReview": true,
+      "matchesPinnedMediaCommit": true
+    },
+    {
+      "path": "public/art/runner-scroll/original-continuity-20261208-r10/focus-complete-desktop/00.webp",
+      "sha256": "6c7fe74fdc3159a61f2715fb7d0124ec2099827db9c0ca2e7301a6125290c38b",
+      "gitBlobSHA1": "2154e37a1b2aaffaa1c20f888d07e772d4f7b51f",
+      "bytes": 911266,
+      "matchesIndependent600FrameReview": true,
+      "matchesPinnedMediaCommit": true
+    },
+    {
+      "path": "public/art/runner-scroll/original-continuity-20261208-r10/focus-complete-desktop/01.webp",
+      "sha256": "bfe30cf46b14ef7c568c574b113946e3355e10239b9d12b3a8556633d8561c09",
+      "gitBlobSHA1": "90c04028c08c2502a578e10e06566123d3889a7e",
+      "bytes": 1420368,
+      "matchesIndependent600FrameReview": true,
+      "matchesPinnedMediaCommit": true
+    },
+    {
+      "path": "public/art/runner-scroll/original-continuity-20261208-r10/focus-complete-desktop/02.webp",
+      "sha256": "cb6e2fc47914e72dcd23b38d0b9e1f45f7654a7377f0905ec724a3d8501eee0d",
+      "gitBlobSHA1": "85e5be936fcd07780c6e6d53dccc1c0f9756e7fa",
+      "bytes": 1407172,
+      "matchesIndependent600FrameReview": true,
+      "matchesPinnedMediaCommit": true
+    },
+    {
+      "path": "public/art/runner-scroll/original-continuity-20261208-r10/focus-complete-desktop/03.webp",
+      "sha256": "1a074fac5beb796be848fdd127e93fd0115964652212fc693ab232aa4a095c48",
+      "gitBlobSHA1": "5fa951d48f76daf2f33df957822d0ab501930a31",
+      "bytes": 1458690,
+      "matchesIndependent600FrameReview": true,
+      "matchesPinnedMediaCommit": true
+    },
+    {
+      "path": "public/art/runner-scroll/original-continuity-20261208-r10/focus-complete-desktop/04.webp",
+      "sha256": "4f43c3e0ec24dc1249d564c53d5324d29c6aed5ee786548584097a5ca536eaa9",
+      "gitBlobSHA1": "029efe482c9ed4d414adc6320672521332678227",
+      "bytes": 1708234,
+      "matchesIndependent600FrameReview": true,
+      "matchesPinnedMediaCommit": true
+    },
+    {
+      "path": "public/art/runner-scroll/original-continuity-20261208-r10/focus-complete-desktop/05.webp",
+      "sha256": "253ece452fe885793cc4e002fbd19dad88591361c28198c53621289be090d592",
+      "gitBlobSHA1": "183c85c1470eef0044454f63ee177aa5d9238a58",
+      "bytes": 1617360,
+      "matchesIndependent600FrameReview": true,
+      "matchesPinnedMediaCommit": true
+    },
+    {
+      "path": "public/art/runner-scroll/original-continuity-20261208-r10/focus-complete-desktop/06.webp",
+      "sha256": "b7191a23cf70070477b09669eebd69fe3880a20ef1158cb079528ed177eea49e",
+      "gitBlobSHA1": "a62a8e10f705fd69cbf90fa79cac7819d773929e",
+      "bytes": 1553038,
+      "matchesIndependent600FrameReview": true,
+      "matchesPinnedMediaCommit": true
+    },
+    {
+      "path": "public/art/runner-scroll/original-continuity-20261208-r10/focus-complete-desktop/07.webp",
+      "sha256": "84e2ef9986d7f6ded5a1ca5bf0dcbeea1f70e8062b05d497e6ab180f41f708c6",
+      "gitBlobSHA1": "9b56c1bf7a32b42424dd2e910984a890d35ce187",
+      "bytes": 1898286,
+      "matchesIndependent600FrameReview": true,
+      "matchesPinnedMediaCommit": true
+    },
+    {
+      "path": "public/art/runner-scroll/original-continuity-20261208-r10/focus-complete-desktop/08.webp",
+      "sha256": "e4c186db8ccafb9eaf7e902aaec408ccf24d139de87128f9c36f01a94769c45c",
+      "gitBlobSHA1": "553b6162c2316e44dc091129e395aa5bc9a2f5d1",
+      "bytes": 1866534,
+      "matchesIndependent600FrameReview": true,
+      "matchesPinnedMediaCommit": true
+    },
+    {
+      "path": "public/art/runner-scroll/original-continuity-20261208-r10/focus-complete-desktop/09.webp",
+      "sha256": "ef2996e180d073977db0619eb915c3657108b01d5cb6f2c4138ef45ba20a77d1",
+      "gitBlobSHA1": "194553b7f31005f72c3aa74d71ad8e196bcca787",
+      "bytes": 1397826,
+      "matchesIndependent600FrameReview": true,
+      "matchesPinnedMediaCommit": true
+    },
+    {
+      "path": "public/art/runner-scroll/original-continuity-20261208-r10/focus-complete-desktop/native-preroll.webp",
+      "sha256": "bc605d586c8fdef8a45c05f2e64a5951783e2aaa57093eca78070ee5a8b9ed99",
+      "gitBlobSHA1": "243e0361351c48196ef84e0edf7a6275b6990c7d",
+      "bytes": 788846,
+      "matchesIndependent600FrameReview": true,
+      "matchesPinnedMediaCommit": true
+    },
+    {
+      "path": "public/art/runner-scroll/original-continuity-20261208-r10/focus-complete-desktop/native-release.webp",
+      "sha256": "78811fa5fe15dbaafcaa3034d60eec31eaa8fb1eec9db1504d2b7c0590574fd8",
+      "gitBlobSHA1": "09f9639dddbf9b98a8bafcbcf724d1fd91044d59",
+      "bytes": 621700,
+      "matchesIndependent600FrameReview": true,
+      "matchesPinnedMediaCommit": true
+    }
+  ],
+  "priorEvidenceSHA256": {
+    "precomposed-r10/FROZEN-MEDIA.json": "d6ac598d1082c63da42229843ea004c50ad9fdc24d3c8445c5bb158c638dd56c",
+    "precomposed-r10/PREENCODE-IDENTITY.json": "7fa23e9df9d351dcfaa67764e3fe4885c9c553f92da168905378c38982aa9be2",
+    "precomposed-r10/DELIVERY-RECEIPT.json": "56e49c908952566f4f6d7c99dc7335dcd4f55768b9e804f1b2e492bc7d6b4d51",
+    "body-judge/r10/R10-POSTENCODE-METRICS.json": "035cb575460a3568d3afb70ada8d1636977ca5433ef706710e29f93e09c28b77",
+    "body-judge/precomposed/PRECOMPOSITE-REVISION2-SOURCE-APPROVAL.json": "2dab1d1cfff6d630a3bb7bbcdd13f8d42da74405e1f139d37706c15032a783a4",
+    "body-judge/r10/all-frames-000-019.jpg": "fec3c81e3c631d4131671b3bb2abc32f629fa9dd649393cd152084b126510cff",
+    "body-judge/r10/all-frames-020-039.jpg": "45dc50fcca83b39381bf21411122fc0fb187c3cec04364aa9a305bfb45a5ace9",
+    "body-judge/r10/all-frames-040-059.jpg": "60102fe12235edddf37d87f41a6002ae608e00dffad81c762e4ea1ffb5b4612e",
+    "body-judge/r10/all-frames-060-079.jpg": "c97b331221c67af3693378654399a8c28d5d19c01fed742cf614105a1a702e55",
+    "body-judge/r10/all-frames-080-099.jpg": "5e3e8f5b760fc2bbb9c4ad7b44f14300334fa589501735ba21a9df6de0ab138d",
+    "body-judge/r10/all-frames-100-119.jpg": "e3f3c508997dd1c60118f9bc90b4b7fa25e8231fd40fc50e86021f9813108fef",
+    "body-judge/r10/all-frames-120-139.jpg": "64a5f4806cc633df8e840980744f24a8f2c4c1351880c7c74cbd1c6fa058fed5",
+    "body-judge/r10/all-frames-140-159.jpg": "fc2bec757bca36d14542ab2ea94a60b04d75f97166751c775c4984b39b8806da",
+    "body-judge/r10/all-frames-160-179.jpg": "fe2648303c01e664c281af1d9444f3d2113006ce9a57e0191614398a2279930d",
+    "body-judge/r10/all-frames-180-199.jpg": "53d2236a673a5902d417babe2b4f5a7b27d31caccd4f33da7e6e5f945c2a2660",
+    "body-judge/r10/all-frames-200-219.jpg": "5626930bdb81ea8c26598dfd0245535c22dc3ebe3a95ff517631365e383b0b08",
+    "body-judge/r10/all-frames-220-239.jpg": "c96ccdbbb554e11e73e1ad4ac4af62cb77709b58cadb3381a4e51dbeb2f2d922",
+    "body-judge/r10/all-frames-240-259.jpg": "9734aa98e78998b1a22da933f36c1f21caf122d97b0488e903e532b48564dadd",
+    "body-judge/r10/all-frames-260-279.jpg": "b458d484837eea582ccef8cad899c3c077f7389affbd2ca705410dce6e4aaa1c",
+    "body-judge/r10/all-frames-280-299.jpg": "65df6e8b08c2cddd013ba9db9a11243091c9025b62a4a7a3f8cb6bfec8766c94",
+    "body-judge/r10/desktop-actual-all66-90.jpg": "0265f8f8ec071e8ef4fc792d773a33a0f704fb0c35e8c7ef8753240b79b2f29b",
+    "body-judge/r10/phone-actual-all66-90.jpg": "ea7cb22cee14df0bf98fb0e54ecf03981b63df2de6d8738d12dc82d46aae747c",
+    "body-judge/r10/actual-all55-leg.jpg": "b3ab6af34fbcfc2545fcbcbe64096cce262128c9151006009e3a685ba9e820a9",
+    "body-judge/r10/R10-A299-left-B0-right.jpg": "723b372f0548d6423bf29c7fde230b2fedbe7fbb7a2835fa568b4b98b1096ddb"
+  },
+  "reused600FrameEvidence": {
+    "actualForwardPositions": 300,
+    "actualReversePositions": 300,
+    "protectedOriginalA90to299PerDirection": 210,
+    "all600StampsAndGuardsExact": true,
+    "all300BankCellsExact": true,
+    "held299Exact": true,
+    "minHeadNCC": 0.9993104507898047,
+    "maxHeadMeanErrorDN": 0.7393622248427673,
+    "maxProtectedDarkSemanticMeanErrorDN": 1.5630832052416663,
+    "maxActualLegDarkBandMeanErrorDN": 1.6236526024022175,
+    "A299B0HeadNCC": 0.9975337446088635,
+    "A299B0HeadMeanErrorDN": 1.7825433280170122
+  },
+  "sourceBounds": {
+    "originalA": [
+      1920,
+      1080
+    ],
+    "originalH": [
+      864,
+      1080
+    ],
+    "transport": [
+      2016,
+      1280
+    ],
+    "logicalAOrigin": [
+      0,
+      130
+    ],
+    "detail": "Native photographic source limits unchanged; padding and codec raster do not add4K detail."
+  },
+  "freshLiteralReview": {
+    "existingImagesViewed": [
+      "body-judge/r10/witness-full-A255.png",
+      "body-judge/r10/R10-A299-left-B0-right.jpg"
+    ],
+    "imageSHA256": {
+      "body-judge/r10/witness-full-A255.png": "3ee2211649ea72b696b53bb4864e106b1b39e7717f7f240116d7982720cf4a13",
+      "body-judge/r10/R10-A299-left-B0-right.jpg": "723b372f0548d6423bf29c7fde230b2fedbe7fbb7a2835fa568b4b98b1096ddb"
+    },
+    "verdict": "These two existing actual-source witnesses were freshly viewed during O source review and are reused for P after exact unchanged byte/hash checks. A255 retains photographic face, hair, shoulder, natural upper arms and shirt; A299/B0 retains the same face, ponytail and clothing/pose with photographic light differences. Authored upper-body framing reaches left/bottom picture bounds. No new extended-arm or pasted-hand finding in these witnesses. This does not establish every limb or runtime crop support.",
+    "freshThisPRebind": false
+  },
+  "boundedVerdict": "All15 reviewed assets and all34 frozen source bindings pass fresh identity checks at exact R10P. The prior independent source finding continues to support the original H/A actor, head/face, natural photographic arms, proportions, shirt/clothing, protected A90-299, all300 banks, held299 and approved dark B02 head correspondence (NCC0.9975337446). No generated arm or original-route A255 hand overlay has been introduced. No new source-anatomy regression found.",
+  "limits": [
+    "Independent light provenance/binding attestation only; this is not a new600-frame decode or a fresh independent full-frame anatomy review.",
+    "No runtime hero/movie handoff, paused16 presentation, camera/crop/edge/occlusion, background, text/shade, scroll/input, playback/performance, release/publication or physicalSafari pass is claimed.",
+    "Full300reverse literal contact review was not claimed by the reused body-judge receipt; its600 positions were numerically checked.",
+    "The exact R10P browser capture and literal review remain the sole browser judge responsibility; no browser result is inferred from source.",
+    "Historical failedV2 and rejected generated/extended-arm sources remain outside this source verdict."
+  ],
+  "heavyProcessing": false,
+  "browserOpened": false,
+  "mediaDecoded": false,
+  "productEdited": false,
+  "paidMediaGenerated": false,
+  "cpuSessions": "None started; SHA256, JSON inspection and Git object reads only.",
+  "sourceConcerns": {
+    "newSourceAnatomyRegressionFound": false,
+    "arm": "No newly generated or extended arm introduced: unchanged15media, protectedA90-299 evidence and legacyhand-exclusion verified. Two fresh source witnesses show natural visible shoulder/upperarm anatomy; complete uncropped limbs are not present in these upper-body frames.",
+    "approvedB02": "Approved original dark B02 movie and hold bytes/Git blobs remain exact. Existing actualA299/B0 source head comparison NCC0.9975337446088635 remains applicable. No current runtime B02 silhouette/halo approval borrowed.",
+    "assetBounds": "OriginalA1920x1080 and H864x1080 remain finite photographed support. The A255 witness exposes original side/bottom photo bounds within transport padding. P does not edit these bounds. Whether they are visible or truncate limbs inside an actual viewport remains a separate camera/background/browser gate.",
+    "background": "OriginalH motion blur/trails and source detail limits remain; no blanket plain-background or perfect-image claim."
+  },
+  "independence": {
+    "productSourceAuthoredByThisJudge": false,
+    "browserRunByThisJudge": false,
+    "currentRuntimeApprovalBorrowed": false,
+    "role": "One independent final source/anatomy identity lens; no creator/root implementation acceptance is substituted."
+  },
+  "stateBasis": "Exact R10P frozen binding, current clean Git HEAD, reviewed O-to-P diff, and immutable prior source evidence govern this source-only attestation.",
+  "historicalRuntimeStatus": "O actual runtime failure remains preserved global history; its source-only PASS was not product acceptance. P actual coverage/remaining acceptance belongs to the sole browser and other runtime judges; no P runtime result is borrowed here."
+}

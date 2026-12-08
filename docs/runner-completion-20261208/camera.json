@@ -1,0 +1,557 @@
+{
+  "review": "Independent frozen R10P final bounded camera and chronology review; finite own-scope closure",
+  "createdUTC": "2026-12-08T09:09:37.682974+00:00",
+  "uiCommit": "69a2e366d3fdcc294303757092f2e807c7be2688",
+  "runtimeFingerprint": "8cefe1c0bed5c678dc96828186f1a10142377c7c1f310b8074ae841f9e517f20",
+  "verdict": "PASS_BOUNDED_CURRENT_P_CAMERA_CHRONOLOGY_AND_HOST_CADENCE",
+  "cameraScopeAccepted": true,
+  "productScopeAccepted": false,
+  "ownScopeSealedOnce": true,
+  "binding": {
+    "freeze": {
+      "path": "R10P-FROZEN-BINDING.json",
+      "sha256": "a81d6f314141e26fcf221b71e23db6488a2ec73b862c1fd70a0ffdb1f6fda949"
+    },
+    "fileCount": 34,
+    "allFourCurrentCaptureRuntimeBeforeAfterMatchExactFreeze": true,
+    "productionLeanRuntimeBeforeAfterMatchExactFreeze": true,
+    "onlyChangedFilesFromO": [
+      "components/story/RunnerScrollArc.tsx"
+    ],
+    "sourceScope": "Only original hero return ownership/pause/seek and immutable genuine16 proof acceptance changed in RunnerScrollArc. CSS/media/player/helper/camera/layout hashes are unchanged from O."
+  },
+  "acceptedActualRuntimeScope": {
+    "fullPhone": {
+      "path": "judge/candidate-r10p/targeted-phone/targeted-en-393x844",
+      "captureRuntimeMatchesFreeze": true,
+      "runtimeUnchanged": true,
+      "browserClosed": true,
+      "frames": 2637,
+      "pairs": 2636,
+      "captureFPS": 49.897927719061755,
+      "maxCaptureGapMS": 383.3179473876953,
+      "criticalPagesViewed": 9,
+      "criticalCapturesInViewedSheets": 203,
+      "fullWitnessesViewed": 8,
+      "stableFrame299QBacklightEvidenceSamples": 1133,
+      "stableHeldMatrices": {
+        "matrix(1.02844, 0, 0, 1.02844, -261.926, -12)": 1133
+      },
+      "allSampledTransformsUniformAndUnrotated": true,
+      "forwardPrewordsSamples": 903,
+      "maxForwardPrewordsInk": 0,
+      "maxForwardPrewordsEvidenceOpacity": 0,
+      "normalStaticRecoverySamples": 0,
+      "naturalExitComplete": true,
+      "nativePresentationChecks": {
+        "samples": 1186,
+        "rawMovingSamples": 1186,
+        "coveredDiagnostics": {
+          "samples": 0,
+          "violationCount": 0,
+          "rows": [],
+          "scope": "Opaque prepared full-viewport cover-paint only; raw samples and diagnostic violations retained. No .999/partial/unknown/undersized cover exclusion."
+        },
+        "violations": [],
+        "violationCount": 0,
+        "orderViolations": [],
+        "midMovieCopies": 0
+      },
+      "independentlyComparedExposedSamples": 1186,
+      "exposedPacketMismatches": []
+    },
+    "fullDesktop": {
+      "path": "judge/candidate-r10p/targeted-desktop/targeted-en-1440x900",
+      "captureRuntimeMatchesFreeze": true,
+      "runtimeUnchanged": true,
+      "browserClosed": true,
+      "frames": 2382,
+      "pairs": 2381,
+      "captureFPS": 44.65033249526411,
+      "maxCaptureGapMS": 383.3179473876953,
+      "criticalPagesViewed": 9,
+      "criticalCapturesInViewedSheets": 197,
+      "fullWitnessesViewed": 8,
+      "stableFrame299QBacklightEvidenceSamples": 1159,
+      "stableHeldMatrices": {
+        "matrix(1.02667, 0, 0, 1.02667, -81.2044, -12)": 1159
+      },
+      "allSampledTransformsUniformAndUnrotated": true,
+      "forwardPrewordsSamples": 871,
+      "maxForwardPrewordsInk": 0,
+      "maxForwardPrewordsEvidenceOpacity": 0,
+      "normalStaticRecoverySamples": 0,
+      "naturalExitComplete": true,
+      "nativePresentationChecks": {
+        "samples": 1158,
+        "rawMovingSamples": 1158,
+        "coveredDiagnostics": {
+          "samples": 0,
+          "violationCount": 0,
+          "rows": [],
+          "scope": "Opaque prepared full-viewport cover-paint only; raw samples and diagnostic violations retained. No .999/partial/unknown/undersized cover exclusion."
+        },
+        "violations": [],
+        "violationCount": 0,
+        "orderViolations": [],
+        "midMovieCopies": 0
+      },
+      "independentlyComparedExposedSamples": 1158,
+      "exposedPacketMismatches": []
+    },
+    "midPhone": {
+      "path": "judge/candidate-r10p/mid-reverse/mid-reverse-en-393x844",
+      "captureRuntimeMatchesFreeze": true,
+      "runtimeUnchanged": true,
+      "browserClosed": true,
+      "frames": 1049,
+      "pairs": 1048,
+      "captureFPS": 53.341116790913375,
+      "maxCaptureGapMS": 333.31990242004395,
+      "criticalPagesViewed": 3,
+      "criticalCapturesInViewedSheets": 67,
+      "fullWitnessesViewed": 7,
+      "stableFrame299QBacklightEvidenceSamples": 164,
+      "stableHeldMatrices": {
+        "matrix(1.02844, 0, 0, 1.02844, -261.926, -12)": 164
+      },
+      "allSampledTransformsUniformAndUnrotated": true,
+      "forwardPrewordsSamples": 417,
+      "maxForwardPrewordsInk": 0,
+      "maxForwardPrewordsEvidenceOpacity": 0,
+      "normalStaticRecoverySamples": 0,
+      "naturalExitComplete": true,
+      "nativePresentationChecks": {
+        "samples": 530,
+        "rawMovingSamples": 530,
+        "coveredDiagnostics": {
+          "samples": 0,
+          "violationCount": 0,
+          "rows": [],
+          "scope": "Opaque prepared full-viewport cover-paint only; raw samples and diagnostic violations retained. No .999/partial/unknown/undersized cover exclusion."
+        },
+        "violations": [],
+        "violationCount": 0,
+        "orderViolations": [],
+        "midMovieCopies": 0
+      },
+      "independentlyComparedExposedSamples": 530,
+      "exposedPacketMismatches": []
+    },
+    "midDesktop": {
+      "path": "judge/candidate-r10p/mid-reverse/mid-reverse-en-1440x900",
+      "captureRuntimeMatchesFreeze": true,
+      "runtimeUnchanged": true,
+      "browserClosed": true,
+      "frames": 940,
+      "pairs": 939,
+      "captureFPS": 46.269283470616486,
+      "maxCaptureGapMS": 333.31990242004395,
+      "criticalPagesViewed": 4,
+      "criticalCapturesInViewedSheets": 80,
+      "fullWitnessesViewed": 9,
+      "stableFrame299QBacklightEvidenceSamples": 168,
+      "stableHeldMatrices": {
+        "matrix(1.02667, 0, 0, 1.02667, -81.2044, -12)": 168
+      },
+      "allSampledTransformsUniformAndUnrotated": true,
+      "forwardPrewordsSamples": 411,
+      "maxForwardPrewordsInk": 0,
+      "maxForwardPrewordsEvidenceOpacity": 0,
+      "normalStaticRecoverySamples": 0,
+      "naturalExitComplete": true,
+      "nativePresentationChecks": {
+        "samples": 511,
+        "rawMovingSamples": 513,
+        "coveredDiagnostics": {
+          "samples": 2,
+          "violationCount": 2,
+          "rows": [
+            {
+              "t": 10242.200000017881,
+              "frame": "1",
+              "nativePresentation": {
+                "provenance": "independent-rvfc-metadata",
+                "direction": "reverse",
+                "source": "blob:http://127.0.0.1:4318/d208a087-84fc-468f-83fe-ea0a3dfd0bd0",
+                "frame": 0,
+                "serial": 106,
+                "mediaTime": 4.983333,
+                "presentedFrames": 114,
+                "wall": 10228.2
+              },
+              "cover": {
+                "source": "entry-a0-gate-16",
+                "projection": "-75.23776498160123,9.092563214537563,0.8426666048334629",
+                "backingBytes": "5184000",
+                "prepared": "true",
+                "hidden": false,
+                "width": 1440,
+                "height": 900,
+                "rect": {
+                  "x": 0,
+                  "y": 0,
+                  "w": 1440,
+                  "h": 900,
+                  "right": 1440,
+                  "bottom": 900
+                },
+                "opacity": 1,
+                "display": "block",
+                "visibility": "visible",
+                "zIndex": "10"
+              },
+              "problems": [
+                "independent primary rVFC packet differs from camera"
+              ]
+            },
+            {
+              "t": 10254.09999999404,
+              "frame": "1",
+              "nativePresentation": {
+                "provenance": "independent-rvfc-metadata",
+                "direction": "reverse",
+                "source": "blob:http://127.0.0.1:4318/d208a087-84fc-468f-83fe-ea0a3dfd0bd0",
+                "frame": 0,
+                "serial": 106,
+                "mediaTime": 4.983333,
+                "presentedFrames": 114,
+                "wall": 10228.2
+              },
+              "cover": {
+                "source": "entry-a0-gate-16",
+                "projection": "-75.23776498160123,9.092563214537563,0.8426666048334629",
+                "backingBytes": "5184000",
+                "prepared": "true",
+                "hidden": false,
+                "width": 1440,
+                "height": 900,
+                "rect": {
+                  "x": 0,
+                  "y": 0,
+                  "w": 1440,
+                  "h": 900,
+                  "right": 1440,
+                  "bottom": 900
+                },
+                "opacity": 1,
+                "display": "block",
+                "visibility": "visible",
+                "zIndex": "10"
+              },
+              "problems": [
+                "independent primary rVFC packet differs from camera"
+              ]
+            }
+          ],
+          "scope": "Opaque prepared full-viewport cover-paint only; raw samples and diagnostic violations retained. No .999/partial/unknown/undersized cover exclusion."
+        },
+        "violations": [],
+        "violationCount": 0,
+        "orderViolations": [],
+        "midMovieCopies": 0
+      },
+      "independentlyComparedExposedSamples": 511,
+      "exposedPacketMismatches": []
+    }
+  },
+  "totals": {
+    "retainedFrames": 7008,
+    "deliveredAdjacentPairsAccountedFor": 7004,
+    "exposedIndependentMovingNativePackets": 3385,
+    "exposedNativeViolations": 0,
+    "nativeOrderViolations": 0,
+    "midMovieCopies": 0,
+    "rawMovingPackets": 3387,
+    "rawMismatchDiagnosticsWhollyBelowStrictOpaqueCover": 2,
+    "criticalPagesPersonallyViewed": 25,
+    "criticalCapturesInPersonallyViewedSheets": 547,
+    "originalDimensionWitnessesPersonallyViewed": 38,
+    "captureDeliveryTimestampNegativeSteps": 6
+  },
+  "cameraFindings": [
+    "Current P actual phone393x844 and desktop1440x900 fullflow and genuine mid-approach reverse pixels were reviewed independently at critical contact and original dimensions. Straight uniform camera shape, sharp Q, opaque dark B02/E, stable reading hold, reverse handoff, registered H16 warm/fade release, fresh replay, Top and onward exit pass these witnesses. No old smallH/Q flash, wrong H0 runner, blank field, pose fade ghost, foreground double pose or detached photo edge was found.",
+    "Both current stable reading states retain one exact matrix per viewport. All sampled camera matrices are uniform and unrotated; forward preword and evidence opacity samples remain zero. Actual selected exposed native packets agree with source/bridge/camera/logical/expected/presented clocks; no exposed packet value is selected by whether it matches the camera.",
+    "The two retained mid-desktop raw camera1/native0 mismatches are fully under prepared fullviewport opacity1 cover-paint and are not claimed to match. Full-target raw diagnostics are zero. Opacity.999/partial/unknown/unprepared/undersized cover remains active. Both decoder packets and actual computed physical paint facts are retained; same-parent/equal-z/same-rect/clip/opaque later R owns the intentional reverse stack.",
+    "Original-dimension P desktop E1 and postTopE are identical file bytes; apparent repeated-preview arm differences do not establish a product difference. Source-authored rear blur trails remain distinct from added foreground pose ghosts."
+  ],
+  "productionLean": {
+    "verdict": "PASS_BOUNDED_CURRENT_HOST_CADENCE_RELATIVE_TO_RETAINED_NATIVE_CONTROL",
+    "profiles": [
+      {
+        "name": "lean-timing-1440x900-en",
+        "actualStartupFrame": 0,
+        "actualHeldFrame": 299,
+        "nativeBlobSHA": "d27077c29a52dce974e400d65f6b4ff4375ba14ec74656126c29ba55ecfc2c25",
+        "overrides": {
+          "zeroBlurOverride": false,
+          "stableNativeNoneDiagnostic": false,
+          "stableAllNoneDiagnostic": false,
+          "inactiveCoverHiddenDiagnostic": false
+        },
+        "nativeRate": 1,
+        "tracks": {
+          "forward": {
+            "quality": {
+              "totalVideoFrames": 296,
+              "droppedVideoFrames": 1,
+              "corruptedVideoFrames": 0
+            },
+            "rAF": {
+              "count": 297,
+              "median": 16.699999999999818,
+              "p95": 16.700000000000728,
+              "max": 16.80000000000109
+            },
+            "motionLongAnimationFrames": 0,
+            "motionLongTasks": 0
+          },
+          "reverse": {
+            "quality": {
+              "totalVideoFrames": 296,
+              "droppedVideoFrames": 3,
+              "corruptedVideoFrames": 0
+            },
+            "rAF": {
+              "count": 296,
+              "median": 16.69999999999891,
+              "p95": 16.700000000000728,
+              "max": 16.80000000000109
+            },
+            "motionLongAnimationFrames": 0,
+            "motionLongTasks": 0
+          }
+        }
+      },
+      {
+        "name": "lean-timing-393x844-en",
+        "actualStartupFrame": 0,
+        "actualHeldFrame": 299,
+        "nativeBlobSHA": "d27077c29a52dce974e400d65f6b4ff4375ba14ec74656126c29ba55ecfc2c25",
+        "overrides": {
+          "zeroBlurOverride": false,
+          "stableNativeNoneDiagnostic": false,
+          "stableAllNoneDiagnostic": false,
+          "inactiveCoverHiddenDiagnostic": false
+        },
+        "nativeRate": 1,
+        "tracks": {
+          "forward": {
+            "quality": {
+              "totalVideoFrames": 296,
+              "droppedVideoFrames": 1,
+              "corruptedVideoFrames": 0
+            },
+            "rAF": {
+              "count": 297,
+              "median": 16.699999999999818,
+              "p95": 16.700000000000728,
+              "max": 16.80000000000109
+            },
+            "motionLongAnimationFrames": 0,
+            "motionLongTasks": 0
+          },
+          "reverse": {
+            "quality": {
+              "totalVideoFrames": 296,
+              "droppedVideoFrames": 0,
+              "corruptedVideoFrames": 0
+            },
+            "rAF": {
+              "count": 297,
+              "median": 16.69999999999891,
+              "p95": 16.700000000000728,
+              "max": 16.80000000000109
+            },
+            "motionLongAnimationFrames": 0,
+            "motionLongTasks": 0
+          }
+        }
+      }
+    ],
+    "residuals": [
+      "Some independent native callbacks coalesce presented frames even though rAFmax is16.8ms. Retained low droppedVideoFrames does not certify everyphysical60Hz frame. Raw callback step/gap/observer records remain included.",
+      "No motion LoAF or longtask in this current measurement. Fulltarget screencasts have separate capture gaps and timestamp reversals and are not lean timing evidence. No physicalSafari/iPhone certification."
+    ]
+  },
+  "captureDeliveryOrderAdjudication": {
+    "rawDeliveryOrderUnchanged": true,
+    "negativeTimestampSteps": [
+      {
+        "profile": "mid-phone",
+        "before": "cast-00553.jpg",
+        "after": "cast-00554.jpg",
+        "gapMS": -16.666173934936523
+      },
+      {
+        "profile": "mid-desktop",
+        "before": "cast-00071.jpg",
+        "after": "cast-00072.jpg",
+        "gapMS": -33.33115577697754
+      },
+      {
+        "profile": "mid-desktop",
+        "before": "cast-00400.jpg",
+        "after": "cast-00401.jpg",
+        "gapMS": -33.33115577697754
+      },
+      {
+        "profile": "mid-desktop",
+        "before": "cast-00901.jpg",
+        "after": "cast-00902.jpg",
+        "gapMS": -16.665935516357422
+      },
+      {
+        "profile": "full-desktop",
+        "before": "cast-00119.jpg",
+        "after": "cast-00120.jpg",
+        "gapMS": -16.666889190673828
+      },
+      {
+        "profile": "full-desktop",
+        "before": "cast-01792.jpg",
+        "after": "cast-01793.jpg",
+        "gapMS": -33.332109451293945
+      }
+    ],
+    "maxPositiveCaptureGapMS": 383.3179473876953,
+    "midExistingLocalReview": "background_final reports all4 local neighborhoods coherent in already reviewed exact-unique contact pages; no extra full-resolution neighborhood inspection is claimed by that reviewer or this camera reviewer. No new generation or rerun requested.",
+    "fullDesktopLocalOriginalDimensionReview": {
+      "stableTimestampOrders": [
+        [
+          "cast-00118.jpg",
+          "cast-00120.jpg",
+          "cast-00119.jpg",
+          "cast-00121.jpg"
+        ],
+        [
+          "cast-01791.jpg",
+          "cast-01793.jpg",
+          "cast-01792.jpg",
+          "cast-01794.jpg"
+        ]
+      ],
+      "finding": "Both local original-dimension neighborhoods personally viewed once; source shape/pose/fade remain coherent, with no wrong H0, blank or body flash.1791/1794 were already part of the desktop gate; six additional full witnesses are bound here.",
+      "additionalViewedEvidence": [
+        {
+          "path": "judge/candidate-r10p/targeted-desktop/targeted-en-1440x900/cast-00118.jpg",
+          "sha256": "33e101f2e16afc5377b23bed40c593c7a24b631bf281268214e0c7f9843a1146"
+        },
+        {
+          "path": "judge/candidate-r10p/targeted-desktop/targeted-en-1440x900/cast-00120.jpg",
+          "sha256": "b5ca6ba40a6688e6a940de959f4a9827dbcfb2782995d11410e63407b1382510"
+        },
+        {
+          "path": "judge/candidate-r10p/targeted-desktop/targeted-en-1440x900/cast-00119.jpg",
+          "sha256": "35cc8f7c0acc2d136eca40817ef8f85934739ed0c190d810954ae56ead3fe9bb"
+        },
+        {
+          "path": "judge/candidate-r10p/targeted-desktop/targeted-en-1440x900/cast-00121.jpg",
+          "sha256": "1531b8c6a85cd89b3b3a8a5a512c81c6a22bcaf9d41992bd078e8871c032dec6"
+        },
+        {
+          "path": "judge/candidate-r10p/targeted-desktop/targeted-en-1440x900/cast-01793.jpg",
+          "sha256": "1c81afe0d779a545f9db07a6f14f0f45407a797fbd0921628f373cdcd0a89cb0"
+        },
+        {
+          "path": "judge/candidate-r10p/targeted-desktop/targeted-en-1440x900/cast-01792.jpg",
+          "sha256": "018faa914816d4598db740ba79bceb80223527f6980ea5b22aa500d80c616c7f"
+        }
+      ]
+    },
+    "scope": "Seven thousand four pairs are raw screencast delivery adjacency, not guaranteed chronological display order. Six timestamp reversals are retained; they alone do not establish a product native/source-clock reversal. Capture gaps contain unobserved time. No all60Hz or perfect physicalclock claim."
+  },
+  "sourceOnlyScope": {
+    "retainedEvidence": [
+      {
+        "path": "camera-judge/CURRENT-CAMERA-MATH-4200.json",
+        "sha256": "82a4baaddbf41c5315fabb7733d0bb6494d28467adfd8d72f9377c843841eff4"
+      },
+      {
+        "path": "camera-judge/R10-PRECOMPOSITION-GEOMETRY.json",
+        "sha256": "a7ba52d798e2a76a0d11a9047042841380c82116b4b6a0bc454d7c8d1c67809c"
+      },
+      {
+        "path": "camera-final/R10K-COVER-VISIBILITY-ADJUDICATION.json",
+        "sha256": "56093d3594e871255747df58141af8ee0492b552c7fa54fb84f77e4183788fdd"
+      },
+      {
+        "path": "judge/native_contract.cjs",
+        "sha256": "48785c1884f60bff5cfbd4cf3886ece9dd3c9d18bc6e5a076af3d063bdbea8f4"
+      },
+      {
+        "path": "judge/common.cjs",
+        "sha256": "2a7e320ffb570b891941274c49dda3e02c45258cee8e4b8248c7af2a35fe76ca"
+      },
+      {
+        "path": "body-judge/r10/SOURCE-REVIEW-R10.json",
+        "sha256": "64a322f90ac5b925dc1c26810d82655ee0c5d082a14bc1288cd590d55b53fb49"
+      }
+    ],
+    "scope": "Source15 unchanged precomposed media/600frame sourcebody review, C2 camera/math and14-layout/4200sample geometry carry only under retained identity. Source geometry is distinct from2 actual Chromium runtime viewports; no new pixelwise H/source0 comparison across allframes is claimed by this closure."
+  },
+  "currentGateEvidence": [
+    {
+      "path": "camera-final/R10P-PHONE-CAMERA-PIXEL-GATE.json",
+      "sha256": "dcc246c7b1336a102eafb7e5f9019449f443afa98965c94c66a58e95385d78ab"
+    },
+    {
+      "path": "camera-final/R10P-DESKTOP-CAMERA-PIXEL-GATE.json",
+      "sha256": "dc1877b7f1ae84e8da92e1301b547840738fe86064b0e486e65ef30225d01b11"
+    },
+    {
+      "path": "camera-final/R10P-MIDREVERSE-CAMERA-PIXEL-GATE.json",
+      "sha256": "58bac21e1c14cb20c2a881c16144a0d6a6f7398f7d25fe081f913c498820c97e"
+    },
+    {
+      "path": "camera-final/R10P-INDEPENDENT-PRODUCTION-LEAN-REVIEW.json",
+      "sha256": "64564076611e2c8d6dd03e81f47a4f17d373607210d8da2941d29a13b3b8a544"
+    },
+    {
+      "path": "camera-final/R10P-MID-LEAN-OWN-SCOPE-CLOSURE.json",
+      "sha256": "0a5006b838b0014c4803da4ff0e44a045ee17de868ea14c5c0b88ecc9247c549"
+    },
+    {
+      "path": "background-final/R10P-MID-PIXEL-REVIEW.json",
+      "sha256": "836a6ede4471fece853d74a8ba97296f423512c78977ddbc286edf9f76b35915"
+    },
+    {
+      "path": "judge/candidate-r10p/NORMAL-SUMMARY.json",
+      "sha256": "1e4aee4266704ae022de42a9d9a166743424d7cbe8c76f1956f575755af55f24"
+    }
+  ],
+  "backgroundExhaustiveFullTargetScope": "Owned independently by background_final; parent final product aggregate can bind its stable currentP report separately. This camera closure does not claim this reviewer personally read every unique target JPEG. No circular receipt hashing or amendment loop is required.",
+  "historicalFailuresPreserved": [
+    {
+      "path": "camera-final/R10K-INDEPENDENT-CAMERA-CHRONOLOGY-REVIEW.json",
+      "sha256": "f45db7a9c02fdb36ff2ff848da68609bd0fc660f201a9af4e1d47dafe1b8df9f"
+    },
+    {
+      "path": "camera-final/R10L-INDEPENDENT-CAMERA-CHRONOLOGY-REVIEW.json",
+      "sha256": "5959036115876a6789d58a5189442b97726ac1517cda62c747929667ddfcc632"
+    },
+    {
+      "path": "camera-final/R10M-INDEPENDENT-CAMERA-CHRONOLOGY-REVIEW.json",
+      "sha256": "e4cbe235fc2e65acb2ae954d6d4b13b04cf8d8c0f263aadc219370310b0d01eb"
+    },
+    {
+      "path": "camera-final/R10N-INDEPENDENT-CAMERA-CHRONOLOGY-REVIEW.json",
+      "sha256": "475955b26db8589a5a581ae556b7bf63a42ef37d9419471cd6643672ecb222cd"
+    },
+    {
+      "path": "camera-final/R10O-INDEPENDENT-CAMERA-CHRONOLOGY-REVIEW.json",
+      "sha256": "56079286799e536d3f1ae6678fde6099098ca48d317e227d647f12c1e08fe8e2"
+    },
+    {
+      "path": "judge/candidate-r10o/O-NORMAL-ES-POSTTOP-ACTUAL-FAILURE.json",
+      "sha256": "de5335917611809e72e651853174ad0b696147b94805b205f92805e326134411"
+    }
+  ],
+  "separateProductClosure": "Parent owns the remaining fixed unrun product checklist and aggregate publication. This bounded camera PASS leaves full product acceptance false and does not borrow O runtime pixel approval for currentP. Previously accepted Pnormal/mid/lean were not rerun.",
+  "limitations": [
+    "Actual captured JPEG and fullPNG pixels plus independent packets support this bounded verdict. Nearest-rAF labels are not per-JPEG barcodeproof; captured frames and lean rVFC callbacks can coalesce physical frames.",
+    "Current lean is production with overrides off and low host drops; callbacks still sometimes advance by2, so neither low droppedVideoFrames nor16.8ms rAFmax certifies every physical60Hz displayframe.",
+    "No physical Safari/iPhone certification or universal device guarantee. Source14-layout proof and4normal EN/ES metadata receipts are separate from2actual runtimepixel viewport coverage.",
+    "This reviewer opened no browser, decoded no media, edited no product source and spent no credits. Passed scope is sealed once absent a source change; no new benchmark, repeated core run or global scan/hash-revision loop is requested."
+  ]
+}

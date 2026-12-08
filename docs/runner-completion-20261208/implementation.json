@@ -1,0 +1,92 @@
+{
+  "status": "PASS_SOURCE_EXTRACTED_AND_INDEPENDENT_RESOURCE_REVIEW_ACTUAL_BROWSER_PENDING",
+  "baseUI": "3e290f2cb69a63d08657d2e8df80ef5378f1149f",
+  "productSourceSHA256": "4cfa35e9b6448cc2d3939d544a45f55d7a07aeae1ef4386ea26e3b7aed168f3b",
+  "productDiffSHA256": "a00845543d471a2eaa6e5d34c81ddea0dc7678eaf535f275cca1dd26bf6ba604",
+  "unchangedCSSSHA256": "24edbf565eab3b9f4bb45cc191fa4ff0943513182433feef888063c8882867e9",
+  "viewportHarnessSHA256": "00075935cd543d431fb1fd1099753ce38ca3cee22717e15c85b25a254d6d7063",
+  "viewportRows": 24,
+  "inputRows": 7,
+  "typescript": "PASS: node node_modules/typescript/bin/tsc --noEmit",
+  "diffCheck": "PASS: git diff --check",
+  "negativeControls": {
+    "pass": true,
+    "baseUI": "3e290f2cb69a63d08657d2e8df80ef5378f1149f",
+    "rows": [
+      {
+        "name": "pause-before-finite16-seek",
+        "oldOExpectedFailure": true,
+        "oldOFailure": {
+          "code": "ERR_ASSERTION",
+          "message": "The target16 seek must own its pause before the decoder can advance past the target.\n+ actual - expected\n\n  [\n+   false\n-   true\n  ]\n",
+          "actual": [
+            false
+          ],
+          "expected": [
+            true
+          ]
+        },
+        "currentSourcePass": true
+      },
+      {
+        "name": "actual16-before-seeked-settlement",
+        "oldOExpectedFailure": true,
+        "oldOFailure": {
+          "code": "ERR_ASSERTION",
+          "message": "A genuine16 receipt must survive legal same-frame paused-clock settlement without another seek or rVFC.\n+ actual - expected\n\n+ 'native'\n- 'settling'\n",
+          "actual": "native",
+          "expected": "settling"
+        },
+        "currentSourcePass": true
+      },
+      {
+        "name": "seeked-before-actual16-fastpath",
+        "oldOExpectedFailure": false,
+        "oldOFailure": null,
+        "currentSourcePass": true
+      },
+      {
+        "name": "synchronous-pause-clock-settlement",
+        "oldOExpectedFailure": true,
+        "oldOFailure": {
+          "code": "ERR_ASSERTION",
+          "message": "A genuine16 receipt must survive legal same-frame paused-clock settlement without another seek or rVFC.\n+ actual - expected\n\n+ 'native'\n- 'settling'\n",
+          "actual": "native",
+          "expected": "settling"
+        },
+        "currentSourcePass": true
+      }
+    ],
+    "scope": "Exact source-extracted readiness functions. Original ES failure has raw paused270833-to2736 settlement; the closed callback trace independently observed playing seek skipping16/17. Actual new candidate browser acceptance remains required."
+  },
+  "implementation": [
+    "The finite original-native hero target seek first creates an owned pending pause with receiptNULL, then seeks and registers its fresh watcher. Only genuine actual16 sets readiness. OwnerPause remains respected.",
+    "A genuine current16 receipt stays immutable. A paused/nonseeking official clock may reanchor only inside inward [0.266667,0.283333) bounds; actual16 proof is from native metadata, supporting both canonical16/60 and rounded0.266667 PTS. The unchanged fresh receipt fast path and subsequent warm-paint1ms drift rejection remain.",
+    "A new return clears only the stale AcquireFrame diagnostic in addition to existing transaction resets."
+  ],
+  "boundariesVerified": [
+    "actual15metadata0.25 cannot prove16",
+    "actual17metadata0.283333 cannot prove16",
+    "settledclock0.266666 rejects reanchor",
+    "settledclock0.266667 accepts reanchor",
+    "settledclock0.283332 accepts reanchor",
+    "settledclock0.283333 and0.283334 reject reanchor",
+    "source/node/epoch/seeking/running reject",
+    "warm drift>1ms still recovers",
+    "ordinary pending owned-pause cancel restores exactlyonce; userpause/hidden/source/node changes prevent restore"
+  ],
+  "unchanged": "1600ms acquisition deadline; all A/B/media/CSS/default/camera/copy/input; no extra wall clock/timer/hidden play/pixel copy or new assets.",
+  "evidenceLimit": "Original O ES raw trace observed paused0.270833-to0.2736 while locking untiltimeout; exact original callback order remains unobserved. The bounded read-only callback trace separately failed while playing seeks skipped16/17. Source-extracted negatives demonstrate both mechanisms; actual new-candidate browser acceptance is required.",
+  "notRun": [
+    "build",
+    "browser",
+    "commit"
+  ],
+  "independentResourceReview": "/workspace/eva-runner-final/QA/runner-continuation-20261208/resource-final/POST-O-PAUSED-HERO-SOURCE-REVIEW.json",
+  "rootFrozenCandidate": {
+    "label": "R10P",
+    "ui": "69a2e366d3fdcc294303757092f2e807c7be2688",
+    "runtimeFingerprint": "8cefe1c0bed5c678dc96828186f1a10142377c7c1f310b8074ae841f9e517f20",
+    "binding": "/workspace/eva-runner-final/QA/runner-continuation-20261208/R10P-FROZEN-BINDING.json"
+  }
+}

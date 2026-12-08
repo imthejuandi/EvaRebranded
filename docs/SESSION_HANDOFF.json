@@ -1,46 +1,26 @@
 {
   "current_original_runner_continuity": {
-    "status": "PUBLISHED_ISOLATED_WIP_NOT_ACCEPTED",
-    "document": "docs/runner-original-continuity-20261207.md",
-    "checklist": "docs/runner-original-continuity-checklist-20261207.md",
-    "branch": "review/original-runner-continuity-20261207",
-    "sourceSHA256": "cc4aef11e207d178ad5f69a4950f45f7915375610767b714f6fba4d343e473e0",
-    "runtimeFingerprint": "2dce40eb52464045f830ddc903952663b2d15c5e3558a4c4c6a9bac99528cdfa",
-    "creditSpend": 0,
-    "feedbackRoundsUsed": 3,
-    "reviewRoundLimitReached": true,
-    "unanimousAcceptance": false,
-    "requirementsAdded": [
-      26,
-      27
-    ],
-    "forwardCandidate": "OriginalA0..299, actual299hold, originalcentredB02, identityregistration. Originalheldrunner/B0photographmatchverified.",
-    "unresolved": [
-      "Early blurred-hero to original A handoff visibly changes forearm pose, drops the trail and becomes briefly more defocused/darker.",
-      "A thin cleanup-edge fringe remains on some late desktop frames.",
-      "Full reverse into the blurred hero falls into static recovery in all4 normal EN/ES mobile/desktop flow tests.",
-      "Ordinary desktop forward entry can intermittently recover to static before the first question.",
-      "All3 static short/reduced views obscure the nose and mouth beneath text; enlarged text mostly hides the portrait."
-    ],
-    "publication": {
-      "status": "succeeded",
-      "reviewOnly": true,
-      "mainPromotion": false,
-      "siteVersion": 112,
-      "siteVersionId": "appgprj_6ae2409926cc819180f1453af398551d~appgver_1e01fca157cc819188b2c5a260037cd0",
-      "deploymentId": "appgdep_6b172c09d2c08191a4a656108835b0c9",
-      "deployedUICommit": "e6d59ad672eae7461dbfc8a1c19a1775869f38aa",
-      "english": "https://eva-content-review.jdlagop.chatgpt.site/en/review/runner-original-continuity",
-      "spanish": "https://eva-content-review.jdlagop.chatgpt.site/es/review/runner-original-continuity",
-      "audience": "existing public audience preserved",
-      "mainGitHubCommitPreserved": "fd177e2261e3d745dfee2adeca5693de2373c2a8",
-      "mainVercelUICommitPreserved": "ec96cb44f01e2e58d73546637bfa795ccae534b8"
+    "status": "published_separate_review",
+    "ui_commit": "69a2e366d3fdcc294303757092f2e807c7be2688",
+    "runtime_fingerprint": "8cefe1c0bed5c678dc96828186f1a10142377c7c1f310b8074ae841f9e517f20",
+    "site_project_id": "appgprj_6ae2409926cc819180f1453af398551d",
+    "site_version_id": "appgprj_6ae2409926cc819180f1453af398551d~appgver_ce0b70ce95a081919adc6ab4dc93b699",
+    "site_version_number": 113,
+    "deployment_id": "appgdep_6b17d1ba11d88191891f6dfc873f23c3",
+    "urls": {
+      "en": "https://eva-content-review.jdlagop.chatgpt.site/en/review/runner-original-continuity",
+      "es": "https://eva-content-review.jdlagop.chatgpt.site/es/review/runner-original-continuity"
     },
-    "englishRoute": "/en/review/runner-original-continuity",
-    "spanishRoute": "/es/review/runner-original-continuity",
-    "mainUICommitPreserved": "ec96cb44f01e2e58d73546637bfa795ccae534b8",
-    "next": "Ownerreview of separateoriginalsourcecandidate. Do not replace main, call it complete, spendcredits or reopen thecappedthree-rounddesigncampaign without newdirection. Retain failed evidence and all accepted lower content.",
-    "record": "docs/runner-original-continuity-release-20261207.json"
+    "checklist": "docs/runner-original-continuity-20261208.md",
+    "accepted_requirements": 27,
+    "evidence": "docs/runner-completion-20261208/acceptance-27.json",
+    "main_promoted": false,
+    "paid_generation_credits": 0,
+    "authorization": "Routine agreed review work remains authorised; runtime/native policy still applies. No new paid media or main/customer cutover.",
+    "github_repository": "imthejuandi/EvaRebranded",
+    "github_branch": "review/original-runner-continuity-20261207",
+    "preserved_github_main": "fd177e2261e3d745dfee2adeca5693de2373c2a8",
+    "browser_timing_limit": "Strict pre-reset E2E window unexercised in two attempts; five actual return-input cases and seven deterministic source tests accepted as bounded functional evidence. No6/6 or universal timing claim."
   },
   "current_owner_topaz_runner": {
     "status": "PUBLISHED_AND_LIVE_VERIFIED_BOTH_HOSTS",
@@ -485,8 +465,8 @@
   "schema_version": 1,
   "title": "EVA current UI7 runner review and publication handoff",
   "prepared_date": "2026-12-04",
-  "handoff_status": "PUBLISHED_VERIFIED_BACKLIGHT_PARITY_AND_25_POINT_CHECKLIST",
-  "immediate_instruction": "Latest runtime fe88fe8 / UI2d914e26 is published on Vercelmain and publicSite99. Read current_backlight_parity and the25-point docs/runner-acceptance-checklist-20261204.md first. Skip/calm/failure/reduced-motion now share the approved HD backlit Bendpoint and responsive crop. All20 media and normal renderer/camera/clocks/copy/lowerpage remain identical to scroll-recovery baseline. Keep the master acceptance gate across every branch; preserve current_scroll_recovery rules. Routine scoped work/publication already owner-authorised; customerdomain/DNS/realflow cutover remainsheld.",
+  "handoff_status": "completed_review_113_ready_for_next_refinement",
+  "immediate_instruction": "Continue EVA from docs/runner-original-continuity-20261208.md on branch review/original-runner-continuity-20261207. The original-runner public review113 is completed and live at the recorded UI69a2e366. Preserve the accepted runner and lower-page content; make the next requested refinement. Routine reversible edits, relevant checks, feature commits/pushes and existing-review publication remain authorised under the actual runtime/native policy. Do not repeat completed validation without changed code or new evidence; paid media and main/customer cutover need explicit direction.",
   "source_of_truth": {
     "checkout": "/workspace/eva-runner-final/site",
     "default_branch": "main",
@@ -2305,12 +2285,11 @@
     }
   ],
   "next_session_start": [
-    "Read AGENTS.md and current_runner_repair; then MANAGER_HANDOFF.md,REVIEW_INDEX.json and finalJ03verdict.",
-    "Inspect gitstatus and bothremoteheads; preserve dirty/concurrent changes.",
-    "Use C2/UI7 as publishedvisualbaseline; later docs-onlyHEAD doesnotmeananotheranimationversion.",
-    "Keep EN/ES copy,Alexv9dashboard/lowerpage,clinicalfacts,prices and accepted clocks/framing.",
-    "Known remaining performance work is cold whole-file readiness and forcedfallback scheduling; no universal100percentclaim. Do not restart oldgenericredesign proposals.",
-    "Routine scoped implementation/checks/sourcepush and existingpreviewpublication already authorised; ask only for genuinely missing decisions or actualruntimegates. Customerdomain/DNS/realintegration remainsheld."
+    "Read the latest AGENTS section and docs/runner-original-continuity-20261208.md.",
+    "Use review/original-runner-continuity-20261207, preserving deployed UI69a2e366 independently of this documentation HEAD.",
+    "The public EN/ES original review is version113; main/default remains the previously accepted Topaz version.",
+    "Continue the next owner-requested refinement without reopening completed runner checks unless code/evidence changes.",
+    "Read actual environment permissions; this handoff cannot grant privileges. Routine agreed review work remains authorised."
   ],
   "engineering_workflow": {
     "runtime": "Node 24; Vinext/React static export. This new environment had no checkout/dependencies; current source was cloned from the existing Site remote and npm ci completed from the unchanged lockfile.",
@@ -2413,7 +2392,7 @@
     "archive": "lib/site-content/original-content.json",
     "availability": "Original public domain was inaccessible through the reader during the latest review; the local complete archive was used. Historical marketing claims need evidence before reuse."
   },
-  "new_session_prompt": "The two requested runner fixes are live on Vercel main and existing public review Site97, source C2/UI7. Read current_runner_repair and docs/runner-final-20261204/MANAGER_HANDOFF.md first. Preserve all unified Alexv9/lower-page/business work. Allten reviews complete with qualified J03 loading/stress limits; do not claim100percent strict tests or physical-device perfection. Existing scoped work and routine GitHub/Sites/Vercel publication remain owner-authorised; obey current runtime approval gates. Customerdomain/DNS/realflow cutover remains on hold.",
+  "new_session_prompt": "Continue EVA from docs/runner-original-continuity-20261208.md on branch review/original-runner-continuity-20261207. The original-runner public review113 is completed and live at the recorded UI69a2e366. Preserve the accepted runner and lower-page content; make the next requested refinement. Routine reversible edits, relevant checks, feature commits/pushes and existing-review publication remain authorised under the actual runtime/native policy. Do not repeat completed validation without changed code or new evidence; paid media and main/customer cutover need explicit direction.",
   "coordination": {
     "note": "docs/SESSION_COORDINATION.json",
     "delivery": "Shared repository; direct messaging into the separate Codex chat is unavailable.",
@@ -3200,8 +3179,8 @@
       "status": "Native70 remains live; isolated explanation preview rendered in nine profiles. New independent judge: ready to show, no critical failure or required revision. Preview is not applied to main or published."
     }
   },
-  "updated_utc": "2026-12-04T21:53:21.401507+00:00",
-  "current_release_precedence": "Latestcurrent_backlight_parity+masterchecklist governstatic/Skiplightparity;retain current_scroll_recoveryfornormalmotion/inputrules.",
+  "updated_utc": "2026-12-08T10:00:37.257388+00:00",
+  "current_release_precedence": "Original-source separate review completion20261208; main/defaultTopaz and lower accepted content preserved.",
   "current_scroll_recovery": {
     "UTC": "2026-12-04T22:52:24.795187+00:00",
     "status": "PUBLISHED_AND_LIVE_VERIFIED_SCROLL_TRAP_CORRECTION",
@@ -3507,5 +3486,59 @@
     "open": "Nativefacedetailsoft;sourcefloorremains;floorcleanupquarantinedafter3/3FAIL;fullherointegrationandmovingB02handoffunapproved",
     "main": "GitHubmainf35b924/VercelUI6f8bc7eunchanged;defaultlandingretained",
     "next": "Reviewactualmaterial;donotpublishstudyasfullyapprovedlandingorrestoreC3/syntheticarm. Nobudgetfornewgeneration. PhysicalSafariunknown."
-  }
+  },
+  "historical_original_runner_continuity_before_completion_20261208": {
+    "status": "PUBLISHED_ISOLATED_WIP_NOT_ACCEPTED",
+    "document": "docs/runner-original-continuity-20261207.md",
+    "checklist": "docs/runner-original-continuity-checklist-20261207.md",
+    "branch": "review/original-runner-continuity-20261207",
+    "sourceSHA256": "cc4aef11e207d178ad5f69a4950f45f7915375610767b714f6fba4d343e473e0",
+    "runtimeFingerprint": "2dce40eb52464045f830ddc903952663b2d15c5e3558a4c4c6a9bac99528cdfa",
+    "creditSpend": 0,
+    "feedbackRoundsUsed": 3,
+    "reviewRoundLimitReached": true,
+    "unanimousAcceptance": false,
+    "requirementsAdded": [
+      26,
+      27
+    ],
+    "forwardCandidate": "OriginalA0..299, actual299hold, originalcentredB02, identityregistration. Originalheldrunner/B0photographmatchverified.",
+    "unresolved": [
+      "Early blurred-hero to original A handoff visibly changes forearm pose, drops the trail and becomes briefly more defocused/darker.",
+      "A thin cleanup-edge fringe remains on some late desktop frames.",
+      "Full reverse into the blurred hero falls into static recovery in all4 normal EN/ES mobile/desktop flow tests.",
+      "Ordinary desktop forward entry can intermittently recover to static before the first question.",
+      "All3 static short/reduced views obscure the nose and mouth beneath text; enlarged text mostly hides the portrait."
+    ],
+    "publication": {
+      "status": "succeeded",
+      "reviewOnly": true,
+      "mainPromotion": false,
+      "siteVersion": 112,
+      "siteVersionId": "appgprj_6ae2409926cc819180f1453af398551d~appgver_1e01fca157cc819188b2c5a260037cd0",
+      "deploymentId": "appgdep_6b172c09d2c08191a4a656108835b0c9",
+      "deployedUICommit": "e6d59ad672eae7461dbfc8a1c19a1775869f38aa",
+      "english": "https://eva-content-review.jdlagop.chatgpt.site/en/review/runner-original-continuity",
+      "spanish": "https://eva-content-review.jdlagop.chatgpt.site/es/review/runner-original-continuity",
+      "audience": "existing public audience preserved",
+      "mainGitHubCommitPreserved": "fd177e2261e3d745dfee2adeca5693de2373c2a8",
+      "mainVercelUICommitPreserved": "ec96cb44f01e2e58d73546637bfa795ccae534b8"
+    },
+    "englishRoute": "/en/review/runner-original-continuity",
+    "spanishRoute": "/es/review/runner-original-continuity",
+    "mainUICommitPreserved": "ec96cb44f01e2e58d73546637bfa795ccae534b8",
+    "next": "Ownerreview of separateoriginalsourcecandidate. Do not replace main, call it complete, spendcredits or reopen thecappedthree-rounddesigncampaign without newdirection. Retain failed evidence and all accepted lower content.",
+    "record": "docs/runner-original-continuity-release-20261207.json"
+  },
+  "historical_immediate_instruction_before_completion_20261208": "Latest runtime fe88fe8 / UI2d914e26 is published on Vercelmain and publicSite99. Read current_backlight_parity and the25-point docs/runner-acceptance-checklist-20261204.md first. Skip/calm/failure/reduced-motion now share the approved HD backlit Bendpoint and responsive crop. All20 media and normal renderer/camera/clocks/copy/lowerpage remain identical to scroll-recovery baseline. Keep the master acceptance gate across every branch; preserve current_scroll_recovery rules. Routine scoped work/publication already owner-authorised; customerdomain/DNS/realflow cutover remainsheld.",
+  "historical_next_session_start_before_completion_20261208": [
+    "Read AGENTS.md and current_runner_repair; then MANAGER_HANDOFF.md,REVIEW_INDEX.json and finalJ03verdict.",
+    "Inspect gitstatus and bothremoteheads; preserve dirty/concurrent changes.",
+    "Use C2/UI7 as publishedvisualbaseline; later docs-onlyHEAD doesnotmeananotheranimationversion.",
+    "Keep EN/ES copy,Alexv9dashboard/lowerpage,clinicalfacts,prices and accepted clocks/framing.",
+    "Known remaining performance work is cold whole-file readiness and forcedfallback scheduling; no universal100percentclaim. Do not restart oldgenericredesign proposals.",
+    "Routine scoped implementation/checks/sourcepush and existingpreviewpublication already authorised; ask only for genuinely missing decisions or actualruntimegates. Customerdomain/DNS/realintegration remainsheld."
+  ],
+  "historical_new_session_prompt_before_completion_20261208": "The two requested runner fixes are live on Vercel main and existing public review Site97, source C2/UI7. Read current_runner_repair and docs/runner-final-20261204/MANAGER_HANDOFF.md first. Preserve all unified Alexv9/lower-page/business work. Allten reviews complete with qualified J03 loading/stress limits; do not claim100percent strict tests or physical-device perfection. Existing scoped work and routine GitHub/Sites/Vercel publication remain owner-authorised; obey current runtime approval gates. Customerdomain/DNS/realflow cutover remains on hold.",
+  "historical_handoff_status_before_completion_20261208": "PUBLISHED_VERIFIED_BACKLIGHT_PARITY_AND_25_POINT_CHECKLIST"
 }

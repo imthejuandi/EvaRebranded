@@ -1,0 +1,2062 @@
+{
+  "role": "Independent final resource/performance judge",
+  "utc": "2026-12-08T09:28:38.473245+00:00",
+  "gate": "R10P_FINAL_BOUNDED_RESOURCE_LIFECYCLE_PROVENANCE_FAULT_DEFAULT_AND_LEAN_PASS_FOR_LISTED_ACTUALS",
+  "identity": {
+    "binding": "R10P-FROZEN-BINDING.json",
+    "uiCommit": "69a2e366d3fdcc294303757092f2e807c7be2688",
+    "fingerprint": "8cefe1c0bed5c678dc96828186f1a10142377c7c1f310b8074ae841f9e517f20",
+    "fileCount": 34,
+    "observedHead": "69a2e366d3fdcc294303757092f2e807c7be2688",
+    "sourceFilesChecked": 17,
+    "sourceMismatches": {},
+    "ArcSHA256": "4cfa35e9b6448cc2d3939d544a45f55d7a07aeae1ef4386ea26e3b7aed168f3b",
+    "CSSSHA256": "24edbf565eab3b9f4bb45cc191fa4ff0943513182433feef888063c8882867e9",
+    "helperSHA256": "1e4abcbc0f823196f46f91f639c2624fb52a407174d2d194194188b7d6711711",
+    "changedVsO": [
+      "components/story/RunnerScrollArc.tsx"
+    ],
+    "all17PublicBindingHashesUnchangedVsO": true,
+    "mediaScope": "Compared17recordedpublicimmutableidentities(active15media plus darkB02/light), no media rehash/decode."
+  },
+  "sourceLifecyclePass": true,
+  "sourceApproval": "POST-O-PAUSED-HERO-SOURCE-REVIEW.json sameexactArc4cfa35... andbaseO\u2192Ppatcha008455...; source-extracted24viewport+7input andmeaningfuloldOnegatives carryonlytheirsource/testscope. NoOpassborrowed.",
+  "sourceDelta": {
+    "OtoP": "Arc-only: ownpendingpausebeforefinite16seek withreceiptNULL; genuinefreshnative16onlyfillsproof. Immutablereal16receipt allowsofficialpausedclocksettlement inside inward.266667<=clock<.283333 when>1msmoved; callbackordinal supportscanonical16/60androundedPTS. Anchorlock.pausedTimeonly; warmtwo-committed-paint1msguardunchanged. ClearstaleAcquireFrameattransactionstart.",
+    "resourceScope": "No media/CSS/camera/helper/player/fetch/Blob/nativeclock/surface/pixelcopy/timerchange. Source/element/epoch/userPause/visibility/cancel guards and1600acquisitionbudget,80fade120fallback remain. No1600wholetransactionwallclockguarantee."
+  },
+  "coverAllocation": {
+    "count": 1,
+    "copy": "Static entryPlate A0 photograph to viewport canvas once per changed layout/projection/DPR/entry-raster key; stable key returns without repaint/reallocation. No native video-to-cover drawing.",
+    "formula": "ratio=max(1,min(DPR||1,2,2160/w,3840/h)); width=round(w*ratio); height=round(h*ratio); RGBABytes=4*width*height.",
+    "computedExamples": [
+      {
+        "viewport": [
+          393,
+          844
+        ],
+        "DPR": 1,
+        "ratio": 1,
+        "raster": [
+          393,
+          844
+        ],
+        "RGBABytes": 1326768
+      },
+      {
+        "viewport": [
+          393,
+          844
+        ],
+        "DPR": 2,
+        "ratio": 2,
+        "raster": [
+          786,
+          1688
+        ],
+        "RGBABytes": 5307072
+      },
+      {
+        "viewport": [
+          393,
+          724
+        ],
+        "DPR": 2,
+        "ratio": 2,
+        "raster": [
+          786,
+          1448
+        ],
+        "RGBABytes": 4552512
+      },
+      {
+        "viewport": [
+          1440,
+          900
+        ],
+        "DPR": 1,
+        "ratio": 1,
+        "raster": [
+          1440,
+          900
+        ],
+        "RGBABytes": 5184000
+      },
+      {
+        "viewport": [
+          1440,
+          900
+        ],
+        "DPR": 2,
+        "ratio": 1.5,
+        "raster": [
+          2160,
+          1350
+        ],
+        "RGBABytes": 11664000
+      },
+      {
+        "viewport": [
+          2160,
+          3840
+        ],
+        "DPR": 2,
+        "ratio": 1,
+        "raster": [
+          2160,
+          3840
+        ],
+        "RGBABytes": 33177600
+      },
+      {
+        "viewport": [
+          7680,
+          4320
+        ],
+        "DPR": 2,
+        "ratio": 1,
+        "raster": [
+          7680,
+          4320
+        ],
+        "RGBABytes": 132710400
+      }
+    ],
+    "capLimit": "For CSS w<=2160 and h<=3840, raster is <=2160x3840 and RGBA <=33,177,600B. Minimum ratio1 means no universal physical cap for larger viewports; 7680x4320 would be132,710,400B. Actual final tested maximum awaits returnCover receipts.",
+    "retention": "Cancel hides but retains one backing store and cache for reuse. Effect disposal shrinks1x1 when ref remains, and unmount drops the DOM/ref.",
+    "additionalMemory": "Entry and actual held299 canvases each1920x1080 RGBA=8,294,400B; native-composite helper probe72B; existing startup/recovery focus worker cells and fallback allocations; native/GPU decode/compositing buffers; full-file forward4,451,276B+reverse5,106,471B=9,557,747B compressed Blob bytes. RGBA arithmetic is not browser/GPU memory measurement. No whole-app0atlas/72B claim."
+  },
+  "normalActual": {
+    "path": "judge/candidate-r10p/normal/FLOW.json",
+    "beforeAfterExactP": true,
+    "allBrowsersClosed": true,
+    "all4Pass": true,
+    "totalChecks": 98,
+    "totalNativePresentationSamples": 4666,
+    "profiles": [
+      {
+        "profile": "flow-393x844-es",
+        "pass": true,
+        "checks": 24,
+        "allChecksPass": true,
+        "actualStartup0": {
+          "applicable": true,
+          "frame": 0,
+          "pairs": [
+            [
+              19,
+              242
+            ],
+            [
+              19,
+              242
+            ],
+            [
+              19,
+              242
+            ],
+            [
+              19,
+              242
+            ],
+            [
+              19,
+              242
+            ],
+            [
+              19,
+              242
+            ],
+            [
+              19,
+              242
+            ],
+            [
+              19,
+              242
+            ],
+            [
+              19,
+              242
+            ]
+          ],
+          "complementValid": true,
+          "width": 2016,
+          "height": 1280,
+          "time": 0,
+          "stampLeft": 1984
+        },
+        "actualHeld299": {
+          "applicable": true,
+          "frame": 299,
+          "pairs": [
+            [
+              242,
+              19
+            ],
+            [
+              242,
+              19
+            ],
+            [
+              19,
+              242
+            ],
+            [
+              242,
+              19
+            ],
+            [
+              19,
+              242
+            ],
+            [
+              242,
+              19
+            ],
+            [
+              19,
+              242
+            ],
+            [
+              19,
+              242
+            ],
+            [
+              242,
+              19
+            ]
+          ],
+          "complementValid": true,
+          "width": 2016,
+          "height": 1280,
+          "time": 5,
+          "stampLeft": 1984
+        },
+        "nativeBlobSHA": "d27077c29a52dce974e400d65f6b4ff4375ba14ec74656126c29ba55ecfc2c25",
+        "nativePresentation": {
+          "samples": 1171,
+          "rawMovingSamples": 1171,
+          "coveredDiagnostics": {
+            "samples": 0,
+            "violationCount": 0,
+            "rows": [],
+            "scope": "Opaque prepared full-viewport cover-paint only; raw samples and diagnostic violations retained. No .999/partial/unknown/undersized cover exclusion."
+          },
+          "violations": [],
+          "orderViolations": [],
+          "actualVideoConversions": 0
+        },
+        "normalStaticSamples": 0,
+        "nativeRateEstimate": 0.9998574754116778,
+        "nativePlaybackRate": 1,
+        "entryLatencyMS": 2761,
+        "reverseClearNativeSamples": 172,
+        "reverseClearBankSamples": 0,
+        "completedReturnProofRecords": [
+          {
+            "stage": "hero1",
+            "presentedFrame": "16",
+            "proof": "native-rvfc-seek16-paused",
+            "meaning": "Completedreturntransactionproof retained after resume/replay; not a currentheldhero16pixelclaim."
+          },
+          {
+            "stage": "topReplay",
+            "presentedFrame": "16",
+            "proof": "native-rvfc-seek16-paused",
+            "meaning": "Completedreturntransactionproof retained after resume/replay; not a currentheldhero16pixelclaim."
+          }
+        ]
+      },
+      {
+        "profile": "flow-393x844-en",
+        "pass": true,
+        "checks": 24,
+        "allChecksPass": true,
+        "actualStartup0": {
+          "applicable": true,
+          "frame": 0,
+          "pairs": [
+            [
+              19,
+              242
+            ],
+            [
+              19,
+              242
+            ],
+            [
+              19,
+              242
+            ],
+            [
+              19,
+              242
+            ],
+            [
+              19,
+              242
+            ],
+            [
+              19,
+              242
+            ],
+            [
+              19,
+              242
+            ],
+            [
+              19,
+              242
+            ],
+            [
+              19,
+              242
+            ]
+          ],
+          "complementValid": true,
+          "width": 2016,
+          "height": 1280,
+          "time": 0,
+          "stampLeft": 1984
+        },
+        "actualHeld299": {
+          "applicable": true,
+          "frame": 299,
+          "pairs": [
+            [
+              242,
+              19
+            ],
+            [
+              242,
+              19
+            ],
+            [
+              19,
+              242
+            ],
+            [
+              242,
+              19
+            ],
+            [
+              19,
+              242
+            ],
+            [
+              242,
+              19
+            ],
+            [
+              19,
+              242
+            ],
+            [
+              19,
+              242
+            ],
+            [
+              242,
+              19
+            ]
+          ],
+          "complementValid": true,
+          "width": 2016,
+          "height": 1280,
+          "time": 5,
+          "stampLeft": 1984
+        },
+        "nativeBlobSHA": "d27077c29a52dce974e400d65f6b4ff4375ba14ec74656126c29ba55ecfc2c25",
+        "nativePresentation": {
+          "samples": 1165,
+          "rawMovingSamples": 1165,
+          "coveredDiagnostics": {
+            "samples": 0,
+            "violationCount": 0,
+            "rows": [],
+            "scope": "Opaque prepared full-viewport cover-paint only; raw samples and diagnostic violations retained. No .999/partial/unknown/undersized cover exclusion."
+          },
+          "violations": [],
+          "orderViolations": [],
+          "actualVideoConversions": 0
+        },
+        "normalStaticSamples": 0,
+        "nativeRateEstimate": 0.999951973879512,
+        "nativePlaybackRate": 1,
+        "entryLatencyMS": 2770.5999999940395,
+        "reverseClearNativeSamples": 174,
+        "reverseClearBankSamples": 0,
+        "completedReturnProofRecords": [
+          {
+            "stage": "hero1",
+            "presentedFrame": "16",
+            "proof": "native-rvfc-seek16-paused",
+            "meaning": "Completedreturntransactionproof retained after resume/replay; not a currentheldhero16pixelclaim."
+          },
+          {
+            "stage": "topReplay",
+            "presentedFrame": "16",
+            "proof": "native-rvfc-seek16-paused",
+            "meaning": "Completedreturntransactionproof retained after resume/replay; not a currentheldhero16pixelclaim."
+          }
+        ]
+      },
+      {
+        "profile": "flow-1440x900-en",
+        "pass": true,
+        "checks": 25,
+        "allChecksPass": true,
+        "actualStartup0": {
+          "applicable": true,
+          "frame": 0,
+          "pairs": [
+            [
+              19,
+              242
+            ],
+            [
+              19,
+              242
+            ],
+            [
+              19,
+              242
+            ],
+            [
+              19,
+              242
+            ],
+            [
+              19,
+              242
+            ],
+            [
+              19,
+              242
+            ],
+            [
+              19,
+              242
+            ],
+            [
+              19,
+              242
+            ],
+            [
+              19,
+              242
+            ]
+          ],
+          "complementValid": true,
+          "width": 2016,
+          "height": 1280,
+          "time": 0,
+          "stampLeft": 1984
+        },
+        "actualHeld299": {
+          "applicable": true,
+          "frame": 299,
+          "pairs": [
+            [
+              242,
+              19
+            ],
+            [
+              242,
+              19
+            ],
+            [
+              19,
+              242
+            ],
+            [
+              242,
+              19
+            ],
+            [
+              19,
+              242
+            ],
+            [
+              242,
+              19
+            ],
+            [
+              19,
+              242
+            ],
+            [
+              19,
+              242
+            ],
+            [
+              242,
+              19
+            ]
+          ],
+          "complementValid": true,
+          "width": 2016,
+          "height": 1280,
+          "time": 4.9883,
+          "stampLeft": 1984
+        },
+        "nativeBlobSHA": "d27077c29a52dce974e400d65f6b4ff4375ba14ec74656126c29ba55ecfc2c25",
+        "nativePresentation": {
+          "samples": 1172,
+          "rawMovingSamples": 1172,
+          "coveredDiagnostics": {
+            "samples": 0,
+            "violationCount": 0,
+            "rows": [],
+            "scope": "Opaque prepared full-viewport cover-paint only; raw samples and diagnostic violations retained. No .999/partial/unknown/undersized cover exclusion."
+          },
+          "violations": [],
+          "orderViolations": [],
+          "actualVideoConversions": 0
+        },
+        "normalStaticSamples": 0,
+        "nativeRateEstimate": 0.9927585869400944,
+        "nativePlaybackRate": 1,
+        "entryLatencyMS": 2621,
+        "reverseClearNativeSamples": 175,
+        "reverseClearBankSamples": 0,
+        "completedReturnProofRecords": [
+          {
+            "stage": "hero1",
+            "presentedFrame": "16",
+            "proof": "native-rvfc-seek16-paused",
+            "meaning": "Completedreturntransactionproof retained after resume/replay; not a currentheldhero16pixelclaim."
+          },
+          {
+            "stage": "topReplay",
+            "presentedFrame": "16",
+            "proof": "native-rvfc-seek16-paused",
+            "meaning": "Completedreturntransactionproof retained after resume/replay; not a currentheldhero16pixelclaim."
+          }
+        ]
+      },
+      {
+        "profile": "flow-1440x900-es",
+        "pass": true,
+        "checks": 25,
+        "allChecksPass": true,
+        "actualStartup0": {
+          "applicable": true,
+          "frame": 0,
+          "pairs": [
+            [
+              19,
+              242
+            ],
+            [
+              19,
+              242
+            ],
+            [
+              19,
+              242
+            ],
+            [
+              19,
+              242
+            ],
+            [
+              19,
+              242
+            ],
+            [
+              19,
+              242
+            ],
+            [
+              19,
+              242
+            ],
+            [
+              19,
+              242
+            ],
+            [
+              19,
+              242
+            ]
+          ],
+          "complementValid": true,
+          "width": 2016,
+          "height": 1280,
+          "time": 0,
+          "stampLeft": 1984
+        },
+        "actualHeld299": {
+          "applicable": true,
+          "frame": 299,
+          "pairs": [
+            [
+              242,
+              19
+            ],
+            [
+              242,
+              19
+            ],
+            [
+              19,
+              242
+            ],
+            [
+              242,
+              19
+            ],
+            [
+              19,
+              242
+            ],
+            [
+              242,
+              19
+            ],
+            [
+              19,
+              242
+            ],
+            [
+              19,
+              242
+            ],
+            [
+              242,
+              19
+            ]
+          ],
+          "complementValid": true,
+          "width": 2016,
+          "height": 1280,
+          "time": 4.9816,
+          "stampLeft": 1984
+        },
+        "nativeBlobSHA": "d27077c29a52dce974e400d65f6b4ff4375ba14ec74656126c29ba55ecfc2c25",
+        "nativePresentation": {
+          "samples": 1158,
+          "rawMovingSamples": 1158,
+          "coveredDiagnostics": {
+            "samples": 0,
+            "violationCount": 0,
+            "rows": [],
+            "scope": "Opaque prepared full-viewport cover-paint only; raw samples and diagnostic violations retained. No .999/partial/unknown/undersized cover exclusion."
+          },
+          "violations": [],
+          "orderViolations": [],
+          "actualVideoConversions": 0
+        },
+        "normalStaticSamples": 0,
+        "nativeRateEstimate": 0.9726327567691748,
+        "nativePlaybackRate": 1,
+        "entryLatencyMS": 2708.2999999821186,
+        "reverseClearNativeSamples": 176,
+        "reverseClearBankSamples": 0,
+        "completedReturnProofRecords": [
+          {
+            "stage": "hero1",
+            "presentedFrame": "16",
+            "proof": "native-rvfc-seek16-paused",
+            "meaning": "Completedreturntransactionproof retained after resume/replay; not a currentheldhero16pixelclaim."
+          },
+          {
+            "stage": "topReplay",
+            "presentedFrame": "16",
+            "proof": "native-rvfc-seek16-paused",
+            "meaning": "Completedreturntransactionproof retained after resume/replay; not a currentheldhero16pixelclaim."
+          }
+        ]
+      }
+    ],
+    "coverage": "FourEN/ESphone393x844+desktop1440x900 flows include nativeforward299/B02/question/evidence/back/fullreverse/movinghero/replay/naturalonward/systemTop/freshreplay. Fresh0/299andloadedD270checkseach. Sourcepacketmovingcopy and camera/orderoracles report0violations. IndependentnormalRAW/camera/allpairpixelreview belongssolebrowser/camera/backgroundlenses; thisresourcejudge rebinds98checkreceipt, notafullrawnormalparse.",
+    "normalRateQualification": "Observedrateestimatorrange.97263..99995 underfullpageaudit; actualnativeplaybackRate1. These are notreported as exactelapsed1.0000. Lean timing is separate below."
+  },
+  "actualLean": {
+    "path": "judge/candidate-r10p/lean/LEAN-TIMING.json",
+    "rawPath": "judge/candidate-r10p/lean/LEAN-TIMING-RAW.json",
+    "runtimeBeforeAndAfterExactP": true,
+    "allBrowsersClosed": true,
+    "allRawGapQualityOverlapRecalculationsMatch": true,
+    "recalculationFailures": [],
+    "profiles": [
+      {
+        "profile": "lean-timing-1440x900-en",
+        "pass": true,
+        "noOverrides": true,
+        "actualStartupBarcode": {
+          "applicable": true,
+          "frame": 0,
+          "pairs": [
+            [
+              19,
+              242
+            ],
+            [
+              19,
+              242
+            ],
+            [
+              19,
+              242
+            ],
+            [
+              19,
+              242
+            ],
+            [
+              19,
+              242
+            ],
+            [
+              19,
+              242
+            ],
+            [
+              19,
+              242
+            ],
+            [
+              19,
+              242
+            ],
+            [
+              19,
+              242
+            ]
+          ],
+          "complementValid": true,
+          "width": 2016,
+          "height": 1280,
+          "time": 0,
+          "stampLeft": 1984
+        },
+        "actualHeldBarcode": {
+          "applicable": true,
+          "frame": 299,
+          "pairs": [
+            [
+              242,
+              19
+            ],
+            [
+              242,
+              19
+            ],
+            [
+              19,
+              242
+            ],
+            [
+              242,
+              19
+            ],
+            [
+              19,
+              242
+            ],
+            [
+              242,
+              19
+            ],
+            [
+              19,
+              242
+            ],
+            [
+              19,
+              242
+            ],
+            [
+              242,
+              19
+            ]
+          ],
+          "complementValid": true,
+          "width": 2016,
+          "height": 1280,
+          "time": 4.974,
+          "stampLeft": 1984
+        },
+        "actualLoadedBlobSHA": "d27077c29a52dce974e400d65f6b4ff4375ba14ec74656126c29ba55ecfc2c25",
+        "computedFilterAtQ": "none",
+        "aggregateLongTasks": 1,
+        "aggregateLoAF": 1,
+        "aggregateLongTaskDetails": [
+          {
+            "startTime": 18176.40000000596,
+            "duration": 63,
+            "name": "self",
+            "attribution": [
+              {
+                "name": "unknown",
+                "containerType": "window",
+                "containerName": "",
+                "containerSrc": "",
+                "containerId": ""
+              }
+            ]
+          }
+        ],
+        "aggregateLoAFDetails": [
+          {
+            "startTime": 18163.90000000596,
+            "duration": 73.09999999403954,
+            "blockingDuration": 10.5,
+            "renderStart": 18176.40000000596,
+            "styleAndLayoutStart": 18202.70000001788,
+            "firstUIEventTimestamp": 0,
+            "scripts": []
+          }
+        ],
+        "tracks": {
+          "forward": {
+            "callbackWallGapsMS": {
+              "count": 273,
+              "median": 16.699999999999818,
+              "p95": 33.29999999999927,
+              "p99": 33.399999999999636,
+              "max": 33.400000000001455,
+              "above33MS": 5,
+              "above50MS": 0,
+              "above100MS": 0,
+              "above250MS": 0
+            },
+            "rAFGapsMS": {
+              "count": 297,
+              "median": 16.699999999999818,
+              "p95": 16.700000000000728,
+              "p99": 16.800000000000182,
+              "max": 16.80000000000109,
+              "above33MS": 0,
+              "above50MS": 0,
+              "above100MS": 0,
+              "above250MS": 0
+            },
+            "qualityDelta": {
+              "totalVideoFrames": 296,
+              "droppedVideoFrames": 1,
+              "corruptedVideoFrames": 0
+            },
+            "approachInterval": [
+              6209.2,
+              11158.9
+            ],
+            "longAnimationFrames": [],
+            "longTasks": [],
+            "dropPercent": 0.33783783783783783,
+            "rawSummaryRecalculationMatches": true
+          },
+          "reverse": {
+            "callbackWallGapsMS": {
+              "count": 276,
+              "median": 16.69999999999891,
+              "p95": 33.29999999999927,
+              "p99": 33.399999999999636,
+              "max": 33.399999999999636,
+              "above33MS": 5,
+              "above50MS": 0,
+              "above100MS": 0,
+              "above250MS": 0
+            },
+            "rAFGapsMS": {
+              "count": 296,
+              "median": 16.69999999999891,
+              "p95": 16.700000000000728,
+              "p99": 16.799999999999272,
+              "max": 16.80000000000109,
+              "above33MS": 0,
+              "above50MS": 0,
+              "above100MS": 0,
+              "above250MS": 0
+            },
+            "qualityDelta": {
+              "totalVideoFrames": 296,
+              "droppedVideoFrames": 3,
+              "corruptedVideoFrames": 0
+            },
+            "approachInterval": [
+              11842.2,
+              16775.3
+            ],
+            "longAnimationFrames": [],
+            "longTasks": [],
+            "dropPercent": 1.0135135135135136,
+            "rawSummaryRecalculationMatches": true
+          }
+        },
+        "observedMovingCopies": {
+          "totalCopies": 8,
+          "midMovieCopies": 0,
+          "midEvents": []
+        }
+      },
+      {
+        "profile": "lean-timing-393x844-en",
+        "pass": true,
+        "noOverrides": true,
+        "actualStartupBarcode": {
+          "applicable": true,
+          "frame": 0,
+          "pairs": [
+            [
+              19,
+              242
+            ],
+            [
+              19,
+              242
+            ],
+            [
+              19,
+              242
+            ],
+            [
+              19,
+              242
+            ],
+            [
+              19,
+              242
+            ],
+            [
+              19,
+              242
+            ],
+            [
+              19,
+              242
+            ],
+            [
+              19,
+              242
+            ],
+            [
+              19,
+              242
+            ]
+          ],
+          "complementValid": true,
+          "width": 2016,
+          "height": 1280,
+          "time": 0,
+          "stampLeft": 1984
+        },
+        "actualHeldBarcode": {
+          "applicable": true,
+          "frame": 299,
+          "pairs": [
+            [
+              242,
+              19
+            ],
+            [
+              242,
+              19
+            ],
+            [
+              19,
+              242
+            ],
+            [
+              242,
+              19
+            ],
+            [
+              19,
+              242
+            ],
+            [
+              242,
+              19
+            ],
+            [
+              19,
+              242
+            ],
+            [
+              19,
+              242
+            ],
+            [
+              242,
+              19
+            ]
+          ],
+          "complementValid": true,
+          "width": 2016,
+          "height": 1280,
+          "time": 4.9766,
+          "stampLeft": 1984
+        },
+        "actualLoadedBlobSHA": "d27077c29a52dce974e400d65f6b4ff4375ba14ec74656126c29ba55ecfc2c25",
+        "computedFilterAtQ": "none",
+        "aggregateLongTasks": 0,
+        "aggregateLoAF": 0,
+        "aggregateLongTaskDetails": [],
+        "aggregateLoAFDetails": [],
+        "tracks": {
+          "forward": {
+            "callbackWallGapsMS": {
+              "count": 259,
+              "median": 16.699999999999818,
+              "p95": 33.399999999999636,
+              "p99": 33.40000000000093,
+              "max": 33.400000000001455,
+              "above33MS": 17,
+              "above50MS": 0,
+              "above100MS": 0,
+              "above250MS": 0
+            },
+            "rAFGapsMS": {
+              "count": 297,
+              "median": 16.699999999999818,
+              "p95": 16.700000000000728,
+              "p99": 16.80000000000109,
+              "max": 16.80000000000109,
+              "above33MS": 0,
+              "above50MS": 0,
+              "above100MS": 0,
+              "above250MS": 0
+            },
+            "qualityDelta": {
+              "totalVideoFrames": 296,
+              "droppedVideoFrames": 1,
+              "corruptedVideoFrames": 0
+            },
+            "approachInterval": [
+              5937.4,
+              10887.1
+            ],
+            "longAnimationFrames": [],
+            "longTasks": [],
+            "dropPercent": 0.33783783783783783,
+            "rawSummaryRecalculationMatches": true
+          },
+          "reverse": {
+            "callbackWallGapsMS": {
+              "count": 232,
+              "median": 16.700000000000728,
+              "p95": 33.399999999999636,
+              "p99": 33.400000000001455,
+              "max": 33.400000000001455,
+              "above33MS": 22,
+              "above50MS": 0,
+              "above100MS": 0,
+              "above250MS": 0
+            },
+            "rAFGapsMS": {
+              "count": 297,
+              "median": 16.69999999999891,
+              "p95": 16.700000000000728,
+              "p99": 16.799999999999272,
+              "max": 16.80000000000109,
+              "above33MS": 0,
+              "above50MS": 0,
+              "above100MS": 0,
+              "above250MS": 0
+            },
+            "qualityDelta": {
+              "totalVideoFrames": 296,
+              "droppedVideoFrames": 0,
+              "corruptedVideoFrames": 0
+            },
+            "approachInterval": [
+              11570.4,
+              16520.2
+            ],
+            "longAnimationFrames": [],
+            "longTasks": [],
+            "dropPercent": 0.0,
+            "rawSummaryRecalculationMatches": true
+          }
+        },
+        "observedMovingCopies": {
+          "totalCopies": 8,
+          "midMovieCopies": 0,
+          "midEvents": []
+        }
+      }
+    ]
+  },
+  "performanceJudgment": {
+    "boundedPass": true,
+    "basis": "ProductionPwithoutQAoverrides: desktop1/296forward+3/296reverse drops; phone1/296forward+0/296reverse; no corruption. AllfourrAFtracksmedian/p95~16.7ms,max16.8ms,nomotionLoAF/LongTask. Callbackgapsremainup to33.4mswithnonzeromulti-intervalcounts; no>50msgaps. Freshactual0/299+loadedD270andmovingheroreturnpass.",
+    "aggregateQualification": "Desktopaggregatecontains1LoAFand1LongTaskoutside motiontracks; phoneaggregate0/0. ZeroappliesonlylistedmotiontrackLoAF/LongTask counts, notwholeapplicationoruniversalperformance. Nonzeroframedrops/callbackgaps retained.",
+    "comparison": "DesktopmatchesN/R10B1F3R andO3F4R isnearbysmallvariation; phoneP1F0R vsO1F3R/N2F5R. PreservedM156F146Rdesktop bottleneck absentinthesePleanruns; samefilmMgeometryplaincontrol14drops remains historicalcausalcontext. No statisticalequivalence/universal60Hzclaim fromsingleprofiles.",
+    "notClaimed": "Nozerojank/perfect60Hz/physicalSafari/OSbackground/browserGPUtotalmemory guarantee. No global27orpublicationapproval."
+  },
+  "observedCoverAllocation": {
+    "receipts": [
+      {
+        "path": "judge/candidate-r10p/normal/FLOW.json",
+        "beforeAfterExactP": true,
+        "scope": "Allocation snapshot intake only; static200pixel/oracle adjudication belongs its published independent receipt."
+      },
+      {
+        "path": "judge/candidate-r10p/remaining/dpr2/FLOW.json",
+        "beforeAfterExactP": true,
+        "scope": "Allocation snapshot intake only; static200pixel/oracle adjudication belongs its published independent receipt."
+      },
+      {
+        "path": "judge/candidate-r10p/remaining/short/FLOW.json",
+        "beforeAfterExactP": true,
+        "scope": "Allocation snapshot intake only; static200pixel/oracle adjudication belongs its published independent receipt."
+      },
+      {
+        "path": "judge/candidate-r10p/remaining/font200/FONT200.json",
+        "beforeAfterExactP": true,
+        "scope": "Allocation snapshot intake only; static200pixel/oracle adjudication belongs its published independent receipt."
+      },
+      {
+        "path": "judge/candidate-r10p/remaining/static200/STATIC200.json",
+        "beforeAfterExactP": true,
+        "scope": "Allocation snapshot intake only; static200pixel/oracle adjudication belongs its published independent receipt."
+      }
+    ],
+    "allComparedBindingsExactP": true,
+    "snapshots": [
+      {
+        "path": "judge/candidate-r10p/normal/FLOW.json",
+        "profile": "flow-393x844-es",
+        "viewport": [
+          393,
+          844
+        ],
+        "DPR": 1,
+        "width": 393,
+        "height": 844,
+        "backingBytes": 1326768,
+        "bytesMatchRGBA": true,
+        "source": "entry-a0-gate-16",
+        "projection": "-439.1076572201141,69.58922666649744,0.6735159849057429",
+        "stage": "presented"
+      },
+      {
+        "path": "judge/candidate-r10p/normal/FLOW.json",
+        "profile": "flow-393x844-es",
+        "viewport": [
+          393,
+          844
+        ],
+        "DPR": 1,
+        "width": 393,
+        "height": 844,
+        "backingBytes": 1326768,
+        "bytesMatchRGBA": true,
+        "source": "entry-a0-gate-16",
+        "projection": "-439.1076572201141,69.58922666649744,0.6735159849057429",
+        "stage": null
+      },
+      {
+        "path": "judge/candidate-r10p/normal/FLOW.json",
+        "profile": "flow-393x844-es",
+        "viewport": [
+          393,
+          844
+        ],
+        "DPR": 1,
+        "width": 393,
+        "height": 844,
+        "backingBytes": 1326768,
+        "bytesMatchRGBA": true,
+        "source": "entry-a0-gate-16",
+        "projection": "-439.1076572201141,69.58922666649744,0.6735159849057429",
+        "stage": "settling"
+      },
+      {
+        "path": "judge/candidate-r10p/normal/FLOW.json",
+        "profile": "flow-393x844-en",
+        "viewport": [
+          393,
+          844
+        ],
+        "DPR": 1,
+        "width": 393,
+        "height": 844,
+        "backingBytes": 1326768,
+        "bytesMatchRGBA": true,
+        "source": "entry-a0-gate-16",
+        "projection": "-439.1076572201141,69.58922666649744,0.6735159849057429",
+        "stage": "presented"
+      },
+      {
+        "path": "judge/candidate-r10p/normal/FLOW.json",
+        "profile": "flow-393x844-en",
+        "viewport": [
+          393,
+          844
+        ],
+        "DPR": 1,
+        "width": 393,
+        "height": 844,
+        "backingBytes": 1326768,
+        "bytesMatchRGBA": true,
+        "source": "entry-a0-gate-16",
+        "projection": "-439.1076572201141,69.58922666649744,0.6735159849057429",
+        "stage": null
+      },
+      {
+        "path": "judge/candidate-r10p/normal/FLOW.json",
+        "profile": "flow-393x844-en",
+        "viewport": [
+          393,
+          844
+        ],
+        "DPR": 1,
+        "width": 393,
+        "height": 844,
+        "backingBytes": 1326768,
+        "bytesMatchRGBA": true,
+        "source": "entry-a0-gate-16",
+        "projection": "-439.1076572201141,69.58922666649744,0.6735159849057429",
+        "stage": "settling"
+      },
+      {
+        "path": "judge/candidate-r10p/normal/FLOW.json",
+        "profile": "flow-1440x900-en",
+        "viewport": [
+          1440,
+          900
+        ],
+        "DPR": 1,
+        "width": 1440,
+        "height": 900,
+        "backingBytes": 5184000,
+        "bytesMatchRGBA": true,
+        "source": "entry-a0-gate-16",
+        "projection": "-75.23776498160123,9.092563214537563,0.8426666048334629",
+        "stage": "presented"
+      },
+      {
+        "path": "judge/candidate-r10p/normal/FLOW.json",
+        "profile": "flow-1440x900-en",
+        "viewport": [
+          1440,
+          900
+        ],
+        "DPR": 1,
+        "width": 1440,
+        "height": 900,
+        "backingBytes": 5184000,
+        "bytesMatchRGBA": true,
+        "source": "entry-a0-gate-16",
+        "projection": "-75.23776498160123,9.092563214537563,0.8426666048334629",
+        "stage": null
+      },
+      {
+        "path": "judge/candidate-r10p/normal/FLOW.json",
+        "profile": "flow-1440x900-en",
+        "viewport": [
+          1440,
+          900
+        ],
+        "DPR": 1,
+        "width": 1440,
+        "height": 900,
+        "backingBytes": 5184000,
+        "bytesMatchRGBA": true,
+        "source": "entry-a0-gate-16",
+        "projection": "-75.23776498160123,9.092563214537563,0.8426666048334629",
+        "stage": "locking-pose"
+      },
+      {
+        "path": "judge/candidate-r10p/normal/FLOW.json",
+        "profile": "flow-1440x900-es",
+        "viewport": [
+          1440,
+          900
+        ],
+        "DPR": 1,
+        "width": 1440,
+        "height": 900,
+        "backingBytes": 5184000,
+        "bytesMatchRGBA": true,
+        "source": "entry-a0-gate-16",
+        "projection": "-75.23776498160123,9.092563214537563,0.8426666048334629",
+        "stage": "presented"
+      },
+      {
+        "path": "judge/candidate-r10p/normal/FLOW.json",
+        "profile": "flow-1440x900-es",
+        "viewport": [
+          1440,
+          900
+        ],
+        "DPR": 1,
+        "width": 1440,
+        "height": 900,
+        "backingBytes": 5184000,
+        "bytesMatchRGBA": true,
+        "source": "entry-a0-gate-16",
+        "projection": "-75.23776498160123,9.092563214537563,0.8426666048334629",
+        "stage": null
+      },
+      {
+        "path": "judge/candidate-r10p/normal/FLOW.json",
+        "profile": "flow-1440x900-es",
+        "viewport": [
+          1440,
+          900
+        ],
+        "DPR": 1,
+        "width": 1440,
+        "height": 900,
+        "backingBytes": 5184000,
+        "bytesMatchRGBA": true,
+        "source": "entry-a0-gate-16",
+        "projection": "-75.23776498160123,9.092563214537563,0.8426666048334629",
+        "stage": "locking-pose"
+      },
+      {
+        "path": "judge/candidate-r10p/remaining/dpr2/FLOW.json",
+        "profile": "flow-393x844-en",
+        "viewport": [
+          393,
+          844
+        ],
+        "DPR": 2,
+        "width": 786,
+        "height": 1688,
+        "backingBytes": 5307072,
+        "bytesMatchRGBA": true,
+        "source": "entry-a0-gate-16",
+        "projection": "-439.1076572201141,69.58922666649744,0.6735159849057429",
+        "stage": "presented"
+      },
+      {
+        "path": "judge/candidate-r10p/remaining/dpr2/FLOW.json",
+        "profile": "flow-393x844-en",
+        "viewport": [
+          393,
+          844
+        ],
+        "DPR": 2,
+        "width": 786,
+        "height": 1688,
+        "backingBytes": 5307072,
+        "bytesMatchRGBA": true,
+        "source": "entry-a0-gate-16",
+        "projection": "-439.1076572201141,69.58922666649744,0.6735159849057429",
+        "stage": null
+      },
+      {
+        "path": "judge/candidate-r10p/remaining/dpr2/FLOW.json",
+        "profile": "flow-393x844-en",
+        "viewport": [
+          393,
+          844
+        ],
+        "DPR": 2,
+        "width": 786,
+        "height": 1688,
+        "backingBytes": 5307072,
+        "bytesMatchRGBA": true,
+        "source": "entry-a0-gate-16",
+        "projection": "-439.1076572201141,69.58922666649744,0.6735159849057429",
+        "stage": "settling"
+      },
+      {
+        "path": "judge/candidate-r10p/remaining/dpr2/FLOW.json",
+        "profile": "flow-393x844-es",
+        "viewport": [
+          393,
+          844
+        ],
+        "DPR": 2,
+        "width": 786,
+        "height": 1688,
+        "backingBytes": 5307072,
+        "bytesMatchRGBA": true,
+        "source": "entry-a0-gate-16",
+        "projection": "-439.1076572201141,69.58922666649744,0.6735159849057429",
+        "stage": "presented"
+      },
+      {
+        "path": "judge/candidate-r10p/remaining/dpr2/FLOW.json",
+        "profile": "flow-393x844-es",
+        "viewport": [
+          393,
+          844
+        ],
+        "DPR": 2,
+        "width": 786,
+        "height": 1688,
+        "backingBytes": 5307072,
+        "bytesMatchRGBA": true,
+        "source": "entry-a0-gate-16",
+        "projection": "-439.1076572201141,69.58922666649744,0.6735159849057429",
+        "stage": null
+      },
+      {
+        "path": "judge/candidate-r10p/remaining/dpr2/FLOW.json",
+        "profile": "flow-393x844-es",
+        "viewport": [
+          393,
+          844
+        ],
+        "DPR": 2,
+        "width": 786,
+        "height": 1688,
+        "backingBytes": 5307072,
+        "bytesMatchRGBA": true,
+        "source": "entry-a0-gate-16",
+        "projection": "-439.1076572201141,69.58922666649744,0.6735159849057429",
+        "stage": "locking-pose"
+      },
+      {
+        "path": "judge/candidate-r10p/remaining/short/FLOW.json",
+        "profile": "flow-393x724-en",
+        "viewport": [
+          393,
+          724
+        ],
+        "DPR": 1,
+        "width": 393,
+        "height": 724,
+        "backingBytes": 1138128,
+        "bytesMatchRGBA": true,
+        "source": "entry-a0-gate-16",
+        "projection": "-314.9022669705106,78.44519637276349,0.5419028509318173",
+        "stage": "presented"
+      },
+      {
+        "path": "judge/candidate-r10p/remaining/short/FLOW.json",
+        "profile": "flow-393x724-en",
+        "viewport": [
+          393,
+          724
+        ],
+        "DPR": 1,
+        "width": 393,
+        "height": 724,
+        "backingBytes": 1138128,
+        "bytesMatchRGBA": true,
+        "source": "entry-a0-gate-16",
+        "projection": "-314.9022669705106,78.44519637276349,0.5419028509318173",
+        "stage": null
+      },
+      {
+        "path": "judge/candidate-r10p/remaining/short/FLOW.json",
+        "profile": "flow-393x724-en",
+        "viewport": [
+          393,
+          724
+        ],
+        "DPR": 1,
+        "width": 393,
+        "height": 724,
+        "backingBytes": 1138128,
+        "bytesMatchRGBA": true,
+        "source": "entry-a0-gate-16",
+        "projection": "-314.9022669705106,78.44519637276349,0.5419028509318173",
+        "stage": "locking-pose"
+      },
+      {
+        "path": "judge/candidate-r10p/remaining/short/FLOW.json",
+        "profile": "flow-393x724-es",
+        "viewport": [
+          393,
+          724
+        ],
+        "DPR": 1,
+        "width": 393,
+        "height": 724,
+        "backingBytes": 1138128,
+        "bytesMatchRGBA": true,
+        "source": "entry-a0-gate-16",
+        "projection": "-314.9022669705106,78.44519637276349,0.5419028509318173",
+        "stage": "presented"
+      },
+      {
+        "path": "judge/candidate-r10p/remaining/short/FLOW.json",
+        "profile": "flow-393x724-es",
+        "viewport": [
+          393,
+          724
+        ],
+        "DPR": 1,
+        "width": 393,
+        "height": 724,
+        "backingBytes": 1138128,
+        "bytesMatchRGBA": true,
+        "source": "entry-a0-gate-16",
+        "projection": "-314.9022669705106,78.44519637276349,0.5419028509318173",
+        "stage": null
+      },
+      {
+        "path": "judge/candidate-r10p/remaining/short/FLOW.json",
+        "profile": "flow-393x724-es",
+        "viewport": [
+          393,
+          724
+        ],
+        "DPR": 1,
+        "width": 393,
+        "height": 724,
+        "backingBytes": 1138128,
+        "bytesMatchRGBA": true,
+        "source": "entry-a0-gate-16",
+        "projection": "-314.9022669705106,78.44519637276349,0.5419028509318173",
+        "stage": "locking-pose"
+      },
+      {
+        "path": "judge/candidate-r10p/remaining/font200/FONT200.json",
+        "profile": "font200-en-393x844",
+        "viewport": [
+          393,
+          844
+        ],
+        "DPR": 1,
+        "width": 393,
+        "height": 844,
+        "backingBytes": 1326768,
+        "bytesMatchRGBA": true,
+        "source": "entry-a0-gate-16",
+        "projection": "-439.1076572201141,69.58922666649744,0.6735159849057429",
+        "stage": null
+      },
+      {
+        "path": "judge/candidate-r10p/remaining/font200/FONT200.json",
+        "profile": "font200-es-393x844",
+        "viewport": [
+          393,
+          844
+        ],
+        "DPR": 1,
+        "width": 393,
+        "height": 844,
+        "backingBytes": 1326768,
+        "bytesMatchRGBA": true,
+        "source": "entry-a0-gate-16",
+        "projection": "-439.1076572201141,69.58922666649744,0.6735159849057429",
+        "stage": null
+      },
+      {
+        "path": "judge/candidate-r10p/remaining/font200/FONT200.json",
+        "profile": "font200-en-1440x900",
+        "viewport": [
+          1440,
+          900
+        ],
+        "DPR": 1,
+        "width": 1440,
+        "height": 900,
+        "backingBytes": 5184000,
+        "bytesMatchRGBA": true,
+        "source": "entry-a0-gate-16",
+        "projection": "-75.23776498160123,9.092563214537563,0.8426666048334629",
+        "stage": null
+      },
+      {
+        "path": "judge/candidate-r10p/remaining/font200/FONT200.json",
+        "profile": "font200-es-1440x900",
+        "viewport": [
+          1440,
+          900
+        ],
+        "DPR": 1,
+        "width": 1440,
+        "height": 900,
+        "backingBytes": 5184000,
+        "bytesMatchRGBA": true,
+        "source": "entry-a0-gate-16",
+        "projection": "-75.23776498160123,9.092563214537563,0.8426666048334629",
+        "stage": null
+      }
+    ],
+    "maxObservedRGBABytes": 5307072,
+    "maxObservedExample": {
+      "path": "judge/candidate-r10p/remaining/dpr2/FLOW.json",
+      "profile": "flow-393x844-en",
+      "viewport": [
+        393,
+        844
+      ],
+      "DPR": 2,
+      "width": 786,
+      "height": 1688,
+      "backingBytes": 5307072,
+      "bytesMatchRGBA": true,
+      "source": "entry-a0-gate-16",
+      "projection": "-439.1076572201141,69.58922666649744,0.6735159849057429",
+      "stage": "presented"
+    },
+    "actualDPR2Examples": [
+      {
+        "path": "judge/candidate-r10p/remaining/dpr2/FLOW.json",
+        "profile": "flow-393x844-en",
+        "viewport": [
+          393,
+          844
+        ],
+        "DPR": 2,
+        "width": 786,
+        "height": 1688,
+        "backingBytes": 5307072,
+        "bytesMatchRGBA": true,
+        "source": "entry-a0-gate-16",
+        "projection": "-439.1076572201141,69.58922666649744,0.6735159849057429",
+        "stage": "presented"
+      },
+      {
+        "path": "judge/candidate-r10p/remaining/dpr2/FLOW.json",
+        "profile": "flow-393x844-en",
+        "viewport": [
+          393,
+          844
+        ],
+        "DPR": 2,
+        "width": 786,
+        "height": 1688,
+        "backingBytes": 5307072,
+        "bytesMatchRGBA": true,
+        "source": "entry-a0-gate-16",
+        "projection": "-439.1076572201141,69.58922666649744,0.6735159849057429",
+        "stage": null
+      },
+      {
+        "path": "judge/candidate-r10p/remaining/dpr2/FLOW.json",
+        "profile": "flow-393x844-en",
+        "viewport": [
+          393,
+          844
+        ],
+        "DPR": 2,
+        "width": 786,
+        "height": 1688,
+        "backingBytes": 5307072,
+        "bytesMatchRGBA": true,
+        "source": "entry-a0-gate-16",
+        "projection": "-439.1076572201141,69.58922666649744,0.6735159849057429",
+        "stage": "settling"
+      },
+      {
+        "path": "judge/candidate-r10p/remaining/dpr2/FLOW.json",
+        "profile": "flow-393x844-es",
+        "viewport": [
+          393,
+          844
+        ],
+        "DPR": 2,
+        "width": 786,
+        "height": 1688,
+        "backingBytes": 5307072,
+        "bytesMatchRGBA": true,
+        "source": "entry-a0-gate-16",
+        "projection": "-439.1076572201141,69.58922666649744,0.6735159849057429",
+        "stage": "presented"
+      },
+      {
+        "path": "judge/candidate-r10p/remaining/dpr2/FLOW.json",
+        "profile": "flow-393x844-es",
+        "viewport": [
+          393,
+          844
+        ],
+        "DPR": 2,
+        "width": 786,
+        "height": 1688,
+        "backingBytes": 5307072,
+        "bytesMatchRGBA": true,
+        "source": "entry-a0-gate-16",
+        "projection": "-439.1076572201141,69.58922666649744,0.6735159849057429",
+        "stage": null
+      },
+      {
+        "path": "judge/candidate-r10p/remaining/dpr2/FLOW.json",
+        "profile": "flow-393x844-es",
+        "viewport": [
+          393,
+          844
+        ],
+        "DPR": 2,
+        "width": 786,
+        "height": 1688,
+        "backingBytes": 5307072,
+        "bytesMatchRGBA": true,
+        "source": "entry-a0-gate-16",
+        "projection": "-439.1076572201141,69.58922666649744,0.6735159849057429",
+        "stage": "locking-pose"
+      }
+    ],
+    "allRecordedBytesMatchWidthHeight4": true,
+    "bounds": "ObservedphoneDPR2 cover786x1688=5,307,072B; desktop1440x900DPR1=5,184,000B. DesktopDPR2computed2160x1350=11,664,000B was not separately measured here. Formula remainsmax(1,min(DPR,2,2160/w,3840/h)); minimum1 meansno universal2160x3840physicalcap. Allocation arithmeticdoesnotmeasureGPU/decoder/wholebrowserheap. Dynamiccache/reallocationcontract is source-reviewed; no dedicatedviewport-resize-browserallocationcase is claimed."
+  },
+  "preservedFailuresAndControls": {
+    "Mfailed": "judge/candidate-r10m/lean-actual/LEAN-TIMING.json and M-PERFORMANCE-BLOCKER.json remain product performanceFAIL despite lifecyclepass.",
+    "Mdiagnostics": "Samefilmandgeometryplaincontrol14drops; video-onlyfilternone partial108F/92R; allA-surfacesnone diagnostic1F/3R. These motivate CSS scope but are not productionNacceptance.",
+    "pixelScope": "MbaselinevsQA-all-surfacesnone Q299/E147 full1440x900pixelarrays0changed (backlight-identity-pair/PAIR-PIXEL-BOUNDS.json). This is bounded static two-state evidence; currentNfullmovingvisual review remains separate.",
+    "R9failed": "R9desktop123/296drops vs7/296plain with9\u201312msmoving2Dreadback remains failure; no CDP excuse.",
+    "priorN": "resource-final/R10N-RESOURCE-SOURCE-AND-LEAN-INTERIM.json and allNreceipts preserved; N is not promoted as O runtime evidence.",
+    "Ofailure": "ExactOESsystemToppausedclock.270833\u2192.2736lockingtimeout remainsrealproductFAIL inremaining-normal-onward/normal/FLOW*.json andresource-final/R10O-ES-RETURN-READINESS-FAILURE-ASSESSMENT.json. Pownsamefailedroute4normalpasses isnewactualevidence, notwaiver/relabelingO."
+  },
+  "pendingActuals": [],
+  "actions": "Read-onlyproducedreceipts includingreturninputJSONonce andcompactfault/native/default/allocationJSON; retainedprioracceptedPsource+normal+leanRAWrecalculation withoutrepeating. FinalQAartifactwriteandoneSHA forhandoff; no productedit/browser/build/test/mediajob.",
+  "finalPass": true,
+  "ownScopePending": [],
+  "intakePolicy": "Previously accepted exactP17sourcehash/normal98/leanRAWrecalculation retained unchanged. No rescan/rebenchmark; this finalintake checks producedfault/native/default/input/allocationreceipts. Oactualfailure remains historicalfailure.",
+  "actualFaultNativeAndDefaultReceipts": {
+    "allExactPAndPass": true,
+    "receipts": [
+      {
+        "path": "judge/candidate-r10p/remaining-after-keyboard/faults/FAULTS.json",
+        "beforeAfterExactP": true,
+        "allBrowsersClosed": true,
+        "pass": true,
+        "scope": null,
+        "rows": [
+          {
+            "name": "fault-primary-unavailable-en-393x844",
+            "pass": true,
+            "checks": [
+              {
+                "name": "Actual selected source requests were blocked by the fault fixture",
+                "pass": true
+              },
+              {
+                "name": "Fault recovers within bounded16s",
+                "pass": true
+              },
+              {
+                "name": "Recovery selects approved decoded native B02 with readable meaning",
+                "pass": true
+              },
+              {
+                "name": "Recovery releases real onward scrolling",
+                "pass": true
+              }
+            ]
+          },
+          {
+            "name": "fault-metadata-only-en-393x844",
+            "pass": true,
+            "checks": [
+              {
+                "name": "Fault recovers within bounded16s",
+                "pass": true
+              },
+              {
+                "name": "Recovery selects approved decoded native B02 with readable meaning",
+                "pass": true
+              },
+              {
+                "name": "Recovery releases real onward scrolling",
+                "pass": true
+              }
+            ]
+          },
+          {
+            "name": "fault-primary-unavailable-es-1440x900",
+            "pass": true,
+            "checks": [
+              {
+                "name": "Actual selected source requests were blocked by the fault fixture",
+                "pass": true
+              },
+              {
+                "name": "Fault recovers within bounded16s",
+                "pass": true
+              },
+              {
+                "name": "Recovery selects approved decoded native B02 with readable meaning",
+                "pass": true
+              },
+              {
+                "name": "Recovery releases real onward scrolling",
+                "pass": true
+              }
+            ]
+          },
+          {
+            "name": "fault-metadata-only-es-1440x900",
+            "pass": true,
+            "checks": [
+              {
+                "name": "Fault recovers within bounded16s",
+                "pass": true
+              },
+              {
+                "name": "Recovery selects approved decoded native B02 with readable meaning",
+                "pass": true
+              },
+              {
+                "name": "Recovery releases real onward scrolling",
+                "pass": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "path": "judge/candidate-r10p/remaining-after-keyboard/starvation/NATIVE-PACKET-STARVATION.json",
+        "beforeAfterExactP": true,
+        "allBrowsersClosed": true,
+        "pass": true,
+        "scope": "Bounded targeted actual callback-chain starvation; product callback and native1x movie remain running.",
+        "rows": [
+          {
+            "name": "watchFocus-only-starvation-393x844-en",
+            "pass": true,
+            "checks": [
+              {
+                "name": "Only actual watchFocus callback chain was suppressed after motion",
+                "pass": true
+              },
+              {
+                "name": "Missing same-primary camera presentation triggers bounded recovery",
+                "pass": true
+              },
+              {
+                "name": "Native-packet recovery releases actual onward scrolling",
+                "pass": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "path": "judge/candidate-r10p/remaining-after-keyboard/queued/NATIVE-QUEUED-EPOCH.json",
+        "beforeAfterExactP": true,
+        "allBrowsersClosed": true,
+        "pass": true,
+        "scope": "One actual primary watchFocus callback held near terminal then delivered after fresh source/seek epoch; player native callbacks remain untouched.",
+        "rows": [
+          {
+            "name": "queued-old-watchFocus-after-seek-en-phone",
+            "pass": true,
+            "checks": [
+              {
+                "name": "Forward still reaches actual299 with one terminal camera packet queued",
+                "pass": true
+              },
+              {
+                "name": "Old actual callback was delivered only after forward decoder seeks fresh0",
+                "pass": true
+              },
+              {
+                "name": "Queued old epoch never jumps the fresh source0 camera to its old frame",
+                "pass": true
+              },
+              {
+                "name": "Replay keeps native1x and reaches actual299 without static recovery",
+                "pass": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "path": "judge/candidate-r10p/remaining-after-keyboard/pause/NATIVE-PAUSE-RESUME.json",
+        "beforeAfterExactP": true,
+        "allBrowsersClosed": true,
+        "pass": true,
+        "scope": "Actual paused native media held across CDP page lifecycle freeze/resume, with visibilityState recorded. No claim of physical OS/Safari background-tab behavior.",
+        "rows": [
+          {
+            "name": "actual-native-pause-page-freeze-resume-en-phone",
+            "pass": true,
+            "checks": [
+              {
+                "name": "Native movie genuinely stays paused through the page freeze interval",
+                "pass": true
+              },
+              {
+                "name": "Resume retains original native1x and actual299 without false static recovery",
+                "pass": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "path": "judge/candidate-r10p/remaining-after-keyboard/defaults/DEFAULTS.json",
+        "beforeAfterExactP": true,
+        "allBrowsersClosed": true,
+        "pass": true,
+        "scope": null,
+        "rows": [
+          {
+            "name": "default-en-393x844",
+            "pass": true,
+            "checks": [
+              {
+                "name": "direct keeps normal source ownership",
+                "pass": true
+              },
+              {
+                "name": "direct keeps native owner-selected Topaz",
+                "pass": true
+              },
+              {
+                "name": "direct active loaded Topaz Blob matches preserved delivery manifest",
+                "pass": true
+              },
+              {
+                "name": "direct has no original packed/native source context leak",
+                "pass": true
+              },
+              {
+                "name": "direct retains accepted held/copy composition",
+                "pass": true
+              },
+              {
+                "name": "afterReviewHome keeps normal source ownership",
+                "pass": true
+              },
+              {
+                "name": "afterReviewHome keeps native owner-selected Topaz",
+                "pass": true
+              },
+              {
+                "name": "afterReviewHome active loaded Topaz Blob matches preserved delivery manifest",
+                "pass": true
+              },
+              {
+                "name": "afterReviewHome has no original packed/native source context leak",
+                "pass": true
+              },
+              {
+                "name": "afterReviewHome retains accepted held/copy composition",
+                "pass": true
+              },
+              {
+                "name": "Review context is confined to explicit route",
+                "pass": true
+              }
+            ]
+          },
+          {
+            "name": "default-es-1440x900",
+            "pass": true,
+            "checks": [
+              {
+                "name": "direct keeps normal source ownership",
+                "pass": true
+              },
+              {
+                "name": "direct keeps native owner-selected Topaz",
+                "pass": true
+              },
+              {
+                "name": "direct active loaded Topaz Blob matches preserved delivery manifest",
+                "pass": true
+              },
+              {
+                "name": "direct has no original packed/native source context leak",
+                "pass": true
+              },
+              {
+                "name": "direct retains accepted held/copy composition",
+                "pass": true
+              },
+              {
+                "name": "afterReviewHome keeps normal source ownership",
+                "pass": true
+              },
+              {
+                "name": "afterReviewHome keeps native owner-selected Topaz",
+                "pass": true
+              },
+              {
+                "name": "afterReviewHome active loaded Topaz Blob matches preserved delivery manifest",
+                "pass": true
+              },
+              {
+                "name": "afterReviewHome has no original packed/native source context leak",
+                "pass": true
+              },
+              {
+                "name": "afterReviewHome retains accepted held/copy composition",
+                "pass": true
+              },
+              {
+                "name": "Review context is confined to explicit route",
+                "pass": true
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "judgment": {
+      "primaryUnavailableAndMetadataOnly": "FourphoneEN/desktopEScases recover to decodedapprovedB02/readablemeaning and release actualonwardscroll. Blockedprimary requests verified; primaryunavailable1.086/1.095s, metadataonly7.319/7.326s. These are primaryA faults, not separate returnheroH unavailable/stalled tests.",
+      "starvation": "OnlyactualwatchFocuspacket chain suppressed whileothernativecallbackscontinue; boundedstaticrecovery/onwardscroll succeeds. Afterrecoveryownershipnone/sourceProvenanceunavailable disqualify retainedStatusready/oldPresentedFrame as currentproof.",
+      "queuedEpoch": "Oldgenuinepacketmedia4.75 queuedthen deliveredafterforwardseek0(videoTime0,phasehero). Earlyreplaycamera0..14 neverjumpsoldframe; native1xreplayactual299 retained.",
+      "pauseFreeze": "Actualnative source holds paused1.0387s acrossCDPfreeze; resume1x to freshactual299 withoutfalserecovery. visibilityState remainedvisible, so no physicalOS/Safarihidden-backgroundclaim.",
+      "defaults": "Directhomeandreview\u2192home bothENphone/ESdesktop retain ownerTopaz2160x2880 actualactiveBlobSHA27368948ef057909eb438d75f5d9a947a826a48909ffc14eb8a778acc5052fb6 matchingpreservedmanifest. Originalbridgecount0/topazcount1; scopedreviewcontextdoesnotleak."
+    }
+  },
+  "actualReturnInputAndPauseOwnership": {
+    "path": "judge/candidate-r10p/return-input-five/RETURN-INPUT-EDGES.json",
+    "beforeAfterExactP": true,
+    "all5Pass": true,
+    "allBrowsersClosed": true,
+    "checks": 24,
+    "rows": [
+      {
+        "name": "touch-crosses-release",
+        "pass": true,
+        "checks": 5,
+        "actualFresh299": true,
+        "timingExercised": true,
+        "nativeMovingSamples": 295,
+        "ownershipViolations": 0
+      },
+      {
+        "name": "fresh-after-cover",
+        "pass": true,
+        "checks": 5,
+        "actualFresh299": true,
+        "timingExercised": true,
+        "nativeMovingSamples": 294,
+        "ownershipViolations": 0
+      },
+      {
+        "name": "fresh-during-reverse-cover",
+        "pass": true,
+        "checks": 6,
+        "actualFresh299": true,
+        "timingExercised": true,
+        "nativeMovingSamples": 592,
+        "ownershipViolations": 0,
+        "hiddenBiomarkerLabelSamples": 350,
+        "labelViolations": 0
+      },
+      {
+        "name": "owner-pause-top",
+        "pass": true,
+        "checks": 4,
+        "afterReleasePausedTimeBeforeAndAfter": 0.270833,
+        "stableHoldMS": "greater than600 reported by completed actual harness",
+        "onlyTrustedExplicitResumeMoves": true,
+        "ownershipViolations": 0
+      },
+      {
+        "name": "owner-pause-reverse",
+        "pass": true,
+        "checks": 4,
+        "afterReleasePausedTimeBeforeAndAfter": 0.270833,
+        "stableHoldMS": "greater than600 reported by completed actual harness",
+        "onlyTrustedExplicitResumeMoves": true,
+        "ownershipViolations": 0
+      }
+    ],
+    "inspection": "ExistingcompleteJSONreceipt inspectedonce; its trustedtiming/checkdata andexactruntimeBefore/After verified. Noprivateproductfunctions/syntheticDOMinput; missedtimingisnotpass. SeparateRAWnotrescanned.",
+    "judgment": "Freshtrustedgesture acrossfade release, aftercover duringlabelreturn, andduringfullreversecover eachcausesexactlyonenewentry\u2192freshactual299 withoutadvancingevidence/ownershipviolation. OwnerPauseTop/reverse remains pausedaftercover release; explicitResume aloneadvances. This empiricallysupports ownedpausereleasepreserving userownership."
+  },
+  "cleanupJudgment": {
+    "passForBoundedSourceAndActualNavigationScope": true,
+    "sourceContract": "OnecachedstaticentryPlate-to-viewportcovercopy perlayout/projection/DPR/rasterkey. No movingnativevideo\u21922D copy. AtmostonetrackedreturnrVFC,trackedpaintSet,onefadetimer,onependingintent,oneposelock/listener. Cancel invalidates epoch/callback/receipt, clears paints/timer/intent/listener andhidescover. Dispose shrinkscover/probe/output1x1; ordinaryownedresume checks sameepoch/source/node,visible,uncut,ownerPausefalse. HookabortsfetchandrevokesonlyownBlobURL onsourcechange/unmount, withpostblobabortguard.",
+    "actualSupport": "Repeatednormal/top/reverse/freshreplay, userPauseTop/reverse, sourceepochdeliveryfault, starvationrecovery andreview\u2192homedefaultnavigation pass withoutstuckcover/state-contextleak inlistedreceipts.",
+    "notMeasured": "No browserheap/GPUmemoryallocationorBlobURLregistry leak measurement; sourcecleanupcontract is not a0bytesmemoryclaim. Entry/holdRGBA8,294,400Beach, compressedforward+reverseBlobs9,557,747B, native/GPUdecodebuffers andstartup/recoveryfocusworker/fallbackallocations remain additional."
+  },
+  "browserActualExclusions": [
+    "ReturnheroH-unavailable andreturnheroH-stalled source/fixturedeadlinescope only; primaryA-unavailable actualtests are separate.",
+    "Explicitreturn-transactioncancel cleanup is source-extractedfixture scope; normalrepeatedflow/userPause/navigationactuals are not relabeled a dedicatedcancelbrowsercase.",
+    "PhysicalSafari/iPhone/OS-backgroundbehavior,universal60Hz/zerojank,totalGPU/heapmemory,anddedicatedviewportresize/desktopDPR2allocation are notclaimed."
+  ],
+  "sharedReleaseGates": "Resourceownscope complete. Oldmomentum/strictprecommit/keyboard andothercombined27/publication/livegates are ownedbyinteraction/solebrowser/release; thisresourceverdict doesnotgrantglobal27orpublicationapproval."
+}

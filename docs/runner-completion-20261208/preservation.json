@@ -1,0 +1,537 @@
+{
+  "reviewer": "independent final preservation reviewer",
+  "utc": "2026-12-08T09:26:02.529980+00:00",
+  "status": "PASS_BOUNDED_PRESERVATION",
+  "sourceStatus": "PASS",
+  "overallPreservationStatus": "PASS",
+  "candidateHEAD": "69a2e366d3fdcc294303757092f2e807c7be2688",
+  "uiCommit": "69a2e366d3fdcc294303757092f2e807c7be2688",
+  "bindingFingerprint": "8cefe1c0bed5c678dc96828186f1a10142377c7c1f310b8074ae841f9e517f20",
+  "bindingPath": "/workspace/eva-runner-final/QA/runner-continuation-20261208/R10P-FROZEN-BINDING.json",
+  "bindingFileSHA256": "a81d6f314141e26fcf221b71e23db6488a2ec73b862c1fd70a0ffdb1f6fda949",
+  "sourceAudit": {
+    "path": "/workspace/eva-runner-final/QA/runner-continuation-20261208/final-preservation/final/FINAL-SOURCE-REVIEW.json",
+    "script": "/workspace/eva-runner-final/QA/runner-continuation-20261208/final-preservation/final/audit.py",
+    "scriptSHA256": "6accdcee5c7d8b5f026e3527a9865812dbfcf46e44a870b0def7d33a30a97c89",
+    "checks": 22,
+    "passed": 22,
+    "failed": 0,
+    "evidence": [
+      {
+        "name": "Exact final frozen source bytes match",
+        "passed": true,
+        "uiCommit": "69a2e366d3fdcc294303757092f2e807c7be2688",
+        "fingerprint": "8cefe1c0bed5c678dc96828186f1a10142377c7c1f310b8074ae841f9e517f20",
+        "files": 17
+      },
+      {
+        "name": "Protected389 retain387 exact; two intentional original-scoped exceptions",
+        "passed": true
+      },
+      {
+        "name": "All176 historical runner assets exact by Gitblobidentity and cleanworktree",
+        "passed": true
+      },
+      {
+        "name": "Preexisting409 app/components/lib preserve404; five reviewed implementation/style exceptions",
+        "passed": true,
+        "count": 409,
+        "changed": [
+          "components/story/ReportUnderstanding.tsx",
+          "components/story/RunnerScrollArc.tsx",
+          "components/story/report-understanding.css",
+          "components/story/runner-scroll-arc.css",
+          "components/story/runner-trigger-player.ts"
+        ]
+      },
+      {
+        "name": "Shared71 ENES clinical business library sources exact",
+        "passed": true,
+        "count": 71
+      },
+      {
+        "name": "Only exactENES review routes mount defaultfalse context",
+        "passed": true,
+        "refs": [
+          "app/(english)/en/review/runner-original-continuity/page.tsx",
+          "app/(spanish)/es/review/runner-original-continuity/page.tsx"
+        ]
+      },
+      {
+        "name": "No query or storage switch selects original source",
+        "passed": true
+      },
+      {
+        "name": "DefaultTopaz policy and no original bridge default sideeffects",
+        "passed": true
+      },
+      {
+        "name": "Optional pixel proof guarded out of default terminal paths",
+        "passed": true,
+        "review": "Read full diff versus main. With omitted optionalproof, all added wait/proof paths arefalse and original terminal/ended/fallback behavior remains; Existing31test evidence inspected; this sourceonly audit doesnot rerun it."
+      },
+      {
+        "name": "components/story/runner-scroll-arc.css baseline rules exact; added rules originalonly",
+        "passed": true,
+        "addedRules": 24,
+        "removedRules": [],
+        "selectors": [
+          ".runner-arc[data-runner-source-profile=\"original-continuity\"] .runner-arc-lit-portrait",
+          ".runner-arc[data-runner-source-profile=\"original-continuity\"] .runner-arc-approach",
+          ".runner-arc[data-runner-source-profile=\"original-continuity\"][data-arc-beat=\"approach\"] .runner-arc-a-surface",
+          ".runner-arc[data-runner-source-profile=\"original-continuity\"] .runner-arc-lit-top-edge",
+          ".runner-arc[data-runner-source-profile=\"original-continuity\"] .runner-arc-lit-field",
+          ".runner-arc[data-runner-source-profile=\"original-continuity\"] :is(.runner-arc-question,.runner-arc-evidence)",
+          ".runner-arc[data-runner-source-profile=\"original-continuity\"] .runner-arc-value",
+          ".runner-arc-controls[data-original-runner-review=\"true\"]",
+          ".runner-arc[data-original-runner-packed=\"true\"] .runner-arc-approach>video.runner-arc-a-surface",
+          ".runner-arc[data-original-native-composite=\"true\"] .runner-arc-approach>video.runner-arc-a-surface",
+          ".runner-arc[data-original-native-composite=\"true\"][data-arc-mode=\"trigger\"] .runner-arc-approach>.runner-arc-a-surface",
+          ".runner-arc[data-original-native-composite=\"true\"][data-native-a-direction=\"forward\"] .runner-arc-approach>video:not(.runner-arc-approach-return)",
+          ".runner-arc[data-original-native-composite=\"true\"][data-native-a-direction=\"forward\"] .runner-arc-approach>video.runner-arc-approach-return",
+          ".runner-arc[data-original-native-composite=\"true\"][data-native-a-direction=\"reverse\"] .runner-arc-approach>video:not(.runner-arc-approach-return)",
+          ".runner-arc[data-original-native-composite=\"true\"][data-native-a-direction=\"reverse\"] .runner-arc-approach>video.runner-arc-approach-return",
+          ".runner-arc[data-original-native-composite=\"true\"][data-native-a-held=\"true\"] .runner-arc-approach>.runner-arc-entry.runner-arc-a-surface:not(.runner-held-approach)",
+          ".runner-arc[data-original-native-composite=\"true\"][data-native-a-held=\"true\"][data-held-approach=\"true\"] .runner-arc-approach>.runner-held-approach",
+          ".runner-arc[data-runner-source-profile=\"original-continuity\"][data-arc-stat-layout=\"stack\"] .runner-arc-evidence li",
+          ".runner-arc[data-runner-source-profile=\"original-continuity\"] .runner-arc-question:focus-visible",
+          ".runner-arc[data-runner-source-profile=\"original-continuity\"] :is(.runner-arc-question,.runner-arc-evidence)",
+          ".runner-arc[data-runner-source-profile=\"original-continuity\"] .runner-arc-evidence li",
+          ".runner-arc[data-runner-source-profile=\"original-continuity\"][data-arc-stat-layout=\"stack\"] .runner-arc-evidence li",
+          ".runner-native-return-cover",
+          ".opening-runner:has(.runner-arc[data-runner-source-profile=\"original-continuity\"][data-original-native-composite=\"true\"]) [data-tracked-runner] [data-glow-motion][data-edge-composite=\"opaque-overlay\"]"
+        ]
+      },
+      {
+        "name": "components/story/report-understanding.css baseline rules exact; added rules originalonly",
+        "passed": true,
+        "addedRules": 3,
+        "removedRules": [],
+        "selectors": [
+          ".report-understanding[data-original-runner-review=\"true\"] .report-finding",
+          ".report-understanding[data-original-runner-review=\"true\"] .report-value",
+          ".report-understanding[data-original-runner-review=\"true\"][data-report-stat-layout=\"stack\"] .report-finding"
+        ]
+      },
+      {
+        "name": "Report authoredcopy links statistics citations CTA JSX exact",
+        "passed": true
+      },
+      {
+        "name": "Runner authoredcopy source links controls JSX exact except reviewinert/controlattribute",
+        "passed": true
+      },
+      {
+        "name": "No outofscope product changes",
+        "passed": true,
+        "unexpected": []
+      },
+      {
+        "name": "Runner media additions only isolated historical/current reviewfolders",
+        "passed": true,
+        "addedFiles": 130,
+        "unexpected": []
+      },
+      {
+        "name": "Default camera Topaz loader reading/backlight helpers byteexact",
+        "passed": true
+      },
+      {
+        "name": "Binding matches requested final UI and fingerprint",
+        "passed": true
+      },
+      {
+        "name": "All15 R10 active media references match immutable sourcecommit Gitblobs",
+        "passed": true,
+        "rows": [
+          {
+            "name": "approach-complete-60-desktop.mp4",
+            "sourceCommit": "d18c6a1d06282d4d3d89fa8e9fcc05aa8091bae4",
+            "path": "public/art/runner-scroll/original-continuity-20261208-r10/approach-complete-60-desktop.mp4",
+            "immutableGitBlob": "edde3ca8f6f78cad3002660fe1d10d7725aae4d2",
+            "currentGitBlob": "edde3ca8f6f78cad3002660fe1d10d7725aae4d2",
+            "workingTreeClean": true,
+            "valid": true
+          },
+          {
+            "name": "approach-complete-hold-60-desktop.png",
+            "sourceCommit": "d18c6a1d06282d4d3d89fa8e9fcc05aa8091bae4",
+            "path": "public/art/runner-scroll/original-continuity-20261208-r10/approach-complete-hold-60-desktop.png",
+            "immutableGitBlob": "6480ba81904600bbcc5468ef9e0545a08c8c5786",
+            "currentGitBlob": "6480ba81904600bbcc5468ef9e0545a08c8c5786",
+            "workingTreeClean": true,
+            "valid": true
+          },
+          {
+            "name": "approach-complete-reverse-60-desktop.mp4",
+            "sourceCommit": "d18c6a1d06282d4d3d89fa8e9fcc05aa8091bae4",
+            "path": "public/art/runner-scroll/original-continuity-20261208-r10/approach-complete-reverse-60-desktop.mp4",
+            "immutableGitBlob": "f75ec3ceaa0210d5b29bf321cc37adf293e13822",
+            "currentGitBlob": "f75ec3ceaa0210d5b29bf321cc37adf293e13822",
+            "workingTreeClean": true,
+            "valid": true
+          },
+          {
+            "name": "focus-complete-desktop/00.webp",
+            "sourceCommit": "d18c6a1d06282d4d3d89fa8e9fcc05aa8091bae4",
+            "path": "public/art/runner-scroll/original-continuity-20261208-r10/focus-complete-desktop/00.webp",
+            "immutableGitBlob": "2154e37a1b2aaffaa1c20f888d07e772d4f7b51f",
+            "currentGitBlob": "2154e37a1b2aaffaa1c20f888d07e772d4f7b51f",
+            "workingTreeClean": true,
+            "valid": true
+          },
+          {
+            "name": "focus-complete-desktop/01.webp",
+            "sourceCommit": "d18c6a1d06282d4d3d89fa8e9fcc05aa8091bae4",
+            "path": "public/art/runner-scroll/original-continuity-20261208-r10/focus-complete-desktop/01.webp",
+            "immutableGitBlob": "90c04028c08c2502a578e10e06566123d3889a7e",
+            "currentGitBlob": "90c04028c08c2502a578e10e06566123d3889a7e",
+            "workingTreeClean": true,
+            "valid": true
+          },
+          {
+            "name": "focus-complete-desktop/02.webp",
+            "sourceCommit": "d18c6a1d06282d4d3d89fa8e9fcc05aa8091bae4",
+            "path": "public/art/runner-scroll/original-continuity-20261208-r10/focus-complete-desktop/02.webp",
+            "immutableGitBlob": "85e5be936fcd07780c6e6d53dccc1c0f9756e7fa",
+            "currentGitBlob": "85e5be936fcd07780c6e6d53dccc1c0f9756e7fa",
+            "workingTreeClean": true,
+            "valid": true
+          },
+          {
+            "name": "focus-complete-desktop/03.webp",
+            "sourceCommit": "d18c6a1d06282d4d3d89fa8e9fcc05aa8091bae4",
+            "path": "public/art/runner-scroll/original-continuity-20261208-r10/focus-complete-desktop/03.webp",
+            "immutableGitBlob": "5fa951d48f76daf2f33df957822d0ab501930a31",
+            "currentGitBlob": "5fa951d48f76daf2f33df957822d0ab501930a31",
+            "workingTreeClean": true,
+            "valid": true
+          },
+          {
+            "name": "focus-complete-desktop/04.webp",
+            "sourceCommit": "d18c6a1d06282d4d3d89fa8e9fcc05aa8091bae4",
+            "path": "public/art/runner-scroll/original-continuity-20261208-r10/focus-complete-desktop/04.webp",
+            "immutableGitBlob": "029efe482c9ed4d414adc6320672521332678227",
+            "currentGitBlob": "029efe482c9ed4d414adc6320672521332678227",
+            "workingTreeClean": true,
+            "valid": true
+          },
+          {
+            "name": "focus-complete-desktop/05.webp",
+            "sourceCommit": "d18c6a1d06282d4d3d89fa8e9fcc05aa8091bae4",
+            "path": "public/art/runner-scroll/original-continuity-20261208-r10/focus-complete-desktop/05.webp",
+            "immutableGitBlob": "183c85c1470eef0044454f63ee177aa5d9238a58",
+            "currentGitBlob": "183c85c1470eef0044454f63ee177aa5d9238a58",
+            "workingTreeClean": true,
+            "valid": true
+          },
+          {
+            "name": "focus-complete-desktop/06.webp",
+            "sourceCommit": "d18c6a1d06282d4d3d89fa8e9fcc05aa8091bae4",
+            "path": "public/art/runner-scroll/original-continuity-20261208-r10/focus-complete-desktop/06.webp",
+            "immutableGitBlob": "a62a8e10f705fd69cbf90fa79cac7819d773929e",
+            "currentGitBlob": "a62a8e10f705fd69cbf90fa79cac7819d773929e",
+            "workingTreeClean": true,
+            "valid": true
+          },
+          {
+            "name": "focus-complete-desktop/07.webp",
+            "sourceCommit": "d18c6a1d06282d4d3d89fa8e9fcc05aa8091bae4",
+            "path": "public/art/runner-scroll/original-continuity-20261208-r10/focus-complete-desktop/07.webp",
+            "immutableGitBlob": "9b56c1bf7a32b42424dd2e910984a890d35ce187",
+            "currentGitBlob": "9b56c1bf7a32b42424dd2e910984a890d35ce187",
+            "workingTreeClean": true,
+            "valid": true
+          },
+          {
+            "name": "focus-complete-desktop/08.webp",
+            "sourceCommit": "d18c6a1d06282d4d3d89fa8e9fcc05aa8091bae4",
+            "path": "public/art/runner-scroll/original-continuity-20261208-r10/focus-complete-desktop/08.webp",
+            "immutableGitBlob": "553b6162c2316e44dc091129e395aa5bc9a2f5d1",
+            "currentGitBlob": "553b6162c2316e44dc091129e395aa5bc9a2f5d1",
+            "workingTreeClean": true,
+            "valid": true
+          },
+          {
+            "name": "focus-complete-desktop/09.webp",
+            "sourceCommit": "d18c6a1d06282d4d3d89fa8e9fcc05aa8091bae4",
+            "path": "public/art/runner-scroll/original-continuity-20261208-r10/focus-complete-desktop/09.webp",
+            "immutableGitBlob": "194553b7f31005f72c3aa74d71ad8e196bcca787",
+            "currentGitBlob": "194553b7f31005f72c3aa74d71ad8e196bcca787",
+            "workingTreeClean": true,
+            "valid": true
+          },
+          {
+            "name": "focus-complete-desktop/native-preroll.webp",
+            "sourceCommit": "d18c6a1d06282d4d3d89fa8e9fcc05aa8091bae4",
+            "path": "public/art/runner-scroll/original-continuity-20261208-r10/focus-complete-desktop/native-preroll.webp",
+            "immutableGitBlob": "243e0361351c48196ef84e0edf7a6275b6990c7d",
+            "currentGitBlob": "243e0361351c48196ef84e0edf7a6275b6990c7d",
+            "workingTreeClean": true,
+            "valid": true
+          },
+          {
+            "name": "focus-complete-desktop/native-release.webp",
+            "sourceCommit": "d18c6a1d06282d4d3d89fa8e9fcc05aa8091bae4",
+            "path": "public/art/runner-scroll/original-continuity-20261208-r10/focus-complete-desktop/native-release.webp",
+            "immutableGitBlob": "09f9639dddbf9b98a8bafcbcf724d1fd91044d59",
+            "currentGitBlob": "09f9639dddbf9b98a8bafcbcf724d1fd91044d59",
+            "workingTreeClean": true,
+            "valid": true
+          }
+        ],
+        "method": "No largefiles read/decoded or liveHTTP queried; immutableGitblob equality and cleanworktree only"
+      },
+      {
+        "name": "New composite epoch/freshness path applies only originalreview",
+        "passed": true,
+        "review": "Nativepacket metadata only changes originalpacked map; newseek/load listeners instantiated onlyforcomposite; defaultwatchFocus retains same time-derivedpaint and callback cadence, with active cancellation guard."
+      },
+      {
+        "name": "Hero returncover mount and activation apply only originalcomposite",
+        "passed": true,
+        "review": "Only originalcompositecan setcoveractive. AdditionalSkipcancelcall is inert fordefault(no cover/nativecallback/timer); authoredwords/href unchanged. Genericrefcleanup changes onlynewdiagnosticdatasets ondefault."
+      },
+      {
+        "name": "Source bytes stable across audit",
+        "passed": true
+      },
+      {
+        "name": "Local maintracking remains fd177",
+        "passed": true,
+        "localOriginMain": "fd177e2261e3d745dfee2adeca5693de2373c2a8",
+        "boundary": "No remote/live deployment queried by this source-only audit"
+      }
+    ]
+  },
+  "independentDeltaReview": {
+    "fromUI": "3e290f2cb69a63d08657d2e8df80ef5378f1149f",
+    "fromFingerprint": "525b4f6ad9118fabbf9079065ad8bc67d37fc13a3ec3251ffb7cbff1ee4828f7",
+    "toUI": "69a2e366d3fdcc294303757092f2e807c7be2688",
+    "toFingerprint": "8cefe1c0bed5c678dc96828186f1a10142377c7c1f310b8074ae841f9e517f20",
+    "changedFrozenPaths": [
+      "components/story/RunnerScrollArc.tsx"
+    ],
+    "unchangedFrozenPaths": 33,
+    "changes": "Only the existing hero-return transaction changes: clear acquire-frame diagnostic at start; own a pause before finite seek when no lock exists; retain actual rVFC16 receipt while paused clock settles; reuse ownPause on existing callback acquisition. CSS, helper/player, source/media, camera, copy and all input logic match O.",
+    "boundedSourceReview": {
+      "passed": true,
+      "method": "Read the complete34line O-to-P diff and surrounding acquisition/settle code; verified exact source equality before beginHeroReturnTransaction and after setCut, plus originalComposited guards at both transaction callers and prepareHeroReturnCover.",
+      "nativeProof": "acceptPose requires an existing actual rVFC gate16 mediaTime receipt, matching lock/video/source/epoch, current DOM video, nonseeking paused state and opacity1. A paused clock drift above1ms is allowed only within ceil(gate*1e6/60)/1e6 <= currentTime < floor((gate+1)*1e6/60)/1e6. This does not turn currentTime into frame proof.",
+      "gate16ClockBoundsSeconds": {
+        "lowerInclusive": 0.266667,
+        "upperExclusive": 0.283333
+      },
+      "warmPaints": "Existing two-paint warm stage still rejects changed lock/epoch/video/source, seeking/unpaused state or more than1ms currentTime movement. Existing400ms optional terminal proof,1600ms acquisition limit,80msfade and120msfallback finish are unchanged.",
+      "ownership": "Finite seek cancels owned callback, advances epoch and clears prior receipt. ownPause uses ownedPause and existing holdPlay/release ownership logic. No new frame, movie or camera clock is added."
+    },
+    "defaultIsolation": "The changed code is inside the original-composite heroReturnCover transaction. Only originalComposited guarded reverse/top callers can start it, and prepareHeroReturnCover rejects default paths. The context defaultfalse, exact EN/ES isolated mounts, query/storage exclusion, optional endpoint proof guard and generic default styles are all freshly source-audited.",
+    "unaffectedScope": "Authored JSX/copy words, links, statistics/citations/CTA, shared71 library sources,176 old assets,15 active immutable media references and all lower/default source bounds pass the fresh22check audit. Other33 frozen bindings match O.",
+    "runtimeBoundary": "Closed using the cited exact-P actual DEFAULTS report: direct ENphone/ESdesktop and real review-to-home navigation in the same browser sessions retain preserved Topaz URL+active Blob identity and remove original-review state. Other motion/visual/fault scopes are separate."
+  },
+  "preserved": {
+    "protectedFiles": {
+      "total": 389,
+      "exact": 387,
+      "reviewScopedExceptions": [
+        "components/story/ReportUnderstanding.tsx",
+        "components/story/report-understanding.css"
+      ]
+    },
+    "preexistingAppComponentsLib": {
+      "total": 409,
+      "exact": 404,
+      "reviewedExceptions": 5
+    },
+    "sharedLibraryFilesExact": 71,
+    "historicalRunnerAssetsExact": 176,
+    "activeMediaImmutableGitBlobMatches": 15,
+    "authoredWordsLinksStatisticsCitationsCTA": "Exact source JSX and shared copy; rendered verification belongs to browser/readability lenses.",
+    "mainTracking": "fd177e2261e3d745dfee2adeca5693de2373c2a8"
+  },
+  "freshDefaultBrowser": {
+    "status": "PASS",
+    "reportPath": "/workspace/eva-runner-final/QA/runner-continuation-20261208/judge/candidate-r10p/remaining-after-keyboard/defaults/DEFAULTS.json",
+    "reportSHA256": "9ef041adea3bad8bbc1a4fe6613c0874bd51b20be0ad55d2bd5131c15f30e577",
+    "reportBytes": 114321,
+    "uiCommit": "69a2e366d3fdcc294303757092f2e807c7be2688",
+    "bindingFingerprint": "8cefe1c0bed5c678dc96828186f1a10142377c7c1f310b8074ae841f9e517f20",
+    "bindingProof": "All34 runtimeBefore and runtimeAfter entries exactly equal R10P frozen binding files; runtimeUnchanged=true. This comparison uses report/binding metadata; no source or media rehash was run for closure.",
+    "cases": 2,
+    "passed": 2,
+    "assertions": 22,
+    "assertionsPassed": 22,
+    "loadedBlobComparisons": 4,
+    "preservedDeliverySHA256": "27368948ef057909eb438d75f5d9a947a826a48909ffc14eb8a778acc5052fb6",
+    "allBrowsersClosed": true,
+    "evidence": [
+      {
+        "name": "default-en-393x844",
+        "locale": "en",
+        "viewport": [
+          393,
+          844
+        ],
+        "pass": true,
+        "checks": 11,
+        "passed": 11,
+        "errors": [],
+        "reviewHasOriginal": true,
+        "navigation": {
+          "oldTimeOrigin": 1796721760783.6,
+          "newTimeOrigin": 1796721764676.6,
+          "sameDocument": false
+        },
+        "navigationMethod": "Same browser session, actual review home/wordmark link click. Both observed navigations create a new document; no claim of an SPA transition.",
+        "observations": {
+          "direct": {
+            "url": "http://127.0.0.1:4318/en",
+            "phase": "question",
+            "topazCount": 1,
+            "originalCount": 0,
+            "originalBridgeAbsent": true,
+            "returnCoverAbsent": true,
+            "originalProfileAttributesAbsent": true,
+            "configuredSourceURL": "https://d2ol7oe51mr4n9.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/8ba1f566-5487-4850-9528-958decfca0db.mp4",
+            "activeBlobSHA256": "27368948ef057909eb438d75f5d9a947a826a48909ffc14eb8a778acc5052fb6",
+            "preservedDeliveryManifest": "docs/owner-topaz-delivery-20261207.json",
+            "preservedManifestSHA256": "27368948ef057909eb438d75f5d9a947a826a48909ffc14eb8a778acc5052fb6",
+            "nativeDimensions": [
+              2160,
+              2880
+            ],
+            "nativePlaybackRate": 1,
+            "heldApproach": "true",
+            "overflow": false
+          },
+          "afterReviewHome": {
+            "url": "http://127.0.0.1:4318/en",
+            "phase": "question",
+            "topazCount": 1,
+            "originalCount": 0,
+            "originalBridgeAbsent": true,
+            "returnCoverAbsent": true,
+            "originalProfileAttributesAbsent": true,
+            "configuredSourceURL": "https://d2ol7oe51mr4n9.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/8ba1f566-5487-4850-9528-958decfca0db.mp4",
+            "activeBlobSHA256": "27368948ef057909eb438d75f5d9a947a826a48909ffc14eb8a778acc5052fb6",
+            "preservedDeliveryManifest": "docs/owner-topaz-delivery-20261207.json",
+            "preservedManifestSHA256": "27368948ef057909eb438d75f5d9a947a826a48909ffc14eb8a778acc5052fb6",
+            "nativeDimensions": [
+              2160,
+              2880
+            ],
+            "nativePlaybackRate": 1,
+            "heldApproach": "true",
+            "overflow": false
+          }
+        },
+        "browserClosed": true
+      },
+      {
+        "name": "default-es-1440x900",
+        "locale": "es",
+        "viewport": [
+          1440,
+          900
+        ],
+        "pass": true,
+        "checks": 11,
+        "passed": 11,
+        "errors": [],
+        "reviewHasOriginal": true,
+        "navigation": {
+          "oldTimeOrigin": 1796721785475.4,
+          "newTimeOrigin": 1796721788757.4,
+          "sameDocument": false
+        },
+        "navigationMethod": "Same browser session, actual review home/wordmark link click. Both observed navigations create a new document; no claim of an SPA transition.",
+        "observations": {
+          "direct": {
+            "url": "http://127.0.0.1:4318/es",
+            "phase": "question",
+            "topazCount": 1,
+            "originalCount": 0,
+            "originalBridgeAbsent": true,
+            "returnCoverAbsent": true,
+            "originalProfileAttributesAbsent": true,
+            "configuredSourceURL": "https://d2ol7oe51mr4n9.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/8ba1f566-5487-4850-9528-958decfca0db.mp4",
+            "activeBlobSHA256": "27368948ef057909eb438d75f5d9a947a826a48909ffc14eb8a778acc5052fb6",
+            "preservedDeliveryManifest": "docs/owner-topaz-delivery-20261207.json",
+            "preservedManifestSHA256": "27368948ef057909eb438d75f5d9a947a826a48909ffc14eb8a778acc5052fb6",
+            "nativeDimensions": [
+              2160,
+              2880
+            ],
+            "nativePlaybackRate": 1,
+            "heldApproach": "true",
+            "overflow": false
+          },
+          "afterReviewHome": {
+            "url": "http://127.0.0.1:4318/es",
+            "phase": "question",
+            "topazCount": 1,
+            "originalCount": 0,
+            "originalBridgeAbsent": true,
+            "returnCoverAbsent": true,
+            "originalProfileAttributesAbsent": true,
+            "configuredSourceURL": "https://d2ol7oe51mr4n9.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/8ba1f566-5487-4850-9528-958decfca0db.mp4",
+            "activeBlobSHA256": "27368948ef057909eb438d75f5d9a947a826a48909ffc14eb8a778acc5052fb6",
+            "preservedDeliveryManifest": "docs/owner-topaz-delivery-20261207.json",
+            "preservedManifestSHA256": "27368948ef057909eb438d75f5d9a947a826a48909ffc14eb8a778acc5052fb6",
+            "nativeDimensions": [
+              2160,
+              2880
+            ],
+            "nativePlaybackRate": 1,
+            "heldApproach": "true",
+            "overflow": false
+          }
+        },
+        "browserClosed": true
+      }
+    ],
+    "oldPathAssertionDisposition": "The report retains4false historical includes(owner-topaz-20261207) path observations. That substring is absent from the preserved current CloudFront URL. Exact current configured URL equality plus SHA256 of each actual active loaded Blob establishes the correct Topaz delivery and supersedes the obsolete path assumption. Raw observations remain in the cited report."
+  },
+  "runtimeSHA256": {
+    "components/story/ReportUnderstanding.tsx": "a15ce2c186e4b1b51434753819f6c28b315043111bea36558bbd579af107f875",
+    "components/story/RunnerScrollArc.tsx": "4cfa35e9b6448cc2d3939d544a45f55d7a07aeae1ef4386ea26e3b7aed168f3b",
+    "components/story/report-understanding.css": "a77b5b06875a61d779ea819a8967a5f18150dc3a68a930ca6549315bf7c7bcf5",
+    "components/story/runner-backlight.ts": "d1694c70e0f3501d2179b4d2f0e4aefe3b8ade130bab15511fab5e1bfb1e8705",
+    "components/story/runner-camera-data.json": "4c616fb2e81873a9a7d5b510aad50ed738b40f63d1f7853b41feb5049eb2405a",
+    "components/story/runner-focus-frames.ts": "15e4c803b7023284e9a8f3e5dc88a883db3d048c88014c1dd10ffd95890fea26",
+    "components/story/runner-original-bridge.ts": "1e4abcbc0f823196f46f91f639c2624fb52a407174d2d194194188b7d6711711",
+    "components/story/runner-original-camera.ts": "e0bef6757812e291ad318e48e960a36ee868223c98dc4bef55fad194c22a0c81",
+    "components/story/runner-original-handoff.json": "62acf42ee27c40720804ac3ca30fd9665583a352881648b53f6a7f3ef66011ee",
+    "components/story/runner-original-review.tsx": "4634aa0abbe1f8529adc25612ad68e8d445e2767425102c1db933141830feea6",
+    "components/story/runner-original-source.json": "550cc7dec0a02e5eaa54cd50998cef5abaa8750dfe7829f43ba178ede091dc88",
+    "components/story/runner-original-support.json": "d5e48a7cc7ea5e8b4bcaf426d57b500a50f28667c373d41ac967d58959618c4b",
+    "components/story/runner-reading-clock.ts": "ba89cce4df43ba420aa17d6ec95c63cae15edc63cd7ab7d0c029d06360353176",
+    "components/story/runner-scroll-arc.css": "24edbf565eab3b9f4bb45cc191fa4ff0943513182433feef888063c8882867e9",
+    "components/story/runner-trigger-player.ts": "e6c5864bbd74572a289954282c9e7b5d0e031ace9a1b46a383a37ef6236fb447",
+    "components/story/use-runner-video-source.ts": "6a2cca65f837b26c1eb926161f6af3fbad23b04cfce7313a2e1ee7aef81d7df2",
+    "lib/hero-layout.ts": "12f6db691eeead72cd55615e1ac04fea3d9c2b0ebb9a57a957d7e273ef3f96f0"
+  },
+  "priorReviewArchive": "/workspace/eva-runner-final/QA/runner-continuation-20261208/preservation-final/R10O-PRESERVATION-REVIEW.json",
+  "limitations": [
+    "Preservation PASS is bounded to the accepted exact-P22check source/Git evidence and the2reported local Chromium emulation cases: EN393x844 and ES1440x900, each direct default plus actual review-to-home link navigation. These are4normal-route observations with22reported assertions.",
+    "Both actual review-to-home navigations produced a new document in the same browser session. This receipt does not claim an SPA transition, physical Safari coverage or live deployed-site verification.",
+    "Protected389 preserve387 exact files with2review-scoped exceptions; historical176 assets and15active assets use immutable Git blob identity plus clean working-tree evidence rather than a new full-media hash/decode. Preexisting409 preserve404 exact with5reviewed implementation/style exceptions.",
+    "This reviewer ran no browser, build, unit, source/media rescan, product/docs edit, Git mutation or publication for closure. Other independent lenses own motion/pixels/anatomy/geometry/performance/fault acceptance; root owns fresh remote-main/publication/live checks. No main promotion is implied."
+  ],
+  "mainReferenceBoundary": {
+    "localOriginMain": "fd177e2261e3d745dfee2adeca5693de2373c2a8",
+    "verification": "Fresh local git rev-parse only;22check audit retains this source-only boundary.",
+    "remoteMain": "Root reported a293 expected ancestry and owns fresh remote reinspection before publication. This reviewer made no remote network/main/deployment query and does not equate local tracking with current live state."
+  },
+  "scope": "Protected source/copy/lower-content/asset preservation plus exact-P local-browser default Topaz ownership and isolated-review-to-home reset. This is the independent preservation lens only.",
+  "closureEvidence": {
+    "acceptedSourceReport": "/workspace/eva-runner-final/QA/runner-continuation-20261208/preservation-final/R10P-SOURCE-REVIEW.json",
+    "acceptedSourceChecks": 22,
+    "actualDefaultReport": "/workspace/eva-runner-final/QA/runner-continuation-20261208/judge/candidate-r10p/remaining-after-keyboard/defaults/DEFAULTS.json",
+    "actualDefaultReportSHA256": "9ef041adea3bad8bbc1a4fe6613c0874bd51b20be0ad55d2bd5131c15f30e577",
+    "sourcePendingReceiptArchive": "/workspace/eva-runner-final/QA/runner-continuation-20261208/preservation-final/R10P-SOURCE-PENDING-PRESERVATION-REVIEW.json",
+    "newBrowserTestsRunByReviewer": 0,
+    "newSourceScansRunForClosure": 0,
+    "newMediaHashesOrDecodesRunByReviewer": 0
+  }
+}

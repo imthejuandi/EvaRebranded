@@ -1,0 +1,686 @@
+{
+  "status": "R10P_FINAL_READABILITY_PASS",
+  "verdict": "PASS",
+  "acceptedForOwnScope": true,
+  "uiCommit": "69a2e366d3fdcc294303757092f2e807c7be2688",
+  "runtimeFingerprint": "8cefe1c0bed5c678dc96828186f1a10142377c7c1f310b8074ae841f9e517f20",
+  "frozenBinding": "R10P-FROZEN-BINDING.json",
+  "utc": "2026-12-08T09:22:44.718938+00:00",
+  "reviewer": "readability_final",
+  "independentOfImplementation": true,
+  "independentOfBrowserOwner": true,
+  "scope": "Independent responsive composition, typography and spacing; readable qualifications/citations; visible face; reading ink; and actual enlarged-text controls/reading/CTA reachability on the required current P profile matrix. This is one independent lens, not whole-release approval.",
+  "sourceBinding": {
+    "smallRuntime17Rebind": "PASS once on current P",
+    "changedFromO": [
+      "components/story/RunnerScrollArc.tsx"
+    ],
+    "copyLayoutMediaCamera": "Unchanged from O by exact frozen hashes; only RunnerScrollArc.tsx readiness changes. No repeated whole source/media/capture scans."
+  },
+  "actualProfileCount": 19,
+  "actualImageCount": 47,
+  "profiles": [
+    {
+      "name": "normal-en-393x844",
+      "profile": {
+        "language": "en",
+        "viewport": "393x844",
+        "fontScale": 1,
+        "DPR": 1
+      },
+      "verdict": "PASS",
+      "actualImagesViewed": [
+        "judge/candidate-r10p/normal/flow-393x844-en-Q.jpg",
+        "judge/candidate-r10p/normal/flow-393x844-en-E.jpg"
+      ],
+      "findings": [
+        "Bottom phone reading / desktop side reading retained; question and evidence hierarchy are readable with exposed face and both official citation links."
+      ],
+      "rawReceipt": "judge/candidate-r10p/normal/FLOW.json"
+    },
+    {
+      "name": "normal-es-393x844",
+      "profile": {
+        "language": "es",
+        "viewport": "393x844",
+        "fontScale": 1,
+        "DPR": 1
+      },
+      "verdict": "PASS",
+      "actualImagesViewed": [
+        "judge/candidate-r10p/normal/flow-393x844-es-Q.jpg",
+        "judge/candidate-r10p/normal/flow-393x844-es-E.jpg"
+      ],
+      "findings": [
+        "Bottom phone reading / desktop side reading retained; question and evidence hierarchy are readable with exposed face and both official citation links."
+      ],
+      "rawReceipt": "judge/candidate-r10p/normal/FLOW.json"
+    },
+    {
+      "name": "normal-en-1440x900",
+      "profile": {
+        "language": "en",
+        "viewport": "1440x900",
+        "fontScale": 1,
+        "DPR": 1
+      },
+      "verdict": "PASS",
+      "actualImagesViewed": [
+        "judge/candidate-r10p/normal/flow-1440x900-en-Q.jpg",
+        "judge/candidate-r10p/normal/flow-1440x900-en-E.jpg"
+      ],
+      "findings": [
+        "Bottom phone reading / desktop side reading retained; question and evidence hierarchy are readable with exposed face and both official citation links."
+      ],
+      "rawReceipt": "judge/candidate-r10p/normal/FLOW.json"
+    },
+    {
+      "name": "normal-es-1440x900",
+      "profile": {
+        "language": "es",
+        "viewport": "1440x900",
+        "fontScale": 1,
+        "DPR": 1
+      },
+      "verdict": "PASS",
+      "actualImagesViewed": [
+        "judge/candidate-r10p/normal/flow-1440x900-es-Q.jpg",
+        "judge/candidate-r10p/normal/flow-1440x900-es-E.jpg"
+      ],
+      "findings": [
+        "Bottom phone reading / desktop side reading retained; question and evidence hierarchy are readable with exposed face and both official citation links."
+      ],
+      "rawReceipt": "judge/candidate-r10p/normal/FLOW.json"
+    },
+    {
+      "name": "short-en-393x724",
+      "profile": {
+        "language": "en",
+        "viewport": "393x724",
+        "fontScale": 1,
+        "DPR": 1
+      },
+      "verdict": "PASS",
+      "actualImagesViewed": [
+        "judge/candidate-r10p/remaining/short/flow-393x724-en-Q.jpg",
+        "judge/candidate-r10p/remaining/short/flow-393x724-en-E.jpg"
+      ],
+      "findings": [
+        "The face remains exposed and independent from the bottom reading. Both numeric claims, disease-specific denominator and official citations are visibly readable; no horizontal clipping or crowded controls."
+      ],
+      "rawReceipt": "judge/candidate-r10p/remaining/short/FLOW.json"
+    },
+    {
+      "name": "short-es-393x724",
+      "profile": {
+        "language": "es",
+        "viewport": "393x724",
+        "fontScale": 1,
+        "DPR": 1
+      },
+      "verdict": "PASS",
+      "actualImagesViewed": [
+        "judge/candidate-r10p/remaining/short/flow-393x724-es-Q.jpg",
+        "judge/candidate-r10p/remaining/short/flow-393x724-es-E.jpg"
+      ],
+      "findings": [
+        "The face remains exposed and independent from the bottom reading. Both numeric claims, disease-specific denominator and official citations are visibly readable; no horizontal clipping or crowded controls."
+      ],
+      "rawReceipt": "judge/candidate-r10p/remaining/short/FLOW.json"
+    },
+    {
+      "name": "dpr2-en-393x844",
+      "profile": {
+        "language": "en",
+        "viewport": "393x844",
+        "fontScale": 1,
+        "DPR": 2
+      },
+      "verdict": "PASS",
+      "actualImagesViewed": [
+        "judge/candidate-r10p/remaining/dpr2/flow-393x844-en-Q.jpg",
+        "judge/candidate-r10p/remaining/dpr2/flow-393x844-en-E.jpg"
+      ],
+      "findings": [
+        "The face remains exposed and independent from the bottom reading. Both numeric claims, disease-specific denominator and official citations are visibly readable; no horizontal clipping or crowded controls."
+      ],
+      "rawReceipt": "judge/candidate-r10p/remaining/dpr2/FLOW.json"
+    },
+    {
+      "name": "dpr2-es-393x844",
+      "profile": {
+        "language": "es",
+        "viewport": "393x844",
+        "fontScale": 1,
+        "DPR": 2
+      },
+      "verdict": "PASS",
+      "actualImagesViewed": [
+        "judge/candidate-r10p/remaining/dpr2/flow-393x844-es-Q.jpg",
+        "judge/candidate-r10p/remaining/dpr2/flow-393x844-es-E.jpg"
+      ],
+      "findings": [
+        "The face remains exposed and independent from the bottom reading. Both numeric claims, disease-specific denominator and official citations are visibly readable; no horizontal clipping or crowded controls."
+      ],
+      "rawReceipt": "judge/candidate-r10p/remaining/dpr2/FLOW.json"
+    },
+    {
+      "name": "font200-en-393x844",
+      "profile": {
+        "language": "en",
+        "viewport": "393x844",
+        "fontScale": 2,
+        "DPR": 1,
+        "dynamicEnlargement": false
+      },
+      "verdict": "PASS",
+      "actualImagesViewed": [
+        "judge/candidate-r10p/remaining/font200/font200-en-393x844-Q.jpg",
+        "judge/candidate-r10p/remaining/font200/font200-en-393x844-E.jpg",
+        "judge/candidate-r10p/remaining/font200/font200-en-393x844-sources.jpg"
+      ],
+      "findings": [
+        "Actual enlarged words and controls remain legible; the existing scrollable reading panel makes later question lines and source text reachable while preserving the face. The saved source view shows the denominator, source links and footer without painted number/description overlap."
+      ],
+      "rawReceipt": "judge/candidate-r10p/remaining/font200/FONT200.json",
+      "retainedActualReachability": {
+        "question": {
+          "client": 324,
+          "scroll": 476,
+          "overflow": "auto",
+          "emBottom": 830.140625,
+          "panelBottom": 830,
+          "lastLineReachable": true
+        },
+        "citations": {
+          "client": 324,
+          "scroll": 984,
+          "overflow": "auto",
+          "sourceBottom": 830.5625,
+          "panelBottom": 830,
+          "sourceReachable": true,
+          "links": 2,
+          "clipped": []
+        },
+        "controlFontSizes": [
+          "24px",
+          "24px"
+        ]
+      }
+    },
+    {
+      "name": "font200-es-393x844",
+      "profile": {
+        "language": "es",
+        "viewport": "393x844",
+        "fontScale": 2,
+        "DPR": 1,
+        "dynamicEnlargement": false
+      },
+      "verdict": "PASS",
+      "actualImagesViewed": [
+        "judge/candidate-r10p/remaining/font200/font200-es-393x844-Q.jpg",
+        "judge/candidate-r10p/remaining/font200/font200-es-393x844-E.jpg",
+        "judge/candidate-r10p/remaining/font200/font200-es-393x844-sources.jpg"
+      ],
+      "findings": [
+        "Actual enlarged words and controls remain legible; the existing scrollable reading panel makes later question lines and source text reachable while preserving the face. The saved source view shows the denominator, source links and footer without painted number/description overlap."
+      ],
+      "rawReceipt": "judge/candidate-r10p/remaining/font200/FONT200.json",
+      "retainedActualReachability": {
+        "question": {
+          "client": 324,
+          "scroll": 564,
+          "overflow": "auto",
+          "emBottom": 829.875,
+          "panelBottom": 830,
+          "lastLineReachable": true
+        },
+        "citations": {
+          "client": 324,
+          "scroll": 984,
+          "overflow": "auto",
+          "sourceBottom": 830.5625,
+          "panelBottom": 830,
+          "sourceReachable": true,
+          "links": 2,
+          "clipped": []
+        },
+        "controlFontSizes": [
+          "24px",
+          "24px"
+        ]
+      }
+    },
+    {
+      "name": "font200-en-1440x900",
+      "profile": {
+        "language": "en",
+        "viewport": "1440x900",
+        "fontScale": 2,
+        "DPR": 1,
+        "dynamicEnlargement": false
+      },
+      "verdict": "PASS",
+      "actualImagesViewed": [
+        "judge/candidate-r10p/remaining/font200/font200-en-1440x900-Q.jpg",
+        "judge/candidate-r10p/remaining/font200/font200-en-1440x900-E.jpg",
+        "judge/candidate-r10p/remaining/font200/font200-en-1440x900-sources.jpg"
+      ],
+      "findings": [
+        "Actual enlarged words and controls remain legible; the existing scrollable reading panel makes later question lines and source text reachable while preserving the face. The saved source view shows the denominator, source links and footer without painted number/description overlap."
+      ],
+      "rawReceipt": "judge/candidate-r10p/remaining/font200/FONT200.json",
+      "retainedActualReachability": {
+        "question": {
+          "client": 772,
+          "scroll": 832,
+          "overflow": "auto",
+          "emBottom": 836.21875,
+          "panelBottom": 836,
+          "lastLineReachable": true
+        },
+        "citations": {
+          "client": 772,
+          "scroll": 1110,
+          "overflow": "auto",
+          "sourceBottom": 836.203125,
+          "panelBottom": 836,
+          "sourceReachable": true,
+          "links": 2,
+          "clipped": []
+        },
+        "controlFontSizes": [
+          "26px",
+          "26px"
+        ]
+      }
+    },
+    {
+      "name": "font200-es-1440x900",
+      "profile": {
+        "language": "es",
+        "viewport": "1440x900",
+        "fontScale": 2,
+        "DPR": 1,
+        "dynamicEnlargement": true
+      },
+      "verdict": "PASS",
+      "actualImagesViewed": [
+        "judge/candidate-r10p/remaining/font200/font200-es-1440x900-Q.jpg",
+        "judge/candidate-r10p/remaining/font200/font200-es-1440x900-E.jpg",
+        "judge/candidate-r10p/remaining/font200/font200-es-1440x900-dynamic-E.jpg",
+        "judge/candidate-r10p/remaining/font200/font200-es-1440x900-sources.jpg"
+      ],
+      "findings": [
+        "Actual enlarged words and controls remain legible; the existing scrollable reading panel makes later question lines and source text reachable while preserving the face. The saved source view shows the denominator, source links and footer without painted number/description overlap."
+      ],
+      "rawReceipt": "judge/candidate-r10p/remaining/font200/FONT200.json",
+      "retainedActualReachability": {
+        "question": {
+          "client": 772,
+          "scroll": 986,
+          "overflow": "auto",
+          "emBottom": 835.6875,
+          "panelBottom": 836,
+          "lastLineReachable": true
+        },
+        "citations": {
+          "client": 772,
+          "scroll": 1223,
+          "overflow": "auto",
+          "sourceBottom": 836.0625,
+          "panelBottom": 836,
+          "sourceReachable": true,
+          "links": 2,
+          "clipped": []
+        },
+        "controlFontSizes": [
+          "26px",
+          "26px"
+        ]
+      }
+    },
+    {
+      "name": "static200-en-393x844",
+      "profile": {
+        "language": "en",
+        "viewport": "393x844",
+        "fontScale": 2,
+        "reducedMotion": true
+      },
+      "verdict": "PASS",
+      "actualImagesViewed": [
+        "judge/candidate-r10p/remaining/static200/static200-en-393x844-header.jpg",
+        "judge/candidate-r10p/remaining/static200/static200-en-393x844-sources.jpg",
+        "judge/candidate-r10p/remaining/static200/static200-en-393x844-cta.jpg"
+      ],
+      "findings": [
+        "All three retained actual views were inspected: the face remains exposed, enlarged text is readable through existing scrolling, both official citations and the source/date footer are clear, and the free CTA/upload qualification are reachable."
+      ],
+      "rawReceipt": "judge/candidate-r10p/remaining/static200/STATIC200.json",
+      "rawFalsePositiveAdjudication": "readability-final/R10P-STATIC200-INDEPENDENT-INK-ADJUDICATION.json"
+    },
+    {
+      "name": "static200-es-1440x900",
+      "profile": {
+        "language": "es",
+        "viewport": "1440x900",
+        "fontScale": 2,
+        "reducedMotion": true
+      },
+      "verdict": "PASS",
+      "actualImagesViewed": [
+        "judge/candidate-r10p/remaining/static200/static200-es-1440x900-header.jpg",
+        "judge/candidate-r10p/remaining/static200/static200-es-1440x900-sources.jpg",
+        "judge/candidate-r10p/remaining/static200/static200-es-1440x900-cta.jpg"
+      ],
+      "findings": [
+        "All three retained actual views were inspected: the face remains exposed, enlarged text is readable through existing scrolling, both official citations and the source/date footer are clear, and the free CTA/upload qualification are reachable."
+      ],
+      "rawReceipt": "judge/candidate-r10p/remaining/static200/STATIC200.json"
+    },
+    {
+      "name": "static-en-568x320",
+      "profile": {
+        "language": "en",
+        "viewport": "568x320",
+        "fontScale": 1,
+        "reducedMotion": false
+      },
+      "verdict": "PASS",
+      "actualImagesViewed": [
+        "judge/candidate-r10p/remaining-after-static200/static/static-en-568x320-header.jpg",
+        "judge/candidate-r10p/remaining-after-static200/static/static-en-568x320-sources.jpg"
+      ],
+      "findings": [
+        "Both actual header/source views inspected. Original B02 face/nose/chin/ponytail remain exposed. The static reading keeps its hierarchy and readable source links at narrow, landscape, desktop and wide desktop sizes without a hard portrait edge through the face."
+      ],
+      "rawReceipt": "judge/candidate-r10p/remaining-after-static200/static/STATIC.json"
+    },
+    {
+      "name": "static-en-393x844",
+      "profile": {
+        "language": "en",
+        "viewport": "393x844",
+        "fontScale": 1,
+        "reducedMotion": true
+      },
+      "verdict": "PASS",
+      "actualImagesViewed": [
+        "judge/candidate-r10p/remaining-after-static200/static/static-en-393x844-header.jpg",
+        "judge/candidate-r10p/remaining-after-static200/static/static-en-393x844-sources.jpg"
+      ],
+      "findings": [
+        "Both actual header/source views inspected. Original B02 face/nose/chin/ponytail remain exposed. The static reading keeps its hierarchy and readable source links at narrow, landscape, desktop and wide desktop sizes without a hard portrait edge through the face."
+      ],
+      "rawReceipt": "judge/candidate-r10p/remaining-after-static200/static/STATIC.json"
+    },
+    {
+      "name": "static-es-320x568",
+      "profile": {
+        "language": "es",
+        "viewport": "320x568",
+        "fontScale": 1,
+        "reducedMotion": true
+      },
+      "verdict": "PASS",
+      "actualImagesViewed": [
+        "judge/candidate-r10p/remaining-after-static200/static/static-es-320x568-header.jpg",
+        "judge/candidate-r10p/remaining-after-static200/static/static-es-320x568-sources.jpg"
+      ],
+      "findings": [
+        "Both actual header/source views inspected. Original B02 face/nose/chin/ponytail remain exposed. The static reading keeps its hierarchy and readable source links at narrow, landscape, desktop and wide desktop sizes without a hard portrait edge through the face."
+      ],
+      "rawReceipt": "judge/candidate-r10p/remaining-after-static200/static/STATIC.json"
+    },
+    {
+      "name": "static-es-1440x900",
+      "profile": {
+        "language": "es",
+        "viewport": "1440x900",
+        "fontScale": 1,
+        "reducedMotion": true
+      },
+      "verdict": "PASS",
+      "actualImagesViewed": [
+        "judge/candidate-r10p/remaining-after-static200/static/static-es-1440x900-header.jpg",
+        "judge/candidate-r10p/remaining-after-static200/static/static-es-1440x900-sources.jpg"
+      ],
+      "findings": [
+        "Both actual header/source views inspected. Original B02 face/nose/chin/ponytail remain exposed. The static reading keeps its hierarchy and readable source links at narrow, landscape, desktop and wide desktop sizes without a hard portrait edge through the face."
+      ],
+      "rawReceipt": "judge/candidate-r10p/remaining-after-static200/static/STATIC.json"
+    },
+    {
+      "name": "static-en-2560x1080",
+      "profile": {
+        "language": "en",
+        "viewport": "2560x1080",
+        "fontScale": 1,
+        "reducedMotion": true
+      },
+      "verdict": "PASS",
+      "actualImagesViewed": [
+        "judge/candidate-r10p/remaining-after-static200/static/static-en-2560x1080-header.jpg",
+        "judge/candidate-r10p/remaining-after-static200/static/static-en-2560x1080-sources.jpg"
+      ],
+      "findings": [
+        "Both actual header/source views inspected. Original B02 face/nose/chin/ponytail remain exposed. The static reading keeps its hierarchy and readable source links at narrow, landscape, desktop and wide desktop sizes without a hard portrait edge through the face."
+      ],
+      "rawReceipt": "judge/candidate-r10p/remaining-after-static200/static/STATIC.json"
+    }
+  ],
+  "actualImagesViewed": [
+    "judge/candidate-r10p/normal/flow-393x844-en-Q.jpg",
+    "judge/candidate-r10p/normal/flow-393x844-en-E.jpg",
+    "judge/candidate-r10p/normal/flow-393x844-es-Q.jpg",
+    "judge/candidate-r10p/normal/flow-393x844-es-E.jpg",
+    "judge/candidate-r10p/normal/flow-1440x900-en-Q.jpg",
+    "judge/candidate-r10p/normal/flow-1440x900-en-E.jpg",
+    "judge/candidate-r10p/normal/flow-1440x900-es-Q.jpg",
+    "judge/candidate-r10p/normal/flow-1440x900-es-E.jpg",
+    "judge/candidate-r10p/targeted-phone/targeted-en-393x844/critical-contacts/critical-0000.jpg",
+    "judge/candidate-r10p/targeted-desktop/targeted-en-1440x900/critical-contacts/critical-0000.jpg",
+    "judge/candidate-r10p/remaining/short/flow-393x724-en-Q.jpg",
+    "judge/candidate-r10p/remaining/short/flow-393x724-en-E.jpg",
+    "judge/candidate-r10p/remaining/short/flow-393x724-es-Q.jpg",
+    "judge/candidate-r10p/remaining/short/flow-393x724-es-E.jpg",
+    "judge/candidate-r10p/remaining/dpr2/flow-393x844-en-Q.jpg",
+    "judge/candidate-r10p/remaining/dpr2/flow-393x844-en-E.jpg",
+    "judge/candidate-r10p/remaining/dpr2/flow-393x844-es-Q.jpg",
+    "judge/candidate-r10p/remaining/dpr2/flow-393x844-es-E.jpg",
+    "judge/candidate-r10p/remaining/font200/font200-en-393x844-Q.jpg",
+    "judge/candidate-r10p/remaining/font200/font200-en-393x844-E.jpg",
+    "judge/candidate-r10p/remaining/font200/font200-en-393x844-sources.jpg",
+    "judge/candidate-r10p/remaining/font200/font200-es-393x844-Q.jpg",
+    "judge/candidate-r10p/remaining/font200/font200-es-393x844-E.jpg",
+    "judge/candidate-r10p/remaining/font200/font200-es-393x844-sources.jpg",
+    "judge/candidate-r10p/remaining/font200/font200-en-1440x900-Q.jpg",
+    "judge/candidate-r10p/remaining/font200/font200-en-1440x900-E.jpg",
+    "judge/candidate-r10p/remaining/font200/font200-en-1440x900-sources.jpg",
+    "judge/candidate-r10p/remaining/font200/font200-es-1440x900-Q.jpg",
+    "judge/candidate-r10p/remaining/font200/font200-es-1440x900-E.jpg",
+    "judge/candidate-r10p/remaining/font200/font200-es-1440x900-dynamic-E.jpg",
+    "judge/candidate-r10p/remaining/font200/font200-es-1440x900-sources.jpg",
+    "judge/candidate-r10p/remaining/static200/static200-en-393x844-header.jpg",
+    "judge/candidate-r10p/remaining/static200/static200-en-393x844-sources.jpg",
+    "judge/candidate-r10p/remaining/static200/static200-en-393x844-cta.jpg",
+    "judge/candidate-r10p/remaining/static200/static200-es-1440x900-header.jpg",
+    "judge/candidate-r10p/remaining/static200/static200-es-1440x900-sources.jpg",
+    "judge/candidate-r10p/remaining/static200/static200-es-1440x900-cta.jpg",
+    "judge/candidate-r10p/remaining-after-static200/static/static-en-568x320-header.jpg",
+    "judge/candidate-r10p/remaining-after-static200/static/static-en-568x320-sources.jpg",
+    "judge/candidate-r10p/remaining-after-static200/static/static-en-393x844-header.jpg",
+    "judge/candidate-r10p/remaining-after-static200/static/static-en-393x844-sources.jpg",
+    "judge/candidate-r10p/remaining-after-static200/static/static-es-320x568-header.jpg",
+    "judge/candidate-r10p/remaining-after-static200/static/static-es-320x568-sources.jpg",
+    "judge/candidate-r10p/remaining-after-static200/static/static-es-1440x900-header.jpg",
+    "judge/candidate-r10p/remaining-after-static200/static/static-es-1440x900-sources.jpg",
+    "judge/candidate-r10p/remaining-after-static200/static/static-en-2560x1080-header.jpg",
+    "judge/candidate-r10p/remaining-after-static200/static/static-en-2560x1080-sources.jpg"
+  ],
+  "retainedCoreTransitionImages": [
+    "judge/candidate-r10p/targeted-phone/targeted-en-393x844/critical-contacts/critical-0000.jpg",
+    "judge/candidate-r10p/targeted-desktop/targeted-en-1440x900/critical-contacts/critical-0000.jpg"
+  ],
+  "groupReceipts": [
+    {
+      "path": "judge/candidate-r10p/normal/FLOW.json",
+      "rawPass": true,
+      "frozenBeforeMatches": true,
+      "frozenAfterMatches": true,
+      "independentReadabilityVerdict": "PASS",
+      "note": "Actual profile stills inspected; no browser rerun."
+    },
+    {
+      "path": "judge/candidate-r10p/remaining/short/FLOW.json",
+      "rawPass": true,
+      "frozenBeforeMatches": true,
+      "frozenAfterMatches": true,
+      "independentReadabilityVerdict": "PASS",
+      "note": "Actual profile stills inspected; no browser rerun."
+    },
+    {
+      "path": "judge/candidate-r10p/remaining/dpr2/FLOW.json",
+      "rawPass": true,
+      "frozenBeforeMatches": true,
+      "frozenAfterMatches": true,
+      "independentReadabilityVerdict": "PASS",
+      "note": "Actual profile stills inspected; no browser rerun."
+    },
+    {
+      "path": "judge/candidate-r10p/remaining/font200/FONT200.json",
+      "rawPass": true,
+      "frozenBeforeMatches": true,
+      "frozenAfterMatches": true,
+      "independentReadabilityVerdict": "PASS",
+      "note": "Actual profile stills inspected; no browser rerun."
+    },
+    {
+      "path": "judge/candidate-r10p/remaining/static200/STATIC200.json",
+      "rawPass": false,
+      "frozenBeforeMatches": true,
+      "frozenAfterMatches": true,
+      "independentReadabilityVerdict": "PASS",
+      "note": "Raw false Range assertion preserved; adjudicated from original pixels in separate independent receipt."
+    },
+    {
+      "path": "judge/candidate-r10p/remaining-after-static200/static/STATIC.json",
+      "rawPass": true,
+      "frozenBeforeMatches": true,
+      "frozenAfterMatches": true,
+      "independentReadabilityVerdict": "PASS",
+      "note": "Actual profile stills inspected; no browser rerun."
+    }
+  ],
+  "aestheticAndReadabilityFindings": [
+    "Mobile question/evidence keep their established bottom position and independent ink, leaving the useful portrait area above. At normal393x844 the question occupies about17% and the evidence about38% of viewport height; these are supporting observations, not newly imposed design targets.",
+    "Current phone and desktop first critical sheets show an unshaded torso before words, then reading ink with the visible words. The desktop uses its established side reading, with clear portrait separation and no new extra evidence shade over the face.",
+    "The EN/ES hierarchy remains coherent: expressive question, concise evidence heading, readable population qualifier, proportionate numbers, explicit disease-specific46% denominator and underlined source links. Short normal profiles retain both official citations; the844/desktop and scrolled enlarged source views also visibly retain the survey/date footer.",
+    "Nose, mouth, chin, hairline, ponytail and rounded B02 light remain exposed at the required normal, short, DPR2, static/reduced and enlarged profiles. Intentional outer-viewport close-up framing remains distinct from an internal asset cut.",
+    "Manual200%computed-text enlargement uses the existing scrolling reading panel/document. Partially visible later lines in the initial enlarged view are reachable in the recorded actual scroll checks; saved later source/CTA views visibly confirm continued reading. Enlarged controls use readable24px phone and26px desktop type with a visible backing and no horizontal clipping.",
+    "The EN393 static200 raw Range overlap is a QA false positive, independently resolved from the original saved image. Number ink ends at338/538 and explanation ink begins at368/569, leaving29/30 entirely empty rows at antialias-sensitive thresholds. No painted overlap or unreadable qualification is waived.",
+    "The unchanged CTA/upload qualification remains readable and reachable in both static200 CTA images. No new clinical copy or design requirement was introduced."
+  ],
+  "supportingNormalMobileGeometry": [
+    {
+      "profile": "flow-393x844-es",
+      "stage": "Q",
+      "readingRect": {
+        "x": 23.578125,
+        "y": 689.09375,
+        "w": 345.84375,
+        "h": 140.90625,
+        "right": 369.421875,
+        "bottom": 830
+      },
+      "readingHeightFraction": 0.167,
+      "faceChin": [
+        284.58785816979787,
+        482.28744900415813
+      ]
+    },
+    {
+      "profile": "flow-393x844-es",
+      "stage": "E",
+      "readingRect": {
+        "x": 23.578125,
+        "y": 506.34375,
+        "w": 345.84375,
+        "h": 323.65625,
+        "right": 369.421875,
+        "bottom": 830
+      },
+      "readingHeightFraction": 0.3835,
+      "faceChin": [
+        284.58785816979787,
+        482.28744900415813
+      ]
+    },
+    {
+      "profile": "flow-393x844-en",
+      "stage": "Q",
+      "readingRect": {
+        "x": 23.578125,
+        "y": 689.09375,
+        "w": 345.84375,
+        "h": 140.90625,
+        "right": 369.421875,
+        "bottom": 830
+      },
+      "readingHeightFraction": 0.167,
+      "faceChin": [
+        284.58785816979787,
+        482.28744900415813
+      ]
+    },
+    {
+      "profile": "flow-393x844-en",
+      "stage": "E",
+      "readingRect": {
+        "x": 23.578125,
+        "y": 506.34375,
+        "w": 345.84375,
+        "h": 323.65625,
+        "right": 369.421875,
+        "bottom": 830
+      },
+      "readingHeightFraction": 0.3835,
+      "faceChin": [
+        284.58785816979787,
+        482.28744900415813
+      ]
+    }
+  ],
+  "static200Adjudication": {
+    "verdict": "PASS_ACTUAL_PAINTED_SEPARATION",
+    "path": "readability-final/R10P-STATIC200-INDEPENDENT-INK-ADJUDICATION.json",
+    "originalImageSHA256": "cdb81a38bdd04154ec79a5a42cc9ce489cf8166fb4d187fab9b0ffeca8a201fe",
+    "rawReceiptPass": false,
+    "rawReceiptUnmodified": true,
+    "rangeOverlapHeightEach": 7.796875,
+    "emptyPaintedRowsAtThreshold70": [
+      29,
+      30
+    ]
+  },
+  "pendingRequiredReadabilityProfiles": [],
+  "unresolvedReadabilityFindings": [],
+  "operations": {
+    "browserLaunches": 0,
+    "productEdits": false,
+    "qaScriptEdits": false,
+    "imagesModified": false,
+    "heavyCPUJobs": 0,
+    "wholeMediaOrCaptureRescans": 0,
+    "smallRuntimeRebinds": 1
+  },
+  "finiteClosure": "All required current P readability profiles were reviewed once from retained actual stills. Passed normal/mid/lean/core browser cases were not rerun. Raw QA false-positive history and earlier candidate failures remain preserved. This receipt is sealed for this exact P binding.",
+  "limitations": [
+    "Manual200%computed-font enlargement was tested; this does not certify every browser zoom setting.",
+    "Software viewport results do not certify physical Safari, every device or perfect60Hz playback.",
+    "Medical wording/translation/citations are unchanged by exact source identity; this lens checks visible retention, not a new all-medical-claims approval.",
+    "Interaction/fault/default/publication/live acceptance belongs to the other final lenses and the release matrix; it is not inferred here."
+  ]
+}

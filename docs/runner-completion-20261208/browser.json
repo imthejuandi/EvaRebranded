@@ -1,0 +1,824 @@
+{
+  "schemaVersion": 1,
+  "createdUTC": "2026-12-08T09:36:27.763757+00:00",
+  "candidate": "R10P",
+  "uiCommit": "69a2e366d3fdcc294303757092f2e807c7be2688",
+  "fingerprint": "8cefe1c0bed5c678dc96828186f1a10142377c7c1f310b8074ae841f9e517f20",
+  "frozenFileCount": 34,
+  "frozenBinding": {
+    "path": "R10P-FROZEN-BINDING.json",
+    "bytes": 5403,
+    "sha256": "a81d6f314141e26fcf221b71e23db6488a2ec73b862c1fd70a0ffdb1f6fda949"
+  },
+  "verdict": "PASS_BOUNDED_TESTED_FUNCTIONAL_PIXEL_CADENCE_SCOPES_WITH_STRICT_PRECOMMIT_E2E_COVERAGE_INCONCLUSIVE",
+  "testedOtherRequiredScopesPass": true,
+  "strictPrecommitActualE2ECoveragePass": false,
+  "unqualifiedAllRequiredActualCasesPass": false,
+  "knownCurrentProductFailure": false,
+  "sixOfSixActualInputClaim": false,
+  "productSourceMediaDesignFrozen": true,
+  "productEditsByBrowserOwner": false,
+  "allOwnedBrowsersAndContextsClosed": true,
+  "activeChromiumProcessesAtClosure": [],
+  "servedStoryChunks": [
+    {
+      "url": "http://127.0.0.1:4318/_next/static/chunks/ScrollStory-DsvRK1zx.js",
+      "bytes": 239304,
+      "sha256": "6ae0f149fb070de9f5796ee630031f50ba75480b2d36fc72081217ac3adc5ffa",
+      "matchesPreflightAndFrozenBuild": true
+    }
+  ],
+  "runtimeChecks": [
+    {
+      "scope": "normal-four",
+      "matchesFrozen34": true,
+      "bindingsPresent": [
+        "runtimeBefore",
+        "runtimeAfter"
+      ]
+    },
+    {
+      "scope": "genuine-mid-phone",
+      "matchesFrozen34": true,
+      "bindingsPresent": [
+        "runtime",
+        "runtimeAfter"
+      ]
+    },
+    {
+      "scope": "genuine-mid-desktop",
+      "matchesFrozen34": true,
+      "bindingsPresent": [
+        "runtime",
+        "runtimeAfter"
+      ]
+    },
+    {
+      "scope": "isolated-lean-both",
+      "matchesFrozen34": true,
+      "bindingsPresent": [
+        "runtimeBefore",
+        "runtimeAfter"
+      ]
+    },
+    {
+      "scope": "full-target-phone",
+      "matchesFrozen34": true,
+      "bindingsPresent": [
+        "runtime",
+        "runtimeAfter"
+      ]
+    },
+    {
+      "scope": "full-target-desktop",
+      "matchesFrozen34": true,
+      "bindingsPresent": [
+        "runtime",
+        "runtimeAfter"
+      ]
+    },
+    {
+      "scope": "short-en-es",
+      "matchesFrozen34": true,
+      "bindingsPresent": [
+        "runtimeBefore",
+        "runtimeAfter"
+      ]
+    },
+    {
+      "scope": "dpr2-en-es",
+      "matchesFrozen34": true,
+      "bindingsPresent": [
+        "runtimeBefore",
+        "runtimeAfter"
+      ]
+    },
+    {
+      "scope": "font200-four-including-dynamic-es-desktop",
+      "matchesFrozen34": true,
+      "bindingsPresent": [
+        "runtimeBefore",
+        "runtimeAfter"
+      ]
+    },
+    {
+      "scope": "static200-en-phone-es-desktop",
+      "matchesFrozen34": true,
+      "bindingsPresent": [
+        "runtimeBefore",
+        "runtimeAfter"
+      ]
+    },
+    {
+      "scope": "static-reduced-five",
+      "matchesFrozen34": true,
+      "bindingsPresent": [
+        "runtimeBefore",
+        "runtimeAfter"
+      ]
+    },
+    {
+      "scope": "actions-six",
+      "matchesFrozen34": true,
+      "bindingsPresent": [
+        "runtimeBefore",
+        "runtimeAfter"
+      ]
+    },
+    {
+      "scope": "keyboard-en-retained-valid-partial",
+      "matchesFrozen34": true,
+      "bindingsPresent": [
+        "runtimeBefore",
+        "runtimeAfter"
+      ]
+    },
+    {
+      "scope": "keyboard-continuation-both-and-isolated-es-incoming",
+      "matchesFrozen34": true,
+      "bindingsPresent": [
+        "runtimeBefore",
+        "runtimeAfter"
+      ]
+    },
+    {
+      "scope": "faults-four",
+      "matchesFrozen34": true,
+      "bindingsPresent": [
+        "runtimeBefore",
+        "runtimeAfter"
+      ]
+    },
+    {
+      "scope": "actual-native-packet-starvation",
+      "matchesFrozen34": true,
+      "bindingsPresent": [
+        "runtimeBefore",
+        "runtimeAfter"
+      ]
+    },
+    {
+      "scope": "actual-native-queued-epoch",
+      "matchesFrozen34": true,
+      "bindingsPresent": [
+        "runtimeBefore",
+        "runtimeAfter"
+      ]
+    },
+    {
+      "scope": "actual-native-pause-resume",
+      "matchesFrozen34": true,
+      "bindingsPresent": [
+        "runtimeBefore",
+        "runtimeAfter"
+      ]
+    },
+    {
+      "scope": "defaults-direct-and-review-home-en-phone-es-desktop",
+      "matchesFrozen34": true,
+      "bindingsPresent": [
+        "runtimeBefore",
+        "runtimeAfter"
+      ]
+    },
+    {
+      "scope": "return-input-five",
+      "matchesFrozen34": true,
+      "bindingsPresent": [
+        "runtimeBefore",
+        "runtimeAfter"
+      ]
+    },
+    {
+      "scope": "trusted-desktop-old-momentum",
+      "matchesFrozen34": true,
+      "bindingsPresent": [
+        "runtime"
+      ]
+    },
+    {
+      "scope": "strict-precommit-delay24",
+      "matchesFrozen34": true,
+      "bindingsPresent": [
+        "runtimeBefore",
+        "runtimeAfter"
+      ]
+    },
+    {
+      "scope": "strict-precommit-delay32",
+      "matchesFrozen34": true,
+      "bindingsPresent": [
+        "runtimeBefore",
+        "runtimeAfter"
+      ]
+    }
+  ],
+  "actualNativeEndpointAndLoadedBlobProofNormal4": [
+    {
+      "profile": "flow-393x844-es",
+      "actualStartupFrame": 0,
+      "actualHeldFrame": 299,
+      "actualLoadedBlobSHA256": "d27077c29a52dce974e400d65f6b4ff4375ba14ec74656126c29ba55ecfc2c25"
+    },
+    {
+      "profile": "flow-393x844-en",
+      "actualStartupFrame": 0,
+      "actualHeldFrame": 299,
+      "actualLoadedBlobSHA256": "d27077c29a52dce974e400d65f6b4ff4375ba14ec74656126c29ba55ecfc2c25"
+    },
+    {
+      "profile": "flow-1440x900-en",
+      "actualStartupFrame": 0,
+      "actualHeldFrame": 299,
+      "actualLoadedBlobSHA256": "d27077c29a52dce974e400d65f6b4ff4375ba14ec74656126c29ba55ecfc2c25"
+    },
+    {
+      "profile": "flow-1440x900-es",
+      "actualStartupFrame": 0,
+      "actualHeldFrame": 299,
+      "actualLoadedBlobSHA256": "d27077c29a52dce974e400d65f6b4ff4375ba14ec74656126c29ba55ecfc2c25"
+    }
+  ],
+  "reports": [
+    {
+      "scope": "normal-four",
+      "caseOrProfileCount": 4,
+      "acceptedVerdict": "PASS",
+      "rawReportPass": true,
+      "allBrowsersClosed": true,
+      "runtimeBindingsMatchFrozen34": true,
+      "report": {
+        "path": "judge/candidate-r10p/normal/FLOW.json",
+        "bytes": 1913875,
+        "sha256": "765529646647b1d366769be1bed68e2bcf209f92a7db675ae84ddcfcfe53dfcd"
+      }
+    },
+    {
+      "scope": "genuine-mid-phone",
+      "caseOrProfileCount": 1,
+      "acceptedVerdict": "PASS",
+      "rawReportPass": true,
+      "allBrowsersClosed": true,
+      "runtimeBindingsMatchFrozen34": true,
+      "report": {
+        "path": "judge/candidate-r10p/mid-reverse/mid-reverse-en-393x844/report.json",
+        "bytes": 26775461,
+        "sha256": "765a11ab72fe5e108b82d8a0f245be5449d243696adff91ded42b9fb943055b8"
+      }
+    },
+    {
+      "scope": "genuine-mid-desktop",
+      "caseOrProfileCount": 1,
+      "acceptedVerdict": "PASS",
+      "rawReportPass": true,
+      "allBrowsersClosed": true,
+      "runtimeBindingsMatchFrozen34": true,
+      "report": {
+        "path": "judge/candidate-r10p/mid-reverse/mid-reverse-en-1440x900/report.json",
+        "bytes": 24333863,
+        "sha256": "5199f8162405cd4a23e1ffe4381104640f92f9903a7cd658c88de2310239996a"
+      }
+    },
+    {
+      "scope": "isolated-lean-both",
+      "caseOrProfileCount": 2,
+      "acceptedVerdict": "PASS_BY_CURRENT_INDEPENDENT_CADENCE_REVIEW",
+      "rawReportPass": null,
+      "allBrowsersClosed": true,
+      "runtimeBindingsMatchFrozen34": true,
+      "report": {
+        "path": "judge/candidate-r10p/lean/LEAN-TIMING.json",
+        "bytes": 184282,
+        "sha256": "2fce04491173a1c49969712c8e3538286215f07aff01a6031bb39b4312aa1700"
+      }
+    },
+    {
+      "scope": "full-target-phone",
+      "caseOrProfileCount": 1,
+      "acceptedVerdict": "PASS",
+      "rawReportPass": true,
+      "allBrowsersClosed": true,
+      "runtimeBindingsMatchFrozen34": true,
+      "report": {
+        "path": "judge/candidate-r10p/targeted-phone/targeted-en-393x844/report.json",
+        "bytes": 70346642,
+        "sha256": "42a29c3bbd5f4a5a79f95747f44376e58abf5ec8d4e6a8ab55ff61d4154b46e1"
+      }
+    },
+    {
+      "scope": "full-target-desktop",
+      "caseOrProfileCount": 1,
+      "acceptedVerdict": "PASS",
+      "rawReportPass": true,
+      "allBrowsersClosed": true,
+      "runtimeBindingsMatchFrozen34": true,
+      "report": {
+        "path": "judge/candidate-r10p/targeted-desktop/targeted-en-1440x900/report.json",
+        "bytes": 65364150,
+        "sha256": "ed232d54458b60d69766cc04b1ba4512f375b4f49e8ebbd65b026487a96d9c51"
+      }
+    },
+    {
+      "scope": "short-en-es",
+      "caseOrProfileCount": 2,
+      "acceptedVerdict": "PASS",
+      "rawReportPass": true,
+      "allBrowsersClosed": true,
+      "runtimeBindingsMatchFrozen34": true,
+      "report": {
+        "path": "judge/candidate-r10p/remaining/short/FLOW.json",
+        "bytes": 959234,
+        "sha256": "271408a0af2ab6227948cc6a5430b10b43936abf71aba86bd4a8b68e3b956e82"
+      }
+    },
+    {
+      "scope": "dpr2-en-es",
+      "caseOrProfileCount": 2,
+      "acceptedVerdict": "PASS",
+      "rawReportPass": true,
+      "allBrowsersClosed": true,
+      "runtimeBindingsMatchFrozen34": true,
+      "report": {
+        "path": "judge/candidate-r10p/remaining/dpr2/FLOW.json",
+        "bytes": 956260,
+        "sha256": "b95fa102c1c5adc39d884e76a64022742d6b949942470612429457fa381f3481"
+      }
+    },
+    {
+      "scope": "font200-four-including-dynamic-es-desktop",
+      "caseOrProfileCount": 4,
+      "acceptedVerdict": "PASS",
+      "rawReportPass": true,
+      "allBrowsersClosed": true,
+      "runtimeBindingsMatchFrozen34": true,
+      "report": {
+        "path": "judge/candidate-r10p/remaining/font200/FONT200.json",
+        "bytes": 266508,
+        "sha256": "368ebed82497cb5f6a707e5039ebb04c6bb8b3a1f536007157473b2dffcbea1b"
+      }
+    },
+    {
+      "scope": "static200-en-phone-es-desktop",
+      "caseOrProfileCount": 2,
+      "acceptedVerdict": "PASS_BY_SAVED_PIXEL_ADJUDICATION_RAW_FALSE_RETAINED",
+      "rawReportPass": false,
+      "allBrowsersClosed": true,
+      "runtimeBindingsMatchFrozen34": true,
+      "report": {
+        "path": "judge/candidate-r10p/remaining/static200/STATIC200.json",
+        "bytes": 26017,
+        "sha256": "f92e23b71420432785a181447ba56a203d2b26cfaecc09df425207c703708d07"
+      }
+    },
+    {
+      "scope": "static-reduced-five",
+      "caseOrProfileCount": 5,
+      "acceptedVerdict": "PASS",
+      "rawReportPass": true,
+      "allBrowsersClosed": true,
+      "runtimeBindingsMatchFrozen34": true,
+      "report": {
+        "path": "judge/candidate-r10p/remaining-after-static200/static/STATIC.json",
+        "bytes": 38372,
+        "sha256": "dacb4b069722700ee2b2832263eccbf4f91c3ccc72d625b03c1d2295c0d8662d"
+      }
+    },
+    {
+      "scope": "actions-six",
+      "caseOrProfileCount": 6,
+      "acceptedVerdict": "PASS",
+      "rawReportPass": true,
+      "allBrowsersClosed": true,
+      "runtimeBindingsMatchFrozen34": true,
+      "report": {
+        "path": "judge/candidate-r10p/remaining-after-static200/actions/ACTIONS.json",
+        "bytes": 489556,
+        "sha256": "d3697bdf2b5f55f8e49cb0167a329311288d7a5e08262bcbfb5b0c71753732bf"
+      }
+    },
+    {
+      "scope": "keyboard-en-retained-valid-partial",
+      "caseOrProfileCount": null,
+      "acceptedVerdict": "VALID_THREE_PASSING_CHECKS_RETAINED_PARTIAL_FILE_FALSE",
+      "rawReportPass": false,
+      "allBrowsersClosed": true,
+      "runtimeBindingsMatchFrozen34": true,
+      "report": {
+        "path": "judge/candidate-r10p/remaining-after-static200/keyboard/KEYBOARD.json",
+        "bytes": 98105,
+        "sha256": "5e5de7a203357824c930d39551c16f666ae67b15859b4ef4e4bf8f836bf4ffcf"
+      }
+    },
+    {
+      "scope": "keyboard-continuation-both-and-isolated-es-incoming",
+      "caseOrProfileCount": 2,
+      "acceptedVerdict": "PASS_BY_CURRENT_ACTUAL_UNION_AND_SAVED_DRIVER_ADJUDICATION_RAW_FALSE_RETAINED",
+      "rawReportPass": false,
+      "allBrowsersClosed": true,
+      "runtimeBindingsMatchFrozen34": true,
+      "report": {
+        "path": "judge/candidate-r10p/keyboard-continuation/KEYBOARD.json",
+        "bytes": 817438,
+        "sha256": "c30bd1cb6db1219a66214045ddf0343e66e131ddccf260402946626d8ed6cd04"
+      }
+    },
+    {
+      "scope": "faults-four",
+      "caseOrProfileCount": 4,
+      "acceptedVerdict": "PASS",
+      "rawReportPass": true,
+      "allBrowsersClosed": true,
+      "runtimeBindingsMatchFrozen34": true,
+      "report": {
+        "path": "judge/candidate-r10p/remaining-after-keyboard/faults/FAULTS.json",
+        "bytes": 199948,
+        "sha256": "77a110b4955ba13c09f64f12f5ff2f4f3cebf964e5e488eea1e76b985588c8b7"
+      }
+    },
+    {
+      "scope": "actual-native-packet-starvation",
+      "caseOrProfileCount": 1,
+      "acceptedVerdict": "PASS",
+      "rawReportPass": true,
+      "allBrowsersClosed": true,
+      "runtimeBindingsMatchFrozen34": true,
+      "report": {
+        "path": "judge/candidate-r10p/remaining-after-keyboard/starvation/NATIVE-PACKET-STARVATION.json",
+        "bytes": 82727,
+        "sha256": "dc5b95ead5a2906a803f64b0e7c4eb207f48c12c813d062f8b8944cbe096f67d"
+      }
+    },
+    {
+      "scope": "actual-native-queued-epoch",
+      "caseOrProfileCount": 1,
+      "acceptedVerdict": "PASS",
+      "rawReportPass": true,
+      "allBrowsersClosed": true,
+      "runtimeBindingsMatchFrozen34": true,
+      "report": {
+        "path": "judge/candidate-r10p/remaining-after-keyboard/queued/NATIVE-QUEUED-EPOCH.json",
+        "bytes": 83327,
+        "sha256": "21b420dccfc5ca1b11a0b62f1ab7b70d2f0d785705f26627aa5752682e33a923"
+      }
+    },
+    {
+      "scope": "actual-native-pause-resume",
+      "caseOrProfileCount": 1,
+      "acceptedVerdict": "PASS",
+      "rawReportPass": true,
+      "allBrowsersClosed": true,
+      "runtimeBindingsMatchFrozen34": true,
+      "report": {
+        "path": "judge/candidate-r10p/remaining-after-keyboard/pause/NATIVE-PAUSE-RESUME.json",
+        "bytes": 36300,
+        "sha256": "7e2d80b2a81b3ea523e6f205d418351f132dd0b4014a5d2176abc96c44cc6508"
+      }
+    },
+    {
+      "scope": "defaults-direct-and-review-home-en-phone-es-desktop",
+      "caseOrProfileCount": 2,
+      "acceptedVerdict": "PASS",
+      "rawReportPass": true,
+      "allBrowsersClosed": true,
+      "runtimeBindingsMatchFrozen34": true,
+      "report": {
+        "path": "judge/candidate-r10p/remaining-after-keyboard/defaults/DEFAULTS.json",
+        "bytes": 114321,
+        "sha256": "9ef041adea3bad8bbc1a4fe6613c0874bd51b20be0ad55d2bd5131c15f30e577"
+      }
+    },
+    {
+      "scope": "return-input-five",
+      "caseOrProfileCount": 5,
+      "acceptedVerdict": "PASS",
+      "rawReportPass": true,
+      "allBrowsersClosed": true,
+      "runtimeBindingsMatchFrozen34": true,
+      "report": {
+        "path": "judge/candidate-r10p/return-input-five/RETURN-INPUT-EDGES.json",
+        "bytes": 183926738,
+        "sha256": "4a95a6a300ebc8de25c7dd46434210b58644527c235ae0493c851023c830bab3"
+      }
+    },
+    {
+      "scope": "trusted-desktop-old-momentum",
+      "caseOrProfileCount": 1,
+      "acceptedVerdict": "PASS",
+      "rawReportPass": true,
+      "allBrowsersClosed": true,
+      "runtimeBindingsMatchFrozen34": true,
+      "report": {
+        "path": "judge/candidate-r10p/old-momentum/RETURN-OLD-MOMENTUM.json",
+        "bytes": 12340376,
+        "sha256": "d0cb378076af4b6cdb330e2c77c7a7d14da2e5f82693fa46b6dbe191d83996d1"
+      }
+    },
+    {
+      "scope": "strict-precommit-delay24",
+      "caseOrProfileCount": 1,
+      "acceptedVerdict": "INCONCLUSIVE_REQUIRED_TIMING_NOT_EXERCISED",
+      "rawReportPass": false,
+      "allBrowsersClosed": true,
+      "runtimeBindingsMatchFrozen34": true,
+      "report": {
+        "path": "judge/candidate-r10p/precommit-delay24/RETURN-INPUT-EDGES.json",
+        "bytes": 45863171,
+        "sha256": "21e00e69523fc355c0fe4352e20e1f3a635b3f9be6e7fd98773ded4cc453bb30"
+      }
+    },
+    {
+      "scope": "strict-precommit-delay32",
+      "caseOrProfileCount": 1,
+      "acceptedVerdict": "INCONCLUSIVE_REQUIRED_TIMING_NOT_EXERCISED",
+      "rawReportPass": false,
+      "allBrowsersClosed": true,
+      "runtimeBindingsMatchFrozen34": true,
+      "report": {
+        "path": "judge/candidate-r10p/precommit-delay32/RETURN-INPUT-EDGES.json",
+        "bytes": 44263166,
+        "sha256": "45494226eac4fe55b4f339487d203dc82042c6154963afe4513b394f220e13a6"
+      }
+    }
+  ],
+  "rawArtifacts": [
+    {
+      "path": "judge/candidate-r10p/keyboard-continuation/KEYBOARD-RAW.json",
+      "bytes": 421309,
+      "sha256": "4384544d5627c1b91dd3f71e51b7cde785c68f69c9dee2c33535fbeb55ce6f14"
+    },
+    {
+      "path": "judge/candidate-r10p/lean/LEAN-TIMING-RAW.json",
+      "bytes": 465039,
+      "sha256": "3ddfaf034278c1c17d27701341318c1e818ce794e403478463bd975145ce75d5"
+    },
+    {
+      "path": "judge/candidate-r10p/normal/FLOW-RAW.json",
+      "bytes": 132800031,
+      "sha256": "df0e38622be824d19bc9d133fa6f00bcf57605c7649d02d63e130a84d337ac5e"
+    },
+    {
+      "path": "judge/candidate-r10p/precommit-delay24/RETURN-INPUT-EDGES-RAW.json",
+      "bytes": 22504717,
+      "sha256": "f1f3b33f97274929d2e44d4e51e929709de5256758a3d40fb5986a3a42173215"
+    },
+    {
+      "path": "judge/candidate-r10p/precommit-delay32/RETURN-INPUT-EDGES-RAW.json",
+      "bytes": 21605737,
+      "sha256": "5e62d11e1ef6c1978f702c203a90d16c08ff6513d00e0c80ac0c85b8298f0d84"
+    },
+    {
+      "path": "judge/candidate-r10p/remaining/dpr2/FLOW-RAW.json",
+      "bytes": 65054707,
+      "sha256": "a22ab4c77f19418425ae9556420e4a6bb6e478d0dc1ef61e10a8b1bc8d13c02d"
+    },
+    {
+      "path": "judge/candidate-r10p/remaining/font200/FONT200-RAW.json",
+      "bytes": 139857,
+      "sha256": "a6a461c84dc123321a0a2a2782be7fb196d9f1547d423203c6f53a89f982d820"
+    },
+    {
+      "path": "judge/candidate-r10p/remaining/short/FLOW-RAW.json",
+      "bytes": 66925966,
+      "sha256": "41ab7850fd97aa9f27bb5c1626bd963b694f6c00e7b73da4db714f963be16fd7"
+    },
+    {
+      "path": "judge/candidate-r10p/remaining/static200/STATIC200-RAW.json",
+      "bytes": 13709,
+      "sha256": "166e91dad650a4351dac994d9eac870d91ebdec18f94780bf3506620b348caa9"
+    },
+    {
+      "path": "judge/candidate-r10p/remaining-after-keyboard/defaults/DEFAULTS-RAW.json",
+      "bytes": 61727,
+      "sha256": "e4eb38031b4c975c8a1204637935c39054d8ae4924c76de854cf016ee04b7c89"
+    },
+    {
+      "path": "judge/candidate-r10p/remaining-after-keyboard/faults/FAULTS-RAW.json",
+      "bytes": 11501998,
+      "sha256": "289a7dcae389d8ccbf58a1e34366606979acc5cfa054ebec10f7a87f94a9a63a"
+    },
+    {
+      "path": "judge/candidate-r10p/remaining-after-static200/actions/ACTIONS-RAW.json",
+      "bytes": 254460,
+      "sha256": "77ec992d1ba41ab759d06d8656336a4b5318ef9302bd89a916d303d38e77289b"
+    },
+    {
+      "path": "judge/candidate-r10p/remaining-after-static200/keyboard/KEYBOARD-RAW.json",
+      "bytes": 52815,
+      "sha256": "831dbaa4f669617a6169e365507d4d7c64f636c9fa047c35a52cdd292db24fcb"
+    },
+    {
+      "path": "judge/candidate-r10p/remaining-after-static200/static/STATIC-RAW.json",
+      "bytes": 21220,
+      "sha256": "d585711da15dea8a71db99abcb542e6daa016bf7471d5dc7743dec5a2c70f852"
+    },
+    {
+      "path": "judge/candidate-r10p/return-input-five/RETURN-INPUT-EDGES-RAW.json",
+      "bytes": 79461282,
+      "sha256": "9445bfce6d770845fdc765eb1cadbde578e1d0e01c11d9a4fe5be78047fcd87e"
+    }
+  ],
+  "savedEvidenceAdjudicationsAndIndependentReviews": [
+    {
+      "path": "judge/candidate-r10p/remaining/static200/STATIC200-PHONE-PIXEL-ADJUDICATION.json",
+      "bytes": 2382,
+      "sha256": "6883efa6355f4b1733c5e5cfa304de95bd0f848327507e29291302041faa905d"
+    },
+    {
+      "path": "judge/candidate-r10p/old-momentum/OLD-MOMENTUM-POSTCOMMIT-ADJUDICATION.json",
+      "bytes": 46992,
+      "sha256": "47d6df32d9a516ae7eb2fefbf7f76a9b3f74258978b6bcc270406e3f826a3d46"
+    },
+    {
+      "path": "readability-final/R10P-STATIC200-INDEPENDENT-INK-ADJUDICATION.json",
+      "bytes": 4096,
+      "sha256": "3c9ae49619f0db1ed3091b70ebb5f442cd8b62d2063a187479b9c71e61989da8"
+    },
+    {
+      "path": "readability-final/R10P-FINAL-READABILITY-REVIEW.json",
+      "bytes": 29156,
+      "sha256": "51a26269488fe6311cd47445cb31ddc7c797974493e84cf41902c082f3588a0e"
+    },
+    {
+      "path": "interaction-final/R10P-KEYBOARD-ACTUAL-ADJUDICATION.json",
+      "bytes": 12508,
+      "sha256": "70ce9135ecf0772f2cdf7e6d0a9bcddd35b293709a78a92bed2c47b2be6b190d"
+    },
+    {
+      "path": "interaction-final/R10P-KEYBOARD-QA-CONTINUATION-REVIEW.json",
+      "bytes": 7918,
+      "sha256": "301fca6f74472cad238f45b0698b6bc9afc9013f7d6b18b9f910fc5c79fc6f5f"
+    },
+    {
+      "path": "background-final/R10P-FINAL-PIXEL-REVIEW.json",
+      "bytes": 13138,
+      "sha256": "f4a10858898cf59bb8432e0c90ac3e0613ce505d889880f55c1960cca6e96690"
+    },
+    {
+      "path": "camera-final/R10P-INDEPENDENT-CAMERA-CHRONOLOGY-REVIEW.json",
+      "bytes": 23677,
+      "sha256": "09750215cfe18cf1f36ad71848cdd0e3b0a8f4c0bbdfbf4072f7d237f5c40976"
+    },
+    {
+      "path": "camera-final/R10P-INDEPENDENT-PRODUCTION-LEAN-REVIEW.json",
+      "bytes": 8209,
+      "sha256": "64564076611e2c8d6dd03e81f47a4f17d373607210d8da2941d29a13b3b8a544"
+    }
+  ],
+  "allCapturedPairAnalysis": [
+    {
+      "path": "judge/candidate-r10p/mid-reverse/mid-reverse-en-393x844/all-pair-metrics.json",
+      "bytes": 4321118,
+      "sha256": "e170511e31e8de9a8bdfaa2964ebbed5b8902d042a39dbcb06fb1ef920437a7a"
+    },
+    {
+      "path": "judge/candidate-r10p/mid-reverse/mid-reverse-en-393x844/PAIR-REVIEW-FLAGS.json",
+      "bytes": 126632,
+      "sha256": "c2d655a7402868d7ede9cbff19277a4c61e2eba5d2387d5674648cbaea2585de"
+    },
+    {
+      "path": "judge/candidate-r10p/mid-reverse/mid-reverse-en-393x844/critical-contacts/INDEX.json",
+      "bytes": 17373,
+      "sha256": "f2f316dfa1281c02addeca4ff85fb0a480b69b069e4ee5c9752574a448246719"
+    },
+    {
+      "path": "judge/candidate-r10p/mid-reverse/mid-reverse-en-1440x900/all-pair-metrics.json",
+      "bytes": 3915452,
+      "sha256": "a260203dd6284478acf6ec24008ced6abfe73f7e719fff88a7581a57d127b432"
+    },
+    {
+      "path": "judge/candidate-r10p/mid-reverse/mid-reverse-en-1440x900/PAIR-REVIEW-FLAGS.json",
+      "bytes": 151880,
+      "sha256": "e8f2c391a980b06fb14d2c49b4eb46d62a71a9aff137f7f70c0a535ad1e9cd63"
+    },
+    {
+      "path": "judge/candidate-r10p/mid-reverse/mid-reverse-en-1440x900/critical-contacts/INDEX.json",
+      "bytes": 20145,
+      "sha256": "f408134c06963df514831c6432b491cc235c50aa18d530d25a9194002c3ba7bc"
+    },
+    {
+      "path": "judge/candidate-r10p/targeted-phone/targeted-en-393x844/all-pair-metrics.json",
+      "bytes": 11539752,
+      "sha256": "0b151d451a34af6cc3be064fb23081d761353400e79a09c2e4cb3bb2fd5ebcbd"
+    },
+    {
+      "path": "judge/candidate-r10p/targeted-phone/targeted-en-393x844/PAIR-REVIEW-FLAGS.json",
+      "bytes": 252096,
+      "sha256": "eea4c116fa2ac62c0f73cdaf2a33604d9d322b0dc3f665891b314a6591c96276"
+    },
+    {
+      "path": "judge/candidate-r10p/targeted-phone/targeted-en-393x844/critical-contacts/INDEX.json",
+      "bytes": 49672,
+      "sha256": "0e06b58e41b90de5e3951348ce7fc27511fa2e017d56bbf3ee52b20a6eca8a9d"
+    },
+    {
+      "path": "judge/candidate-r10p/targeted-desktop/targeted-en-1440x900/all-pair-metrics.json",
+      "bytes": 10490884,
+      "sha256": "8497789466b825e1b6189d4d22e2e6c244ea931859220991e522000321154830"
+    },
+    {
+      "path": "judge/candidate-r10p/targeted-desktop/targeted-en-1440x900/PAIR-REVIEW-FLAGS.json",
+      "bytes": 258216,
+      "sha256": "d5484ed618607de20620e02f0c5b69e1fd30afa7ccb3ffada251a48ca5f3b28f"
+    },
+    {
+      "path": "judge/candidate-r10p/targeted-desktop/targeted-en-1440x900/critical-contacts/INDEX.json",
+      "bytes": 47368,
+      "sha256": "2f7fa05970028fc138174533b2decf4913d1abb7eb6aaf3f1cbd3c44bde8b302"
+    }
+  ],
+  "captureCoverage": {
+    "captures": 4,
+    "capturedFrames": 7008,
+    "capturedDeliveryOrderPairs": 7004,
+    "criticalSheets": 25,
+    "criticalCapturedFrames": 547,
+    "uniqueContactPages": 119,
+    "uniqueJPEGSummedPerCapture": 5630,
+    "flaggedPairs": 175,
+    "exposedIndependentNativeSamples": 3385,
+    "exposedIndependentNativeMismatches": 0,
+    "strictOpaqueViewportCoveredRawDiagnosticsRetained": 2,
+    "negativeCDPDeliveryTimestampGapsRetained": 6,
+    "fullDesktopCaptureFPS": 44.65033249526411,
+    "fullPhoneCaptureFPSRounded": 49.8979
+  },
+  "strictPrecommitAttempts": [
+    {
+      "delayMS": 24,
+      "classification": "INCONCLUSIVE_REQUIRED_TIMING_NOT_EXERCISED",
+      "actualStart": {
+        "type": "touchstart",
+        "t": 11617.90000000596,
+        "trusted": true,
+        "phase": "question",
+        "returnStatus": null,
+        "coverCommitted": null,
+        "cover": null
+      },
+      "actualThresholdMove": {
+        "type": "touchmove",
+        "t": 11947.90000000596,
+        "trusted": true,
+        "phase": "hero",
+        "returnStatus": "presented",
+        "coverCommitted": "true",
+        "cover": "false"
+      },
+      "requiredPrecommitBoundaryExercised": false,
+      "correctOldPretransactionStartWasIgnored": true,
+      "productFailureInferred": false,
+      "observationGap": {
+        "start": 11584.799999982119,
+        "reason": "QA fullcomputed pageState reads paused during heldQ\u2192actualtrustedstart. Existing audit rAF and independent native callbacks continue. No product state, clocks or animations changed.",
+        "end": 11620.299999982119
+      },
+      "rawReport": "judge/candidate-r10p/precommit-delay24/RETURN-INPUT-EDGES.json"
+    },
+    {
+      "delayMS": 32,
+      "classification": "INCONCLUSIVE_REQUIRED_TIMING_NOT_EXERCISED",
+      "actualStart": {
+        "type": "touchstart",
+        "t": 11381.300000011921,
+        "trusted": true,
+        "phase": "question",
+        "returnStatus": null,
+        "coverCommitted": null,
+        "cover": null
+      },
+      "actualThresholdMove": {
+        "type": "touchmove",
+        "t": 11712,
+        "trusted": true,
+        "phase": "hero",
+        "returnStatus": "presented",
+        "coverCommitted": "true",
+        "cover": "false"
+      },
+      "requiredPrecommitBoundaryExercised": false,
+      "correctOldPretransactionStartWasIgnored": true,
+      "productFailureInferred": false,
+      "observationGap": {
+        "start": 11356,
+        "reason": "QA fullcomputed pageState reads paused during heldQ\u2192actualtrustedstart. Existing audit rAF and independent native callbacks continue. No product state, clocks or animations changed.",
+        "end": 11397.100000023842
+      },
+      "rawReport": "judge/candidate-r10p/precommit-delay32/RETURN-INPUT-EDGES.json"
+    }
+  ],
+  "strictTimingDecision": "Exactly two actual setup attempts, both before the Top transaction; neither proves the required pre-reset cover-paint/committed=false window. Both correctly reject old pretransaction starts. No third retake; do not turn these into six-of-six or100%actual coverage. Source-extracted input negative-controls remain a separately owned source scope.",
+  "limits": [
+    "Portable headless Chromium on the current host; physical Safari/device behavior unverified.",
+    "Captured CDP delivery order includes six timestamp reversals and positive gaps; every captured adjacent pair was analyzed and independently reviewed, not every physical display refresh. No universal60Hz claim.",
+    "Actual pixel0/299 and actual loaded Blob hashes are used; moving provenance uses independent primary native callbacks without moving video-to-2D readback.",
+    "Lean raw performance verdict is deliberately pending independent comparison; current independent camera/resource reviews accept bounded host cadence and retain actual drops/callback gaps.",
+    "Raw STATIC200 and keyboard files remain false; exact saved-pixel/driver adjudications accept their bounded scopes without raw mutation or source edits.",
+    "The strict precommit E2E timing window remains inconclusive. Five other current input cases and trusted old momentum actually pass.",
+    "Hero unavailable/stalled/cancel guarantees outside the listed actual browser scenarios are source/fixture scope, not invented current browser fault coverage."
+  ],
+  "publication": {
+    "parentOwnsPackagingAndDeployment": true,
+    "freshLiveVerification": "PENDING_AFTER_PARENT_DEPLOYMENT_ONLY_NO_BROAD_RETEST"
+  },
+  "qaServer": "Owned4318staticserver retained for parent publication/live preparation; browser processes closed."
+}

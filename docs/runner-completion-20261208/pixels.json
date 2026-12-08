@@ -1,0 +1,262 @@
+{
+  "role": "Independent background / actual-pixel judge",
+  "createdUTC": "2026-12-08T09:13:42.539821+00:00",
+  "candidate": "R10P",
+  "uiCommit": "69a2e366d3fdcc294303757092f2e807c7be2688",
+  "fingerprint": "8cefe1c0bed5c678dc96828186f1a10142377c7c1f310b8074ae841f9e517f20",
+  "binding": {
+    "path": "R10P-FROZEN-BINDING.json",
+    "sha256": "a81d6f314141e26fcf221b71e23db6488a2ec73b862c1fd70a0ffdb1f6fda949",
+    "runtimeFiles": 34
+  },
+  "status": "PASS_BOUNDED_CURRENT_P_TARGET_AND_MID_PIXELS",
+  "pixelGateAccepted": true,
+  "overallCandidateAccepted": false,
+  "publicationRecommended": false,
+  "scope": "Finite current P full phone + desktop target review and already sealed current P mid-reverse phone + desktop review. Existing captures only; no browser rerun, image generation, product edit, source decode rerun or borrowed O current-pixel approval. Remaining product/release checklist belongs to root.",
+  "fullTargetProfiles": {
+    "phone": {
+      "path": "judge/candidate-r10p/targeted-phone/targeted-en-393x844",
+      "frames": 2637,
+      "pairs": 2636,
+      "exactUniqueJPEGs": 2106,
+      "criticalCapturesPersonallyViewed": 203,
+      "flaggedPairs": 55,
+      "captureFPS": 49.897927719061755,
+      "durationSeconds": 52.847886085510254,
+      "maxPositiveMetadataGapMS": 383.3179473876953,
+      "metadataGapsOver100MS": 19,
+      "prewordSamples": 891,
+      "prewordOpacityMaxima": {
+        "ink": 0,
+        "questionLineOpacity": 0,
+        "evidenceOpacity": 0
+      },
+      "nativePacketCountFromSharedReport": 1186,
+      "midMovieCopies": 0,
+      "normalRecoverySamples": 0,
+      "completeNaturalExit": true,
+      "allUniqueContactPagesPersonallyViewed": 44,
+      "allCriticalContactPagesPersonallyViewed": 9,
+      "allEntryPagesPersonallyViewed": 4,
+      "allLargestPairPagesPersonallyViewed": 4,
+      "selectedOriginalDimensionWitnessesPersonallyViewed": [
+        "cast-01377.jpg",
+        "cast-01381.jpg",
+        "cast-01985.jpg",
+        "cast-01989.jpg",
+        "initial-Q.png",
+        "E-1.png",
+        "back-Q-3.png",
+        "natural-exit.png"
+      ],
+      "flagEndpoints": "Every endpoint accounted for in personally viewed unique pages; exact mapping in pair coverage receipt.",
+      "runtime34BeforeAfterExactlyFrozen": true,
+      "literalVerdict": "PASS_BOUNDED_CURRENT_CAPTURE_PIXELS"
+    },
+    "desktop": {
+      "path": "judge/candidate-r10p/targeted-desktop/targeted-en-1440x900",
+      "frames": 2382,
+      "pairs": 2381,
+      "exactUniqueJPEGs": 1743,
+      "criticalCapturesPersonallyViewed": 197,
+      "flaggedPairs": 57,
+      "captureFPS": 44.65033249526411,
+      "durationSeconds": 53.347867012023926,
+      "maxPositiveMetadataGapMS": 383.3179473876953,
+      "metadataGapsOver100MS": 21,
+      "prewordSamples": 869,
+      "prewordOpacityMaxima": {
+        "ink": 0,
+        "questionLineOpacity": 0,
+        "evidenceOpacity": 0
+      },
+      "nativePacketCountFromSharedReport": 1158,
+      "midMovieCopies": 0,
+      "normalRecoverySamples": 0,
+      "completeNaturalExit": true,
+      "allUniqueContactPagesPersonallyViewed": 37,
+      "allCriticalContactPagesPersonallyViewed": 9,
+      "allEntryPagesPersonallyViewed": 3,
+      "allLargestPairPagesPersonallyViewed": 4,
+      "selectedOriginalDimensionWitnessesPersonallyViewed": [
+        "cast-01260.jpg",
+        "cast-01263.jpg",
+        "cast-01791.jpg",
+        "cast-01794.jpg",
+        "initial-Q.png",
+        "E-1.png",
+        "back-Q-3.png",
+        "natural-exit.png"
+      ],
+      "flagEndpoints": "Every endpoint accounted for in personally viewed unique pages; exact mapping in pair coverage receipt.",
+      "runtime34BeforeAfterExactlyFrozen": true,
+      "literalVerdict": "PASS_BOUNDED_CURRENT_CAPTURE_PIXELS"
+    }
+  },
+  "fullTargetTotals": {
+    "frames": 5019,
+    "pairs": 5017,
+    "exactUniqueJPEGs": 3849,
+    "uniqueContactPages": 81,
+    "criticalCaptures": 400,
+    "criticalContactPages": 18,
+    "entryPages": 7,
+    "largestPairPages": 8,
+    "originalDimensionWitnesses": 16,
+    "flaggedPairs": 112,
+    "negativeMetadataTimestampSteps": 2
+  },
+  "currentPCombinedPixelTotals": {
+    "frames": 7008,
+    "pairs": 7004,
+    "exactUniqueJPEGs": 5630,
+    "uniqueContactPages": 119,
+    "criticalCaptures": 547,
+    "criticalContactPages": 25,
+    "flaggedPairs": 175,
+    "selectedOriginalDimensionWitnessesPersonallyViewed": 32,
+    "negativeMetadataTimestampSteps": 6
+  },
+  "receipts": {
+    "fullTargetPairCoverage": {
+      "path": "background-final/R10P-PAIR-COVERAGE.json",
+      "sha256": "138099a938ba7a19309fffd348ca3a078bdc9e32be47d5e1d578fd722f87f0a7"
+    },
+    "currentMidAlreadySealedOnce": {
+      "path": "background-final/R10P-MID-PIXEL-REVIEW.json",
+      "sha256": "836a6ede4471fece853d74a8ba97296f423512c78977ddbc286edf9f76b35915"
+    },
+    "independentCameraNativeGeometryAndProductionLean": {
+      "path": "camera-final/R10P-INDEPENDENT-CAMERA-CHRONOLOGY-REVIEW.json",
+      "sha256": "09750215cfe18cf1f36ad71848cdd0e3b0a8f4c0bbdfbf4072f7d237f5c40976",
+      "relationship": "One-way reference; camera receipt binds the stable mid receipt and does not depend on this final. Native/camera/lean conclusions are independently owned there, not inferred from contact labels."
+    }
+  },
+  "literalFindings": {
+    "allUniquePages": "Personally reviewed full-target phone44 / 2106 exact JPEGs and desktop37 / 1743, plus already sealed mid21+17 / 1781. All retained pair endpoints map to these exact unique image groups.",
+    "allCriticalAndFlagEndpoints": "Personally reviewed full-target18 sheets / 400 critical captures and already sealed mid7 / 147; all175 flagged pair endpoints are covered by personally viewed unique sheets. Seven full-target entry sheets and eight largest-pair sheets also clean.",
+    "preword": "Full targets: forward-approach cameraFrame1..298 inclusive, 891 phone and 869 desktop audit rows; maximum ink, question-line opacity and evidence opacity are all exactly0. Mid414+399 rows already sealed at all0. Literal field has no early shade/slab. Defined gradient with effective render opacity0 is not visible preword ink.",
+    "entryFocusFieldHairSourceEdge": "Observed progression retains continuous field and source anatomy; no detached abrupt photo rectangle, hard internal slab, new halo, haircut or new foreground double pose. Authored source blur/trails remain visible and are not treated as a newly introduced foreground pose.",
+    "currentFullReverse": "Phone1373 cover through1377..1381 fade /1382 presented; desktop1256 cover through1260..1263 fade /1264 presented. Actual selected full-size witnesses and all intervening captured critical cells retain the matched runner. No blank release or wrong-scale H0 flash.",
+    "currentTopFreshReplay": "Phone1980 cover through1985..1989 fade/presented; desktop1787 cover through1791..1793 fade /1794 presented. Fresh replay Q/E and onward are clean; no stale Q or ghost runner in the captured return.",
+    "threeBacklightReturns": "All three actual B\u2192Q cycles on both current full targets are visually coherent with the approved portrait/body/lighting.",
+    "evidenceAndOnward": "Original-size initialQ, E1, third B\u2192Q and natural-exit images on both profiles reviewed. Evidence words fit; dark B02 body silhouette/lighting is coherent. Camera receipt independently confirms desktop E1/postTopE exact file hash equality. Actual onward section visible.",
+    "midPriorFailedCase": "Current P both mid reverse handoffs and returns are clean in the sealed current receipt. N actual wrong-scale phone flash remains a historical failure; no waiver based on metadata."
+  },
+  "mobileEdgeQualification": {
+    "currentCompiledComputedStyle": {
+      "maskImage": "linear-gradient(90deg, rgba(0, 0, 0, 0), rgb(0, 0, 0) 2px, rgb(0, 0, 0) calc(100% - 2px), rgba(0, 0, 0, 0))",
+      "webkitMaskImage": "linear-gradient(90deg, rgba(0, 0, 0, 0), rgb(0, 0, 0) 2px, rgb(0, 0, 0) calc(100% - 2px), rgba(0, 0, 0, 0))",
+      "rect": {
+        "x": 19.65625,
+        "y": 127.0625,
+        "w": 353.6875,
+        "h": 589.859375,
+        "right": 373.34375,
+        "bottom": 716.921875
+      },
+      "sourceProfile": "original-continuity",
+      "viewport": [
+        393,
+        844
+      ],
+      "scope": "Computed served CSS before motion; no QA style override"
+    },
+    "earlierFinitePairedStudy": {
+      "path": "background-final/R10L-EDGE-MICROSTUDY-REVIEW.json",
+      "sha256": "39bcd35099eb5f561f2c6e6662ec41affebf20bafc8692211fb15797fbc25a64"
+    },
+    "finding": "Same mobile-only2px feather remains compiled. Original node rectangle/pose/anatomy is unchanged; the finite paused-H16 study reduced the x20 boundary step without changing geometry. Interior GPU raster and face pixels were not bit-identical. Current P literals show no detached hard photo edge or geometry/anatomy change; no fresh per-pixel study claimed. Desktop/default mask scope is unchanged."
+  },
+  "timestampScope": {
+    "allPairOrder": "Exact indexed RAW CDP screencast EVENT DELIVERY order. No claim that metadata timestamps are monotonic, no rewriting/sorting retained source images.",
+    "negativeSteps": [
+      {
+        "scope": "full-desktop",
+        "before": "cast-00119.jpg",
+        "after": "cast-00120.jpg",
+        "gapMS": -16.666889190673828,
+        "localStableTimestampOrder": [
+          "cast-00118.jpg",
+          "cast-00120.jpg",
+          "cast-00119.jpg",
+          "cast-00121.jpg"
+        ]
+      },
+      {
+        "scope": "full-desktop",
+        "before": "cast-01792.jpg",
+        "after": "cast-01793.jpg",
+        "gapMS": -33.332109451293945,
+        "localStableTimestampOrder": [
+          "cast-01791.jpg",
+          "cast-01793.jpg",
+          "cast-01792.jpg",
+          "cast-01794.jpg"
+        ]
+      },
+      {
+        "scope": "mid-phone",
+        "before": "cast-00553.jpg",
+        "after": "cast-00554.jpg",
+        "gapMS": -16.666173934936523,
+        "localStableTimestampOrder": [
+          "cast-00552.jpg",
+          "cast-00554.jpg",
+          "cast-00553.jpg",
+          "cast-00555.jpg"
+        ]
+      },
+      {
+        "scope": "mid-desktop",
+        "before": "cast-00071.jpg",
+        "after": "cast-00072.jpg",
+        "gapMS": -33.33115577697754,
+        "localStableTimestampOrder": [
+          "cast-00070.jpg",
+          "cast-00072.jpg",
+          "cast-00071.jpg",
+          "cast-00073.jpg"
+        ]
+      },
+      {
+        "scope": "mid-desktop",
+        "before": "cast-00400.jpg",
+        "after": "cast-00401.jpg",
+        "gapMS": -33.33115577697754,
+        "localStableTimestampOrder": [
+          "cast-00399.jpg",
+          "cast-00401.jpg",
+          "cast-00400.jpg",
+          "cast-00402.jpg"
+        ]
+      },
+      {
+        "scope": "mid-desktop",
+        "before": "cast-00901.jpg",
+        "after": "cast-00902.jpg",
+        "gapMS": -16.665935516357422,
+        "localStableTimestampOrder": [
+          "cast-00900.jpg",
+          "cast-00902.jpg",
+          "cast-00901.jpg",
+          "cast-00903.jpg"
+        ]
+      }
+    ],
+    "localLiteralConclusion": "Existing personally viewed contact cells in each stable timestamp-sorted local neighborhood remain visually coherent. This reviewer claims contact-scale neighborhood evidence only; camera independently viewed the two full-desktop neighborhoods at original dimensions. Native clock order is a separate camera/native audit.",
+    "captureLimits": "Full-target capturedFPS phone49.8979 / desktop44.6503; mid phone53.3411 / desktop46.2693. Positive gaps reach383.318ms full and333.320ms mid. No all-60-Hz, physical Safari, uncaptured-frame perfection or per-JPEG source-barcode claim.",
+    "nativeCoverQualification": "Two raw mid-desktop packet mismatches are retained under a strictly prepared fullviewport opacity1 opaque cover, independently audited by camera. Exposed errors remain0; no .999/partial cover waiver."
+  },
+  "unchangedSourceCarry": {
+    "earlierIndependent600Review": "body-judge/r10/SOURCE-REVIEW-R10.json",
+    "immutableSourceCommit": "d18c6a1d06282d4d3d89fa8e9fcc05aa8091bae4",
+    "forwardSHA256": "d27077c29a52dce974e400d65f6b4ff4375ba14ec74656126c29ba55ecfc2c25",
+    "reverseSHA256": "e3a8d8c9439fd9d8c8296dbc516852ff9b4f3d1414cc859861abd3b7c6e5363b",
+    "limitation": "Earlier source600/15/geometry proofs carry by unchanged hashes; no fresh600decode or borrowed O current-pixel approval."
+  },
+  "sourceCarryQualification": "Immutable source600/15/geometry proofs carry by unchanged source/camera/support/layout hashes. This judge performed no new600decode; current P capture pixels were independently reviewed.",
+  "historicalFailuresPreserved": "K/L/N pixel failures and M cadence failure remain archived. O targeted/mid photographic pass remains bounded; later O actual ES failure is retained by root and is not promoted by this receipt.",
+  "pending": "No outstanding work in this independent pixel-review scope. Root owns reconciliation of actual normal/input/accessibility/environment/build/release scopes and the publication decision; this bounded receipt does not certify them."
+}
