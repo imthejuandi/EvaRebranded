@@ -30,7 +30,7 @@ const APERTURE_MS = 148 * 1000 / (60 * RUNNER_CAMERA_PLAYBACK_RATE);
 export function createRunnerTriggerPlayer(
   approach: HTMLVideoElement,
   onTick: (state: RunnerTriggerState) => void,
-  {reverseApproach, frameFallback, clockedEntry = false, onFramesUnavailable, backlight, nativeStallGraceMs = 100}: {reverseApproach?: HTMLVideoElement; frameFallback?: FrameFallback; clockedEntry?: boolean | (() => boolean); onFramesUnavailable?: () => void; backlight?: BacklightPlayback; nativeStallGraceMs?: number} = {},
+  {reverseApproach, frameFallback, clockedEntry = false, onFramesUnavailable, backlight, nativeStallGraceMs = 100, nativeEndpointReady}: {reverseApproach?: HTMLVideoElement; frameFallback?: FrameFallback; clockedEntry?: boolean | (() => boolean); onFramesUnavailable?: () => void; backlight?: BacklightPlayback; nativeStallGraceMs?: number; nativeEndpointReady?: (reverse:boolean)=>boolean} = {},
 ): {update(request: Request, visible: boolean, entry?: EntryClock): void; holdQuestion(): void; reset(): void; dispose(): void} {
   // A high-resolution decoder can briefly miss a compositor callback while
   // remaining healthy. Keep its actually presented frame on glass rather
@@ -67,7 +67,25 @@ export function createRunnerTriggerPlayer(
   let entryDueProgress = 0;
   let presentedTime = -1, entryCallback = 0, presentationSerial = 0, seenPresentation = 0;
   let callbackTrack: Track | undefined, nativeEnded = false;
+  let waitingForNativeEndpoint=false,nativeEndpointWait=0;
   let pendingFrames: {track: Track; from: number; forced: boolean; waiting: number} | undefined;
+
+  // This optional proof belongs to the actual primary pixels. It is consulted
+  // only on native terminal paths; it never advances the presentation clock.
+  const nativeEndpointConfirmed=(track:Track)=>{
+    if(!nativeEndpointReady||sampling||active!==track)return false;
+    const video=clip(track);
+    if(video.error||video.seeking||video.readyState<2)return false;
+    try{return nativeEndpointReady(track==='approach-return')===true;}catch{return false;}
+  };
+  const nativeTerminal=(track:Track)=>{
+    const video=clip(track),duration=Number.isFinite(video.duration)&&video.duration>0?video.duration:APPROACH_SECONDS;
+    const time=typeof video.requestVideoFrameCallback==='function'?presentedTime:video.currentTime;
+    return nativeEnded||video.ended||time>=duration-1/60-.002;
+  };
+  const waitForNativeEndpoint=()=>{
+    if(!waitingForNativeEndpoint){waitingForNativeEndpoint=true;nativeEndpointWait=0;}
+  };
 
   const cancelPresentation = () => {
     if (entryCallback && callbackTrack) clip(callbackTrack).cancelVideoFrameCallback(entryCallback);
@@ -85,7 +103,8 @@ export function createRunnerTriggerPlayer(
       // Freeze the actual final movie frame before `ended` can change its
       // compositor surface or start a lower-resolution fallback.
       if(!sampling&&!video.seeking&&video.readyState>=2&&Math.round(presentedTime*60)>=RUNNER_APPROACH_LAST_FRAME){
-        finish(track);return;
+        if(!nativeEndpointReady||nativeEndpointConfirmed(track)){finish(track);return;}
+        waitForNativeEndpoint();
       }
       // A decoded frame may be ahead of the source clock after a catch-up
       // seek. Park it behind the moving cells until that exact frame is due.
@@ -126,6 +145,7 @@ export function createRunnerTriggerPlayer(
     presentedTime = -1;
     presentationSerial = seenPresentation = 0;
     nativeEnded = false;
+    waitingForNativeEndpoint=false;nativeEndpointWait=0;
     pendingFrames = undefined;
     entrySeekAt = -Infinity;
     cancelPresentation();
@@ -160,7 +180,20 @@ export function createRunnerTriggerPlayer(
   }
 
   function useFrames(track: Track, from = visibleProgress(track), forced = true) {
-    if (!frameFallback) {finish(track); return;}
+    if(nativeEndpointReady&&!sampling&&active===track&&nativeTerminal(track)){
+      if(nativeEndpointConfirmed(track)){finish(track);return;}
+      waitForNativeEndpoint();
+      if(!clip(track).error&&nativeEndpointWait<nativeStallGrace){schedule();return;}
+    }
+    if (!frameFallback) {
+      if(nativeEndpointReady){
+        // A strict native proof cannot silently become a metadata-only finish
+        // when no moving recovery source exists. Signal the static transfer.
+        sampling=true;onFramesUnavailable?.();
+        tell('approach',from,track==='approach-return'?'reverse':undefined);
+      }
+      finish(track); return;
+    }
     const status = frameFallback(from, track === 'approach-return');
     if (status === 'loading' || (status === 'unavailable' && !forced)) {
       const waiting = pendingFrames?.track === track ? pendingFrames.waiting : 0;
@@ -377,7 +410,17 @@ export function createRunnerTriggerPlayer(
       }
       const duration = Number.isFinite(video.duration) && video.duration > 0 ? video.duration : APPROACH_SECONDS;
       const complete = time >= duration - 1 / 60 - .002;
-      if (!video.seeking && video.readyState >= 2 && time >= 0) {
+      const terminal=Boolean(nativeEnded||video.ended||complete);
+      let pixelEndpoint=false,awaitingPixelEndpoint=false,rejectedPixelEndpoint=false;
+      if(nativeEndpointReady&&terminal){
+        pixelEndpoint=nativeEndpointConfirmed(track);
+        if(!pixelEndpoint){
+          waitForNativeEndpoint();nativeEndpointWait+=Math.min(delta,125);
+          awaitingPixelEndpoint=!video.error&&nativeEndpointWait<nativeStallGrace;
+          rejectedPixelEndpoint=!awaitingPixelEndpoint;
+        }
+      }
+      if ((!nativeEndpointReady||!terminal) && !video.seeking && video.readyState >= 2 && time >= 0) {
         const progress = Math.min(1, Math.max(0, frameClock ? Math.round(time * 60) / RUNNER_APPROACH_LAST_FRAME : time / duration));
         if (track === 'approach-return') {
           const priorProgress = pendingReverseFrame ? 1 : state.progress;
@@ -388,14 +431,14 @@ export function createRunnerTriggerPlayer(
         }
         resume();
       }
-      const awaitingFinal=frameClock&&nativeEnded&&!video.error&&video.readyState>=2
+      const awaitingFinal=!nativeEndpointReady&&frameClock&&nativeEnded&&!video.error&&video.readyState>=2
         &&time>=(RUNNER_APPROACH_LAST_FRAME-1)/60-.002&&!complete&&stagnant<nativeStallGrace;
-      if ((frameClock&&complete)||((nativeEnded||video.ended)&&(!frameClock||complete))) finish(track);
-      else if(awaitingFinal) schedule();
-      else if (pendingFrames?.forced || nativeEnded || video.ended || video.error ||
+      if (pixelEndpoint||(!nativeEndpointReady&&((frameClock&&complete)||((nativeEnded||video.ended)&&(!frameClock||complete))))) finish(track);
+      else if(awaitingPixelEndpoint||awaitingFinal) schedule();
+      else if (rejectedPixelEndpoint || pendingFrames?.forced || nativeEnded || video.ended || video.error ||
           (frameFallback && stagnant >= nativeStallGrace && (typeof clockedEntry !== 'function' || clockedEntry()))) {
         useFrames(track, state.phase === 'approach' ? state.progress : pendingFrames?.from ?? state.progress,
-          Boolean(pendingFrames?.forced || nativeEnded || video.ended || video.error));
+          Boolean(rejectedPixelEndpoint||pendingFrames?.forced || nativeEnded || video.ended || video.error));
         if (pendingFrames) {
           pendingFrames.waiting += delta;
           if (pendingFrames.waiting > UNAVAILABLE_TRACK_MS) {
@@ -406,7 +449,10 @@ export function createRunnerTriggerPlayer(
             onFramesUnavailable?.();tell('approach', from, track === 'approach-return' ? 'reverse' : undefined);
           }
         }
-      } else if (stagnant >= (previousTime > 0 ? STALLED_TRACK_MS : UNAVAILABLE_TRACK_MS)) finish(track);
+      } else if (stagnant >= (previousTime > 0 ? STALLED_TRACK_MS : UNAVAILABLE_TRACK_MS)) {
+        if(nativeEndpointReady)useFrames(track,state.progress,true);
+        else finish(track);
+      }
     }
     schedule();
   }
@@ -473,6 +519,10 @@ export function createRunnerTriggerPlayer(
   const ended = tracks.map(([track, video]) => ({video, end: () => {
     if (active !== track || sampling) return;
     nativeEnded = true;
+    if(nativeEndpointReady){
+      if(nativeEndpointConfirmed(track)){finish(track);return;}
+      waitForNativeEndpoint();schedule();return;
+    }
     const time = typeof video.requestVideoFrameCallback === 'function' ? presentedTime : video.currentTime;
     if (time >= video.duration - 1 / 60 - .002) finish(track);
     // A final compositor callback can be queued just behind ended. Keep the

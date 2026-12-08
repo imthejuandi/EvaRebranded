@@ -1,5 +1,11 @@
 # EVA landing refinement
 
+## Active continuation — 8 December 2026
+
+The owner now says **“continue until you succeed!”**, superseding the previous three-round stop. Continue fixing the original-source review until its bounded27requirements pass; do not stop merely because the historical cap was reached. Preserve the failed Site112 receipts, original A299/B0 pairing, approved centred dark B02, original1× cadence and main/default/lower content. No new generation or credit spending is authorized. Main promotion remains separate from the original review candidate.
+
+Fix the actual causes: the current R7 native2880×1080 transport packs the unchanged1920×1080 A picture, a64px dark guard,32px source-frame stamp and864×1080 gate16 hero photograph into ONE primary decoder. A stamped immutable strip replaces R3–R5 bitmap-atlas waits. Keep the existing66–78 reveal, focus through90, native1×, actual299/B0 identity and all camera/text layout. Forward admission must read real frame0 pixels; pre-prime forward0 after full reverse. Earlier three-gate atlas trials remain failed historical evidence. Source-only background cleanup preserves real anatomy; static/calm/recovery fit the face to available copy space. Test actual pixels, entry/preroll, full reverse, system top, replay, natural exit, EN/ES, short/reduced and enlarged text. Do not call a stale still, metadata-only decode or incomplete flow a pass. Current QA is under `/workspace/eva-runner-final/QA/runner-continuation-20261208/`.
+
 
 ## Active owner direction: original runner continuity review — 7 December 2026
 

@@ -9,7 +9,6 @@ import {uploadAllowance} from '@/lib/site-content/upload-allowance';
 import {runnerSceneEndpoint} from './runner-camera';
 import {RUNNER_REFERENCE_PORTRAIT,useRunnerSceneReview} from './runner-scene-review';
 import {useRunnerOriginalReview} from './runner-original-review';
-import {runnerOriginalSceneEndpoint} from './runner-original-camera';
 import './report-understanding.css';
 
 export const reportChapterId = 'entender-tus-analisis';
@@ -41,21 +40,56 @@ export function ReportUnderstanding({calm, cinematic = false, fallbackAnchor = f
     let active=true;
     const measure=()=>{
       if(!active||!section.current||!portrait.current||!poster.current)return;
+      if(originalReview){
+        // Measure the value's intrinsic box, including the percent sign,
+        // rather than the currently selected grid column. Large type can
+        // then stack once without toggling when the row height changes.
+        const stack=[...section.current.querySelectorAll<HTMLElement>('.report-finding')].some(finding=>{
+          const value=finding.querySelector<HTMLElement>('.report-value');
+          const description=finding.querySelector<HTMLElement>('.report-description');
+          if(!value||!description)return false;
+          const gap=parseFloat(getComputedStyle(finding).columnGap)||0;
+          const descriptionSize=parseFloat(getComputedStyle(description).fontSize)||16;
+          return value.getBoundingClientRect().width+gap+6*descriptionSize>finding.getBoundingClientRect().width;
+        });
+        const next=stack?'stack':'columns';
+        if(section.current.dataset.reportStatLayout!==next)section.current.dataset.reportStatLayout=next;
+      }
       const box=section.current.getBoundingClientRect(),picture=portrait.current.getBoundingClientRect();
       const width=box.width,height=picture.height,mobile=width<=720;
       const artTop=mobile&&height<=660?52:64;
       const copyTop=poster.current.getBoundingClientRect().top-box.top;
       const artBottom=mobile?Math.min(height-32,copyTop-(height<=660?40:52)):height-32;
-      const endpoint=(originalReview?runnerOriginalSceneEndpoint:runnerSceneEndpoint)({width,height,mobile,artTop,artBottom,copyLeft:width*.517,scenePosition});
+      // Static/Skip/reduced motion has its own available art aperture. The
+      // moving original's full-bleed endpoint intentionally ignores copy;
+      // reusing it here puts the nose and mouth underneath the poster.
+      const endpoint=runnerSceneEndpoint({width,height,mobile,artTop,artBottom,copyLeft:width*.517,scenePosition});
       portrait.current.style.setProperty('--report-scene-width',`${1920*endpoint.scale}px`);
       portrait.current.style.setProperty('--report-scene-left',`${endpoint.x}px`);
       portrait.current.style.setProperty('--report-scene-top',`${endpoint.y}px`);
       portrait.current.style.setProperty('--report-scene-bottom',`${endpoint.y+1080*endpoint.scale}px`);
       const wall=originalWall.current,image=portrait.current.querySelector('img');
       if(originalReview&&wall&&image?.complete&&image.naturalWidth){
-        if(wall.width!==1920){wall.width=1920;wall.height=1;}
-        wall.getContext('2d')?.drawImage(image,0,0,1920,1,0,0,1920,1);
-        Object.assign(wall.style,{position:'absolute',left:`${endpoint.x}px`,top:'0px',width:`${1920*endpoint.scale}px`,height:`${Math.max(0,endpoint.y+2)}px`,zIndex:'0',pointerEvents:'none'});
+        // Keep the complete photographed face and neck above the reading
+        // field. Only the shoulders recede with the already-present words;
+        // no authored arm edge can become a floating photo boundary.
+        const fadeStart=endpoint.y+700*endpoint.scale;
+        const fadeEnd=endpoint.y+840*endpoint.scale;
+        portrait.current.style.maskImage=`linear-gradient(to bottom,#000 ${fadeStart}px,transparent ${fadeEnd}px)`;
+        // A short landscape fit can leave the bright wall's original left
+        // edge inside the screen. Extend its genuine background column, never
+        // a person/limb, so the small portrait still belongs to the full field.
+        wall.hidden=endpoint.x<=0;
+        const ratio=Math.min(devicePixelRatio||1,2);
+        wall.width=Math.max(1,Math.ceil(picture.width*ratio));
+        wall.height=Math.max(1,Math.ceil(height*ratio));
+        Object.assign(wall.style,{position:'absolute',inset:'0',width:'100%',height:'100%',zIndex:'0',pointerEvents:'none'});
+        const context=wall.getContext('2d');
+        if(context&&endpoint.x>0){
+          context.setTransform(ratio,0,0,ratio,0,0);
+          context.drawImage(image,0,0,1,800,0,endpoint.y,endpoint.x+1,800*endpoint.scale);
+          context.drawImage(image,0,799,1,1,0,endpoint.y+800*endpoint.scale,endpoint.x+1,40*endpoint.scale);
+        }
       }
     };
     measure();
@@ -63,7 +97,7 @@ export function ReportUnderstanding({calm, cinematic = false, fallbackAnchor = f
     observer.observe(section.current);observer.observe(portrait.current);observer.observe(poster.current);
     window.addEventListener('resize',measure);
     void document.fonts.ready.then(measure);
-    const image=portrait.current.querySelector('img');
+    const image=originalReview?portrait.current.querySelector('img'):null;
     image?.addEventListener('load',measure);
     return ()=>{active=false;observer.disconnect();window.removeEventListener('resize',measure);image?.removeEventListener('load',measure);};
   },[cinematic,locale,scenePosition,originalReview]);

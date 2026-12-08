@@ -76,6 +76,13 @@
 .report-description a:hover {color: var(--report-ink)}
 .report-impression {width: clamp(32px, 3.3vw, 52px); height: auto; flex: none; fill: #454d49}
 .report-marked-dot {fill: #edb686}
+.report-understanding[data-original-runner-review="true"] .report-finding {
+  min-width:0;grid-template-columns:max-content minmax(0,1fr);
+}
+.report-understanding[data-original-runner-review="true"] .report-value {justify-self:start}
+.report-understanding[data-original-runner-review="true"][data-report-stat-layout="stack"] .report-finding {
+  grid-template-columns:minmax(0,1fr);row-gap:8px;
+}
 .report-source-context, .report-free-allowance {font-size: .875rem; line-height: 1.4; color: var(--report-muted)}
 .report-source-context {border-top: 1px solid var(--report-rule); padding-top: 12px}
 .report-close {border-top: 1px solid var(--report-rule); margin-top: 28px; padding-top: 22px}

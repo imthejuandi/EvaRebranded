@@ -289,3 +289,38 @@
   height:calc(100% * (var(--arc-original-top-rows,8) + 1) / 1080);
 }
 .runner-arc[data-runner-source-profile="original-continuity"] .runner-arc-lit-field{display:none!important}
+
+@media(max-width:720px){
+  .runner-arc[data-runner-source-profile="original-continuity"] :is(.runner-arc-question,.runner-arc-evidence){
+    max-height:calc(100dvh - var(--arc-original-reading-reserve,50dvh) - max(14px,env(safe-area-inset-bottom,0px)));
+    overflow-y:auto;overscroll-behavior:auto;pointer-events:auto;
+  }
+}
+
+.runner-arc[data-runner-source-profile="original-continuity"] .runner-arc-value{justify-self:start}
+.runner-arc-controls[data-original-runner-review="true"]{
+  background:rgb(11 16 16 / .82);border-radius:3px;padding-inline:6px;
+  max-width:calc(100% - 2 * var(--gutter));box-sizing:border-box;
+}
+.runner-arc[data-original-runner-packed="true"] .runner-arc-approach>video.runner-arc-a-surface{
+  width:calc(100% * 2880 / 1920);height:100%;object-fit:fill;
+  clip-path:inset(0 calc(100% * 960 / 2880) 0 0);
+}
+.runner-arc[data-runner-source-profile="original-continuity"][data-arc-stat-layout="stack"] .runner-arc-evidence li{
+  grid-template-columns:minmax(0,1fr);gap:8px;
+}
+.runner-arc[data-runner-source-profile="original-continuity"] .runner-arc-question:focus-visible{
+  outline:2px solid #edc6a3;outline-offset:4px;
+}
+@media(min-width:721px){
+  .runner-arc[data-runner-source-profile="original-continuity"] :is(.runner-arc-question,.runner-arc-evidence){
+    max-height:calc(100dvh - 128px);overflow-y:auto;overscroll-behavior:auto;pointer-events:auto;
+  }
+}
+
+.runner-arc[data-runner-source-profile="original-continuity"] .runner-arc-evidence li{
+  grid-template-columns:max-content minmax(0,1fr);
+}
+.runner-arc[data-runner-source-profile="original-continuity"][data-arc-stat-layout="stack"] .runner-arc-evidence li{
+  grid-template-columns:minmax(0,1fr);
+}
