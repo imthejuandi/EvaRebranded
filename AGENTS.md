@@ -1,3 +1,7 @@
+# Published three-option comparison — Site118
+
+UI `4d55eea623ba748d9634bb3520d1ef1afc5e7ad9` is live at `/en/review/runner-three-options` and matching Spanish UI. Read `docs/runner-three-options-release-20261208.json`. All69 local gallery checks and23 live checks pass; both locales’ HTML and new compiled JS/CSS hashes match. Owner selection and full32-item live integration remain pending. Existing landing/main/Vercel unchanged. Later documentation-only commits do not change deployed UI.
+
 # Active owner direction: three approved-source proposals, Site117 rejected
 
 The owner rejects Site117’s sharp-H clear runner. NEVER reveal that rejected take in a new motion proposal. The current work adds only `/en/review/runner-three-options` and Spanish UI, with six approved-A524b→exact-original-B02 videos. Landing/core files remain unchanged until owner selects A/B/C. Read `docs/runner-three-options-20261208.md` and its complete32-item ledger. All3 share all requirements; interactive/hero/responsive-layer/ES/device checks remain pending. Final source-motion/framing review is bounded video acceptance, not32/32 live acceptance or ten unanimous whole-site judges. Generated images are reference-only; no generated actor film or credits. Preserve every original source and accepted lower chapter. No new Vercel/main/customer-domain promotion. Existing public review publication remains authorised. Historical acceptance below does NOT override the owner rejection.

@@ -1,0 +1,148 @@
+{
+  "live": true,
+  "physicalSafari": false,
+  "rows": [
+    {
+      "cfg": {
+        "w": 393,
+        "h": 844,
+        "l": "en"
+      },
+      "checks": [
+        {
+          "name": "Three video options",
+          "pass": true
+        },
+        {
+          "name": "No page horizontal overflow",
+          "pass": true
+        },
+        {
+          "name": "a: correct moving native source",
+          "pass": true,
+          "data": {
+            "src": "https://raw.githubusercontent.com/imthejuandi/EvaRebranded/d1401612db2dc7a6f092cea612421d4fd406c3b0/public/review/runner-three-options-20261208/a-phone.mp4",
+            "time": 0.3258,
+            "width": 1080,
+            "height": 2320,
+            "rate": 1,
+            "controls": false
+          }
+        },
+        {
+          "name": "a: all motion visible without native controls over image",
+          "pass": true
+        },
+        {
+          "name": "a: frame step advances one frame",
+          "pass": true,
+          "data": {
+            "before": 0.3564,
+            "after": 0.370833
+          }
+        },
+        {
+          "name": "a: replay restarts the film",
+          "pass": true
+        },
+        {
+          "name": "a: complete transition length",
+          "pass": true,
+          "data": 10.966667
+        },
+        {
+          "name": "b: correct moving native source",
+          "pass": true,
+          "data": {
+            "src": "https://raw.githubusercontent.com/imthejuandi/EvaRebranded/d1401612db2dc7a6f092cea612421d4fd406c3b0/public/review/runner-three-options-20261208/b-phone.mp4",
+            "time": 0.3105,
+            "width": 1080,
+            "height": 2320,
+            "rate": 1,
+            "controls": false
+          }
+        },
+        {
+          "name": "b: all motion visible without native controls over image",
+          "pass": true
+        },
+        {
+          "name": "b: frame step advances one frame",
+          "pass": true,
+          "data": {
+            "before": 0.3445,
+            "after": 0.354166
+          }
+        },
+        {
+          "name": "b: replay restarts the film",
+          "pass": true
+        },
+        {
+          "name": "b: complete transition length",
+          "pass": true,
+          "data": 10.966667
+        },
+        {
+          "name": "c: correct moving native source",
+          "pass": true,
+          "data": {
+            "src": "https://raw.githubusercontent.com/imthejuandi/EvaRebranded/d1401612db2dc7a6f092cea612421d4fd406c3b0/public/review/runner-three-options-20261208/c-phone.mp4",
+            "time": 0.3274,
+            "width": 1080,
+            "height": 2320,
+            "rate": 1,
+            "controls": false
+          }
+        },
+        {
+          "name": "c: all motion visible without native controls over image",
+          "pass": true
+        },
+        {
+          "name": "c: frame step advances one frame",
+          "pass": true,
+          "data": {
+            "before": 0.3582,
+            "after": 0.370833
+          }
+        },
+        {
+          "name": "c: replay restarts the film",
+          "pass": true
+        },
+        {
+          "name": "c: complete transition length",
+          "pass": true,
+          "data": 10.966667
+        },
+        {
+          "name": "Playing one option pauses the others",
+          "pass": true
+        },
+        {
+          "name": "Format switch pauses and replaces all three sources",
+          "pass": true
+        },
+        {
+          "name": "All32 requirements listed",
+          "pass": true
+        },
+        {
+          "name": "Interactive checks explicitly pending",
+          "pass": true
+        },
+        {
+          "name": "Rejected clearH never requested",
+          "pass": true
+        },
+        {
+          "name": "No runtime page errors",
+          "pass": true,
+          "data": []
+        }
+      ],
+      "errors": []
+    }
+  ]
+}
