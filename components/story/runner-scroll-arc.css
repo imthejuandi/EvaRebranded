@@ -306,6 +306,15 @@
   width:calc(100% * 2880 / 1920);height:100%;object-fit:fill;
   clip-path:inset(0 calc(100% * 960 / 2880) 0 0);
 }
+/* The padded film retains every photographed hero pixel while the camera
+   continues to project its unchanged logical1920x1080 source plane. */
+.runner-arc[data-original-native-composite="true"] .runner-arc-approach>video.runner-arc-a-surface{
+  top:calc(-100% * 130 / 1080);width:calc(100% * 2016 / 1920);height:calc(100% * 1280 / 1080);
+  clip-path:inset(0 calc(100% * 96 / 2016) 0 0);
+}
+.runner-arc[data-original-native-composite="true"][data-arc-beat="approach"] .runner-arc-a-surface{
+  filter:none;
+}
 .runner-arc[data-runner-source-profile="original-continuity"][data-arc-stat-layout="stack"] .runner-arc-evidence li{
   grid-template-columns:minmax(0,1fr);gap:8px;
 }

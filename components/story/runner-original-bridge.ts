@@ -13,7 +13,9 @@ type AtlasGeometry = {
   decodedSheetCount?:number;
 };
 type PackedVideoGeometry = {
-  width:number;height:number;pictureWidth:number;stampLeft?:number;heroLeft:number;heroWidth:number;heroHeight:number;gateFrame:number;
+  width:number;height:number;pictureWidth:number;stampLeft?:number;gateFrame:number;
+  heroLeft?:number;heroWidth?:number;heroHeight?:number;
+  composited?:boolean;kind?:string;pictureTop?:number;pictureHeight?:number;logicalHeight?:number;
 };
 export type OriginalRunnerBridgeOptions = {
   assetBase?:string;assetVersion?:string;assetFiles?:Record<string,string>;
@@ -55,6 +57,136 @@ const decodeOriginalFrameBarcode=(pixels:Uint8ClampedArray):{frame:number}|{erro
   return frame>=0&&frame<=299?{frame}:{error:'Packed primary barcode is outside the original300-frame source'};
 };
 
+/** The source film already contains the registered hero, focus and reveal.
+ * Its existing primary rVFC packet is the only motion clock. Tiny pixel reads
+ * prove entry and terminal surfaces, never the moving presentation stream. */
+function createNativeCompositeRunnerBridge(
+  canvas:HTMLCanvasElement,forward:HTMLVideoElement|undefined,reverse:HTMLVideoElement|undefined,
+  options:OriginalRunnerBridgeOptions,
+){
+  const packed=options.packedVideo!,stampLeft=packed.stampLeft??0;
+  const pictureTop=packed.pictureTop??0,pictureHeight=packed.pictureHeight??packed.logicalHeight??1080;
+  const geometryValid=packed.width===2016&&packed.height===1280&&packed.pictureWidth===1920
+    &&pictureTop===130&&pictureHeight===1080&&stampLeft===1984&&packed.gateFrame===16;
+  const probe=document.createElement('canvas');probe.width=2;probe.height=9;
+  const context=probe.getContext('2d',{alpha:false,willReadFrequently:true});
+  type Receipt={source:string;epoch:number;frame:number;presentation:number|null;started:boolean};
+  const admissions=new Map<boolean,Receipt>(),epochs=[0,0];
+  let disposed=false,preparedGate=-1,endpointSerial=0,admissionReads=0,activeDirection:boolean|null=null;
+  let receipt:{reverse:boolean;source:string;epoch:number;frame:number;presentation:number|null;provenance:string}|null=null;
+  const videoFor=(reversing:boolean)=>reversing?reverse:forward;
+  const sourceOf=(video:HTMLVideoElement)=>String(video.currentSrc??'')+'\n'+String(video.src??'');
+  const invalidatePresentation=(reversing=false)=>{
+    ++epochs[reversing?1:0];admissions.delete(reversing);
+    if(receipt?.reverse===reversing)receipt=null;
+  };
+  const status=(reversing=false):BridgeReadiness=>{
+    if(disposed||!geometryValid||!context||preparedGate>=0&&preparedGate!==packed.gateFrame)return'unavailable';
+    if(preparedGate<0)return'loading';
+    const video=videoFor(reversing);
+    if(!video)return'loading';
+    if(video.error){invalidatePresentation(reversing);return'unavailable';}
+    if(video.seeking||video.readyState<2){invalidatePresentation(reversing);return'loading';}
+    if(video.videoWidth!==packed.width||video.videoHeight!==packed.height){invalidatePresentation(reversing);return'unavailable';}
+    const admitted=admissions.get(reversing);
+    if(admitted&&admitted.source!==sourceOf(video))invalidatePresentation(reversing);
+    return'ready';
+  };
+  const pixelFrame=(reversing:boolean):number|null=>{
+    if(status(reversing)!=='ready')return null;
+    try{
+      context!.setTransform(1,0,0,1,0,0);context!.globalCompositeOperation='copy';context!.imageSmoothingEnabled=false;
+      context!.drawImage(videoFor(reversing)!,stampLeft,0,32,144,0,0,2,9);
+      const decoded=decodeOriginalFrameBarcode(context!.getImageData(0,0,2,9).data);
+      return'frame'in decoded?decoded.frame:null;
+    }catch{return null;}
+  };
+  const admit=(reversing:boolean)=>{
+    const frame=pixelFrame(reversing),valid=frame!==null&&(reversing||frame===0);
+    canvas.dataset.originalBridgeAdmissionReads=String(++admissionReads);
+    canvas.dataset.originalBridgeAdmissionReady=String(valid);canvas.dataset.originalBridgeAdmissionFrame=frame===null?'':String(frame);
+    canvas.dataset.originalBridgeAdmissionDirection=reversing?'reverse':'forward';
+    if(valid){
+      const video=videoFor(reversing)!;
+      admissions.set(reversing,{source:sourceOf(video),epoch:epochs[reversing?1:0],frame,presentation:null,started:false});
+    }else invalidatePresentation(reversing);
+    return valid;
+  };
+  const fail=(reason:string)=>{
+    receipt=null;canvas.dataset.originalBridgeError=reason;canvas.dataset.originalBridgeSourceFrame='';
+    canvas.dataset.originalBridgeSourceProvenance='unavailable';return null;
+  };
+  const presentedFrame=(reversing=false,presentationSerial?:number,sourceFrameHint?:number):number|null=>{
+    if(status(reversing)!=='ready')return fail('Native composite primary decoder is not ready');
+    if(activeDirection!==null&&activeDirection!==reversing)invalidatePresentation(reversing);
+    activeDirection=reversing;
+    let admitted=admissions.get(reversing);
+    // Reverse has no separate cut-ready poll. Prove its decoder once after
+    // its source/seek/direction epoch changes, then retain native provenance.
+    if(!admitted&&reversing){if(!admit(true))return fail('Native reverse admission pixels are invalid');admitted=admissions.get(true);}
+    if(!admitted)return fail('Native composite requires actual frame-zero admission');
+    const video=videoFor(reversing)!,source=sourceOf(video),epoch=epochs[reversing?1:0];
+    if(admitted.source!==source||admitted.epoch!==epoch)return fail('Native presentation admission belongs to a different source epoch');
+    let frame=admitted.frame,presentation:number|null=null,provenance='pixel-admission';
+    if(presentationSerial!==undefined||sourceFrameHint!==undefined){
+      if(typeof presentationSerial!=='number'||!Number.isSafeInteger(presentationSerial)||presentationSerial<0
+        ||typeof sourceFrameHint!=='number'||!Number.isInteger(sourceFrameHint)||sourceFrameHint<0||sourceFrameHint>299)
+        return fail('Native presentation packet is invalid');
+      presentation=presentationSerial;frame=sourceFrameHint;provenance='native-presentation';
+      if(admitted.presentation!==null&&(presentation<admitted.presentation||presentation===admitted.presentation&&frame!==admitted.frame))
+        return fail('Native presentation packet is stale or inconsistent');
+      admitted.presentation=presentation;admitted.frame=frame;admitted.started=true;
+    }else if(admitted.started)return fail('Native presentation packet is missing after motion began');
+    receipt={reverse:reversing,source,epoch,frame,presentation,provenance};
+    Object.assign(canvas.dataset,{
+      originalBridgeSourceFrame:String(frame),originalBridgeSourceProvenance:provenance,
+      originalBridgePresentationSerial:presentation===null?'':String(presentation),originalBridgeStampValid:'not-sampled',
+      originalBridgePrimaryDirection:reversing?'reverse':'forward',originalBridgePrimaryNativeFrame:String(reversing?299-frame:frame),
+      originalBridgeSourceEpoch:String(epoch),originalBridgeError:'',
+    });
+    return frame;
+  };
+  const endpointFrame=(reversing=false):number|null=>{
+    const frame=pixelFrame(reversing);
+    Object.assign(canvas.dataset,{
+      originalBridgeEndpointProbeSerial:String(++endpointSerial),originalBridgeEndpointProbeDirection:reversing?'reverse':'forward',
+      originalBridgeEndpointProbeFrame:frame===null?'':String(frame),originalBridgeEndpointProbeValid:String(frame!==null),
+      originalBridgeEndpointProbeError:frame===null?'Native endpoint barcode is unavailable or invalid':'',
+    });
+    return frame;
+  };
+  const hide=()=>{canvas.hidden=true;canvas.style.opacity='0';canvas.dataset.originalBridgeAlpha='0';};
+  hide();Object.assign(canvas.dataset,{
+    originalBridgeClock:'primary-a',originalBridgeSource:'native-precomposed',originalBridgeOwnership:'none',
+    originalBridgePackedWidth:String(packed.width),originalBridgePackedHeight:String(packed.height),
+    originalBridgePackedStampLeft:String(stampLeft),originalBridgePackedGuardWidth:String(stampLeft-packed.pictureWidth),
+    originalBridgePackedSnapshotBytes:'0',originalBridgePackedProbeBytes:'72',originalBridgeDecodedBytes:'0',
+    originalBridgeDecodedSheets:'',originalBridgeStripCopies:'0',originalBridgeSampleReads:'0',originalBridgeProjectionDraws:'0',
+    originalBridgeSnapshotKind:'native-precomposed',originalBridgeSnapshotSerial:'',originalBridgePaintedSnapshotSerial:'',
+    originalBridgeStampValid:'not-sampled',originalBridgeSourceProvenance:'unavailable',
+  });
+  return{
+    mode:'native-composite' as const,status,presentedFrame,endpointFrame,invalidatePresentation,
+    prepare(gate:number){preparedGate=Math.round(gate);invalidatePresentation(false);invalidatePresentation(true);activeDirection=null;hide();},
+    ready(reversing=false){return admit(reversing);},
+    project(_pose:BridgePose,_start:BridgePose,_layout:BridgeLayout,frame:number,reversing:boolean,gate:number,_field:string):OriginalRunnerBridgeResult{
+      hide();const logical=Math.round(frame),readiness=status(reversing);
+      const matching=receipt&&receipt.reverse===reversing&&receipt.frame===logical&&receipt.epoch===epochs[reversing?1:0]
+        &&receipt.source===sourceOf(videoFor(reversing)!);
+      const state=Math.round(gate)!==packed.gateFrame?'unavailable':readiness!=='ready'?readiness:matching?'ready':'loading';
+      Object.assign(canvas.dataset,{
+        originalBridgeStatus:state,originalBridgeOwnership:state==='ready'?'original-a':'none',
+        originalBridgeCameraFrame:String(logical),originalBridgeLogicalFrame:String(logical),originalBridgeExpectedFrame:String(logical),
+        originalBridgePresentedFrame:state==='ready'?String(logical):'',originalBridgePhaseError:state==='ready'?'0':'',
+        originalBridgeDirection:reversing?'reverse':'forward',originalBridgePlaybackRate:'1',
+      });
+      return{status:state,alpha:0,expectedFrame:logical,presentedFrame:state==='ready'?logical:null,phaseError:state==='ready'?0:null};
+    },
+    reset(){hide();receipt=null;canvas.dataset.originalBridgeOwnership='none';},
+    dispose(){disposed=true;invalidatePresentation(false);invalidatePresentation(true);hide();probe.width=probe.height=1;canvas.width=canvas.height=1;},
+  };
+}
+
 /** A and H are regions of one primary video frame. Visible H and its barcode
  * are captured in ONE immutable strip; hidden H needs only the tiny barcode.
  * Primary presentation tokens deduplicate already-proved pixels but cannot
@@ -66,7 +198,7 @@ function createPackedOriginalRunnerBridge(
   reverse:HTMLVideoElement|undefined,
   options:OriginalRunnerBridgeOptions,
 ) {
-  const packed=options.packedVideo!;
+  const packed=options.packedVideo! as PackedVideoGeometry&{heroLeft:number;heroWidth:number;heroHeight:number};
   const stampLeft=packed.stampLeft??packed.pictureWidth;
   const fade={handoffFrame:78,fadeStartFrame:66,fadeEndFrame:78,...options.heroBridge};
   const fadeStart=fade.fadeStartFrame??fade.handoffFrame,fadeEnd=fade.fadeEndFrame??fade.handoffFrame;
@@ -207,7 +339,7 @@ function createPackedOriginalRunnerBridge(
     canvas.dataset.originalBridgeAlpha=String(alpha);
   };
   return {
-    mode:'packed' as const,prepare,status,presentedFrame,endpointFrame,
+    mode:'packed' as const,prepare,status,presentedFrame,endpointFrame,invalidatePresentation(_reverse=false){snapshot=null;sampleCache=null;projectionKey=null;},
     ready(isReverse=false){
       // Metadata/currentData alone cannot admit a black GPU surface. Prove
       // the actual source barcode and immutable H pixels before the cut.
@@ -314,6 +446,7 @@ export function createOriginalRunnerBridge(
   manifest?:OriginalRunnerBridgeOptions,
 ) {
   const options:OriginalRunnerBridgeOptions={...sourceManifest,...configuration,...manifest};
+  if(options.packedVideo?.composited||options.packedVideo?.kind==='precomposed')return createNativeCompositeRunnerBridge(canvas,_forward,_reverse,options);
   if(options.packedVideo)return createPackedOriginalRunnerBridge(canvas,_forward,_reverse,options);
   const atlas={...DEFAULT_ATLAS,...options.heroBridge};
   const decodedSheetCount=atlas.decodedSheetCount??2;
@@ -492,6 +625,7 @@ export function createOriginalRunnerBridge(
 
   return {
     mode:'atlas' as const,prepare,status,
+    invalidatePresentation(_isReverse=false){},
     presentedFrame(_isReverse=false,_presentationSerial?:number,_sourceFrameHint?:number):number|null{return null;},
     endpointFrame(_isReverse=false):number|null{return null;},
     ready(isReverse=false){return status(isReverse)==='ready';},

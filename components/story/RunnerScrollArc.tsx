@@ -48,6 +48,10 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
   const originalReview=useRunnerOriginalReview();
   const originalActive=mode==='trigger'&&originalReview;
   const originalPacked=originalActive&&Boolean(originalSource.packedVideo);
+  const originalTransport=originalSource.packedVideo as typeof originalSource.packedVideo&{
+    composited?:boolean;kind?:string;pictureTop?:number;pictureHeight?:number;logicalHeight?:number;
+  };
+  const originalComposited=originalPacked&&(originalTransport.composited===true||originalTransport.kind==='precomposed');
   const copy = reportUnderstanding[locale];
   const layer = useRef<HTMLDivElement>(null);
   const topazViewport=useRef<HTMLCanvasElement>(null);
@@ -114,8 +118,9 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
     const inputSurface=root.parentElement??stage;
     let registrationMask:RunnerRegistrationMask|undefined;
     let cameraPresentedProgress=0;
-    // These serials identify existing primary rVFC presentations. They are
-    // deduplication tokens, never a replacement source clock or frame value.
+    // These packets come from the existing primary rVFC presentation clock.
+    // Precomposed films use its mediaTime; legacy packed mode additionally
+    // proves pixels and uses the serial only to deduplicate one presentation.
     const packedPresentations=new WeakMap<HTMLVideoElement,{serial:number;sourceFrameHint:number}>();
     const originalBridge=originalActive&&originalBridgeViewport.current
       ?createOriginalRunnerBridge(originalBridgeViewport.current,approach,reverseA.current??undefined):undefined;
@@ -232,8 +237,9 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
         if(meta.mediaTime>=video.duration-1/60-.002){
           const ctx=canvas.getContext('2d',{alpha:false});
           if(ctx){
-            canvas.width=originalPacked?originalSource.packedVideo.pictureWidth:video.videoWidth;canvas.height=video.videoHeight;
-            if(originalPacked)ctx.drawImage(video,0,0,canvas.width,canvas.height,0,0,canvas.width,canvas.height);
+            canvas.width=originalPacked?originalTransport.pictureWidth:video.videoWidth;
+            canvas.height=originalComposited?(originalTransport.pictureHeight??originalTransport.logicalHeight??1080):video.videoHeight;
+            if(originalPacked)ctx.drawImage(video,0,originalComposited?(originalTransport.pictureTop??0):0,canvas.width,canvas.height,0,0,canvas.width,canvas.height);
             else ctx.drawImage(video,0,0);
             el.dataset[key]='true';
             if(key==='heldApproach')topazRenderer?.endpoint(canvas);
@@ -302,6 +308,15 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
     };
     const restoredFocus=watchFocus(approach,false);
     const restoredReverseFocus=reverseA.current?watchFocus(reverseA.current,true):()=>{};
+    // A seek/load invalidates a native presentation epoch. These lifecycle
+    // listeners never advance the camera or add a media clock; the existing
+    // primary rVFC callback supplies the first fresh packet after the change.
+    const stopPresentationEpochs=originalComposited?[approach,reverseA.current].flatMap((video,index)=>{
+      if(!video)return[];
+      const invalidate=()=>{packedPresentations.delete(video);originalBridge?.invalidatePresentation(index===1);};
+      video.addEventListener('seeking',invalidate);video.addEventListener('loadstart',invalidate);
+      return[()=>{video.removeEventListener('seeking',invalidate);video.removeEventListener('loadstart',invalidate);}];
+    }):[];
 
     let entryPresented=false, waitingSince=0, entryBypassed=false;
     let primedDecodeSource='', stopPrimingDecode=()=>{};
@@ -314,10 +329,10 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
       const plate=entryPlate.current;
       const ctx=plate?.getContext('2d',{alpha:false});
       if(!plate||!ctx||!approach.videoWidth||!approach.videoHeight)return;
-      plate.width=originalPacked?originalSource.packedVideo.pictureWidth:approach.videoWidth;
-      plate.height=approach.videoHeight;
+      plate.width=originalPacked?originalTransport.pictureWidth:approach.videoWidth;
+      plate.height=originalComposited?(originalTransport.pictureHeight??originalTransport.logicalHeight??1080):approach.videoHeight;
       try{
-        if(originalPacked)ctx.drawImage(approach,0,0,plate.width,plate.height,0,0,plate.width,plate.height);
+        if(originalPacked)ctx.drawImage(approach,0,originalComposited?(originalTransport.pictureTop??0):0,plate.width,plate.height,0,0,plate.width,plate.height);
         else ctx.drawImage(approach,0,0);
       }catch{return;}
       topazRenderer?.use(plate);
@@ -638,15 +653,27 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
     }
     const cameraLayout=()=>({width:layout.w,height:layout.h,mobile:format==='mobile',nativeScale:layout.nativeScale,nativeLeft:layout.nativeLeft,nativeTop:layout.nativeTop,artTop:format==='mobile'&&layout.h<=660?52:64,artBottom:format==='mobile'?Math.min(layout.questionTop,layout.evidenceTop)-(layout.h<=660?40:52):layout.h-32,copyLeft:layout.w*.517,scenePosition});
     const paintCameraAt=(progress:number,allowReading=true)=>{
+      const previousProgress=cameraPresentedProgress;
       cameraPresentedProgress=Math.max(0,Math.min(1,progress));
       if(originalPacked&&nativeState.phase==='approach'&&!nativeState.sampled){
         const reversing=nativeState.direction==='reverse',video=reversing?reverseA.current:approach;
         const presentation=video?packedPresentations.get(video):undefined;
-        // Before the first primary callback, progress is only a routing hint
-        // for the cheap hidden-H probe. The barcode still owns the frame value.
-        const hint=presentation?.sourceFrameHint??Math.round(cameraPresentedProgress*RUNNER_APPROACH_LAST_FRAME);
+        // Precomposed movement requires the actual primary rVFC packet.
+        // Legacy packed mode may route its pixel probe with a progress hint;
+        // its sampled barcode still supplies that mode's actual frame value.
+        const hint=presentation?.sourceFrameHint??(originalComposited?undefined:Math.round(cameraPresentedProgress*RUNNER_APPROACH_LAST_FRAME));
         const frame=originalBridge?.presentedFrame(reversing,presentation?.serial,hint);
         if(frame!==null&&frame!==undefined)cameraPresentedProgress=frame/RUNNER_APPROACH_LAST_FRAME;
+        else if(originalComposited){
+          // Missing native provenance cannot move a camera from an estimated
+          // player progress value. Preserve its last real presentation while
+          // the existing bounded recovery path releases a failed decoder.
+          cameraPresentedProgress=previousProgress;originalBridgeBlocked=true;
+          el.dataset.originalBridgeClockBlocked='true';
+          if(!originalBridgeWaitAt)originalBridgeWaitAt=performance.now();
+          if(performance.now()-originalBridgeWaitAt>800){bypassUnreadyEntry('native-composite-presentation-timeout');return;}
+          last=-1;schedule();return;
+        }
       }
       const originalPose=originalActive?runnerOriginalCameraPose(cameraPresentedProgress,cameraLayout()):null;
       const pose=originalPose??runnerCameraPose(cameraPresentedProgress,cameraLayout());
@@ -681,7 +708,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
         el.dataset.originalSourceLeft=pose.x.toFixed(5);
         if(originalBridge&&nativeState.phase==='approach'){
           const result=originalBridge.project(pose,runnerOriginalCameraPose(0,cameraLayout()),layout,pose.frame,nativeState.direction==='reverse',gateFrames[Math.max(0,activeGate)],field);
-          originalBridgeBlocked=result.status!=='ready'&&result.alpha>0;
+          originalBridgeBlocked=result.status!=='ready'&&(originalComposited||result.alpha>0);
           el.dataset.originalBridgeClockBlocked=String(originalBridgeBlocked);
           if(originalBridgeBlocked){
             if(!originalBridgeWaitAt)originalBridgeWaitAt=performance.now();
@@ -1379,6 +1406,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
       if(nativeCb)native?.cancelVideoFrameCallback?.(nativeCb);
 
       restoredFocus();restoredReverseFocus();stopHoldA();topazRenderer?.dispose();originalBridge?.dispose();
+      stopPresentationEpochs.forEach(stop=>stop());
       stage.style.removeProperty('--runner-field');
       stage.style.removeProperty('--run-foreground');
       if(mode==='trigger')foregroundControls.forEach(node=>{node.inert=false;node.removeAttribute('aria-hidden');});
@@ -1404,7 +1432,7 @@ export function RunnerScrollArc({mode='legacy',onBypass}: {mode?: RunnerMotionMo
   }, [format, mode, onBypass, locale, scenePosition, originalActive]);
 
 
-  return <><div className="runner-arc" ref={layer} data-arc-beat="hero" data-arc-mode={mode} data-runner-scene={scenePosition} data-runner-source-profile={originalActive?'original-continuity':undefined} data-original-runner-packed={originalPacked||undefined} data-runner-refinement={mode==='trigger'?'review-b02':undefined} style={mode==='trigger'?{'--runner-a-width':supportLayout.sourceWidth,'--runner-a-height':supportLayout.sourceHeight,'--runner-a-left':supportLayout.sourceLeft} as CSSProperties:undefined}>
+  return <><div className="runner-arc" ref={layer} data-arc-beat="hero" data-arc-mode={mode} data-runner-scene={scenePosition} data-runner-source-profile={originalActive?'original-continuity':undefined} data-original-runner-packed={originalPacked||undefined} data-original-native-composite={originalComposited||undefined} data-runner-refinement={mode==='trigger'?'review-b02':undefined} style={mode==='trigger'?{'--runner-a-width':supportLayout.sourceWidth,'--runner-a-height':supportLayout.sourceHeight,'--runner-a-left':supportLayout.sourceLeft} as CSSProperties:undefined}>
     <div className="runner-arc-visual" aria-hidden="true">
       {topazActive&&<canvas ref={topazViewport} data-runner-topaz-viewport style={{position:'absolute',inset:0,width:'100%',height:'100%',pointerEvents:'none'}}/>}
       {originalActive&&<canvas ref={originalBridgeViewport} data-original-runner-bridge style={{position:'absolute',inset:0,width:'100%',height:'100%',zIndex:8,pointerEvents:'none'}}/>}
