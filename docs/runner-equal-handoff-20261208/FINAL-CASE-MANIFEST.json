@@ -1,0 +1,103 @@
+{
+  "authoritativeAggregate": "RESULTS.json",
+  "aggregateSHA256": "0ec95a38b77d4ce2c7baab8e1a46328b1e525d674a78a446507d982be2d60eb2",
+  "bindingStable": true,
+  "note": "Original per-case names collided for static/reduced variants; aggregate retains ALL complete rows. Unique materializations below are authoritative per-case references; no browser rerun or evidence synthesis.",
+  "cases": [
+    {
+      "index": 1,
+      "file": "FINAL-CASE-01-webkit-decoder-error-en-393x844-cinematic.json",
+      "sha256": "69f64b5c1093d93c0ea82de12be8d908b9481618b79718aa707269263a0a94d8",
+      "checks": 6,
+      "passed": 6,
+      "failure": null,
+      "cfg": {
+        "engine": "webkit",
+        "fault": "decoder-error"
+      }
+    },
+    {
+      "index": 2,
+      "file": "FINAL-CASE-02-chromium-normal-en-393x844-cinematic.json",
+      "sha256": "e7f1d1cae32b0c595cc67738644ede7cb14f3cb8e70f6e5b5d2fbc04bff8f56c",
+      "checks": 9,
+      "passed": 9,
+      "failure": null,
+      "cfg": {
+        "engine": "chromium",
+        "fault": "normal",
+        "realMedia": true,
+        "captureEntry": true,
+        "fullReverse": true,
+        "reentry": true,
+        "nativeExit": true
+      }
+    },
+    {
+      "index": 3,
+      "file": "FINAL-CASE-03-webkit-normal-es-320x568-cinematic.json",
+      "sha256": "364c98595e06d1f1f6dcff98f6c70f1739cf65f4ec8ff2c9001af62cd66fe41c",
+      "checks": 9,
+      "passed": 9,
+      "failure": null,
+      "cfg": {
+        "engine": "webkit",
+        "fault": "normal",
+        "w": 320,
+        "h": 568,
+        "l": "es",
+        "realMedia": true,
+        "fullReverse": true,
+        "reentry": true,
+        "nativeExit": true
+      }
+    },
+    {
+      "index": 4,
+      "file": "FINAL-CASE-04-webkit-normal-en-393x844-skip.json",
+      "sha256": "4031848df70b3e91b88758efff26f3fd8632f4815b93c1b8a5bc3fbcb606478b",
+      "checks": 3,
+      "passed": 3,
+      "failure": null,
+      "cfg": {
+        "engine": "webkit",
+        "fault": "normal",
+        "realMedia": true,
+        "skip": true
+      }
+    },
+    {
+      "index": 5,
+      "file": "FINAL-CASE-05-chromium-normal-en-393x844-reduced-static.json",
+      "sha256": "660f01f1b4290af48a73dc0ed343c3f8e14f9db18407027aa83c51bb942cc9b4",
+      "checks": 3,
+      "passed": 3,
+      "failure": null,
+      "cfg": {
+        "engine": "chromium",
+        "fault": "normal",
+        "static": true,
+        "reduced": true,
+        "resizeDesktop": true
+      }
+    },
+    {
+      "index": 6,
+      "file": "FINAL-CASE-06-webkit-normal-es-320x568-reduced-static.json",
+      "sha256": "c1202e47119661a6a8df50fb8a6114284ef03845b9160a779d96c363d04c0de1",
+      "checks": 3,
+      "passed": 3,
+      "failure": null,
+      "cfg": {
+        "engine": "webkit",
+        "fault": "normal",
+        "static": true,
+        "reduced": true,
+        "w": 320,
+        "h": 568,
+        "l": "es",
+        "resizeDesktop": true
+      }
+    }
+  ]
+}

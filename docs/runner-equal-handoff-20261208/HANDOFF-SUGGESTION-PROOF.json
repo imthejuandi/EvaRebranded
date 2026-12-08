@@ -1,0 +1,35 @@
+{
+  "sourceSHA256": "226f3438a8af480a8e7de15e212cf5b79eb0bede5eeb873a6502bbc86313297a",
+  "sourceMeasurementsSHA256": "dd8ba27db7f4c81e552496b9d04c011eafd6b4f8c59cc45b92d0cc7d46bf6c06",
+  "suggestedJSON": "/workspace/eva-runner-final/QA/mobile-equal-zoom-20261208/mobile-approved-handoff-suggested.json",
+  "suggestedSHA256": "c76c3e08a1d25c2a536bad0ad25d7b55dd29c905205fccc759665ed1179a95b8",
+  "scope": "Read-only source calibration for LIVE OUTGOING H wrapper during native M0..12 overlap only. Does not alter approvedMplane/source1x/endpoint/B02/recoverylogic.",
+  "nativeFPS": 24,
+  "overlapFrames": [
+    0,
+    12
+  ],
+  "overlapSeconds": 0.5,
+  "scaleMethod": "Robust cubic LOGscale fit to all25 measurednativefirst-secondheadtexture similarities, exactg0=1; strictlymonotone. No per-frame rawheadyaw orrotations used.",
+  "anchorMethod": "Endpoint-constrained robustglobalquintic to all151 photographedheadanchormeasurements, then STRAIGHTlinearq0\u2192trendq12 over12frames. Deliberately omitsrawgaitbobbing andextraeasecurve.",
+  "q12CameraTrend": [
+    547.1830642783381,
+    521.9330676114574
+  ],
+  "first13FitConfidence": {
+    "minimumInliers": 49,
+    "maximumMedianResidualNativePX": 1.2118886929283832,
+    "maximumAbsoluteHeadRotationDegrees": 0.9805795524651991
+  },
+  "sourceOpticalGrowth": {
+    "rawG12": 1.1154657946711788,
+    "robustG12": 1.1349688958653157,
+    "rawG24": 1.3609418768417274,
+    "robustG24": 1.35956972810424
+  },
+  "limitations": [
+    "This empiricalheadtexturefitisnotcalibratedpure-camera groundtruth. Sourceheadyaw/gaitaffectraw scaleandq; matchedscreenpaintreviewstillrequired.",
+    "First12qpathisamodestcamera-onlyapproximation, notliteralheadmotion. OutgoingHcontinuesitsownnativegaitbob.",
+    "OnlyHcamera+sameC2visibility/focusclockshouldchange; do not addanotherMzoom, retime, source replacement, or runthisapproximationafterHbecomesinvisible."
+  ]
+}

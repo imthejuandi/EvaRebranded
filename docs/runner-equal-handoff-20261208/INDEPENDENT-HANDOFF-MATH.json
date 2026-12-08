@@ -1,0 +1,48 @@
+{
+  "scope": "Independent actual TypeScript helper execution transpiled in-memory; no product edits/browser/media decode.",
+  "sourceHashes": {
+    "components/story/MobileApprovedRunnerArc.tsx": "d7952141bfb6c33abad7081c73ccc9846bc3dd1da15d232c2581fd02ac71c822",
+    "components/story/mobile-approved-framing.ts": "b380c2906d604c1572627846c32354c0d42121a620801d29d4de50dfa88383a5",
+    "components/story/mobile-approved-handoff.json": "c76c3e08a1d25c2a536bad0ad25d7b55dd29c905205fccc759665ed1179a95b8",
+    "components/story/SelectedRunnerArc.tsx": "233639047176aafd09e5e829dc8a1464ce2f551b160c596420b2cc6cc89c929d",
+    "components/story/runner-looped-camera.ts": "24996ff0513be1a9d9c82a76626e5cb4eebf2828b388363f7d86923a643cd515",
+    "components/story/mobile-approved-source.json": "a9b1dd53118faf5cea9594ca75b27cb5b1cb90fc8296c211721ad149eff0c305"
+  },
+  "layouts": 12,
+  "gates": 3,
+  "fractionalFramesPerPlan": 241,
+  "samples": 8676,
+  "maxCompositionErrorCSSPX": 4.547473508864641e-13,
+  "maxF0DifferenceFromExistingEntry": 0,
+  "maxScaleRatioError": 4.440892098500626e-16,
+  "minUniformScale": 0.9930183226153684,
+  "allUniformPositive": true,
+  "sourceQuantification": {
+    "G0": 1,
+    "G8": 1.082343072,
+    "G12": 1.134968896,
+    "oldOutgoingHOverlapGrowth": 0,
+    "incomingGrowthAt8Percent": 8.234307200000002,
+    "incomingGrowthAt12Percent": 13.496889599999996,
+    "averageRelativeScaleGrowthPerSecond0to8": 0.24702921600000005,
+    "averageRelativeScaleGrowthPerSecond8to12": 0.3157549439999996,
+    "q0": [
+      540.218,
+      530.871
+    ],
+    "q12": [
+      547.183064,
+      521.933068
+    ]
+  },
+  "sourceAcceptance": {
+    "uniformCompositionCorrect": true,
+    "firstFrameUnchanged": true,
+    "sameOpticalScaleTracking": true
+  },
+  "limits": [
+    "This proves registration against the empirical optical camera, not perfect physical matching of two photographed actors/gaits.",
+    "Scale calibration rawG12 is1.11546 versusrobust1.13497; sourceheadyaw/uncertainty is retained, actualpaintreview required.",
+    "DesktopsharedP/G andapprovedM source/plane are unchanged by the intended scope."
+  ]
+}

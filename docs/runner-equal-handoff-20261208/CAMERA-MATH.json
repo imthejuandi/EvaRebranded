@@ -1,0 +1,40 @@
+{
+  "checks": [
+    {
+      "name": "First handoff camera equals previous entry matrix",
+      "pass": true
+    },
+    {
+      "name": "Both source projections agree at every13nativeframe/18layout-gate combination",
+      "pass": true
+    },
+    {
+      "name": "Outgoing blurred zoom advances monotonically with incoming optics",
+      "pass": true
+    },
+    {
+      "name": "Half-second native24fps C2 window is shared",
+      "pass": true
+    },
+    {
+      "name": "Incoming source remains exact approved movie",
+      "pass": true
+    },
+    {
+      "name": "Original B02 bytes retained",
+      "pass": true
+    }
+  ],
+  "count": 1170,
+  "maxProjectionErrorCSSPX": 3.595093471822542e-13,
+  "maxOpeningError": 0,
+  "minGrowthPerNativeFrame": 0.008822543777613712,
+  "source": {
+    "framing": "b380c2906d604c1572627846c32354c0d42121a620801d29d4de50dfa88383a5",
+    "calibration": "c76c3e08a1d25c2a536bad0ad25d7b55dd29c905205fccc759665ed1179a95b8",
+    "controller": "6b323225440373c3ff60c99c3c3747a23cc655e7f5856d6568c1b1e2ff32a1d4"
+  },
+  "limits": [
+    "This validates uniform-camera composition against measured optics, not exact anatomy or physicalSafari. Actual paint review is separate."
+  ]
+}

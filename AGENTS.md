@@ -1,3 +1,11 @@
+# Current owner correction — one shared blur-to-clear handoff
+
+Read docs/runner-equal-handoff-20261208.md. Mobile outgoing H now follows the incoming M0..12 measured uniform optical camera, with one twelve-frame quintic opacity/focus clock. Do not change M footage/1x/native camera/end pose, approved original B02, original hero before the gesture, desktop shared-pace engine or lower chapters. Pending iOS recovery fixes are retained. New final build/browser/publication receipt is required; historical Site125 is not completion evidence. Never claim pure-camera ground truth, physical Safari or universal frame-perfect playback from model checks.
+
+# Current owner-reported iPhone failure — Site125 reopened
+
+The owner reports no mobile animation and the wrong portrait on a physical iPhone in Site125. The prior Chromium checks/native deployment are historical delivery evidence, not proof of iPhone success. Repair only this mobile path on the existing public review Site; desktop/lower pages/protected widgets stay unchanged. No generations/credits/production changes. Preserve exact approved174 movie SHA226f3438…; deliver video/mp4 and true206 via verified owner CDN/pinned jsDelivr, with same-origin whole-file typed-Blob fallback. Restore EXACT original B02 PNG SHA4ce20dce… in animated and static states; never the rejected relit150 art. Missing/sparse rVFC, reverse errors, autoplay rejection and slow data must preserve the scene, with synchronous trusted Play/Reproducir retry and explicit Skip. No failure-triggered page jump or momentum-driven detour. Two fresh gestures, native hold, reverse, UI-height and native-scroll behavior need Chromium AND WebKit adversarial tests. Physical Safari remains unverified without a real device. See current recovery QA/receipt; do not return the old125 link as completion.
+
 # Current mobile integration — exact approved174 phone source
 
 Published public review Site125/native succeeded, UI `ed7584067c9f522a8841a42ad928719ed838121f`; receipt `docs/mobile-approved-runner-release-20261208.json`. Both live EN/ES, all36 compiled references and active new backlight bytes match the checked build. Later documentation HEAD is separate.

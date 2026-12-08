@@ -10,8 +10,6 @@ import {runnerSceneEndpoint} from './runner-camera';
 import {RUNNER_REFERENCE_PORTRAIT,useRunnerSceneReview} from './runner-scene-review';
 import {useRunnerOriginalReview} from './runner-original-review';
 import originalSource from './runner-original-source.json';
-import mobileSource from './mobile-approved-source.json';
-import './mobile-approved-runner.css';
 import './report-understanding.css';
 
 export const reportChapterId = 'entender-tus-analisis';
@@ -25,7 +23,7 @@ function DotImpression({percent}: {percent: number}) {
   </svg>;
 }
 
-export function ReportUnderstanding({calm, cinematic = false, fallbackAnchor = false, mobileApproved=false}: {calm: boolean; cinematic?: boolean; fallbackAnchor?:boolean;mobileApproved?:boolean}) {
+export function ReportUnderstanding({calm, cinematic = false, fallbackAnchor = false}: {calm: boolean; cinematic?: boolean; fallbackAnchor?:boolean}) {
   const {locale, href} = useSiteLanguage();
   const {scenePosition}=useRunnerSceneReview();
   const originalReview=useRunnerOriginalReview();
@@ -45,19 +43,6 @@ export function ReportUnderstanding({calm, cinematic = false, fallbackAnchor = f
     let active=true;
     const measure=()=>{
       if(!active||!section.current||!portrait.current||!poster.current)return;
-      if(mobileApproved&&section.current.clientWidth<=700){
-        const width=section.current.clientWidth,artHeight=Math.max(220,Math.min(innerHeight*.4,360));
-        const scale=Math.min((width-32)/700,(artHeight-84)/620);
-        const image=portrait.current.querySelector('img');
-        if(image){image.style.width=(1080*scale)+'px';image.style.left=(width/2-540*scale)+'px';image.style.top=(64-809*scale)+'px';}
-        if(originalWall.current)originalWall.current.hidden=true;
-        portrait.current.style.maskImage='linear-gradient(to bottom,#000 '+(artHeight-32)+'px,transparent '+(artHeight+24)+'px)';
-        return;
-      }
-      if(mobileApproved){
-        const image=portrait.current.querySelector('img');
-        for(const property of ['width','left','top'])image?.style.removeProperty(property);
-      }
       if(originalReview){
         // Measure the value's intrinsic box, including the percent sign,
         // rather than the currently selected grid column. Large type can
@@ -118,14 +103,14 @@ export function ReportUnderstanding({calm, cinematic = false, fallbackAnchor = f
     const image=originalReview?portrait.current.querySelector('img'):null;
     image?.addEventListener('load',measure);
     return ()=>{active=false;observer.disconnect();window.removeEventListener('resize',measure);image?.removeEventListener('load',measure);};
-  },[cinematic,locale,scenePosition,originalReview,mobileApproved]);
+  },[cinematic,locale,scenePosition,originalReview]);
 
-  return <section ref={section} id={reportChapterId} className="report-understanding" data-problem-chapter data-calm={calm} data-cinematic-evidence={cinematic} data-runner-scene={scenePosition} data-original-runner-review={originalReview||undefined} data-mobile-approved-static={mobileApproved||undefined}
+  return <section ref={section} id={reportChapterId} className="report-understanding" data-problem-chapter data-calm={calm} data-cinematic-evidence={cinematic} data-runner-scene={scenePosition} data-original-runner-review={originalReview||undefined}
     aria-labelledby={cinematic ? undefined : "report-understanding-title"} tabIndex={-1}>
     {fallbackAnchor&&<div id="runner-motion-static" className="runner-motion-static-anchor" tabIndex={-1}/>}
     {!cinematic && <Portrait ref={setPortrait} className="report-runner-portrait" data-report-portrait="approved-B02-backlight" aria-hidden="true">
       {originalReview&&<canvas ref={originalWall} aria-hidden="true"/>}
-      {mobileApproved?<picture><source media="(max-width: 700px)" srcSet={mobileSource.backlight} width="1080" height="1920"/><img src={portraitSource} width="1920" height="1080" alt="" loading="lazy"/></picture>:<img src={portraitSource} width="1920" height="1080" alt="" loading="lazy"/>}
+      <img src={portraitSource} width="1920" height="1080" alt="" loading="lazy"/>
     </Portrait>}
     <div ref={poster} className="report-poster">
       {!cinematic && <>

@@ -1,0 +1,104 @@
+{
+  "reviewer": "owner_clip_framing_judge",
+  "verdict": "ACCEPT_BOUNDED_393EN_SHARED_ZOOM_OVERLAP_AND_FOCUS",
+  "scope": "Frozen21706 actualretainedChromium entrypaints plus independent math/runtime-probe check. No browser, media decode, product edit or publication by reviewer.",
+  "binding": {
+    "captureBinding": "/workspace/eva-runner-final/QA/mobile-ios-recovery-20261208/zoom21706/BINDING-AFTER.json",
+    "captureBindingSHA256": "a08f5323bdae865c4ec6f3c1664c3bf636b8eaf048d86bf8d8f8beb6a94cc7e3",
+    "beforeAfterStable": true,
+    "currentSourceMismatches": [],
+    "relevantSource": {
+      "components/story/MobileApprovedRunnerArc.tsx": "d7952141bfb6c33abad7081c73ccc9846bc3dd1da15d232c2581fd02ac71c822",
+      "components/story/mobile-approved-framing.ts": "b380c2906d604c1572627846c32354c0d42121a620801d29d4de50dfa88383a5",
+      "components/story/SelectedRunnerArc.tsx": "233639047176aafd09e5e829dc8a1464ce2f551b160c596420b2cc6cc89c929d",
+      "components/story/runner-looped-camera.ts": "24996ff0513be1a9d9c82a76626e5cb4eebf2828b388363f7d86923a643cd515"
+    },
+    "relevantCompiled": {
+      "_next/static/chunks/ScrollStory-CEGsFdHq.js": "b7da38a176cb642afe3897f4bf840ef5e831eb57135f31bf6858ddc4bdf13a53",
+      "_next/static/css/ScrollStory.D3g3la2P.css": "9cb3498399b3e0276094824861a576a33685568bee13cf544fe581962297244d"
+    },
+    "calibrationJSON": {
+      "file": "components/story/mobile-approved-handoff.json",
+      "sha256": "c76c3e08a1d25c2a536bad0ad25d7b55dd29c905205fccc759665ed1179a95b8",
+      "matchesSourceCalibrationSuggestion": true,
+      "note": "OldharnesssourcebindingPaths omitsnewJSON. Independentcurrenthash plus exact28actualruntime transformmatches establishusedvalues; recordJSONinfinalartifactmanifest."
+    }
+  },
+  "personallyInspectedActualPaints": {
+    "count": 146,
+    "rangeInclusive": [
+      0,
+      145
+    ],
+    "allRetainedImagesViewed": true,
+    "index": "/workspace/eva-runner-final/QA/mobile-ios-recovery-20261208/zoom21706/chromium-normal-en-entry-rendered/INDEX.json",
+    "indexSHA256": "838f8e411283fae67787a37b7bfac857ba858174ca82f81199c04ff05d359b45",
+    "sourceBoundsRelativePerformanceMS": [
+      2395.673828125,
+      5395.239990234375
+    ],
+    "fullCriticalOverlapCovered": "M1..12, followedbyM13..23",
+    "coverageLimit": "CapturetargetwasM24, butlastretainedpaintmatchesM23. M24callback5412ms/expected5428.6ms isafterlastpaint5395.24ms; no uncapturedM24paintclaim.",
+    "contacts": {
+      "entry-0000-0047.jpg": "a4cc4682c4ff2cad1df1f69bd969ecb85689a57f915cc2d533d4e98d9cd90889",
+      "entry-0048-0095.jpg": "9cb0c9d3f38074e2bfdbd6bc03cd8ad23c26747baba5f655dbfad08fb948e84c",
+      "entry-0096-0143.jpg": "0b2d0bdaa7de01f856207977f5632bc218536e414ab23510bba1e5e9ac1a30c6",
+      "entry-0144-0145.jpg": "2c3dfb3d8944dfbbdc754c0755c12c7f807de94a96af31f6dbfb3a649bb58455"
+    }
+  },
+  "actualRuntimeMath": {
+    "receipt": "/workspace/eva-runner-final/QA/mobile-ios-recovery-20261208/zoom21706/INDEPENDENT-ACTUAL-MATRIX-CHECK.json",
+    "sha256": "5145b53c14adcd18e84b8b4dd1a8cb554ac281067746e4e1caefa8724b7885c7",
+    "visibleSamples": 28,
+    "nativeFrames": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "gate": 195,
+    "maxRegistrationComponentError": 0,
+    "maxC2OpacityError": 0,
+    "maxFocusSourcePXError": 0,
+    "independentHelperMathReceipt": "/workspace/eva-runner-final/QA/mobile-equal-zoom-20261208/INDEPENDENT-HANDOFF-MATH.json",
+    "helperSamples": 8676,
+    "maxHelperCompositionErrorCSSPX": 4.547473508864641e-13
+  },
+  "observedVisualFindings": [
+    "The clear layer no longer visibly enlarges ahead of a fixed-size blurred layer during this capture.",
+    "Scaleandpan tracktogetherthroughvisibleoverlap, withsmoothfocus andopacity progression.",
+    "No hardsize snap isvisiblewhenopacity reaches1atM12andhiddenHregistrationresets.",
+    "No persistentsecondclearactor, addedanatomicalwarp, exposedimage-widgetrectangle or premature readingtext/shade isvisible.",
+    "Originalbakedblurredtrails andslightnativegaitdifferences remain transiently duringthecrossfade; thisisnotclaimedaspixelidenticalphotography.",
+    "ApprovedincomingMmovieanditsconstantuniformsourceplane continueat1x; desktopsharedcameraunchanged."
+  ],
+  "quantifiedCauseAndCorrection": {
+    "oldOutgoingOverlapGrowthPercent": 0,
+    "incomingRobustGrowthAtM8Percent": 8.2343072,
+    "incomingRobustGrowthAtM12Percent": 13.4968896,
+    "newOutgoingCamera": "Same empiricalM0\u2192Mfopticalscaleandpan on everynativeframe whileHvisible.",
+    "transition": "Shared12frame/.5s C2opacity+focusclock; no new footage or extraMzoom."
+  },
+  "normalFlowReceipt": {
+    "passed": 9,
+    "total": 9,
+    "errors": [],
+    "file": "/workspace/eva-runner-final/QA/mobile-ios-recovery-20261208/zoom21706/chromium-normal-en-RESULT.json",
+    "sha256": "d5bbab5501941362453f99411a6806aac8cadded443a17c9d47a2bbd4b219157",
+    "scope": "Separateexistingfunctionalreceipt, notuniversaldeviceverification."
+  },
+  "limitations": [
+    "393x844EN Chromium only for thisnewactualpaintsequence; physicaliPhone/Safari success isnotproved.",
+    "Allretainedpaintswereviewed, notallunobservedphysical60fpsdisplayframes. NativeMsourceis24fps.",
+    "Calibration is empiricalheadtexture/smoothedcamera: rawG12=1.11546 versusrobust1.13497; headyaw/pose uncertainty remains.",
+    "Thisacceptancecoverszoomoverlap/focus; iOSrecovery/adversarialchecks andglobalreleasecriteria remainseparate.",
+    "Approvedsourceitselflatercropsbody/limbsasviewtightens; no newfullbody-at-every-frame claim."
+  ]
+}

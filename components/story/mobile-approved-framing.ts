@@ -1,5 +1,7 @@
 import {heroLayout} from '@/lib/hero-layout';
+import handoff from './mobile-approved-handoff.json';
 export const MOBILE_SOURCE_WIDTH=1080,MOBILE_SOURCE_HEIGHT=1920;
+export const MOBILE_HANDOFF_FRAMES=12;
 export const MOBILE_H_FITS={
  97: {
   "scale": 1.0336163061788264,
@@ -32,8 +34,22 @@ export function mobileApprovedPose(width:number,height:number){
  const y=Math.max(height-1920*scale,anchorY-531*scale);
  return {scale,x,y};
 }
-export function mobileEntryRegistration(width:number,height:number,gate:97|195|292){
- const h=mobileOriginalHero(width,height),p=mobileApprovedPose(width,height),fit=MOBILE_H_FITS[gate];
+export function mobileEntryRegistration(width:number,height:number,gate:97|195|292,phoneHeight=height){
+ const h=mobileOriginalHero(width,height),p=mobileApprovedPose(width,phoneHeight),fit=MOBILE_H_FITS[gate];
  const scale=p.scale*fit.scale/h.scale;
  return {scale,x:p.x+p.scale*fit.x-h.x*scale,y:p.y+p.scale*fit.y-h.y*scale};
+}
+
+/** The outgoing blurred film follows the incoming film's measured optical
+ * camera while both are visible. Gait remains native on both players; only
+ * one uniform stage matrix is applied, without rotation or anatomical warp.
+ */
+export function mobileHandoffRegistration(width:number,height:number,gate:97|195|292,frame:number,phoneHeight=height){
+ const f=Math.max(0,Math.min(MOBILE_HANDOFF_FRAMES,frame)),lo=Math.floor(f),hi=Math.min(MOBILE_HANDOFF_FRAMES,lo+1),u=f-lo;
+ const a=handoff.rows[lo],b=handoff.rows[hi];
+ const g=a[0]+(b[0]-a[0])*u,qx=a[1]+(b[1]-a[1])*u,qy=a[2]+(b[2]-a[2])*u;
+ const tx=qx-g*handoff.anchor[0],ty=qy-g*handoff.anchor[1];
+ const h=mobileOriginalHero(width,height),p=mobileApprovedPose(width,phoneHeight),fit=MOBILE_H_FITS[gate];
+ const scale=p.scale*g*fit.scale/h.scale;
+ return {scale,x:p.x+p.scale*(g*fit.x+tx)-h.x*scale,y:p.y+p.scale*(g*fit.y+ty)-h.y*scale};
 }
