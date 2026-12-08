@@ -1,6 +1,6 @@
 {
   "biomarker_widget_sizing_20261208": {
-    "status": "spacing_weights_passed_private_review_pending",
+    "status": "published_private_spacing_weights_review",
     "date": "2026-12-08",
     "branch": "fix/uniform-biomarker-widgets-20261208",
     "base_commit": "744858a",
@@ -12,31 +12,22 @@
     "latest_refinement_candidate_sha256": "11c635440d666ca397a90fa5ca9280533a74b9253df99b265f5010b68b778962",
     "review_site_project_id": "appgprj_6b18132cc0448191b44a61a0906043f9",
     "publication": {
-      "status": "PUBLISHED_PRIVATE_WIDGET_REVIEW",
+      "status": "PUBLISHED_PRIVATE_WIDGET_SPACING_WEIGHTS",
       "project_id": "appgprj_6b18132cc0448191b44a61a0906043f9",
       "url": "https://eva-widgets-review.jdlagop.chatgpt.site",
-      "review_route": "https://eva-widgets-review.jdlagop.chatgpt.site/en#alex-story",
-      "version_id": "appgprj_6b18132cc0448191b44a61a0906043f9~appgver_f6416c3c81708191bd43dfa756f294b0",
-      "deployment_id": "appgdep_6b181761c1848191946632ac41c8578f",
+      "review_route": "https://eva-widgets-review.jdlagop.chatgpt.site/en?review=2#alex-story",
+      "version": 2,
+      "version_id": "appgprj_6b18132cc0448191b44a61a0906043f9~appgver_5d253eb3629c819199dfacd74102462b",
+      "deployment_id": "appgdep_6b181bf62a208191857e60f3aaf2fadc",
       "deployment_status": "succeeded",
-      "ui_commit": "41db37c76e6c341b54caf338c1956a4ff9334333",
-      "site_source_commit": "ebd16182986463253ac850f5fd52da1a4ef4b7c1",
+      "ui_commit": "9d430340c605d465d2bc2d1d253d9d9677ad7618",
+      "site_source_commit": "4f5410e998dccf59acfbfd4d7c15e7c8c3d6b574",
       "branch": "fix/uniform-biomarker-widgets-20261208",
-      "access": "custom, one allowed owner; preserved",
-      "scope": "Source-rendered three widget sections and compiled styles/fonts, native history toggle, local language/range review controls. Other chat hero/shared public Site/main unchanged.",
-      "native_http": [
-        {
-          "locale": "en",
-          "status": 200,
-          "current_bundle": "640px shell and26/24px question roles present"
-        },
-        {
-          "locale": "es",
-          "status": 200,
-          "current_bundle": "640px shell and26/24px question roles present"
-        }
-      ],
-      "qa_limit": "Sites managed-preview relay startup timed out. Visual and interaction QA used source production build in system Chromium; native deployed HTTP/bundle checked with documented service-access header. Physical Safari and owner acceptance not claimed."
+      "access": "custom,one allowed owner,preserved",
+      "native_http": "EN/ES200,current664/Hanken80024/spacing-group CSS and control asset verified",
+      "independent": "PASS,current normal/200% layout, exact8explanation states, native reversal,58contrast runsminimum4.632; Advanced hidden-row gap298→38px",
+      "scope": "Same isolated widget Site only; source-rendered lower sections/compiled CSS/fonts/local review controls. Hero,runner,main and shared public review Site unchanged.",
+      "qa_limit": "Managed-preview relay startup previously failed; visual/interaction checks used source production build in Linux Chromium. Native deployment verified by HTTP/current bundles using documented service access. No physical Safari or owner acceptance claim. Review query is a cache-busting query, not a release pin."
     }
   },
   "current_original_runner_continuity": {
