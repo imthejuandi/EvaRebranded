@@ -313,7 +313,9 @@
   clip-path:inset(0 calc(100% * 96 / 2016) 0 0);
 }
 .runner-arc[data-original-native-composite="true"][data-arc-mode="trigger"] .runner-arc-approach>.runner-arc-a-surface{
-  filter:brightness(var(--runner-support-exposure,1));
+  /* Focus is filmed into A; the matched B canvas is opaque and unmasked.
+     Keep native video and cached A canvases on one unfiltered path. */
+  filter:none;
 }
 /* B's light direction never selects A's decoder. Keep its compositor owner
    stable through the question and both directions of the lighting reveal. */
