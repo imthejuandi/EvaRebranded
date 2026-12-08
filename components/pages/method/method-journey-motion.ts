@@ -19,3 +19,30 @@ export function methodSceneState(frame: number) {
     progress: f / (METHOD_FRAMES - 1),
   };
 }
+
+/** The caption changes on the very frame that the next artwork becomes dominant.
+ * Navigation still lands on each full chapter's original 0/120/240/360 frame. */
+export function methodChapterAt(frame: number) {
+  const {morning, sample, lab, result} = methodSceneState(frame);
+  const layers = [morning, sample, lab, result];
+  return layers.indexOf(Math.max(...layers));
+}
+
+
+// Budget more distance for the opening explanation while preserving every artwork
+// frame and slowing, rather than accelerating, the remaining three beats.
+const FIRST_SAMPLE_FRAME = 51;
+const OPENING_SCROLL_SHARE = .22;
+const LAST_FRAME = METHOD_FRAMES - 1;
+export function methodFrameAtProgress(progress: number) {
+  const p = Math.max(0, Math.min(1, progress));
+  return Math.round(p <= OPENING_SCROLL_SHARE
+    ? p / OPENING_SCROLL_SHARE * FIRST_SAMPLE_FRAME
+    : FIRST_SAMPLE_FRAME + (p - OPENING_SCROLL_SHARE) / (1 - OPENING_SCROLL_SHARE) * (LAST_FRAME - FIRST_SAMPLE_FRAME));
+}
+export function methodProgressAtFrame(frame: number) {
+  const f = Math.max(0, Math.min(LAST_FRAME, frame));
+  return f <= FIRST_SAMPLE_FRAME
+    ? OPENING_SCROLL_SHARE * f / FIRST_SAMPLE_FRAME
+    : OPENING_SCROLL_SHARE + (1 - OPENING_SCROLL_SHARE) * (f - FIRST_SAMPLE_FRAME) / (LAST_FRAME - FIRST_SAMPLE_FRAME);
+}

@@ -2,7 +2,7 @@
 
 import {useId, useLayoutEffect, useRef, useState} from 'react';
 import {createPortal} from 'react-dom';
-import {deriveResultSignal, formatOptimalRange, formatResultNumber, type MarkerResult} from './result-shape';
+import {deriveResultSignal, formatOptimalRange, formatResultNumber, type MarkerResult, type ResultLocale} from './result-shape';
 import './result-node.css';
 
 export interface ResultNodeProps {
@@ -10,12 +10,14 @@ export interface ResultNodeProps {
   markerKey:string;
   reportId:string;
   label:string;
+  locale?:ResultLocale;
+  illustrative?:boolean;
   onInspect?:(key:string)=>void;
 }
 
 /** A report-bound reading, never a diagnosis. The optional inspect callback is
  * intentionally unused: this tooltip contains information, not nested controls. */
-export default function ResultNode({result,markerKey,reportId,label}:ResultNodeProps){
+export default function ResultNode({result,markerKey,reportId,label,locale="es",illustrative=false}:ResultNodeProps){
   const id=useId();
   const trigger=useRef<HTMLButtonElement>(null),popup=useRef<HTMLDivElement>(null);
   const showTimer=useRef<number|undefined>(undefined),hideTimer=useRef<number|undefined>(undefined);
@@ -26,16 +28,18 @@ export default function ResultNode({result,markerKey,reportId,label}:ResultNodeP
   const matched=result?.reportId===reportId&&result?.key===markerKey&&!!reportId?result:undefined;
   const signal=matched?deriveResultSignal(matched,reportId):null;
   const direction=signal?.direction??'unknown';
-  const status=signal?.labelEs??'Resultado no disponible';
+  const w=(es:string,en:string)=>locale==='en'?en:es;
+  const unavailable=w('No disponible','Unavailable');
+  const status=w(signal?.labelEs??'Resultado no disponible',signal?.labelEn??'Result unavailable');
   const numeric=matched&&typeof matched.value==='number'&&Number.isFinite(matched.value)?matched.value:null;
-  const value=numeric===null?null:formatResultNumber(numeric);
+  const value=numeric===null?null:formatResultNumber(numeric,locale);
   const unit=matched?.unit?.trim()||null;
   const reportedValue=matched?.reportedValue?.trim()||null;
   const reportedUnit=matched?.reportedUnit?.trim()||null;
   const qualifiedOriginal=!!reportedValue&&/^[<>≤≥]/.test(reportedValue);
   const primaryValue=qualifiedOriginal?reportedValue:value;
   const primaryUnit=qualifiedOriginal?reportedUnit:unit;
-  const range=formatOptimalRange(matched);
+  const range=formatOptimalRange(matched,locale);
   const date=matched?.collectionDate??null;
   const icon=direction==='high'?'↑':direction==='low'?'↓':direction==='optimal'?'·':'—';
   function clearTimers(){window.clearTimeout(showTimer.current);window.clearTimeout(hideTimer.current);}
@@ -68,21 +72,21 @@ export default function ResultNode({result,markerKey,reportId,label}:ResultNodeP
     return()=>{observer.disconnect();window.removeEventListener('resize',place);window.removeEventListener('scroll',place,true);window.visualViewport?.removeEventListener('resize',place);window.visualViewport?.removeEventListener('scroll',place);document.removeEventListener('keydown',escape);document.removeEventListener('pointerdown',outside);};
   },[open]);
 
-  return <><button ref={trigger} className="eva-result-trigger" type="button" data-signal={direction} data-open={open} data-pinned={pinned} aria-label={`${label}: ${status}. Mostrar resultado`} aria-describedby={open?id:undefined}
+  return <><button ref={trigger} className="eva-result-trigger" type="button" data-signal={direction} data-open={open} data-pinned={pinned} aria-label={`${label}: ${status}. ${w("Mostrar resultado","Show result")}`} aria-describedby={open?id:undefined}
     onPointerEnter={event=>{if(event.pointerType==='touch')return;pointerTrigger.current=true;requestOpen();}}
     onPointerLeave={()=>{pointerTrigger.current=false;requestClose();}}
     onFocus={()=>{focused.current=true;requestOpen();}}
     onBlur={()=>{focused.current=false;requestClose();}}
     onClick={()=>{trigger.current?.focus({preventScroll:true});if(pinned)dismiss();else{clearTimers();setTransient(false);setPinned(true);}}}>
-      <span className="eva-result-trigger-label">{label}</span><span className="eva-result-glyph" aria-hidden="true">{icon}</span>
+      <span className="eva-result-trigger-label">{label}</span>{!illustrative&&<span className="eva-result-glyph" aria-hidden="true">{icon}</span>}
     </button>{open&&createPortal(<div ref={popup} id={id} role="tooltip" className="eva-result-popover" data-signal={direction} data-pinned={pinned} style={{left:position?.left??12,top:position?.top??12,visibility:position?'visible':'hidden'}}
       onPointerEnter={()=>{pointerPopup.current=true;window.clearTimeout(hideTimer.current);}}
       onPointerLeave={()=>{pointerPopup.current=false;requestClose();}}>
-      <div className="eva-result-topline"><span>RESULTADO DEL INFORME</span><span aria-hidden="true">{icon}</span></div>
+      <div className="eva-result-topline"><span>{illustrative?w("RESULTADO DEL EJEMPLO","EXAMPLE RESULT"):w("RESULTADO DEL INFORME","REPORT RESULT")}</span>{!illustrative&&<span aria-hidden="true">{icon}</span>}</div>
       <p className="eva-result-label">{label}</p>
-      <p className="eva-result-value">{primaryValue??'No disponible'}{primaryValue&&<span>{primaryUnit??'Unidad no disponible'}</span>}</p>
+      <p className="eva-result-value">{primaryValue??unavailable}{primaryValue&&<span>{primaryUnit??w("Unidad no disponible","Unit unavailable")}</span>}</p>
       <p className="eva-result-status">{status}</p>
-      <dl className="eva-result-context">{qualifiedOriginal&&<div><dt>Valor normalizado</dt><dd>{value??'No disponible'} · {unit??'Unidad no disponible'}</dd></div>}{!qualifiedOriginal&&(reportedValue||reportedUnit)&&<div><dt>Lectura original</dt><dd>{reportedValue??'Valor no disponible'} · {reportedUnit??'Unidad no disponible'}</dd></div>}<div><dt>Intervalo óptimo</dt><dd>{range}</dd></div><div><dt>Fecha de la muestra</dt><dd>{date?<time dateTime={date}>{date}</time>:'No disponible'}</dd></div></dl>
-      <p className="eva-result-hint">{pinned?'Vuelve a pulsar el punto o pulsa Esc para cerrar.':'Pulsa el punto para mantener la lectura.'}</p>
+      <dl className="eva-result-context">{qualifiedOriginal&&<div><dt>{w("Valor normalizado","Normalized value")}</dt><dd>{value??unavailable} · {unit??w("Unidad no disponible","Unit unavailable")}</dd></div>}{!qualifiedOriginal&&(reportedValue||reportedUnit)&&<div><dt>{w("Lectura original","Original reading")}</dt><dd>{reportedValue??w("Valor no disponible","Value unavailable")} · {reportedUnit??w("Unidad no disponible","Unit unavailable")}</dd></div>}<div><dt>{illustrative?w("Rango EVA del ejemplo","Example EVA range"):w("Intervalo óptimo","Optimal range")}</dt><dd>{range}</dd></div><div><dt>{w("Fecha de la muestra","Sample date")}</dt><dd>{date?<time dateTime={date}>{date}</time>:unavailable}</dd></div></dl>
+      <p className="eva-result-hint">{pinned?w('Vuelve a pulsar el punto o pulsa Esc para cerrar.','Select the point again or press Esc to close.'):w('Pulsa el punto para mantener la lectura.','Select the point to keep the result open.')}</p>
     </div>,document.body)}</>;
 }

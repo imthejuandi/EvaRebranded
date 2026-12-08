@@ -12,9 +12,10 @@ const copy = {
 };
 
 /** Approved B lens: the displayed readouts and the 100-mark score ruler remain independent. */
-export function SelectedDial({age, score, chronologicalAge, showComparison = true, unavailable, locale, detail, detailId, onExplain}: {
+export function SelectedDial({age, score, chronologicalAge, showComparison = true, unavailable, locale, detail, detailId, onExplain, scoreOnly = false}: {
   age: number | null; score: number | null; chronologicalAge: number | null; unavailable: string; locale: Locale;
   showComparison?: boolean;
+  scoreOnly?: boolean;
   detail: 'age' | 'score' | null; detailId: string;
   onExplain: (kind: 'age' | 'score', trigger: HTMLButtonElement) => void;
 }) {
@@ -22,7 +23,7 @@ export function SelectedDial({age, score, chronologicalAge, showComparison = tru
   const format = (n: number) => new Intl.NumberFormat(locale, {maximumFractionDigits: 1}).format(n);
   const difference = comparison ? `${comparison.difference < 0 ? '−' : comparison.difference > 0 ? '+' : ''}${format(Math.abs(comparison.difference))} ${Math.abs(comparison.difference) === 1 ? text.year : text.years}` : null;
   const ageLabel = `${text.age} ${text.estimated}: ${age === null ? unavailable : format(age) + ' ' + text.years}.${showComparison ? comparison ? ` ${ageComparisonLabel(comparison, locale)}.` : age !== null ? ` ${text.comparisonUnavailable}.` : '' : ''} ${text.provenance}`;
-  return <div className="selected-dial selected-dial--glass" data-material="biomarker-glass" data-age={age ?? 'unavailable'} data-score={score ?? 'unavailable'} data-score-state={geometry ? 'available' : 'unavailable'}>
+  return <div className="selected-dial selected-dial--glass" data-material="biomarker-glass" data-score-only={scoreOnly || undefined} data-age={scoreOnly ? undefined : age ?? 'unavailable'} data-score={score ?? 'unavailable'} data-score-state={geometry ? 'available' : 'unavailable'}>
     <div className="dial-button-plinth" aria-hidden="true"/>
     <div className="selected-dial-face" aria-hidden="true"><GlassFluid/></div>
     <div className="dial-glass-coating" aria-hidden="true"/><div className="dial-edge-optics" aria-hidden="true"/>
@@ -35,11 +36,11 @@ export function SelectedDial({age, score, chronologicalAge, showComparison = tru
       {geometry && <circle className="dial-score-tip" cx={geometry.x} cy={geometry.y} r="5"/>}
     </svg>
     <div className="dial-content-boundary">
-      <button type="button" className="dial-age" onClick={event => onExplain('age', event.currentTarget)} aria-label={ageLabel} aria-controls={detailId} aria-expanded={detail === 'age'}>
+      {!scoreOnly && <button type="button" className="dial-age" onClick={event => onExplain('age', event.currentTarget)} aria-label={ageLabel} aria-controls={detailId} aria-expanded={detail === 'age'}>
         <span><FittedDialLine>{text.age}</FittedDialLine></span>
         <strong>{age !== null ? <span aria-hidden="true"><DotNumber value={format(age)} density="coarse" calm/></span> : '—'}</strong>
         <small className={comparison ? 'dial-age-comparison' : undefined} aria-hidden={!showComparison || undefined}>{showComparison && <FittedDialLine>{age === null ? unavailable : comparison ? <b>{difference}</b> : text.noComparison}</FittedDialLine>}</small>
-      </button>
+      </button>}
       <button type="button" className="dial-score" onClick={event => onExplain('score', event.currentTarget)} aria-label={`EVA Score: ${score === null ? unavailable : format(score) + ' ' + text.of + ' 100'}. ${text.meaning}`} aria-controls={detailId} aria-expanded={detail === 'score'}>
         <span className="dial-score-readout"><FittedDialLine><span className="dial-score-label">EVA Score</span>{score === null ? <small className="dial-score-unit">{unavailable}</small> : <><strong className="dial-score-value" aria-hidden="true"><DotNumber value={format(score)} density="coarse" calm/></strong><small className="dial-score-unit">/100</small></>}</FittedDialLine></span>
       </button>
