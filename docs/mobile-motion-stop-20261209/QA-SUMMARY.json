@@ -1,0 +1,170 @@
+{
+  "status": "FOCUSED_CANDIDATE_PASSES_WITH_RETAINED_EXTERNAL_DELIVERY_EXCEPTION",
+  "baselineUI": "60cc81ae3ed060e811ae795b63ffa6170a836672",
+  "baselineSourceHEAD": "5a35984ca3c55b56a9a2cae79e2fbe7216924c3c",
+  "controllerSHA256": "fc04e3c44f0de39c595958fd148f30d58d94e34f0faee491be289be3e4e2d412",
+  "actualMotionStopFrame": 112,
+  "canonicalFallbackReferenceFrame": 150,
+  "cameraMoveFrames": [
+    64,
+    112
+  ],
+  "questionLeadFrame": 107,
+  "reverseStartFrame": 38,
+  "captureAssertions": [
+    {
+      "name": "URL-bar height change preserves held camera",
+      "pass": true
+    },
+    {
+      "name": "Camera is constant after actual motion stop until reverse",
+      "pass": true
+    },
+    {
+      "name": "Native video paused at actual source stop",
+      "pass": true
+    },
+    {
+      "name": "Reverse skips already stationary tail",
+      "pass": true
+    },
+    {
+      "name": "No browser errors",
+      "pass": true
+    },
+    {
+      "name": "Question and returned question field black",
+      "pass": true
+    },
+    {
+      "name": "B02 field restores v127 color",
+      "pass": true
+    },
+    {
+      "name": "Exact v127 head projection",
+      "pass": true
+    },
+    {
+      "name": "Question lead visible before held frame",
+      "pass": true
+    },
+    {
+      "name": "Question lead monotone through hold",
+      "pass": true
+    },
+    {
+      "name": "No early B02",
+      "pass": true
+    },
+    {
+      "name": "Return to original hero",
+      "pass": true
+    }
+  ],
+  "browserFlows": [
+    {
+      "name": "chromium-denial-en",
+      "configuration": {
+        "engine": "chromium",
+        "fault": "denial",
+        "l": "en",
+        "realMedia": true,
+        "screenshots": false
+      },
+      "checks": [
+        {
+          "name": "Denied playback stays in same scene without automatic onward jump",
+          "pass": true
+        },
+        {
+          "name": "Manual Play calls SAME native video from trusted input dispatch",
+          "pass": true
+        },
+        {
+          "name": "Question freezes approved authentic held-photo interval",
+          "pass": true
+        },
+        {
+          "name": "Second fresh gesture completes original B02 lighting",
+          "pass": true
+        },
+        {
+          "name": "Actual approved incoming source advances before held photo",
+          "pass": true
+        },
+        {
+          "name": "No rejected generated backlight becomes visible",
+          "pass": true
+        },
+        {
+          "name": "All observed forward/reverse native packets remain1x",
+          "pass": true
+        }
+      ],
+      "heldMediaFrame": "112",
+      "cameraAtQuestion": "{\"scale\":0.5518285714302645,\"x\":-87.55545882301264,\"y\":-193.8510218499547}",
+      "cameraAtEvidence": "{\"scale\":0.5518285714302645,\"x\":-87.55545882301264,\"y\":-193.8510218499547}",
+      "bindingStable": true,
+      "browserErrors": []
+    },
+    {
+      "name": "webkit-normal-es",
+      "configuration": {
+        "engine": "webkit",
+        "fault": "normal",
+        "w": 320,
+        "h": 568,
+        "l": "es",
+        "fullReverse": true,
+        "screenshots": true
+      },
+      "checks": [
+        {
+          "name": "Question freezes approved authentic held-photo interval",
+          "pass": true
+        },
+        {
+          "name": "Second fresh gesture completes original B02 lighting",
+          "pass": true
+        },
+        {
+          "name": "Native reverse restores moving original hero",
+          "pass": true
+        },
+        {
+          "name": "Actual approved incoming source advances before held photo",
+          "pass": true
+        },
+        {
+          "name": "No rejected generated backlight becomes visible",
+          "pass": true
+        },
+        {
+          "name": "All observed forward/reverse native packets remain1x",
+          "pass": true
+        }
+      ],
+      "heldMediaFrame": "115",
+      "cameraAtQuestion": "{\"scale\":0.3857764527272016,\"x\":-33.755914960328404,\"y\":-155.265985430693}",
+      "cameraAtEvidence": "{\"scale\":0.3857764527272016,\"x\":-33.755914960328404,\"y\":-155.265985430693}",
+      "bindingStable": true,
+      "browserErrors": []
+    }
+  ],
+  "scopedAssertionsPassed": 25,
+  "actualReceivedCDPPaints": 375,
+  "all39ProtectedPathsUnchanged": true,
+  "desktop": "1440\u00d7900 initial render: desktop engine present, mobile engine absent, original hero present, zero browser errors; not full desktop movie rerun.",
+  "build": "Existing low-disk production build completed successfully before disconnect; controller/build binding stable across capture and recovery.",
+  "independentReview": "INDEPENDENT-REVIEW.json",
+  "knownVerificationException": "WEBKIT-EXTERNAL-DELIVERY-EXCEPTION.json",
+  "limits": [
+    "Physical iPhone Safari unverified.",
+    "375 received actual CDP paints retained; not every unobserved native/device frame.",
+    "WebKit normal/reverse pass uses exact approved locally fulfilled media bytes; external-CDN run stalled before transition completion.",
+    "Source112..173 is practically static within small codec/subpixel residuals; not mathematically pixel-identical."
+  ],
+  "creditsSpent": 0,
+  "newMedia": false,
+  "productionMainVercelUnchanged": true
+}

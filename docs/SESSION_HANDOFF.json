@@ -551,7 +551,7 @@
   "title": "EVA current UI7 runner review and publication handoff",
   "prepared_date": "2026-12-04",
   "handoff_status": "completed_review_113_ready_for_next_refinement",
-  "immediate_instruction": "Continue EVA from docs/runner-original-continuity-20261208.md on branch review/original-runner-continuity-20261207. The original-runner public review113 is completed and live at the recorded UI69a2e366. Preserve the accepted runner and lower-page content; make the next requested refinement. Routine reversible edits, relevant checks, feature commits/pushes and existing-review publication remain authorised under the actual runtime/native policy. Do not repeat completed validation without changed code or new evidence; paid media and main/customer cutover need explicit direction.",
+  "immediate_instruction": "Publish only this checked candidate to the existing publicreviewSite, then record actual native release; preserve exact current assets and final crop.",
   "source_of_truth": {
     "checkout": "/workspace/eva-runner-final/site",
     "default_branch": "main",
@@ -3265,7 +3265,7 @@
     }
   },
   "updated_utc": "2026-12-08T10:00:37.257388+00:00",
-  "current_release_precedence": "Original-source separate review completion20261208; main/defaultTopaz and lower accepted content preserved.",
+  "current_release_precedence": "Mobile actual source-stop112 correction supersedes128 camera timing; read new release receipt when published.",
   "current_scroll_recovery": {
     "UTC": "2026-12-04T22:52:24.795187+00:00",
     "status": "PUBLISHED_AND_LIVE_VERIFIED_SCROLL_TRAP_CORRECTION",
@@ -4016,5 +4016,26 @@
       "es": "https://eva-content-review.jdlagop.chatgpt.site/es"
     },
     "release": "docs/mobile-black-field-release-20261209.json"
+  },
+  "mobile_motion_stop_20261209": {
+    "status": "VERIFIED_CANDIDATE_NATIVE_PUBLICATION_PENDING",
+    "document": "docs/mobile-motion-stop-20261209.md",
+    "qa": "docs/mobile-motion-stop-20261209/QA-SUMMARY.json",
+    "sourceControllerSHA256": "fc04e3c44f0de39c595958fd148f30d58d94e34f0faee491be289be3e4e2d412",
+    "actualMotionStopFrame": 112,
+    "canonicalFallbackReferenceFrame": 150,
+    "cameraMoveFrames": [
+      64,
+      112
+    ],
+    "questionLeadFrame": 107,
+    "reverseStartFrame": 38,
+    "scopedAssertionsPassed": 25,
+    "actualReceivedPaints": 375,
+    "baselineUI": "60cc81ae3ed060e811ae795b63ffa6170a836672",
+    "creditsSpent": 0,
+    "productionMainVercelUnchanged": true,
+    "physicalIphoneVerified": false,
+    "next": "Publish only this checked candidate to the existing publicreviewSite, then record actual native release; preserve exact current assets and final crop."
   }
 }

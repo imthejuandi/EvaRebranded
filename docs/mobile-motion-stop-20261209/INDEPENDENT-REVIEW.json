@@ -1,0 +1,10 @@
+{
+  "reviewer": "/root/mobile_head_anchor",
+  "model": "gpt-6.1-sol",
+  "controllerSHA256": "fc04e3c44f0de39c595958fd148f30d58d94e34f0faee491be289be3e4e2d412",
+  "verdict": "PASS bounded motion-stop/framing scope",
+  "evidence": "Actual source decoded174 frames; captured actualF110/111\u2192held112, Q/B02, reverse retained paints. AllQ camera poses equal.",
+  "conclusion": "Actual F110/111\u2192held112 paints show no framing drift after settling. All question paints share one exact camera pose. Reverse starts without the frozen-tail wait or blank seam; original B02 remains unchanged.",
+  "independence": "Read-only separate reviewer; no source edits or browser runs.",
+  "physicalIphoneVerified": false
+}

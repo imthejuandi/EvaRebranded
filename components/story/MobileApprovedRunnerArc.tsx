@@ -17,6 +17,8 @@ const ease=(n:number)=>{const t=clamp(n);return t*t*(3-2*t);};
 const ease5=(n:number)=>{const t=clamp(n);return t*t*t*(10+t*(-15+6*t));};
 type Registration={scale:number;x:number;y:number};
 const identity:Registration={scale:1,x:0,y:0};
+const MOTION_STOP=media.motionStopFrame;
+const REVERSE_START=150-MOTION_STOP;
 
 /** Phone-only controller. The exact approved film owns its authored move;
  * a late uniform stage registration lands on the approved original B02 crop. */
@@ -98,11 +100,11 @@ export function MobileApprovedRunnerArc({onBypass}:{onBypass?:(jump:boolean)=>vo
    root.style.height=(h+2)+'px';
   };
   // v124's exact original B02 crop is the landing authority. Only the
-  // final two native seconds guide the unchanged film to that projection.
+  // two native seconds BEFORE the actual source stop guide the film there.
   const projectMovie=(f:number,start=mobileApprovedPose(w,lockedHeight??h))=>{
    const b=endpointAt(w,lockedHeight??h),scale=b.scale/1.25038831935;
    const end={scale,x:b.x-scale*(-160.456608739),y:b.y-scale*555.518575371};
-   const u=ease5((f-102)/48),pose={scale:start.scale+(end.scale-start.scale)*u,x:start.x+(end.x-start.x)*u,y:start.y+(end.y-start.y)*u};
+   const u=ease5((f-(MOTION_STOP-48))/48),pose={scale:start.scale+(end.scale-start.scale)*u,x:start.x+(end.x-start.x)*u,y:start.y+(end.y-start.y)*u};
    p.style.transform='translate3d('+pose.x+'px,'+pose.y+'px,0) scale('+pose.scale+')';
    el.dataset.cameraPose=JSON.stringify(pose);el.dataset.landingProgress=String(u);
   };
@@ -184,7 +186,7 @@ export function MobileApprovedRunnerArc({onBypass}:{onBypass?:(jump:boolean)=>vo
   };
   const prepare=()=>{
    vReady=v.readyState>=2&&!v.seeking;rReady=r.readyState>=2&&!r.seeking;
-   try{rewindForward();if(r.readyState>=1)r.currentTime=.25/24;}catch{/* later loaded/seeked events settle readiness */}
+   try{rewindForward();if(r.readyState>=1)r.currentTime=(REVERSE_START+.25)/24;}catch{/* later loaded/seeked events settle readiness */}
   };
   const reset=(systemTop=false)=>{
    epoch++;stopH();v.pause();r.pause();holdPending=false;delete el.dataset.pendingHold;outgoing=null;gateAbs=null;lastH=null;hCycle=0;
@@ -207,7 +209,7 @@ export function MobileApprovedRunnerArc({onBypass}:{onBypass?:(jump:boolean)=>vo
    v.style.filter=sigma>0?'blur('+sigma+'px)':'none';el.dataset.sourceDefocus=String(sigma);
   };
   const questionAuthority=()=>{
-   holdPending=false;delete el.dataset.pendingHold;const clockFrame=Math.max(150,Math.min(173,Math.floor(v.currentTime*24)));el.dataset.heldClockFrame=String(clockFrame);el.dataset.heldPacketFrame=lastPresentedForwardFrame===null?'unavailable':String(lastPresentedForwardFrame);el.dataset.heldPhotoAuthority='owned-source-150-173';picture(frame>=150&&frame<=173?frame:clockFrame,'forward');setBeat('question');readAt=performance.now();questionLeadAt=readAt-questionLeadAlpha*350;v.pause();v.style.filter='none';
+   holdPending=false;delete el.dataset.pendingHold;const clockFrame=Math.max(MOTION_STOP,Math.min(173,Math.floor(v.currentTime*24)));el.dataset.heldClockFrame=String(clockFrame);el.dataset.heldPacketFrame=lastPresentedForwardFrame===null?'unavailable':String(lastPresentedForwardFrame);el.dataset.heldPhotoAuthority='owned-source-'+MOTION_STOP+'-173';picture(frame>=MOTION_STOP&&frame<=173?frame:clockFrame,'forward');setBeat('question');readAt=performance.now();questionLeadAt=readAt-questionLeadAlpha*350;v.pause();v.style.filter='none';
    v.style.opacity='1';r.style.opacity='0';retrying=false;hardRecovery=false;setLight(0);setReading(ease(questionLeadAlpha),0);sync();r.preload='auto';schedule();
   };
   const finishReturn=()=>{
@@ -227,7 +229,7 @@ export function MobileApprovedRunnerArc({onBypass}:{onBypass?:(jump:boolean)=>vo
   const beginReverse=()=>{
    if(beat!=='question')return;
    v.pause();setReading(0,0);setLight(0);pendingReverse=true;entrySeekAt=performance.now();hardRecovery=false;retryTarget='reverse';
-   try{if(r.error)r.load();if(r.readyState>=1)r.currentTime=.25/24;}catch{}
+   try{if(r.error)r.load();if(r.readyState>=1)r.currentTime=(REVERSE_START+.25)/24;}catch{}
    // Keep the actual question picture visible until reverse is painting.
    setBeat('reverse');play(r,'reverse');sync();schedule();
   };
@@ -291,16 +293,16 @@ export function MobileApprovedRunnerArc({onBypass}:{onBypass?:(jump:boolean)=>vo
   const requestOwnedHold=()=>{
    if(holdPending||beat!=='approach'||v.seeking||v.readyState<2)return;
    const time=v.currentTime,source=v.currentSrc||v.src;
-   if(time<150/24)return;
+   if(time<MOTION_STOP/24)return;
    if(source!==media.forward&&!forwardBlobURLs.has(source)){recover('unverified-media-source','forward');return;}
    if(time>media.duration+.003){recover('held-photo-unavailable','forward');return;}
-   // Every source frame150..173 is the same authored held photograph (small
+   // The photograph is already stationary from source112 (small
    // codec-only differences). Avoid a costly seek for an already valid hold.
    holdPending=true;v.pause();el.dataset.pendingHold='approved-source-tail';
    const token=epoch,generation=sourceGenerations.get(v)||0;
    requestAnimationFrame(()=>requestAnimationFrame(()=>{
     if(disposed||failed||token!==epoch||generation!==(sourceGenerations.get(v)||0)||beat!=='approach'||!holdPending)return;
-    if(v.paused&&!v.seeking&&v.readyState>=2&&v.currentTime>=150/24&&v.currentTime<=media.duration+.003)questionAuthority();
+    if(v.paused&&!v.seeking&&v.readyState>=2&&v.currentTime>=MOTION_STOP/24&&v.currentTime<=media.duration+.003)questionAuthority();
     else recover('held-photo-unavailable','forward');
    }));
   };
@@ -313,7 +315,7 @@ export function MobileApprovedRunnerArc({onBypass}:{onBypass?:(jump:boolean)=>vo
    if(beat==='return'){picture(f,'forward');return;}
    if(beat!=='approach')return;
    picture(f,'forward');
-   questionLeadAlpha=clamp((time-145/24)/.35);setReading(ease(questionLeadAlpha),0);
+   questionLeadAlpha=clamp((time-(MOTION_STOP-5)/24)/.35);setReading(ease(questionLeadAlpha),0);
    if(outgoing){
     // Both photographic layers use this SAME native-frame camera clock.
     // Previously H stayed at M0 while the incoming movie was already zooming.
@@ -322,7 +324,7 @@ export function MobileApprovedRunnerArc({onBypass}:{onBypass?:(jump:boolean)=>vo
     el.style.opacity=String(alpha);el.dataset.entryOpacity=String(alpha);el.dataset.handoffCameraFrame=String(f);el.dataset.handoffProgress=String(progress);
     if(alpha>=1){const old=outgoing;outgoing=null;el.dataset.ownerLiveHandoff='false';announce();old.pause();register(entryTo);}
    }
-   if(f>=150)requestOwnedHold();
+   if(f>=MOTION_STOP)requestOwnedHold();
   };
   const reverseFrame=(time:number)=>{
    if(disposed||failed)return;
@@ -382,7 +384,7 @@ export function MobileApprovedRunnerArc({onBypass}:{onBypass?:(jump:boolean)=>vo
    if(pendingEntry&&!v.paused&&v.readyState>=2&&!v.seeking&&vc>.022&&now-entrySeekAt>35)admitApproach(vc,'playing-media-clock');
    if((beat==='approach'||beat==='return')&&!v.paused&&v.readyState>=2&&!v.seeking&&now-lastNativeV>90)forwardFrame(vc,false);
    if(beat==='reverse'&&!r.paused&&r.readyState>=2&&!r.seeking&&now-lastNativeR>90)reverseFrame(rc);
-   if(beat==='approach'&&!holdPending&&vc>=150/24)requestOwnedHold();
+   if(beat==='approach'&&!holdPending&&vc>=MOTION_STOP/24)requestOwnedHold();
    if((beat==='approach'||beat==='reverse')&&!hardRecovery&&now-lastPictureAt>5000)recover('video-paused',beat==='reverse'?'reverse':'forward');
    if(pendingReverse&&now-entrySeekAt>3000&&!retrying)recover('reverse-loading','reverse',false);
    if(!hardRecovery&&beat!=='hero'&&beat!=='exit'&&!(beat==='question'&&now-readAt>400)&&beat!=='evidence')schedule();

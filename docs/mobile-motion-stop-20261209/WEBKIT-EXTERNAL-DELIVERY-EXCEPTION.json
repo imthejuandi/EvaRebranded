@@ -1,0 +1,305 @@
+{
+  "case": "webkit-normal-es",
+  "configuration": {
+    "engine": "webkit",
+    "fault": "normal",
+    "w": 320,
+    "h": 568,
+    "l": "es",
+    "realMedia": true,
+    "fullReverse": true,
+    "screenshots": true
+  },
+  "failure": "page.waitForFunction: Timeout 22000ms exceeded.\n    at phase (/workspace/eva-runner-final/QA/mobile-ios-recovery-20261208/recovery-browser.cjs:28:39)\n    at main (/workspace/eva-runner-final/QA/mobile-ios-recovery-20261208/recovery-browser.cjs:44:10)",
+  "lastDOM": {
+    "y": 2,
+    "arc": {
+      "mobileRunner": "true",
+      "arcMode": "trigger",
+      "arcBeat": "approach",
+      "arcCut": "live",
+      "lightOriginFrame": "approved-B02",
+      "backlightSource": "/art/runner-scroll/review-b02/hold-native.png",
+      "backlightPose": "{\"scale\":0.4823703703703704,\"x\":-95.65629629629632,\"y\":59.039999999999964}",
+      "cameraPose": "{\"scale\":0.2962962962962963,\"x\":0,\"y\":31.258296627510333}",
+      "landingProgress": "0",
+      "photoOpacity": "0",
+      "lightProgress": "0",
+      "readingShade": "0",
+      "retryVisible": "true",
+      "direction": "forward",
+      "heroNativeFrame": "97",
+      "entryGate": "97",
+      "heroRegistration": "{\"scale\":1.0889478007082354,\"x\":-28.185442675268817,\"y\":-17.21549681449943}",
+      "entryHeroNativeFrame": "97",
+      "entrySourceFrame": "0",
+      "presentationAuthority": "native-rvfc",
+      "mediaFrame": "2",
+      "playbackMode": "forward",
+      "sourceIdentity": "blob:http://127.0.0.1:4318/2a19f459-ca44-4aa0-86b9-4e245760df3a",
+      "sourceDefocus": "7.716049382716049",
+      "ownerLiveHandoff": "true",
+      "entryOpacity": "0.035493827160493825",
+      "handoffCameraFrame": "2",
+      "handoffProgress": "0.16666666666666666",
+      "recoveryReason": "video-paused",
+      "mediaState": "retry",
+      "localMediaFallback": "forward"
+    },
+    "buttons": [
+      {
+        "action": "retry",
+        "rect": "{\"x\":44.65625,\"y\":4,\"width\":170.1875,\"height\":44,\"top\":4,\"right\":214.84375,\"bottom\":48,\"left\":44.65625}",
+        "hidden": false,
+        "disabled": false
+      },
+      {
+        "action": "next",
+        "rect": "{\"x\":226.84375,\"y\":4,\"width\":69.15625,\"height\":44,\"top\":4,\"right\":296,\"bottom\":48,\"left\":226.84375}",
+        "hidden": false,
+        "disabled": true
+      },
+      {
+        "action": "skip",
+        "rect": "{\"x\":181.71875,\"y\":56,\"width\":114.28125,\"height\":44,\"top\":56,\"right\":296,\"bottom\":100,\"left\":181.71875}",
+        "hidden": false
+      }
+    ],
+    "masthead": {
+      "opacity": "0",
+      "pointer": "auto",
+      "inert": true
+    }
+  },
+  "forwardEvents": [
+    {
+      "t": 3039,
+      "nodeID": 2,
+      "kind": "forward",
+      "type": "loadedmetadata",
+      "time": 0,
+      "ready": 4,
+      "paused": true,
+      "seeking": false,
+      "error": null
+    },
+    {
+      "t": 3039,
+      "nodeID": 2,
+      "kind": "forward",
+      "type": "loadeddata",
+      "time": 0,
+      "ready": 4,
+      "paused": true,
+      "seeking": false,
+      "error": null
+    },
+    {
+      "t": 3422,
+      "nodeID": 2,
+      "kind": "forward",
+      "type": "play",
+      "time": 0.003385897,
+      "ready": 4,
+      "paused": false,
+      "seeking": false,
+      "error": null
+    },
+    {
+      "t": 3422,
+      "nodeID": 2,
+      "kind": "forward",
+      "type": "playing",
+      "time": 0.003385897,
+      "ready": 4,
+      "paused": false,
+      "seeking": false,
+      "error": null
+    },
+    {
+      "t": 3843,
+      "nodeID": 2,
+      "kind": "forward",
+      "type": "waiting",
+      "time": 0.204986527,
+      "ready": 2,
+      "paused": false,
+      "seeking": false,
+      "error": null
+    },
+    {
+      "t": 4075,
+      "nodeID": 2,
+      "kind": "forward",
+      "type": "seeking",
+      "time": 0.010416666666666666,
+      "ready": 2,
+      "paused": false,
+      "seeking": true,
+      "error": null
+    },
+    {
+      "t": 4118,
+      "nodeID": 2,
+      "kind": "forward",
+      "type": "seeked",
+      "time": 0.010416667,
+      "ready": 2,
+      "paused": false,
+      "seeking": false,
+      "error": null
+    },
+    {
+      "t": 7140,
+      "nodeID": 2,
+      "kind": "forward",
+      "type": "stalled",
+      "time": 0.010416667,
+      "ready": 2,
+      "paused": false,
+      "seeking": false,
+      "error": null
+    },
+    {
+      "t": 9280,
+      "nodeID": 2,
+      "kind": "forward",
+      "type": "pause",
+      "time": 0.010416667,
+      "ready": 2,
+      "paused": true,
+      "seeking": false,
+      "error": null
+    },
+    {
+      "t": 9633,
+      "nodeID": 2,
+      "kind": "forward",
+      "type": "loadedmetadata",
+      "time": 0,
+      "ready": 4,
+      "paused": true,
+      "seeking": false,
+      "error": null
+    },
+    {
+      "t": 9633,
+      "nodeID": 2,
+      "kind": "forward",
+      "type": "loadeddata",
+      "time": 0,
+      "ready": 4,
+      "paused": true,
+      "seeking": false,
+      "error": null
+    }
+  ],
+  "mediaRequests": [
+    {
+      "url": "https://cdn.jsdelivr.net/gh/imthejuandi/EvaRebranded@cd28af6c7711a587258e6f58c6ee65ded5126359/public/art/runner-scroll/mobile-black-field-20261209/approach-approved.mp4",
+      "reverse": false,
+      "range": null,
+      "reverseReleased": true,
+      "t": 1796778551105
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/gh/imthejuandi/EvaRebranded@cd28af6c7711a587258e6f58c6ee65ded5126359/public/art/runner-scroll/mobile-black-field-20261209/approach-reverse.mp4",
+      "reverse": true,
+      "range": null,
+      "reverseReleased": true,
+      "t": 1796778551106
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/gh/imthejuandi/EvaRebranded@cd28af6c7711a587258e6f58c6ee65ded5126359/public/art/runner-scroll/mobile-black-field-20261209/approach-approved.mp4",
+      "reverse": false,
+      "range": "bytes=974839-",
+      "reverseReleased": true,
+      "t": 1796778551495
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/gh/imthejuandi/EvaRebranded@cd28af6c7711a587258e6f58c6ee65ded5126359/public/art/runner-scroll/mobile-black-field-20261209/approach-reverse.mp4",
+      "reverse": true,
+      "range": "bytes=1597440-",
+      "reverseReleased": true,
+      "t": 1796778551519
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/gh/imthejuandi/EvaRebranded@cd28af6c7711a587258e6f58c6ee65ded5126359/public/art/runner-scroll/mobile-black-field-20261209/approach-approved.mp4",
+      "reverse": false,
+      "range": "bytes=1974272-",
+      "reverseReleased": true,
+      "t": 1796778552080
+    },
+    {
+      "url": "http://127.0.0.1:4318/art/runner-scroll/mobile-black-field-20261209/approach-approved.mp4",
+      "reverse": false,
+      "range": null,
+      "reverseReleased": true,
+      "t": 1796778558315
+    }
+  ],
+  "mediaResponses": [
+    {
+      "url": "https://cdn.jsdelivr.net/gh/imthejuandi/EvaRebranded@cd28af6c7711a587258e6f58c6ee65ded5126359/public/art/runner-scroll/mobile-black-field-20261209/approach-approved.mp4",
+      "status": 0,
+      "headers": {}
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/gh/imthejuandi/EvaRebranded@cd28af6c7711a587258e6f58c6ee65ded5126359/public/art/runner-scroll/mobile-black-field-20261209/approach-reverse.mp4",
+      "status": 0,
+      "headers": {}
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/gh/imthejuandi/EvaRebranded@cd28af6c7711a587258e6f58c6ee65ded5126359/public/art/runner-scroll/mobile-black-field-20261209/approach-approved.mp4",
+      "status": 200,
+      "headers": {
+        "content-type": "video/mp4",
+        "content-length": "3538670",
+        "accept-ranges": "bytes",
+        "access-control-allow-origin": "*"
+      }
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/gh/imthejuandi/EvaRebranded@cd28af6c7711a587258e6f58c6ee65ded5126359/public/art/runner-scroll/mobile-black-field-20261209/approach-reverse.mp4",
+      "status": 200,
+      "headers": {
+        "content-type": "video/mp4",
+        "content-length": "3657384",
+        "accept-ranges": "bytes",
+        "access-control-allow-origin": "*"
+      }
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/gh/imthejuandi/EvaRebranded@cd28af6c7711a587258e6f58c6ee65ded5126359/public/art/runner-scroll/mobile-black-field-20261209/approach-approved.mp4",
+      "status": 206,
+      "headers": {
+        "content-type": "video/mp4",
+        "content-length": "2563831",
+        "content-range": "bytes 974839-3538669/3538670",
+        "access-control-allow-origin": "*"
+      }
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/gh/imthejuandi/EvaRebranded@cd28af6c7711a587258e6f58c6ee65ded5126359/public/art/runner-scroll/mobile-black-field-20261209/approach-reverse.mp4",
+      "status": 206,
+      "headers": {
+        "content-type": "video/mp4",
+        "content-length": "2059944",
+        "content-range": "bytes 1597440-3657383/3657384",
+        "access-control-allow-origin": "*"
+      }
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/gh/imthejuandi/EvaRebranded@cd28af6c7711a587258e6f58c6ee65ded5126359/public/art/runner-scroll/mobile-black-field-20261209/approach-approved.mp4",
+      "status": 206,
+      "headers": {
+        "content-type": "video/mp4",
+        "content-length": "1564398",
+        "content-range": "bytes 1974272-3538669/3538670",
+        "access-control-allow-origin": "*"
+      }
+    }
+  ],
+  "retained": true,
+  "followup": "Exact approved bytes fulfilled with HTTP range support pass the same WebKit normal/reverse flow. No product/network configuration changed to mask this failure."
+}
