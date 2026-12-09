@@ -1,0 +1,89 @@
+{
+  "status": "PUBLISHED_SITE128_NATIVE_SUCCEEDED_AND_LIVE_VERIFIED",
+  "project_id": "appgprj_6ae2409926cc819180f1453af398551d",
+  "version_number": 128,
+  "version_id": "appgprj_6ae2409926cc819180f1453af398551d~appgver_d1a71aadfea48191b2025657bc044d93",
+  "deployment_id": "appgdep_6b18a31b9f0c81919ced86e802e52760",
+  "ui_commit": "60cc81ae3ed060e811ae795b63ffa6170a836672",
+  "url": "https://eva-content-review.jdlagop.chatgpt.site",
+  "urls": {
+    "en": "https://eva-content-review.jdlagop.chatgpt.site/en",
+    "es": "https://eva-content-review.jdlagop.chatgpt.site/es"
+  },
+  "native_save": {
+    "id": "appgprj_6ae2409926cc819180f1453af398551d~appgver_d1a71aadfea48191b2025657bc044d93",
+    "project_id": "appgprj_6ae2409926cc819180f1453af398551d",
+    "version_number": 128,
+    "source": {
+      "commit_sha": "60cc81ae3ed060e811ae795b63ffa6170a836672"
+    },
+    "archive_storage": {
+      "archive_format": "tar",
+      "sediment_file_id": "file_00000000d43c822fbea4c89fcbfa68b8",
+      "content_hash": "sha256:b548c16a3e7aabf3f8b55812710119eff5cec7573125fd66e6878bd5219397ae",
+      "size_bytes": 264560640,
+      "file_count": 985
+    },
+    "screenshot_url": null,
+    "deployment_id": null
+  },
+  "native_deployment": {
+    "id": "appgdep_6b18a31b9f0c81919ced86e802e52760",
+    "project_id": "appgprj_6ae2409926cc819180f1453af398551d",
+    "title": "EVA Content Review",
+    "version_id": "appgprj_6ae2409926cc819180f1453af398551d~appgver_d1a71aadfea48191b2025657bc044d93",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://eva-content-review.jdlagop.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "site---6ae2409926cc819180f1453af398551d",
+    "failure_message": null,
+    "env_set_revision": 0,
+    "updated_at": "2026-12-09T00:39:02.975010+00:00"
+  },
+  "baseline_approved_ui": "4688b0b7ada515386f269b1f79e33a49ae976c57",
+  "controller_sha256": "b1e60198061a9cd9faa8beaeead9fe1525840938b73ae1ecc9f7af1819f741a7",
+  "media_commit": "cd28af6c7711a587258e6f58c6ee65ded5126359",
+  "grade": "Exact owner-approved65-grid RGB LUT, deterministic local reproduction from original v127 files; tetrahedral/libx264fastCRF16,+faststart. Encoded hashes are new, not claimed identical to inaccessible Library encodings.",
+  "active_media": {
+    "forward": "1f6f588fc0ce4034211ad63ae40f59905113c53b4fb8dd38f93a4ec202d8c906",
+    "reverse": "75b3d7b7966d238b0c8fc2c61365d5befb330e06b43ddc6b60c8b88eaecb73ab",
+    "held_frame150": "5be4c7d9c8eae3d50c4782faf788f8785086cfa65cac726d71313a279f925dc3"
+  },
+  "original_B02_sha256": "4ce20dce98f0c7c179631c640361f903eaa96cb386cf2ff915805b878da297af",
+  "all325_timestamps_preserved": true,
+  "black_field_RGB0_in_six_samples": true,
+  "warm_subject_MAE_DN": [
+    1.4,
+    1.6
+  ],
+  "v127_head_and_title_timing_preserved": true,
+  "B02_393_endpoint_pixel_MAE_DN": 0,
+  "focused_assertions_passed": 21,
+  "actual_retained_final_paints": 258,
+  "live_compiled_files_matched": 36,
+  "primary_video_mp4_true206_and_hashes_verified": true,
+  "local_video_and_held_PNG_fallback_hashes_verified": true,
+  "reverse_surface_retirement_guard": "Outgoing Q surface kept until three native frames after firstreversepacket; no native rate/geometry change. Resolves two blank captured paints from firstcandidate.",
+  "old_original_sources_preserved_in_git_and_cdn_history": true,
+  "all38_historical_archives_preserved": true,
+  "credits_spent": 0,
+  "new_footage_generated": false,
+  "production_main_vercel_unchanged": true,
+  "physical_iphone_safari_verified": false,
+  "evidence": {
+    "qa": "docs/mobile-black-field-20261209/QA-SUMMARY.json",
+    "grade": "docs/mobile-black-field-20261209/GRADE-PROOF.json",
+    "review": "docs/mobile-black-field-20261209/INDEPENDENT-REVIEW.json",
+    "package": "docs/mobile-black-field-20261209/PACKAGE.json",
+    "live_http": "docs/mobile-black-field-20261209/LIVE-HTTP-IDENTITY.json"
+  },
+  "limits": [
+    "Received CDP paints and focused adjacent-frame review; not every unobserved native/device frame or universal smoothness certification.",
+    "Desktop initial render/source guards only; no broad desktop movie rerun.",
+    "Original intentional source motion trails remain; only the approved deterministic field grade was applied.",
+    "Original v127 local copies omitted from current package only to meet size limit; source files/old immutable URLs remain history."
+  ],
+  "documentation_head": "Later documentation-only commits do not change this deployed UI commit."
+}

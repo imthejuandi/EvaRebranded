@@ -1575,7 +1575,7 @@
     "release": "docs/mobile-head-anchor-release-20261209.json"
   },
   "mobile_black_field_20261209": {
-    "status": "CHECKED_READY_FOR_NATIVE_REVIEW_PUBLICATION",
+    "status": "PUBLISHED_SITE128_NATIVE_SUCCEEDED_LIVE_VERIFIED",
     "document": "docs/mobile-black-field-20261209.md",
     "sourceControllerSHA256": "b1e60198061a9cd9faa8beaeead9fe1525840938b73ae1ecc9f7af1819f741a7",
     "mediaCommit": "cd28af6c7711a587258e6f58c6ee65ded5126359",
@@ -1588,6 +1588,15 @@
     "creditsSpent": 0,
     "productionMainVercelUnchanged": true,
     "physicalIphoneVerified": false,
-    "next": "Publish exact checked build to same publicreviewSite, verify EN/ES/compiled/media bytes and record actual new receipt."
+    "next": "Review ordinary EN/ES on device. Preserve v127 head/title andoriginalB02; blackapproach/reverse is now the selected derivative. Later docs HEAD is not a new UI release.",
+    "ui_commit": "60cc81ae3ed060e811ae795b63ffa6170a836672",
+    "version_number": 128,
+    "version_id": "appgprj_6ae2409926cc819180f1453af398551d~appgver_d1a71aadfea48191b2025657bc044d93",
+    "deployment_id": "appgdep_6b18a31b9f0c81919ced86e802e52760",
+    "urls": {
+      "en": "https://eva-content-review.jdlagop.chatgpt.site/en",
+      "es": "https://eva-content-review.jdlagop.chatgpt.site/es"
+    },
+    "release": "docs/mobile-black-field-release-20261209.json"
   }
 }
