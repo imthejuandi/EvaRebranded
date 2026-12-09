@@ -11,7 +11,7 @@ const eased = (frame: number, start: number, end: number) => {
 // The caption leads the fork. A chapter jump lands after its labels settle.
 export const PANEL_CHOICE_DURATION = 556;
 const chapterStarts = [0, 100, 200, 418, PANEL_CHOICE_DURATION - 1];
-export const panelChoiceStops = [0, 100, 260, 476];
+export const panelChoiceStops = [0, 126, 260, 476];
 export function panelChoiceProgress(frame: number) {
   return chapterStarts.slice(0, -1).map((start, index) => progress(frame, start, chapterStarts[index + 1]));
 }

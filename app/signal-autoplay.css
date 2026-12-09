@@ -86,3 +86,24 @@ body:has(#una-senal[data-signal-in-view="true"]) .content-review-dock{visibility
   }
   .signal-accessible-summary h2 {max-width: 20ch; margin: 0 0 32px; font-size: clamp(32px, 4vw, 58px); font-weight: 400; line-height: 1.06}
 }
+
+/* Panel story: shared stage geometry and DOM reading layers, measured once for all four beats. */
+#una-senal.signal-story {height:calc(var(--signal-scene-height, max(100svh, 650px)) + 25svh)}
+#una-senal.signal-story .signal-stage {height:var(--signal-scene-height, max(100svh, 650px))}
+#una-senal.signal-story[data-signal-extended="true"] {height:auto}
+#una-senal.signal-story[data-signal-extended="true"] .signal-stage {position:relative}
+.signal-selected-title {position:absolute;z-index:2;margin:0;font-family:Arial,Helvetica,sans-serif;font-weight:400;line-height:1.03;letter-spacing:-.055em;text-wrap:balance;text-shadow:0 1px 2px #0b1010,0 0 5px #0b1010}
+.signal-selected-body {position:absolute;z-index:2;margin:0;font:400 16px/1.5 'EVA Hanken',Arial,sans-serif;letter-spacing:0;text-wrap:pretty;color:#bec4bb;text-shadow:0 1px 2px #0b1010,0 0 5px #0b1010}
+.signal-copy-meter {position:absolute;left:-10000px;top:0;visibility:hidden;pointer-events:none}
+.signal-copy-meter .signal-selected-title,.signal-copy-meter .signal-selected-body {position:static}
+.signal-mark-labels p {position:absolute;z-index:1;margin:0;font:400 13px/1.35 'EVA Hanken',Arial,sans-serif;color:#bec4bb;text-shadow:0 1px 2px #0b1010,0 0 5px #0b1010}
+.signal-mark-labels .signal-panel-choice-label {transform:translateY(-50%);font-size:clamp(16px,1.8vw,28px);line-height:1.2;color:var(--paper);text-wrap:balance}
+.signal-panel-still {position:relative;aspect-ratio:640/360;width:100%;overflow:hidden;margin:20px 0;background:var(--ink)}
+.signal-panel-still .signal-mark-labels p.signal-panel-choice-label {font-size:var(--signal-still-choice-size);line-height:1.2}
+.signal-panel-still .signal-still-fork-labels p {position:absolute;transform:translateY(-50%);width:250px;font:var(--signal-still-choice-size)/1.2 'EVA Hanken',Arial,sans-serif;color:var(--paper)}
+.signal-story-summary>.signal-narrative {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 6vw;margin-top:36px}
+.signal-story-summary>.signal-narrative>li>div {width:100%}
+@media(max-width:700px){.signal-story-summary>.signal-narrative{grid-template-columns:1fr;gap:12px}.signal-mark-labels .signal-panel-choice-label{font-size:16px}}
+@media(scripting:none){#una-senal.signal-story {height:auto}}
+
+.signal-panel-still .signal-mark-labels p,.signal-panel-still .signal-still-fork-labels p {margin:0;max-width:none}

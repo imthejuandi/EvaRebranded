@@ -71,22 +71,22 @@ export const signalStoryCopy = {
 export const panelChoiceCopy = {
   es: {
     ...signalStoryCopy.es,
-    paths: ['Sigue lo que ya mides', 'Profundiza con otro panel'],
+    paths: ['Repite el LDL', 'Panel ampliado con ApoB'],
     chapters: [
-      {id: 'first-panel', timeline: 'Primer panel', title: 'Tu primer panel.', body: 'El primer panel mide 13 biomarcadores y te da un punto de partida.'},
-      {id: 'results', timeline: 'Resultados', title: 'Lee tus resultados.', body: 'EVA te explica qué significa cada resultado.'},
-      {id: 'choice', timeline: 'Tu elección', title: 'Elige qué seguir.', body: 'Otro panel puede aportar más datos sobre lo que quieres entender mejor.'},
-      {id: 'quarter', timeline: 'Cada trimestre', title: 'Vuelve a elegir cada trimestre.', body: 'Tu elección puede cambiar con tus preguntas.'},
+      {id: 'first-panel', timeline: 'Referencia', title: 'Tu primera referencia.', body: 'Empiezas con un panel base de 13 biomarcadores.'},
+      {id: 'results', timeline: 'Pregunta', title: 'Una pregunta concreta.', body: 'Supongamos que tu LDL está por encima del rango EVA. ¿Ocurre solo esta vez o también en otras mediciones?'},
+      {id: 'choice', timeline: 'Opciones', title: 'Repite o profundiza.', body: 'El siguiente trimestre puedes repetir el panel base para comparar tu LDL o elegir un panel ampliado con ApoB para saber más.'},
+      {id: 'quarter', timeline: 'Cada trimestre', title: 'Tu panel puede cambiar.', body: 'Cada trimestre puedes volver a elegir entre los paneles disponibles según lo que quieras entender.'},
     ],
   },
   en: {
     ...signalStoryCopy.en,
-    paths: ['Keep tracking the same markers', 'Explore another panel'],
+    paths: ['Repeat LDL', 'Expanded panel with ApoB'],
     chapters: [
-      {id: 'first-panel', timeline: 'First panel', title: 'Your first panel.', body: 'Your first panel measures 13 biomarkers and gives you a starting point.'},
-      {id: 'results', timeline: 'Results', title: 'Read your results.', body: 'EVA explains what each result means.'},
-      {id: 'choice', timeline: 'Your choice', title: 'Choose what to track.', body: 'Another panel may tell you more about an area you want to understand better.'},
-      {id: 'quarter', timeline: 'Each quarter', title: 'Choose again each quarter.', body: 'As your questions change, so can your choice.'},
+      {id: 'first-panel', timeline: 'Reference', title: 'Your first reference point.', body: 'You start with a base panel of 13 biomarkers.'},
+      {id: 'results', timeline: 'Question', title: 'A specific question.', body: 'Suppose your LDL is above the EVA range. Is this a one-time result, or do you see it in other readings too?'},
+      {id: 'choice', timeline: 'Options', title: 'Repeat or go deeper.', body: 'Next quarter, you can repeat the base panel to track your LDL or choose an expanded panel with ApoB to learn more.'},
+      {id: 'quarter', timeline: 'Each quarter', title: 'Your panel can change.', body: 'Each quarter, you get to choose again from the available panels based on what you want to understand about your health.'},
     ],
   },
 } as const;
