@@ -1,0 +1,197 @@
+{
+  "baselineCommit": "136afe9469d833b62c3b647a5a9248f2e431859d",
+  "extraction": "Static committed copy data only; no application build/render",
+  "durationFrames": 556,
+  "fps": 30,
+  "chapterStops": [
+    0,
+    126,
+    260,
+    476
+  ],
+  "chapterStartFrames": [
+    0,
+    100,
+    200,
+    418
+  ],
+  "terminalFrame": 555,
+  "visualStates": [
+    "Original13 lamp mask",
+    "Question mark on the same lamp grid",
+    "Fork with repeat-LDL and expanded-ApoB paths",
+    "Repeat/switch panel marks with connected outline rows"
+  ],
+  "locales": {
+    "en": {
+      "eyebrow": "A SIGNAL TO KNOW YOURSELF",
+      "timelineLabel": "Signal chapters",
+      "paths": [
+        "Repeat LDL",
+        "Expanded panel with ApoB"
+      ],
+      "chapters": [
+        {
+          "id": "first-panel",
+          "timeline": "Reference",
+          "title": "Your first reference point.",
+          "body": "You start with a base panel of 13 biomarkers.",
+          "jumpFrame": 0,
+          "visualDescription": "The number 13 represents the 13 biomarkers in the first panel."
+        },
+        {
+          "id": "results",
+          "timeline": "Question",
+          "title": "A specific question.",
+          "body": "Suppose your LDL is above the EVA range. Is this a one-time result, or do you see it in other readings too?",
+          "jumpFrame": 126,
+          "visualDescription": "A question mark drawn with points of light."
+        },
+        {
+          "id": "choice",
+          "timeline": "Options",
+          "title": "Repeat or go deeper.",
+          "body": "Next quarter, you can repeat the base panel to track your LDL or choose an expanded panel with ApoB to learn more.",
+          "jumpFrame": 260,
+          "visualDescription": "Two paths: repeat LDL or explore an expanded panel with ApoB."
+        },
+        {
+          "id": "quarter",
+          "timeline": "Each quarter",
+          "title": "Your panel can change.",
+          "body": "Each quarter, you get to choose again from the available panels based on what you want to understand about your health.",
+          "jumpFrame": 476,
+          "visualDescription": "Two lines connect the options from left to right. On the top row, a circle leads to another circle to repeat the panel. On the bottom row, a circle leads to a square to switch panels."
+        }
+      ],
+      "quarterlyMarkLabels": {
+        "repeat": "Repeat panel",
+        "switch": "Switch panels"
+      },
+      "rhythm": {
+        "numberLabel": "days. A suggested review rhythm.",
+        "heading": [
+          "When to",
+          "look again."
+        ],
+        "intro": "Review your history.",
+        "points": [
+          {
+            "month": "01",
+            "title": "Start",
+            "body": "First results or previous labs."
+          },
+          {
+            "month": "04",
+            "title": "Review",
+            "body": "What changed?"
+          },
+          {
+            "month": "07",
+            "title": "Review",
+            "body": "What matters now?"
+          },
+          {
+            "month": "10",
+            "title": "Review",
+            "body": "What will you follow?"
+          }
+        ]
+      }
+    },
+    "es": {
+      "eyebrow": "UNA SEÑAL PARA CONOCERTE",
+      "timelineLabel": "Etapas de la señal",
+      "paths": [
+        "Repite el LDL",
+        "Panel ampliado con ApoB"
+      ],
+      "chapters": [
+        {
+          "id": "first-panel",
+          "timeline": "Referencia",
+          "title": "Tu primera referencia.",
+          "body": "Empiezas con un panel base de 13 biomarcadores.",
+          "jumpFrame": 0,
+          "visualDescription": "El número 13 representa los 13 biomarcadores del primer panel."
+        },
+        {
+          "id": "results",
+          "timeline": "Pregunta",
+          "title": "Una pregunta concreta.",
+          "body": "Supongamos que tu LDL está por encima del rango EVA. ¿Ocurre solo esta vez o también en otras mediciones?",
+          "jumpFrame": 126,
+          "visualDescription": "Un signo de interrogación trazado con puntos de luz."
+        },
+        {
+          "id": "choice",
+          "timeline": "Opciones",
+          "title": "Repite o profundiza.",
+          "body": "El siguiente trimestre puedes repetir el panel base para comparar tu LDL o elegir un panel ampliado con ApoB para saber más.",
+          "jumpFrame": 260,
+          "visualDescription": "Dos caminos: repetir el LDL o explorar un panel ampliado con ApoB."
+        },
+        {
+          "id": "quarter",
+          "timeline": "Cada trimestre",
+          "title": "Tu panel puede cambiar.",
+          "body": "Cada trimestre puedes volver a elegir entre los paneles disponibles según lo que quieras entender.",
+          "jumpFrame": 476,
+          "visualDescription": "Dos líneas conectan las opciones de izquierda a derecha. Arriba, un círculo lleva a otro círculo para repetir el panel. Abajo, un círculo lleva a un cuadrado para cambiar de panel."
+        }
+      ],
+      "quarterlyMarkLabels": {
+        "repeat": "Repetir panel",
+        "switch": "Cambiar de panel"
+      },
+      "rhythm": {
+        "numberLabel": "días. Un ritmo orientativo de revisión.",
+        "heading": [
+          "Cuándo volver",
+          "a mirar."
+        ],
+        "intro": "Revisa tu historial.",
+        "points": [
+          {
+            "month": "01",
+            "title": "Empieza",
+            "body": "Primeros resultados o analíticas anteriores."
+          },
+          {
+            "month": "04",
+            "title": "Revisa",
+            "body": "¿Qué cambió?"
+          },
+          {
+            "month": "07",
+            "title": "Revisa",
+            "body": "¿Qué te importa ahora?"
+          },
+          {
+            "month": "10",
+            "title": "Revisa",
+            "body": "¿Qué quieres seguir midiendo?"
+          }
+        ]
+      }
+    }
+  },
+  "selectors": {
+    "section": "#una-senal",
+    "chapterButtons": "[data-signal-chapter]",
+    "title": ".signal-selected-title#signal-title",
+    "body": "[data-signal-body]",
+    "filmFrame": "[data-body-signal-frame]",
+    "visualStage": "[data-panel-art-stage]",
+    "quarterLabels": "[data-panel-mark-labels]",
+    "pause": ".signal-playback-actions>button",
+    "accessibleTranscript": "[data-signal-transcript-chapter]",
+    "staticArt": "[data-panel-still]",
+    "staticDescriptions": "[data-signal-visual-description]"
+  },
+  "copySHA256": {
+    "lib/site-content/signal-story-copy.ts": "c7e7e3dfc0c15cd3ea9c05c37a3acf285b3445743d0be674eb1af0ca8c0ce4ad",
+    "lib/site-content/health-story-copy.ts": "ff580a36cdff0e46d561f14abe35f42a689945b2bf3f5148dd56f81296c9cf51",
+    "lib/site-content/panel-choice-art-copy.ts": "a9dea19700900f52e8d3b31c783f4973807fedefade449a01528ce89de278cab"
+  }
+}

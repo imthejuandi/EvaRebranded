@@ -1,0 +1,710 @@
+{
+  "source": "/workspace/eva-approved-desktop-reference/site-c/_next/static/css/ScrollStory.87hX4qFn.css",
+  "sourceSHA256": "ccd28499fca17e72ea16fb033930d396401d773802eae41aae70bf00391fc446",
+  "scopeOnly": true,
+  "rules": [
+    {
+      "originalSelectors": [
+        ".hero-entrance .opening-runner"
+      ],
+      "originalDeclarationText": "height:100svh",
+      "newSelectors": [
+        ".hero-entrance .opening-runner[data-approved-desktop-archive=\"true\"]"
+      ]
+    },
+    {
+      "originalSelectors": [
+        ".hero-entrance .opening-runner[data-runner-arc=true]"
+      ],
+      "originalDeclarationText": "height:292svh",
+      "newSelectors": [
+        ".hero-entrance .opening-runner[data-approved-desktop-archive=\"true\"][data-runner-arc=true]"
+      ]
+    },
+    {
+      "originalSelectors": [
+        ".runner-arc"
+      ],
+      "originalDeclarationText": "--arc-show:0;--arc-title:0;--arc-data:0;--arc-a:1;--arc-b:0;--arc-still:0;--arc-final:0;--arc-row-1:0;--arc-row-2:0;--arc-mobile-height:.76;z-index:10;opacity:var(--arc-show);pointer-events:none;color:#f3eee5;background:#0b1010;position:absolute;inset:0;overflow:hidden",
+      "newSelectors": [
+        ".opening-runner[data-approved-desktop-archive=\"true\"] .runner-arc"
+      ]
+    },
+    {
+      "originalSelectors": [
+        ".runner-arc-visual",
+        ".runner-arc-approach",
+        ".runner-arc-backlight",
+        ".runner-arc-visual img",
+        ".runner-arc-visual video"
+      ],
+      "originalDeclarationText": "width:100%;height:100%;position:absolute;inset:0",
+      "newSelectors": [
+        ".opening-runner[data-approved-desktop-archive=\"true\"] .runner-arc-visual",
+        ".opening-runner[data-approved-desktop-archive=\"true\"] .runner-arc-approach",
+        ".opening-runner[data-approved-desktop-archive=\"true\"] .runner-arc-backlight",
+        ".opening-runner[data-approved-desktop-archive=\"true\"] .runner-arc-visual img",
+        ".opening-runner[data-approved-desktop-archive=\"true\"] .runner-arc-visual video"
+      ]
+    },
+    {
+      "originalSelectors": [
+        ".runner-arc-visual img",
+        ".runner-arc-visual video"
+      ],
+      "originalDeclarationText": "object-fit:cover;object-position:left center;display:block",
+      "newSelectors": [
+        ".opening-runner[data-approved-desktop-archive=\"true\"] .runner-arc-visual img",
+        ".opening-runner[data-approved-desktop-archive=\"true\"] .runner-arc-visual video"
+      ]
+    },
+    {
+      "originalSelectors": [
+        ".runner-arc-approach"
+      ],
+      "originalDeclarationText": "opacity:var(--arc-a)",
+      "newSelectors": [
+        ".opening-runner[data-approved-desktop-archive=\"true\"] .runner-arc-approach"
+      ]
+    },
+    {
+      "originalSelectors": [
+        ".runner-arc-backlight"
+      ],
+      "originalDeclarationText": "opacity:var(--arc-b)",
+      "newSelectors": [
+        ".opening-runner[data-approved-desktop-archive=\"true\"] .runner-arc-backlight"
+      ]
+    },
+    {
+      "originalSelectors": [
+        ".runner-arc-visual video"
+      ],
+      "originalDeclarationText": "opacity:0",
+      "newSelectors": [
+        ".opening-runner[data-approved-desktop-archive=\"true\"] .runner-arc-visual video"
+      ]
+    },
+    {
+      "originalSelectors": [
+        ".runner-arc[data-arc-approach-ready=true] .runner-arc-approach video",
+        ".runner-arc[data-arc-light-ready=true] .runner-arc-backlight video"
+      ],
+      "originalDeclarationText": "opacity:1",
+      "newSelectors": [
+        ".opening-runner[data-approved-desktop-archive=\"true\"] .runner-arc[data-arc-approach-ready=true] .runner-arc-approach video",
+        ".opening-runner[data-approved-desktop-archive=\"true\"] .runner-arc[data-arc-light-ready=true] .runner-arc-backlight video"
+      ]
+    },
+    {
+      "originalSelectors": [
+        ".runner-arc-settle"
+      ],
+      "originalDeclarationText": "opacity:var(--arc-still)",
+      "newSelectors": [
+        ".opening-runner[data-approved-desktop-archive=\"true\"] .runner-arc-settle"
+      ]
+    },
+    {
+      "originalSelectors": [
+        ".runner-arc-backlight-end"
+      ],
+      "originalDeclarationText": "opacity:var(--arc-final)",
+      "newSelectors": [
+        ".opening-runner[data-approved-desktop-archive=\"true\"] .runner-arc-backlight-end"
+      ]
+    },
+    {
+      "originalSelectors": [
+        ".runner-arc[data-arc-light-ready=false] .runner-arc-backlight-end"
+      ],
+      "originalDeclarationText": "opacity:var(--arc-b)",
+      "newSelectors": [
+        ".opening-runner[data-approved-desktop-archive=\"true\"] .runner-arc[data-arc-light-ready=false] .runner-arc-backlight-end"
+      ]
+    },
+    {
+      "originalSelectors": [
+        ".runner-arc-copy"
+      ],
+      "originalDeclarationText": "z-index:3;align-items:center;display:grid;position:absolute;inset:0 max(5.2vw,28px) 0 51.7%",
+      "newSelectors": [
+        ".opening-runner[data-approved-desktop-archive=\"true\"] .runner-arc-copy"
+      ]
+    },
+    {
+      "originalSelectors": [
+        ".runner-arc-copy>*"
+      ],
+      "originalDeclarationText": "grid-area:1/1;min-width:0",
+      "newSelectors": [
+        ".opening-runner[data-approved-desktop-archive=\"true\"] .runner-arc-copy>*"
+      ]
+    },
+    {
+      "originalSelectors": [
+        ".runner-arc h2"
+      ],
+      "originalDeclarationText": "text-wrap:balance;margin:0;font-weight:400",
+      "newSelectors": [
+        ".opening-runner[data-approved-desktop-archive=\"true\"] .runner-arc h2"
+      ]
+    },
+    {
+      "originalSelectors": [
+        ".runner-arc-question"
+      ],
+      "originalDeclarationText": "opacity:var(--arc-title);letter-spacing:-.047em;transform:translateY(calc(12px * (1 - var(--arc-title))));font-size:clamp(38px,min(5.25vw,9.2svh),92px);line-height:1.015",
+      "newSelectors": [
+        ".opening-runner[data-approved-desktop-archive=\"true\"] .runner-arc-question"
+      ]
+    },
+    {
+      "originalSelectors": [
+        ".runner-arc-question em"
+      ],
+      "originalDeclarationText": "color:#edc6a3;font-size:1.06em;line-height:1.16;display:block",
+      "newSelectors": [
+        ".opening-runner[data-approved-desktop-archive=\"true\"] .runner-arc-question em"
+      ]
+    },
+    {
+      "originalSelectors": [
+        ".runner-arc-evidence"
+      ],
+      "originalDeclarationText": "opacity:var(--arc-data);transform:translateY(calc(10px * (1 - var(--arc-data))))",
+      "newSelectors": [
+        ".opening-runner[data-approved-desktop-archive=\"true\"] .runner-arc-evidence"
+      ]
+    },
+    {
+      "originalSelectors": [
+        ".runner-arc-evidence:not([inert]) a"
+      ],
+      "originalDeclarationText": "pointer-events:auto",
+      "newSelectors": [
+        ".opening-runner[data-approved-desktop-archive=\"true\"] .runner-arc-evidence:not([inert]) a"
+      ]
+    },
+    {
+      "originalSelectors": [
+        ".runner-arc-evidence h2"
+      ],
+      "originalDeclarationText": "letter-spacing:-.036em;max-width:22ch;margin:.35em 0 .6em;font-size:clamp(26px,min(3.2vw,5.6svh),57px);line-height:1.03",
+      "newSelectors": [
+        ".opening-runner[data-approved-desktop-archive=\"true\"] .runner-arc-evidence h2"
+      ]
+    },
+    {
+      "originalSelectors": [
+        ".runner-arc-kicker",
+        ".runner-arc-source"
+      ],
+      "originalDeclarationText": "color:#d1cabe;font-size:clamp(12px,1.15vw,17px)",
+      "newSelectors": [
+        ".opening-runner[data-approved-desktop-archive=\"true\"] .runner-arc-kicker",
+        ".opening-runner[data-approved-desktop-archive=\"true\"] .runner-arc-source"
+      ]
+    },
+    {
+      "originalSelectors": [
+        ".runner-arc-lead"
+      ],
+      "originalDeclarationText": "color:#e0d9cd;max-width:33ch;font-size:clamp(15px,1.45vw,22px);line-height:1.27",
+      "newSelectors": [
+        ".opening-runner[data-approved-desktop-archive=\"true\"] .runner-arc-lead"
+      ]
+    },
+    {
+      "originalSelectors": [
+        ".runner-arc-evidence ul"
+      ],
+      "originalDeclarationText": "margin:clamp(10px,2.4svh,20px) 0 0;padding:0;list-style:none",
+      "newSelectors": [
+        ".opening-runner[data-approved-desktop-archive=\"true\"] .runner-arc-evidence ul"
+      ]
+    },
+    {
+      "originalSelectors": [
+        ".runner-arc-evidence li"
+      ],
+      "originalDeclarationText": "color:#f3eee5;border-top:1px solid #55605b;grid-template-columns:clamp(65px,9vw,160px) 1fr;align-items:center;gap:16px;padding:clamp(5px,1.6svh,17px) 0;font-size:clamp(14px,1.43vw,22px);line-height:1.22;display:grid",
+      "newSelectors": [
+        ".opening-runner[data-approved-desktop-archive=\"true\"] .runner-arc-evidence li"
+      ]
+    },
+    {
+      "originalSelectors": [
+        ".runner-arc-evidence li[data-arc-row=\"1\"]"
+      ],
+      "originalDeclarationText": "opacity:var(--arc-row-1)",
+      "newSelectors": [
+        ".opening-runner[data-approved-desktop-archive=\"true\"] .runner-arc-evidence li[data-arc-row=\"1\"]"
+      ]
+    },
+    {
+      "originalSelectors": [
+        ".runner-arc-evidence li[data-arc-row=\"2\"]"
+      ],
+      "originalDeclarationText": "opacity:var(--arc-row-2)",
+      "newSelectors": [
+        ".opening-runner[data-approved-desktop-archive=\"true\"] .runner-arc-evidence li[data-arc-row=\"2\"]"
+      ]
+    },
+    {
+      "originalSelectors": [
+        ".runner-arc-value"
+      ],
+      "originalDeclarationText": "color:#edc6a3;letter-spacing:-.045em;font-size:clamp(40px,min(5vw,8.9svh),80px);line-height:.98",
+      "newSelectors": [
+        ".opening-runner[data-approved-desktop-archive=\"true\"] .runner-arc-value"
+      ]
+    },
+    {
+      "originalSelectors": [
+        ".runner-arc-evidence a"
+      ],
+      "originalDeclarationText": "text-underline-offset:.2em;color:#e2d9cc;align-items:center;min-height:32px;font-size:clamp(12px,1.05vw,16px);text-decoration:underline;display:inline-flex",
+      "newSelectors": [
+        ".opening-runner[data-approved-desktop-archive=\"true\"] .runner-arc-evidence a"
+      ]
+    },
+    {
+      "originalSelectors": [
+        ".runner-arc-evidence a:focus-visible"
+      ],
+      "originalDeclarationText": "outline-offset:2px;outline:2px solid #edc6a3",
+      "newSelectors": [
+        ".opening-runner[data-approved-desktop-archive=\"true\"] .runner-arc-evidence a:focus-visible"
+      ]
+    },
+    {
+      "originalSelectors": [
+        ".runner-arc-source"
+      ],
+      "originalDeclarationText": "border-top:1px solid #55605b;padding-top:clamp(6px,1.8svh,15px)",
+      "newSelectors": [
+        ".opening-runner[data-approved-desktop-archive=\"true\"] .runner-arc-source"
+      ]
+    },
+    {
+      "originalSelectors": [
+        ".runner-arc-anchor"
+      ],
+      "originalDeclarationText": "pointer-events:none;width:1px;height:1px;scroll-margin:0;position:absolute;top:calc(100% - 100svh);left:0",
+      "newSelectors": [
+        ".opening-runner[data-approved-desktop-archive=\"true\"] .runner-arc-anchor"
+      ]
+    },
+    {
+      "originalSelectors": [
+        ".runner-arc-visual"
+      ],
+      "originalDeclarationText": "height:calc(var(--arc-mobile-height) * 100%);-webkit-mask-image:linear-gradient(#000 0 76%,#0000 100%);mask-image:linear-gradient(#000 0 76%,#0000 100%)",
+      "newSelectors": [
+        ".opening-runner[data-approved-desktop-archive=\"true\"] .runner-arc-visual"
+      ]
+    },
+    {
+      "originalSelectors": [
+        ".runner-arc-visual img",
+        ".runner-arc-visual video"
+      ],
+      "originalDeclarationText": "object-fit:cover;object-position:center 40%",
+      "newSelectors": [
+        ".opening-runner[data-approved-desktop-archive=\"true\"] .runner-arc-visual img",
+        ".opening-runner[data-approved-desktop-archive=\"true\"] .runner-arc-visual video"
+      ]
+    },
+    {
+      "originalSelectors": [
+        ".runner-arc-copy"
+      ],
+      "originalDeclarationText": "padding-bottom:max(8svh,env(safe-area-inset-bottom));align-items:end;inset:0 clamp(20px,6vw,42px)",
+      "newSelectors": [
+        ".opening-runner[data-approved-desktop-archive=\"true\"] .runner-arc-copy"
+      ]
+    },
+    {
+      "originalSelectors": [
+        ".runner-arc-question"
+      ],
+      "originalDeclarationText": "text-align:center;justify-self:center;width:100%;max-width:100%;font-size:clamp(38px,11vw,65px);margin-bottom:clamp(45px,14svh,160px)!important",
+      "newSelectors": [
+        ".opening-runner[data-approved-desktop-archive=\"true\"] .runner-arc-question"
+      ]
+    },
+    {
+      "originalSelectors": [
+        ".runner-arc-evidence"
+      ],
+      "originalDeclarationText": "background:0 0",
+      "newSelectors": [
+        ".opening-runner[data-approved-desktop-archive=\"true\"] .runner-arc-evidence"
+      ]
+    },
+    {
+      "originalSelectors": [
+        ".runner-arc-evidence h2"
+      ],
+      "originalDeclarationText": "margin:.32em 0 .48em;font-size:clamp(25px,7.25vw,42px)",
+      "newSelectors": [
+        ".opening-runner[data-approved-desktop-archive=\"true\"] .runner-arc-evidence h2"
+      ]
+    },
+    {
+      "originalSelectors": [
+        ".runner-arc-lead"
+      ],
+      "originalDeclarationText": "font-size:clamp(14px,3.9vw,20px)",
+      "newSelectors": [
+        ".opening-runner[data-approved-desktop-archive=\"true\"] .runner-arc-lead"
+      ]
+    },
+    {
+      "originalSelectors": [
+        ".runner-arc-evidence ul"
+      ],
+      "originalDeclarationText": "margin-top:10px",
+      "newSelectors": [
+        ".opening-runner[data-approved-desktop-archive=\"true\"] .runner-arc-evidence ul"
+      ]
+    },
+    {
+      "originalSelectors": [
+        ".runner-arc-evidence li"
+      ],
+      "originalDeclarationText": "grid-template-columns:clamp(72px,20vw,114px) 1fr;gap:13px;padding:6px 0;font-size:clamp(14px,3.65vw,20px);line-height:1.18",
+      "newSelectors": [
+        ".opening-runner[data-approved-desktop-archive=\"true\"] .runner-arc-evidence li"
+      ]
+    },
+    {
+      "originalSelectors": [
+        ".runner-arc-value"
+      ],
+      "originalDeclarationText": "font-size:clamp(40px,11vw,61px)",
+      "newSelectors": [
+        ".opening-runner[data-approved-desktop-archive=\"true\"] .runner-arc-value"
+      ]
+    },
+    {
+      "originalSelectors": [
+        ".runner-arc-evidence a"
+      ],
+      "originalDeclarationText": "min-height:34px",
+      "newSelectors": [
+        ".opening-runner[data-approved-desktop-archive=\"true\"] .runner-arc-evidence a"
+      ]
+    },
+    {
+      "originalSelectors": [
+        ".runner-arc-visual"
+      ],
+      "originalDeclarationText": "height:min(47%,calc(var(--arc-mobile-height) * 100%))",
+      "newSelectors": [
+        ".opening-runner[data-approved-desktop-archive=\"true\"] .runner-arc-visual"
+      ]
+    },
+    {
+      "originalSelectors": [
+        ".runner-arc-kicker"
+      ],
+      "originalDeclarationText": "display:none",
+      "newSelectors": [
+        ".opening-runner[data-approved-desktop-archive=\"true\"] .runner-arc-kicker"
+      ]
+    },
+    {
+      "originalSelectors": [
+        ".runner-arc-copy"
+      ],
+      "originalDeclarationText": "padding-bottom:16px",
+      "newSelectors": [
+        ".opening-runner[data-approved-desktop-archive=\"true\"] .runner-arc-copy"
+      ]
+    },
+    {
+      "originalSelectors": [
+        ".runner-arc-question"
+      ],
+      "originalDeclarationText": "margin-bottom:30px!important",
+      "newSelectors": [
+        ".opening-runner[data-approved-desktop-archive=\"true\"] .runner-arc-question"
+      ]
+    },
+    {
+      "originalSelectors": [
+        ".runner-arc-evidence h2"
+      ],
+      "originalDeclarationText": "font-size:25px",
+      "newSelectors": [
+        ".opening-runner[data-approved-desktop-archive=\"true\"] .runner-arc-evidence h2"
+      ]
+    },
+    {
+      "originalSelectors": [
+        ".runner-arc-evidence li"
+      ],
+      "originalDeclarationText": "padding-block:4px",
+      "newSelectors": [
+        ".opening-runner[data-approved-desktop-archive=\"true\"] .runner-arc-evidence li"
+      ]
+    },
+    {
+      "originalSelectors": [
+        ".runner-arc-visual"
+      ],
+      "originalDeclarationText": "z-index:0",
+      "newSelectors": [
+        ".opening-runner[data-approved-desktop-archive=\"true\"] .runner-arc-visual"
+      ]
+    },
+    {
+      "originalSelectors": [
+        ".runner-arc-visual video"
+      ],
+      "originalDeclarationText": "z-index:1",
+      "newSelectors": [
+        ".opening-runner[data-approved-desktop-archive=\"true\"] .runner-arc-visual video"
+      ]
+    },
+    {
+      "originalSelectors": [
+        ".runner-arc-visual .runner-arc-settle",
+        ".runner-arc-visual .runner-arc-backlight-end"
+      ],
+      "originalDeclarationText": "z-index:2",
+      "newSelectors": [
+        ".opening-runner[data-approved-desktop-archive=\"true\"] .runner-arc-visual .runner-arc-settle",
+        ".opening-runner[data-approved-desktop-archive=\"true\"] .runner-arc-visual .runner-arc-backlight-end"
+      ]
+    },
+    {
+      "originalSelectors": [
+        ".runner-arc-evidence"
+      ],
+      "originalDeclarationText": "background:0 0",
+      "newSelectors": [
+        ".opening-runner[data-approved-desktop-archive=\"true\"] .runner-arc-evidence"
+      ]
+    },
+    {
+      "originalSelectors": [
+        ".runner-arc-question"
+      ],
+      "originalDeclarationText": "margin-bottom:clamp(66px,17svh,174px)!important",
+      "newSelectors": [
+        ".opening-runner[data-approved-desktop-archive=\"true\"] .runner-arc-question"
+      ]
+    },
+    {
+      "originalSelectors": [
+        ".runner-arc-approach"
+      ],
+      "originalDeclarationText": "transform:translate(var(--arc-shift-x,0px),var(--arc-shift-y,0px)) scale(var(--arc-scale,1));transform-origin:0 0",
+      "newSelectors": [
+        ".opening-runner[data-approved-desktop-archive=\"true\"] .runner-arc-approach"
+      ]
+    },
+    {
+      "originalSelectors": [
+        ".runner-arc-approach>img",
+        ".runner-arc-approach>video"
+      ],
+      "originalDeclarationText": "-webkit-mask-image:linear-gradient(90deg,#0000,#000 12% 88%,#0000),linear-gradient(#0000,#000 9% 88%,#0000);mask-image:linear-gradient(90deg,#0000,#000 12% 88%,#0000),linear-gradient(#0000,#000 9% 88%,#0000);-webkit-mask-composite:source-in;mask-composite:intersect",
+      "newSelectors": [
+        ".opening-runner[data-approved-desktop-archive=\"true\"] .runner-arc-approach>img",
+        ".opening-runner[data-approved-desktop-archive=\"true\"] .runner-arc-approach>video"
+      ]
+    },
+    {
+      "originalSelectors": [
+        ".runner-arc-approach>.runner-arc-settle"
+      ],
+      "originalDeclarationText": "-webkit-mask-image:none;mask-image:none",
+      "newSelectors": [
+        ".opening-runner[data-approved-desktop-archive=\"true\"] .runner-arc-approach>.runner-arc-settle"
+      ]
+    },
+    {
+      "originalSelectors": [
+        ".runner-arc-frame"
+      ],
+      "originalDeclarationText": "object-fit:cover;object-position:left center;z-index:3;opacity:0;width:100%;height:100%;position:absolute;inset:0",
+      "newSelectors": [
+        ".opening-runner[data-approved-desktop-archive=\"true\"] .runner-arc-frame"
+      ]
+    },
+    {
+      "originalSelectors": [
+        ".runner-arc[data-arc-frame-ready=true] .runner-arc-frame"
+      ],
+      "originalDeclarationText": "opacity:var(--arc-frame-use,0)",
+      "newSelectors": [
+        ".opening-runner[data-approved-desktop-archive=\"true\"] .runner-arc[data-arc-frame-ready=true] .runner-arc-frame"
+      ]
+    },
+    {
+      "originalSelectors": [
+        ".runner-arc[data-arc-beat=approach] .runner-arc-frame"
+      ],
+      "originalDeclarationText": "transform:translate(var(--arc-shift-x,0px),var(--arc-shift-y,0px)) scale(var(--arc-scale,1));transform-origin:0 0",
+      "newSelectors": [
+        ".opening-runner[data-approved-desktop-archive=\"true\"] .runner-arc[data-arc-beat=approach] .runner-arc-frame"
+      ]
+    },
+    {
+      "originalSelectors": [
+        ".runner-arc-frame"
+      ],
+      "originalDeclarationText": "object-position:center 40%",
+      "newSelectors": [
+        ".opening-runner[data-approved-desktop-archive=\"true\"] .runner-arc-frame"
+      ]
+    },
+    {
+      "originalSelectors": [
+        ".runner-arc[data-arc-beat=backlight]:not([data-arc-drawn^=light\\:]) .runner-arc-frame",
+        ".runner-arc[data-arc-beat=approach]:not([data-arc-drawn^=approach\\:]) .runner-arc-frame"
+      ],
+      "originalDeclarationText": "opacity:0",
+      "newSelectors": [
+        ".opening-runner[data-approved-desktop-archive=\"true\"] .runner-arc[data-arc-beat=backlight]:not([data-arc-drawn^=light\\:]) .runner-arc-frame",
+        ".opening-runner[data-approved-desktop-archive=\"true\"] .runner-arc[data-arc-beat=approach]:not([data-arc-drawn^=approach\\:]) .runner-arc-frame"
+      ]
+    },
+    {
+      "originalSelectors": [
+        ".runner-arc[data-arc-mode=trigger] .runner-arc-backlight video.runner-arc-reverse",
+        ".runner-arc[data-arc-mode=trigger][data-arc-direction=reverse] .runner-arc-backlight video:not(.runner-arc-reverse)"
+      ],
+      "originalDeclarationText": "opacity:0",
+      "newSelectors": [
+        ".opening-runner[data-approved-desktop-archive=\"true\"] .runner-arc[data-arc-mode=trigger] .runner-arc-backlight video.runner-arc-reverse",
+        ".opening-runner[data-approved-desktop-archive=\"true\"] .runner-arc[data-arc-mode=trigger][data-arc-direction=reverse] .runner-arc-backlight video:not(.runner-arc-reverse)"
+      ]
+    },
+    {
+      "originalSelectors": [
+        ".runner-arc[data-arc-mode=trigger][data-arc-direction=reverse][data-arc-reverse-ready=true] .runner-arc-backlight video.runner-arc-reverse",
+        ".runner-arc[data-arc-direction=reverse]:not([data-arc-reverse-ready=true]) .runner-arc-backlight-end"
+      ],
+      "originalDeclarationText": "opacity:1",
+      "newSelectors": [
+        ".opening-runner[data-approved-desktop-archive=\"true\"] .runner-arc[data-arc-mode=trigger][data-arc-direction=reverse][data-arc-reverse-ready=true] .runner-arc-backlight video.runner-arc-reverse",
+        ".opening-runner[data-approved-desktop-archive=\"true\"] .runner-arc[data-arc-direction=reverse]:not([data-arc-reverse-ready=true]) .runner-arc-backlight-end"
+      ]
+    },
+    {
+      "originalSelectors": [
+        ".hero-entrance .opening-runner[data-runner-arc=true]:has(.runner-arc[data-arc-mode=scroll])"
+      ],
+      "originalDeclarationText": "height:calc(var(--runner-scroll-span,3.9233)*100svh)",
+      "newSelectors": [
+        ".hero-entrance .opening-runner[data-approved-desktop-archive=\"true\"][data-runner-arc=true]:has(.runner-arc[data-arc-mode=scroll])"
+      ]
+    },
+    {
+      "originalSelectors": [
+        ".hero-entrance .opening-runner[data-runner-arc=true]:has(.runner-arc[data-arc-mode=trigger])"
+      ],
+      "originalDeclarationText": "height:342svh",
+      "newSelectors": [
+        ".hero-entrance .opening-runner[data-approved-desktop-archive=\"true\"][data-runner-arc=true]:has(.runner-arc[data-arc-mode=trigger])"
+      ]
+    },
+    {
+      "originalSelectors": [
+        ".hero-entrance .opening-runner[data-runner-arc=true]:has(.runner-arc[data-arc-mode=trigger])"
+      ],
+      "originalDeclarationText": "height:366svh",
+      "newSelectors": [
+        ".hero-entrance .opening-runner[data-approved-desktop-archive=\"true\"][data-runner-arc=true]:has(.runner-arc[data-arc-mode=trigger])"
+      ]
+    },
+    {
+      "originalSelectors": [
+        ".runner-arc-controls"
+      ],
+      "originalDeclarationText": "z-index:18;top:max(12px,env(safe-area-inset-top));right:var(--gutter);color:#f3eee5;align-items:center;gap:14px;font-size:13px;display:flex;position:absolute",
+      "newSelectors": [
+        ".opening-runner[data-approved-desktop-archive=\"true\"] .runner-arc-controls"
+      ]
+    },
+    {
+      "originalSelectors": [
+        ".runner-arc-controls[data-active=false]"
+      ],
+      "originalDeclarationText": "visibility:hidden;pointer-events:none",
+      "newSelectors": [
+        ".opening-runner[data-approved-desktop-archive=\"true\"] .runner-arc-controls[data-active=false]"
+      ]
+    },
+    {
+      "originalSelectors": [
+        ".runner-arc-controls button",
+        ".runner-arc-controls a"
+      ],
+      "originalDeclarationText": "text-shadow:0 1px 5px #0b1010;align-items:center;min-height:44px;padding-inline:5px;display:inline-flex",
+      "newSelectors": [
+        ".opening-runner[data-approved-desktop-archive=\"true\"] .runner-arc-controls button",
+        ".opening-runner[data-approved-desktop-archive=\"true\"] .runner-arc-controls a"
+      ]
+    },
+    {
+      "originalSelectors": [
+        ".runner-arc-controls button[data-ready=false]:not(:focus)"
+      ],
+      "originalDeclarationText": "visibility:hidden",
+      "newSelectors": [
+        ".opening-runner[data-approved-desktop-archive=\"true\"] .runner-arc-controls button[data-ready=false]:not(:focus)"
+      ]
+    },
+    {
+      "originalSelectors": [
+        ".runner-arc-controls button[aria-disabled=true]"
+      ],
+      "originalDeclarationText": "opacity:.55",
+      "newSelectors": [
+        ".opening-runner[data-approved-desktop-archive=\"true\"] .runner-arc-controls button[aria-disabled=true]"
+      ]
+    },
+    {
+      "originalSelectors": [
+        ".runner-arc-controls a"
+      ],
+      "originalDeclarationText": "text-underline-offset:.2em;text-decoration:underline",
+      "newSelectors": [
+        ".opening-runner[data-approved-desktop-archive=\"true\"] .runner-arc-controls a"
+      ]
+    },
+    {
+      "originalSelectors": [
+        ".runner-arc-controls"
+      ],
+      "originalDeclarationText": "top:max(4px,env(safe-area-inset-top));gap:8px;font-size:12px",
+      "newSelectors": [
+        ".opening-runner[data-approved-desktop-archive=\"true\"] .runner-arc-controls"
+      ]
+    },
+    {
+      "originalSelectors": [
+        ".runner-arc[data-arc-mode=trigger] .runner-arc-approach>video"
+      ],
+      "originalDeclarationText": "-webkit-mask-image:linear-gradient(90deg,rgba(0,0,0,var(--v4-edge-clear,0)),#000 12% 88%,rgba(0,0,0,var(--v4-edge-clear,0))),linear-gradient(rgba(0,0,0,var(--v4-edge-clear,0)),#000 9% 88%,rgba(0,0,0,var(--v4-edge-clear,0)));mask-image:linear-gradient(90deg,rgba(0,0,0,var(--v4-edge-clear,0)),#000 12% 88%,rgba(0,0,0,var(--v4-edge-clear,0))),linear-gradient(rgba(0,0,0,var(--v4-edge-clear,0)),#000 9% 88%,rgba(0,0,0,var(--v4-edge-clear,0)))",
+      "newSelectors": [
+        ".opening-runner[data-approved-desktop-archive=\"true\"] .runner-arc[data-arc-mode=trigger] .runner-arc-approach>video"
+      ]
+    },
+    {
+      "originalSelectors": [
+        ".stage[data-v4-outgoing] > .film"
+      ],
+      "originalDeclarationText": "z-index:11!important;opacity:var(--v4-outgoing-opacity,1)!important;pointer-events:none;transition:none!important",
+      "newSelectors": [
+        ".opening-runner[data-approved-desktop-archive=\"true\"] .stage[data-v4-outgoing] > .film"
+      ]
+    }
+  ]
+}

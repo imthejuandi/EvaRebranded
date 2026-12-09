@@ -1,0 +1,41 @@
+{
+  "project": {
+    "id": "prj_Xc9yLo3ArIN3QQxQwezjj0VNZWLQ",
+    "name": "eva-rebranded",
+    "teamId": "team_6qIdH7ORoJh8amU5IAGoSY0X"
+  },
+  "protection": {
+    "ssoProtection": {
+      "enabled": true,
+      "deploymentType": "all_except_custom_domains"
+    },
+    "passwordProtection": {
+      "enabled": false,
+      "deploymentType": null
+    },
+    "trustedIps": {
+      "enabled": false,
+      "deploymentType": null,
+      "addresses": [],
+      "protectionMode": null
+    }
+  },
+  "existingProduction": [
+    {
+      "id": "dpl_CisvxVAaFH3HMU7w6icem1mgKpmE",
+      "state": "CANCELED",
+      "sha": "fd177e2261e3d745dfee2adeca5693de2373c2a8",
+      "target": "production"
+    },
+    {
+      "id": "dpl_JDyfx9cf5VwUWuyD4dgvTUGiWRr9",
+      "state": "READY",
+      "sha": "ec96cb44f01e2e58d73546637bfa795ccae534b8",
+      "target": "production"
+    }
+  ],
+  "authorizedTarget": "preview-only",
+  "productionPromotionAuthorized": false,
+  "settingsChangesAuthorized": false,
+  "domainsChangesAuthorized": false
+}

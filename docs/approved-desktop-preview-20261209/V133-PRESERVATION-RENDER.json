@@ -1,0 +1,381 @@
+{
+  "status": "COMPLETE",
+  "rows": [
+    {
+      "id": "en-METHOD-final",
+      "checks": [
+        {
+          "name": "Visible summary labels select advanced and restore beginner",
+          "pass": true
+        },
+        {
+          "name": "Three CampoActions chapters reachable",
+          "pass": true,
+          "data": [
+            "STEP 1 / 3\nCreatinine · Why creatine matters",
+            "STEP 2 / 3\nLDL and ApoB · Read them together",
+            "STEP 3 / 3\nVitamin D · What a below-range result means"
+          ]
+        },
+        {
+          "name": "ScoreOrb marker opens example interpretation",
+          "pass": true
+        },
+        {
+          "name": "Latest journey/report/quarterly widget contract",
+          "pass": true,
+          "data": {
+            "journey": 4,
+            "markers": "15",
+            "actions": "3",
+            "repeat": true,
+            "switch": true,
+            "scope": "This report is illustrative. It does not represent the biomarkers included in the starter kit."
+          }
+        }
+      ],
+      "errors": [],
+      "beginner": "In this report, 11 of 15 results are within their EVA ranges. Two of those tests tell you different things: one reflects average blood sugar over the past few months, while the other measures fasting insulin at the time of the draw.\n\nWithin the lipid profile, only LDL cholesterol is above its range. High-sensitivity CRP, which can signal inflammation, and creatinine are also above their ranges. Vitamin D is the only result below range.",
+      "advanced": "In this report, 11 of 15 results are within their EVA ranges. HbA1c (5.2%) reflects average blood sugar over the past two to three months. Fasting insulin (8.4 µIU/mL) reflects the level at the time of the draw. These two results alone do not establish insulin sensitivity.\n\nLDL-C (103 mg/dL) is the only lipid marker above its EVA range. High-sensitivity CRP (2.1 mg/L) is also above its range, but one sample cannot establish whether that inflammatory signal persists. Creatinine is above its range, and vitamin D is the only result below range.",
+      "restored": "In this report, 11 of 15 results are within their EVA ranges. Two of those tests tell you different things: one reflects average blood sugar over the past few months, while the other measures fasting insulin at the time of the draw.\n\nWithin the lipid profile, only LDL cholesterol is above its range. High-sensitivity CRP, which can signal inflammation, and creatinine are also above their ranges. Vitamin D is the only result below range.",
+      "actions": [
+        "STEP 1 / 3\nCreatinine · Why creatine matters",
+        "STEP 2 / 3\nLDL and ApoB · Read them together",
+        "STEP 3 / 3\nVitamin D · What a below-range result means"
+      ],
+      "widgets": {
+        "journey": 4,
+        "markers": "15",
+        "actions": "3",
+        "repeat": true,
+        "switch": true,
+        "scope": "This report is illustrative. It does not represent the biomarkers included in the starter kit."
+      },
+      "aria": "- article \"Your biological signature.\":\n  - paragraph: FICTIONAL DATA\n  - heading \"Your biological signature.\" [level=3]\n  - text: June 12, 2026\n  - 'button \"EVA Score: 82 of 100. View meaning\"': EVA Score /100\n  - group \"Report biomarkers\":\n    - 'button \"ApoB: 78 mg/dL. Within interval\" [pressed]'\n    - 'button \"High-sensitivity CRP (hs-CRP): 2.1 mg/L. Above interval\"'\n    - 'button \"Hemoglobin A1c (HbA1c): 5.2 %. Within interval\"'\n    - 'button \"Fasting insulin: 8.4 µIU/mL. Within interval\"'\n    - 'button \"Triglycerides: 101 mg/dL. Within interval\"'\n    - 'button \"HDL cholesterol: 58 mg/dL. Within interval\"'\n    - 'button \"LDL cholesterol: 103 mg/dL. Above interval\"'\n    - 'button \"Ferritin: 64 ng/mL. Within interval\"'\n    - 'button \"Vitamin D (25-OH): 28 ng/mL. Below interval\"'\n    - 'button \"Vitamin B12: 480 pg/mL. Within interval\"'\n    - 'button \"Thyroid-stimulating hormone (TSH): 1.8 mIU/L. Within interval\"'\n    - 'button \"ALT: 24 U/L. Within interval\"'\n    - 'button \"Creatinine: 1.24 mg/dL. Above interval\"'\n    - 'button \"Uric acid: 4.8 mg/dL. Within interval\"'\n    - 'button \"GGT: 20 U/L. Within interval\"'\n  - text: Report biomarkers\n  - paragraph: Select a point on the ring to see its value, EVA range, and explanation.\n  - strong: ApoB\n  - paragraph: 78 mg/dL · Within interval\n  - paragraph: Example EVA range · 45–90 mg/dL\n  - paragraph: It helps estimate how many particles that can contribute to plaque are circulating in the blood. The estimated number is within the EVA range.\n  - button \"Close result\"\n  - region \"What your report shows\":\n    - heading \"What your report shows\" [level=4]\n    - group \"Reading level\":\n      - text: Reading level\n      - radio \"Beginner\" [checked]\n      - text: Beginner\n      - radio \"Advanced\"\n      - text: Advanced\n    - paragraph: \"In this report, 11 of 15 results are within their EVA ranges. Two of those tests tell you different things: one reflects average blood sugar over the past few months, while the other measures fasting insulin at the time of the draw.\"\n    - paragraph: Within the lipid profile, only LDL cholesterol is above its range. High-sensitivity CRP, which can signal inflammation, and creatinine are also above their ranges. Vitamin D is the only result below range.\n  - region \"From reading to the next step\":\n    - heading \"From reading to the next step\" [level=4]\n    - paragraph: What each result means and what can generally help.\n    - region \"Steps for this report\":\n      - text: FROM INSIGHT TO ACTION EXPLORE THE CONNECTIONS STEP\n      - strong: \"03\"\n      - text: OF 03\n      - 'button \"Vitamin D: Below optimal. Show result\"': Vitamin D\n      - paragraph: Select a biomarker to see its result.\n      - group: How to read the shape\n      - button \"Previous step\"\n      - group:\n        - text: STEP 3 / 3\n        - strong: Vitamin D · What a below-range result means\n      - button \"Next step\" [disabled]\n      - text: IN THIS EXAMPLE 3 / 3\n      - status: \"Step 3 of 3: Vitamin D · What a below-range result means\"\n      - article:\n        - heading \"Vitamin D · What a below-range result means\" [level=5]\n        - term: What it means\n        - definition: Vitamin D helps the body absorb the calcium that keeps bones strong. The result of 28 ng/mL is below the example EVA range. In a study that followed adults for nearly 20 years, fractures requiring hospitalization were more common in people who started below 20 ng/mL, a lower level than the one in this example.\n        - term: What can help\n        - definition: A meta-analysis of trials in adults found that vitamin D-fortified foods increased blood vitamin D levels on average.\n      - text: IN THIS READING\n      - 'button \"Vitamin D: Below optimal. Show result\"': Vitamin D\n      - text: \"Sources:\"\n      - link \"Study · Vitamin D and fractures\":\n        - /url: https://pubmed.ncbi.nlm.nih.gov/25920689/\n      - link \"Meta-analysis · Fortified foods\":\n        - /url: https://pubmed.ncbi.nlm.nih.gov/34308818/\n      - link \"Endocrine Society\":\n        - /url: https://www.endocrine.org/clinical-practice-guidelines/vitamin-d-for-prevention-of-disease\n  - paragraph: This report is illustrative. It does not represent the biomarkers included in the starter kit."
+    },
+    {
+      "id": "es-METHOD-final",
+      "checks": [
+        {
+          "name": "Visible summary labels select advanced and restore beginner",
+          "pass": true
+        },
+        {
+          "name": "Three CampoActions chapters reachable",
+          "pass": true,
+          "data": [
+            "ACCIÓN 1 / 3\nCreatinina · El dato que cambia la lectura",
+            "ACCIÓN 2 / 3\nLDL y ApoB · Leer los dos juntos",
+            "ACCIÓN 3 / 3\nVitamina D · Qué significa estar por debajo"
+          ]
+        },
+        {
+          "name": "ScoreOrb marker opens example interpretation",
+          "pass": true
+        },
+        {
+          "name": "Latest journey/report/quarterly widget contract",
+          "pass": true,
+          "data": {
+            "journey": 4,
+            "markers": "15",
+            "actions": "3",
+            "repeat": true,
+            "switch": true,
+            "scope": "Este informe es ilustrativo. No representa los biomarcadores incluidos en el kit inicial."
+          }
+        }
+      ],
+      "errors": [],
+      "beginner": "En este informe, 11 de 15 resultados están dentro de sus rangos EVA. Entre ellos hay dos medidas distintas: una refleja el promedio de azúcar en sangre de los últimos meses; la otra mide la insulina en ayunas al momento de la toma.\n\nEn el perfil de grasas, solo el colesterol LDL está por encima de su rango. La PCR ultrasensible, que puede señalar inflamación, y la creatinina también quedaron por encima de sus rangos. La vitamina D fue el único resultado por debajo.",
+      "advanced": "En este informe, 11 de 15 resultados están dentro de sus rangos EVA. La HbA1c (5,2 %) refleja la glucosa promedio de los últimos dos a tres meses. La insulina en ayunas (8,4 µIU/mL) corresponde al momento de la toma. Estos dos resultados no permiten establecer por sí solos la sensibilidad a la insulina.\n\nEl LDL-C (103 mg/dL) es el único marcador del perfil lipídico por encima de su rango EVA. La PCR ultrasensible (2,1 mg/L) también está por encima, pero una sola toma no permite establecer si esa señal de inflamación persiste. La creatinina está por encima y la vitamina D es el único resultado por debajo.",
+      "restored": "En este informe, 11 de 15 resultados están dentro de sus rangos EVA. Entre ellos hay dos medidas distintas: una refleja el promedio de azúcar en sangre de los últimos meses; la otra mide la insulina en ayunas al momento de la toma.\n\nEn el perfil de grasas, solo el colesterol LDL está por encima de su rango. La PCR ultrasensible, que puede señalar inflamación, y la creatinina también quedaron por encima de sus rangos. La vitamina D fue el único resultado por debajo.",
+      "actions": [
+        "ACCIÓN 1 / 3\nCreatinina · El dato que cambia la lectura",
+        "ACCIÓN 2 / 3\nLDL y ApoB · Leer los dos juntos",
+        "ACCIÓN 3 / 3\nVitamina D · Qué significa estar por debajo"
+      ],
+      "widgets": {
+        "journey": 4,
+        "markers": "15",
+        "actions": "3",
+        "repeat": true,
+        "switch": true,
+        "scope": "Este informe es ilustrativo. No representa los biomarcadores incluidos en el kit inicial."
+      },
+      "aria": "- article \"Tu firma biológica.\":\n  - paragraph: DATOS FICTICIOS\n  - heading \"Tu firma biológica.\" [level=3]\n  - text: 12 de junio de 2026\n  - 'button \"EVA Score: 82 de 100. Ver significado\"': EVA Score /100\n  - group \"Biomarcadores del informe\":\n    - 'button \"ApoB: 78 mg/dL. Dentro del intervalo\" [pressed]'\n    - 'button \"PCR ultrasensible (hs-CRP): 2,1 mg/L. Por encima del intervalo\"'\n    - 'button \"Hemoglobina A1c (HbA1c): 5,2 %. Dentro del intervalo\"'\n    - 'button \"Insulina en ayunas: 8,4 µIU/mL. Dentro del intervalo\"'\n    - 'button \"Triglicéridos: 101 mg/dL. Dentro del intervalo\"'\n    - 'button \"Colesterol HDL: 58 mg/dL. Dentro del intervalo\"'\n    - 'button \"Colesterol LDL: 103 mg/dL. Por encima del intervalo\"'\n    - 'button \"Ferritina: 64 ng/mL. Dentro del intervalo\"'\n    - 'button \"Vitamina D (25-OH): 28 ng/mL. Por debajo del intervalo\"'\n    - 'button \"Vitamina B12: 480 pg/mL. Dentro del intervalo\"'\n    - 'button \"Hormona estimulante de la tiroides (TSH): 1,8 mIU/L. Dentro del intervalo\"'\n    - 'button \"ALT: 24 U/L. Dentro del intervalo\"'\n    - 'button \"Creatinina: 1,24 mg/dL. Por encima del intervalo\"'\n    - 'button \"Ácido úrico: 4,8 mg/dL. Dentro del intervalo\"'\n    - 'button \"GGT: 20 U/L. Dentro del intervalo\"'\n  - text: Biomarcadores del informe\n  - paragraph: Selecciona un punto del anillo para ver el valor, el rango EVA y su explicación.\n  - strong: ApoB\n  - paragraph: 78 mg/dL · Dentro del intervalo\n  - paragraph: Rango EVA del ejemplo · 45–90 mg/dL\n  - paragraph: Ayuda a estimar cuántas partículas que pueden contribuir a formar placa circulan en la sangre. La cantidad estimada está dentro del rango EVA.\n  - button \"Cerrar resultado\"\n  - region \"Lo que cuenta tu informe\":\n    - heading \"Lo que cuenta tu informe\" [level=4]\n    - group \"Nivel de detalle\":\n      - text: Nivel de detalle\n      - radio \"Principiante\" [checked]\n      - text: Principiante\n      - radio \"Avanzado\"\n      - text: Avanzado\n    - paragraph: \"En este informe, 11 de 15 resultados están dentro de sus rangos EVA. Entre ellos hay dos medidas distintas: una refleja el promedio de azúcar en sangre de los últimos meses; la otra mide la insulina en ayunas al momento de la toma.\"\n    - paragraph: En el perfil de grasas, solo el colesterol LDL está por encima de su rango. La PCR ultrasensible, que puede señalar inflamación, y la creatinina también quedaron por encima de sus rangos. La vitamina D fue el único resultado por debajo.\n  - region \"De la lectura al siguiente paso\":\n    - heading \"De la lectura al siguiente paso\" [level=4]\n    - paragraph: Qué significa cada resultado y qué puede ayudar en general.\n    - region \"Acciones de este informe\":\n      - text: TU LECTURA, EN ACCIÓN EXPLORA LAS CONEXIONES ACCIÓN\n      - strong: \"03\"\n      - text: DE 03\n      - 'button \"Vitamina D: Por debajo del óptimo. Mostrar resultado\"': Vitamina D\n      - paragraph: Toca un biomarcador para ver su resultado.\n      - group: Cómo leer la forma\n      - button \"Acción anterior\"\n      - group:\n        - text: ACCIÓN 3 / 3\n        - strong: Vitamina D · Qué significa estar por debajo\n      - button \"Siguiente acción\" [disabled]\n      - text: EN ESTE EJEMPLO 3 / 3\n      - status: \"Acción 3 de 3: Vitamina D · Qué significa estar por debajo\"\n      - article:\n        - heading \"Vitamina D · Qué significa estar por debajo\" [level=5]\n        - term: Qué significa\n        - definition: La vitamina D ayuda a absorber el calcio que mantiene los huesos fuertes. El resultado de 28 ng/mL está por debajo del rango EVA del ejemplo. En un estudio de casi 20 años, las fracturas que requirieron hospitalización fueron más frecuentes entre quienes empezaron con menos de 20 ng/mL, un nivel más bajo que el de este ejemplo.\n        - term: Qué puede ayudar\n        - definition: Un metaanálisis de ensayos en adultos encontró que los alimentos fortificados con vitamina D aumentaron, en promedio, los niveles de vitamina D en sangre.\n      - text: EN TU LECTURA\n      - 'button \"Vitamina D: Por debajo del óptimo. Mostrar resultado\"': Vitamina D\n      - text: \"Fuentes:\"\n      - link \"Estudio · Vitamina D y fracturas\":\n        - /url: https://pubmed.ncbi.nlm.nih.gov/25920689/\n      - link \"Metaanálisis · Alimentos fortificados\":\n        - /url: https://pubmed.ncbi.nlm.nih.gov/34308818/\n      - link \"Endocrine Society\":\n        - /url: https://www.endocrine.org/clinical-practice-guidelines/vitamin-d-for-prevention-of-disease\n  - paragraph: Este informe es ilustrativo. No representa los biomarcadores incluidos en el kit inicial."
+    },
+    {
+      "id": "en-393x844-PHONE-final",
+      "checks": [
+        {
+          "name": "Original mobile controller and headline retained; archive absent",
+          "pass": true,
+          "data": {
+            "phone": true,
+            "headline": "Know your",
+            "src": "/art/runner-athletic-60-mobile.mp4"
+          }
+        },
+        {
+          "name": "Existing phone journey reaches native question hold",
+          "pass": false,
+          "data": {
+            "arc": {
+              "mobileRunner": "true",
+              "arcMode": "trigger",
+              "arcBeat": "question",
+              "arcCut": "live",
+              "lightOriginFrame": "approved-B02",
+              "backlightSource": "/art/runner-scroll/review-b02/hold-native.png",
+              "backlightPose": "{\"scale\":0.69,\"x\":-176.0999999999999,\"y\":112.7}",
+              "cameraPose": "{\"scale\":0.5518285714302645,\"x\":-87.55545882301264,\"y\":-193.8510218499547}",
+              "landingProgress": "1",
+              "photoOpacity": "0",
+              "lightProgress": "0",
+              "readingShade": "0.7085859980077265",
+              "retryVisible": "false",
+              "direction": "forward",
+              "heroNativeFrame": "97",
+              "entryGate": "97",
+              "heroRegistration": "{\"scale\":1,\"x\":0,\"y\":0}",
+              "entryHeroNativeFrame": "97",
+              "entrySourceFrame": "0",
+              "presentationAuthority": "native-rvfc",
+              "mediaFrame": "112",
+              "playbackMode": "forward",
+              "sourceIdentity": "https://cdn.jsdelivr.net/gh/imthejuandi/EvaRebranded@38230060379a2798b9d8b9ce4110c031b7ff67d3/public/art/runner-scroll/mobile-stronger-stop-20261209/approach-strong-stop.mp4",
+              "sourceDefocus": "0",
+              "ownerLiveHandoff": "false",
+              "entryOpacity": "1",
+              "handoffCameraFrame": "12",
+              "handoffProgress": "1",
+              "heldClockFrame": "112",
+              "heldPacketFrame": "112",
+              "heldPhotoAuthority": "owned-source-112-173"
+            },
+            "paused": true,
+            "y": 2
+          }
+        },
+        {
+          "name": "Trusted phone Skip shows approved B02 and transfers focus",
+          "pass": true,
+          "data": {
+            "focus": "runner-motion-static",
+            "src": "http://127.0.0.1:4319/art/runner-scroll/review-b02/hold-native.png",
+            "cinematic": "false"
+          }
+        }
+      ],
+      "errors": [],
+      "hero": {
+        "phone": true,
+        "headline": "Know your",
+        "src": "/art/runner-athletic-60-mobile.mp4"
+      },
+      "question": {
+        "arc": {
+          "mobileRunner": "true",
+          "arcMode": "trigger",
+          "arcBeat": "question",
+          "arcCut": "live",
+          "lightOriginFrame": "approved-B02",
+          "backlightSource": "/art/runner-scroll/review-b02/hold-native.png",
+          "backlightPose": "{\"scale\":0.69,\"x\":-176.0999999999999,\"y\":112.7}",
+          "cameraPose": "{\"scale\":0.5518285714302645,\"x\":-87.55545882301264,\"y\":-193.8510218499547}",
+          "landingProgress": "1",
+          "photoOpacity": "0",
+          "lightProgress": "0",
+          "readingShade": "0.7085859980077265",
+          "retryVisible": "false",
+          "direction": "forward",
+          "heroNativeFrame": "97",
+          "entryGate": "97",
+          "heroRegistration": "{\"scale\":1,\"x\":0,\"y\":0}",
+          "entryHeroNativeFrame": "97",
+          "entrySourceFrame": "0",
+          "presentationAuthority": "native-rvfc",
+          "mediaFrame": "112",
+          "playbackMode": "forward",
+          "sourceIdentity": "https://cdn.jsdelivr.net/gh/imthejuandi/EvaRebranded@38230060379a2798b9d8b9ce4110c031b7ff67d3/public/art/runner-scroll/mobile-stronger-stop-20261209/approach-strong-stop.mp4",
+          "sourceDefocus": "0",
+          "ownerLiveHandoff": "false",
+          "entryOpacity": "1",
+          "handoffCameraFrame": "12",
+          "handoffProgress": "1",
+          "heldClockFrame": "112",
+          "heldPacketFrame": "112",
+          "heldPhotoAuthority": "owned-source-112-173"
+        },
+        "paused": true,
+        "y": 2
+      },
+      "skip": {
+        "focus": "runner-motion-static",
+        "src": "http://127.0.0.1:4319/art/runner-scroll/review-b02/hold-native.png",
+        "cinematic": "false"
+      }
+    },
+    {
+      "id": "es-320x568-PHONE-final",
+      "checks": [
+        {
+          "name": "Original mobile controller and headline retained; archive absent",
+          "pass": true,
+          "data": {
+            "phone": true,
+            "headline": "Conoce tu",
+            "src": "/art/runner-athletic-60-mobile.mp4"
+          }
+        },
+        {
+          "name": "Existing phone journey reaches native question hold",
+          "pass": false,
+          "data": {
+            "arc": {
+              "mobileRunner": "true",
+              "arcMode": "trigger",
+              "arcBeat": "question",
+              "arcCut": "live",
+              "lightOriginFrame": "approved-B02",
+              "backlightSource": "/art/runner-scroll/review-b02/hold-native.png",
+              "backlightPose": "{\"scale\":0.4823703703703704,\"x\":-95.65629629629632,\"y\":59.039999999999964}",
+              "cameraPose": "{\"scale\":0.3857764527272016,\"x\":-33.755914960328404,\"y\":-155.265985430693}",
+              "landingProgress": "1",
+              "photoOpacity": "0",
+              "lightProgress": "0",
+              "readingShade": "0.7074047510335995",
+              "retryVisible": "false",
+              "direction": "forward",
+              "heroNativeFrame": "97",
+              "entryGate": "97",
+              "heroRegistration": "{\"scale\":1.0695514362131437,\"x\":-25.170155770680186,\"y\":-13.116818721554424}",
+              "entryHeroNativeFrame": "97",
+              "entrySourceFrame": "0",
+              "presentationAuthority": "native-rvfc",
+              "mediaFrame": "112",
+              "playbackMode": "forward",
+              "sourceIdentity": "https://cdn.jsdelivr.net/gh/imthejuandi/EvaRebranded@38230060379a2798b9d8b9ce4110c031b7ff67d3/public/art/runner-scroll/mobile-stronger-stop-20261209/approach-strong-stop.mp4",
+              "sourceDefocus": "0",
+              "ownerLiveHandoff": "false",
+              "entryOpacity": "1",
+              "handoffCameraFrame": "12",
+              "handoffProgress": "1",
+              "heldClockFrame": "112",
+              "heldPacketFrame": "112",
+              "heldPhotoAuthority": "owned-source-112-173"
+            },
+            "paused": true,
+            "y": 2
+          }
+        },
+        {
+          "name": "Trusted phone Skip shows approved B02 and transfers focus",
+          "pass": true,
+          "data": {
+            "focus": "runner-motion-static",
+            "src": "http://127.0.0.1:4319/art/runner-scroll/review-b02/hold-native.png",
+            "cinematic": "false"
+          }
+        },
+        {
+          "name": "All four narrow-phone paused states also captured from scene top",
+          "pass": true,
+          "data": [
+            {
+              "frame": "0",
+              "title": "Tu primera referencia.",
+              "body": "Empiezas con un panel base de 13 biomarcadores."
+            },
+            {
+              "frame": "126",
+              "title": "Una pregunta concreta.",
+              "body": "Supongamos que tu LDL está por encima del rango EVA. ¿Ocurre solo esta vez o también en otras mediciones?"
+            },
+            {
+              "frame": "260",
+              "title": "Repite o profundiza.",
+              "body": "El siguiente trimestre puedes repetir el panel base para comparar tu LDL o elegir un panel ampliado con ApoB para saber más."
+            },
+            {
+              "frame": "476",
+              "title": "Tu panel puede cambiar.",
+              "body": "Cada trimestre puedes volver a elegir entre los paneles disponibles según lo que quieras entender."
+            }
+          ]
+        }
+      ],
+      "errors": [],
+      "hero": {
+        "phone": true,
+        "headline": "Conoce tu",
+        "src": "/art/runner-athletic-60-mobile.mp4"
+      },
+      "question": {
+        "arc": {
+          "mobileRunner": "true",
+          "arcMode": "trigger",
+          "arcBeat": "question",
+          "arcCut": "live",
+          "lightOriginFrame": "approved-B02",
+          "backlightSource": "/art/runner-scroll/review-b02/hold-native.png",
+          "backlightPose": "{\"scale\":0.4823703703703704,\"x\":-95.65629629629632,\"y\":59.039999999999964}",
+          "cameraPose": "{\"scale\":0.3857764527272016,\"x\":-33.755914960328404,\"y\":-155.265985430693}",
+          "landingProgress": "1",
+          "photoOpacity": "0",
+          "lightProgress": "0",
+          "readingShade": "0.7074047510335995",
+          "retryVisible": "false",
+          "direction": "forward",
+          "heroNativeFrame": "97",
+          "entryGate": "97",
+          "heroRegistration": "{\"scale\":1.0695514362131437,\"x\":-25.170155770680186,\"y\":-13.116818721554424}",
+          "entryHeroNativeFrame": "97",
+          "entrySourceFrame": "0",
+          "presentationAuthority": "native-rvfc",
+          "mediaFrame": "112",
+          "playbackMode": "forward",
+          "sourceIdentity": "https://cdn.jsdelivr.net/gh/imthejuandi/EvaRebranded@38230060379a2798b9d8b9ce4110c031b7ff67d3/public/art/runner-scroll/mobile-stronger-stop-20261209/approach-strong-stop.mp4",
+          "sourceDefocus": "0",
+          "ownerLiveHandoff": "false",
+          "entryOpacity": "1",
+          "handoffCameraFrame": "12",
+          "handoffProgress": "1",
+          "heldClockFrame": "112",
+          "heldPacketFrame": "112",
+          "heldPhotoAuthority": "owned-source-112-173"
+        },
+        "paused": true,
+        "y": 2
+      },
+      "skip": {
+        "focus": "runner-motion-static",
+        "src": "http://127.0.0.1:4319/art/runner-scroll/review-b02/hold-native.png",
+        "cinematic": "false"
+      },
+      "topStates": [
+        {
+          "frame": "0",
+          "title": "Tu primera referencia.",
+          "body": "Empiezas con un panel base de 13 biomarcadores."
+        },
+        {
+          "frame": "126",
+          "title": "Una pregunta concreta.",
+          "body": "Supongamos que tu LDL está por encima del rango EVA. ¿Ocurre solo esta vez o también en otras mediciones?"
+        },
+        {
+          "frame": "260",
+          "title": "Repite o profundiza.",
+          "body": "El siguiente trimestre puedes repetir el panel base para comparar tu LDL o elegir un panel ampliado con ApoB para saber más."
+        },
+        {
+          "frame": "476",
+          "title": "Tu panel puede cambiar.",
+          "body": "Cada trimestre puedes volver a elegir entre los paneles disponibles según lo que quieras entender."
+        }
+      ]
+    }
+  ]
+}

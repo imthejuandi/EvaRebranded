@@ -10,6 +10,7 @@ import {kitScrollState} from '@/lib/kit-scroll-motion';
 import {installKitMeaningArrival} from '@/lib/kit-meaning-arrival';
 import {runnerArrivalState} from './RunnerArrival';
 import { TrackedRunner } from './TrackedRunner';
+import {ArchivedTrackedRunner} from './approved-desktop-archive/hero-runtime.mjs';
 import {useRunnerOriginalReview} from './runner-original-review';
 import type { SignalLanguage } from '@/lib/runner-signals';
 import { AnalogType } from './AnalogType';
@@ -25,7 +26,8 @@ import './story-scene-passage.css';
 export const DURATION = 981;
 const clamp = { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' } as const;
 const range = (f: number, a: number, b: number, x: number, y: number) => interpolate(f, [a, b], [x, y], clamp);
-export function EvaFilm({ ambientRunner = true, onRunnerBlocked, language = 'es', onSignalsReady, signalsImmediate = false, arrivalEnabled = false, onArrivalUnavailable, scrollDriver, tassoVariant = 'clean', externalTasso = false, externalHeadline = false, sceneMode = 'all', scrollWindow, scrollGeometry, kitLocalClock = false, kitTimedReveal = false, onKitLayoutOverflow }: {
+export function EvaFilm({ desktopApprovedArchive = false, ambientRunner = true, onRunnerBlocked, language = 'es', onSignalsReady, signalsImmediate = false, arrivalEnabled = false, onArrivalUnavailable, scrollDriver, tassoVariant = 'clean', externalTasso = false, externalHeadline = false, sceneMode = 'all', scrollWindow, scrollGeometry, kitLocalClock = false, kitTimedReveal = false, onKitLayoutOverflow }: {
+    desktopApprovedArchive?: boolean;
     ambientRunner?: boolean;
     onRunnerBlocked?: () => void;
     language?: SignalLanguage;
@@ -55,6 +57,7 @@ export function EvaFilm({ ambientRunner = true, onRunnerBlocked, language = 'es'
     const originalRunnerReview = useRunnerOriginalReview();
     const selectedArcOwnsMotion = originalRunnerReview && !still && (sceneMode === 'all' || sceneMode === 'opening');
     const mobile = w <= 700;
+    const OpeningRunner = desktopApprovedArchive&&w>720?ArchivedTrackedRunner:TrackedRunner;
     const compact = mobile && h <= 620;
     const startProgress = storyProgressAtFrame(scrollWindow?.[0] ?? 0);
     const endProgress = storyProgressAtFrame(scrollWindow?.[1] ?? 980);
@@ -120,7 +123,7 @@ export function EvaFilm({ ambientRunner = true, onRunnerBlocked, language = 'es'
     return <AbsoluteFill ref={root} data-story-scene={sceneMode} data-film-renders={renders.current} data-scroll-engine={nativeScroll ? 'native-transforms' : 'remotion'} data-rendered-frame={poseFrame} data-kit-clock={kitPose?.clock} data-kit-phase={kitPose?.phase} data-scene={scene} style={{ background: 'var(--runner-field,#0b1010)', color: '#f3f0e8', fontFamily: 'Arial, Helvetica, sans-serif', overflow: 'hidden' }}>
   {(sceneMode === 'all' || sceneMode === 'opening') && <>
   <AbsoluteFill data-layer="human" style={{ overflow: 'hidden', translate: selectedArcOwnsMotion ? '0 0' : `0 ${motion.humanY * h}px`, visibility: selectedArcOwnsMotion || Math.abs(motion.humanY) < 1 ? 'visible' : 'hidden', willChange: !selectedArcOwnsMotion && Math.abs(motion.humanY) < 1 ? 'translate' : 'auto' }}>
-   <div data-layer="runner-plane" style={{ position: 'absolute', left: '50%', top: hero.runnerTop, width: hero.runnerWidth, height: hero.runnerHeight, translate: selectedArcOwnsMotion ? '-50% 0' : `calc(-50% + ${runnerX}px) 0`, scale: selectedArcOwnsMotion ? 1 : 1 + travel * .08, willChange: !selectedArcOwnsMotion && f < 200 ? 'translate, scale' : 'auto' }}><TrackedRunner width={hero.runnerWidth} height={hero.runnerHeight} viewportWidth={w} viewportHeight={h} top={hero.runnerTop} saludTop={hero.saludTop} enabled={ambientRunner} active={nativeScroll ? runnerActive : f < 200} language={__site.locale} onPlaybackBlocked={onRunnerBlocked} onSignalsReady={onSignalsReady} signalsImmediate={signalsImmediate} arrivalEnabled={arrivalEnabled} onArrivalUnavailable={onArrivalUnavailable}/></div>
+   <div data-layer="runner-plane" style={{ position: 'absolute', left: '50%', top: hero.runnerTop, width: hero.runnerWidth, height: hero.runnerHeight, translate: selectedArcOwnsMotion ? '-50% 0' : `calc(-50% + ${runnerX}px) 0`, scale: selectedArcOwnsMotion ? 1 : 1 + travel * .08, willChange: !selectedArcOwnsMotion && f < 200 ? 'translate, scale' : 'auto' }}><OpeningRunner width={hero.runnerWidth} height={hero.runnerHeight} viewportWidth={w} viewportHeight={h} top={hero.runnerTop} saludTop={hero.saludTop} enabled={ambientRunner} active={nativeScroll ? runnerActive : f < 200} language={__site.locale} onPlaybackBlocked={onRunnerBlocked} onSignalsReady={onSignalsReady} signalsImmediate={signalsImmediate} arrivalEnabled={arrivalEnabled} onArrivalUnavailable={onArrivalUnavailable}/></div>
    {!externalHeadline && <div data-hero-reveal="headline" style={{ position: 'absolute', inset: 0, pointerEvents: 'none' }}><HeroIntro width={hero.introWidth} height={hero.introHeight} style={{ position: 'absolute', left: pad, top: hero.introTop, translate: `${range(f, 45, 160, 0, -w * 1.05)}px 0` }}/>
    <ScrollSalud scrollDriver={nativeScroll} text={__site.t("salud.")} frame={Math.min(f, 160)} width={hero.saludWidth} height={hero.saludHeight} style={{ position: 'absolute', right: pad, top: hero.saludTop, translate: `${range(f, 45, 160, 0, w * 1.05)}px 0` }}/>
    {__site.t(sceneMode === 'all' && !mobile && <p className="hero-support" data-hero-support style={{ position: 'absolute', left: pad, top: hero.supportTop, opacity: range(f, 20, 100, 1, 0) }}>{heroLead[0]}<br />{heroLead[1]}</p>)}</div>}

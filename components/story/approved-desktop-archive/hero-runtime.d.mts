@@ -1,0 +1,11 @@
+import type {CSSProperties,ReactElement,ForwardRefExoticComponent,RefAttributes} from "react";
+export type ArchivedTrackedRunnerProps={width:number;height:number;viewportWidth:number;viewportHeight:number;top:number;saludTop:number;enabled:boolean;active:boolean;language?:"es"|"en";onPlaybackBlocked?:()=>void;onSignalsReady?:()=>void;signalsImmediate?:boolean;arrivalEnabled?:boolean;onArrivalUnavailable?:()=>void};
+export function ArchivedTrackedRunner(props:ArchivedTrackedRunnerProps):ReactElement;
+export type ArchivedHeroLayout={introSize:number;introTop:number;introHeight:number;introWidth:number;saludWidth:number;saludHeight:number;saludTop:number;supportTop:number;runnerHeight:number;runnerWidth:number;runnerTop:number};
+export function archivedHeroLayout(width:number,height:number):ArchivedHeroLayout;
+export function ArchivedGlowMotion(props:{poster:string;posterSrcSet?:string;priority?:boolean;video?:string;mobileVideo?:string;mobileInkEdges?:boolean;featherSides?:boolean;alt?:string;enabled?:boolean;active?:boolean;inComposition?:boolean;className?:string;style?:CSSProperties;mask?:string;onPlaybackBlocked?:()=>void;onMediaError?:()=>void;loop?:boolean;replayKey?:number;onEnded?:()=>void}):ReactElement;
+export type ArchivedArrivalHandle={drawFrame:(video:HTMLVideoElement,elapsedSeconds:number)=>boolean};
+export const ArchivedRunnerArrival:ForwardRefExoticComponent<{width:number;height:number;mediaRect?:{x:number;y:number;width:number;height:number};className?:string;style?:CSSProperties;onReady?:()=>void;onComplete?:()=>void;onError?:()=>void}&RefAttributes<ArchivedArrivalHandle>>;
+export const archivedHeroMedia:{poster:string;video:string;mobileVideo:string;alt:string};
+export function ArchivedHeroIntro(props:{width:number;height:number;style?:CSSProperties}):ReactElement;
+export function ArchivedAnalogType(props:{text:string;width:number;height:number;frame?:number;color?:string;style?:CSSProperties}):ReactElement;
