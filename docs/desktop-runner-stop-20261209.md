@@ -1,3 +1,13 @@
+# Owner correction: rejected runner history
+
+The later owner correction Sentinel_14d059dc86448191a3f31f3ee7af603b supersedes prior approvals. The Site132 composed desktop film02972c57 and its reverse/derived actor treatments are REJECTED FOR RUNNER REUSE: they introduce two clear runner shapes. Prior publication/QA records remain historical facts, not current owner acceptance. Do not use them as approved migration or fallback media.
+
+Only the authorized raw nativeHD source79bc94ca4ec2700637bbe2b4e151e6b1f57fb166921d93f797df6e5bdd392ce8 may supply the unblurred person. Use chronologicalraw0–112, then that same exact112photograph with lighting-only changes. Original blurred H is permitted before reveal only; never sharpen H or add zoom while blurred. No second actor/portrait, body warp or after-stop reframing. Desktop uses a desktop projection fromraw, not any phone output.
+
+Current phone45a451ca… and its controller/crop/timing remain FROZEN in the live preview under explicit instruction. This is not approval for reuse of bridged/replacement-portrait phone drafts or for production migration. The separately in-flight one-runner phone video is standalone review only, not authorized for installation. This task changes no phone renderer or production/Vercel/customer service.
+
+The new single-raw desktop treatment is pending source/render/real-wheel verification. Do not publish an unverified treatment or roll back to the rejected composition. The copy-only LDL change is separate. Native publication receipts must identify what actually ships.
+
 # Desktop runner: stop once, keep that exact frame
 
 The owner's requirement is no framing movement after the photographed runner stops. Desktop previously used the older845-frame composed controller and runtime camera. It now uses the exact approved1920×1080 desktop composition: SHA256 `02972c572a931b2393b695ebc26838865bf9eaf3985ce80ad8d5740aa7cfa419`,253native24fps pictures,3759802bytes. The file is byte-identical to the Library desktop film; no regenerated actor, grade, upscaling, new zoom or replacement portrait.

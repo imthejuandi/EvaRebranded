@@ -1,3 +1,15 @@
+# Owner correction: rejected runner history
+
+The later owner correction Sentinel_14d059dc86448191a3f31f3ee7af603b supersedes prior approvals. The Site132 composed desktop film02972c57 and its reverse/derived actor treatments are REJECTED FOR RUNNER REUSE: they introduce two clear runner shapes. Prior publication/QA records remain historical facts, not current owner acceptance. Do not use them as approved migration or fallback media.
+
+Only the authorized raw nativeHD source79bc94ca4ec2700637bbe2b4e151e6b1f57fb166921d93f797df6e5bdd392ce8 may supply the unblurred person. Use chronologicalraw0–112, then that same exact112photograph with lighting-only changes. Original blurred H is permitted before reveal only; never sharpen H or add zoom while blurred. No second actor/portrait, body warp or after-stop reframing. Desktop uses a desktop projection fromraw, not any phone output.
+
+Current phone45a451ca… and its controller/crop/timing remain FROZEN in the live preview under explicit instruction. This is not approval for reuse of bridged/replacement-portrait phone drafts or for production migration. The separately in-flight one-runner phone video is standalone review only, not authorized for installation. This task changes no phone renderer or production/Vercel/customer service.
+
+The new single-raw desktop treatment is pending source/render/real-wheel verification. Do not publish an unverified treatment or roll back to the rejected composition. The copy-only LDL change is separate. Native publication receipts must identify what actually ships.
+
+Acceptance registry: [current runner reuse authority](runner-reuse-authority-20261209.json). This supersedes older approved-media assumptions below without deleting deployment history.
+
 # Runner source and packaging handoff for the migration workstream
 
 This is the bounded runner handoff, not the broader approved-rebrand inventory. The latest authoritative native version, UI commit, deployment and package are recorded in [stronger-stop release](mobile-stronger-stop-release-20261209.json). A later documentation-only Git HEAD is not the deployed UI source. Existing review project: `appgprj_6ae2409926cc819180f1453af398551d`, public audience. No production repository, evahealth.es, DNS, Vercel production, backend/customer/staff data, uploads or checkout was changed.

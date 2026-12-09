@@ -1,0 +1,61 @@
+{
+  "status": "OWNER_SUPERSESSION_RECORDED_NEW_DESKTOP_PENDING",
+  "authority": "Sentinel_14d059dc86448191a3f31f3ee7af603b",
+  "rawInput": {
+    "library": "libfile_fde3_f-5f5adedaa0bc8191baf5779c4f230b9d_25e21860d5188191a0b9abc00eb7f61e",
+    "sha256": "79bc94ca4ec2700637bbe2b4e151e6b1f57fb166921d93f797df6e5bdd392ce8",
+    "nativeRaster": [
+      1920,
+      1080
+    ],
+    "fps": 24,
+    "retainedPersonFrames": [
+      0,
+      112
+    ],
+    "role": "ONLY_UNBLURRED_PERSON_SOURCE"
+  },
+  "rejectedForRunnerReuse": [
+    {
+      "sha256": "02972c572a931b2393b695ebc26838865bf9eaf3985ce80ad8d5740aa7cfa419",
+      "role": "Site132 composed forward",
+      "reason": "Duplicated clear-runner seam; old approval superseded"
+    },
+    {
+      "sha256": "23a3dcdf2b42cc946e996056802c49d7f579c060f83e1c17215dd7aa7c733688",
+      "role": "Lossless reverse derivative of rejectedcomposition",
+      "reason": "Contaminated personsource"
+    },
+    {
+      "sha256": "92d31e4c159f0c3aa66c81d418aee1d711f5f2f08c0a22466fc2de54a42c5789",
+      "role": "CompatibleH264 reverse of rejectedcomposition",
+      "reason": "Contaminated personsource"
+    },
+    {
+      "family": "looped-original-20261208/continuous-845.mp4 and prior bridges/replacementportraits",
+      "reason": "No new source approval; exclude from approved runner migration/fallback manifest"
+    },
+    {
+      "family": "mobile bridged/replacement-portrait drafts and unapproved single-runnerphone candidate",
+      "reason": "No installation/reuse approval; preservecurrentlivephone separately"
+    }
+  ],
+  "currentPhoneProtected": {
+    "sha256": "45a451ca2f3601279eb6d3e2367be07085fc8342486a94dd087d4a72d19c0a77",
+    "runtime": "UNCHANGED_BY_EXPLICIT_SCOPE",
+    "migrationAcceptance": "NOT_ESTABLISHED_BY_OLD_DEPLOYMENT_OR_THIS_TASK"
+  },
+  "permittedReferences": [
+    {
+      "role": "Original blurred opening only",
+      "sha256": "9b825d8bc8dfdf1c2a36328012da1cd323685a028a497805e82983235874d63a"
+    },
+    {
+      "role": "Lightingpalette only from provably empty background samples",
+      "prohibited": "No donorpersonpixels or portraitswap"
+    }
+  ],
+  "historyRetained": true,
+  "approvedNewRunnerDeliveries": [],
+  "productionApproved": false
+}
