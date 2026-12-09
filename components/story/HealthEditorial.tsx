@@ -1,5 +1,4 @@
 'use client';
-import {HealthStorySection} from './HealthStorySection';
 import {BiologicalAgeSection} from './BiologicalAgeSection';
 import { LifestylePassage } from './LifestylePassage';
 import { MethodJourney } from './MethodJourney';
@@ -9,7 +8,6 @@ export function HealthEditorial({ calm = false }: {
     calm?: boolean;
 }) {
     return <>
- <HealthStorySection calm={calm}/>
  <BiologicalAgeSection/>
  <MethodJourney calm={calm}/>
  <StoryScenePassage kind="life" calm={calm}/>
