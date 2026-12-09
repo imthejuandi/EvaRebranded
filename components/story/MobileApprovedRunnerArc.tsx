@@ -8,6 +8,7 @@ import {signalStart} from '@/lib/runner-signals';
 import {signalTravelMs} from './runner-signal-clock';
 import {mobileApprovedPose,mobileEntryRegistration,mobileHandoffRegistration,MOBILE_HANDOFF_FRAMES} from './mobile-approved-framing';
 import media from './mobile-approved-source.json';
+import {endpointAt} from './runner-selected-a-camera';
 import './mobile-approved-runner.css';
 
 type Beat='hero'|'outro'|'entry'|'approach'|'question'|'backlight'|'evidence'|'reverse'|'return'|'exit';
@@ -17,8 +18,8 @@ const ease5=(n:number)=>{const t=clamp(n);return t*t*t*(10+t*(-15+6*t));};
 type Registration={scale:number;x:number;y:number};
 const identity:Registration={scale:1,x:0,y:0};
 
-/** Phone-only controller. The approved file owns its complete authored move.
- * Its source plane never animates, stretches or receives another optical zoom. */
+/** Phone-only controller. The exact approved film owns its authored move;
+ * a late uniform stage registration lands on the approved original B02 crop. */
 export function MobileApprovedRunnerArc({onBypass}:{onBypass?:(jump:boolean)=>void}){
  const {locale}=useSiteLanguage(),copy=reportUnderstanding[locale];
  const layer=useRef<HTMLDivElement>(null),plane=useRef<HTMLDivElement>(null);
@@ -36,7 +37,7 @@ export function MobileApprovedRunnerArc({onBypass}:{onBypass?:(jump:boolean)=>vo
   let entryStarted=0,entrySeekAt=0,lastVClock=-1,lastRClock=-1,lastNativeV=-Infinity,lastNativeR=-Infinity,epoch=0;
   let lockedHeight:number|null=null,lockedWidth=0,returnStarted=0,returnClock=-1;const forwardBlobURLs=new Set<string>(),blobURLs:string[]=[],localTried=new Set<HTMLVideoElement>();
   let w=stage.clientWidth,h=stage.clientHeight,top=root.getBoundingClientRect().top+scrollY;
-  let at=0,outroMS=0,readAt=0,lightAt=0,lightFrom=0,lightTo=0,lightMix=0;
+  let at=0,outroMS=0,readAt=0,questionLeadAt=0,questionLeadAlpha=0,lightAt=0,lightFrom=0,lightTo=0,lightMix=0;
   let vReady=false,rReady=false,imgReady=false,frame=0,lastForward=-1,lastReverse=-1,lastPictureAt=0;
   let holdPending=false,outgoing:HTMLVideoElement|null=null,heroVideo:HTMLVideoElement|null=null;
   let gate:97|195|292=97,gateAbs:number|null=null,lastH:number|null=null,hCycle=0,entryAt=0,entryDeadline=0;
@@ -81,7 +82,7 @@ export function MobileApprovedRunnerArc({onBypass}:{onBypass?:(jump:boolean)=>vo
    w=stage.clientWidth;h=stage.clientHeight;top=root.getBoundingClientRect().top+scrollY;
    if(lockedHeight!==null&&lockedWidth!==w){lockedHeight=h;lockedWidth=w;}
    const pose=mobileApprovedPose(w,lockedHeight??h);
-   const b={scale:pose.scale*1.25038831935,x:pose.x+pose.scale*(-160.456608739),y:pose.y+pose.scale*555.518575371};
+   const b=endpointAt(w,lockedHeight??h);
    Object.assign(img.style,{width:'1920px',height:'1080px',transformOrigin:'0 0',transform:'translate3d('+b.x+'px,'+b.y+'px,0) scale('+b.scale+')'});
    el.dataset.backlightPose=JSON.stringify(b);
    // Extend only the exact photograph's empty top row. Its own plane is
@@ -93,9 +94,17 @@ export function MobileApprovedRunnerArc({onBypass}:{onBypass?:(jump:boolean)=>vo
     const cx=cv.getContext('2d');if(cx&&height>0){cx.setTransform(ratio,0,0,ratio,0,0);cx.drawImage(img,0,0,1920,1,b.x,0,1920*b.scale,height);}
    }
    p.style.width='1080px';p.style.height='1920px';
-   p.style.transform='translate3d('+pose.x+'px,'+pose.y+'px,0) scale('+pose.scale+')';
-   el.dataset.cameraPose=JSON.stringify(pose);
+   projectMovie(frame,pose);
    root.style.height=(h+2)+'px';
+  };
+  // v124's exact original B02 crop is the landing authority. Only the
+  // final two native seconds guide the unchanged film to that projection.
+  const projectMovie=(f:number,start=mobileApprovedPose(w,lockedHeight??h))=>{
+   const b=endpointAt(w,lockedHeight??h),scale=b.scale/1.25038831935;
+   const end={scale,x:b.x-scale*(-160.456608739),y:b.y-scale*555.518575371};
+   const u=ease5((f-102)/48),pose={scale:start.scale+(end.scale-start.scale)*u,x:start.x+(end.x-start.x)*u,y:start.y+(end.y-start.y)*u};
+   p.style.transform='translate3d('+pose.x+'px,'+pose.y+'px,0) scale('+pose.scale+')';
+   el.dataset.cameraPose=JSON.stringify(pose);el.dataset.landingProgress=String(u);
   };
   const setReading=(qa:number,ea:number)=>{
    el.style.setProperty('--mobile-q',String(qa));el.style.setProperty('--mobile-e',String(ea));
@@ -106,7 +115,7 @@ export function MobileApprovedRunnerArc({onBypass}:{onBypass?:(jump:boolean)=>vo
   const setLight=(mix:number)=>{
    lightMix=clamp(mix);const photoAlpha=ease5(clamp((lightMix-.12)/.76));if(lightGroup.current)lightGroup.current.style.opacity=String(photoAlpha);el.dataset.photoOpacity=String(photoAlpha);el.dataset.lightProgress=String(lightMix);
    if(veil.current)veil.current.style.opacity=String(.52*Math.sin(Math.PI*lightMix)**2);
-   if(beat==='question')setReading(ease((performance.now()-readAt)/350),0);
+   if(beat==='question')setReading(ease((performance.now()-questionLeadAt)/350),0);
    else if(beat==='evidence'||beat==='exit')setReading(0,1);
    else if(beat==='backlight')setReading(1-ease(lightMix/.38),ease((lightMix-.2)/.8));
    else setReading(0,0);
@@ -147,7 +156,7 @@ export function MobileApprovedRunnerArc({onBypass}:{onBypass?:(jump:boolean)=>vo
    }else if(hard&&(target==='reverse'||target==='forward'&&v.error)){
     // This is the original held photograph decoded from the approved movie,
     // never the rejected relit portrait. It stays in this scene, not a detour.
-    if(still.current)still.current.style.opacity='1';r.style.opacity='0';v.style.opacity='1';el.dataset.heldPhotoAuthority='approved-question-still';setBeat('question');readAt=performance.now()-350;setLight(0);setReading(1,0);reveal(true);
+    frame=150;projectMovie(frame);if(still.current)still.current.style.opacity='1';r.style.opacity='0';v.style.opacity='1';el.dataset.heldPhotoAuthority='approved-question-still';setBeat('question');readAt=performance.now()-350;questionLeadAt=readAt;setLight(0);setReading(1,0);reveal(true);
    }
    if(hard&&reason==='video-paused'&&(target==='forward'||target==='reverse'))void localCopy(target==='reverse'?r:v);
    sync();if(!hard)schedule();
@@ -179,7 +188,7 @@ export function MobileApprovedRunnerArc({onBypass}:{onBypass?:(jump:boolean)=>vo
    pendingEntry=pendingReverse=incomingPainted=retrying=hardRecovery=recoveryAllowsLeave=false;entryReprimes=0;playingForward=playingReverse=false;lockedHeight=null;
    if(still.current)still.current.style.opacity='0';
    if(systemTop)topHold=performance.now()+1500;
-   setBeat('hero');v.style.opacity='1';r.style.opacity='0';v.style.filter='none';frame=0;
+   questionLeadAt=questionLeadAlpha=0;setBeat('hero');v.style.opacity='1';r.style.opacity='0';v.style.filter='none';frame=0;
    setLight(0);setReading(0,0);foregroundAt(0);signal(null);reveal(false);restoreRegistration();sync();measure();prepare();
   };
   const bypass=(jump:boolean)=>{
@@ -189,14 +198,14 @@ export function MobileApprovedRunnerArc({onBypass}:{onBypass?:(jump:boolean)=>vo
   };
   skip.current=()=>bypass(true);
   const picture=(f:number,mode:'forward'|'reverse')=>{
-   frame=f;el.dataset.mediaFrame=String(f);el.dataset.playbackMode=mode;
+   frame=f;projectMovie(f);el.dataset.mediaFrame=String(f);el.dataset.playbackMode=mode;
    el.dataset.sourceIdentity=mode==='reverse'?(r.currentSrc||r.src):(v.currentSrc||v.src);
    const sigma=mode==='forward'&&beat==='approach'?8*(1-ease5(f/MOBILE_HANDOFF_FRAMES)):0;
    v.style.filter=sigma>0?'blur('+sigma+'px)':'none';el.dataset.sourceDefocus=String(sigma);
   };
   const questionAuthority=()=>{
-   holdPending=false;delete el.dataset.pendingHold;const clockFrame=Math.max(150,Math.min(173,Math.floor(v.currentTime*24)));el.dataset.heldClockFrame=String(clockFrame);el.dataset.heldPacketFrame=lastPresentedForwardFrame===null?'unavailable':String(lastPresentedForwardFrame);el.dataset.heldPhotoAuthority='owned-source-150-173';picture(frame>=150&&frame<=173?frame:clockFrame,'forward');setBeat('question');readAt=performance.now();v.pause();v.style.filter='none';
-   v.style.opacity='1';r.style.opacity='0';retrying=false;hardRecovery=false;setLight(0);setReading(0,0);sync();r.preload='auto';schedule();
+   holdPending=false;delete el.dataset.pendingHold;const clockFrame=Math.max(150,Math.min(173,Math.floor(v.currentTime*24)));el.dataset.heldClockFrame=String(clockFrame);el.dataset.heldPacketFrame=lastPresentedForwardFrame===null?'unavailable':String(lastPresentedForwardFrame);el.dataset.heldPhotoAuthority='owned-source-150-173';picture(frame>=150&&frame<=173?frame:clockFrame,'forward');setBeat('question');readAt=performance.now();questionLeadAt=readAt-questionLeadAlpha*350;v.pause();v.style.filter='none';
+   v.style.opacity='1';r.style.opacity='0';retrying=false;hardRecovery=false;setLight(0);setReading(ease(questionLeadAlpha),0);sync();r.preload='auto';schedule();
   };
   const finishReturn=()=>{
    setBeat('hero');reveal(false);foregroundAt(0);signal(null);restoreRegistration();retrying=false;lockedHeight=null;sync();measure();
@@ -301,6 +310,7 @@ export function MobileApprovedRunnerArc({onBypass}:{onBypass?:(jump:boolean)=>vo
    if(beat==='return'){picture(f,'forward');return;}
    if(beat!=='approach')return;
    picture(f,'forward');
+   questionLeadAlpha=clamp((time-145/24)/.35);setReading(ease(questionLeadAlpha),0);
    if(outgoing){
     // Both photographic layers use this SAME native-frame camera clock.
     // Previously H stayed at M0 while the incoming movie was already zooming.
@@ -344,10 +354,10 @@ export function MobileApprovedRunnerArc({onBypass}:{onBypass?:(jump:boolean)=>vo
     if(now-entryStarted>3000&&!retrying)recover('video-loading','forward',false);
     if(now>entryDeadline)recover('video-loading','forward');
    }
-   if(beat==='question')setReading(ease((now-readAt)/350),0);
+   if(beat==='question')setReading(ease((now-questionLeadAt)/350),0);
    if(beat==='backlight'){
     const u=clamp((now-lightAt)/1200);setLight(lightFrom+(lightTo-lightFrom)*ease5(u));
-    if(u>=1){if(lightTo===1){setBeat('evidence');readAt=now;setReading(0,1);}else{setBeat('question');readAt=now-350;setReading(1,0);}sync();}
+    if(u>=1){if(lightTo===1){setBeat('evidence');readAt=now;setReading(0,1);}else{setBeat('question');readAt=now-350;questionLeadAt=readAt;setReading(1,0);}sync();}
    }
    if(beat==='return'&&!hardRecovery){
     if(!at&&outgoing&&!outgoing.paused&&outgoing.readyState>=2&&Math.abs(outgoing.currentTime-returnClock)>.015)at=now;

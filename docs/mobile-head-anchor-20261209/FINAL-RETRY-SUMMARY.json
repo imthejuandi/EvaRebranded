@@ -1,0 +1,1023 @@
+{
+  "bindingStable": true,
+  "checksPassed": 14,
+  "cases": [
+    {
+      "name": "chromium-denial-en",
+      "checks": [
+        {
+          "name": "Denied playback stays in same scene without automatic onward jump",
+          "pass": true,
+          "data": {
+            "t": 3589.5999999940395,
+            "y": 2,
+            "visibility": "visible",
+            "arc": {
+              "mobileRunner": "true",
+              "arcMode": "trigger",
+              "arcBeat": "hero",
+              "arcCut": "original",
+              "lightOriginFrame": "approved-B02",
+              "backlightSource": "/art/runner-scroll/review-b02/hold-native.png",
+              "backlightPose": "{\"scale\":0.69,\"x\":-176.0999999999999,\"y\":112.7}",
+              "cameraPose": "{\"scale\":0.5284102872737175,\"x\":-63.79939890814444,\"y\":-40.56985678263587}",
+              "landingProgress": "0",
+              "photoOpacity": "0",
+              "lightProgress": "0",
+              "readingShade": "0",
+              "retryVisible": "true",
+              "direction": "forward",
+              "recoveryReason": "playback-not-allowed",
+              "mediaState": "retry",
+              "ownerLiveHandoff": "false"
+            },
+            "video": {
+              "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/a06a6db5-98d5-46af-8db7-84d7e9c74056.mp4",
+              "time": 0,
+              "paused": true,
+              "seeking": false,
+              "ready": 4,
+              "rate": 1,
+              "alpha": 0.001,
+              "natural": [
+                1080,
+                1920
+              ]
+            },
+            "reverse": {
+              "src": "https://cdn.jsdelivr.net/gh/imthejuandi/EvaRebranded@6fa812f059d79c81393e9cb0efc18a3d51d1a534/public/art/runner-scroll/mobile-approved-20261208/approach-reverse.mp4",
+              "time": 0,
+              "paused": true,
+              "seeking": false,
+              "ready": 4,
+              "rate": 1,
+              "alpha": 0,
+              "natural": [
+                1080,
+                1920
+              ]
+            },
+            "hero": {
+              "src": "http://127.0.0.1:4318/art/runner-athletic-60-mobile.mp4",
+              "time": 2.0422,
+              "paused": false,
+              "seeking": false,
+              "ready": 4,
+              "rate": 1,
+              "alpha": 1,
+              "natural": [
+                864,
+                1080
+              ]
+            },
+            "images": [
+              {
+                "src": "http://127.0.0.1:4318/art/runner-scroll/mobile-approved-20261208/hold-150.png",
+                "alpha": 0,
+                "complete": true,
+                "natural": [
+                  1080,
+                  1920
+                ],
+                "rect": {
+                  "x": -63.799400329589844,
+                  "y": -40.56985855102539,
+                  "w": 570.6831665039062,
+                  "h": 1014.5477905273438,
+                  "bottom": 973.9779319763184
+                }
+              },
+              {
+                "src": "http://127.0.0.1:4318/art/runner-scroll/review-b02/hold-native.png",
+                "alpha": 0,
+                "complete": true,
+                "natural": [
+                  1920,
+                  1080
+                ],
+                "rect": {
+                  "x": -176.10000610351562,
+                  "y": 112.69999694824219,
+                  "w": 1324.800048828125,
+                  "h": 745.2000122070312,
+                  "bottom": 857.9000091552734
+                }
+              }
+            ],
+            "buttons": [
+              {
+                "action": "retry",
+                "text": "Play animation",
+                "disabled": false,
+                "alpha": 1
+              },
+              {
+                "action": "next",
+                "text": "See the data",
+                "disabled": true,
+                "alpha": 0
+              },
+              {
+                "action": "skip",
+                "text": "Skip animation",
+                "alpha": 1
+              }
+            ],
+            "reportCinematic": "true",
+            "headings": [],
+            "locked": false
+          }
+        },
+        {
+          "name": "Manual Play calls SAME native video from trusted input dispatch",
+          "pass": true,
+          "data": {
+            "denied": {
+              "t": 3038.2999999821186,
+              "nodeID": 2,
+              "mobile": true,
+              "reverse": false,
+              "source": "https://d2ol7oe51mr4n9.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/a06a6db5-98d5-46af-8db7-84d7e9c74056.mp4",
+              "ready": 4,
+              "time": 0,
+              "muted": true,
+              "activation": {
+                "active": true,
+                "ever": true
+              },
+              "trustedInput": {
+                "type": "touchmove",
+                "t": 3037.899999976158,
+                "phase": "hero",
+                "trusted": true,
+                "target": "DIV"
+              },
+              "stack": "Error\n    at HTMLMediaElement.play (<anonymous>:16:374)\n    at kt (http://127.0.0.1:4318/_next/static/chunks/ScrollStory-v3BYLBV3.js:5:90592)\n    at Gt (http://127.0.0.1:4318/_next/static/chunks/ScrollStory-v3BYLBV3.js:5:94886)\n    at sn (http://127.0.0.1:4318/_next/static/chunks/ScrollStory-v3BYLBV3.js:5:99328)\n    at HTMLDivElement.un (http://127.0.0.1:4318/_next/static/chunks/ScrollStory-v3BYLBV3.js:5:100310)",
+              "result": "NotAllowedError",
+              "message": "QA forced async first-forward rejection regardless of activation",
+              "settled": 3039.2999999821186
+            },
+            "manual": [
+              {
+                "t": 3779.699999988079,
+                "nodeID": 2,
+                "mobile": true,
+                "reverse": false,
+                "source": "https://d2ol7oe51mr4n9.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/a06a6db5-98d5-46af-8db7-84d7e9c74056.mp4",
+                "ready": 1,
+                "time": 0.010416,
+                "muted": true,
+                "activation": {
+                  "active": true,
+                  "ever": true
+                },
+                "trustedInput": {
+                  "type": "pointerup",
+                  "t": 3765.899999976158,
+                  "phase": "hero",
+                  "trusted": true,
+                  "target": "BUTTON",
+                  "action": "retry"
+                },
+                "stack": "Error\n    at HTMLMediaElement.play (<anonymous>:16:374)\n    at kt (http://127.0.0.1:4318/_next/static/chunks/ScrollStory-v3BYLBV3.js:5:90592)\n    at Gt (http://127.0.0.1:4318/_next/static/chunks/ScrollStory-v3BYLBV3.js:5:94886)\n    at bn (http://127.0.0.1:4318/_next/static/chunks/ScrollStory-v3BYLBV3.js:5:102683)\n    at HTMLButtonElement.xn (http://127.0.0.1:4318/_next/static/chunks/ScrollStory-v3BYLBV3.js:5:102920)",
+                "result": "resolved",
+                "settled": 3873.2999999821186
+              }
+            ]
+          }
+        },
+        {
+          "name": "Question freezes approved authentic held-photo interval",
+          "pass": true,
+          "data": {
+            "allowed": {
+              "first": 150,
+              "last": 173,
+              "clockSeconds": [
+                6.25,
+                7.253
+              ],
+              "authority": "Approved same-source held photograph; literal last-rVFC150 remains separate diagnostic"
+            },
+            "heldClock": 150,
+            "strictNative150": {
+              "pass": true,
+              "latest": {
+                "t": 12675.7,
+                "nodeID": 2,
+                "kind": "forward",
+                "media": 6.25,
+                "frame": 150,
+                "expected": 12692.4,
+                "rate": 1,
+                "paused": false,
+                "seeking": false,
+                "alpha": 1,
+                "phase": "approach"
+              },
+              "video": {
+                "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/a06a6db5-98d5-46af-8db7-84d7e9c74056.mp4",
+                "time": 6.2621,
+                "paused": true,
+                "seeking": false,
+                "ready": 4,
+                "rate": 1,
+                "alpha": 1,
+                "natural": [
+                  1080,
+                  1920
+                ]
+              },
+              "scope": "Strict last-native-packet150; diagnostic only. A stale seeking packet may precede successful canonical seeked/two-paint settle in WebKit. Never equated with canonical clock."
+            },
+            "events": [
+              {
+                "t": 3873.2999999821186,
+                "nodeID": 2,
+                "kind": "forward",
+                "type": "playing",
+                "time": 0.066,
+                "ready": 4,
+                "paused": false,
+                "seeking": false,
+                "error": null
+              },
+              {
+                "t": 6431.5999999940395,
+                "nodeID": 2,
+                "kind": "forward",
+                "type": "seeking",
+                "time": 0.010416,
+                "ready": 1,
+                "paused": false,
+                "seeking": true,
+                "error": null
+              },
+              {
+                "t": 6431.5999999940395,
+                "nodeID": 2,
+                "kind": "forward",
+                "type": "waiting",
+                "time": 0.010416,
+                "ready": 1,
+                "paused": false,
+                "seeking": true,
+                "error": null
+              },
+              {
+                "t": 6458.199999988079,
+                "nodeID": 2,
+                "kind": "forward",
+                "type": "seeked",
+                "time": 0.0108,
+                "ready": 4,
+                "paused": false,
+                "seeking": false,
+                "error": null
+              },
+              {
+                "t": 6458.199999988079,
+                "nodeID": 2,
+                "kind": "forward",
+                "type": "playing",
+                "time": 0.0108,
+                "ready": 4,
+                "paused": false,
+                "seeking": false,
+                "error": null
+              },
+              {
+                "t": 12710.59999999404,
+                "nodeID": 2,
+                "kind": "forward",
+                "type": "pause",
+                "time": 6.2621,
+                "ready": 4,
+                "paused": true,
+                "seeking": false,
+                "error": null
+              }
+            ],
+            "video": {
+              "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/a06a6db5-98d5-46af-8db7-84d7e9c74056.mp4",
+              "time": 6.2621,
+              "paused": true,
+              "seeking": false,
+              "ready": 4,
+              "rate": 1,
+              "alpha": 1,
+              "natural": [
+                1080,
+                1920
+              ]
+            }
+          }
+        },
+        {
+          "name": "Second fresh gesture completes original B02 lighting",
+          "pass": true,
+          "data": {
+            "t": 14847.59999999404,
+            "y": 2,
+            "visibility": "visible",
+            "arc": {
+              "mobileRunner": "true",
+              "arcMode": "trigger",
+              "arcBeat": "evidence",
+              "arcCut": "live",
+              "lightOriginFrame": "approved-B02",
+              "backlightSource": "/art/runner-scroll/review-b02/hold-native.png",
+              "backlightPose": "{\"scale\":0.69,\"x\":-176.0999999999999,\"y\":112.7}",
+              "cameraPose": "{\"scale\":0.5518285714302645,\"x\":-87.55545882301264,\"y\":-193.8510218499547}",
+              "landingProgress": "1",
+              "photoOpacity": "1",
+              "lightProgress": "1",
+              "readingShade": "1",
+              "retryVisible": "false",
+              "direction": "forward",
+              "recoveryReason": "playback-not-allowed",
+              "mediaState": "retry",
+              "ownerLiveHandoff": "false",
+              "heroNativeFrame": "292",
+              "entryGate": "292",
+              "heroRegistration": "{\"scale\":1.0114524393704116,\"x\":-1.8436420896249572,\"y\":-8.900921759707416}",
+              "entryHeroNativeFrame": "292",
+              "entrySourceFrame": "0",
+              "presentationAuthority": "native-rvfc",
+              "mediaFrame": "150",
+              "playbackMode": "forward",
+              "sourceIdentity": "https://d2ol7oe51mr4n9.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/a06a6db5-98d5-46af-8db7-84d7e9c74056.mp4",
+              "sourceDefocus": "0",
+              "entryOpacity": "1",
+              "handoffCameraFrame": "12",
+              "handoffProgress": "1",
+              "heldClockFrame": "150",
+              "heldPacketFrame": "150",
+              "heldPhotoAuthority": "owned-source-150-173"
+            },
+            "video": {
+              "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/a06a6db5-98d5-46af-8db7-84d7e9c74056.mp4",
+              "time": 6.2621,
+              "paused": true,
+              "seeking": false,
+              "ready": 4,
+              "rate": 1,
+              "alpha": 1,
+              "natural": [
+                1080,
+                1920
+              ]
+            },
+            "reverse": {
+              "src": "https://cdn.jsdelivr.net/gh/imthejuandi/EvaRebranded@6fa812f059d79c81393e9cb0efc18a3d51d1a534/public/art/runner-scroll/mobile-approved-20261208/approach-reverse.mp4",
+              "time": 0.010416,
+              "paused": true,
+              "seeking": false,
+              "ready": 4,
+              "rate": 1,
+              "alpha": 0,
+              "natural": [
+                1080,
+                1920
+              ]
+            },
+            "hero": {
+              "src": "http://127.0.0.1:4318/art/runner-athletic-60-mobile.mp4",
+              "time": 0.3724,
+              "paused": true,
+              "seeking": false,
+              "ready": 4,
+              "rate": 1,
+              "alpha": 1,
+              "natural": [
+                864,
+                1080
+              ]
+            },
+            "images": [
+              {
+                "src": "http://127.0.0.1:4318/art/runner-scroll/mobile-approved-20261208/hold-150.png",
+                "alpha": 0,
+                "complete": true,
+                "natural": [
+                  1080,
+                  1920
+                ],
+                "rect": {
+                  "x": -87.55545806884766,
+                  "y": -193.8510284423828,
+                  "w": 595.974853515625,
+                  "h": 1059.5108642578125,
+                  "bottom": 865.6598358154297
+                }
+              },
+              {
+                "src": "http://127.0.0.1:4318/art/runner-scroll/review-b02/hold-native.png",
+                "alpha": 1,
+                "complete": true,
+                "natural": [
+                  1920,
+                  1080
+                ],
+                "rect": {
+                  "x": -176.10000610351562,
+                  "y": 112.69999694824219,
+                  "w": 1324.800048828125,
+                  "h": 745.2000122070312,
+                  "bottom": 857.9000091552734
+                }
+              }
+            ],
+            "buttons": [
+              {
+                "action": "retry",
+                "text": "Play animation",
+                "disabled": false,
+                "alpha": 0
+              },
+              {
+                "action": "next",
+                "text": "Back to the question",
+                "disabled": false,
+                "alpha": 1
+              },
+              {
+                "action": "skip",
+                "text": "Skip animation",
+                "alpha": 1
+              }
+            ],
+            "reportCinematic": "true",
+            "headings": [
+              "Feeling well doesn\u2019t always tell the whole story."
+            ],
+            "locked": false
+          }
+        },
+        {
+          "name": "Actual approved incoming source advances before held photo",
+          "pass": true,
+          "data": {
+            "packets": 148,
+            "first": {
+              "t": 6492.7,
+              "nodeID": 2,
+              "kind": "forward",
+              "media": 0.041667,
+              "frame": 1,
+              "expected": 6492.6,
+              "rate": 1,
+              "paused": false,
+              "seeking": false,
+              "alpha": 0.00508777,
+              "phase": "approach"
+            },
+            "last": {
+              "t": 12642.4,
+              "nodeID": 2,
+              "kind": "forward",
+              "media": 6.208333,
+              "frame": 149,
+              "expected": 12659,
+              "rate": 1,
+              "paused": false,
+              "seeking": false,
+              "alpha": 1,
+              "phase": "approach"
+            },
+            "strictEntry": {
+              "pass": true,
+              "scope": "Strict early-presentation completeness diagnostic; no fallback clock is relabeled as a native packet."
+            }
+          }
+        },
+        {
+          "name": "No rejected generated backlight becomes visible",
+          "pass": true,
+          "data": [
+            {
+              "src": "http://127.0.0.1:4318/art/runner-scroll/review-b02/hold-native.png",
+              "sha256": "4ce20dce98f0c7c179631c640361f903eaa96cb386cf2ff915805b878da297af"
+            }
+          ]
+        },
+        {
+          "name": "All observed forward/reverse native packets remain1x",
+          "pass": true,
+          "data": {
+            "forwardReversePackets": 215
+          }
+        }
+      ]
+    },
+    {
+      "name": "webkit-denial-es",
+      "checks": [
+        {
+          "name": "Denied playback stays in same scene without automatic onward jump",
+          "pass": true,
+          "data": {
+            "t": 3047,
+            "y": 2,
+            "visibility": "visible",
+            "arc": {
+              "mobileRunner": "true",
+              "arcMode": "trigger",
+              "arcBeat": "hero",
+              "arcCut": "original",
+              "lightOriginFrame": "approved-B02",
+              "backlightSource": "/art/runner-scroll/review-b02/hold-native.png",
+              "backlightPose": "{\"scale\":0.69,\"x\":-176.0999999999999,\"y\":112.7}",
+              "cameraPose": "{\"scale\":0.5284102872737175,\"x\":-63.79939890814444,\"y\":-40.56985678263587}",
+              "landingProgress": "0",
+              "photoOpacity": "0",
+              "lightProgress": "0",
+              "readingShade": "0",
+              "retryVisible": "true",
+              "direction": "forward",
+              "recoveryReason": "playback-not-allowed",
+              "mediaState": "retry",
+              "ownerLiveHandoff": "false"
+            },
+            "video": {
+              "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/a06a6db5-98d5-46af-8db7-84d7e9c74056.mp4",
+              "time": 0,
+              "paused": true,
+              "seeking": false,
+              "ready": 4,
+              "rate": 1,
+              "alpha": 0.001,
+              "natural": [
+                1080,
+                1920
+              ]
+            },
+            "reverse": {
+              "src": "https://cdn.jsdelivr.net/gh/imthejuandi/EvaRebranded@6fa812f059d79c81393e9cb0efc18a3d51d1a534/public/art/runner-scroll/mobile-approved-20261208/approach-reverse.mp4",
+              "time": 0,
+              "paused": true,
+              "seeking": false,
+              "ready": 4,
+              "rate": 1,
+              "alpha": 0,
+              "natural": [
+                1080,
+                1920
+              ]
+            },
+            "hero": {
+              "src": "http://127.0.0.1:4318/art/runner-athletic-60-mobile.mp4",
+              "time": 1.164785378,
+              "paused": false,
+              "seeking": false,
+              "ready": 4,
+              "rate": 1,
+              "alpha": 1,
+              "natural": [
+                864,
+                1080
+              ]
+            },
+            "images": [
+              {
+                "src": "http://127.0.0.1:4318/art/runner-scroll/mobile-approved-20261208/hold-150.png",
+                "alpha": 0,
+                "complete": true,
+                "natural": [
+                  1080,
+                  1920
+                ],
+                "rect": {
+                  "x": -63.799400329589844,
+                  "y": -40.56985855102539,
+                  "w": 570.68310546875,
+                  "h": 1014.5477905273438,
+                  "bottom": 973.9779319763184
+                }
+              },
+              {
+                "src": "http://127.0.0.1:4318/art/runner-scroll/review-b02/hold-native.png",
+                "alpha": 0,
+                "complete": true,
+                "natural": [
+                  1920,
+                  1080
+                ],
+                "rect": {
+                  "x": -176.10000610351562,
+                  "y": 112.69999694824219,
+                  "w": 1324.7999267578125,
+                  "h": 745.2000122070312,
+                  "bottom": 857.9000091552734
+                }
+              }
+            ],
+            "buttons": [
+              {
+                "action": "retry",
+                "text": "Reproducir animaci\u00f3n",
+                "disabled": false,
+                "alpha": 1
+              },
+              {
+                "action": "next",
+                "text": "Ver datos",
+                "disabled": true,
+                "alpha": 0
+              },
+              {
+                "action": "skip",
+                "text": "Saltar animaci\u00f3n",
+                "alpha": 1
+              }
+            ],
+            "reportCinematic": "true",
+            "headings": [],
+            "locked": false
+          }
+        },
+        {
+          "name": "Manual Play calls SAME native video from trusted input dispatch",
+          "pass": true,
+          "data": {
+            "denied": {
+              "t": 2714,
+              "nodeID": 1,
+              "mobile": true,
+              "reverse": false,
+              "source": "https://d2ol7oe51mr4n9.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/a06a6db5-98d5-46af-8db7-84d7e9c74056.mp4",
+              "ready": 4,
+              "time": 0,
+              "muted": true,
+              "activation": {
+                "active": true,
+                "ever": true
+              },
+              "trustedInput": {
+                "type": "touchmove",
+                "t": 2713,
+                "phase": "hero",
+                "trusted": true,
+                "target": "DIV"
+              },
+              "stack": "@web-inspector://bootstrap.js:31:383\nkt@http://127.0.0.1:4318/_next/static/chunks/ScrollStory-v3BYLBV3.js:5:90596\nGt@http://127.0.0.1:4318/_next/static/chunks/ScrollStory-v3BYLBV3.js:5:94888\nsn@http://127.0.0.1:4318/_next/static/chunks/ScrollStory-v3BYLBV3.js:5:99330\nun@http://127.0.0.1:4318/_next/static/chunks/ScrollStory-v3BYLBV3.js:5:100312",
+              "result": "NotAllowedError",
+              "message": "QA forced async first-forward rejection regardless of activation",
+              "settled": 2716
+            },
+            "manual": [
+              {
+                "t": 3322,
+                "nodeID": 1,
+                "mobile": true,
+                "reverse": false,
+                "source": "https://d2ol7oe51mr4n9.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/a06a6db5-98d5-46af-8db7-84d7e9c74056.mp4",
+                "ready": 4,
+                "time": 0.010416666666666666,
+                "muted": true,
+                "activation": {
+                  "active": true,
+                  "ever": true
+                },
+                "trustedInput": {
+                  "type": "pointerup",
+                  "t": 3315,
+                  "phase": "hero",
+                  "trusted": true,
+                  "target": "BUTTON",
+                  "action": "retry"
+                },
+                "stack": "@web-inspector://bootstrap.js:31:383\nkt@http://127.0.0.1:4318/_next/static/chunks/ScrollStory-v3BYLBV3.js:5:90596\nGt@http://127.0.0.1:4318/_next/static/chunks/ScrollStory-v3BYLBV3.js:5:94888\nbn@http://127.0.0.1:4318/_next/static/chunks/ScrollStory-v3BYLBV3.js:5:102685\nxn@http://127.0.0.1:4318/_next/static/chunks/ScrollStory-v3BYLBV3.js:5:102922",
+                "result": "resolved",
+                "settled": 3347
+              }
+            ]
+          }
+        },
+        {
+          "name": "Question freezes approved authentic held-photo interval",
+          "pass": true,
+          "data": {
+            "allowed": {
+              "first": 150,
+              "last": 173,
+              "clockSeconds": [
+                6.25,
+                7.253
+              ],
+              "authority": "Approved same-source held photograph; literal last-rVFC150 remains separate diagnostic"
+            },
+            "heldClock": 150,
+            "strictNative150": {
+              "pass": false,
+              "latest": {
+                "t": 11471,
+                "nodeID": 1,
+                "kind": "forward",
+                "media": 6.375,
+                "frame": 153,
+                "expected": 11471,
+                "rate": 1,
+                "paused": true,
+                "seeking": false,
+                "alpha": 1,
+                "phase": "approach"
+              },
+              "video": {
+                "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/a06a6db5-98d5-46af-8db7-84d7e9c74056.mp4",
+                "time": 6.255328385,
+                "paused": true,
+                "seeking": false,
+                "ready": 2,
+                "rate": 1,
+                "alpha": 1,
+                "natural": [
+                  1080,
+                  1920
+                ]
+              },
+              "scope": "Strict last-native-packet150; diagnostic only. A stale seeking packet may precede successful canonical seeked/two-paint settle in WebKit. Never equated with canonical clock."
+            },
+            "events": [
+              {
+                "t": 3395,
+                "nodeID": 1,
+                "kind": "forward",
+                "type": "waiting",
+                "time": 0.010416666666666666,
+                "ready": 2,
+                "paused": false,
+                "seeking": false,
+                "error": null
+              },
+              {
+                "t": 3396,
+                "nodeID": 1,
+                "kind": "forward",
+                "type": "seeked",
+                "time": 0.010416666666666666,
+                "ready": 2,
+                "paused": false,
+                "seeking": false,
+                "error": null
+              },
+              {
+                "t": 5154,
+                "nodeID": 1,
+                "kind": "forward",
+                "type": "seeking",
+                "time": 0.010416666666666666,
+                "ready": 2,
+                "paused": false,
+                "seeking": true,
+                "error": null
+              },
+              {
+                "t": 5200,
+                "nodeID": 1,
+                "kind": "forward",
+                "type": "seeked",
+                "time": 0.010672553,
+                "ready": 2,
+                "paused": false,
+                "seeking": false,
+                "error": null
+              },
+              {
+                "t": 6905,
+                "nodeID": 1,
+                "kind": "forward",
+                "type": "stalled",
+                "time": 1.7149594,
+                "ready": 2,
+                "paused": false,
+                "seeking": false,
+                "error": null
+              },
+              {
+                "t": 11452,
+                "nodeID": 1,
+                "kind": "forward",
+                "type": "pause",
+                "time": 6.255328385,
+                "ready": 2,
+                "paused": true,
+                "seeking": false,
+                "error": null
+              }
+            ],
+            "video": {
+              "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/a06a6db5-98d5-46af-8db7-84d7e9c74056.mp4",
+              "time": 6.255328385,
+              "paused": true,
+              "seeking": false,
+              "ready": 2,
+              "rate": 1,
+              "alpha": 1,
+              "natural": [
+                1080,
+                1920
+              ]
+            }
+          }
+        },
+        {
+          "name": "Second fresh gesture completes original B02 lighting",
+          "pass": true,
+          "data": {
+            "t": 13438,
+            "y": 2,
+            "visibility": "visible",
+            "arc": {
+              "mobileRunner": "true",
+              "arcMode": "trigger",
+              "arcBeat": "evidence",
+              "arcCut": "live",
+              "lightOriginFrame": "approved-B02",
+              "backlightSource": "/art/runner-scroll/review-b02/hold-native.png",
+              "backlightPose": "{\"scale\":0.69,\"x\":-176.0999999999999,\"y\":112.7}",
+              "cameraPose": "{\"scale\":0.5518285714302645,\"x\":-87.55545882301264,\"y\":-193.8510218499547}",
+              "landingProgress": "1",
+              "photoOpacity": "1",
+              "lightProgress": "1",
+              "readingShade": "1",
+              "retryVisible": "false",
+              "direction": "forward",
+              "recoveryReason": "playback-not-allowed",
+              "mediaState": "retry",
+              "ownerLiveHandoff": "false",
+              "heroNativeFrame": "195",
+              "entryGate": "195",
+              "heroRegistration": "{\"scale\":0.9930183226153684,\"x\":-1.1564117340510691,\"y\":-1.2415644805231523}",
+              "entryHeroNativeFrame": "195",
+              "entrySourceFrame": "0",
+              "presentationAuthority": "native-rvfc",
+              "mediaFrame": "153",
+              "playbackMode": "forward",
+              "sourceIdentity": "https://d2ol7oe51mr4n9.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/a06a6db5-98d5-46af-8db7-84d7e9c74056.mp4",
+              "sourceDefocus": "0",
+              "entryOpacity": "1",
+              "handoffCameraFrame": "12",
+              "handoffProgress": "1",
+              "heldClockFrame": "150",
+              "heldPacketFrame": "153",
+              "heldPhotoAuthority": "owned-source-150-173"
+            },
+            "video": {
+              "src": "https://d2ol7oe51mr4n9.cloudfront.net/user_32T91RZ0OoECK8muroAblQ9W1VR/a06a6db5-98d5-46af-8db7-84d7e9c74056.mp4",
+              "time": 6.255328385,
+              "paused": true,
+              "seeking": false,
+              "ready": 2,
+              "rate": 1,
+              "alpha": 1,
+              "natural": [
+                1080,
+                1920
+              ]
+            },
+            "reverse": {
+              "src": "https://cdn.jsdelivr.net/gh/imthejuandi/EvaRebranded@6fa812f059d79c81393e9cb0efc18a3d51d1a534/public/art/runner-scroll/mobile-approved-20261208/approach-reverse.mp4",
+              "time": 0.010416667,
+              "paused": true,
+              "seeking": false,
+              "ready": 4,
+              "rate": 1,
+              "alpha": 0,
+              "natural": [
+                1080,
+                1920
+              ]
+            },
+            "hero": {
+              "src": "http://127.0.0.1:4318/art/runner-athletic-60-mobile.mp4",
+              "time": 3.702421742,
+              "paused": true,
+              "seeking": false,
+              "ready": 4,
+              "rate": 1,
+              "alpha": 1,
+              "natural": [
+                864,
+                1080
+              ]
+            },
+            "images": [
+              {
+                "src": "http://127.0.0.1:4318/art/runner-scroll/mobile-approved-20261208/hold-150.png",
+                "alpha": 0,
+                "complete": true,
+                "natural": [
+                  1080,
+                  1920
+                ],
+                "rect": {
+                  "x": -87.55545806884766,
+                  "y": -193.8510284423828,
+                  "w": 595.974853515625,
+                  "h": 1059.5108642578125,
+                  "bottom": 865.6598358154297
+                }
+              },
+              {
+                "src": "http://127.0.0.1:4318/art/runner-scroll/review-b02/hold-native.png",
+                "alpha": 1,
+                "complete": true,
+                "natural": [
+                  1920,
+                  1080
+                ],
+                "rect": {
+                  "x": -176.10000610351562,
+                  "y": 112.69999694824219,
+                  "w": 1324.7999267578125,
+                  "h": 745.2000122070312,
+                  "bottom": 857.9000091552734
+                }
+              }
+            ],
+            "buttons": [
+              {
+                "action": "retry",
+                "text": "Reproducir animaci\u00f3n",
+                "disabled": false,
+                "alpha": 0
+              },
+              {
+                "action": "next",
+                "text": "Volver a la pregunta",
+                "disabled": false,
+                "alpha": 1
+              },
+              {
+                "action": "skip",
+                "text": "Saltar animaci\u00f3n",
+                "alpha": 1
+              }
+            ],
+            "reportCinematic": "true",
+            "headings": [
+              "Sentirte bien no siempre te cuenta toda la historia."
+            ],
+            "locked": false
+          }
+        },
+        {
+          "name": "Actual approved incoming source advances before held photo",
+          "pass": true,
+          "data": {
+            "packets": 146,
+            "first": {
+              "t": 5213,
+              "nodeID": 1,
+              "kind": "forward",
+              "media": 0.09375,
+              "frame": 2,
+              "expected": 5213,
+              "rate": 1,
+              "paused": false,
+              "seeking": false,
+              "alpha": 0.035494,
+              "phase": "approach"
+            },
+            "last": {
+              "t": 11330,
+              "nodeID": 1,
+              "kind": "forward",
+              "media": 6.208333,
+              "frame": 149,
+              "expected": 11330,
+              "rate": 1,
+              "paused": false,
+              "seeking": false,
+              "alpha": 1,
+              "phase": "approach"
+            },
+            "strictEntry": {
+              "pass": true,
+              "scope": "Strict early-presentation completeness diagnostic; no fallback clock is relabeled as a native packet."
+            }
+          }
+        },
+        {
+          "name": "No rejected generated backlight becomes visible",
+          "pass": true,
+          "data": [
+            {
+              "src": "http://127.0.0.1:4318/art/runner-scroll/review-b02/hold-native.png",
+              "sha256": "4ce20dce98f0c7c179631c640361f903eaa96cb386cf2ff915805b878da297af"
+            }
+          ]
+        },
+        {
+          "name": "All observed forward/reverse native packets remain1x",
+          "pass": true,
+          "data": {
+            "forwardReversePackets": 190
+          }
+        }
+      ]
+    }
+  ],
+  "controllerSHA256": "4952cee7036202a8fd624e03ba997ee1171467bceb674debe6217bbb89ffae2a"
+}

@@ -3964,5 +3964,23 @@
     },
     "release": "docs/runner-equal-handoff-release-20261208.json",
     "live_all36_compiled_hashes_match": true
+  },
+  "mobile_head_anchor_20261209": {
+    "status": "CHECKED_READY_FOR_NATIVE_REVIEW_PUBLICATION",
+    "document": "docs/mobile-head-anchor-20261209.md",
+    "sourceControllerSHA256": "4952cee7036202a8fd624e03ba997ee1171467bceb674debe6217bbb89ffae2a",
+    "oldCropAuthority": "e6b141da23350675dc7e83594408a25afe98d350",
+    "baselineUI": "7740deca63da1ebea2237a8c6918cb56771e51c4",
+    "integrationModel": "gpt-6.1-sol",
+    "normalPhoneFlows": 6,
+    "finalRetryAssertions": 14,
+    "actualRetainedHandoffPaints": 171,
+    "productChangedPaths": [
+      "components/story/MobileApprovedRunnerArc.tsx"
+    ],
+    "noNewCreditsOrFootage": true,
+    "productionMainVercelUnchanged": true,
+    "physicalIphoneVerified": false,
+    "next": "Publish exact checked build to same public review Site, verify live files, record new version/deployment/UI."
   }
 }

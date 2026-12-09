@@ -1,0 +1,88 @@
+{
+  "sourceSHA256": "4952cee7036202a8fd624e03ba997ee1171467bceb674debe6217bbb89ffae2a",
+  "changedPaths": [
+    "components/story/MobileApprovedRunnerArc.tsx"
+  ],
+  "build": "PASS final npm run build via existing hardlink low disk helper; Vite config restored exactly",
+  "normalFlows": {
+    "passed": 6,
+    "total": 6,
+    "viewports": [
+      [
+        320,
+        568
+      ],
+      [
+        393,
+        844
+      ],
+      [
+        430,
+        932
+      ]
+    ],
+    "locales": [
+      "en",
+      "es"
+    ],
+    "flow": "ordinary landing Q\u2192Next B02\u2192backQ\u2192reverse\u2192moving original hero"
+  },
+  "retry": {
+    "passed": 14,
+    "total": 14,
+    "engines": [
+      "Chromium EN",
+      "WebKit WPE ES"
+    ],
+    "bindingStable": true,
+    "evidence": "FINAL-RETRY-SUMMARY.json",
+    "scope": "Fresh final-source/build tests repeated by root after all product changes."
+  },
+  "desktop": {
+    "state": {
+      "mobile": false,
+      "selected": true,
+      "hero": true
+    },
+    "errors": [],
+    "scope": "Desktop initial rendered1440\u00d7900 plus unchanged source-path guard, not a full desktop movie regression."
+  },
+  "sourceGuards": "Only mobile controller changed; desktop, copy, lower sections, CSS, framing helper and exact movie/B02/hold bytes unchanged. FINAL-BINDING.json binds compiled/media source SHA256. git diff --check passes.",
+  "text": {
+    "nativeLeadMS": 208.333,
+    "measuredFirstInkAbove001ToFrame150MS": [
+      150,
+      167.4
+    ],
+    "monotoneAllSix": true,
+    "noQuestionAuthorityReset": true,
+    "noEarlyB02AllSix": true,
+    "accessibility": "Existing inert/aria hidden threshold retained until full legibility; Next waits held question"
+  },
+  "actualSeam": {
+    "paints": 171,
+    "index": "seam/index.json",
+    "immediateBeforeAtAfter": [
+      "0017.jpg",
+      "0018.jpg",
+      "0019.jpg"
+    ],
+    "scope": "Actual Chromium CDP received paints, not all unobserved/native device frames; root independently reviewed"
+  },
+  "fallbackResize": {
+    "pass": true,
+    "method": "Final-build ordinary393EN Q\u2192B02\u2192Q\u2192reverse; injected reverse error event at presented frame131 activates existing hard recovery/Qstill path, then viewport height844\u2192760 same width. Camera/backlight and landingProgress1 remain identical. This is event-path injection, not a native decoder failure.",
+    "before": "{\"scale\":0.5518285714302645,\"x\":-87.55545882301264,\"y\":-193.8510218499547}",
+    "after": "{\"scale\":0.5518285714302645,\"x\":-87.55545882301264,\"y\":-193.8510218499547}",
+    "oracleCorrection": "Initial QA mistakenly required data-media-frame150; dataset correctly retains last actual packet131 while internal frame150 owns Qstill projection. Retained initial result and corrected invariant without product changes."
+  },
+  "bindingLimits": "Six normal flows and171-paint seam precede final fallback-only internal frame=150 assignment; final rebuild/fallback height-resize smoke pass. Root additionally repeated14 retry assertions on final exact build with stable source/compiled bindings. Normal geometry/text path is unchanged by fallback assignment.",
+  "landmarks": "LANDMARKS.json manual exact-source projections; oldv124 endpointAt exact source authority. Different poses/flyaways retain residual. No face/crown pixel identity claim.",
+  "limitations": [
+    "No physical iPhone/Safari claim",
+    "No universal frame-perfect/smoothness certification",
+    "Desktop initial render and source guard only, no broad desktop movie rerun",
+    "No native publication or Git changes performed"
+  ],
+  "server": "Owned4318 left running for root teardown; all spawned browser test processes closed"
+}
