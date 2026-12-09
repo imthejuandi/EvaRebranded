@@ -38,7 +38,7 @@ export function MobileApprovedRunnerArc({onBypass}:{onBypass?:(jump:boolean)=>vo
   let lockedHeight:number|null=null,lockedWidth=0,returnStarted=0,returnClock=-1;const forwardBlobURLs=new Set<string>(),blobURLs:string[]=[],localTried=new Set<HTMLVideoElement>();
   let w=stage.clientWidth,h=stage.clientHeight,top=root.getBoundingClientRect().top+scrollY;
   let at=0,outroMS=0,readAt=0,questionLeadAt=0,questionLeadAlpha=0,lightAt=0,lightFrom=0,lightTo=0,lightMix=0;
-  let vReady=false,rReady=false,imgReady=false,frame=0,lastForward=-1,lastReverse=-1,lastPictureAt=0;
+  let vReady=false,rReady=false,imgReady=false,frame=0,lastForward=-1,lastReverse=-1,lastPictureAt=0,reverseCoverUntil=0;
   let holdPending=false,outgoing:HTMLVideoElement|null=null,heroVideo:HTMLVideoElement|null=null;
   let gate:97|195|292=97,gateAbs:number|null=null,lastH:number|null=null,hCycle=0,entryAt=0,entryDeadline=0;
   let registration:Registration={...identity},entryFrom:Registration={...identity},entryTo:Registration={...identity},returnFrom:Registration={...identity};
@@ -114,6 +114,9 @@ export function MobileApprovedRunnerArc({onBypass}:{onBypass?:(jump:boolean)=>vo
   };
   const setLight=(mix:number)=>{
    lightMix=clamp(mix);const photoAlpha=ease5(clamp((lightMix-.12)/.76));if(lightGroup.current)lightGroup.current.style.opacity=String(photoAlpha);el.dataset.photoOpacity=String(photoAlpha);el.dataset.lightProgress=String(lightMix);
+   // The moving/held field is black. Rejoin B02's existing reading field
+   // through its own photographic reveal; the photo, veil and timing stay intact.
+   el.style.setProperty('--mobile-field','rgb('+[4,16,14].map(channel=>channel*photoAlpha).join(',')+')');
    if(veil.current)veil.current.style.opacity=String(.52*Math.sin(Math.PI*lightMix)**2);
    if(beat==='question')setReading(ease((performance.now()-questionLeadAt)/350),0);
    else if(beat==='evidence'||beat==='exit')setReading(0,1);
@@ -327,10 +330,15 @@ export function MobileApprovedRunnerArc({onBypass}:{onBypass?:(jump:boolean)=>vo
    if(f===0&&!r.seeking)rReady=true;
    if(f!==lastReverse){lastPictureAt=performance.now();lastReverse=f;}
    if(beat!=='reverse')return;
-   if(pendingReverse){if(r.seeking||r.readyState<2||r.paused)return;pendingReverse=false;retrying=hardRecovery=false;r.style.opacity='1';v.style.opacity='0';if(still.current)still.current.style.opacity='0';
-    vReady=false;try{v.currentTime=.25/24;}catch{}
+   if(pendingReverse){if(r.seeking||r.readyState<2||r.paused)return;pendingReverse=false;retrying=hardRecovery=false;r.style.opacity='1';reverseCoverUntil=f+3;
     const hv=stage.querySelector<HTMLVideoElement>('[data-tracked-runner] video');if(hv){hv.pause();try{hv.currentTime=(gate+.25)/60;}catch{}}
     sync();}
+   // Keep the already painted Q surface while the reverse compositor warms.
+   // Rewinding its decoder on the first reverse packet can briefly clear it.
+   if(f>=reverseCoverUntil&&v.style.opacity!=='0'){
+    v.style.opacity='0';if(still.current)still.current.style.opacity='0';
+    vReady=false;try{v.currentTime=.25/24;}catch{}
+   }
    el.dataset.reverseTransportFrame=String(f);picture(150-f,'reverse');
    if(f>=150){r.pause();returnToHero();}
   };

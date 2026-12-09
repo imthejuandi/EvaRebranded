@@ -1,4 +1,4 @@
-.runner-arc.mobile-approved-runner-arc[data-arc-mode="trigger"]{--mobile-q:0;--mobile-e:0;background:#04100e;opacity:0}
+.runner-arc.mobile-approved-runner-arc[data-arc-mode="trigger"]{--mobile-q:0;--mobile-e:0;--mobile-field:#000;background:var(--mobile-field);opacity:0}
 .mobile-runner-plane{position:absolute;left:0;top:0;transform-origin:0 0;max-width:none;mask-image:linear-gradient(to bottom,transparent,#000 40px);will-change:transform}
 .mobile-runner-plane>video,.mobile-runner-plane>img{position:absolute;inset:0;display:block;width:1080px;height:1920px;max-width:none;max-height:none;object-fit:fill;pointer-events:none}
 .mobile-runner-plane>[data-mobile-runner-reverse],.mobile-runner-plane>[data-mobile-backlight]{opacity:0}
@@ -18,8 +18,8 @@
 .runner-arc.mobile-approved-runner-arc .runner-arc-evidence li p{font-size:16px;line-height:1.25;margin:0}
 .runner-arc.mobile-approved-runner-arc .runner-arc-evidence li a{display:inline-flex;align-items:center;min-height:32px;font-size:13px;color:#c6c6bd;text-decoration:underline;text-underline-offset:.2em}
 .runner-arc.mobile-approved-runner-arc .runner-arc-source{font-size:12px;line-height:1.4;color:#c6c6bd;margin:12px 0 0}
-.mobile-reading-ink{position:absolute;inset:0;z-index:2;pointer-events:none;opacity:max(var(--mobile-q),var(--mobile-e));background:linear-gradient(to bottom,transparent 66%,#04100e 90%)}
-.mobile-reading-ink::before{content:"";position:absolute;inset:0;opacity:var(--mobile-e);background:linear-gradient(to bottom,#04100e 185px,transparent 260px)}
+.mobile-reading-ink{position:absolute;inset:0;z-index:2;pointer-events:none;opacity:max(var(--mobile-q),var(--mobile-e));background:linear-gradient(to bottom,transparent 66%,var(--mobile-field) 90%)}
+.mobile-reading-ink::before{content:"";position:absolute;inset:0;opacity:var(--mobile-e);background:linear-gradient(to bottom,var(--mobile-field) 185px,transparent 260px)}
 .mobile-approved-controls button:disabled{visibility:hidden}
 .mobile-approved-controls{font-size:14px}
 @media(max-height:650px){
