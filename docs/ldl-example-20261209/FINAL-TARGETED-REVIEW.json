@@ -1,0 +1,1198 @@
+{
+  "verdict": "PASS",
+  "build": 12202,
+  "lens": "Targeted final-copy actual-render addendum; repository protocol fallback; no named installed skill execution",
+  "scope": "New EN results body at1440x900/320x568/393x844; EN accessible/reduced/no-script parity; restored EN/ES milestone titles at all3 sizes. Previous full review remains available separately.",
+  "copySHA256": {
+    "lib/site-content/signal-story-copy.ts": "9d380e6aff2df68004c2c8d2f16bb9d63249475b6aa663a290d5dc0b4c553af5",
+    "lib/site-content/health-story-copy.ts": "5d0067ab9bbdb893c6816ca588f8808c25f42e57437e7289cbf5a64196bc8638"
+  },
+  "passed": 34,
+  "total": 34,
+  "checks": [
+    {
+      "name": "en-1440x900 restored04/07/10 milestone titles",
+      "pass": true,
+      "evidence": [
+        "MONTH 01\n\nStart\n\nFirst results or previous labs.",
+        "MONTH 04\n\nReview + choose\n\nWhat changed?",
+        "MONTH 07\n\nReview + choose\n\nWhat matters now?",
+        "MONTH 10\n\nReview + choose\n\nWhat do you see over time?"
+      ]
+    },
+    {
+      "name": "en-1440x900 labels and text ranges fit horizontal measure",
+      "pass": true,
+      "evidence": [
+        {
+          "x": 48,
+          "y": 419.140625,
+          "w": 312,
+          "h": 123.546875,
+          "right": 360,
+          "bottom": 542.6875
+        },
+        {
+          "x": 392,
+          "y": 419.140625,
+          "w": 312,
+          "h": 123.546875,
+          "right": 704,
+          "bottom": 542.6875
+        },
+        {
+          "x": 736,
+          "y": 419.140625,
+          "w": 312,
+          "h": 123.546875,
+          "right": 1048,
+          "bottom": 542.6875
+        },
+        {
+          "x": 1080,
+          "y": 419.140625,
+          "w": 312,
+          "h": 123.546875,
+          "right": 1392,
+          "bottom": 542.6875
+        }
+      ]
+    },
+    {
+      "name": "en-1440x90090-day number and conditional introduction retained",
+      "pass": true,
+      "evidence": "Around 90 days can be a time to review your history. The rhythm depends on your circumstances."
+    },
+    {
+      "name": "en-1440x900 actual results frame100 exact wording",
+      "pass": true,
+      "evidence": {
+        "frame": "100",
+        "caption": {
+          "text": "If your LDL is above EVA’s range, is this a one-off result, or do other readings show the same?",
+          "rect": {
+            "x": 48,
+            "y": 621.03125,
+            "w": 310,
+            "h": 72,
+            "right": 358,
+            "bottom": 693.03125
+          },
+          "font": "\"EVA Hanken\", Arial, sans-serif",
+          "size": "16px",
+          "weight": "400",
+          "lineHeight": "24px",
+          "color": "rgb(190, 196, 187)",
+          "textRects": [
+            {
+              "x": 48,
+              "y": 622.03125,
+              "right": 338.203125,
+              "bottom": 643.03125,
+              "w": 290.203125,
+              "h": 21
+            },
+            {
+              "x": 48,
+              "y": 646.03125,
+              "right": 338.8125,
+              "bottom": 667.03125,
+              "w": 290.8125,
+              "h": 21
+            },
+            {
+              "x": 48,
+              "y": 670.03125,
+              "right": 120.71875,
+              "bottom": 691.03125,
+              "w": 72.71875,
+              "h": 21
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "en-1440x90016px/24px three-line body fully visible",
+      "pass": true,
+      "evidence": {
+        "text": "If your LDL is above EVA’s range, is this a one-off result, or do other readings show the same?",
+        "rect": {
+          "x": 48,
+          "y": 621.03125,
+          "w": 310,
+          "h": 72,
+          "right": 358,
+          "bottom": 693.03125
+        },
+        "font": "\"EVA Hanken\", Arial, sans-serif",
+        "size": "16px",
+        "weight": "400",
+        "lineHeight": "24px",
+        "color": "rgb(190, 196, 187)",
+        "textRects": [
+          {
+            "x": 48,
+            "y": 622.03125,
+            "right": 338.203125,
+            "bottom": 643.03125,
+            "w": 290.203125,
+            "h": 21
+          },
+          {
+            "x": 48,
+            "y": 646.03125,
+            "right": 338.8125,
+            "bottom": 667.03125,
+            "w": 290.8125,
+            "h": 21
+          },
+          {
+            "x": 48,
+            "y": 670.03125,
+            "right": 120.71875,
+            "bottom": 691.03125,
+            "w": 72.71875,
+            "h": 21
+          }
+        ]
+      }
+    },
+    {
+      "name": "en-1440x900 exact accessible results wording",
+      "pass": true,
+      "evidence": "- region \"Understand the signals from your body. From data. To your life.\":\n  - button \"Resume animation\" [pressed]\n  - navigation \"Signal chapters\":\n    - 'button \"First panel: Your first reference point.\"': First panel\n    - 'button \"Results: A specific question.\"': Results\n    - 'button \"Your choice: Repeat or explore further.\"': Your choice\n    - 'button \"Each quarter: Your panel can change.\"': Each quarter\n  - heading \"Understand the signals from your body. From data. To your life.\" [level=2]\n  - list:\n    - listitem:\n      - heading \"Your first reference point.\" [level=3]\n      - paragraph: Your first panel includes LDL cholesterol. That result stays in your history.\n    - listitem:\n      - heading \"A specific question.\" [level=3]\n      - paragraph: If your LDL is above EVA’s range, is this a one-off result, or do other readings show the same?\n    - listitem:\n      - heading \"Repeat or explore further.\" [level=3]\n      - list:\n        - listitem: Retest LDL\n        - listitem: Explore an expanded panel\n      - paragraph: You can measure LDL again to see how it changes, or choose an expanded panel with ApoB to better understand your cholesterol profile.\n    - listitem:\n      - heading \"Your panel can change.\" [level=3]\n      - paragraph: Each quarter, you can repeat your panel or choose another based on what you want to understand."
+    },
+    {
+      "name": "es-1440x900 restored04/07/10 milestone titles",
+      "pass": true,
+      "evidence": [
+        "MES 01\n\nEmpieza\n\nPrimeros resultados o analíticas anteriores.",
+        "MES 04\n\nRevisa y elige\n\n¿Qué cambió?",
+        "MES 07\n\nRevisa y elige\n\n¿Qué te importa ahora?",
+        "MES 10\n\nRevisa y elige\n\n¿Qué ves con el tiempo?"
+      ]
+    },
+    {
+      "name": "es-1440x900 labels and text ranges fit horizontal measure",
+      "pass": true,
+      "evidence": [
+        {
+          "x": 48,
+          "y": 443.140625,
+          "w": 312,
+          "h": 148.34375,
+          "right": 360,
+          "bottom": 591.484375
+        },
+        {
+          "x": 392,
+          "y": 443.140625,
+          "w": 312,
+          "h": 148.34375,
+          "right": 704,
+          "bottom": 591.484375
+        },
+        {
+          "x": 736,
+          "y": 443.140625,
+          "w": 312,
+          "h": 148.34375,
+          "right": 1048,
+          "bottom": 591.484375
+        },
+        {
+          "x": 1080,
+          "y": 443.140625,
+          "w": 312,
+          "h": 148.34375,
+          "right": 1392,
+          "bottom": 591.484375
+        }
+      ]
+    },
+    {
+      "name": "es-1440x90090-day number and conditional introduction retained",
+      "pass": true,
+      "evidence": "Unos 90 días pueden ser un momento para revisar tu historial. El ritmo depende de tu situación."
+    },
+    {
+      "name": "en-320x568 restored04/07/10 milestone titles",
+      "pass": true,
+      "evidence": [
+        "MONTH 01\n\nStart\n\nFirst results or previous labs.",
+        "MONTH 04\n\nReview + choose\n\nWhat changed?",
+        "MONTH 07\n\nReview + choose\n\nWhat matters now?",
+        "MONTH 10\n\nReview + choose\n\nWhat do you see over time?"
+      ]
+    },
+    {
+      "name": "en-320x568 labels and text ranges fit horizontal measure",
+      "pass": true,
+      "evidence": [
+        {
+          "x": 24,
+          "y": 490.390625,
+          "w": 272,
+          "h": 108.984375,
+          "right": 296,
+          "bottom": 599.375
+        },
+        {
+          "x": 24,
+          "y": 599.375,
+          "w": 272,
+          "h": 108.984375,
+          "right": 296,
+          "bottom": 708.359375
+        },
+        {
+          "x": 24,
+          "y": 708.359375,
+          "w": 272,
+          "h": 108.984375,
+          "right": 296,
+          "bottom": 817.34375
+        },
+        {
+          "x": 24,
+          "y": 817.34375,
+          "w": 272,
+          "h": 79.984375,
+          "right": 296,
+          "bottom": 897.328125
+        }
+      ]
+    },
+    {
+      "name": "en-320x56890-day number and conditional introduction retained",
+      "pass": true,
+      "evidence": "Around 90 days can be a time to review your history. The rhythm depends on your circumstances."
+    },
+    {
+      "name": "en-320x568 actual results frame100 exact wording",
+      "pass": true,
+      "evidence": {
+        "frame": "100",
+        "caption": {
+          "text": "If your LDL is above EVA’s range, is this a one-off result, or do other readings show the same?",
+          "rect": {
+            "x": 24,
+            "y": 338.15625,
+            "w": 272,
+            "h": 72,
+            "right": 296,
+            "bottom": 410.15625
+          },
+          "font": "\"EVA Hanken\", Arial, sans-serif",
+          "size": "16px",
+          "weight": "400",
+          "lineHeight": "24px",
+          "color": "rgb(190, 196, 187)",
+          "textRects": [
+            {
+              "x": 24,
+              "y": 339.15625,
+              "right": 271.8125,
+              "bottom": 360.15625,
+              "w": 247.8125,
+              "h": 21
+            },
+            {
+              "x": 24,
+              "y": 363.15625,
+              "right": 250.8125,
+              "bottom": 384.15625,
+              "w": 226.8125,
+              "h": 21
+            },
+            {
+              "x": 24,
+              "y": 387.15625,
+              "right": 203.09375,
+              "bottom": 408.15625,
+              "w": 179.09375,
+              "h": 21
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "en-320x56816px/24px three-line body fully visible",
+      "pass": true,
+      "evidence": {
+        "text": "If your LDL is above EVA’s range, is this a one-off result, or do other readings show the same?",
+        "rect": {
+          "x": 24,
+          "y": 338.15625,
+          "w": 272,
+          "h": 72,
+          "right": 296,
+          "bottom": 410.15625
+        },
+        "font": "\"EVA Hanken\", Arial, sans-serif",
+        "size": "16px",
+        "weight": "400",
+        "lineHeight": "24px",
+        "color": "rgb(190, 196, 187)",
+        "textRects": [
+          {
+            "x": 24,
+            "y": 339.15625,
+            "right": 271.8125,
+            "bottom": 360.15625,
+            "w": 247.8125,
+            "h": 21
+          },
+          {
+            "x": 24,
+            "y": 363.15625,
+            "right": 250.8125,
+            "bottom": 384.15625,
+            "w": 226.8125,
+            "h": 21
+          },
+          {
+            "x": 24,
+            "y": 387.15625,
+            "right": 203.09375,
+            "bottom": 408.15625,
+            "w": 179.09375,
+            "h": 21
+          }
+        ]
+      }
+    },
+    {
+      "name": "en-320x568 exact accessible results wording",
+      "pass": true,
+      "evidence": "- region \"Understand the signals from your body. From data. To your life.\":\n  - button \"Resume animation\" [pressed]\n  - navigation \"Signal chapters\":\n    - 'button \"First panel: Your first reference point.\"': First panel\n    - 'button \"Results: A specific question.\"': Results\n    - 'button \"Your choice: Repeat or explore further.\"': Your choice\n    - 'button \"Each quarter: Your panel can change.\"': Each quarter\n  - heading \"Understand the signals from your body. From data. To your life.\" [level=2]\n  - list:\n    - listitem:\n      - heading \"Your first reference point.\" [level=3]\n      - paragraph: Your first panel includes LDL cholesterol. That result stays in your history.\n    - listitem:\n      - heading \"A specific question.\" [level=3]\n      - paragraph: If your LDL is above EVA’s range, is this a one-off result, or do other readings show the same?\n    - listitem:\n      - heading \"Repeat or explore further.\" [level=3]\n      - list:\n        - listitem: Retest LDL\n        - listitem: Explore an expanded panel\n      - paragraph: You can measure LDL again to see how it changes, or choose an expanded panel with ApoB to better understand your cholesterol profile.\n    - listitem:\n      - heading \"Your panel can change.\" [level=3]\n      - paragraph: Each quarter, you can repeat your panel or choose another based on what you want to understand."
+    },
+    {
+      "name": "es-320x568 restored04/07/10 milestone titles",
+      "pass": true,
+      "evidence": [
+        "MES 01\n\nEmpieza\n\nPrimeros resultados o analíticas anteriores.",
+        "MES 04\n\nRevisa y elige\n\n¿Qué cambió?",
+        "MES 07\n\nRevisa y elige\n\n¿Qué te importa ahora?",
+        "MES 10\n\nRevisa y elige\n\n¿Qué ves con el tiempo?"
+      ]
+    },
+    {
+      "name": "es-320x568 labels and text ranges fit horizontal measure",
+      "pass": true,
+      "evidence": [
+        {
+          "x": 24,
+          "y": 490.171875,
+          "w": 272,
+          "h": 133.78125,
+          "right": 296,
+          "bottom": 623.953125
+        },
+        {
+          "x": 24,
+          "y": 623.953125,
+          "w": 272,
+          "h": 108.984375,
+          "right": 296,
+          "bottom": 732.9375
+        },
+        {
+          "x": 24,
+          "y": 732.9375,
+          "w": 272,
+          "h": 108.984375,
+          "right": 296,
+          "bottom": 841.921875
+        },
+        {
+          "x": 24,
+          "y": 841.921875,
+          "w": 272,
+          "h": 79.984375,
+          "right": 296,
+          "bottom": 921.90625
+        }
+      ]
+    },
+    {
+      "name": "es-320x56890-day number and conditional introduction retained",
+      "pass": true,
+      "evidence": "Unos 90 días pueden ser un momento para revisar tu historial. El ritmo depende de tu situación."
+    },
+    {
+      "name": "en-393x844 restored04/07/10 milestone titles",
+      "pass": true,
+      "evidence": [
+        "MONTH 01\n\nStart\n\nFirst results or previous labs.",
+        "MONTH 04\n\nReview + choose\n\nWhat changed?",
+        "MONTH 07\n\nReview + choose\n\nWhat matters now?",
+        "MONTH 10\n\nReview + choose\n\nWhat do you see over time?"
+      ]
+    },
+    {
+      "name": "en-393x844 labels and text ranges fit horizontal measure",
+      "pass": true,
+      "evidence": [
+        {
+          "x": 24,
+          "y": 513.015625,
+          "w": 345,
+          "h": 108.984375,
+          "right": 369,
+          "bottom": 622
+        },
+        {
+          "x": 24,
+          "y": 622,
+          "w": 345,
+          "h": 108.984375,
+          "right": 369,
+          "bottom": 730.984375
+        },
+        {
+          "x": 24,
+          "y": 730.984375,
+          "w": 345,
+          "h": 108.984375,
+          "right": 369,
+          "bottom": 839.96875
+        },
+        {
+          "x": 24,
+          "y": 839.96875,
+          "w": 345,
+          "h": 79.984375,
+          "right": 369,
+          "bottom": 919.953125
+        }
+      ]
+    },
+    {
+      "name": "en-393x84490-day number and conditional introduction retained",
+      "pass": true,
+      "evidence": "Around 90 days can be a time to review your history. The rhythm depends on your circumstances."
+    },
+    {
+      "name": "en-393x844 actual results frame100 exact wording",
+      "pass": true,
+      "evidence": {
+        "frame": "100",
+        "caption": {
+          "text": "If your LDL is above EVA’s range, is this a one-off result, or do other readings show the same?",
+          "rect": {
+            "x": 24,
+            "y": 614.03125,
+            "w": 310,
+            "h": 72,
+            "right": 334,
+            "bottom": 686.03125
+          },
+          "font": "\"EVA Hanken\", Arial, sans-serif",
+          "size": "16px",
+          "weight": "400",
+          "lineHeight": "24px",
+          "color": "rgb(190, 196, 187)",
+          "textRects": [
+            {
+              "x": 24,
+              "y": 615.03125,
+              "right": 314.203125,
+              "bottom": 636.03125,
+              "w": 290.203125,
+              "h": 21
+            },
+            {
+              "x": 24,
+              "y": 639.03125,
+              "right": 314.8125,
+              "bottom": 660.03125,
+              "w": 290.8125,
+              "h": 21
+            },
+            {
+              "x": 24,
+              "y": 663.03125,
+              "right": 96.71875,
+              "bottom": 684.03125,
+              "w": 72.71875,
+              "h": 21
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "en-393x84416px/24px three-line body fully visible",
+      "pass": true,
+      "evidence": {
+        "text": "If your LDL is above EVA’s range, is this a one-off result, or do other readings show the same?",
+        "rect": {
+          "x": 24,
+          "y": 614.03125,
+          "w": 310,
+          "h": 72,
+          "right": 334,
+          "bottom": 686.03125
+        },
+        "font": "\"EVA Hanken\", Arial, sans-serif",
+        "size": "16px",
+        "weight": "400",
+        "lineHeight": "24px",
+        "color": "rgb(190, 196, 187)",
+        "textRects": [
+          {
+            "x": 24,
+            "y": 615.03125,
+            "right": 314.203125,
+            "bottom": 636.03125,
+            "w": 290.203125,
+            "h": 21
+          },
+          {
+            "x": 24,
+            "y": 639.03125,
+            "right": 314.8125,
+            "bottom": 660.03125,
+            "w": 290.8125,
+            "h": 21
+          },
+          {
+            "x": 24,
+            "y": 663.03125,
+            "right": 96.71875,
+            "bottom": 684.03125,
+            "w": 72.71875,
+            "h": 21
+          }
+        ]
+      }
+    },
+    {
+      "name": "en-393x844 exact accessible results wording",
+      "pass": true,
+      "evidence": "- region \"Understand the signals from your body. From data. To your life.\":\n  - button \"Resume animation\" [pressed]\n  - navigation \"Signal chapters\":\n    - 'button \"First panel: Your first reference point.\"': First panel\n    - 'button \"Results: A specific question.\"': Results\n    - 'button \"Your choice: Repeat or explore further.\"': Your choice\n    - 'button \"Each quarter: Your panel can change.\"': Each quarter\n  - heading \"Understand the signals from your body. From data. To your life.\" [level=2]\n  - list:\n    - listitem:\n      - heading \"Your first reference point.\" [level=3]\n      - paragraph: Your first panel includes LDL cholesterol. That result stays in your history.\n    - listitem:\n      - heading \"A specific question.\" [level=3]\n      - paragraph: If your LDL is above EVA’s range, is this a one-off result, or do other readings show the same?\n    - listitem:\n      - heading \"Repeat or explore further.\" [level=3]\n      - list:\n        - listitem: Retest LDL\n        - listitem: Explore an expanded panel\n      - paragraph: You can measure LDL again to see how it changes, or choose an expanded panel with ApoB to better understand your cholesterol profile.\n    - listitem:\n      - heading \"Your panel can change.\" [level=3]\n      - paragraph: Each quarter, you can repeat your panel or choose another based on what you want to understand."
+    },
+    {
+      "name": "es-393x844 restored04/07/10 milestone titles",
+      "pass": true,
+      "evidence": [
+        "MES 01\n\nEmpieza\n\nPrimeros resultados o analíticas anteriores.",
+        "MES 04\n\nRevisa y elige\n\n¿Qué cambió?",
+        "MES 07\n\nRevisa y elige\n\n¿Qué te importa ahora?",
+        "MES 10\n\nRevisa y elige\n\n¿Qué ves con el tiempo?"
+      ]
+    },
+    {
+      "name": "es-393x844 labels and text ranges fit horizontal measure",
+      "pass": true,
+      "evidence": [
+        {
+          "x": 24,
+          "y": 512.8125,
+          "w": 345,
+          "h": 133.78125,
+          "right": 369,
+          "bottom": 646.59375
+        },
+        {
+          "x": 24,
+          "y": 646.59375,
+          "w": 345,
+          "h": 108.984375,
+          "right": 369,
+          "bottom": 755.578125
+        },
+        {
+          "x": 24,
+          "y": 755.578125,
+          "w": 345,
+          "h": 108.984375,
+          "right": 369,
+          "bottom": 864.5625
+        },
+        {
+          "x": 24,
+          "y": 864.5625,
+          "w": 345,
+          "h": 79.984375,
+          "right": 369,
+          "bottom": 944.546875
+        }
+      ]
+    },
+    {
+      "name": "es-393x84490-day number and conditional introduction retained",
+      "pass": true,
+      "evidence": "Unos 90 días pueden ser un momento para revisar tu historial. El ritmo depende de tu situación."
+    },
+    {
+      "name": "en-1440x900-reduced.json exact visible/static and accessible wording",
+      "pass": true,
+      "evidence": {
+        "text": "02\nA specific question.\n\nIf your LDL is above EVA’s range, is this a one-off result, or do other readings show the same?",
+        "rect": {
+          "x": 745.25,
+          "y": 509.71875,
+          "w": 646.734375,
+          "h": 133.484375,
+          "right": 1391.984375,
+          "bottom": 643.203125
+        },
+        "font": "Arial, Helvetica, sans-serif",
+        "size": "16px",
+        "weight": "400",
+        "lineHeight": "24px",
+        "color": "rgb(243, 240, 232)",
+        "textRects": [
+          {
+            "x": 745.25,
+            "y": 529.71875,
+            "right": 759.25,
+            "bottom": 621.203125,
+            "w": 14,
+            "h": 91.484375
+          },
+          {
+            "x": 745.25,
+            "y": 535.71875,
+            "right": 752.25,
+            "bottom": 547.71875,
+            "w": 7,
+            "h": 12
+          },
+          {
+            "x": 752.25,
+            "y": 535.71875,
+            "right": 759.25,
+            "bottom": 547.71875,
+            "w": 7,
+            "h": 12
+          },
+          {
+            "x": 781.25,
+            "y": 529.71875,
+            "right": 1140.515625,
+            "bottom": 621.203125,
+            "w": 359.265625,
+            "h": 91.484375
+          },
+          {
+            "x": 781.25,
+            "y": 529.71875,
+            "right": 972.3125,
+            "bottom": 556.71875,
+            "w": 191.0625,
+            "h": 27
+          },
+          {
+            "x": 781.25,
+            "y": 571.515625,
+            "right": 1134.03125,
+            "bottom": 590.515625,
+            "w": 352.78125,
+            "h": 19
+          },
+          {
+            "x": 781.25,
+            "y": 597.859375,
+            "right": 1136.25,
+            "bottom": 616.859375,
+            "w": 355,
+            "h": 19
+          }
+        ]
+      }
+    },
+    {
+      "name": "en-320x568-reduced.json exact visible/static and accessible wording",
+      "pass": true,
+      "evidence": {
+        "text": "02\nA specific question.\n\nIf your LDL is above EVA’s range, is this a one-off result, or do other readings show the same?",
+        "rect": {
+          "x": 24,
+          "y": 627.234375,
+          "w": 272,
+          "h": 147.78125,
+          "right": 296,
+          "bottom": 775.015625
+        },
+        "font": "Arial, Helvetica, sans-serif",
+        "size": "16px",
+        "weight": "400",
+        "lineHeight": "24px",
+        "color": "rgb(243, 240, 232)",
+        "textRects": [
+          {
+            "x": 24,
+            "y": 646.234375,
+            "right": 38,
+            "bottom": 755.015625,
+            "w": 14,
+            "h": 108.78125
+          },
+          {
+            "x": 24,
+            "y": 652.234375,
+            "right": 31,
+            "bottom": 664.234375,
+            "w": 7,
+            "h": 12
+          },
+          {
+            "x": 31,
+            "y": 652.234375,
+            "right": 38,
+            "bottom": 664.234375,
+            "w": 7,
+            "h": 12
+          },
+          {
+            "x": 55,
+            "y": 646.234375,
+            "right": 296,
+            "bottom": 755.015625,
+            "w": 241,
+            "h": 108.78125
+          },
+          {
+            "x": 55,
+            "y": 646.234375,
+            "right": 230.140625,
+            "bottom": 671.234375,
+            "w": 175.140625,
+            "h": 25
+          },
+          {
+            "x": 55,
+            "y": 683.625,
+            "right": 291.875,
+            "bottom": 700.625,
+            "w": 236.875,
+            "h": 17
+          },
+          {
+            "x": 55,
+            "y": 708.421875,
+            "right": 293.0625,
+            "bottom": 725.421875,
+            "w": 238.0625,
+            "h": 17
+          },
+          {
+            "x": 55,
+            "y": 733.21875,
+            "right": 237.328125,
+            "bottom": 750.21875,
+            "w": 182.328125,
+            "h": 17
+          }
+        ]
+      }
+    },
+    {
+      "name": "en-320x568-noscript.json exact visible/static and accessible wording",
+      "pass": true,
+      "evidence": {
+        "text": "02\nA specific question.\n\nIf your LDL is above EVA’s range, is this a one-off result, or do other readings show the same?",
+        "rect": {
+          "x": 24,
+          "y": 435.828125,
+          "w": 272,
+          "h": 186.171875,
+          "right": 296,
+          "bottom": 622
+        },
+        "font": "Arial, Helvetica, sans-serif",
+        "size": "16px",
+        "weight": "400",
+        "lineHeight": "24px",
+        "color": "rgb(243, 240, 232)",
+        "textRects": [
+          {
+            "x": 24,
+            "y": 455.828125,
+            "right": 38,
+            "bottom": 600,
+            "w": 14,
+            "h": 144.171875
+          },
+          {
+            "x": 24,
+            "y": 461.828125,
+            "right": 31,
+            "bottom": 473.828125,
+            "w": 7,
+            "h": 12
+          },
+          {
+            "x": 31,
+            "y": 461.828125,
+            "right": 38,
+            "bottom": 473.828125,
+            "w": 7,
+            "h": 12
+          },
+          {
+            "x": 60,
+            "y": 455.828125,
+            "right": 296,
+            "bottom": 600,
+            "w": 236,
+            "h": 144.171875
+          },
+          {
+            "x": 60,
+            "y": 455.828125,
+            "right": 251.0625,
+            "bottom": 482.828125,
+            "w": 191.0625,
+            "h": 27
+          },
+          {
+            "x": 60,
+            "y": 497.625,
+            "right": 258.75,
+            "bottom": 516.625,
+            "w": 198.75,
+            "h": 19
+          },
+          {
+            "x": 60,
+            "y": 523.96875,
+            "right": 278.921875,
+            "bottom": 542.96875,
+            "w": 218.921875,
+            "h": 19
+          },
+          {
+            "x": 60,
+            "y": 550.3125,
+            "right": 284.921875,
+            "bottom": 569.3125,
+            "w": 224.921875,
+            "h": 19
+          },
+          {
+            "x": 60,
+            "y": 576.65625,
+            "right": 111.03125,
+            "bottom": 595.65625,
+            "w": 51.03125,
+            "h": 19
+          }
+        ]
+      }
+    },
+    {
+      "name": "source/recorded compiled bindings unchanged during matrix",
+      "pass": true
+    },
+    {
+      "name": "all102 current compiled assets unchanged during remaining review",
+      "pass": true,
+      "evidence": 102
+    },
+    {
+      "name": "all6 noncopy render/motion/layout inputs unchanged since previous review",
+      "pass": true
+    },
+    {
+      "name": "settled phone milestone headings have no clipping ancestor or running reveal",
+      "pass": true,
+      "evidence": [
+        {
+          "animations": [],
+          "titles": [
+            {
+              "text": "Start",
+              "rect": {
+                "x": 60,
+                "y": 119.328125,
+                "width": 236,
+                "height": 26.25,
+                "top": 119.328125,
+                "right": 296,
+                "bottom": 145.578125,
+                "left": 60
+              },
+              "font": "21px / 26.25px Arial, Helvetica, sans-serif",
+              "clips": []
+            },
+            {
+              "text": "Review + choose",
+              "rect": {
+                "x": 60,
+                "y": 228.3125,
+                "width": 236,
+                "height": 26.25,
+                "top": 228.3125,
+                "right": 296,
+                "bottom": 254.5625,
+                "left": 60
+              },
+              "font": "21px / 26.25px Arial, Helvetica, sans-serif",
+              "clips": []
+            },
+            {
+              "text": "Review + choose",
+              "rect": {
+                "x": 60,
+                "y": 337.296875,
+                "width": 236,
+                "height": 26.25,
+                "top": 337.296875,
+                "right": 296,
+                "bottom": 363.546875,
+                "left": 60
+              },
+              "font": "21px / 26.25px Arial, Helvetica, sans-serif",
+              "clips": []
+            },
+            {
+              "text": "Review + choose",
+              "rect": {
+                "x": 60,
+                "y": 446.28125,
+                "width": 236,
+                "height": 26.25,
+                "top": 446.28125,
+                "right": 296,
+                "bottom": 472.53125,
+                "left": 60
+              },
+              "font": "21px / 26.25px Arial, Helvetica, sans-serif",
+              "clips": []
+            }
+          ]
+        },
+        {
+          "animations": [],
+          "titles": [
+            {
+              "text": "Empieza",
+              "rect": {
+                "x": 60,
+                "y": 94.109375,
+                "width": 236,
+                "height": 26.25,
+                "top": 94.109375,
+                "right": 296,
+                "bottom": 120.359375,
+                "left": 60
+              },
+              "font": "21px / 26.25px Arial, Helvetica, sans-serif",
+              "clips": []
+            },
+            {
+              "text": "Revisa y elige",
+              "rect": {
+                "x": 60,
+                "y": 227.890625,
+                "width": 236,
+                "height": 26.25,
+                "top": 227.890625,
+                "right": 296,
+                "bottom": 254.140625,
+                "left": 60
+              },
+              "font": "21px / 26.25px Arial, Helvetica, sans-serif",
+              "clips": []
+            },
+            {
+              "text": "Revisa y elige",
+              "rect": {
+                "x": 60,
+                "y": 336.875,
+                "width": 236,
+                "height": 26.25,
+                "top": 336.875,
+                "right": 296,
+                "bottom": 363.125,
+                "left": 60
+              },
+              "font": "21px / 26.25px Arial, Helvetica, sans-serif",
+              "clips": []
+            },
+            {
+              "text": "Revisa y elige",
+              "rect": {
+                "x": 60,
+                "y": 445.859375,
+                "width": 236,
+                "height": 26.25,
+                "top": 445.859375,
+                "right": 296,
+                "bottom": 472.109375,
+                "left": 60
+              },
+              "font": "21px / 26.25px Arial, Helvetica, sans-serif",
+              "clips": []
+            }
+          ]
+        },
+        {
+          "animations": [],
+          "titles": [
+            {
+              "text": "Start",
+              "rect": {
+                "x": 60,
+                "y": 394.953125,
+                "width": 309,
+                "height": 26.25,
+                "top": 394.953125,
+                "right": 369,
+                "bottom": 421.203125,
+                "left": 60
+              },
+              "font": "21px / 26.25px Arial, Helvetica, sans-serif",
+              "clips": []
+            },
+            {
+              "text": "Review + choose",
+              "rect": {
+                "x": 60,
+                "y": 503.9375,
+                "width": 309,
+                "height": 26.25,
+                "top": 503.9375,
+                "right": 369,
+                "bottom": 530.1875,
+                "left": 60
+              },
+              "font": "21px / 26.25px Arial, Helvetica, sans-serif",
+              "clips": []
+            },
+            {
+              "text": "Review + choose",
+              "rect": {
+                "x": 60,
+                "y": 612.921875,
+                "width": 309,
+                "height": 26.25,
+                "top": 612.921875,
+                "right": 369,
+                "bottom": 639.171875,
+                "left": 60
+              },
+              "font": "21px / 26.25px Arial, Helvetica, sans-serif",
+              "clips": []
+            },
+            {
+              "text": "Review + choose",
+              "rect": {
+                "x": 60,
+                "y": 721.90625,
+                "width": 309,
+                "height": 26.25,
+                "top": 721.90625,
+                "right": 369,
+                "bottom": 748.15625,
+                "left": 60
+              },
+              "font": "21px / 26.25px Arial, Helvetica, sans-serif",
+              "clips": []
+            }
+          ]
+        },
+        {
+          "animations": [],
+          "titles": [
+            {
+              "text": "Empieza",
+              "rect": {
+                "x": 60,
+                "y": 369.75,
+                "width": 309,
+                "height": 26.25,
+                "top": 369.75,
+                "right": 369,
+                "bottom": 396,
+                "left": 60
+              },
+              "font": "21px / 26.25px Arial, Helvetica, sans-serif",
+              "clips": []
+            },
+            {
+              "text": "Revisa y elige",
+              "rect": {
+                "x": 60,
+                "y": 503.53125,
+                "width": 309,
+                "height": 26.25,
+                "top": 503.53125,
+                "right": 369,
+                "bottom": 529.78125,
+                "left": 60
+              },
+              "font": "21px / 26.25px Arial, Helvetica, sans-serif",
+              "clips": []
+            },
+            {
+              "text": "Revisa y elige",
+              "rect": {
+                "x": 60,
+                "y": 612.515625,
+                "width": 309,
+                "height": 26.25,
+                "top": 612.515625,
+                "right": 369,
+                "bottom": 638.765625,
+                "left": 60
+              },
+              "font": "21px / 26.25px Arial, Helvetica, sans-serif",
+              "clips": []
+            },
+            {
+              "text": "Revisa y elige",
+              "rect": {
+                "x": 60,
+                "y": 721.5,
+                "width": 309,
+                "height": 26.25,
+                "top": 721.5,
+                "right": 369,
+                "bottom": 747.75,
+                "left": 60
+              },
+              "font": "21px / 26.25px Arial, Helvetica, sans-serif",
+              "clips": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "retainedQualifications": [
+    "Original320px choice spacing qualification remains unchanged.",
+    "Caption title CSS500 still resolves Hanken Regular; no font changes.",
+    "Chromium/Linux only; physical devices/Safari/WebKit, screen-reader speech, all-frame motion and exhaustive dynamic-background contrast remain unverified.",
+    "No application edits, motion changes, build, commit or publication performed by reviewer.",
+    "Rejected runner bypassed; no runner approval."
+  ],
+  "images": [
+    "en-1440x900-reduced.png",
+    "en-1440x900-results.png",
+    "en-1440x900-rhythm-top.png",
+    "en-320x568-noscript.png",
+    "en-320x568-reduced.png",
+    "en-320x568-results.png",
+    "en-320x568-rhythm-bottom-settled.png",
+    "en-320x568-rhythm-bottom.png",
+    "en-320x568-rhythm-top.png",
+    "en-393x844-results.png",
+    "en-393x844-rhythm-bottom-settled.png",
+    "en-393x844-rhythm-bottom.png",
+    "en-393x844-rhythm-top.png",
+    "es-1440x900-rhythm-top.png",
+    "es-320x568-rhythm-bottom-settled.png",
+    "es-320x568-rhythm-bottom.png",
+    "es-320x568-rhythm-top.png",
+    "es-393x844-rhythm-bottom-settled.png",
+    "es-393x844-rhythm-bottom.png",
+    "es-393x844-rhythm-top.png"
+  ]
+}

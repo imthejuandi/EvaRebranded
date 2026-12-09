@@ -1,0 +1,1284 @@
+{
+  "verdict": "PASS",
+  "lens": "Independent actual-render UX, copy fit, typography, keyboard and fallback parity review using repository-protocol fallback; no installed EVA-preview-review/Impeccable skill claimed",
+  "candidate": "Candidate2 copy in compiled build56189; rejected old runner deliberately bypassed via direct#una-senal and not reviewed or accepted",
+  "date": "2026-12-09",
+  "copySHA256": {
+    "lib/site-content/signal-story-copy.ts": "a110d4675112481b67550d2d3a1f109b0e3137164d68011090f287124b308db3",
+    "lib/site-content/health-story-copy.ts": "fce68375260f1ba95c68d4bbf5d5014a33cc23514748fe2961292072dad0475c"
+  },
+  "profiles": [
+    "en-1440x900",
+    "es-1440x900",
+    "en-320x568",
+    "es-320x568",
+    "en-393x844",
+    "es-393x844"
+  ],
+  "pausedFrames": [
+    {
+      "id": "en-1440x900",
+      "frames": [
+        57,
+        100,
+        260,
+        476
+      ]
+    },
+    {
+      "id": "es-1440x900",
+      "frames": [
+        60,
+        100,
+        260,
+        476
+      ]
+    },
+    {
+      "id": "en-320x568",
+      "frames": [
+        54,
+        100,
+        260,
+        476
+      ]
+    },
+    {
+      "id": "es-320x568",
+      "frames": [
+        55,
+        100,
+        260,
+        476
+      ]
+    },
+    {
+      "id": "en-393x844",
+      "frames": [
+        53,
+        100,
+        260,
+        476
+      ]
+    },
+    {
+      "id": "es-393x844",
+      "frames": [
+        53,
+        100,
+        260,
+        476
+      ]
+    }
+  ],
+  "passed": 87,
+  "total": 87,
+  "assertions": [
+    {
+      "name": "en-1440x900 no page errors",
+      "pass": true,
+      "details": []
+    },
+    {
+      "name": "en-1440x900 no horizontal page overflow",
+      "pass": true,
+      "details": [
+        1440,
+        1440,
+        1440,
+        1440
+      ]
+    },
+    {
+      "name": "en-1440x900 beat1 actual caption/branch/control boxes contained",
+      "pass": true,
+      "details": {
+        "frame": "57",
+        "caption": {
+          "x": 48,
+          "y": 576,
+          "w": 310,
+          "h": 93.03125,
+          "right": 358,
+          "bottom": 669.03125
+        },
+        "branches": []
+      }
+    },
+    {
+      "name": "en-1440x900 beat1 all caption text ranges contained",
+      "pass": true,
+      "details": {
+        "title": "28px",
+        "body": "16px",
+        "bodyHeight": 48
+      }
+    },
+    {
+      "name": "en-1440x900 beat2 actual caption/branch/control boxes contained",
+      "pass": true,
+      "details": {
+        "frame": "100",
+        "caption": {
+          "x": 48,
+          "y": 576,
+          "w": 310,
+          "h": 117.03125,
+          "right": 358,
+          "bottom": 693.03125
+        },
+        "branches": []
+      }
+    },
+    {
+      "name": "en-1440x900 beat2 all caption text ranges contained",
+      "pass": true,
+      "details": {
+        "title": "28px",
+        "body": "16px",
+        "bodyHeight": 72
+      }
+    },
+    {
+      "name": "en-1440x900 beat3 actual caption/branch/control boxes contained",
+      "pass": true,
+      "details": {
+        "frame": "260",
+        "caption": {
+          "x": 48,
+          "y": 576,
+          "w": 310,
+          "h": 141.03125,
+          "right": 358,
+          "bottom": 717.03125
+        },
+        "branches": [
+          {
+            "x": 1003.75,
+            "y": 340.453125,
+            "w": 388.25,
+            "h": 31.09375,
+            "right": 1392,
+            "bottom": 371.546875
+          },
+          {
+            "x": 1003.75,
+            "y": 528.453125,
+            "w": 388.25,
+            "h": 31.09375,
+            "right": 1392,
+            "bottom": 559.546875
+          }
+        ]
+      }
+    },
+    {
+      "name": "en-1440x900 beat3 all caption text ranges contained",
+      "pass": true,
+      "details": {
+        "title": "28px",
+        "body": "16px",
+        "bodyHeight": 96
+      }
+    },
+    {
+      "name": "en-1440x900 beat4 actual caption/branch/control boxes contained",
+      "pass": true,
+      "details": {
+        "frame": "476",
+        "caption": {
+          "x": 48,
+          "y": 576,
+          "w": 310,
+          "h": 117.03125,
+          "right": 358,
+          "bottom": 693.03125
+        },
+        "branches": []
+      }
+    },
+    {
+      "name": "en-1440x900 beat4 all caption text ranges contained",
+      "pass": true,
+      "details": {
+        "title": "28px",
+        "body": "16px",
+        "bodyHeight": 72
+      }
+    },
+    {
+      "name": "en-1440x900 native keyboard selection and visible focus",
+      "pass": true,
+      "details": [
+        {
+          "chapter": "results",
+          "current": "step",
+          "outline": "rgb(233, 160, 103) solid 2px",
+          "offset": "5px",
+          "frame": "100"
+        },
+        {
+          "chapter": "choice",
+          "current": "step",
+          "outline": "rgb(233, 160, 103) solid 2px",
+          "offset": "5px",
+          "frame": "260"
+        },
+        {
+          "chapter": "quarter",
+          "current": "step",
+          "outline": "rgb(233, 160, 103) solid 2px",
+          "offset": "5px",
+          "frame": "476"
+        }
+      ]
+    },
+    {
+      "name": "en-1440x900 reduced exact full four-chapter transcript parity",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "en-1440x900 noscript exact full four-chapter transcript parity",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "en-1440x900 rhythm contains conditional90-day intro and01/04/07/10",
+      "pass": true,
+      "details": {
+        "heading": "When tolook again.",
+        "intro": "Around 90 days can be a time to review your history. The rhythm depends on your circumstances."
+      }
+    },
+    {
+      "name": "es-1440x900 no page errors",
+      "pass": true,
+      "details": []
+    },
+    {
+      "name": "es-1440x900 no horizontal page overflow",
+      "pass": true,
+      "details": [
+        1440,
+        1440,
+        1440,
+        1440
+      ]
+    },
+    {
+      "name": "es-1440x900 beat1 actual caption/branch/control boxes contained",
+      "pass": true,
+      "details": {
+        "frame": "60",
+        "caption": {
+          "x": 48,
+          "y": 576,
+          "w": 310,
+          "h": 93.03125,
+          "right": 358,
+          "bottom": 669.03125
+        },
+        "branches": []
+      }
+    },
+    {
+      "name": "es-1440x900 beat1 all caption text ranges contained",
+      "pass": true,
+      "details": {
+        "title": "28px",
+        "body": "16px",
+        "bodyHeight": 48
+      }
+    },
+    {
+      "name": "es-1440x900 beat2 actual caption/branch/control boxes contained",
+      "pass": true,
+      "details": {
+        "frame": "100",
+        "caption": {
+          "x": 48,
+          "y": 576,
+          "w": 310,
+          "h": 117.03125,
+          "right": 358,
+          "bottom": 693.03125
+        },
+        "branches": []
+      }
+    },
+    {
+      "name": "es-1440x900 beat2 all caption text ranges contained",
+      "pass": true,
+      "details": {
+        "title": "28px",
+        "body": "16px",
+        "bodyHeight": 72
+      }
+    },
+    {
+      "name": "es-1440x900 beat3 actual caption/branch/control boxes contained",
+      "pass": true,
+      "details": {
+        "frame": "260",
+        "caption": {
+          "x": 48,
+          "y": 576,
+          "w": 310,
+          "h": 141.03125,
+          "right": 358,
+          "bottom": 717.03125
+        },
+        "branches": [
+          {
+            "x": 1003.75,
+            "y": 340.453125,
+            "w": 388.25,
+            "h": 31.09375,
+            "right": 1392,
+            "bottom": 371.546875
+          },
+          {
+            "x": 1003.75,
+            "y": 528.453125,
+            "w": 388.25,
+            "h": 31.09375,
+            "right": 1392,
+            "bottom": 559.546875
+          }
+        ]
+      }
+    },
+    {
+      "name": "es-1440x900 beat3 all caption text ranges contained",
+      "pass": true,
+      "details": {
+        "title": "28px",
+        "body": "16px",
+        "bodyHeight": 96
+      }
+    },
+    {
+      "name": "es-1440x900 beat4 actual caption/branch/control boxes contained",
+      "pass": true,
+      "details": {
+        "frame": "476",
+        "caption": {
+          "x": 48,
+          "y": 576,
+          "w": 310,
+          "h": 93.03125,
+          "right": 358,
+          "bottom": 669.03125
+        },
+        "branches": []
+      }
+    },
+    {
+      "name": "es-1440x900 beat4 all caption text ranges contained",
+      "pass": true,
+      "details": {
+        "title": "28px",
+        "body": "16px",
+        "bodyHeight": 48
+      }
+    },
+    {
+      "name": "es-1440x900 native keyboard selection and visible focus",
+      "pass": true,
+      "details": [
+        {
+          "chapter": "results",
+          "current": "step",
+          "outline": "rgb(233, 160, 103) solid 2px",
+          "offset": "5px",
+          "frame": "100"
+        },
+        {
+          "chapter": "choice",
+          "current": "step",
+          "outline": "rgb(233, 160, 103) solid 2px",
+          "offset": "5px",
+          "frame": "260"
+        },
+        {
+          "chapter": "quarter",
+          "current": "step",
+          "outline": "rgb(233, 160, 103) solid 2px",
+          "offset": "5px",
+          "frame": "476"
+        }
+      ]
+    },
+    {
+      "name": "es-1440x900 reduced exact full four-chapter transcript parity",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "es-1440x900 noscript exact full four-chapter transcript parity",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "es-1440x900 rhythm contains conditional90-day intro and01/04/07/10",
+      "pass": true,
+      "details": {
+        "heading": "Cuándo volvera mirar.",
+        "intro": "Unos 90 días pueden ser un momento para revisar tu historial. El ritmo depende de tu situación."
+      }
+    },
+    {
+      "name": "en-320x568 no page errors",
+      "pass": true,
+      "details": []
+    },
+    {
+      "name": "en-320x568 no horizontal page overflow",
+      "pass": true,
+      "details": [
+        320,
+        320,
+        320,
+        320
+      ]
+    },
+    {
+      "name": "en-320x568 beat1 actual caption/branch/control boxes contained",
+      "pass": true,
+      "details": {
+        "frame": "54",
+        "caption": {
+          "x": 24,
+          "y": 299.03125,
+          "w": 272,
+          "h": 111.125,
+          "right": 296,
+          "bottom": 410.15625
+        },
+        "branches": []
+      }
+    },
+    {
+      "name": "en-320x568 beat1 all caption text ranges contained",
+      "pass": true,
+      "details": {
+        "title": "23px",
+        "body": "16px",
+        "bodyHeight": 72
+      }
+    },
+    {
+      "name": "en-320x568 beat2 actual caption/branch/control boxes contained",
+      "pass": true,
+      "details": {
+        "frame": "100",
+        "caption": {
+          "x": 24,
+          "y": 299.03125,
+          "w": 272,
+          "h": 111.125,
+          "right": 296,
+          "bottom": 410.15625
+        },
+        "branches": []
+      }
+    },
+    {
+      "name": "en-320x568 beat2 all caption text ranges contained",
+      "pass": true,
+      "details": {
+        "title": "23px",
+        "body": "16px",
+        "bodyHeight": 72
+      }
+    },
+    {
+      "name": "en-320x568 beat3 actual caption/branch/control boxes contained",
+      "pass": true,
+      "details": {
+        "frame": "260",
+        "caption": {
+          "x": 24,
+          "y": 275.03125,
+          "w": 272,
+          "h": 135.125,
+          "right": 296,
+          "bottom": 410.15625
+        },
+        "branches": [
+          {
+            "x": 141.59375,
+            "y": 182.671875,
+            "w": 154.40625,
+            "h": 21.59375,
+            "right": 296,
+            "bottom": 204.265625
+          },
+          {
+            "x": 141.59375,
+            "y": 226.5,
+            "w": 154.40625,
+            "h": 43.1875,
+            "right": 296,
+            "bottom": 269.6875
+          }
+        ]
+      }
+    },
+    {
+      "name": "en-320x568 beat3 all caption text ranges contained",
+      "pass": true,
+      "details": {
+        "title": "23px",
+        "body": "16px",
+        "bodyHeight": 96
+      }
+    },
+    {
+      "name": "en-320x568 beat4 actual caption/branch/control boxes contained",
+      "pass": true,
+      "details": {
+        "frame": "476",
+        "caption": {
+          "x": 24,
+          "y": 299.03125,
+          "w": 272,
+          "h": 111.125,
+          "right": 296,
+          "bottom": 410.15625
+        },
+        "branches": []
+      }
+    },
+    {
+      "name": "en-320x568 beat4 all caption text ranges contained",
+      "pass": true,
+      "details": {
+        "title": "23px",
+        "body": "16px",
+        "bodyHeight": 72
+      }
+    },
+    {
+      "name": "en-320x568 native keyboard selection and visible focus",
+      "pass": true,
+      "details": [
+        {
+          "chapter": "results",
+          "current": "step",
+          "outline": "rgb(233, 160, 103) solid 2px",
+          "offset": "5px",
+          "frame": "100"
+        },
+        {
+          "chapter": "choice",
+          "current": "step",
+          "outline": "rgb(233, 160, 103) solid 2px",
+          "offset": "5px",
+          "frame": "260"
+        },
+        {
+          "chapter": "quarter",
+          "current": "step",
+          "outline": "rgb(233, 160, 103) solid 2px",
+          "offset": "5px",
+          "frame": "476"
+        }
+      ]
+    },
+    {
+      "name": "en-320x568 reduced exact full four-chapter transcript parity",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "en-320x568 noscript exact full four-chapter transcript parity",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "en-320x568 rhythm contains conditional90-day intro and01/04/07/10",
+      "pass": true,
+      "details": {
+        "heading": "When tolook again.",
+        "intro": "Around 90 days can be a time to review your history. The rhythm depends on your circumstances."
+      }
+    },
+    {
+      "name": "es-320x568 no page errors",
+      "pass": true,
+      "details": []
+    },
+    {
+      "name": "es-320x568 no horizontal page overflow",
+      "pass": true,
+      "details": [
+        320,
+        320,
+        320,
+        320
+      ]
+    },
+    {
+      "name": "es-320x568 beat1 actual caption/branch/control boxes contained",
+      "pass": true,
+      "details": {
+        "frame": "55",
+        "caption": {
+          "x": 24,
+          "y": 298.875,
+          "w": 272,
+          "h": 111.125,
+          "right": 296,
+          "bottom": 410
+        },
+        "branches": []
+      }
+    },
+    {
+      "name": "es-320x568 beat1 all caption text ranges contained",
+      "pass": true,
+      "details": {
+        "title": "23px",
+        "body": "16px",
+        "bodyHeight": 72
+      }
+    },
+    {
+      "name": "es-320x568 beat2 actual caption/branch/control boxes contained",
+      "pass": true,
+      "details": {
+        "frame": "100",
+        "caption": {
+          "x": 24,
+          "y": 298.875,
+          "w": 272,
+          "h": 111.125,
+          "right": 296,
+          "bottom": 410
+        },
+        "branches": []
+      }
+    },
+    {
+      "name": "es-320x568 beat2 all caption text ranges contained",
+      "pass": true,
+      "details": {
+        "title": "23px",
+        "body": "16px",
+        "bodyHeight": 72
+      }
+    },
+    {
+      "name": "es-320x568 beat3 actual caption/branch/control boxes contained",
+      "pass": true,
+      "details": {
+        "frame": "260",
+        "caption": {
+          "x": 24,
+          "y": 274.875,
+          "w": 272,
+          "h": 135.125,
+          "right": 296,
+          "bottom": 410
+        },
+        "branches": [
+          {
+            "x": 141.59375,
+            "y": 182.515625,
+            "w": 154.40625,
+            "h": 21.59375,
+            "right": 296,
+            "bottom": 204.109375
+          },
+          {
+            "x": 141.59375,
+            "y": 226.34375,
+            "w": 154.40625,
+            "h": 43.1875,
+            "right": 296,
+            "bottom": 269.53125
+          }
+        ]
+      }
+    },
+    {
+      "name": "es-320x568 beat3 all caption text ranges contained",
+      "pass": true,
+      "details": {
+        "title": "23px",
+        "body": "16px",
+        "bodyHeight": 96
+      }
+    },
+    {
+      "name": "es-320x568 beat4 actual caption/branch/control boxes contained",
+      "pass": true,
+      "details": {
+        "frame": "476",
+        "caption": {
+          "x": 24,
+          "y": 298.875,
+          "w": 272,
+          "h": 111.125,
+          "right": 296,
+          "bottom": 410
+        },
+        "branches": []
+      }
+    },
+    {
+      "name": "es-320x568 beat4 all caption text ranges contained",
+      "pass": true,
+      "details": {
+        "title": "23px",
+        "body": "16px",
+        "bodyHeight": 72
+      }
+    },
+    {
+      "name": "es-320x568 native keyboard selection and visible focus",
+      "pass": true,
+      "details": [
+        {
+          "chapter": "results",
+          "current": "step",
+          "outline": "rgb(233, 160, 103) solid 2px",
+          "offset": "5px",
+          "frame": "100"
+        },
+        {
+          "chapter": "choice",
+          "current": "step",
+          "outline": "rgb(233, 160, 103) solid 2px",
+          "offset": "5px",
+          "frame": "260"
+        },
+        {
+          "chapter": "quarter",
+          "current": "step",
+          "outline": "rgb(233, 160, 103) solid 2px",
+          "offset": "5px",
+          "frame": "476"
+        }
+      ]
+    },
+    {
+      "name": "es-320x568 reduced exact full four-chapter transcript parity",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "es-320x568 noscript exact full four-chapter transcript parity",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "es-320x568 rhythm contains conditional90-day intro and01/04/07/10",
+      "pass": true,
+      "details": {
+        "heading": "Cuándo volvera mirar.",
+        "intro": "Unos 90 días pueden ser un momento para revisar tu historial. El ritmo depende de tu situación."
+      }
+    },
+    {
+      "name": "en-393x844 no page errors",
+      "pass": true,
+      "details": []
+    },
+    {
+      "name": "en-393x844 no horizontal page overflow",
+      "pass": true,
+      "details": [
+        393,
+        393,
+        393,
+        393
+      ]
+    },
+    {
+      "name": "en-393x844 beat1 actual caption/branch/control boxes contained",
+      "pass": true,
+      "details": {
+        "frame": "53",
+        "caption": {
+          "x": 24,
+          "y": 598.90625,
+          "w": 310,
+          "h": 87.125,
+          "right": 334,
+          "bottom": 686.03125
+        },
+        "branches": []
+      }
+    },
+    {
+      "name": "en-393x844 beat1 all caption text ranges contained",
+      "pass": true,
+      "details": {
+        "title": "23px",
+        "body": "16px",
+        "bodyHeight": 48
+      }
+    },
+    {
+      "name": "en-393x844 beat2 actual caption/branch/control boxes contained",
+      "pass": true,
+      "details": {
+        "frame": "100",
+        "caption": {
+          "x": 24,
+          "y": 574.90625,
+          "w": 310,
+          "h": 111.125,
+          "right": 334,
+          "bottom": 686.03125
+        },
+        "branches": []
+      }
+    },
+    {
+      "name": "en-393x844 beat2 all caption text ranges contained",
+      "pass": true,
+      "details": {
+        "title": "23px",
+        "body": "16px",
+        "bodyHeight": 72
+      }
+    },
+    {
+      "name": "en-393x844 beat3 actual caption/branch/control boxes contained",
+      "pass": true,
+      "details": {
+        "frame": "260",
+        "caption": {
+          "x": 24,
+          "y": 550.90625,
+          "w": 310,
+          "h": 135.125,
+          "right": 334,
+          "bottom": 686.03125
+        },
+        "branches": [
+          {
+            "x": 171.15625,
+            "y": 315.890625,
+            "w": 197.84375,
+            "h": 21.59375,
+            "right": 369,
+            "bottom": 337.484375
+          },
+          {
+            "x": 171.15625,
+            "y": 429.09375,
+            "w": 197.84375,
+            "h": 43.1875,
+            "right": 369,
+            "bottom": 472.28125
+          }
+        ]
+      }
+    },
+    {
+      "name": "en-393x844 beat3 all caption text ranges contained",
+      "pass": true,
+      "details": {
+        "title": "23px",
+        "body": "16px",
+        "bodyHeight": 96
+      }
+    },
+    {
+      "name": "en-393x844 beat4 actual caption/branch/control boxes contained",
+      "pass": true,
+      "details": {
+        "frame": "476",
+        "caption": {
+          "x": 24,
+          "y": 574.90625,
+          "w": 310,
+          "h": 111.125,
+          "right": 334,
+          "bottom": 686.03125
+        },
+        "branches": []
+      }
+    },
+    {
+      "name": "en-393x844 beat4 all caption text ranges contained",
+      "pass": true,
+      "details": {
+        "title": "23px",
+        "body": "16px",
+        "bodyHeight": 72
+      }
+    },
+    {
+      "name": "en-393x844 native keyboard selection and visible focus",
+      "pass": true,
+      "details": [
+        {
+          "chapter": "results",
+          "current": "step",
+          "outline": "rgb(233, 160, 103) solid 2px",
+          "offset": "5px",
+          "frame": "100"
+        },
+        {
+          "chapter": "choice",
+          "current": "step",
+          "outline": "rgb(233, 160, 103) solid 2px",
+          "offset": "5px",
+          "frame": "260"
+        },
+        {
+          "chapter": "quarter",
+          "current": "step",
+          "outline": "rgb(233, 160, 103) solid 2px",
+          "offset": "5px",
+          "frame": "476"
+        }
+      ]
+    },
+    {
+      "name": "en-393x844 reduced exact full four-chapter transcript parity",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "en-393x844 noscript exact full four-chapter transcript parity",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "en-393x844 rhythm contains conditional90-day intro and01/04/07/10",
+      "pass": true,
+      "details": {
+        "heading": "When tolook again.",
+        "intro": "Around 90 days can be a time to review your history. The rhythm depends on your circumstances."
+      }
+    },
+    {
+      "name": "es-393x844 no page errors",
+      "pass": true,
+      "details": []
+    },
+    {
+      "name": "es-393x844 no horizontal page overflow",
+      "pass": true,
+      "details": [
+        393,
+        393,
+        393,
+        393
+      ]
+    },
+    {
+      "name": "es-393x844 beat1 actual caption/branch/control boxes contained",
+      "pass": true,
+      "details": {
+        "frame": "53",
+        "caption": {
+          "x": 24,
+          "y": 598.875,
+          "w": 310,
+          "h": 87.125,
+          "right": 334,
+          "bottom": 686
+        },
+        "branches": []
+      }
+    },
+    {
+      "name": "es-393x844 beat1 all caption text ranges contained",
+      "pass": true,
+      "details": {
+        "title": "23px",
+        "body": "16px",
+        "bodyHeight": 48
+      }
+    },
+    {
+      "name": "es-393x844 beat2 actual caption/branch/control boxes contained",
+      "pass": true,
+      "details": {
+        "frame": "100",
+        "caption": {
+          "x": 24,
+          "y": 574.875,
+          "w": 310,
+          "h": 111.125,
+          "right": 334,
+          "bottom": 686
+        },
+        "branches": []
+      }
+    },
+    {
+      "name": "es-393x844 beat2 all caption text ranges contained",
+      "pass": true,
+      "details": {
+        "title": "23px",
+        "body": "16px",
+        "bodyHeight": 72
+      }
+    },
+    {
+      "name": "es-393x844 beat3 actual caption/branch/control boxes contained",
+      "pass": true,
+      "details": {
+        "frame": "260",
+        "caption": {
+          "x": 24,
+          "y": 550.875,
+          "w": 310,
+          "h": 135.125,
+          "right": 334,
+          "bottom": 686
+        },
+        "branches": [
+          {
+            "x": 171.15625,
+            "y": 315.859375,
+            "w": 197.84375,
+            "h": 21.59375,
+            "right": 369,
+            "bottom": 337.453125
+          },
+          {
+            "x": 171.15625,
+            "y": 439.859375,
+            "w": 197.84375,
+            "h": 21.59375,
+            "right": 369,
+            "bottom": 461.453125
+          }
+        ]
+      }
+    },
+    {
+      "name": "es-393x844 beat3 all caption text ranges contained",
+      "pass": true,
+      "details": {
+        "title": "23px",
+        "body": "16px",
+        "bodyHeight": 96
+      }
+    },
+    {
+      "name": "es-393x844 beat4 actual caption/branch/control boxes contained",
+      "pass": true,
+      "details": {
+        "frame": "476",
+        "caption": {
+          "x": 24,
+          "y": 598.875,
+          "w": 310,
+          "h": 87.125,
+          "right": 334,
+          "bottom": 686
+        },
+        "branches": []
+      }
+    },
+    {
+      "name": "es-393x844 beat4 all caption text ranges contained",
+      "pass": true,
+      "details": {
+        "title": "23px",
+        "body": "16px",
+        "bodyHeight": 48
+      }
+    },
+    {
+      "name": "es-393x844 native keyboard selection and visible focus",
+      "pass": true,
+      "details": [
+        {
+          "chapter": "results",
+          "current": "step",
+          "outline": "rgb(233, 160, 103) solid 2px",
+          "offset": "5px",
+          "frame": "100"
+        },
+        {
+          "chapter": "choice",
+          "current": "step",
+          "outline": "rgb(233, 160, 103) solid 2px",
+          "offset": "5px",
+          "frame": "260"
+        },
+        {
+          "chapter": "quarter",
+          "current": "step",
+          "outline": "rgb(233, 160, 103) solid 2px",
+          "offset": "5px",
+          "frame": "476"
+        }
+      ]
+    },
+    {
+      "name": "es-393x844 reduced exact full four-chapter transcript parity",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "es-393x844 noscript exact full four-chapter transcript parity",
+      "pass": true,
+      "details": null
+    },
+    {
+      "name": "es-393x844 rhythm contains conditional90-day intro and01/04/07/10",
+      "pass": true,
+      "details": {
+        "heading": "Cuándo volvera mirar.",
+        "intro": "Unos 90 días pueden ser un momento para revisar tu historial. El ritmo depende de tu situación."
+      }
+    },
+    {
+      "name": "source and compiled main capture binding unchanged",
+      "pass": true
+    },
+    {
+      "name": "six actual frame0 supplemental captures",
+      "pass": true,
+      "details": [
+        "en-1440x900",
+        "es-1440x900",
+        "en-320x568",
+        "es-320x568",
+        "en-393x844",
+        "es-393x844"
+      ]
+    },
+    {
+      "name": "six normally aligned fully revealed90 renders",
+      "pass": true
+    }
+  ],
+  "typography": {
+    "captionTitle": {
+      "desktopPX": 28,
+      "phonePX": 23,
+      "requestedCSSWeight": 500,
+      "actualCDPFace": "Hanken Grotesk / HankenGrotesk-Regular; custom webfont; only400/600 registered; font-synthesis:none; do not claim a true500 font file"
+    },
+    "captionBody": {
+      "sizePX": 16,
+      "lineHeightPX": 24,
+      "cssWeight": 400,
+      "actualCDPFace": "Hanken Grotesk / HankenGrotesk-Regular"
+    },
+    "branches": {
+      "desktopPX": 25.92,
+      "phonePX": 18,
+      "cssWeight": 400
+    },
+    "timeline": {
+      "desktopPX": 13,
+      "phonePX": 11,
+      "actualCDPFace": "Arial resolves Liberation Sans on Linux; existing inherited font"
+    }
+  },
+  "spacing": {
+    "phone320ChoiceSecondLabelToCaptionElementGapPX": 5.34375,
+    "phone320ChoiceBodyToPauseGapPX": 20,
+    "phone320CaptionBodyMaxLines": 4,
+    "phone320HorizontalGuttersPX": 24,
+    "desktopCaptionMeasurePX": 310,
+    "phone320CaptionMeasurePX": 272,
+    "phone393CaptionMeasurePX": 310,
+    "interpretation": "Narrow choice beat has tight branch-to-caption box spacing but no visible overlap, truncation or font shrinking. Larger phone and desktop have greater separation; preserve exact approved ES and existing geometry."
+  },
+  "contrast": {
+    "nominalSolidColorsOnly": {
+      "captionBodyOnInk": 10.7708,
+      "titleOnInk": 16.8277,
+      "timelineInactiveOnInk": 10.0429,
+      "timelineNumbersOnInk": 6.63,
+      "rhythmBodyOnPaper": 7.2362,
+      "rhythmMonthOnPaper": 5.3615,
+      "amberFocusOnInk": 8.8416
+    },
+    "actualScreenshotObservation": "No illegible text observed in the24 paused beat screenshots,6 frame0 screenshots, reduced/no-script captures or corrected rhythm viewport captures. Existing text shadows separate copy from the changing dots.",
+    "limit": "These nominal ratios are not an exhaustive pixel-by-pixel WCAG contrast proof for every moving background frame."
+  },
+  "fallbackParity": "Exact four chapter titles/bodies and both branch labels match animated accessible transcript, reduced static and no-script transcript in EN/ES. Static h2 uses intro heading; accessible/no-script h2 includes intro plus outcome phrase. No essential LDL/ApoB/quarterly meaning is lost.",
+  "clinicalOrProductReview": "NOT VERIFIED in this rendered lens; source wording visibly separates LDL retest from optional expanded ApoB panel, and contains no price or starter-inclusion promise for ApoB.",
+  "changesByReviewer": "Only QA artifacts/scripts outside application repository; no application changes, commits, builds or publication.",
+  "supersededArtifacts": "*-rhythm.png are original beyond-viewport element captures: mobile number had not entered viewport and a fixed skip-link could leak into capture. Use *-rhythm-top-viewport.png and *-rhythm-bottom-viewport.png; normal viewport reveals90 correctly. Original capture limitation retained rather than treated as product defect.",
+  "limits": [
+    "Chromium headless on Linux only; physical phone/Safari/WebKit, screen-reader speech and user research not tested.",
+    "Forced import failure static fallback shares the reviewed reduced branch in source, but forced failure was not browser-exercised.",
+    "No all-frame animation, motion timing or runner acceptance claims; no original animation was changed or retimed.",
+    "Published rendering and deployment identity are outside this local compiled-baseline review.",
+    "No installed named EVA-preview-review or Impeccable skill; repository AGENT_REVIEW_WORKFLOW.md fallback applied honestly."
+  ],
+  "artifacts": {
+    "metrics": "NORMAL.json",
+    "fontsAndRhythm": "SUPPLEMENT.json",
+    "bindingBefore": "BINDING-BEFORE.json",
+    "bindingAfter": "BINDING-AFTER.json",
+    "screenshots": [
+      "en-1440x900-beat1.png",
+      "en-1440x900-beat2.png",
+      "en-1440x900-beat3.png",
+      "en-1440x900-beat4.png",
+      "en-1440x900-frame0.png",
+      "en-1440x900-keyboard-focus.png",
+      "en-1440x900-reduced.png",
+      "en-1440x900-rhythm-top-viewport.png",
+      "en-1440x900-rhythm.png",
+      "en-320x568-beat1.png",
+      "en-320x568-beat2.png",
+      "en-320x568-beat3.png",
+      "en-320x568-beat4.png",
+      "en-320x568-frame0.png",
+      "en-320x568-keyboard-focus.png",
+      "en-320x568-noscript.png",
+      "en-320x568-reduced.png",
+      "en-320x568-rhythm-bottom-viewport.png",
+      "en-320x568-rhythm-top-viewport.png",
+      "en-320x568-rhythm.png",
+      "en-393x844-beat1.png",
+      "en-393x844-beat2.png",
+      "en-393x844-beat3.png",
+      "en-393x844-beat4.png",
+      "en-393x844-frame0.png",
+      "en-393x844-keyboard-focus.png",
+      "en-393x844-rhythm-bottom-viewport.png",
+      "en-393x844-rhythm-top-viewport.png",
+      "en-393x844-rhythm.png",
+      "es-1440x900-beat1.png",
+      "es-1440x900-beat2.png",
+      "es-1440x900-beat3.png",
+      "es-1440x900-beat4.png",
+      "es-1440x900-frame0.png",
+      "es-1440x900-keyboard-focus.png",
+      "es-1440x900-reduced.png",
+      "es-1440x900-rhythm-top-viewport.png",
+      "es-1440x900-rhythm.png",
+      "es-320x568-beat1.png",
+      "es-320x568-beat2.png",
+      "es-320x568-beat3.png",
+      "es-320x568-beat4.png",
+      "es-320x568-frame0.png",
+      "es-320x568-keyboard-focus.png",
+      "es-320x568-noscript.png",
+      "es-320x568-reduced.png",
+      "es-320x568-rhythm-bottom-viewport.png",
+      "es-320x568-rhythm-top-viewport.png",
+      "es-320x568-rhythm.png",
+      "es-393x844-beat1.png",
+      "es-393x844-beat2.png",
+      "es-393x844-beat3.png",
+      "es-393x844-beat4.png",
+      "es-393x844-frame0.png",
+      "es-393x844-keyboard-focus.png",
+      "es-393x844-rhythm-bottom-viewport.png",
+      "es-393x844-rhythm-top-viewport.png",
+      "es-393x844-rhythm.png"
+    ]
+  }
+}
