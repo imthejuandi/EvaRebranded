@@ -1,0 +1,292 @@
+{
+  "results": [
+    {
+      "cfg": {
+        "engine": "chromium",
+        "l": "en",
+        "w": 1440,
+        "h": 900
+      },
+      "checks": [
+        {
+          "name": "Published approved native forward holds exact source in correct frame",
+          "pass": true
+        },
+        {
+          "name": "Published same framing through text/light/reverse/relight",
+          "pass": true
+        },
+        {
+          "name": "Actual immutable reverse bytes verified and native reverse-held question retained",
+          "pass": true
+        },
+        {
+          "name": "Resumed original forward reaches full approved backlight again",
+          "pass": true
+        },
+        {
+          "name": "Normal onward document scroll works",
+          "pass": true
+        },
+        {
+          "name": "No new browser errors",
+          "pass": true
+        }
+      ],
+      "errors": [],
+      "q": {
+        "selectedRunnerA": "true",
+        "desktopApproved": "true",
+        "arcMode": "trigger",
+        "arcBeat": "question",
+        "arcCut": "live",
+        "cameraPose": "{\"scale\":0.6833333333333333,\"x\":64,\"y\":81}",
+        "mediaFrame": "170",
+        "transportFrame": "170",
+        "sourceIdentity": "https://cdn.jsdelivr.net/gh/imthejuandi/EvaRebranded@593214444ee4114d828c4430acefb253f81eaaea/public/art/runner-scroll/desktop-approved-20261209/sequence-approved.mp4",
+        "sourceDefocus": "0",
+        "lightProgress": "0",
+        "ownerLiveHandoff": "false",
+        "readingShade": "0",
+        "direction": "forward",
+        "heroPacketFrame": "1",
+        "heroNativeFrame": "0",
+        "entryHeroNativeFrame": "0",
+        "entrySourceFrame": "0",
+        "reverseTransport": "verified-video-mp4-blob",
+        "clock": 7.0979,
+        "rate": 1,
+        "paused": true,
+        "reverseClock": 0,
+        "reverseReady": 4
+      },
+      "e": {
+        "selectedRunnerA": "true",
+        "desktopApproved": "true",
+        "arcMode": "trigger",
+        "arcBeat": "evidence",
+        "arcCut": "live",
+        "cameraPose": "{\"scale\":0.6833333333333333,\"x\":64,\"y\":81}",
+        "mediaFrame": "252",
+        "transportFrame": "252",
+        "sourceIdentity": "https://cdn.jsdelivr.net/gh/imthejuandi/EvaRebranded@593214444ee4114d828c4430acefb253f81eaaea/public/art/runner-scroll/desktop-approved-20261209/sequence-approved.mp4",
+        "sourceDefocus": "0",
+        "lightProgress": "1",
+        "ownerLiveHandoff": "false",
+        "readingShade": "0",
+        "direction": "forward",
+        "heroPacketFrame": "1",
+        "heroNativeFrame": "0",
+        "entryHeroNativeFrame": "0",
+        "entrySourceFrame": "0",
+        "reverseTransport": "verified-video-mp4-blob",
+        "clock": 10.5059,
+        "rate": 1,
+        "paused": true,
+        "reverseClock": 0,
+        "reverseReady": 4
+      },
+      "back": {
+        "selectedRunnerA": "true",
+        "desktopApproved": "true",
+        "arcMode": "trigger",
+        "arcBeat": "question",
+        "arcCut": "live",
+        "cameraPose": "{\"scale\":0.6833333333333333,\"x\":64,\"y\":81}",
+        "mediaFrame": "170",
+        "transportFrame": "170",
+        "sourceIdentity": "blob:https://eva-content-review.jdlagop.chatgpt.site/e8d91c70-a845-4005-967c-45f963ffe5d5",
+        "sourceDefocus": "0",
+        "lightProgress": "0",
+        "ownerLiveHandoff": "false",
+        "readingShade": "0",
+        "direction": "forward",
+        "heroPacketFrame": "1",
+        "heroNativeFrame": "0",
+        "entryHeroNativeFrame": "0",
+        "entrySourceFrame": "0",
+        "reverseTransport": "verified-video-mp4-blob",
+        "clock": 7.09375,
+        "rate": 1,
+        "paused": true,
+        "reverseClock": 3.3964,
+        "reverseReady": 4
+      },
+      "relight": {
+        "selectedRunnerA": "true",
+        "desktopApproved": "true",
+        "arcMode": "trigger",
+        "arcBeat": "evidence",
+        "arcCut": "live",
+        "cameraPose": "{\"scale\":0.6833333333333333,\"x\":64,\"y\":81}",
+        "mediaFrame": "252",
+        "transportFrame": "252",
+        "sourceIdentity": "https://cdn.jsdelivr.net/gh/imthejuandi/EvaRebranded@593214444ee4114d828c4430acefb253f81eaaea/public/art/runner-scroll/desktop-approved-20261209/sequence-approved.mp4",
+        "sourceDefocus": "0",
+        "lightProgress": "1",
+        "ownerLiveHandoff": "false",
+        "readingShade": "0",
+        "direction": "forward",
+        "heroPacketFrame": "1",
+        "heroNativeFrame": "0",
+        "entryHeroNativeFrame": "0",
+        "entrySourceFrame": "0",
+        "reverseTransport": "verified-video-mp4-blob",
+        "clock": 10.5159,
+        "rate": 1,
+        "paused": true,
+        "reverseClock": 3.3964,
+        "reverseReady": 4
+      },
+      "exit": {
+        "y": 829,
+        "beat": "exit"
+      }
+    },
+    {
+      "cfg": {
+        "engine": "webkit",
+        "l": "es",
+        "w": 1280,
+        "h": 800
+      },
+      "checks": [
+        {
+          "name": "Published approved native forward holds exact source in correct frame",
+          "pass": true
+        },
+        {
+          "name": "Published same framing through text/light/reverse/relight",
+          "pass": true
+        },
+        {
+          "name": "Actual immutable reverse bytes verified and native reverse-held question retained",
+          "pass": true
+        },
+        {
+          "name": "Resumed original forward reaches full approved backlight again",
+          "pass": true
+        },
+        {
+          "name": "Normal onward document scroll works",
+          "pass": true
+        },
+        {
+          "name": "No new browser errors",
+          "pass": true
+        }
+      ],
+      "errors": [],
+      "q": {
+        "selectedRunnerA": "true",
+        "desktopApproved": "true",
+        "arcMode": "trigger",
+        "arcBeat": "question",
+        "arcCut": "live",
+        "cameraPose": "{\"scale\":0.6074074074074074,\"x\":56.787326388888914,\"y\":72}",
+        "mediaFrame": "170",
+        "transportFrame": "170",
+        "sourceIdentity": "https://cdn.jsdelivr.net/gh/imthejuandi/EvaRebranded@593214444ee4114d828c4430acefb253f81eaaea/public/art/runner-scroll/desktop-approved-20261209/sequence-approved.mp4",
+        "sourceDefocus": "0",
+        "lightProgress": "0",
+        "ownerLiveHandoff": "false",
+        "readingShade": "0",
+        "direction": "forward",
+        "heroPacketFrame": "278",
+        "heroNativeFrame": "0",
+        "entryHeroNativeFrame": "0",
+        "entrySourceFrame": "0",
+        "reverseTransport": "verified-video-mp4-blob",
+        "clock": 7.094638569,
+        "rate": 1,
+        "paused": true,
+        "reverseClock": 0,
+        "reverseReady": 4
+      },
+      "e": {
+        "selectedRunnerA": "true",
+        "desktopApproved": "true",
+        "arcMode": "trigger",
+        "arcBeat": "evidence",
+        "arcCut": "live",
+        "cameraPose": "{\"scale\":0.6074074074074074,\"x\":56.787326388888914,\"y\":72}",
+        "mediaFrame": "252",
+        "transportFrame": "252",
+        "sourceIdentity": "https://cdn.jsdelivr.net/gh/imthejuandi/EvaRebranded@593214444ee4114d828c4430acefb253f81eaaea/public/art/runner-scroll/desktop-approved-20261209/sequence-approved.mp4",
+        "sourceDefocus": "0",
+        "lightProgress": "1",
+        "ownerLiveHandoff": "false",
+        "readingShade": "0",
+        "direction": "forward",
+        "heroPacketFrame": "278",
+        "heroNativeFrame": "0",
+        "entryHeroNativeFrame": "0",
+        "entrySourceFrame": "0",
+        "reverseTransport": "verified-video-mp4-blob",
+        "clock": 10.511167189,
+        "rate": 1,
+        "paused": true,
+        "reverseClock": 0,
+        "reverseReady": 4
+      },
+      "back": {
+        "selectedRunnerA": "true",
+        "desktopApproved": "true",
+        "arcMode": "trigger",
+        "arcBeat": "question",
+        "arcCut": "live",
+        "cameraPose": "{\"scale\":0.6074074074074074,\"x\":56.787326388888914,\"y\":72}",
+        "mediaFrame": "170",
+        "transportFrame": "170",
+        "sourceIdentity": "blob:https://eva-content-review.jdlagop.chatgpt.site/2be43151-04e1-4433-98ed-984c073467d1",
+        "sourceDefocus": "0",
+        "lightProgress": "0",
+        "ownerLiveHandoff": "false",
+        "readingShade": "0",
+        "direction": "forward",
+        "heroPacketFrame": "278",
+        "heroNativeFrame": "0",
+        "entryHeroNativeFrame": "0",
+        "entrySourceFrame": "0",
+        "reverseTransport": "verified-video-mp4-blob",
+        "clock": 7.09375,
+        "rate": 1,
+        "paused": true,
+        "reverseClock": 3.320896478,
+        "reverseReady": 4
+      },
+      "relight": {
+        "selectedRunnerA": "true",
+        "desktopApproved": "true",
+        "arcMode": "trigger",
+        "arcBeat": "evidence",
+        "arcCut": "live",
+        "cameraPose": "{\"scale\":0.6074074074074074,\"x\":56.787326388888914,\"y\":72}",
+        "mediaFrame": "252",
+        "transportFrame": "252",
+        "sourceIdentity": "https://cdn.jsdelivr.net/gh/imthejuandi/EvaRebranded@593214444ee4114d828c4430acefb253f81eaaea/public/art/runner-scroll/desktop-approved-20261209/sequence-approved.mp4",
+        "sourceDefocus": "0",
+        "lightProgress": "1",
+        "ownerLiveHandoff": "false",
+        "readingShade": "0",
+        "direction": "forward",
+        "heroPacketFrame": "278",
+        "heroNativeFrame": "0",
+        "entryHeroNativeFrame": "0",
+        "entrySourceFrame": "0",
+        "reverseTransport": "verified-video-mp4-blob",
+        "clock": 10.504209881,
+        "rate": 1,
+        "paused": true,
+        "reverseClock": 3.320896478,
+        "reverseReady": 4
+      },
+      "exit": {
+        "y": 728,
+        "beat": "exit"
+      }
+    }
+  ],
+  "network": "Actual published Site and actual external media origins; no interception/byte fixtures/fault injection",
+  "physicalSafari": false
+}

@@ -1698,5 +1698,28 @@
       "method_es": "https://eva-content-review.jdlagop.chatgpt.site/es/how-it-works"
     },
     "release": "docs/mobile-stronger-stop-release-20261209.json"
+  },
+  "desktop_runner_stop_20261209": {
+    "status": "PUBLISHED_SITE132_NATIVE_SUCCEEDED_AND_LIVE_VERIFIED",
+    "scope": "Desktop/Mac home only; mobile131 controller/source/crop/650ms tail unchanged",
+    "ui_commit": "a06567d1a1e3cad850ac3645b3af15f5772a18c5",
+    "version_number": 132,
+    "version_id": "appgprj_6ae2409926cc819180f1453af398551d~appgver_56896443623481918eeb86efd507d02c",
+    "deployment_id": "appgdep_6b1959f86a288191b867b41c0728b4d4",
+    "release": "docs/desktop-runner-stop-release-20261209.json",
+    "source": "components/story/desktop-approved-source.json",
+    "forwardSHA256": "02972c572a931b2393b695ebc26838865bf9eaf3985ce80ad8d5740aa7cfa419",
+    "nativeHeldFrame": 170,
+    "practicalSourceMotionSettle": "159/160; onefixedprojectionthroughallframes/hold/copy/light/reverse",
+    "desktopChecks": 62,
+    "compositorComparisons": 6,
+    "mobileRegressionChecks": 16,
+    "fallbackChecks": 3,
+    "liveBrowserChecks": 12,
+    "liveCompiledMatches": 36,
+    "productionVercelUnchanged": true,
+    "credits": 0,
+    "physicalSafariVerified": false,
+    "next": "OwnerdesktopreviewatEN/ES?v=132. Preserveexactdesktopfilm, nativeRheldsurface/priming/expectedpauseAbortErrorguards and untouchedmobile131. Productionmigrationremainsseparate; laterdocsHEAD differs fromdeployedUI."
   }
 }

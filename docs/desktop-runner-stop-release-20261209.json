@@ -1,0 +1,76 @@
+{
+  "status": "PUBLISHED_NATIVE_SUCCEEDED_AND_LIVE_VERIFIED",
+  "project_id": "appgprj_6ae2409926cc819180f1453af398551d",
+  "version_number": 132,
+  "version_id": "appgprj_6ae2409926cc819180f1453af398551d~appgver_56896443623481918eeb86efd507d02c",
+  "deployment_id": "appgdep_6b1959f86a288191b867b41c0728b4d4",
+  "ui_commit": "a06567d1a1e3cad850ac3645b3af15f5772a18c5",
+  "url": "https://eva-content-review.jdlagop.chatgpt.site",
+  "urls": {
+    "en": "https://eva-content-review.jdlagop.chatgpt.site/en?v=132",
+    "es": "https://eva-content-review.jdlagop.chatgpt.site/es?v=132"
+  },
+  "native_save": {
+    "id": "appgprj_6ae2409926cc819180f1453af398551d~appgver_56896443623481918eeb86efd507d02c",
+    "project_id": "appgprj_6ae2409926cc819180f1453af398551d",
+    "version_number": 132,
+    "source": {
+      "commit_sha": "a06567d1a1e3cad850ac3645b3af15f5772a18c5"
+    },
+    "archive_storage": {
+      "archive_format": "tar",
+      "sediment_file_id": "file_00000000cae4822f95c585ee0888f26f",
+      "content_hash": "sha256:ecb59d226280e1b174dc24a7d82a52553af177e522090301281eb1a87325df38",
+      "size_bytes": 264560640,
+      "file_count": 985
+    },
+    "screenshot_url": null,
+    "deployment_id": null
+  },
+  "native_deployment": {
+    "id": "appgdep_6b1959f86a288191b867b41c0728b4d4",
+    "project_id": "appgprj_6ae2409926cc819180f1453af398551d",
+    "title": "EVA Content Review",
+    "version_id": "appgprj_6ae2409926cc819180f1453af398551d~appgver_56896443623481918eeb86efd507d02c",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://eva-content-review.jdlagop.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "site---6ae2409926cc819180f1453af398551d",
+    "failure_message": null,
+    "env_set_revision": 0,
+    "updated_at": "2026-12-09T13:39:15.928668+00:00"
+  },
+  "baseline_ui": "e57e707b51b4d60500d4c3930c4fa244d5c9b27e",
+  "desktop_forward_sha256": "02972c572a931b2393b695ebc26838865bf9eaf3985ce80ad8d5740aa7cfa419",
+  "desktop_reverse_sha256": "92d31e4c159f0c3aa66c81d418aee1d711f5f2f08c0a22466fc2de54a42c5789",
+  "controller_sha256": "f22fe22d722fc2ec44479dea85dc92f307c5df8797e6f712b3e6208299bd380e",
+  "desktop_checks": 62,
+  "compositor_comparisons": 6,
+  "mobile_regression_checks": 16,
+  "fallback_reduced_checks": 3,
+  "mobile131_unchanged": true,
+  "other38protected_paths_unchanged": true,
+  "credits_spent": 0,
+  "physical_safari_verified": false,
+  "production_vercel_unchanged": true,
+  "live_compiled_files_matched": 36,
+  "live_desktop_browser_checks": 12,
+  "live_desktop_routes": [
+    "/en chromium1440\u00d7900",
+    "/es LinuxWebKit1280\u00d7800"
+  ],
+  "live_actual_external_media_origins": true,
+  "live_mobile_primary_and_local_assets_verified": true,
+  "independent_review": "PASS currentf22fe22d/build23170:3710qualifyingactualboxrecords fixed across4layouts, returnedunlitphotoandrelightverified; no100%physical-deviceclaim",
+  "evidence": "docs/desktop-runner-stop-20261209",
+  "limits": [
+    "PhysicalMacSafari/iPhoneunverified",
+    "Original24fps with observedcallbackgaps; no universal60fps or everyphysicalpaintclaim",
+    "Sparse callbacks mayusemedia-clockfallback",
+    "Reverse compatibleH264 is notlossless; sourceframeSSIM and compositorvariationboundedinQA",
+    "VercelproductionURL continues toserveoldcontroller; publishedonlyexistingpublicreviewSite132",
+    "LaterdocumentationHEAD is distinct from deployedUIa06567d"
+  ]
+}
