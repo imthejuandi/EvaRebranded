@@ -1,0 +1,143 @@
+{
+  "status": "PUBLISHED_SITE131_NATIVE_SUCCEEDED_AND_LIVE_VERIFIED",
+  "project_id": "appgprj_6ae2409926cc819180f1453af398551d",
+  "version_number": 131,
+  "version_id": "appgprj_6ae2409926cc819180f1453af398551d~appgver_ee92d147215c8191a7929cbe229a8798",
+  "deployment_id": "appgdep_6b19496409408191ae0878809e9c6a98",
+  "ui_commit": "e57e707b51b4d60500d4c3930c4fa244d5c9b27e",
+  "url": "https://eva-content-review.jdlagop.chatgpt.site",
+  "urls": {
+    "en": "https://eva-content-review.jdlagop.chatgpt.site/en",
+    "es": "https://eva-content-review.jdlagop.chatgpt.site/es",
+    "method_en": "https://eva-content-review.jdlagop.chatgpt.site/en/how-it-works",
+    "method_es": "https://eva-content-review.jdlagop.chatgpt.site/es/how-it-works"
+  },
+  "native_save": {
+    "id": "appgprj_6ae2409926cc819180f1453af398551d~appgver_ee92d147215c8191a7929cbe229a8798",
+    "project_id": "appgprj_6ae2409926cc819180f1453af398551d",
+    "version_number": 131,
+    "source": {
+      "commit_sha": "e57e707b51b4d60500d4c3930c4fa244d5c9b27e"
+    },
+    "archive_storage": {
+      "archive_format": "tar",
+      "sediment_file_id": "file_00000000db64822fb2cfb5168c5e2993",
+      "content_hash": "sha256:73ddf8322a5e66e32d805b53d2714c2d1f0a7ea416d92f9513942fd0cc49d228",
+      "size_bytes": 264570880,
+      "file_count": 985
+    },
+    "screenshot_url": null,
+    "deployment_id": null
+  },
+  "native_deployment": {
+    "id": "appgdep_6b19496409408191ae0878809e9c6a98",
+    "project_id": "appgprj_6ae2409926cc819180f1453af398551d",
+    "title": "EVA Content Review",
+    "version_id": "appgprj_6ae2409926cc819180f1453af398551d~appgver_ee92d147215c8191a7929cbe229a8798",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://eva-content-review.jdlagop.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "site---6ae2409926cc819180f1453af398551d",
+    "failure_message": null,
+    "env_set_revision": 0,
+    "updated_at": "2026-12-09T12:28:32.879804+00:00"
+  },
+  "baseline_ui": "0558d490de6513320088633713f318f8987925d3",
+  "baseline_docs_head": "c1bf26e1580cc09d805acd5e6a08801afebbb065",
+  "controller_sha256": "e56815b7fd7530f394e94ee0ce6ef1bda13ced613c70fcaaabc55337b88c4176",
+  "asset_commit": "38230060379a2798b9d8b9ce4110c031b7ff67d3",
+  "forward_sha256": "45a451ca2f3601279eb6d3e2367be07085fc8342486a94dd087d4a72d19c0a77",
+  "media_delta": "Lossless MP4 PTS/DTS taper100..112; all174 encoded packet payloads and decoded frame hashes match approved original. Frames0..99 timing unchanged. No re-encoding/new/interpolated/duplicated/missing pictures.",
+  "controller_delta": "Source-time mapping derives first eased frame from13PTSknots instead of fixed8-frame span. Same camera64..112/title107/locked112/native1x/reverseR38.",
+  "normal_tail_seconds": 0.5,
+  "v130_tail_seconds": 0.555582,
+  "new_tail_seconds": 0.649983,
+  "total_added_over_original_seconds": 0.149983,
+  "added_over_v130_seconds": 0.094401,
+  "v130_stop_movie_seconds": 4.722249,
+  "new_stop_movie_seconds": 4.81665,
+  "maximum_authored_moving_frame_interval_seconds": 0.066487,
+  "stride_removed": false,
+  "stride_audit": {
+    "verdict": "REJECT_SHORTENING",
+    "visually_inspected_frames": [
+      0,
+      112
+    ],
+    "valid_uniform_fits": 4389,
+    "offset_range": [
+      8,
+      64
+    ],
+    "ranked_earlier_endpoints": [
+      0,
+      111
+    ],
+    "best_prior_cycle_endpoint": 73,
+    "best_cycle_pair": [
+      73,
+      109
+    ],
+    "reason": "Anatomy and neighboring motion remain different after acceptable uniform fitting; nearstop111 is not a stride.",
+    "evidence": "docs/mobile-stronger-stop-20261209/stride-audit/VERDICT.md"
+  },
+  "exact_held_projection_and_B02_unchanged": true,
+  "Q_and_B02_pixels_match_v130_on_both_tested_engines": true,
+  "scoped_assertions_passed": 40,
+  "baseline_and_candidate_Chromium_paints_reviewed": 77,
+  "protected_source_paths_unchanged": 39,
+  "live_homepage_compiled_files_matched": 36,
+  "live_primary_MP4_MIME_206_hashes_verified": true,
+  "live_fallback_MP4_PNG_hashes_verified": true,
+  "approved_homepage_and_method_brief_check": {
+    "both_locales": true,
+    "range_alex_trend_examples": true,
+    "range_and_history_controls": true,
+    "method_journey_interpretation_report_quarterly_choices": true,
+    "method_summary_selector": true,
+    "live_routes_and_compiled_hashes": true,
+    "missing_piece_within_brief_scope": null,
+    "broader_production_readiness_certified": false
+  },
+  "archive": {
+    "path": "/workspace/eva-runner-final/QA/mobile-stronger-stop-20261209/mobile-stronger-stop-site.tar.gz",
+    "sha256": "a763a41dca302f49dab9dcea6dea870896aab3b189e192da51ef9516055da1e5",
+    "compressed_bytes": 254334680,
+    "expanded_tar_bytes": 265574400,
+    "all38HistoricalArchivesRetained": true
+  },
+  "rollback": {
+    "project_id": "appgprj_6ae2409926cc819180f1453af398551d",
+    "version_number": 130,
+    "version_id": "appgprj_6ae2409926cc819180f1453af398551d~appgver_e2984ec926748191aabd46e362c77973",
+    "ui_commit": "0558d490de6513320088633713f318f8987925d3",
+    "deployment_id": "appgdep_6b1941368058819193eeba56b1f80294",
+    "executed": false
+  },
+  "physical_iphone_safari_verified": false,
+  "credits_spent": 0,
+  "new_generated_media": false,
+  "production_repo_dns_vercel_customer_data_backend_upload_checkout_untouched": true,
+  "evidence": {
+    "qa": "docs/mobile-stronger-stop-20261209/QA-SUMMARY.json",
+    "source": "docs/mobile-stronger-stop-20261209/LOSSLESS-RETIME-PROOF.json",
+    "before_after": "docs/mobile-stronger-stop-20261209/BEFORE-AFTER.json",
+    "review": "docs/mobile-stronger-stop-20261209/INDEPENDENT-REVIEW.json",
+    "stride": "docs/mobile-stronger-stop-20261209/stride-audit/VERDICT.md",
+    "package": "docs/mobile-stronger-stop-20261209/PACKAGE.json",
+    "live": "docs/mobile-stronger-stop-20261209/LIVE-HTTP-IDENTITY.json",
+    "approved_pieces_live": "docs/mobile-stronger-stop-20261209/LIVE-APPROVED-PIECES.json",
+    "dependencies": "docs/mobile-stronger-stop-20261209/RUNNER-DEPENDENCY-MANIFEST.json",
+    "handoff": "docs/runner-migration-handoff-20261209.md"
+  },
+  "limits": [
+    "No physical iPhone Safari certification.",
+    "Chromium maximum observed native callback gap83.4ms; WPE timestamps do not certify literal picture identity; no universal smoothness/every-frame claim.",
+    "Actual playback/navigation flows use exact moving byte fixtures on ordinary local routes; live current HTML/chunks/CDN/fallback assets verified separately.",
+    "Desktop initial1440x900 plus source guards only; no broad movie rerun.",
+    "Brief homepage/Method preservation check is not broader migration inventory or production backend/feature readiness."
+  ],
+  "documentation_head": "Later documentation-only commits do not change this deployed UI."
+}

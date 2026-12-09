@@ -887,7 +887,7 @@
     }
   },
   "updated_utc": "2026-12-08T10:00:37.265940+00:00",
-  "current_release_precedence": "Current owner-approved130 refinement: stronger lossless taper/no stride cut; native new release receipt pending.",
+  "current_release_precedence": "Published reviewSite131 stronger taper/no stride cut; docs/mobile-stronger-stop-release-20261209.json is current UI authority.",
   "current_scroll_recovery": {
     "UTC": "2026-12-04T22:52:24.795187+00:00",
     "status": "PUBLISHED_AND_LIVE_VERIFIED_SCROLL_TRAP_CORRECTION",
@@ -1663,7 +1663,7 @@
     "release": "docs/mobile-tail-momentum-release-20261209.json"
   },
   "mobile_stronger_stop_20261209": {
-    "status": "VERIFIED_STRONGER_TAPER_CANDIDATE_PUBLICATION_PENDING",
+    "status": "PUBLISHED_SITE131_NATIVE_SUCCEEDED_AND_LIVE_VERIFIED",
     "document": "docs/mobile-stronger-stop-20261209.md",
     "QA": "docs/mobile-stronger-stop-20261209/QA-SUMMARY.json",
     "controllerSHA256": "e56815b7fd7530f394e94ee0ce6ef1bda13ced613c70fcaaabc55337b88c4176",
@@ -1686,6 +1686,17 @@
     "productionUnchanged": true,
     "physicalIphoneVerified": false,
     "migrationHandoff": "docs/runner-migration-handoff-20261209.md",
-    "next": "Publish checked stronger-taper candidate only to existing public EVA Content Review; keep no-cut decision, exactF112 and all current widgets/Method. Record native receipt separately from docsHEAD."
+    "next": "Owner review131. Preserve stronger150ms source-tail taper, NO stride cut, exactF112, originalB02 and all Method/widgets. Broader migration workstream should consume runner-migration-handoff; production launch not performed. Later docsHEAD differs from deployedUI.",
+    "ui_commit": "e57e707b51b4d60500d4c3930c4fa244d5c9b27e",
+    "version_number": 131,
+    "version_id": "appgprj_6ae2409926cc819180f1453af398551d~appgver_ee92d147215c8191a7929cbe229a8798",
+    "deployment_id": "appgdep_6b19496409408191ae0878809e9c6a98",
+    "urls": {
+      "en": "https://eva-content-review.jdlagop.chatgpt.site/en",
+      "es": "https://eva-content-review.jdlagop.chatgpt.site/es",
+      "method_en": "https://eva-content-review.jdlagop.chatgpt.site/en/how-it-works",
+      "method_es": "https://eva-content-review.jdlagop.chatgpt.site/es/how-it-works"
+    },
+    "release": "docs/mobile-stronger-stop-release-20261209.json"
   }
 }
