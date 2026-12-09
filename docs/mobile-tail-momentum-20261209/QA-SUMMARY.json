@@ -1,0 +1,405 @@
+{
+  "status": "FINAL_LOSSLESS_TIMESTAMP_CANDIDATE_PASSES",
+  "baselineUI": "d5b0e86596dea334d04c6fa02a4b153d933e7126",
+  "baselineDocumentationHEAD": "db4ecae1671bc9205b80fc4785fd9dcb3ff459f5",
+  "controllerSHA256": "455eda2ffbf5cfd645ecec27f466ec1d2d8aea1dfd8b40a00f979b47dca3c3b1",
+  "mediaCommit": "56e8bdfacdc6207f7004c2b30d2dc3442cb14262",
+  "scopedAssertionsPassed": 40,
+  "flows": [
+    {
+      "name": "chromium-en-393",
+      "configuration": {
+        "engine": "chromium",
+        "l": "en",
+        "w": 393,
+        "h": 844
+      },
+      "checks": [
+        {
+          "name": "Actual native moving video advances before slowdown window",
+          "pass": true
+        },
+        {
+          "name": "Pre-window cadence remains1x",
+          "pass": true
+        },
+        {
+          "name": "Fixed approved framing after112 through title/B and resize",
+          "pass": true
+        },
+        {
+          "name": "Owned video pauses at approved112 composition",
+          "pass": true
+        },
+        {
+          "name": "Original B02 waits for fresh second trigger",
+          "pass": true
+        },
+        {
+          "name": "Reverse remains1x and restores original hero",
+          "pass": true
+        },
+        {
+          "name": "No approach source seek after entry admission",
+          "pass": true
+        },
+        {
+          "name": "No new browser errors beyond baseline ResizeObserver warning",
+          "pass": true
+        },
+        {
+          "name": "Native player remains1x while actual authored frame intervals ease into stop",
+          "pass": true
+        },
+        {
+          "name": "Native tail continues presenting without coarse seek stepping",
+          "pass": true
+        },
+        {
+          "name": "Held and returned players reset to1x",
+          "pass": true
+        }
+      ],
+      "errors": [],
+      "bindingStable": true,
+      "tailNative": [
+        {
+          "frame": 104,
+          "t": 9198.3,
+          "media": 4.333333,
+          "rate": 1,
+          "paused": false
+        },
+        {
+          "frame": 105,
+          "t": 9231.6,
+          "media": 4.375163,
+          "rate": 1,
+          "paused": false
+        },
+        {
+          "frame": 107,
+          "t": 9298.2,
+          "media": 4.463053,
+          "rate": 1,
+          "paused": false
+        },
+        {
+          "frame": 108,
+          "t": 9364.9,
+          "media": 4.510417,
+          "rate": 1,
+          "paused": false
+        },
+        {
+          "frame": 109,
+          "t": 9414.9,
+          "media": 4.560303,
+          "rate": 1,
+          "paused": false
+        },
+        {
+          "frame": 110,
+          "t": 9448.2,
+          "media": 4.61263,
+          "rate": 1,
+          "paused": false
+        },
+        {
+          "frame": 111,
+          "t": 9514.9,
+          "media": 4.666829,
+          "rate": 1,
+          "paused": false
+        },
+        {
+          "frame": 112,
+          "t": 9564.9,
+          "media": 4.722249,
+          "rate": 1,
+          "paused": false
+        }
+      ],
+      "manualRecoveries": 0,
+      "lockedQuestionCamera": "{\"scale\":0.5518285714302645,\"x\":-87.55545882301264,\"y\":-193.8510218499547}",
+      "evidenceCamera": "{\"scale\":0.5518285714302645,\"x\":-87.55545882301264,\"y\":-193.8510218499547}"
+    },
+    {
+      "name": "webkit-es-320",
+      "configuration": {
+        "engine": "webkit",
+        "l": "es",
+        "w": 320,
+        "h": 568
+      },
+      "checks": [
+        {
+          "name": "Actual native moving video advances before slowdown window",
+          "pass": true
+        },
+        {
+          "name": "Pre-window cadence remains1x",
+          "pass": true
+        },
+        {
+          "name": "Fixed approved framing after112 through title/B and resize",
+          "pass": true
+        },
+        {
+          "name": "Owned video pauses at approved112 composition",
+          "pass": true
+        },
+        {
+          "name": "Original B02 waits for fresh second trigger",
+          "pass": true
+        },
+        {
+          "name": "Reverse remains1x and restores original hero",
+          "pass": true
+        },
+        {
+          "name": "No approach source seek after entry admission",
+          "pass": true
+        },
+        {
+          "name": "No new browser errors beyond baseline ResizeObserver warning",
+          "pass": true
+        },
+        {
+          "name": "Native player remains1x while actual authored frame intervals ease into stop",
+          "pass": true
+        },
+        {
+          "name": "Native tail continues presenting without coarse seek stepping",
+          "pass": true
+        },
+        {
+          "name": "Held and returned players reset to1x",
+          "pass": true
+        }
+      ],
+      "errors": [
+        "ResizeObserver loop completed with undelivered notifications."
+      ],
+      "bindingStable": true,
+      "tailNative": [
+        {
+          "frame": 104,
+          "t": 7639,
+          "media": 4.333333,
+          "rate": 1,
+          "paused": false
+        },
+        {
+          "frame": 105,
+          "t": 7671,
+          "media": 4.375,
+          "rate": 1,
+          "paused": false
+        },
+        {
+          "frame": 106,
+          "t": 7720,
+          "media": 4.416666,
+          "rate": 1,
+          "paused": false
+        },
+        {
+          "frame": 107,
+          "t": 7752,
+          "media": 4.458496,
+          "rate": 1,
+          "paused": false
+        },
+        {
+          "frame": 108,
+          "t": 7801,
+          "media": 4.501546,
+          "rate": 1,
+          "paused": false
+        },
+        {
+          "frame": 109,
+          "t": 7849,
+          "media": 4.546386,
+          "rate": 1,
+          "paused": false
+        },
+        {
+          "frame": 110,
+          "t": 7897,
+          "media": 4.59375,
+          "rate": 1,
+          "paused": false
+        },
+        {
+          "frame": 111,
+          "t": 7946,
+          "media": 4.643636,
+          "rate": 1,
+          "paused": false
+        },
+        {
+          "frame": 112,
+          "t": 7994,
+          "media": 4.695963,
+          "rate": 1,
+          "paused": false
+        }
+      ],
+      "manualRecoveries": 0,
+      "lockedQuestionCamera": "{\"scale\":0.3857764527272016,\"x\":-33.755914960328404,\"y\":-155.265985430693}",
+      "evidenceCamera": "{\"scale\":0.3857764527272016,\"x\":-33.755914960328404,\"y\":-155.265985430693}"
+    },
+    {
+      "name": "chromium-denial-en",
+      "configuration": {
+        "engine": "chromium",
+        "fault": "denial",
+        "l": "en",
+        "screenshots": false
+      },
+      "checks": [
+        {
+          "name": "Denied playback stays in same scene without automatic onward jump",
+          "pass": true
+        },
+        {
+          "name": "Manual Play calls SAME native video from trusted input dispatch",
+          "pass": true
+        },
+        {
+          "name": "Question freezes approved authentic held-photo interval",
+          "pass": true
+        },
+        {
+          "name": "Second fresh gesture completes original B02 lighting",
+          "pass": true
+        },
+        {
+          "name": "Actual approved incoming source advances before held photo",
+          "pass": true
+        },
+        {
+          "name": "No rejected generated backlight becomes visible",
+          "pass": true
+        },
+        {
+          "name": "All observed forward/reverse native packets remain1x",
+          "pass": true
+        }
+      ],
+      "errors": [],
+      "bindingStable": true
+    },
+    {
+      "name": "chromium-normal-es",
+      "configuration": {
+        "engine": "chromium",
+        "fault": "normal",
+        "l": "es",
+        "fullReverse": true,
+        "reentry": true,
+        "nativeExit": true,
+        "screenshots": false
+      },
+      "checks": [
+        {
+          "name": "Question freezes approved authentic held-photo interval",
+          "pass": true
+        },
+        {
+          "name": "Second fresh gesture completes original B02 lighting",
+          "pass": true
+        },
+        {
+          "name": "Native reverse restores moving original hero",
+          "pass": true
+        },
+        {
+          "name": "Fresh re-entry completes approved film and original B02 again",
+          "pass": true
+        },
+        {
+          "name": "Fresh onward gesture releases native document scroll",
+          "pass": true
+        },
+        {
+          "name": "System Top restores moving original hero",
+          "pass": true
+        },
+        {
+          "name": "Actual approved incoming source advances before held photo",
+          "pass": true
+        },
+        {
+          "name": "No rejected generated backlight becomes visible",
+          "pass": true
+        },
+        {
+          "name": "All observed forward/reverse native packets remain1x",
+          "pass": true
+        }
+      ],
+      "errors": [],
+      "bindingStable": true
+    },
+    {
+      "name": "webkit-normal-es",
+      "configuration": {
+        "engine": "webkit",
+        "fault": "normal",
+        "w": 320,
+        "h": 568,
+        "l": "es",
+        "static": true,
+        "reduced": true,
+        "screenshots": true
+      },
+      "checks": [
+        {
+          "name": "Static fallback decodes original B02",
+          "pass": true
+        },
+        {
+          "name": "No rejected generated backlight becomes visible",
+          "pass": true
+        }
+      ],
+      "errors": [],
+      "bindingStable": true
+    }
+  ],
+  "candidateAttempts": 2,
+  "rejectedCandidate": "REJECTED-PLAYBACK-RATE.json",
+  "losslessEncodedPayloadsVerified": 174,
+  "losslessDecodedFramesVerified": 174,
+  "sourceTailFrames": [
+    104,
+    112
+  ],
+  "nativePlayerRate": 1,
+  "actualExtraMovingTimeSeconds": 0.055582,
+  "sourceTime112StopSeconds": 4.722249,
+  "cameraGuideStillSourceFrames": [
+    64,
+    112
+  ],
+  "titleCueStillSourceFrame": 107,
+  "reverseStillOriginal1xStartFrame": 38,
+  "unchangedProtectedPaths": 39,
+  "desktop": "Initial1440\u00d7900 desktop engine/original hero present, no phone engine, no browser errors; all protected desktop source paths unchanged. Not a full desktop film rerun.",
+  "independentReview": "INDEPENDENT-REVIEW.json",
+  "scopeLimits": [
+    "Chromium capture lacks one retained moving-tail native callback106.",
+    "WPE callback media times do not establish exact packet/picture identity.",
+    "Review does not certify every browser/device frame or physicaliPhone.",
+    "Final playback checks use exact-byte media fixtures on ordinary local EN/ES routes; immutable CDN MIME/range/hash verified separately.",
+    "Existing ResizeObserver warning occurred during narrow baseline resize; retained as baseline warning, no new product workaround.",
+    "The installed/cloud catalogs do not contain EVA preview-review; used existing repository AGENT_REVIEW_WORKFLOW proportionately."
+  ],
+  "creditsSpent": 0,
+  "newGeneratedMedia": false,
+  "productionMainVercelUnchanged": true,
+  "physicalIphoneSafariVerified": false
+}

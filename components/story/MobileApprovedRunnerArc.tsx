@@ -19,6 +19,16 @@ type Registration={scale:number;x:number;y:number};
 const identity:Registration={scale:1,x:0,y:0};
 const MOTION_STOP=media.motionStopFrame;
 const REVERSE_START=150-MOTION_STOP;
+// The approved H264 pictures are unchanged. Only the final eight moving
+// frames have longer MP4 presentation intervals; keep every camera/copy cue
+// on its original source frame while native playback stays at1x on all engines.
+const sourceTimeAt=(time:number)=>{
+ const times=media.momentumFrameTimes,last=times[times.length-1];
+ if(time<=times[0])return time;
+ if(time>=last)return time-(last-MOTION_STOP/24);
+ for(let i=1;i<times.length;i++)if(time<=times[i])return(MOTION_STOP-8+i-1+(time-times[i-1])/(times[i]-times[i-1]))/24;
+ return time;
+};
 
 /** Phone-only controller. The exact approved film owns its authored move;
  * a late uniform stage registration lands on the approved original B02 crop. */
@@ -209,7 +219,7 @@ export function MobileApprovedRunnerArc({onBypass}:{onBypass?:(jump:boolean)=>vo
    v.style.filter=sigma>0?'blur('+sigma+'px)':'none';el.dataset.sourceDefocus=String(sigma);
   };
   const questionAuthority=()=>{
-   holdPending=false;delete el.dataset.pendingHold;const clockFrame=Math.max(MOTION_STOP,Math.min(173,Math.floor(v.currentTime*24)));el.dataset.heldClockFrame=String(clockFrame);el.dataset.heldPacketFrame=lastPresentedForwardFrame===null?'unavailable':String(lastPresentedForwardFrame);el.dataset.heldPhotoAuthority='owned-source-'+MOTION_STOP+'-173';picture(frame>=MOTION_STOP&&frame<=173?frame:clockFrame,'forward');setBeat('question');readAt=performance.now();questionLeadAt=readAt-questionLeadAlpha*350;v.pause();v.style.filter='none';
+   holdPending=false;delete el.dataset.pendingHold;const clockFrame=Math.max(MOTION_STOP,Math.min(173,Math.floor(sourceTimeAt(v.currentTime)*24)));el.dataset.heldClockFrame=String(clockFrame);el.dataset.heldPacketFrame=lastPresentedForwardFrame===null?'unavailable':String(lastPresentedForwardFrame);el.dataset.heldPhotoAuthority='owned-source-'+MOTION_STOP+'-173';picture(frame>=MOTION_STOP&&frame<=173?frame:clockFrame,'forward');setBeat('question');readAt=performance.now();questionLeadAt=readAt-questionLeadAlpha*350;v.pause();v.style.filter='none';
    v.style.opacity='1';r.style.opacity='0';retrying=false;hardRecovery=false;setLight(0);setReading(ease(questionLeadAlpha),0);sync();r.preload='auto';schedule();
   };
   const finishReturn=()=>{
@@ -293,7 +303,7 @@ export function MobileApprovedRunnerArc({onBypass}:{onBypass?:(jump:boolean)=>vo
   const requestOwnedHold=()=>{
    if(holdPending||beat!=='approach'||v.seeking||v.readyState<2)return;
    const time=v.currentTime,source=v.currentSrc||v.src;
-   if(time<MOTION_STOP/24)return;
+   if(sourceTimeAt(time)<MOTION_STOP/24)return;
    if(source!==media.forward&&!forwardBlobURLs.has(source)){recover('unverified-media-source','forward');return;}
    if(time>media.duration+.003){recover('held-photo-unavailable','forward');return;}
    // The photograph is already stationary from source112 (small
@@ -302,20 +312,20 @@ export function MobileApprovedRunnerArc({onBypass}:{onBypass?:(jump:boolean)=>vo
    const token=epoch,generation=sourceGenerations.get(v)||0;
    requestAnimationFrame(()=>requestAnimationFrame(()=>{
     if(disposed||failed||token!==epoch||generation!==(sourceGenerations.get(v)||0)||beat!=='approach'||!holdPending)return;
-    if(v.paused&&!v.seeking&&v.readyState>=2&&v.currentTime>=MOTION_STOP/24&&v.currentTime<=media.duration+.003)questionAuthority();
+    if(v.paused&&!v.seeking&&v.readyState>=2&&sourceTimeAt(v.currentTime)>=MOTION_STOP/24&&v.currentTime<=media.duration+.003)questionAuthority();
     else recover('held-photo-unavailable','forward');
    }));
   };
   const forwardFrame=(time:number,native=true)=>{
    if(disposed||failed)return;
-   const f=Math.max(0,Math.min(173,native?Math.round(time*24):Math.floor(time*24)));
+   const sourceTime=sourceTimeAt(time),f=Math.max(0,Math.min(173,native?Math.round(sourceTime*24):Math.floor(sourceTime*24)));
    if(f===0&&!v.seeking)vReady=true;
    if(f!==lastForward){lastPictureAt=performance.now();lastForward=f;}
    if(pendingEntry){admitApproach(time,'native-rvfc');}
    if(beat==='return'){picture(f,'forward');return;}
    if(beat!=='approach')return;
    picture(f,'forward');
-   questionLeadAlpha=clamp((time-(MOTION_STOP-5)/24)/.35);setReading(ease(questionLeadAlpha),0);
+   questionLeadAlpha=clamp((sourceTime-(MOTION_STOP-5)/24)/.35);setReading(ease(questionLeadAlpha),0);
    if(outgoing){
     // Both photographic layers use this SAME native-frame camera clock.
     // Previously H stayed at M0 while the incoming movie was already zooming.
@@ -344,7 +354,7 @@ export function MobileApprovedRunnerArc({onBypass}:{onBypass?:(jump:boolean)=>vo
    el.dataset.reverseTransportFrame=String(f);picture(150-f,'reverse');
    if(f>=150){r.pause();returnToHero();}
   };
-  const requestForward=()=>{if(!disposed&&v.requestVideoFrameCallback)vfc=v.requestVideoFrameCallback((_,m)=>{lastNativeV=performance.now();lastPresentedForwardFrame=Math.round(m.mediaTime*24);forwardFrame(m.mediaTime);requestForward();});};
+  const requestForward=()=>{if(!disposed&&v.requestVideoFrameCallback)vfc=v.requestVideoFrameCallback((_,m)=>{lastNativeV=performance.now();lastPresentedForwardFrame=Math.round(sourceTimeAt(m.mediaTime)*24);forwardFrame(m.mediaTime);requestForward();});};
   const requestReverse=()=>{if(!disposed&&r.requestVideoFrameCallback)rfc=r.requestVideoFrameCallback((_,m)=>{lastNativeR=performance.now();reverseFrame(m.mediaTime);requestReverse();});};
   const loadedForward=()=>{vReady=v.readyState>=2&&!v.seeking;};
   const loadedReverse=()=>{rReady=r.readyState>=2&&!r.seeking;};
@@ -384,7 +394,7 @@ export function MobileApprovedRunnerArc({onBypass}:{onBypass?:(jump:boolean)=>vo
    if(pendingEntry&&!v.paused&&v.readyState>=2&&!v.seeking&&vc>.022&&now-entrySeekAt>35)admitApproach(vc,'playing-media-clock');
    if((beat==='approach'||beat==='return')&&!v.paused&&v.readyState>=2&&!v.seeking&&now-lastNativeV>90)forwardFrame(vc,false);
    if(beat==='reverse'&&!r.paused&&r.readyState>=2&&!r.seeking&&now-lastNativeR>90)reverseFrame(rc);
-   if(beat==='approach'&&!holdPending&&vc>=MOTION_STOP/24)requestOwnedHold();
+   if(beat==='approach'&&!holdPending&&sourceTimeAt(vc)>=MOTION_STOP/24)requestOwnedHold();
    if((beat==='approach'||beat==='reverse')&&!hardRecovery&&now-lastPictureAt>5000)recover('video-paused',beat==='reverse'?'reverse':'forward');
    if(pendingReverse&&now-entrySeekAt>3000&&!retrying)recover('reverse-loading','reverse',false);
    if(!hardRecovery&&beat!=='hero'&&beat!=='exit'&&!(beat==='question'&&now-readAt>400)&&beat!=='evidence')schedule();
@@ -501,7 +511,7 @@ export function MobileApprovedRunnerArc({onBypass}:{onBypass?:(jump:boolean)=>vo
   measure();el.style.opacity='0.001';setLight(0);sync();requestForward();requestReverse();onImage();loadedForward();loadedReverse();
   v.addEventListener('loadeddata',loadedForward);v.addEventListener('seeked',seekedForward);v.addEventListener('error',forwardError);
   r.addEventListener('loadeddata',loadedReverse);r.addEventListener('seeked',seekedReverse);r.addEventListener('error',reverseError);
-  const endedForward=()=>forwardFrame(173/24),endedReverse=()=>reverseFrame(150/24);
+  const endedForward=()=>forwardFrame(v.currentTime),endedReverse=()=>reverseFrame(150/24);
   v.addEventListener('ended',endedForward);r.addEventListener('ended',endedReverse);img.addEventListener('load',onImage);
   stage.addEventListener('wheel',wheel,{passive:false});stage.addEventListener('touchstart',touchStart,{passive:true});stage.addEventListener('touchmove',touchMove,{passive:false});stage.addEventListener('touchend',touchEnd,{passive:true});stage.addEventListener('touchcancel',touchEnd,{passive:true});
   window.addEventListener('wheel',noteWheel,{passive:true});window.addEventListener('touchstart',noteTouchStart,{passive:true});window.addEventListener('touchmove',noteTouchMove,{passive:true});window.addEventListener('touchend',touchEnd,{passive:true});window.addEventListener('touchcancel',touchEnd,{passive:true});window.addEventListener('keydown',key);window.addEventListener('scroll',scroll,{passive:true});document.addEventListener('visibilitychange',visibility);

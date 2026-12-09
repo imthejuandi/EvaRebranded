@@ -1,0 +1,334 @@
+{
+  "finalCandidate": "lossless-timestamps",
+  "sourceTailDurationSecondsBefore": 0.3333333333333333,
+  "sourceTailDurationSecondsAfter": 0.388916,
+  "sourceTailExtraSeconds": 0.055582,
+  "rows": [
+    {
+      "case": "chromium-en-393",
+      "baselineController": "fc04e3c44f0de39c595958fd148f30d58d94e34f0faee491be289be3e4e2d412",
+      "candidateController": "455eda2ffbf5cfd645ecec27f466ec1d2d8aea1dfd8b40a00f979b47dca3c3b1",
+      "baselineNativeTail": [
+        {
+          "frame": 104,
+          "t": 9010.7,
+          "media": 4.333333,
+          "rate": 1,
+          "paused": false
+        },
+        {
+          "frame": 105,
+          "t": 9060.7,
+          "media": 4.375,
+          "rate": 1,
+          "paused": false
+        },
+        {
+          "frame": 106,
+          "t": 9077.4,
+          "media": 4.416667,
+          "rate": 1,
+          "paused": false
+        },
+        {
+          "frame": 107,
+          "t": 9127.4,
+          "media": 4.458333,
+          "rate": 1,
+          "paused": false
+        },
+        {
+          "frame": 108,
+          "t": 9177.4,
+          "media": 4.5,
+          "rate": 1,
+          "paused": false
+        },
+        {
+          "frame": 109,
+          "t": 9210.7,
+          "media": 4.541667,
+          "rate": 1,
+          "paused": false
+        },
+        {
+          "frame": 110,
+          "t": 9244.1,
+          "media": 4.583333,
+          "rate": 1,
+          "paused": false
+        },
+        {
+          "frame": 111,
+          "t": 9310.7,
+          "media": 4.625,
+          "rate": 1,
+          "paused": false
+        },
+        {
+          "frame": 112,
+          "t": 9344.1,
+          "media": 4.666667,
+          "rate": 1,
+          "paused": false
+        }
+      ],
+      "candidateNativeTailIncludingQuestionPacket": [
+        {
+          "frame": 104,
+          "t": 9198.3,
+          "media": 4.333333,
+          "rate": 1,
+          "phase": "approach"
+        },
+        {
+          "frame": 105,
+          "t": 9231.6,
+          "media": 4.375163,
+          "rate": 1,
+          "phase": "approach"
+        },
+        {
+          "frame": 107,
+          "t": 9298.2,
+          "media": 4.463053,
+          "rate": 1,
+          "phase": "approach"
+        },
+        {
+          "frame": 108,
+          "t": 9364.9,
+          "media": 4.510417,
+          "rate": 1,
+          "phase": "approach"
+        },
+        {
+          "frame": 109,
+          "t": 9414.9,
+          "media": 4.560303,
+          "rate": 1,
+          "phase": "approach"
+        },
+        {
+          "frame": 110,
+          "t": 9448.2,
+          "media": 4.61263,
+          "rate": 1,
+          "phase": "approach"
+        },
+        {
+          "frame": 111,
+          "t": 9514.9,
+          "media": 4.666829,
+          "rate": 1,
+          "phase": "approach"
+        },
+        {
+          "frame": 112,
+          "t": 9564.9,
+          "media": 4.722249,
+          "rate": 1,
+          "phase": "approach"
+        }
+      ],
+      "candidateObservedNativeTailMS": 366.60000000000036,
+      "allNineTailFramesObserved": false,
+      "baselinePose": "{\"scale\":0.5518285714302645,\"x\":-87.55545882301264,\"y\":-193.8510218499547}",
+      "candidatePose": "{\"scale\":0.5518285714302645,\"x\":-87.55545882301264,\"y\":-193.8510218499547}",
+      "sameLockedPose": true,
+      "pixelComparison": [
+        {
+          "scene": "Q",
+          "fullViewportMAE_DN": 0.11259742974405976,
+          "maxDN": 7.0
+        },
+        {
+          "scene": "B",
+          "fullViewportMAE_DN": 0.0,
+          "maxDN": 0.0
+        }
+      ],
+      "manualRecoveries": [],
+      "nativePlayerRates": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "case": "webkit-es-320",
+      "baselineController": "fc04e3c44f0de39c595958fd148f30d58d94e34f0faee491be289be3e4e2d412",
+      "candidateController": "455eda2ffbf5cfd645ecec27f466ec1d2d8aea1dfd8b40a00f979b47dca3c3b1",
+      "baselineNativeTail": [
+        {
+          "frame": 104,
+          "t": 8122,
+          "media": 4.333333,
+          "rate": 1,
+          "paused": false
+        },
+        {
+          "frame": 105,
+          "t": 8171,
+          "media": 4.375,
+          "rate": 1,
+          "paused": false
+        },
+        {
+          "frame": 106,
+          "t": 8203,
+          "media": 4.416666,
+          "rate": 1,
+          "paused": false
+        },
+        {
+          "frame": 107,
+          "t": 8251,
+          "media": 4.458333,
+          "rate": 1,
+          "paused": false
+        },
+        {
+          "frame": 108,
+          "t": 8285,
+          "media": 4.5,
+          "rate": 1,
+          "paused": false
+        },
+        {
+          "frame": 109,
+          "t": 8333,
+          "media": 4.541666,
+          "rate": 1,
+          "paused": false
+        },
+        {
+          "frame": 110,
+          "t": 8370,
+          "media": 4.583333,
+          "rate": 1,
+          "paused": false
+        },
+        {
+          "frame": 111,
+          "t": 8416,
+          "media": 4.625,
+          "rate": 1,
+          "paused": false
+        },
+        {
+          "frame": 112,
+          "t": 8464,
+          "media": 4.666666,
+          "rate": 1,
+          "paused": false
+        }
+      ],
+      "candidateNativeTailIncludingQuestionPacket": [
+        {
+          "frame": 104,
+          "t": 7639,
+          "media": 4.333333,
+          "rate": 1,
+          "phase": "approach"
+        },
+        {
+          "frame": 105,
+          "t": 7671,
+          "media": 4.375,
+          "rate": 1,
+          "phase": "approach"
+        },
+        {
+          "frame": 106,
+          "t": 7720,
+          "media": 4.416666,
+          "rate": 1,
+          "phase": "approach"
+        },
+        {
+          "frame": 107,
+          "t": 7752,
+          "media": 4.458496,
+          "rate": 1,
+          "phase": "approach"
+        },
+        {
+          "frame": 108,
+          "t": 7801,
+          "media": 4.501546,
+          "rate": 1,
+          "phase": "approach"
+        },
+        {
+          "frame": 109,
+          "t": 7849,
+          "media": 4.546386,
+          "rate": 1,
+          "phase": "approach"
+        },
+        {
+          "frame": 110,
+          "t": 7897,
+          "media": 4.59375,
+          "rate": 1,
+          "phase": "approach"
+        },
+        {
+          "frame": 111,
+          "t": 7946,
+          "media": 4.643636,
+          "rate": 1,
+          "phase": "approach"
+        },
+        {
+          "frame": 112,
+          "t": 7994,
+          "media": 4.695963,
+          "rate": 1,
+          "phase": "approach"
+        }
+      ],
+      "candidateObservedNativeTailMS": 355,
+      "allNineTailFramesObserved": true,
+      "baselinePose": "{\"scale\":0.3857764527272016,\"x\":-33.755914960328404,\"y\":-155.265985430693}",
+      "candidatePose": "{\"scale\":0.3857764527272016,\"x\":-33.755914960328404,\"y\":-155.265985430693}",
+      "sameLockedPose": true,
+      "pixelComparison": [
+        {
+          "scene": "Q",
+          "fullViewportMAE_DN": 0.0,
+          "maxDN": 0.0
+        },
+        {
+          "scene": "B",
+          "fullViewportMAE_DN": 0.0,
+          "maxDN": 0.0
+        }
+      ],
+      "manualRecoveries": [],
+      "nativePlayerRates": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "scope": "Actual rVFC timestamps with nearest-PTS diagnostic labels, not exact packet/picture identity; WPE metadata can drift from actual authored PTS. Chromium missed one retained moving-tail callback; physical-device timing and every browser-frame identity remain unverified. Source all174 decoded frames independently hash-identical.",
+  "callbackLimitations": [
+    "Chromium retained tail callbacks omit106; maximum observed adjacent gap66.7ms.",
+    "WPE callback media times differ from authored PTS; apparent nine labels do not certify every displayed picture.",
+    "Chromium heldQ small stationary-codec difference max7DN/MAE.113, same locked geometry; bothB02 endpoint screenshots match baseline."
+  ]
+}

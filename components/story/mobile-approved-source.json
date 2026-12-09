@@ -1,16 +1,16 @@
 {
-  "forward": "https://cdn.jsdelivr.net/gh/imthejuandi/EvaRebranded@cd28af6c7711a587258e6f58c6ee65ded5126359/public/art/runner-scroll/mobile-black-field-20261209/approach-approved.mp4",
+  "forward": "https://cdn.jsdelivr.net/gh/imthejuandi/EvaRebranded@56e8bdfacdc6207f7004c2b30d2dc3442cb14262/public/art/runner-scroll/mobile-tail-momentum-20261209/approach-momentum.mp4",
   "reverse": "https://cdn.jsdelivr.net/gh/imthejuandi/EvaRebranded@cd28af6c7711a587258e6f58c6ee65ded5126359/public/art/runner-scroll/mobile-black-field-20261209/approach-reverse.mp4",
   "question": "/art/runner-scroll/mobile-black-field-20261209/hold-150.png",
   "backlight": "/art/runner-scroll/review-b02/hold-native.png",
-  "sha256": "1f6f588fc0ce4034211ad63ae40f59905113c53b4fb8dd38f93a4ec202d8c906",
-  "bytes": 3538670,
+  "sha256": "9dc63a9e29403e23a5bde77e6e80e749108ce3b95c38670b31f78e31cb53a8da",
+  "bytes": 3538750,
   "width": 1080,
   "height": 1920,
   "fps": 24,
   "frames": 174,
   "holdFrame": 150,
-  "duration": 7.25,
+  "duration": 7.305583,
   "reverseFrames": 151,
   "lighting": "EXACT approved original B02 photograph, no synthetic relight",
   "reverseSHA256": "75b3d7b7966d238b0c8fc2c61365d5befb330e06b43ddc6b60c8b88eaecb73ab",
@@ -18,7 +18,7 @@
   "backlightSHA256": "4ce20dce98f0c7c179631c640361f903eaa96cb386cf2ff915805b878da297af",
   "mediaCommit": "cd28af6c7711a587258e6f58c6ee65ded5126359",
   "lightingRevision": "v124 original B02 exact photo; uniform source projection with restrained lighting veil",
-  "forwardLocal": "/art/runner-scroll/mobile-black-field-20261209/approach-approved.mp4",
+  "forwardLocal": "/art/runner-scroll/mobile-tail-momentum-20261209/approach-momentum.mp4",
   "reverseLocal": "/art/runner-scroll/mobile-black-field-20261209/approach-reverse.mp4",
   "backlightAuthority": "Original approved B02 photo from Site124, no generated or relit portrait",
   "fieldGrade": "Owner-approved deterministic65gridRGB LUT; black field only, no geometry/timing change",
@@ -34,5 +34,26 @@
     "mediaCommit": "6fa812f059d79c81393e9cb0efc18a3d51d1a534"
   },
   "motionStopFrame": 112,
-  "motionStopAuthority": "Decoded source photograph settles at112;150 remains the canonical fallback/registration reference, not the motion stop."
+  "motionStopAuthority": "Decoded source photograph settles at112;150 remains the canonical fallback/registration reference, not the motion stop.",
+  "sourceHistoryV129": {
+    "forward": "https://cdn.jsdelivr.net/gh/imthejuandi/EvaRebranded@cd28af6c7711a587258e6f58c6ee65ded5126359/public/art/runner-scroll/mobile-black-field-20261209/approach-approved.mp4",
+    "forwardLocal": "/art/runner-scroll/mobile-black-field-20261209/approach-approved.mp4",
+    "sha256": "1f6f588fc0ce4034211ad63ae40f59905113c53b4fb8dd38f93a4ec202d8c906",
+    "bytes": 3538670,
+    "duration": 7.25,
+    "mediaCommit": "cd28af6c7711a587258e6f58c6ee65ded5126359"
+  },
+  "forwardMediaCommit": "56e8bdfacdc6207f7004c2b30d2dc3442cb14262",
+  "momentumFrameTimes": [
+    4.333333,
+    4.375163,
+    4.418213,
+    4.463053,
+    4.510417,
+    4.560303,
+    4.61263,
+    4.666829,
+    4.722249
+  ],
+  "momentumAuthority": "Lossless container-only PTS/DTS ease on original moving104..112. All174 encoded packet payloads and decoded frame hashes identical; native player remains1x."
 }
