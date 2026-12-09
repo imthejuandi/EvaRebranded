@@ -102,29 +102,29 @@ export function ScrollStory({tassoVariant = 'clean'}: {tassoVariant?: 'clean' | 
         return () => { clearTimeout(failOpen); window.removeEventListener('pageshow', restored); window.removeEventListener('keydown', key, true); };
     }, [skipEntry]);
     useEffect(() => {
-        const mq = matchMedia('(prefers-reduced-motion: reduce)');
-        // A portrait movie cannot keep its original full figure in a square
-        // or landscape phone. Use the existing readable static path there.
-        const change = () => setCalm(mq.matches || (innerWidth <= 700 && innerHeight < innerWidth * 1.4));
-        change();
-        mq.addEventListener('change', change);
-        window.addEventListener('resize', change);
-        return () => {mq.removeEventListener('change', change);window.removeEventListener('resize', change);};
-    }, []);
-    useEffect(() => {
-        const media = matchMedia('(min-height: 520px) and (prefers-reduced-motion: no-preference) and (forced-colors: none)');
-        // Preserve native fragment restoration on a direct link to this section.
-        const direct = window.location.hash === `#${reportChapterId}`;
-        const change = () => setHasArc(media.matches && !direct);
-        const showLinkedReport = () => {
+        const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+        const forced = matchMedia('(forced-colors: active)');
+        const phone = matchMedia('(max-width: 700px)');
+        const landscape = matchMedia('(orientation: landscape)');
+        const tall = matchMedia('(min-height: 520px)');
+        const queries = [reduced, forced, phone, landscape, tall];
+        const refresh = () => {
+            const portraitPhone = phone.matches && !landscape.matches;
+            setCalm(reduced.matches || (phone.matches && landscape.matches));
+            // Portrait phones keep their sticky stage when browser chrome shortens the viewport.
+            const directReport = window.location.hash === `#${reportChapterId}`;
+            setHasArc(!directReport && !reduced.matches && !forced.matches && (portraitPhone || tall.matches));
+        };
+        const followReport = () => {
+            refresh();
             if (window.location.hash === `#${reportChapterId}`) bypassMotion(true);
         };
-        change();
-        media.addEventListener('change', change);
-        window.addEventListener('hashchange', showLinkedReport);
+        refresh();
+        for (const query of queries) query.addEventListener('change', refresh);
+        window.addEventListener('hashchange', followReport);
         return () => {
-            media.removeEventListener('change', change);
-            window.removeEventListener('hashchange', showLinkedReport);
+            for (const query of queries) query.removeEventListener('change', refresh);
+            window.removeEventListener('hashchange', followReport);
         };
     }, [bypassMotion]);
     useEffect(() => {
