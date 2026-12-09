@@ -1,0 +1,50 @@
+{
+  "verdict": "BLOCKED",
+  "controllerSHA256": "b228ddd8b5e4ce31cdb4285931aa0beb63d82328da39bc9e88eb7e46fb4a68b7",
+  "transport": "Actual local HTTP127.0.0.1:4318; no fixture/no page.route",
+  "sourceApproval": "BLOCKED independently by raw-source crop; this interaction review cannot override that finding",
+  "cases": [
+    {
+      "case": "WebKit ES1440x900 /250ms",
+      "verdict": "FIX",
+      "passedObserved": [
+        "Header tiny packets cancel default scroll",
+        "Continuous inertia preserves question",
+        "Fresh header gesture starts lighting",
+        "First native lighting reaches evidence",
+        "Native reverse reaches unlit question"
+      ],
+      "realFailure": "Forward Blob reinitialization after paused reverse raises media error4/empty message, time0/readyState0; prevents relight",
+      "artifact": "webkit-es-1440-250/TRACE.json",
+      "testFailureClassification": "Real media failure, reproduced without request interception"
+    },
+    {
+      "case": "WebKit ES1280x800 /700ms",
+      "verdict": "PASS for observed bounded flow; NOT VERIFIED beyond it",
+      "passedObserved": [
+        "Forward raw112 hold and fresh lighting",
+        "Native reverse Q and native relight to E",
+        "Reverse Q then original hero",
+        "Second entry reaches evidence",
+        "Wheel inside evidence bottom chains documentY0\u2192300\u2192899",
+        "Upward document wheel naturally re-enters evidence atY0",
+        "Fresh down1px releases evidence to exit/Y1"
+      ],
+      "computedOverscroll": "auto",
+      "testFailureClassification": "Harness oracle expected automatic hero/Q after natural upward return. Observed evidence reentry is accepted behavior; timeout is not a product failure.",
+      "notVerified": [
+        "Deliberate reverse from naturally re-entered evidence"
+      ],
+      "artifact": "webkit-es-1280-700/TRACE.json"
+    }
+  ],
+  "noFurtherReruns": true,
+  "limits": [
+    "Headless WPE, not physical Mac Safari",
+    "Original routed decoder failures retained; no blanket dismissal as interception artifacts",
+    "Native24fps/callback scheduling limits remain",
+    "Source crop independently prevents publication"
+  ],
+  "productMutations": false,
+  "published": false
+}

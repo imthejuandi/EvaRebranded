@@ -10,6 +10,8 @@ import {runnerSceneEndpoint} from './runner-camera';
 import {RUNNER_REFERENCE_PORTRAIT,useRunnerSceneReview} from './runner-scene-review';
 import {useRunnerOriginalReview} from './runner-original-review';
 import originalSource from './runner-original-source.json';
+import desktopRawSource from './desktop-raw-source.json';
+import {rawDesktopEnd} from './desktop-raw-camera';
 import './report-understanding.css';
 
 export const reportChapterId = 'entender-tus-analisis';
@@ -23,7 +25,7 @@ function DotImpression({percent}: {percent: number}) {
   </svg>;
 }
 
-export function ReportUnderstanding({calm, cinematic = false, fallbackAnchor = false}: {calm: boolean; cinematic?: boolean; fallbackAnchor?:boolean}) {
+export function ReportUnderstanding({calm, cinematic = false, fallbackAnchor = false, desktopRaw = false}: {calm: boolean; cinematic?: boolean; fallbackAnchor?:boolean; desktopRaw?:boolean}) {
   const {locale, href} = useSiteLanguage();
   const {scenePosition}=useRunnerSceneReview();
   const originalReview=useRunnerOriginalReview();
@@ -60,6 +62,8 @@ export function ReportUnderstanding({calm, cinematic = false, fallbackAnchor = f
       }
       const box=section.current.getBoundingClientRect(),picture=portrait.current.getBoundingClientRect();
       const width=box.width,height=picture.height,mobile=width<=720;
+      if(desktopRaw&&width>700){portrait.current.dataset.reportPortrait='single-raw112-lit-desktop';const pose=rawDesktopEnd(width,height);portrait.current.style.setProperty('--raw-scene-width',`${1920*pose.scale}px`);portrait.current.style.setProperty('--raw-scene-left',`${pose.x}px`);portrait.current.style.setProperty('--raw-scene-top',`${pose.y-desktopRawSource.pictureTop*pose.scale}px`);portrait.current.style.maskImage='none';if(originalWall.current)originalWall.current.hidden=true;return;}
+      portrait.current.dataset.reportPortrait='approved-B02-backlight';
       const artTop=mobile&&height<=660?52:64;
       const copyTop=poster.current.getBoundingClientRect().top-box.top;
       const artBottom=mobile?Math.min(height-32,copyTop-(height<=660?40:52)):height-32;
@@ -103,14 +107,14 @@ export function ReportUnderstanding({calm, cinematic = false, fallbackAnchor = f
     const image=originalReview?portrait.current.querySelector('img'):null;
     image?.addEventListener('load',measure);
     return ()=>{active=false;observer.disconnect();window.removeEventListener('resize',measure);image?.removeEventListener('load',measure);};
-  },[cinematic,locale,scenePosition,originalReview]);
+  },[cinematic,locale,scenePosition,originalReview,desktopRaw]);
 
-  return <section ref={section} id={reportChapterId} className="report-understanding" data-problem-chapter data-calm={calm} data-cinematic-evidence={cinematic} data-runner-scene={scenePosition} data-original-runner-review={originalReview||undefined}
+  return <section ref={section} id={reportChapterId} className="report-understanding" data-problem-chapter data-calm={calm} data-cinematic-evidence={cinematic} data-runner-scene={scenePosition} data-original-runner-review={originalReview||undefined} data-single-raw-desktop={desktopRaw||undefined}
     aria-labelledby={cinematic ? undefined : "report-understanding-title"} tabIndex={-1}>
     {fallbackAnchor&&<div id="runner-motion-static" className="runner-motion-static-anchor" tabIndex={-1}/>}
     {!cinematic && <Portrait ref={setPortrait} className="report-runner-portrait" data-report-portrait="approved-B02-backlight" aria-hidden="true">
       {originalReview&&<canvas ref={originalWall} aria-hidden="true"/>}
-      <img src={portraitSource} width="1920" height="1080" alt="" loading="lazy"/>
+      {desktopRaw?<picture><source data-raw-runner-fallback="true" media="(min-width:701px)" srcSet={desktopRawSource.fallbackPoster}/><img src={portraitSource} width="1920" height="1080" alt="" loading="lazy"/></picture>:<img src={portraitSource} width="1920" height="1080" alt="" loading="lazy"/>}
     </Portrait>}
     <div ref={poster} className="report-poster">
       {!cinematic && <>

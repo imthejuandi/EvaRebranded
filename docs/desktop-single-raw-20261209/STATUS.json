@@ -1,0 +1,99 @@
+{
+  "status": "BLOCKED_NOT_PUBLISHED",
+  "scope": "Desktop/Mac only; original mobile131 and production untouched",
+  "latestOwnerFocus": "No framing movement after the runner stops",
+  "sourceAuthority": "79bc94ca4ec2700637bbe2b4e151e6b1f57fb166921d93f797df6e5bdd392ce8",
+  "rejectedOldFilm": "02972c572a931b2393b695ebc26838865bf9eaf3985ce80ad8d5740aa7cfa419",
+  "candidate": {
+    "components/story/DesktopRawRunnerArc.tsx": "b228ddd8b5e4ce31cdb4285931aa0beb63d82328da39bc9e88eb7e46fb4a68b7",
+    "components/story/desktop-raw-camera.ts": "979f5740e736e5fcf87fcec54ae420549eff58f62c49982b00c2fe3b14341990",
+    "components/story/desktop-raw-source.json": "8a7a37c575fdec75f9403cf80050462deb6592a521ff7a648760d8dde3c55c7e",
+    "components/story/desktop-raw-runner.css": "3d3337438054822aae7631403fd41a50b10a44b2a2895aacb9d89dd7f23186ff",
+    "components/story/SelectedRunnerArc.tsx": "be06f7f3581008d86b65d8c919dcedd4733857ce0e408b168385178365c93a49",
+    "components/story/ScrollStory.tsx": "87497727b3a8f69eedca721b3a908f41b7f895632dcb51d9c9fc8eaa5a8eba22",
+    "components/story/ReportUnderstanding.tsx": "dc4d72f8ea3e3a780bdc10d4ac58a03dc21220e6e5c176db4d841a5cd218e551",
+    "components/story/report-understanding.css": "2e0a082514e05f6d9bb7932f446d43ab888208b1a8b1341dc710bdb9e84a5579"
+  },
+  "assetCommit": "c824fdd0f00c2844576a7e250bd7e5d487fc1072",
+  "liveReviewSiteVersion": 132,
+  "liveReviewUI": "a06567d1a1e3cad850ac3645b3af15f5772a18c5",
+  "newNativePublication": false,
+  "productionChanged": false,
+  "creditsSpent": 0,
+  "checks": [
+    {
+      "requirement": "Same camera after physical stop through question/light/reverse",
+      "status": "PASS_BOUNDED",
+      "evidence": "probe/RESULTS.json; probe-http/RESULTS.json; fixed raw projection from60 through112/lighting252; all held poses identical"
+    },
+    {
+      "requirement": "Single authorized clear person and lighting of exact held112",
+      "status": "PASS_SOURCE",
+      "evidence": "media/MEDIA-PROOF.json; all113native region checks minSSIM .995588; no donor person pixels/warp/newgeneration"
+    },
+    {
+      "requirement": "No internal body cutoff through entire zoom",
+      "status": "FAIL",
+      "evidence": "compositor-review/1440-current-moving-contact.jpg; actualF7nativebottom at743.5of900, emptyfield below. Cropped legs are in raw source; empty padding cannot reconstruct them."
+    },
+    {
+      "requirement": "Soft source-edge alpha can fully repair cutoff",
+      "status": "REJECTED_QA_ONLY",
+      "evidence": "compositor-review/QA-bottom-alpha32-preview.jpg; feather only softens missing anatomy and does not meet no-cut rule. Never installed."
+    },
+    {
+      "requirement": "Original blurred hero/controller/mobile untouched",
+      "status": "PASS_SOURCE_GUARDS",
+      "evidence": "PROTECTED.json:38 lower protected paths and8phone/shared paths exact. Desktop entry/desktop fallback only intentional runner edits."
+    },
+    {
+      "requirement": "First tiny native wheel cancellation, fresh second gesture, reverse",
+      "status": "PARTIAL_REAL_HTTP_REWARM_FAILURE",
+      "evidence": "INDEPENDENT-HTTP-RESULTS.json: realHTTP/nointerception WPE1440ES after reverse fails relight with forward error4; WPE1280ES forward/reverse/relight and natural evidence exit/reentry pass; incorrect autohero test oracle explicitly excluded."
+    },
+    {
+      "requirement": "Desktop/phone static fallback identity and accessible controls",
+      "status": "PARTIAL",
+      "evidence": "controls-review/REVIEW.json; static identity passes,7keyboardjourneyscomplete, interceptedWPE reverse failure blocks whole matrix approval. One200ms post-Skip scroll sample unresolved."
+    },
+    {
+      "requirement": "PhysicalMac/iPhone/allbrowserframes100percentperfection",
+      "status": "NOT_VERIFIED",
+      "evidence": "LinuxChromium/WPE and sampledactualcompositor are bounded; cannot certify realMacSafari/universalfps."
+    }
+  ],
+  "iterations": {
+    "runtimeCandidates": 2,
+    "qaOnlySourceEdgeTreatment": 1,
+    "maximumOwnerLoops": 3,
+    "allRequirementsPassed": false,
+    "lastFeedback": "Post-stop framing stays locked, but approved raw crops moving legs before viewport fill; alpha feather is insufficient. Preserve this blocker rather than substitute rejected media. ActualHTTP1440ES forward rewarm after reverse also fails intermittently (error4)."
+  },
+  "copyOutcome": {
+    "commit": "63247c2",
+    "status": "READY_TESTED_NOT_PUBLISHED",
+    "doc": "docs/ldl-example-20261209.md"
+  },
+  "requiredNextDecision": "A genuinely wider authorized source of this same runner, or an explicit relaxation of the no-internal-cut/start-framing combination. Do not silently hide missing anatomy or reuse rejected029 composition.",
+  "independentReviews": [
+    "INDEPENDENT-SOURCE-REVIEW.md",
+    "INDEPENDENT-HTTP-REVIEW.md",
+    "INDEPENDENT-CONTROLS-REPORT.md"
+  ],
+  "actualMovingCaptureRatesFPS": {
+    "1440approach": 28.46,
+    "1280approach": 33.17,
+    "1440lighting": 27.14,
+    "1280lighting": 26.97
+  },
+  "sourceFramesAudited": 113,
+  "actualNativeCallbackUniqueApproachFrames": [
+    103,
+    111
+  ],
+  "actualPostStopGeometryRows": [
+    314,
+    259
+  ],
+  "allRequirementsPassed": false
+}

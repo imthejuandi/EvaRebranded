@@ -1,4 +1,3 @@
 'use client';
-
-// Desktop now owns the exact approved16:9 film. Mobile has its separate controller.
-export {DesktopApprovedRunnerArc as SelectedRunnerArc} from './DesktopApprovedRunnerArc';
+// Only the authorized raw actor supplies this desktop candidate. Phone remains separate.
+export {DesktopRawRunnerArc as SelectedRunnerArc} from './DesktopRawRunnerArc';

@@ -1,0 +1,722 @@
+{
+  "verdict": "FIX",
+  "candidateControllerSHA256": "b228ddd8b5e4ce31cdb4285931aa0beb63d82328da39bc9e88eb7e46fb4a68b7",
+  "bindingStable": true,
+  "mediaSHA256": {
+    "forward": "453b9ddcd7cfc7a8f3164daa18cfcb5c6141734c706cae15efaa9bcb859e7efa",
+    "reverse": "6084b62d561617078ea9112e6d20c3c00ef2889d327585fb9613f7c077102350",
+    "desktopFallback": "e12251a3a3a5592326649079f0c679f1f8b2755d240b1fc73af9efcf138050c8",
+    "phoneB02": "4ce20dce98f0c7c179631c640361f903eaa96cb386cf2ff915805b878da297af"
+  },
+  "scope": "Independent bounded controls/keyboard/Skip/reduced/transport-error static/held-resize/fallback-identity regression. Chromium and WPE WebKit, EN/ES,1440x900 and1280x800; phone393x844 reduced/static identity only.",
+  "cases": 36,
+  "completedWithoutException": 35,
+  "recordedAssertions": 336,
+  "assessedPassingAssertions": 335,
+  "assessedUnmetAssertions": 1,
+  "coverage": {
+    "questionReached": 8,
+    "evidenceReached": 8,
+    "keyboardEvidenceToQuestionCompleted": 7,
+    "heldResizeExecuted": 7,
+    "heldResizePassed": 7,
+    "homeRecoveryExecuted": 7,
+    "animationSkipExecuted": 7,
+    "globalSkipCases": 8,
+    "reducedStaticCases": 12,
+    "transportFailureCases": 8
+  },
+  "blockers": [
+    {
+      "case": "webkit-es-1440x900-normal",
+      "finding": "Reverse decoder was error4/readyState0 at initial Q before user requested reverse. After keyboard Space on E-to-Q control, the flow reached reverse-loading fail-open instead of Q; the waiting check timed out.",
+      "evidence": "BLOCKER.json and webkit-es-1440x900-normal-FAIL.jpg",
+      "cause": "Not established by this review. Retain observed decoder/error state; do not describe as a demonstrated codec, demuxer or physical Safari cause."
+    }
+  ],
+  "unresolvedObservations": [
+    {
+      "case": "webkit-en-1280x800-normal",
+      "finding": "First PageDown after animation Skip had unchanged scrollY776 at the200ms sample. Other completed normal profiles moved. A persistent trap was not established.",
+      "assessment": "NOT VERIFIED beyond this observed first-packet failure; no retest after parent stop instruction."
+    }
+  ],
+  "harnessCorrections": {
+    "note": "RESULTS.json preserves the original raw expectations and failure output. No product finding was erased. Corrections below use the saved observed states and unchanged source, without new browser execution.",
+    "source": "HARNESS-EXPECTATION-CORRECTION.json",
+    "corrections": [
+      {
+        "case": "chromium-en-1440x900-normal",
+        "check": "Evidence and citations accessible after light; question hidden",
+        "reason": "Unchanged source has two cited statistics, not three",
+        "original": false,
+        "assessed": true
+      },
+      {
+        "case": "chromium-en-1440x900-normal",
+        "check": "Static heading and three facts remain accessible",
+        "reason": "Unchanged source has two statistics, not three",
+        "original": false,
+        "assessed": true
+      },
+      {
+        "case": "chromium-en-1440x900-global-skip",
+        "check": "Static heading and three facts remain accessible",
+        "reason": "Unchanged source has two statistics, not three",
+        "original": false,
+        "assessed": true
+      },
+      {
+        "case": "chromium-en-1440x900-global-skip",
+        "check": "Global Skip routes to readable evidence and transfers focus",
+        "reason": "Native focus on the tabindex=-1 destination evidence section is also valid; inner anchor is not the only correct destination",
+        "original": true,
+        "assessed": true
+      },
+      {
+        "case": "chromium-en-1440x900-reduced",
+        "check": "Static heading and three facts remain accessible",
+        "reason": "Unchanged source has two statistics, not three",
+        "original": false,
+        "assessed": true
+      },
+      {
+        "case": "chromium-en-1440x900-transport-error",
+        "check": "Unavailable forward transport fails open before animation",
+        "reason": "Assess committed loaded fallback state, not the earlier sample taken immediately after failure dataset changed and before React commit",
+        "original": true,
+        "assessed": true
+      },
+      {
+        "case": "chromium-en-1440x900-transport-error",
+        "check": "Static heading and three facts remain accessible",
+        "reason": "Unchanged source has two statistics, not three",
+        "original": false,
+        "assessed": true
+      },
+      {
+        "case": "chromium-es-1440x900-normal",
+        "check": "Evidence and citations accessible after light; question hidden",
+        "reason": "Unchanged source has two cited statistics, not three",
+        "original": false,
+        "assessed": true
+      },
+      {
+        "case": "chromium-es-1440x900-normal",
+        "check": "Static heading and three facts remain accessible",
+        "reason": "Unchanged source has two statistics, not three",
+        "original": false,
+        "assessed": true
+      },
+      {
+        "case": "chromium-es-1440x900-global-skip",
+        "check": "Static heading and three facts remain accessible",
+        "reason": "Unchanged source has two statistics, not three",
+        "original": false,
+        "assessed": true
+      },
+      {
+        "case": "chromium-es-1440x900-global-skip",
+        "check": "Global Skip routes to readable evidence and transfers focus",
+        "reason": "Native focus on the tabindex=-1 destination evidence section is also valid; inner anchor is not the only correct destination",
+        "original": true,
+        "assessed": true
+      },
+      {
+        "case": "chromium-es-1440x900-reduced",
+        "check": "Static heading and three facts remain accessible",
+        "reason": "Unchanged source has two statistics, not three",
+        "original": false,
+        "assessed": true
+      },
+      {
+        "case": "chromium-es-1440x900-transport-error",
+        "check": "Unavailable forward transport fails open before animation",
+        "reason": "Assess committed loaded fallback state, not the earlier sample taken immediately after failure dataset changed and before React commit",
+        "original": true,
+        "assessed": true
+      },
+      {
+        "case": "chromium-es-1440x900-transport-error",
+        "check": "Static heading and three facts remain accessible",
+        "reason": "Unchanged source has two statistics, not three",
+        "original": false,
+        "assessed": true
+      },
+      {
+        "case": "chromium-en-1280x800-normal",
+        "check": "Evidence and citations accessible after light; question hidden",
+        "reason": "Unchanged source has two cited statistics, not three",
+        "original": false,
+        "assessed": true
+      },
+      {
+        "case": "chromium-en-1280x800-normal",
+        "check": "Static heading and three facts remain accessible",
+        "reason": "Unchanged source has two statistics, not three",
+        "original": false,
+        "assessed": true
+      },
+      {
+        "case": "chromium-en-1280x800-global-skip",
+        "check": "Static heading and three facts remain accessible",
+        "reason": "Unchanged source has two statistics, not three",
+        "original": false,
+        "assessed": true
+      },
+      {
+        "case": "chromium-en-1280x800-global-skip",
+        "check": "Global Skip routes to readable evidence and transfers focus",
+        "reason": "Native focus on the tabindex=-1 destination evidence section is also valid; inner anchor is not the only correct destination",
+        "original": true,
+        "assessed": true
+      },
+      {
+        "case": "chromium-en-1280x800-reduced",
+        "check": "Static heading and three facts remain accessible",
+        "reason": "Unchanged source has two statistics, not three",
+        "original": false,
+        "assessed": true
+      },
+      {
+        "case": "chromium-en-1280x800-transport-error",
+        "check": "Unavailable forward transport fails open before animation",
+        "reason": "Assess committed loaded fallback state, not the earlier sample taken immediately after failure dataset changed and before React commit",
+        "original": true,
+        "assessed": true
+      },
+      {
+        "case": "chromium-en-1280x800-transport-error",
+        "check": "Static heading and three facts remain accessible",
+        "reason": "Unchanged source has two statistics, not three",
+        "original": false,
+        "assessed": true
+      },
+      {
+        "case": "chromium-es-1280x800-normal",
+        "check": "Evidence and citations accessible after light; question hidden",
+        "reason": "Unchanged source has two cited statistics, not three",
+        "original": false,
+        "assessed": true
+      },
+      {
+        "case": "chromium-es-1280x800-normal",
+        "check": "Static heading and three facts remain accessible",
+        "reason": "Unchanged source has two statistics, not three",
+        "original": false,
+        "assessed": true
+      },
+      {
+        "case": "chromium-es-1280x800-global-skip",
+        "check": "Static heading and three facts remain accessible",
+        "reason": "Unchanged source has two statistics, not three",
+        "original": false,
+        "assessed": true
+      },
+      {
+        "case": "chromium-es-1280x800-global-skip",
+        "check": "Global Skip routes to readable evidence and transfers focus",
+        "reason": "Native focus on the tabindex=-1 destination evidence section is also valid; inner anchor is not the only correct destination",
+        "original": true,
+        "assessed": true
+      },
+      {
+        "case": "chromium-es-1280x800-reduced",
+        "check": "Static heading and three facts remain accessible",
+        "reason": "Unchanged source has two statistics, not three",
+        "original": false,
+        "assessed": true
+      },
+      {
+        "case": "chromium-es-1280x800-transport-error",
+        "check": "Unavailable forward transport fails open before animation",
+        "reason": "Assess committed loaded fallback state, not the earlier sample taken immediately after failure dataset changed and before React commit",
+        "original": true,
+        "assessed": true
+      },
+      {
+        "case": "chromium-es-1280x800-transport-error",
+        "check": "Static heading and three facts remain accessible",
+        "reason": "Unchanged source has two statistics, not three",
+        "original": false,
+        "assessed": true
+      },
+      {
+        "case": "chromium-en-393x844-reduced",
+        "check": "Static heading and three facts remain accessible",
+        "reason": "Unchanged source has two statistics, not three",
+        "original": false,
+        "assessed": true
+      },
+      {
+        "case": "chromium-es-393x844-reduced",
+        "check": "Static heading and three facts remain accessible",
+        "reason": "Unchanged source has two statistics, not three",
+        "original": false,
+        "assessed": true
+      },
+      {
+        "case": "webkit-en-1440x900-normal",
+        "check": "Evidence and citations accessible after light; question hidden",
+        "reason": "Unchanged source has two cited statistics, not three",
+        "original": false,
+        "assessed": true
+      },
+      {
+        "case": "webkit-en-1440x900-normal",
+        "check": "Static heading and three facts remain accessible",
+        "reason": "Unchanged source has two statistics, not three",
+        "original": false,
+        "assessed": true
+      },
+      {
+        "case": "webkit-en-1440x900-global-skip",
+        "check": "Static heading and three facts remain accessible",
+        "reason": "Unchanged source has two statistics, not three",
+        "original": false,
+        "assessed": true
+      },
+      {
+        "case": "webkit-en-1440x900-global-skip",
+        "check": "Global Skip routes to readable evidence and transfers focus",
+        "reason": "Native focus on the tabindex=-1 destination evidence section is also valid; inner anchor is not the only correct destination",
+        "original": false,
+        "assessed": true
+      },
+      {
+        "case": "webkit-en-1440x900-reduced",
+        "check": "Static heading and three facts remain accessible",
+        "reason": "Unchanged source has two statistics, not three",
+        "original": false,
+        "assessed": true
+      },
+      {
+        "case": "webkit-en-1440x900-transport-error",
+        "check": "Unavailable forward transport fails open before animation",
+        "reason": "Assess committed loaded fallback state, not the earlier sample taken immediately after failure dataset changed and before React commit",
+        "original": true,
+        "assessed": true
+      },
+      {
+        "case": "webkit-en-1440x900-transport-error",
+        "check": "Static heading and three facts remain accessible",
+        "reason": "Unchanged source has two statistics, not three",
+        "original": false,
+        "assessed": true
+      },
+      {
+        "case": "webkit-es-1440x900-normal",
+        "check": "Evidence and citations accessible after light; question hidden",
+        "reason": "Unchanged source has two cited statistics, not three",
+        "original": false,
+        "assessed": true
+      },
+      {
+        "case": "webkit-es-1440x900-global-skip",
+        "check": "Static heading and three facts remain accessible",
+        "reason": "Unchanged source has two statistics, not three",
+        "original": false,
+        "assessed": true
+      },
+      {
+        "case": "webkit-es-1440x900-global-skip",
+        "check": "Global Skip routes to readable evidence and transfers focus",
+        "reason": "Native focus on the tabindex=-1 destination evidence section is also valid; inner anchor is not the only correct destination",
+        "original": false,
+        "assessed": true
+      },
+      {
+        "case": "webkit-es-1440x900-reduced",
+        "check": "Static heading and three facts remain accessible",
+        "reason": "Unchanged source has two statistics, not three",
+        "original": false,
+        "assessed": true
+      },
+      {
+        "case": "webkit-es-1440x900-transport-error",
+        "check": "Unavailable forward transport fails open before animation",
+        "reason": "Assess committed loaded fallback state, not the earlier sample taken immediately after failure dataset changed and before React commit",
+        "original": true,
+        "assessed": true
+      },
+      {
+        "case": "webkit-es-1440x900-transport-error",
+        "check": "Static heading and three facts remain accessible",
+        "reason": "Unchanged source has two statistics, not three",
+        "original": false,
+        "assessed": true
+      },
+      {
+        "case": "webkit-en-1280x800-normal",
+        "check": "Evidence and citations accessible after light; question hidden",
+        "reason": "Unchanged source has two cited statistics, not three",
+        "original": false,
+        "assessed": true
+      },
+      {
+        "case": "webkit-en-1280x800-normal",
+        "check": "Static heading and three facts remain accessible",
+        "reason": "Unchanged source has two statistics, not three",
+        "original": false,
+        "assessed": true
+      },
+      {
+        "case": "webkit-en-1280x800-global-skip",
+        "check": "Static heading and three facts remain accessible",
+        "reason": "Unchanged source has two statistics, not three",
+        "original": false,
+        "assessed": true
+      },
+      {
+        "case": "webkit-en-1280x800-global-skip",
+        "check": "Global Skip routes to readable evidence and transfers focus",
+        "reason": "Native focus on the tabindex=-1 destination evidence section is also valid; inner anchor is not the only correct destination",
+        "original": false,
+        "assessed": true
+      },
+      {
+        "case": "webkit-en-1280x800-reduced",
+        "check": "Static heading and three facts remain accessible",
+        "reason": "Unchanged source has two statistics, not three",
+        "original": false,
+        "assessed": true
+      },
+      {
+        "case": "webkit-en-1280x800-transport-error",
+        "check": "Unavailable forward transport fails open before animation",
+        "reason": "Assess committed loaded fallback state, not the earlier sample taken immediately after failure dataset changed and before React commit",
+        "original": false,
+        "assessed": true
+      },
+      {
+        "case": "webkit-en-1280x800-transport-error",
+        "check": "Static heading and three facts remain accessible",
+        "reason": "Unchanged source has two statistics, not three",
+        "original": false,
+        "assessed": true
+      },
+      {
+        "case": "webkit-es-1280x800-normal",
+        "check": "Evidence and citations accessible after light; question hidden",
+        "reason": "Unchanged source has two cited statistics, not three",
+        "original": false,
+        "assessed": true
+      },
+      {
+        "case": "webkit-es-1280x800-normal",
+        "check": "Static heading and three facts remain accessible",
+        "reason": "Unchanged source has two statistics, not three",
+        "original": false,
+        "assessed": true
+      },
+      {
+        "case": "webkit-es-1280x800-global-skip",
+        "check": "Static heading and three facts remain accessible",
+        "reason": "Unchanged source has two statistics, not three",
+        "original": false,
+        "assessed": true
+      },
+      {
+        "case": "webkit-es-1280x800-global-skip",
+        "check": "Global Skip routes to readable evidence and transfers focus",
+        "reason": "Native focus on the tabindex=-1 destination evidence section is also valid; inner anchor is not the only correct destination",
+        "original": false,
+        "assessed": true
+      },
+      {
+        "case": "webkit-es-1280x800-reduced",
+        "check": "Static heading and three facts remain accessible",
+        "reason": "Unchanged source has two statistics, not three",
+        "original": false,
+        "assessed": true
+      },
+      {
+        "case": "webkit-es-1280x800-transport-error",
+        "check": "Unavailable forward transport fails open before animation",
+        "reason": "Assess committed loaded fallback state, not the earlier sample taken immediately after failure dataset changed and before React commit",
+        "original": false,
+        "assessed": true
+      },
+      {
+        "case": "webkit-es-1280x800-transport-error",
+        "check": "Static heading and three facts remain accessible",
+        "reason": "Unchanged source has two statistics, not three",
+        "original": false,
+        "assessed": true
+      },
+      {
+        "case": "webkit-en-393x844-reduced",
+        "check": "Static heading and three facts remain accessible",
+        "reason": "Unchanged source has two statistics, not three",
+        "original": false,
+        "assessed": true
+      },
+      {
+        "case": "webkit-es-393x844-reduced",
+        "check": "Static heading and three facts remain accessible",
+        "reason": "Unchanged source has two statistics, not three",
+        "original": false,
+        "assessed": true
+      }
+    ]
+  },
+  "passedScopeFindings": [
+    "Seven completed keyboard Q-to-E-to-Q journeys preserved the same locked pose through resize1440x900↔1280x800 and back, then restored hero accessibility with Home. The eighth journey failed before resize/Home/Skip could execute.",
+    "Question/evidence inert and aria-hidden states switched correctly in the saved Q/E states. Native Next was reachable by Tab with visible amber focus; Enter and Space activated the tested controls.",
+    "Animation Skip transferred focus to the static reading anchor in seven executed cases. Global discovery Skip reached readable evidence with focus on the inner anchor or destination section in all eight cases.",
+    "All12 reduced/static and8 injected forward-transport failure cases selected the expected picture: raw112-lit padded asset on desktop, exact approvedB02 on phone. Static heading, two facts, source links and existing action remained available.",
+    "Source and compiled before/after binding was identical. All new screenshots are bounded JPEG files. No application edits, rebuild, commit or publication were made by reviewer."
+  ],
+  "limits": [
+    "WPE WebKit and Chromium on Linux; no physical Mac/iPhone/Safari certification.",
+    "Phone verification covered393x844 reduced/static asset identity, not a full animated phone journey. Protected phone source inputs remained byte-identical during this review.",
+    "Error injection aborts the forward media request. It does not exercise every possible active native decoder failure. The actual observed reverse failure did fail open to readable static content.",
+    "No all-frame source/limb/framing/motion/tail approval. Parent separately reports an early source-leg-cut blocker; it is outside this controls lens.",
+    "No universal focus, screen-reader speech or every-device/perfection claim.",
+    "No further browser run was started after the parent stop instruction; the matrix had already completed by the time it arrived."
+  ],
+  "casesSummary": [
+    {
+      "id": "chromium-en-1440x900-normal",
+      "unmet": [],
+      "checks": 19
+    },
+    {
+      "id": "chromium-en-1440x900-global-skip",
+      "unmet": [],
+      "checks": 6
+    },
+    {
+      "id": "chromium-en-1440x900-reduced",
+      "unmet": [],
+      "checks": 7
+    },
+    {
+      "id": "chromium-en-1440x900-transport-error",
+      "unmet": [],
+      "checks": 8
+    },
+    {
+      "id": "chromium-es-1440x900-normal",
+      "unmet": [],
+      "checks": 19
+    },
+    {
+      "id": "chromium-es-1440x900-global-skip",
+      "unmet": [],
+      "checks": 6
+    },
+    {
+      "id": "chromium-es-1440x900-reduced",
+      "unmet": [],
+      "checks": 7
+    },
+    {
+      "id": "chromium-es-1440x900-transport-error",
+      "unmet": [],
+      "checks": 8
+    },
+    {
+      "id": "chromium-en-1280x800-normal",
+      "unmet": [],
+      "checks": 19
+    },
+    {
+      "id": "chromium-en-1280x800-global-skip",
+      "unmet": [],
+      "checks": 6
+    },
+    {
+      "id": "chromium-en-1280x800-reduced",
+      "unmet": [],
+      "checks": 7
+    },
+    {
+      "id": "chromium-en-1280x800-transport-error",
+      "unmet": [],
+      "checks": 8
+    },
+    {
+      "id": "chromium-es-1280x800-normal",
+      "unmet": [],
+      "checks": 19
+    },
+    {
+      "id": "chromium-es-1280x800-global-skip",
+      "unmet": [],
+      "checks": 6
+    },
+    {
+      "id": "chromium-es-1280x800-reduced",
+      "unmet": [],
+      "checks": 7
+    },
+    {
+      "id": "chromium-es-1280x800-transport-error",
+      "unmet": [],
+      "checks": 8
+    },
+    {
+      "id": "chromium-en-393x844-reduced",
+      "unmet": [],
+      "checks": 7
+    },
+    {
+      "id": "chromium-es-393x844-reduced",
+      "unmet": [],
+      "checks": 7
+    },
+    {
+      "id": "webkit-en-1440x900-normal",
+      "unmet": [],
+      "checks": 19
+    },
+    {
+      "id": "webkit-en-1440x900-global-skip",
+      "unmet": [],
+      "checks": 6
+    },
+    {
+      "id": "webkit-en-1440x900-reduced",
+      "unmet": [],
+      "checks": 7
+    },
+    {
+      "id": "webkit-en-1440x900-transport-error",
+      "unmet": [],
+      "checks": 8
+    },
+    {
+      "id": "webkit-es-1440x900-normal",
+      "exception": "page.waitForFunction: Timeout 24000ms exceeded.\n    at phase (/workspace/eva-runner-final/QA/desktop-single-source-20261209/controls-review/review.cjs:2:1390)\n    at run (/workspace/eva-runner-final/QA/desktop-single-source-20261209/controls-review/review.cjs:3:2262)\n    at async /workspace/eva-runner-final/QA/desktop-single-source-20261209/controls-review/review.cjs:10:142",
+      "unmet": [],
+      "checks": 7
+    },
+    {
+      "id": "webkit-es-1440x900-global-skip",
+      "unmet": [],
+      "checks": 6
+    },
+    {
+      "id": "webkit-es-1440x900-reduced",
+      "unmet": [],
+      "checks": 7
+    },
+    {
+      "id": "webkit-es-1440x900-transport-error",
+      "unmet": [],
+      "checks": 8
+    },
+    {
+      "id": "webkit-en-1280x800-normal",
+      "unmet": [
+        {
+          "name": "Native keyboard document navigation works after Skip",
+          "pass": false,
+          "data": {
+            "before": 776,
+            "after": 776
+          }
+        }
+      ],
+      "checks": 19
+    },
+    {
+      "id": "webkit-en-1280x800-global-skip",
+      "unmet": [],
+      "checks": 6
+    },
+    {
+      "id": "webkit-en-1280x800-reduced",
+      "unmet": [],
+      "checks": 7
+    },
+    {
+      "id": "webkit-en-1280x800-transport-error",
+      "unmet": [],
+      "checks": 8
+    },
+    {
+      "id": "webkit-es-1280x800-normal",
+      "unmet": [],
+      "checks": 19
+    },
+    {
+      "id": "webkit-es-1280x800-global-skip",
+      "unmet": [],
+      "checks": 6
+    },
+    {
+      "id": "webkit-es-1280x800-reduced",
+      "unmet": [],
+      "checks": 7
+    },
+    {
+      "id": "webkit-es-1280x800-transport-error",
+      "unmet": [],
+      "checks": 8
+    },
+    {
+      "id": "webkit-en-393x844-reduced",
+      "unmet": [],
+      "checks": 7
+    },
+    {
+      "id": "webkit-es-393x844-reduced",
+      "unmet": [],
+      "checks": 7
+    }
+  ],
+  "artifacts": {
+    "raw": "RESULTS.json",
+    "blocker": "BLOCKER.json",
+    "bindingBefore": "BINDING-BEFORE.json",
+    "bindingAfter": "BINDING-AFTER.json",
+    "screenshots": [
+      "chromium-en-1280x800-normal-E.jpg",
+      "chromium-en-1280x800-normal-Q.jpg",
+      "chromium-en-1280x800-normal-skip-static.jpg",
+      "chromium-en-1280x800-reduced-static.jpg",
+      "chromium-en-1280x800-transport-error-static.jpg",
+      "chromium-en-1440x900-normal-E.jpg",
+      "chromium-en-1440x900-normal-Q.jpg",
+      "chromium-en-1440x900-normal-skip-static.jpg",
+      "chromium-en-1440x900-reduced-static.jpg",
+      "chromium-en-1440x900-transport-error-static.jpg",
+      "chromium-en-393x844-reduced-static.jpg",
+      "chromium-es-1280x800-normal-E.jpg",
+      "chromium-es-1280x800-normal-Q.jpg",
+      "chromium-es-1280x800-normal-skip-static.jpg",
+      "chromium-es-1280x800-reduced-static.jpg",
+      "chromium-es-1280x800-transport-error-static.jpg",
+      "chromium-es-1440x900-normal-E.jpg",
+      "chromium-es-1440x900-normal-Q.jpg",
+      "chromium-es-1440x900-normal-skip-static.jpg",
+      "chromium-es-1440x900-reduced-static.jpg",
+      "chromium-es-1440x900-transport-error-static.jpg",
+      "chromium-es-393x844-reduced-static.jpg",
+      "webkit-en-1280x800-normal-E.jpg",
+      "webkit-en-1280x800-normal-Q.jpg",
+      "webkit-en-1280x800-normal-skip-static.jpg",
+      "webkit-en-1280x800-reduced-static.jpg",
+      "webkit-en-1280x800-transport-error-static.jpg",
+      "webkit-en-1440x900-normal-E.jpg",
+      "webkit-en-1440x900-normal-Q.jpg",
+      "webkit-en-1440x900-normal-skip-static.jpg",
+      "webkit-en-1440x900-reduced-static.jpg",
+      "webkit-en-1440x900-transport-error-static.jpg",
+      "webkit-en-393x844-reduced-static.jpg",
+      "webkit-es-1280x800-normal-E.jpg",
+      "webkit-es-1280x800-normal-Q.jpg",
+      "webkit-es-1280x800-normal-skip-static.jpg",
+      "webkit-es-1280x800-reduced-static.jpg",
+      "webkit-es-1280x800-transport-error-static.jpg",
+      "webkit-es-1440x900-normal-E.jpg",
+      "webkit-es-1440x900-normal-FAIL.jpg",
+      "webkit-es-1440x900-normal-Q.jpg",
+      "webkit-es-1440x900-reduced-static.jpg",
+      "webkit-es-1440x900-transport-error-static.jpg",
+      "webkit-es-393x844-reduced-static.jpg"
+    ]
+  }
+}

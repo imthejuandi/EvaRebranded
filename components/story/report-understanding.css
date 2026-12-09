@@ -135,3 +135,15 @@
   .report-impression {display: none}
   .report-free-action {border-color: ButtonText}
 }
+
+/* Desktop fallback uses the same raw112 person as the two-beat runner.
+   Native picture selection and every phone rule remain unchanged. */
+@media(min-width:701px){
+ .report-understanding[data-single-raw-desktop=true] .report-runner-portrait img{
+  --raw-default-width:max(100vw,162.133333svh);
+  width:var(--raw-scene-width,var(--raw-default-width));
+  left:var(--raw-scene-left,0px);
+  top:var(--raw-scene-top,calc(max(0px,100svh - var(--raw-default-width)*.5625) - var(--raw-default-width)*.266666667));
+ }
+ .report-understanding[data-single-raw-desktop=true] .report-runner-portrait::after{display:none}
+}
