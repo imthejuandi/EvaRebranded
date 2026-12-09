@@ -2,10 +2,10 @@
 export const lifePassageCopy = {
   es: {
     heading: ['Data para enfocarte', 'en lo que importa'],
-    support: ['Contexto para tu próximo paso.', 'Espacio para lo que disfrutas.'],
+    support: ['Entiende mejor cómo te sientes.', 'Pasa menos tiempo adivinando y más tiempo disfrutando.'],
   },
   en: {
     heading: ['Data to help you focus', 'on what matters'],
-    support: ['Context for your next step.', 'Space for what you enjoy.'],
+    support: ['Better understand how you feel.', 'Spend less time guessing and more time enjoying life.'],
   },
 } as const;
