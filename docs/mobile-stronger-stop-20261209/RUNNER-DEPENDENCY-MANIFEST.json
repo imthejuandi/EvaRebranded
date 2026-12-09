@@ -1,0 +1,165 @@
+{
+  "scope": "Bounded runner core manifest; preserve complete pinned source checkout/import graph and package-lock, not these files in isolation. Broader landing migration inventory is separate.",
+  "sourceAuthority": "ui_commit in docs/mobile-stronger-stop-release-20261209.json once published; later docsHEAD is separate.",
+  "repo": "https://github.com/imthejuandi/EvaRebranded",
+  "branch": "review/original-runner-continuity-20261207",
+  "assetCommit": "38230060379a2798b9d8b9ce4110c031b7ff67d3",
+  "coreSourcePaths": [
+    {
+      "path": "components/story/MobileApprovedRunnerArc.tsx",
+      "sha256": "e56815b7fd7530f394e94ee0ce6ef1bda13ced613c70fcaaabc55337b88c4176"
+    },
+    {
+      "path": "components/story/mobile-approved-source.json",
+      "sha256": "5bafa5717a8b1864e25b3921876a6be31778ba66f68073e44c3e466554bffa69"
+    },
+    {
+      "path": "components/story/mobile-approved-runner.css",
+      "sha256": "a639328c8f2a0dffea7e9d7590647877e03c5666a14c82562e907d14028fbe89"
+    },
+    {
+      "path": "components/story/mobile-approved-framing.ts",
+      "sha256": "b380c2906d604c1572627846c32354c0d42121a620801d29d4de50dfa88383a5"
+    },
+    {
+      "path": "components/story/runner-selected-a-camera.ts",
+      "sha256": "d755ffdc5d7b1ac9ead82f034d1e4920426cf935a2afcf5a3e6e92023e9ecb30"
+    },
+    {
+      "path": "components/story/ScrollStory.tsx",
+      "sha256": "e0943f22448eba89b3a6f159a25de5219874dbe27d8eeaa97a7b0b8329e82ad8"
+    },
+    {
+      "path": "components/story/SelectedRunnerArc.tsx",
+      "sha256": "233639047176aafd09e5e829dc8a1464ce2f551b160c596420b2cc6cc89c929d"
+    },
+    {
+      "path": "components/story/TrackedRunner.tsx",
+      "sha256": "ff918b4069a64780a2a035cf86798070e3734b7bcc5cc922c96f3f06e274be61"
+    },
+    {
+      "path": "components/story/RunnerArrival.tsx",
+      "sha256": "d25dbf324e7955d5497591b926ca2424dc798ad81a23d7dab12c1eca9f167b91"
+    },
+    {
+      "path": "components/story/ReportUnderstanding.tsx",
+      "sha256": "55d43a8a9b7caeb5cff64c6160432554acce9da3da988ab9bf8578ff2f9ca8d2"
+    },
+    {
+      "path": "components/story/runner-signal-clock.ts",
+      "sha256": "6f8b2fb3fd914ec9cee855a74280e2639b5b3fefadadbfafa8e003602da097c9"
+    },
+    {
+      "path": "components/site/SiteLanguage.tsx",
+      "sha256": "72e1c1c60d454863842b91211313891fa7ce927b71df9bce09c9c5e4f34dca0c"
+    },
+    {
+      "path": "lib/site-content/report-understanding.ts",
+      "sha256": "95e7c12864550cd2ad76251d8b5d2e19586b5138affaa8437e78b6dc08430e81"
+    },
+    {
+      "path": "lib/hero-layout.ts",
+      "sha256": "12f6db691eeead72cd55615e1ac04fea3d9c2b0ebb9a57a957d7e273ef3f96f0"
+    },
+    {
+      "path": "lib/runner-signals.ts",
+      "sha256": "83c220a18a9ccaddd93e77bb3d98fa064816b03d9ab98c6fefbe9023db97f9e1"
+    },
+    {
+      "path": "lib/story-scroll-timing.ts",
+      "sha256": "3b1f1ef7774201cbbdc1edae5c4142068f74325de131eaed29dd68c387937034"
+    },
+    {
+      "path": "lib/runner-media.ts",
+      "sha256": "53acd0db45981a99e50e5fccfd201b614d6229719fb144b791f722672945788d"
+    },
+    {
+      "path": "package.json",
+      "sha256": "c1a0000bbb533506183bb49ab1a7ecd130f0bd4f16f1bdbedabd821dbd7ce2b3"
+    },
+    {
+      "path": "package-lock.json",
+      "sha256": "d8fd7ad26d033b8a67d1a420331aaa8b5579e53e0b3e9994bee461d0609ece84"
+    },
+    {
+      "path": "vite.config.ts",
+      "sha256": "d82a76d6decdc49332212f7f690744646d6172833b0c2f5d194a088bd44763b2"
+    },
+    {
+      "path": ".openai/hosting.json",
+      "sha256": "8ba5de3ca6c1bf2a6acf9b75ea6d238edb5ae0b9c76febe47f4d30f5bb4f5914"
+    }
+  ],
+  "assets": [
+    {
+      "kind": "phone-forward",
+      "sourcePath": "public/art/runner-scroll/mobile-stronger-stop-20261209/approach-strong-stop.mp4",
+      "browserPath": "/art/runner-scroll/mobile-stronger-stop-20261209/approach-strong-stop.mp4",
+      "immutableURL": "https://cdn.jsdelivr.net/gh/imthejuandi/EvaRebranded@38230060379a2798b9d8b9ce4110c031b7ff67d3/public/art/runner-scroll/mobile-stronger-stop-20261209/approach-strong-stop.mp4",
+      "sha256": "45a451ca2f3601279eb6d3e2367be07085fc8342486a94dd087d4a72d19c0a77",
+      "bytes": 3538782
+    },
+    {
+      "kind": "phone-reverse",
+      "sourcePath": "public/art/runner-scroll/mobile-black-field-20261209/approach-reverse.mp4",
+      "browserPath": "/art/runner-scroll/mobile-black-field-20261209/approach-reverse.mp4",
+      "immutableURL": "https://cdn.jsdelivr.net/gh/imthejuandi/EvaRebranded@cd28af6c7711a587258e6f58c6ee65ded5126359/public/art/runner-scroll/mobile-black-field-20261209/approach-reverse.mp4",
+      "sha256": "75b3d7b7966d238b0c8fc2c61365d5befb330e06b43ddc6b60c8b88eaecb73ab",
+      "bytes": 3657384
+    },
+    {
+      "kind": "canonical-question-fallback",
+      "sourcePath": "public/art/runner-scroll/mobile-black-field-20261209/hold-150.png",
+      "browserPath": "/art/runner-scroll/mobile-black-field-20261209/hold-150.png",
+      "immutableURL": null,
+      "sha256": "5be4c7d9c8eae3d50c4782faf788f8785086cfa65cac726d71313a279f925dc3",
+      "bytes": 1192843
+    },
+    {
+      "kind": "original-purple-B02",
+      "sourcePath": "public/art/runner-scroll/review-b02/hold-native.png",
+      "browserPath": "/art/runner-scroll/review-b02/hold-native.png",
+      "immutableURL": null,
+      "sha256": "4ce20dce98f0c7c179631c640361f903eaa96cb386cf2ff915805b878da297af",
+      "bytes": 680145
+    },
+    {
+      "kind": "original-blurred-hero",
+      "sourcePath": "public/art/runner-athletic-60-mobile.mp4",
+      "browserPath": "/art/runner-athletic-60-mobile.mp4",
+      "sha256": "9b825d8bc8dfdf1c2a36328012da1cd323685a028a497805e82983235874d63a",
+      "bytes": 1718667
+    },
+    {
+      "kind": "original-blurred-hero",
+      "sourcePath": "public/art/runner-athletic-60-desktop.mp4",
+      "browserPath": "/art/runner-athletic-60-desktop.mp4",
+      "sha256": "9b825d8bc8dfdf1c2a36328012da1cd323685a028a497805e82983235874d63a",
+      "bytes": 1718667
+    }
+  ],
+  "engines": {
+    "node": "24.x"
+  },
+  "dependenciesUnchanged": true,
+  "coreDeclaredVersions": {
+    "react": "19.2.6",
+    "react-dom": "19.2.6",
+    "vinext": "1.0.0-beta.5",
+    "remotion": "4.0.522",
+    "@remotion/player": "4.0.522"
+  },
+  "buildCommand": "npm run build",
+  "installCommand": "npm ci (use unchanged package-lock.json and Node24)",
+  "existingHostingManifest": {
+    "project_id": "appgprj_6ae2409926cc819180f1453af398551d",
+    "static": {
+      "directory": "dist/client"
+    }
+  },
+  "doNotCopyReviewSiteIdentityToProduction": true,
+  "newRuntimeDependencies": [],
+  "cryptoBlobFallback": "Serve overHTTPS, keep video/mp4+SHA-verified Blob fallback and allow required blob media; verify current CSP before migration.",
+  "criticalPair": "New forwardMP4 and its13PTSknots/controller must travel together; original reverse/B02 remain unchanged.",
+  "productionDeploymentAuthorizedByThisHandoff": false
+}

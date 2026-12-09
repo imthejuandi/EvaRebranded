@@ -1,0 +1,6 @@
+exec(open(__file__.replace('velocity.py','measure.py')).read().split('R=[]')[0])
+rows=[]
+for i,j in [(73,109),(72,111),(73,112)]:
+ r,_=fit(i,j);s=r['scale'];off=np.array([r['tx'],r['ty']]);matches=cv2.BFMatcher().knnMatch(ds[i],ds[j],k=2);matches=[a for a,b in matches if a.distance<.72*b.distance];a=np.float32([kp[i][m.queryIdx].pt for m in matches]);b=np.float32([kp[j][m.trainIdx].pt for m in matches]);keep=np.linalg.norm(a*s+off-b,axis=1)<5;a=a[keep].reshape(-1,1,2);b=b[keep].reshape(-1,1,2)
+ ap,sa,_=cv2.calcOpticalFlowPyrLK(G[i],G[i-1],a,None);bp,sb,_=cv2.calcOpticalFlowPyrLK(G[j],G[j-1],b,None);good=(sa[:,0]>0)&(sb[:,0]>0);v1=(a-ap).reshape(-1,2)[good]*s;v2=(b-bp).reshape(-1,2)[good];rows.append({'source_pair':[i,j],'tracked_features':len(v1),'earlier_median_velocity_xy_px_per_frame':np.median(v1,axis=0).tolist(),'later_median_velocity_xy_px_per_frame':np.median(v2,axis=0).tolist(),'median_vector_error_px_per_frame':float(np.median(np.linalg.norm(v1-v2,axis=1))),'median_speed_earlier':float(np.median(np.linalg.norm(v1,axis=1))),'median_speed_later':float(np.median(np.linalg.norm(v2,axis=1)))})
+json.dump(rows,open(O+'/feature-velocity.json','w'),indent=2);print(json.dumps(rows,indent=2))

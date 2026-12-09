@@ -887,7 +887,7 @@
     }
   },
   "updated_utc": "2026-12-08T10:00:37.265940+00:00",
-  "current_release_precedence": "Published publicreviewSite130 micro slowdown is current; read docs/mobile-tail-momentum-release-20261209.json. UI0558d490 differs from later docs-only HEAD.",
+  "current_release_precedence": "Current owner-approved130 refinement: stronger lossless taper/no stride cut; native new release receipt pending.",
   "current_scroll_recovery": {
     "UTC": "2026-12-04T22:52:24.795187+00:00",
     "status": "PUBLISHED_AND_LIVE_VERIFIED_SCROLL_TRAP_CORRECTION",
@@ -1661,5 +1661,31 @@
       "es": "https://eva-content-review.jdlagop.chatgpt.site/es"
     },
     "release": "docs/mobile-tail-momentum-release-20261209.json"
+  },
+  "mobile_stronger_stop_20261209": {
+    "status": "VERIFIED_STRONGER_TAPER_CANDIDATE_PUBLICATION_PENDING",
+    "document": "docs/mobile-stronger-stop-20261209.md",
+    "QA": "docs/mobile-stronger-stop-20261209/QA-SUMMARY.json",
+    "controllerSHA256": "e56815b7fd7530f394e94ee0ce6ef1bda13ced613c70fcaaabc55337b88c4176",
+    "mediaCommit": "38230060379a2798b9d8b9ce4110c031b7ff67d3",
+    "all174PicturesUnchanged": true,
+    "tailSourceFrames": [
+      100,
+      112
+    ],
+    "totalAddedSeconds": 0.149983,
+    "addedOver130Seconds": 0.094401,
+    "sourceStopMovieTime": 4.81665,
+    "strideRemoved": false,
+    "strideAudit": "docs/mobile-stronger-stop-20261209/stride-audit/VERDICT.md",
+    "validUniformFits": 4389,
+    "scopedAssertionsPassed": 40,
+    "protectedPathsUnchanged": 39,
+    "briefApprovedWidgetsAndMethodCheckPassed": true,
+    "creditsSpent": 0,
+    "productionUnchanged": true,
+    "physicalIphoneVerified": false,
+    "migrationHandoff": "docs/runner-migration-handoff-20261209.md",
+    "next": "Publish checked stronger-taper candidate only to existing public EVA Content Review; keep no-cut decision, exactF112 and all current widgets/Method. Record native receipt separately from docsHEAD."
   }
 }

@@ -1,0 +1,500 @@
+{
+  "status": "FINAL_STRONGER_TAPER_CANDIDATE_PASSES_NO_STRIDE_CUT",
+  "baselineUI": "0558d490de6513320088633713f318f8987925d3",
+  "baselineDocumentationHEAD": "c1bf26e1580cc09d805acd5e6a08801afebbb065",
+  "controllerSHA256": "e56815b7fd7530f394e94ee0ce6ef1bda13ced613c70fcaaabc55337b88c4176",
+  "mediaCommit": "38230060379a2798b9d8b9ce4110c031b7ff67d3",
+  "scopedAssertionsPassed": 40,
+  "flows": [
+    {
+      "name": "chromium-en-393",
+      "configuration": {
+        "engine": "chromium",
+        "l": "en",
+        "w": 393,
+        "h": 844
+      },
+      "checks": [
+        {
+          "name": "Actual native moving video advances before slowdown window",
+          "pass": true
+        },
+        {
+          "name": "Pre-window cadence remains1x",
+          "pass": true
+        },
+        {
+          "name": "Fixed approved framing after112 through title/B and resize",
+          "pass": true
+        },
+        {
+          "name": "Owned video pauses at approved112 composition",
+          "pass": true
+        },
+        {
+          "name": "Original B02 waits for fresh second trigger",
+          "pass": true
+        },
+        {
+          "name": "Reverse remains1x and restores original hero",
+          "pass": true
+        },
+        {
+          "name": "No approach source seek after entry admission",
+          "pass": true
+        },
+        {
+          "name": "No new browser errors beyond baseline ResizeObserver warning",
+          "pass": true
+        },
+        {
+          "name": "Native player remains1x while actual authored frame intervals ease into stop",
+          "pass": true
+        },
+        {
+          "name": "Native tail continues presenting without coarse seek stepping",
+          "pass": true
+        },
+        {
+          "name": "Held and returned players reset to1x",
+          "pass": true
+        }
+      ],
+      "errors": [],
+      "bindingStable": true,
+      "tail": {
+        "packets": 13,
+        "minRate": 1,
+        "maxGapMS": 83.39999999999964
+      },
+      "tailNativeDiagnosticLabels": [
+        {
+          "frame": 100,
+          "t": 9179.6,
+          "media": 4.166667,
+          "rate": 1,
+          "paused": false
+        },
+        {
+          "frame": 101,
+          "t": 9213,
+          "media": 4.208496,
+          "rate": 1,
+          "paused": false
+        },
+        {
+          "frame": 102,
+          "t": 9263,
+          "media": 4.251302,
+          "rate": 1,
+          "paused": false
+        },
+        {
+          "frame": 103,
+          "t": 9279.6,
+          "media": 4.295736,
+          "rate": 1,
+          "paused": false
+        },
+        {
+          "frame": 104,
+          "t": 9312.9,
+          "media": 4.342611,
+          "rate": 1,
+          "paused": false
+        },
+        {
+          "frame": 105,
+          "t": 9379.6,
+          "media": 4.392171,
+          "rate": 1,
+          "paused": false
+        },
+        {
+          "frame": 106,
+          "t": 9429.6,
+          "media": 4.444824,
+          "rate": 1,
+          "paused": false
+        },
+        {
+          "frame": 107,
+          "t": 9496.3,
+          "media": 4.500488,
+          "rate": 1,
+          "paused": false
+        },
+        {
+          "frame": 108,
+          "t": 9529.5,
+          "media": 4.559245,
+          "rate": 1,
+          "paused": false
+        },
+        {
+          "frame": 109,
+          "t": 9612.9,
+          "media": 4.620768,
+          "rate": 1,
+          "paused": false
+        },
+        {
+          "frame": 110,
+          "t": 9679.6,
+          "media": 4.68457,
+          "rate": 1,
+          "paused": false
+        },
+        {
+          "frame": 111,
+          "t": 9729.6,
+          "media": 4.750163,
+          "rate": 1,
+          "paused": false
+        },
+        {
+          "frame": 112,
+          "t": 9812.9,
+          "media": 4.81665,
+          "rate": 1,
+          "paused": true
+        }
+      ],
+      "questionCamera": "{\"scale\":0.5518285714302645,\"x\":-87.55545882301264,\"y\":-193.8510218499547}",
+      "evidenceCamera": "{\"scale\":0.5518285714302645,\"x\":-87.55545882301264,\"y\":-193.8510218499547}",
+      "manualRecoveryCount": 0
+    },
+    {
+      "name": "webkit-es-320",
+      "configuration": {
+        "engine": "webkit",
+        "l": "es",
+        "w": 320,
+        "h": 568
+      },
+      "checks": [
+        {
+          "name": "Actual native moving video advances before slowdown window",
+          "pass": true
+        },
+        {
+          "name": "Pre-window cadence remains1x",
+          "pass": true
+        },
+        {
+          "name": "Fixed approved framing after112 through title/B and resize",
+          "pass": true
+        },
+        {
+          "name": "Owned video pauses at approved112 composition",
+          "pass": true
+        },
+        {
+          "name": "Original B02 waits for fresh second trigger",
+          "pass": true
+        },
+        {
+          "name": "Reverse remains1x and restores original hero",
+          "pass": true
+        },
+        {
+          "name": "No approach source seek after entry admission",
+          "pass": true
+        },
+        {
+          "name": "No new browser errors beyond baseline ResizeObserver warning",
+          "pass": true
+        },
+        {
+          "name": "Native player remains1x while actual authored frame intervals ease into stop",
+          "pass": true
+        },
+        {
+          "name": "Native tail continues presenting without coarse seek stepping",
+          "pass": true
+        },
+        {
+          "name": "Held and returned players reset to1x",
+          "pass": true
+        }
+      ],
+      "errors": [
+        "ResizeObserver loop completed with undelivered notifications."
+      ],
+      "bindingStable": true,
+      "tail": {
+        "packets": 14,
+        "minRate": 1,
+        "maxGapMS": 66
+      },
+      "tailNativeDiagnosticLabels": [
+        {
+          "frame": 100,
+          "t": 7775,
+          "media": 4.166666,
+          "rate": 1,
+          "paused": false
+        },
+        {
+          "frame": 101,
+          "t": 7807,
+          "media": 4.208333,
+          "rate": 1,
+          "paused": false
+        },
+        {
+          "frame": 102,
+          "t": 7856,
+          "media": 4.25,
+          "rate": 1,
+          "paused": false
+        },
+        {
+          "frame": 103,
+          "t": 7889,
+          "media": 4.291829,
+          "rate": 1,
+          "paused": false
+        },
+        {
+          "frame": 104,
+          "t": 7937,
+          "media": 4.334635,
+          "rate": 1,
+          "paused": false
+        },
+        {
+          "frame": 105,
+          "t": 7986,
+          "media": 4.379069,
+          "rate": 1,
+          "paused": false
+        },
+        {
+          "frame": 106,
+          "t": 8034,
+          "media": 4.425944,
+          "rate": 1,
+          "paused": false
+        },
+        {
+          "frame": 107,
+          "t": 8083,
+          "media": 4.475504,
+          "rate": 1,
+          "paused": false
+        },
+        {
+          "frame": 107,
+          "t": 8131,
+          "media": 4.528157,
+          "rate": 1,
+          "paused": false
+        },
+        {
+          "frame": 108,
+          "t": 8182,
+          "media": 4.583821,
+          "rate": 1,
+          "paused": false
+        },
+        {
+          "frame": 109,
+          "t": 8247,
+          "media": 4.642578,
+          "rate": 1,
+          "paused": false
+        },
+        {
+          "frame": 110,
+          "t": 8311,
+          "media": 4.704101,
+          "rate": 1,
+          "paused": false
+        },
+        {
+          "frame": 111,
+          "t": 8365,
+          "media": 4.767903,
+          "rate": 1,
+          "paused": false
+        },
+        {
+          "frame": 112,
+          "t": 8431,
+          "media": 4.833496,
+          "rate": 1,
+          "paused": false
+        }
+      ],
+      "questionCamera": "{\"scale\":0.3857764527272016,\"x\":-33.755914960328404,\"y\":-155.265985430693}",
+      "evidenceCamera": "{\"scale\":0.3857764527272016,\"x\":-33.755914960328404,\"y\":-155.265985430693}",
+      "manualRecoveryCount": 0
+    },
+    {
+      "name": "chromium-denial-en",
+      "configuration": {
+        "engine": "chromium",
+        "fault": "denial",
+        "l": "en",
+        "screenshots": false
+      },
+      "checks": [
+        {
+          "name": "Denied playback stays in same scene without automatic onward jump",
+          "pass": true
+        },
+        {
+          "name": "Manual Play calls SAME native video from trusted input dispatch",
+          "pass": true
+        },
+        {
+          "name": "Question freezes approved authentic held-photo interval",
+          "pass": true
+        },
+        {
+          "name": "Second fresh gesture completes original B02 lighting",
+          "pass": true
+        },
+        {
+          "name": "Actual approved incoming source advances before held photo",
+          "pass": true
+        },
+        {
+          "name": "No rejected generated backlight becomes visible",
+          "pass": true
+        },
+        {
+          "name": "All observed forward/reverse native packets remain1x",
+          "pass": true
+        }
+      ],
+      "errors": [],
+      "bindingStable": true
+    },
+    {
+      "name": "chromium-normal-es",
+      "configuration": {
+        "engine": "chromium",
+        "fault": "normal",
+        "l": "es",
+        "fullReverse": true,
+        "reentry": true,
+        "nativeExit": true,
+        "screenshots": false
+      },
+      "checks": [
+        {
+          "name": "Question freezes approved authentic held-photo interval",
+          "pass": true
+        },
+        {
+          "name": "Second fresh gesture completes original B02 lighting",
+          "pass": true
+        },
+        {
+          "name": "Native reverse restores moving original hero",
+          "pass": true
+        },
+        {
+          "name": "Fresh re-entry completes approved film and original B02 again",
+          "pass": true
+        },
+        {
+          "name": "Fresh onward gesture releases native document scroll",
+          "pass": true
+        },
+        {
+          "name": "System Top restores moving original hero",
+          "pass": true
+        },
+        {
+          "name": "Actual approved incoming source advances before held photo",
+          "pass": true
+        },
+        {
+          "name": "No rejected generated backlight becomes visible",
+          "pass": true
+        },
+        {
+          "name": "All observed forward/reverse native packets remain1x",
+          "pass": true
+        }
+      ],
+      "errors": [],
+      "bindingStable": true
+    },
+    {
+      "name": "webkit-normal-es",
+      "configuration": {
+        "engine": "webkit",
+        "fault": "normal",
+        "w": 320,
+        "h": 568,
+        "l": "es",
+        "static": true,
+        "reduced": true,
+        "screenshots": true
+      },
+      "checks": [
+        {
+          "name": "Static fallback decodes original B02",
+          "pass": true
+        },
+        {
+          "name": "No rejected generated backlight becomes visible",
+          "pass": true
+        }
+      ],
+      "errors": [],
+      "bindingStable": true
+    }
+  ],
+  "candidateBuilds": 1,
+  "sourcePictureCount": 174,
+  "all174EncodedPacketPayloadsAndDecodedFrameHashesUnchanged": true,
+  "firstChangedSourceTimestampFrame": 100,
+  "sourceStopFrame": 112,
+  "sourceTailSeconds": 0.649983,
+  "v130SourceTailSeconds": 0.555582,
+  "extraOverOriginalSeconds": 0.149983,
+  "extraOverV130Seconds": 0.094401,
+  "stopMovieTimeSeconds": 4.81665,
+  "nativePlayerRate": 1,
+  "cameraGuideFramesUnchanged": [
+    64,
+    112
+  ],
+  "titleCueUnchangedSourceFrame": 107,
+  "reverseOriginalUnchangedStartFrame": 38,
+  "strideRemoved": false,
+  "strideAudit": "stride-audit/VERDICT.md",
+  "strideValidUniformFits": 4389,
+  "strideSearchOffsets": [
+    8,
+    64
+  ],
+  "bestPriorCycleEndpoint": 73,
+  "bestCycleSeam": [
+    73,
+    109
+  ],
+  "independentReview": "INDEPENDENT-REVIEW.json",
+  "bothEnginesQAndB02PixelsMatchV130": true,
+  "protectedPathsUnchanged": 39,
+  "approvedHomepageAndMethodBriefCheck": "PREVIEW-APPROVED-PIECES.json",
+  "missingApprovedPieceWithinBriefScope": null,
+  "broaderMigrationInventoryDuplicated": false,
+  "desktop": "Initial1440x900 and unchanged source-path smoke; no full desktop movie rerun.",
+  "verificationLimits": [
+    "Chromium maximum observed native callback gap83.4ms is real, not a perfect/all-device playback claim.",
+    "WPE callback timestamps do not establish exact packet/picture identity.",
+    "Ordered paints and timing evidence do not independently certify realtime perceptual feel or physicaliPhone.",
+    "Moving browser checks use exact byte fixtures on ordinary localEN/ES; immutable active CDN MIME/range/hash verified separately.",
+    "No physical iPhone Safari test.",
+    "Existing preview pages/examples are not a certification of production backend/checkout/upload capability."
+  ],
+  "creditsSpent": 0,
+  "newGeneratedMedia": false,
+  "productionMainVercelCustomerDomainUnchanged": true
+}

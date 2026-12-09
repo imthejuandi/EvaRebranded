@@ -19,14 +19,14 @@ type Registration={scale:number;x:number;y:number};
 const identity:Registration={scale:1,x:0,y:0};
 const MOTION_STOP=media.motionStopFrame;
 const REVERSE_START=150-MOTION_STOP;
-// The approved H264 pictures are unchanged. Only the final eight moving
+// The approved H264 pictures are unchanged. Only the final moving beat's
 // frames have longer MP4 presentation intervals; keep every camera/copy cue
 // on its original source frame while native playback stays at1x on all engines.
 const sourceTimeAt=(time:number)=>{
  const times=media.momentumFrameTimes,last=times[times.length-1];
  if(time<=times[0])return time;
  if(time>=last)return time-(last-MOTION_STOP/24);
- for(let i=1;i<times.length;i++)if(time<=times[i])return(MOTION_STOP-8+i-1+(time-times[i-1])/(times[i]-times[i-1]))/24;
+ for(let i=1;i<times.length;i++)if(time<=times[i])return(MOTION_STOP-(times.length-1)+i-1+(time-times[i-1])/(times[i]-times[i-1]))/24;
  return time;
 };
 

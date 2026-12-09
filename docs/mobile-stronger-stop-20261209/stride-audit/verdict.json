@@ -1,0 +1,32 @@
+{
+  "verdict": "REJECT_SHORTENING_KEEP_ALL_MOVING_FRAMES_AND_EXACT_F112",
+  "source_sha256": "1f6f588fc0ce4034211ad63ae40f59905113c53b4fb8dd38f93a4ec202d8c906",
+  "visually_inspected_every_source_frame": [
+    0,
+    112
+  ],
+  "source_picture_count": 174,
+  "best_earlier_endpoint": 73,
+  "best_whole_stride_pair": [
+    73,
+    109
+  ],
+  "whole_stride_valid_fit_count": 4389,
+  "allowed_fit": "uniform scale and x/y translation only",
+  "anatomy_match_certified": false,
+  "motion_seam_match_certified": false,
+  "product_edits": false,
+  "evidence": "VERDICT.md",
+  "whole_stride_search_offsets_inclusive": [
+    8,
+    64
+  ],
+  "all_earlier_endpoint_frames_ranked": [
+    0,
+    111
+  ],
+  "closest_any_earlier_frame": 111,
+  "closest_any_earlier_is_full_stride": false,
+  "early_pose_proxy_recurrence_frames": 17,
+  "coverage_correction": "original28\u201348 band superseded; cadence proxy aliases half-cycles; expanded8\u201364 search includes both families"
+}
