@@ -1,0 +1,356 @@
+{
+  "kind": "NEW deterministic single-raw desktop derivative; rejected02972c57 composition NOT used",
+  "rawSource": "/workspace/attachments/3f1aeacb-e430-4672-9836-44f6be9af21e/hf_20261202_160749_524b2e75-6a0e-4cc1-9565-d8ac39d1a0c2.mp4",
+  "rawSHA256": "79bc94ca4ec2700637bbe2b4e151e6b1f57fb166921d93f797df6e5bdd392ce8",
+  "rawNative": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "frames": 145,
+    "pixelFormat": "yuv420p10le",
+    "matrix": "BT709 limited"
+  },
+  "frames": 253,
+  "fps": 24,
+  "width": 1920,
+  "height": 2104,
+  "pictureWidth": 1920,
+  "pictureHeight": 1080,
+  "pictureTop": 512,
+  "padTop": 512,
+  "padBottom": 512,
+  "padYUV10": [
+    113,
+    514,
+    493
+  ],
+  "frameMap": "coded0..112 => originalraw0..112; coded113..252 => SAMEraw112; light181=0; light252=1",
+  "holdFrame": 112,
+  "lightStartFrame": 181,
+  "lastFrame": 252,
+  "forward": "sequence-single-raw.mp4",
+  "reverse": "sequence-single-raw-reverse.mp4",
+  "poster": "hold-112-padded.png",
+  "hold": "hold-112-padded.png",
+  "lightEndpoint": "light-252-padded.png",
+  "lightPalette": {
+    "source": "/workspace/eva-runner-final/hd-runner-completion/public/art/runner-scroll/review-b02/hold-native.png",
+    "safeEmptyRectangleXYWH": [
+      96,
+      0,
+      288,
+      64
+    ],
+    "RGBMedian": [
+      234.0,
+      219.0,
+      249.0
+    ],
+    "personPixelsUsed": 0
+  },
+  "lighting": {
+    "sourceFrame": 112,
+    "geometry": "identity sample coordinates; no resize, warp, morph, actor or portrait takeover",
+    "matte": "Static raw112 support/hole-filled interior;8px matte-only edge feather; original continuous RGBpeak energy on edges/trail. ActorRGB not blurred.",
+    "foregroundRGBMultiplier": [
+      0.12,
+      0.15,
+      0.28
+    ],
+    "coolRimRGB": [
+      4,
+      6,
+      18
+    ],
+    "field": "Continuous Gaussian rawcenter450/360, sigma400/600; smooth rightpane falloff1040\u2192740; EMPTY top/bottom512 extension",
+    "progress": "smoothstep((codedFrame-181)/71)",
+    "light181PreencodeEqualsOriginalHeld112": true,
+    "textureUVCoordinatesChange": false
+  },
+  "codec": {
+    "name": "H264 High5.1",
+    "pixelFormat": "yuv420p",
+    "fps": 24,
+    "crf": 18,
+    "preset": "slow",
+    "tune": "none",
+    "bFrames": 0,
+    "GOP": 24,
+    "colorRange": "limited",
+    "matrix": "BT709",
+    "unlitRGBMatrixConversion": false,
+    "qualification": "Original10bitYUV planes copied before encoding. Final8bit encoding is lossy and changes numeric sample values; not decodedRGB equality to native10bit.",
+    "maxRateBitsPerSecond": 6800000,
+    "bufferBits": 8000000,
+    "payloadTargetBytesEach": 12000000
+  },
+  "proof": {
+    "all113NativePlanesPastedExact": true,
+    "preencodeFrames112180181Equal": true,
+    "all253ReverseInputFramesExactReverseOfForwardInput": true,
+    "forward": {
+      "framesCompared": 253,
+      "minAllSSIM": 0.99681,
+      "meanAllSSIM": 0.9975774347826089,
+      "minYSSIM": 0.996181,
+      "decodedHold112180181Equal": false,
+      "allFrameStats": "/workspace/eva-runner-final/QA/desktop-single-source-20261209/media/sequence-single-raw-all253-ssim.log",
+      "decodedSHA256List": "/workspace/eva-runner-final/QA/desktop-single-source-20261209/media/sequence-single-raw-decoded-yuv420p-sha256.txt"
+    },
+    "reverse": {
+      "framesCompared": 253,
+      "minAllSSIM": 0.996833,
+      "meanAllSSIM": 0.9975010158102766,
+      "minYSSIM": 0.996361,
+      "decodedHold112180181Equal": null,
+      "allFrameStats": "/workspace/eva-runner-final/QA/desktop-single-source-20261209/media/sequence-single-raw-reverse-all253-ssim.log",
+      "decodedSHA256List": "/workspace/eva-runner-final/QA/desktop-single-source-20261209/media/sequence-single-raw-reverse-decoded-yuv420p-sha256.txt"
+    },
+    "sourcePlaneProof": "/workspace/eva-runner-final/QA/desktop-single-source-20261209/media/native-source-plane-proof.json",
+    "forwardFrameMap": "/workspace/eva-runner-final/QA/desktop-single-source-20261209/media/forward-all253-frame-map.json",
+    "reverseFrameMap": "/workspace/eva-runner-final/QA/desktop-single-source-20261209/media/reverse-all253-frame-map.json",
+    "lightingIdentityCoordinateProof": "/workspace/eva-runner-final/QA/desktop-single-source-20261209/media/lighting-identity-coordinate-proof.json",
+    "lightingInteriorPixelsChecked": 71704,
+    "lightingInteriorPreencodeGradeMAE": 0.0,
+    "finalBitstreamChronology": "/workspace/eva-runner-final/QA/desktop-single-source-20261209/media/final-bitstream-check.json",
+    "boundedStaticCopyContrast": {
+      "viewport": [
+        1440,
+        900
+      ],
+      "copyRectangleXYWH": [
+        744,
+        180,
+        656,
+        420
+      ],
+      "maxBackgroundLuminance": 0.00850485387421214,
+      "minCreamTextContrast": 15.759557030335117,
+      "backgroundRGBat744300": [
+        14,
+        25,
+        23
+      ],
+      "qualification": "Candidate static endpoint contrast only; actual app text/paint positions remain to verify."
+    },
+    "native1080RegionAll113SSIM": {
+      "framesCompared": 113,
+      "decodedMovieCropXYWH": [
+        0,
+        512,
+        1920,
+        1080
+      ],
+      "reference": "Original verified rawsource0..112, decodednative10bitYUV",
+      "minAllSSIM": 0.995588,
+      "meanAllSSIM": 0.9966584513274336,
+      "minYSSIM": 0.994898,
+      "stats": "/workspace/eva-runner-final/QA/desktop-single-source-20261209/media/native-region113-unlit-ssim.log",
+      "qualification": "Native1080picture only; EMPTY padding excluded. Measures H2648bit and10\u21928quantization against original10bit source; not lossless equality."
+    }
+  },
+  "limits": [
+    "Intrinsic leading shoe intersects rawbottom fromF7; no invented person pixels.",
+    "Photographed left trail reaches rawleft byF63; actualelbow tangent\u2248F85 and armtruncatedF86. Externalprojection should finishbyF60 beforetrail contact.",
+    "Physicaldevice/universalpaint/frameperfect playback unverified.",
+    "Lighting alters color/luminance; geometric source identity comes from the staticraw112 identitycoordinate construction, not RGB equality after relighting."
+  ],
+  "assets": {
+    "sequence-single-raw.mp4": {
+      "bytes": 4524298,
+      "sha256": "453b9ddcd7cfc7a8f3164daa18cfcb5c6141734c706cae15efaa9bcb859e7efa"
+    },
+    "sequence-single-raw-reverse.mp4": {
+      "bytes": 4552365,
+      "sha256": "6084b62d561617078ea9112e6d20c3c00ef2889d327585fb9613f7c077102350"
+    },
+    "hold-112-padded.png": {
+      "bytes": 874496,
+      "sha256": "2854692ad8b8eb7e11159a31065080fc590f634a416c4bee12ecffa26d3dcd93"
+    },
+    "light-252-padded.png": {
+      "bytes": 1315037,
+      "sha256": "e12251a3a3a5592326649079f0c679f1f8b2755d240b1fc73af9efcf138050c8"
+    }
+  },
+  "probes": {
+    "forward": {
+      "streams": [
+        {
+          "index": 0,
+          "codec_name": "h264",
+          "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+          "profile": "High",
+          "codec_type": "video",
+          "codec_tag_string": "avc1",
+          "codec_tag": "0x31637661",
+          "width": 1920,
+          "height": 2104,
+          "coded_width": 1920,
+          "coded_height": 2104,
+          "closed_captions": 0,
+          "film_grain": 0,
+          "has_b_frames": 0,
+          "pix_fmt": "yuv420p",
+          "level": 51,
+          "color_range": "tv",
+          "color_space": "bt709",
+          "color_transfer": "bt709",
+          "color_primaries": "bt709",
+          "chroma_location": "left",
+          "field_order": "progressive",
+          "refs": 1,
+          "is_avc": "true",
+          "nal_length_size": "4",
+          "id": "0x1",
+          "r_frame_rate": "24/1",
+          "avg_frame_rate": "24/1",
+          "time_base": "1/12288",
+          "start_pts": 0,
+          "start_time": "0.000000",
+          "duration_ts": 129536,
+          "duration": "10.541667",
+          "bit_rate": "3431955",
+          "bits_per_raw_sample": "8",
+          "nb_frames": "253",
+          "extradata_size": 51,
+          "disposition": {
+            "default": 1,
+            "dub": 0,
+            "original": 0,
+            "comment": 0,
+            "lyrics": 0,
+            "karaoke": 0,
+            "forced": 0,
+            "hearing_impaired": 0,
+            "visual_impaired": 0,
+            "clean_effects": 0,
+            "attached_pic": 0,
+            "timed_thumbnails": 0,
+            "non_diegetic": 0,
+            "captions": 0,
+            "descriptions": 0,
+            "metadata": 0,
+            "dependent": 0,
+            "still_image": 0,
+            "multilayer": 0
+          },
+          "tags": {
+            "language": "und",
+            "handler_name": "VideoHandler",
+            "vendor_id": "[0][0][0][0]",
+            "encoder": "Lavc61.19.101 libx264"
+          }
+        }
+      ],
+      "format": {
+        "filename": "/workspace/eva-runner-final/hd-runner-completion/public/art/runner-scroll/desktop-single-raw-20261209/sequence-single-raw.mp4",
+        "nb_streams": 1,
+        "nb_programs": 0,
+        "nb_stream_groups": 0,
+        "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+        "format_long_name": "QuickTime / MOV",
+        "start_time": "0.000000",
+        "duration": "10.541667",
+        "size": "4524298",
+        "bit_rate": "3433459",
+        "probe_score": 100,
+        "tags": {
+          "major_brand": "isom",
+          "minor_version": "512",
+          "compatible_brands": "isomiso2avc1mp41",
+          "encoder": "Lavf61.7.103"
+        }
+      }
+    },
+    "reverse": {
+      "streams": [
+        {
+          "index": 0,
+          "codec_name": "h264",
+          "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+          "profile": "High",
+          "codec_type": "video",
+          "codec_tag_string": "avc1",
+          "codec_tag": "0x31637661",
+          "width": 1920,
+          "height": 2104,
+          "coded_width": 1920,
+          "coded_height": 2104,
+          "closed_captions": 0,
+          "film_grain": 0,
+          "has_b_frames": 0,
+          "pix_fmt": "yuv420p",
+          "level": 51,
+          "color_range": "tv",
+          "color_space": "bt709",
+          "color_transfer": "bt709",
+          "color_primaries": "bt709",
+          "chroma_location": "left",
+          "field_order": "progressive",
+          "refs": 1,
+          "is_avc": "true",
+          "nal_length_size": "4",
+          "id": "0x1",
+          "r_frame_rate": "24/1",
+          "avg_frame_rate": "24/1",
+          "time_base": "1/12288",
+          "start_pts": 0,
+          "start_time": "0.000000",
+          "duration_ts": 129536,
+          "duration": "10.541667",
+          "bit_rate": "3453255",
+          "bits_per_raw_sample": "8",
+          "nb_frames": "253",
+          "extradata_size": 51,
+          "disposition": {
+            "default": 1,
+            "dub": 0,
+            "original": 0,
+            "comment": 0,
+            "lyrics": 0,
+            "karaoke": 0,
+            "forced": 0,
+            "hearing_impaired": 0,
+            "visual_impaired": 0,
+            "clean_effects": 0,
+            "attached_pic": 0,
+            "timed_thumbnails": 0,
+            "non_diegetic": 0,
+            "captions": 0,
+            "descriptions": 0,
+            "metadata": 0,
+            "dependent": 0,
+            "still_image": 0,
+            "multilayer": 0
+          },
+          "tags": {
+            "language": "und",
+            "handler_name": "VideoHandler",
+            "vendor_id": "[0][0][0][0]",
+            "encoder": "Lavc61.19.101 libx264"
+          }
+        }
+      ],
+      "format": {
+        "filename": "/workspace/eva-runner-final/hd-runner-completion/public/art/runner-scroll/desktop-single-raw-20261209/sequence-single-raw-reverse.mp4",
+        "nb_streams": 1,
+        "nb_programs": 0,
+        "nb_stream_groups": 0,
+        "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+        "format_long_name": "QuickTime / MOV",
+        "start_time": "0.000000",
+        "duration": "10.541667",
+        "size": "4552365",
+        "bit_rate": "3454759",
+        "probe_score": 100,
+        "tags": {
+          "major_brand": "isom",
+          "minor_version": "512",
+          "compatible_brands": "isomiso2avc1mp41",
+          "encoder": "Lavf61.7.103"
+        }
+      }
+    }
+  }
+}
