@@ -1,0 +1,91 @@
+{
+  "status": "PUBLISHED_SITE127_NATIVE_SUCCEEDED_AND_LIVE_VERIFIED",
+  "project_id": "appgprj_6ae2409926cc819180f1453af398551d",
+  "version_number": 127,
+  "version_id": "appgprj_6ae2409926cc819180f1453af398551d~appgver_9ae2f35996548191b2d2bf910b7d8171",
+  "deployment_id": "appgdep_6b189d53f1888191b9c74a806ffa2f32",
+  "ui_commit": "4688b0b7ada515386f269b1f79e33a49ae976c57",
+  "url": "https://eva-content-review.jdlagop.chatgpt.site",
+  "urls": {
+    "en": "https://eva-content-review.jdlagop.chatgpt.site/en",
+    "es": "https://eva-content-review.jdlagop.chatgpt.site/es"
+  },
+  "native_save": {
+    "id": "appgprj_6ae2409926cc819180f1453af398551d~appgver_9ae2f35996548191b2d2bf910b7d8171",
+    "project_id": "appgprj_6ae2409926cc819180f1453af398551d",
+    "version_number": 127,
+    "source": {
+      "commit_sha": "4688b0b7ada515386f269b1f79e33a49ae976c57"
+    },
+    "archive_storage": {
+      "archive_format": "tar",
+      "sediment_file_id": "file_000000002134822f8e7cc73e24f4ff79",
+      "content_hash": "sha256:cbbe1e5fb79c2274f5c0fd46675fe1fa1268428218a039846dfb9e013948af31",
+      "size_bytes": 266403840,
+      "file_count": 985
+    },
+    "screenshot_url": null,
+    "deployment_id": null
+  },
+  "native_deployment": {
+    "id": "appgdep_6b189d53f1888191b9c74a806ffa2f32",
+    "project_id": "appgprj_6ae2409926cc819180f1453af398551d",
+    "title": "EVA Content Review",
+    "version_id": "appgprj_6ae2409926cc819180f1453af398551d~appgver_9ae2f35996548191b2d2bf910b7d8171",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://eva-content-review.jdlagop.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "site---6ae2409926cc819180f1453af398551d",
+    "failure_message": null,
+    "env_set_revision": 0,
+    "updated_at": "2026-12-09T00:14:24.686105+00:00"
+  },
+  "controller_sha256": "4952cee7036202a8fd624e03ba997ee1171467bceb674debe6217bbb89ffae2a",
+  "product_changed_paths": [
+    "components/story/MobileApprovedRunnerArc.tsx"
+  ],
+  "old_crop_authority_commit": "e6b141da23350675dc7e83594408a25afe98d350",
+  "implementation_model": "gpt-6.1-sol",
+  "late_uniform_camera": {
+    "first_native_frame": 102,
+    "last_native_frame": 150,
+    "native_fps": 24,
+    "seconds": 2,
+    "inverse_on_reverse": true
+  },
+  "question_lead": {
+    "nominal_native_ms": 208.333,
+    "observed_first_visible_ink_before_hold_ms": [
+      150,
+      167.4
+    ],
+    "same_fade_continues_through_hold": true
+  },
+  "normal_phone_flows_passed": 6,
+  "final_retry_assertions_passed": 14,
+  "final_retry_binding_stable": true,
+  "retained_handoff_paints": 171,
+  "all_live_compiled_references_match": 36,
+  "exact_movie_and_original_B02_hashes_verified": true,
+  "desktop_and_lower_sections_source_unchanged": true,
+  "credits_spent": 0,
+  "production_main_vercel_unchanged": true,
+  "physical_iphone_safari_verified": false,
+  "limits": [
+    "Manual landmark/photo-pose uncertainty remains; no exact anatomical pixel identity.",
+    "Six normal phone flows and seam precede final fallback-only frame assignment; final rebuilt fallback/height-resize smoke and14 stable retry assertions bind exact final build.",
+    "Root inspected immediate handoff frames and endpoints, not every unobserved native/device paint.",
+    "Desktop initial render/source guards only; no broad desktop movie rerun.",
+    "Existing compact320 upper reading field overlays part of portrait; typography/shading preserved."
+  ],
+  "evidence": {
+    "qa": "docs/mobile-head-anchor-20261209/QA-SUMMARY.json",
+    "landmarks": "docs/mobile-head-anchor-20261209/LANDMARKS.json",
+    "independent_review": "docs/mobile-head-anchor-20261209/ROOT-INDEPENDENT-REVIEW.json",
+    "live_http": "docs/mobile-head-anchor-20261209/LIVE-HTTP-IDENTITY.json",
+    "package": "docs/mobile-head-anchor-20261209/PACKAGE.json"
+  },
+  "documentation_head": "Later documentation-only commits do not change this deployed UI commit."
+}
