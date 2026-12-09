@@ -1,0 +1,97 @@
+{
+  "comparisons": [
+    {
+      "case": "chromium-en-1440",
+      "before": "Q.png",
+      "after": "Q-back.png",
+      "portraitROI": [
+        0,
+        70,
+        720,
+        830
+      ],
+      "RGB_MAE_DN": 0.0559594298245614,
+      "p99_DN": 1.0,
+      "fractionOver10DN": 0.0,
+      "pass": true
+    },
+    {
+      "case": "chromium-en-1440",
+      "before": "E.png",
+      "after": "E-again.png",
+      "portraitROI": [
+        0,
+        70,
+        720,
+        830
+      ],
+      "RGB_MAE_DN": 0.0,
+      "p99_DN": 0.0,
+      "fractionOver10DN": 0.0,
+      "pass": true
+    },
+    {
+      "case": "chromium-en-1600",
+      "before": "Q.png",
+      "after": "Q-back.png",
+      "portraitROI": [
+        0,
+        70,
+        800,
+        830
+      ],
+      "RGB_MAE_DN": 0.05036622807017544,
+      "p99_DN": 1.0,
+      "fractionOver10DN": 0.0,
+      "pass": true
+    },
+    {
+      "case": "chromium-es-1280",
+      "before": "Q.png",
+      "after": "Q-back.png",
+      "portraitROI": [
+        0,
+        70,
+        640,
+        730
+      ],
+      "RGB_MAE_DN": 0.05761363636363637,
+      "p99_DN": 1.0,
+      "fractionOver10DN": 0.0,
+      "pass": true
+    },
+    {
+      "case": "webkit-en-1280",
+      "before": "Q.png",
+      "after": "Q-back.png",
+      "portraitROI": [
+        0,
+        70,
+        640,
+        730
+      ],
+      "RGB_MAE_DN": 0.4146306818181818,
+      "p99_DN": 5.0,
+      "fractionOver10DN": 0.0021772411616161618,
+      "pass": true
+    },
+    {
+      "case": "webkit-en-1280",
+      "before": "E.png",
+      "after": "E-again.png",
+      "portraitROI": [
+        0,
+        70,
+        640,
+        730
+      ],
+      "RGB_MAE_DN": 0.0,
+      "p99_DN": 0.0,
+      "fractionOver10DN": 0.0,
+      "pass": true
+    }
+  ],
+  "method": "Actual browser compositor PNGs: same left-hand portrait region, normalquestion vs returnedquestion and initialevidence vs resumedlighting. Bounded2DNmean/<2%channels>10DN accepts H264encoding noise, rejects stale litimage or compositional drift. Original and derivative pictures otherwise share source/pose; everyrAFactualgeometry checked independently.",
+  "pass": true,
+  "notPixelLosslessClaim": true
+}

@@ -1,0 +1,62 @@
+{
+  "productScope": "Exact approved desktop film, locked framing through held words/light, native reverse and retained actual reverse surface; Site131 mobile/lower content preserved",
+  "desktopChecks": 62,
+  "desktopChecksPassed": 62,
+  "browserCases": [
+    {
+      "w": 1280,
+      "h": 800,
+      "l": "en",
+      "engine": "webkit"
+    },
+    {
+      "w": 1440,
+      "h": 900,
+      "l": "en"
+    },
+    {
+      "w": 1280,
+      "h": 800,
+      "l": "es"
+    },
+    {
+      "w": 1600,
+      "h": 900,
+      "l": "en"
+    }
+  ],
+  "sourceFramesAnalyzed": 253,
+  "adjacentSourcePairsAnalyzed": 252,
+  "compositorComparisonsPassed": 6,
+  "fallbackReducedChecks": 3,
+  "protectedPathsUnchanged": 38,
+  "allowedHistoricalDesktopEntryReplacement": 1,
+  "additionalMobileSharedHashGuards": 9,
+  "nativeReversePixelLossless": false,
+  "reverseYUVSSIM": {
+    "min": 0.998112,
+    "mean": 0.9992281699604744,
+    "max": 0.999876
+  },
+  "rejectedHistory": [
+    "VP9lossless nativeWPEdecodefailure",
+    "eager reverse decoder init error4",
+    "hidden forward seek painted staleE",
+    "normalpauseAbortError misclassified as failure"
+  ],
+  "independentReview": "PASS: currentcontrollerf22fe22d/build23170, all4currentactualtraces3710qualifying159+rowsfixed; actualreturnedunlitportrait/relightcorrect. No furtherrevisionrequested. Notpublication/physicalSafariapproval.",
+  "rounds": "Failedcandidatehistoryretained; do not claim10judges/100%or a three-iteration limitwasmet. Currentfinalindependentreviewpasses.",
+  "limits": [
+    "PhysicalMacSafari/iPhoneunverified",
+    "Native24fps source; observedcallbackgaps remain, notuniversal60fps/perfect-displayclaim",
+    "Sparse nativeframe callbacks may use actualmedia-clockfallback",
+    "Reverse H264compatibleencoding intentionallynotlossless",
+    "Vercelproductionstilloldcontroller; this releaseonlyexistingpublicreviewSite"
+  ],
+  "creditsSpent": 0,
+  "newGeneratedImagesOrVideo": false,
+  "controllerSHA256": "f22fe22d722fc2ec44479dea85dc92f307c5df8797e6f712b3e6208299bd380e",
+  "sourceJSONSHA256": "42ff37625440868cf0f4c39846fad4ea5e78777368b7211dc9dd94215f860648",
+  "mobileRegressionChecks": 16,
+  "mobileRegressionPassed": true
+}

@@ -1,0 +1,20 @@
+{
+  "sha256": "92d31e4c159f0c3aa66c81d418aee1d711f5f2f08c0a22466fc2de54a42c5789",
+  "bytes": 8295904,
+  "codec": "h264",
+  "profile": "High",
+  "width": 1920,
+  "height": 1080,
+  "fps": "24/1",
+  "decodedFrames": 253,
+  "sourceDecodedFramePairComparisons": 253,
+  "nativeYUVSSIM": {
+    "min": 0.998112,
+    "mean": 0.9992281699604744,
+    "max": 0.999876
+  },
+  "method": "Deterministic H264CRF10 encoding of all253 original decoded pictures in reverse order, no geometry/filter/interpolation/new images. Every full-resolution YUV frame compared to original reversed usingFFmpegSSIM.",
+  "lossless": false,
+  "originalForwardUnchanged": true,
+  "rejectedHistory": "VP9lossless passed exactdecodedhash but actualWPE returnedMEDIA_ERR_DECODE3 after9pictures; retained only inGit history."
+}

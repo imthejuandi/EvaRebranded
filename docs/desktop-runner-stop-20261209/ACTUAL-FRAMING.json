@@ -1,0 +1,128 @@
+{
+  "cases": [
+    {
+      "case": "chromium-en-1440",
+      "rAFRecords": 3766,
+      "settledRecordsCompared": 568,
+      "actualStageRelativeVideoRect": [
+        64,
+        81,
+        1312,
+        738
+      ],
+      "allActualBoxesIdentical": true,
+      "nativeApproachRuns": [
+        {
+          "callbacks": 171,
+          "firstFrame": 0,
+          "lastFrame": 170,
+          "maxAdjacentCallbackGapMS": 77.9
+        },
+        {
+          "callbacks": 167,
+          "firstFrame": 1,
+          "lastFrame": 169,
+          "maxAdjacentCallbackGapMS": 99.8
+        },
+        {
+          "callbacks": 167,
+          "firstFrame": 1,
+          "lastFrame": 169,
+          "maxAdjacentCallbackGapMS": 120.6
+        }
+      ]
+    },
+    {
+      "case": "chromium-en-1600",
+      "rAFRecords": 3332,
+      "settledRecordsCompared": 348,
+      "actualStageRelativeVideoRect": [
+        144,
+        81,
+        1312,
+        738
+      ],
+      "allActualBoxesIdentical": true,
+      "nativeApproachRuns": [
+        {
+          "callbacks": 169,
+          "firstFrame": 0,
+          "lastFrame": 170,
+          "maxAdjacentCallbackGapMS": 87.5
+        },
+        {
+          "callbacks": 170,
+          "firstFrame": 1,
+          "lastFrame": 170,
+          "maxAdjacentCallbackGapMS": 66.9
+        },
+        {
+          "callbacks": 169,
+          "firstFrame": 1,
+          "lastFrame": 170,
+          "maxAdjacentCallbackGapMS": 74.5
+        }
+      ]
+    },
+    {
+      "case": "chromium-es-1280",
+      "rAFRecords": 3337,
+      "settledRecordsCompared": 346,
+      "actualStageRelativeVideoRect": [
+        56.88889,
+        72,
+        1166.22217,
+        656
+      ],
+      "allActualBoxesIdentical": true,
+      "nativeApproachRuns": [
+        {
+          "callbacks": 169,
+          "firstFrame": 0,
+          "lastFrame": 169,
+          "maxAdjacentCallbackGapMS": 68.2
+        },
+        {
+          "callbacks": 167,
+          "firstFrame": 1,
+          "lastFrame": 169,
+          "maxAdjacentCallbackGapMS": 95.6
+        },
+        {
+          "callbacks": 168,
+          "firstFrame": 1,
+          "lastFrame": 169,
+          "maxAdjacentCallbackGapMS": 104.4
+        }
+      ]
+    },
+    {
+      "case": "webkit-en-1280",
+      "rAFRecords": 3542,
+      "settledRecordsCompared": 553,
+      "actualStageRelativeVideoRect": [
+        56.78733,
+        72,
+        1166.22217,
+        656
+      ],
+      "allActualBoxesIdentical": true,
+      "nativeApproachRuns": [
+        {
+          "callbacks": 166,
+          "firstFrame": 3,
+          "lastFrame": 171,
+          "maxAdjacentCallbackGapMS": 193
+        },
+        {
+          "callbacks": 168,
+          "firstFrame": 3,
+          "lastFrame": 171,
+          "maxAdjacentCallbackGapMS": 92
+        }
+      ]
+    }
+  ],
+  "method": "Every retained rAF actual video bounding rectangle relative to actual stage. Explicit reverse/reset/exit excluded; viewport-height changes included. Native callback gaps segmented by separately owned forward approach runs, never across intentional reading or reverse/preparation.",
+  "limit": "Source-native24fps; callbacks do not prove every physical display paint. PhysicalSafariunverified."
+}
