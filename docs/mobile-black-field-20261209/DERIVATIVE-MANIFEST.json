@@ -1,0 +1,52 @@
+{
+  "grade": "Owner-approved65gridLUT: a=max(smoothstep(clamp((255maxRGB-22)/29)),smoothstep(clamp((255R-16)/20)));RGB*=a; B/G/R loops Rfastest; tetrahedral",
+  "lutSHA256": "42624c8202e1081d6e5ff8ca9943a399e7e22625a71e630cb718b940a087bcba",
+  "encoding": "FFmpeg format=gbrp,lut3d tetrahedral,format=yuv420p;libx264fastcrf16,+faststart,silent. No resize,retime,warp,rematting.",
+  "reproductionReason": "Available Library tool cannot export binary video IDs; explicit authorized deterministic local reproduction used.",
+  "providedLibrarySHA256": {
+    "forward": "63a601f163505843e3539a19c72efd83a61fe0524794bcf7fa5a8a3250b1a60c",
+    "reverse": "a55fdf9f055a90bc41d72c97600b019d73482b3ad2cff75b07159aeac6627eb8",
+    "hold": "fdfa32e3f5406168003c2cfb3b8edd1149f5f6a7d098c0b2941ac0be7ab770ab"
+  },
+  "files": [
+    {
+      "name": "approach-approved.mp4",
+      "path": "public/art/runner-scroll/mobile-black-field-20261209/approach-approved.mp4",
+      "sourceSHA256": "226f3438a8af480a8e7de15e212cf5b79eb0bede5eeb873a6502bbc86313297a",
+      "sha256": "1f6f588fc0ce4034211ad63ae40f59905113c53b4fb8dd38f93a4ec202d8c906",
+      "bytes": 3538670,
+      "frames": 174,
+      "width": 1080,
+      "height": 1920,
+      "fps": "24/1",
+      "duration": "7.250000",
+      "codec": "h264",
+      "audioStreams": 0,
+      "secondsToRender": 6.390531063079834
+    },
+    {
+      "name": "approach-reverse.mp4",
+      "path": "public/art/runner-scroll/mobile-black-field-20261209/approach-reverse.mp4",
+      "sourceSHA256": "68213ac58c8ac818f24bd4bb4aefbdc3dddc50f9b64589f6993184e4ea24d779",
+      "sha256": "75b3d7b7966d238b0c8fc2c61365d5befb330e06b43ddc6b60c8b88eaecb73ab",
+      "bytes": 3657384,
+      "frames": 151,
+      "width": 1080,
+      "height": 1920,
+      "fps": "24/1",
+      "duration": "6.291667",
+      "codec": "h264",
+      "audioStreams": 0,
+      "secondsToRender": 5.123060703277588
+    },
+    {
+      "name": "hold-150.png",
+      "path": "public/art/runner-scroll/mobile-black-field-20261209/hold-150.png",
+      "sha256": "5be4c7d9c8eae3d50c4782faf788f8785086cfa65cac726d71313a279f925dc3",
+      "bytes": 1192843,
+      "source": "exact decoded graded forward F150"
+    }
+  ],
+  "creditsSpent": 0,
+  "originalSourceFilesUnchanged": true
+}

@@ -1,0 +1,68 @@
+{
+  "checks": [
+    {
+      "name": "approach-approved.mp4 every presentation timestamp preserved",
+      "pass": true,
+      "frames": 174
+    },
+    {
+      "name": "approach-reverse.mp4 every presentation timestamp preserved",
+      "pass": true,
+      "frames": 151
+    },
+    {
+      "name": "All six samples top field black RGB0",
+      "pass": true
+    },
+    {
+      "name": "Warm subject mean RGB reencode difference under4DN",
+      "pass": true
+    }
+  ],
+  "samples": [
+    {
+      "frame": 0,
+      "top300RGBMaximum": 0,
+      "top300RGBMean": 0.0,
+      "warmSubjectPixels": 104219,
+      "warmSubjectRGBMAE_DN": 1.5263531601723295
+    },
+    {
+      "frame": 24,
+      "top300RGBMaximum": 0,
+      "top300RGBMean": 0.0,
+      "warmSubjectPixels": 165869,
+      "warmSubjectRGBMAE_DN": 1.5748673149694437
+    },
+    {
+      "frame": 72,
+      "top300RGBMaximum": 0,
+      "top300RGBMean": 0.0,
+      "warmSubjectPixels": 621865,
+      "warmSubjectRGBMAE_DN": 1.5715045334062323
+    },
+    {
+      "frame": 102,
+      "top300RGBMaximum": 0,
+      "top300RGBMean": 0.0,
+      "warmSubjectPixels": 286217,
+      "warmSubjectRGBMAE_DN": 1.4555436376362456
+    },
+    {
+      "frame": 145,
+      "top300RGBMaximum": 0,
+      "top300RGBMean": 0.0,
+      "warmSubjectPixels": 319526,
+      "warmSubjectRGBMAE_DN": 1.3988772953270365
+    },
+    {
+      "frame": 150,
+      "top300RGBMaximum": 0,
+      "top300RGBMean": 0.0,
+      "warmSubjectPixels": 319502,
+      "warmSubjectRGBMAE_DN": 1.4252670301490027
+    }
+  ],
+  "scope": "Exact approved LUT/reencode only; all325 timestamps compared; six decoded picture comparisons. Manual visual and runtime review separate.",
+  "originalB02Unchanged": true
+}
