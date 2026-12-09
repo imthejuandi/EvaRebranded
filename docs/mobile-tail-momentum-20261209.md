@@ -25,3 +25,5 @@ A nine-knot inverse clock maps those changed movie times to the same original so
 Chromium missed one retained tail callback; WPE callback timestamps differ from literal authored PTS. Neither is a claim of every browser picture or physical iPhone smoothness. Chromium heldQ has tiny stationary-tail codec differences versus baseline (MAE.113DN/max7), with identical locked geometry; originalB02 is unchanged. Physical iPhone Safari remains unverified.
 
 Publication belongs only to the existing public EVA Content Review Site. No GitHub production-main/Vercel/customer-domain promotion. Native release details are recorded separately after save/deploy.
+
+Published **Site130**: native deployment `appgdep_6b1941368058819193eeba56b1f80294` succeeded, UI `0558d490de6513320088633713f318f8987925d3`. Ordinary EN/ES and all36 compiled files match the checked build. Active movies have exact hashes, real video/mp4 and primary206; local fallbacks/canonicalPNG/originalB02 also match. [Native release](mobile-tail-momentum-release-20261209.json). Later documentation-only commits do not alter this UI.

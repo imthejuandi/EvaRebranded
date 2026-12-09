@@ -1,0 +1,99 @@
+{
+  "status": "PUBLISHED_SITE130_NATIVE_SUCCEEDED_AND_LIVE_VERIFIED",
+  "project_id": "appgprj_6ae2409926cc819180f1453af398551d",
+  "version_number": 130,
+  "version_id": "appgprj_6ae2409926cc819180f1453af398551d~appgver_e2984ec926748191aabd46e362c77973",
+  "deployment_id": "appgdep_6b1941368058819193eeba56b1f80294",
+  "ui_commit": "0558d490de6513320088633713f318f8987925d3",
+  "url": "https://eva-content-review.jdlagop.chatgpt.site",
+  "urls": {
+    "en": "https://eva-content-review.jdlagop.chatgpt.site/en",
+    "es": "https://eva-content-review.jdlagop.chatgpt.site/es"
+  },
+  "native_save": {
+    "id": "appgprj_6ae2409926cc819180f1453af398551d~appgver_e2984ec926748191aabd46e362c77973",
+    "project_id": "appgprj_6ae2409926cc819180f1453af398551d",
+    "version_number": 130,
+    "source": {
+      "commit_sha": "0558d490de6513320088633713f318f8987925d3"
+    },
+    "archive_storage": {
+      "archive_format": "tar",
+      "sediment_file_id": "file_0000000070d8822fb05cbf7d25d8d488",
+      "content_hash": "sha256:40322aebd3b4b047c6b52076a7cb49e47206f1329ad51ddbd5272a7b20869232",
+      "size_bytes": 264570880,
+      "file_count": 985
+    },
+    "screenshot_url": null,
+    "deployment_id": null
+  },
+  "native_deployment": {
+    "id": "appgdep_6b1941368058819193eeba56b1f80294",
+    "project_id": "appgprj_6ae2409926cc819180f1453af398551d",
+    "title": "EVA Content Review",
+    "version_id": "appgprj_6ae2409926cc819180f1453af398551d~appgver_e2984ec926748191aabd46e362c77973",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://eva-content-review.jdlagop.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "site---6ae2409926cc819180f1453af398551d",
+    "failure_message": null,
+    "env_set_revision": 0,
+    "updated_at": "2026-12-09T11:53:38.039365+00:00"
+  },
+  "baseline_ui": "d5b0e86596dea334d04c6fa02a4b153d933e7126",
+  "baseline_documentation_head": "db4ecae1671bc9205b80fc4785fd9dcb3ff459f5",
+  "controller_sha256": "455eda2ffbf5cfd645ecec27f466ec1d2d8aea1dfd8b40a00f979b47dca3c3b1",
+  "asset_commit": "56e8bdfacdc6207f7004c2b30d2dc3442cb14262",
+  "new_forward_sha256": "9dc63a9e29403e23a5bde77e6e80e749108ce3b95c38670b31f78e31cb53a8da",
+  "original_forward_sha256": "1f6f588fc0ce4034211ad63ae40f59905113c53b4fb8dd38f93a4ec202d8c906",
+  "media_delta": "Lossless MP4 PTS/DTS changes only; all174 encoded packet payloads and all174 decoded picture hashes match original. All timestamps before104 unchanged. No new/re-encoded/duplicated/interpolated/missing pictures.",
+  "controller_delta": "Nine-knot inverse forward clock maps new video times to original source frame labels for camera/title/hold/native labels; original reverse unchanged. Runtime playbackRate remains1x.",
+  "source_motion_stop_frame": 112,
+  "new_motion_stop_movie_time_seconds": 4.722249,
+  "moving_tail_frames": [
+    104,
+    112
+  ],
+  "extra_moving_time_seconds": 0.055582,
+  "maximum_authored_moving_frame_interval_seconds": 0.05542,
+  "stage_guide_source_frames": [
+    64,
+    112
+  ],
+  "title_source_frame": 107,
+  "reverse_start_frame": 38,
+  "final_locked_projection_unchanged": true,
+  "original_B02_sha256": "4ce20dce98f0c7c179631c640361f903eaa96cb386cf2ff915805b878da297af",
+  "rejected_rate_candidate_never_published": true,
+  "scoped_assertions_passed": 40,
+  "final_Chromium_tail_paints_reviewed": 32,
+  "protected_paths_unchanged": 39,
+  "live_compiled_files_matched": 36,
+  "live_primary_videos_real_mp4_and_true206_and_hashes_verified": true,
+  "live_local_fallback_MP4_and_PNG_hashes_verified": true,
+  "independent_review": "PASS bounded final source/motion/framing scope",
+  "desktop_scope": "Initial1440x900 plus all39 protected source-path guards; not a full movie rerun",
+  "physical_iphone_safari_verified": false,
+  "credits_spent": 0,
+  "new_generated_media": false,
+  "production_main_vercel_unchanged": true,
+  "evidence": {
+    "qa": "docs/mobile-tail-momentum-20261209/QA-SUMMARY.json",
+    "source": "docs/mobile-tail-momentum-20261209/LOSSLESS-RETIME-PROOF.json",
+    "before_after": "docs/mobile-tail-momentum-20261209/FINAL-BEFORE-AFTER.json",
+    "review": "docs/mobile-tail-momentum-20261209/INDEPENDENT-REVIEW.json",
+    "package": "docs/mobile-tail-momentum-20261209/PACKAGE.json",
+    "live": "docs/mobile-tail-momentum-20261209/LIVE-HTTP-IDENTITY.json",
+    "rejection": "docs/mobile-tail-momentum-20261209/REJECTED-PLAYBACK-RATE.json"
+  },
+  "limits": [
+    "Physical iPhone Safari unverified; browser emulation does not certify universal device smoothness.",
+    "Chromium capture lacks one retained moving-tail callback106. WPE callback media times do not establish exact packet identity.",
+    "Final browser flows use actual moving exact-byte media fixtures on ordinary local routes; public immutable CDN and both live language asset/chunk/media identities verified separately.",
+    "Original inactive forward omitted only from current deployment archive for size; preserved in Git, immutable CDN and original release. All38 historical archives retained.",
+    "Installed/cloud skills do not contain EVA preview-review; repository AGENT_REVIEW_WORKFLOW applied proportionately."
+  ],
+  "documentation_head": "Later documentation-only commits do not alter this deployed UI source."
+}
