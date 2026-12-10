@@ -109,21 +109,24 @@ export function ScrollStory({tassoVariant = 'clean'}: {tassoVariant?: 'clean' | 
         const tall = matchMedia('(min-height: 520px)');
         const queries = [reduced, forced, phone, landscape, tall];
         const refresh = () => {
-            const portraitPhone = phone.matches && !landscape.matches;
-            setCalm(reduced.matches || (phone.matches && landscape.matches));
-            // Portrait phones keep their sticky stage when browser chrome shortens the viewport.
+            // Match the approved portrait composition and its short-screen fallback.
+            const shortPhone = phone.matches && innerHeight < innerWidth * 1.4;
+            setCalm(reduced.matches || shortPhone);
             const directReport = window.location.hash === `#${reportChapterId}`;
-            setHasArc(!directReport && !reduced.matches && !forced.matches && (portraitPhone || tall.matches));
+            setHasArc(!directReport && !reduced.matches && !forced.matches && tall.matches);
         };
+        const resizePhone = () => { if (phone.matches) refresh(); };
         const followReport = () => {
             refresh();
             if (window.location.hash === `#${reportChapterId}`) bypassMotion(true);
         };
         refresh();
         for (const query of queries) query.addEventListener('change', refresh);
+        window.addEventListener('resize', resizePhone);
         window.addEventListener('hashchange', followReport);
         return () => {
             for (const query of queries) query.removeEventListener('change', refresh);
+            window.removeEventListener('resize', resizePhone);
             window.removeEventListener('hashchange', followReport);
         };
     }, [bypassMotion]);

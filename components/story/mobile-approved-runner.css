@@ -40,18 +40,3 @@
 .mobile-approved-controls [data-mobile-runner-action="retry"]:focus-visible{outline:2px solid #edc6a3;outline-offset:4px}
 
 .mobile-original-backlight-wall{position:absolute;left:0;top:0;max-width:none;opacity:1;pointer-events:none;z-index:1}
-
-/* Mobile cinematic only: decide vertical ownership before browser panning.
-   Native scrolling resumes on the evidence panel, exit, fallback and cleanup. */
-.stage[data-mobile-scroll-owned]{touch-action:pan-x pinch-zoom;overscroll-behavior-y:contain}
-
-/* The exported movie already owns focus and camera. Preserve its full aperture. */
-.mobile-runner-plane{mask-image:none}
-.mobile-runner-plane>video,.mobile-runner-plane>img{width:100%;height:100%}
-.mobile-original-backlight-group{background:#000}
-.mobile-light-cover{z-index:2;opacity:0}
-
-.mobile-light-background{position:absolute;left:0;top:0;pointer-events:none;z-index:0;max-width:none}
-
-/* True native movies decode at1x; one opaque canvas owns their visible light. */
-.mobile-original-backlight[data-mobile-light-forward],.mobile-original-backlight[data-mobile-light-reverse]{opacity:0!important}
